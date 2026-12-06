@@ -4,6 +4,7 @@ import type { LoadResult } from "./content/load";
 import { useI18n } from "./i18n/I18nContext";
 import type { Locale, StringKey } from "./i18n/strings";
 import { href, useRoute } from "./router";
+import { LessonBlocks } from "./player/LessonPlayer";
 import { findLesson, findStage, isLearnable, lessonsOfStage, neighbours, orderedStages, searchLessons } from "./pathway/model";
 
 function Crumbs({ items }: { items: { label: string; to?: string }[] }) {
@@ -154,9 +155,12 @@ function LessonPage({ b, id }: { b: ContentBundle; id: string }) {
           {t("lesson.duration")}: {lesson.estimated_duration}
         </p>
       )}
-      <p role="status" className="muted">
-        {t("lesson.playerStub")}
-      </p>
+      <LessonBlocks
+        key={lesson.lesson_id}
+        b={b}
+        lesson={lesson}
+        nextHref={next ? { href: href.lesson(next.lesson_id), label: `${t("lesson.next")}: ${next.title}` } : undefined}
+      />
       <nav aria-label={`${t("lesson.prev")} / ${t("lesson.next")}`} className="prevnext">
         {prev ? <a href={href.lesson(prev.lesson_id)}>{t("lesson.prev")}: {prev.title}</a> : <span />}
         {next ? <a href={href.lesson(next.lesson_id)}>{t("lesson.next")}: {next.title}</a> : <span />}

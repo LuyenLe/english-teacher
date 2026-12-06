@@ -116,7 +116,7 @@ describe("status gating and search", () => {
     const crumbs = screen.getByRole("navigation", { name: /breadcrumb/i });
     expect(within(crumbs).getByRole("link", { name: "PLACEHOLDER stage 00" })).toBeTruthy();
     expect(screen.getByRole("link", { name: /Previous lesson/ })).toBeTruthy();
-    expect(screen.getByText(/lesson player is not implemented/)).toBeTruthy();
+    expect(screen.getByRole("region", { name: /Explanation/ })).toBeTruthy(); // player replaces the TU-03 stub
   });
 
   it("unknown route and unknown ids show not-found states", async () => {

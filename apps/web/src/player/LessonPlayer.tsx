@@ -1,0 +1,151 @@
+import { useEffect, useRef, useState } from "react";
+import type { ContentBundle } from "../../../../packages/content-schema/src/schemas";
+import { useI18n } from "../i18n/I18nContext";
+import type { StringKey } from "../i18n/strings";
+import { blockAsset, orderedBlocks, type Block } from "./blocks";
+
+type Lesson = ContentBundle["lessons"][number];
+
+const TITLE: Record<Block["type"], StringKey> = {
+  intro_objectives: "block.intro_objectives",
+  explanation: "block.explanation",
+  example: "block.example",
+  audio: "block.audio",
+  static_image: "block.static_image",
+  exercise: "block.exercise",
+  summary_next: "block.summary_next",
+};
+
+function AssetNote({ state }: { state: "missing" | "not_approved" | "no_file" }) {
+  const { t } = useI18n();
+  const key: StringKey = state === "missing" ? "asset.missing" : state === "not_approved" ? "asset.notApproved" : "asset.noFile";
+  return <p role="status">{t(key)}</p>;
+}
+
+function BlockBody({ b, k, lesson }: { b: ContentBundle; k: Block; lesson: Lesson }) {
+  const { t } = useI18n();
+  switch (k.type) {
+    case "intro_objectives":
+      return (
+        <>
+          {k.body && <p>{k.body}</p>}
+          <ul>
+            {lesson.objectives.map((o, i) => (
+              <li key={i}>{o}</li>
+            ))}
+          </ul>
+        </>
+      );
+    case "explanation":
+    case "summary_next":
+      return k.body ? <p>{k.body}</p> : null;
+    case "example":
+      return (
+        <>
+          {k.body && <p>{k.body}</p>}
+          <ul>
+            {k.examples.map((e, i) => (
+              <li key={i}>{e}</li>
+            ))}
+          </ul>
+        </>
+      );
+    case "audio": {
+      // Decision B3: audio is an EMPTY labelled slot. No <audio> element, no playback, no real or synthetic sound.
+      const a = blockAsset(b, k, "audio");
+      return (
+        <>
+          {k.body && <p>{k.body}</p>}
+          <div className="slot" role="group" aria-label={t("audio.slot")}>
+            <strong>{t("audio.slot")}</strong>
+            <p>{t("audio.empty")}</p>
+            <button type="button" disabled>
+              {t("audio.play")}
+            </button>
+          </div>
+          {a.state !== "ok" && <AssetNote state={a.state} />}
+        </>
+      );
+    }
+    case "static_image": {
+      const a = blockAsset(b, k, "image");
+      return (
+        <>
+          {a.state === "ok" ? (
+            <figure>
+              <img src={a.asset.uri} alt={t("image.alt")} width={160} height={90} />
+              {k.body && <figcaption>{k.body}</figcaption>}
+            </figure>
+          ) : (
+            <>
+              {k.body && <p>{k.body}</p>}
+              <div className="slot">
+                <AssetNote state={a.state} />
+              </div>
+            </>
+          )}
+        </>
+      );
+    }
+    case "exercise":
+      // TU-05 owns the exercise engine; nothing about the exercise (prompt, options, key) is rendered here.
+      return <p role="status">{t("exercise.notImplemented")}</p>;
+  }
+}
+
+export function LessonBlocks({ b, lesson, nextHref }: { b: ContentBundle; lesson: Lesson; nextHref?: { href: string; label: string } }) {
+  const { t } = useI18n();
+  const blocks = orderedBlocks(lesson);
+  const [i, setI] = useState(0);
+  const head = useRef<HTMLHeadingElement>(null);
+  const moved = useRef(false);
+  useEffect(() => {
+    if (moved.current) head.current?.focus();
+  }, [i]);
+  if (blocks.length === 0)
+    return (
+      <p role="status" data-testid="no-blocks">
+        {t("player.empty")}
+      </p>
+    );
+  const k = blocks[i];
+  const go = (n: number) => {
+    moved.current = true;
+    setI(n);
+  };
+  return (
+    <section aria-labelledby="blk-h" className="player">
+      <p className="muted" aria-live="polite">
+        {t("player.position")} {i + 1} / {blocks.length}
+      </p>
+      <h2 id="blk-h" tabIndex={-1} ref={head}>
+        {t(TITLE[k.type])}
+      </h2>
+      <div data-block-type={k.type}>
+        <BlockBody b={b} k={k} lesson={lesson} />
+      </div>
+      <nav aria-label={t("player.nav")} className="prevnext">
+        <button type="button" onClick={() => go(i - 1)} disabled={i === 0}>
+          {t("player.prev")}
+        </button>
+        <button type="button" onClick={() => go(i + 1)} disabled={i === blocks.length - 1}>
+          {t("player.next")}
+        </button>
+      </nav>
+      <ol aria-label={t("player.list")} className="steps">
+        {blocks.map((x, n) => (
+          <li key={x.block_id}>
+            <button type="button" onClick={() => go(n)} aria-current={n === i ? "step" : undefined}>
+              {n + 1}. {t(TITLE[x.type])}
+            </button>
+          </li>
+        ))}
+      </ol>
+      {i === blocks.length - 1 && k.type === "summary_next" && nextHref && (
+        <p>
+          <a href={nextHref.href}>{nextHref.label}</a>
+        </p>
+      )}
+    </section>
+  );
+}
