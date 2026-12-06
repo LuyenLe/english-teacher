@@ -7,7 +7,9 @@
     "noEmit": true,
     "skipLibCheck": true,
     "resolveJsonModule": true,
+    "jsx": "react-jsx",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
     "types": ["node"]
   },
-  "include": ["packages", "scripts", "tests"]
+  "include": ["packages", "scripts", "tests", "apps", "vitest.config.ts", "playwright.config.ts"]
 }
