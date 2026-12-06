@@ -80,7 +80,9 @@ export const ExerciseType = z.enum([
 export const NOT_IMPLEMENTED_EXERCISE_TYPES: readonly string[] = ["short_written_response"];
 
 export const ExerciseOption = z.strictObject({ id: Id, text: NonEmpty });
-export const FeedbackItem = z.strictObject({ feedback_id: Id, text: NonEmpty });
+// for_wrong_answer (optional, PROPOSED, TU-10): the wrong answer this item is specific to (typed text, or option id for
+// single_choice). Absent = general feedback of the exercise. Only approved content may use it; none is authored here.
+export const FeedbackItem = z.strictObject({ feedback_id: Id, text: NonEmpty, for_wrong_answer: NonEmpty.optional() });
 
 // UNKNOWN until an approved rule exists (CEO Q-03): no formula, no threshold.
 export const UnknownRule = z.union([z.null(), z.literal("UNKNOWN")]);
