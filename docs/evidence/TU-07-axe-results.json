@@ -1,0 +1,65 @@
+{
+  "tool": "axe-core (automated only, not a WCAG conformance claim)",
+  "routes": 21,
+  "locales": [
+    "en",
+    "vi"
+  ],
+  "violations": {
+    "en /": [],
+    "en /#/stage/stage-00": [],
+    "en /#/lesson/lesson-synth-a1": [],
+    "en /#/lesson/lesson-synth-a2": [],
+    "en /#/lesson/lesson-synth-a3": [],
+    "en /#/lesson/lesson-synth-b2": [],
+    "en /#/search": [],
+    "en /#/search?q=lesson": [],
+    "en /#/review": [],
+    "en /#/exercises": [],
+    "en /#/exercise/ex-synth-single": [],
+    "en /#/exercise/ex-synth-multi": [],
+    "en /#/exercise/ex-synth-matching": [],
+    "en /#/exercise/ex-synth-ordering": [],
+    "en /#/exercise/ex-synth-typed": [],
+    "en /#/exercise/ex-synth-listen": [],
+    "en /#/exercise/ex-synth-passage": [],
+    "en /#/exercise/ex-synth-1": [],
+    "en /#/exercise/does-not-exist": [
+      {
+        "id": "page-has-heading-one",
+        "impact": "moderate",
+        "nodes": 1
+      }
+    ],
+    "en /#/nope": [],
+    "en /#/lesson/%E0%A4%A": [],
+    "vi /": [],
+    "vi /#/stage/stage-00": [],
+    "vi /#/lesson/lesson-synth-a1": [],
+    "vi /#/lesson/lesson-synth-a2": [],
+    "vi /#/lesson/lesson-synth-a3": [],
+    "vi /#/lesson/lesson-synth-b2": [],
+    "vi /#/search": [],
+    "vi /#/search?q=lesson": [],
+    "vi /#/review": [],
+    "vi /#/exercises": [],
+    "vi /#/exercise/ex-synth-single": [],
+    "vi /#/exercise/ex-synth-multi": [],
+    "vi /#/exercise/ex-synth-matching": [],
+    "vi /#/exercise/ex-synth-ordering": [],
+    "vi /#/exercise/ex-synth-typed": [],
+    "vi /#/exercise/ex-synth-listen": [],
+    "vi /#/exercise/ex-synth-passage": [],
+    "vi /#/exercise/ex-synth-1": [],
+    "vi /#/exercise/does-not-exist": [
+      {
+        "id": "page-has-heading-one",
+        "impact": "moderate",
+        "nodes": 1
+      }
+    ],
+    "vi /#/nope": [],
+    "vi /#/lesson/%E0%A4%A": []
+  },
+  "overflow360": []
+}
