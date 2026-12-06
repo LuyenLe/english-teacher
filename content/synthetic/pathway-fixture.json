@@ -1,0 +1,184 @@
+{
+  "schema_version": "1.0.0-draft",
+  "data_class": "synthetic",
+  "placeholder": true,
+  "label": "FIXTURE – NOT EDUCATIONAL CONTENT",
+  "stages": [
+    {
+      "stage_id": "stage-00",
+      "title": "PLACEHOLDER stage 00",
+      "description": "PLACEHOLDER",
+      "order": 0,
+      "status": "published",
+      "curriculum_version": "0.0.0-synthetic",
+      "prerequisites": []
+    },
+    {
+      "stage_id": "stage-01",
+      "title": "PLACEHOLDER stage 01",
+      "description": "PLACEHOLDER",
+      "order": 1,
+      "status": "published",
+      "curriculum_version": "0.0.0-synthetic",
+      "prerequisites": [
+        "stage-00"
+      ]
+    },
+    {
+      "stage_id": "stage-02",
+      "title": "PLACEHOLDER stage 02",
+      "description": "PLACEHOLDER",
+      "order": 2,
+      "status": "draft",
+      "curriculum_version": "0.0.0-synthetic",
+      "prerequisites": [
+        "stage-01"
+      ]
+    },
+    {
+      "stage_id": "stage-03",
+      "title": "PLACEHOLDER stage 03",
+      "description": "PLACEHOLDER",
+      "order": 3,
+      "status": "in_review",
+      "curriculum_version": "0.0.0-synthetic",
+      "prerequisites": [
+        "stage-02"
+      ]
+    },
+    {
+      "stage_id": "stage-04",
+      "title": "PLACEHOLDER stage 04",
+      "description": "PLACEHOLDER",
+      "order": 4,
+      "status": "approved",
+      "curriculum_version": "0.0.0-synthetic",
+      "prerequisites": [
+        "stage-03"
+      ]
+    },
+    {
+      "stage_id": "stage-05",
+      "title": "PLACEHOLDER stage 05",
+      "description": "PLACEHOLDER",
+      "order": 5,
+      "status": "blocked",
+      "curriculum_version": "0.0.0-synthetic",
+      "prerequisites": [
+        "stage-04"
+      ]
+    },
+    {
+      "stage_id": "stage-06",
+      "title": "PLACEHOLDER stage 06",
+      "description": "PLACEHOLDER",
+      "order": 6,
+      "status": "draft",
+      "curriculum_version": "0.0.0-synthetic",
+      "prerequisites": [
+        "stage-05"
+      ]
+    },
+    {
+      "stage_id": "stage-07",
+      "title": "PLACEHOLDER stage 07",
+      "description": "PLACEHOLDER",
+      "order": 7,
+      "status": "draft",
+      "curriculum_version": "0.0.0-synthetic",
+      "prerequisites": [
+        "stage-06"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "lesson_id": "lesson-synth-a1",
+      "stage_id": "stage-00",
+      "title": "PLACEHOLDER lesson A1",
+      "order": 0,
+      "objectives": [
+        "PLACEHOLDER objective"
+      ],
+      "status": "published",
+      "content_version": "0.0.0-synthetic",
+      "prerequisites": [],
+      "blocks": []
+    },
+    {
+      "lesson_id": "lesson-synth-a2",
+      "stage_id": "stage-00",
+      "title": "PLACEHOLDER lesson A2",
+      "order": 1,
+      "objectives": [
+        "PLACEHOLDER objective"
+      ],
+      "status": "published",
+      "content_version": "0.0.0-synthetic",
+      "prerequisites": [],
+      "blocks": [],
+      "estimated_duration": 10
+    },
+    {
+      "lesson_id": "lesson-synth-a3",
+      "stage_id": "stage-00",
+      "title": "PLACEHOLDER lesson A3 (draft)",
+      "order": 2,
+      "objectives": [
+        "PLACEHOLDER objective"
+      ],
+      "status": "draft",
+      "content_version": "0.0.0-synthetic",
+      "prerequisites": [],
+      "blocks": []
+    },
+    {
+      "lesson_id": "lesson-synth-b1",
+      "stage_id": "stage-01",
+      "title": "PLACEHOLDER lesson B1",
+      "order": 0,
+      "objectives": [
+        "PLACEHOLDER objective"
+      ],
+      "status": "published",
+      "content_version": "0.0.0-synthetic",
+      "prerequisites": [],
+      "blocks": []
+    },
+    {
+      "lesson_id": "lesson-synth-b2",
+      "stage_id": "stage-01",
+      "title": "PLACEHOLDER lesson B2 (blocked)",
+      "order": 1,
+      "objectives": [
+        "PLACEHOLDER objective"
+      ],
+      "status": "blocked",
+      "content_version": "0.0.0-synthetic",
+      "prerequisites": [],
+      "blocks": []
+    },
+    {
+      "lesson_id": "lesson-synth-c1",
+      "stage_id": "stage-02",
+      "title": "PLACEHOLDER lesson C1 (in review)",
+      "order": 0,
+      "objectives": [
+        "PLACEHOLDER objective"
+      ],
+      "status": "in_review",
+      "content_version": "0.0.0-synthetic",
+      "prerequisites": [],
+      "blocks": []
+    }
+  ],
+  "exercises": [],
+  "assets": [],
+  "qa_approved_lessons": [
+    "lesson-synth-a1",
+    "lesson-synth-a2",
+    "lesson-synth-b1"
+  ],
+  "learner_progress": [],
+  "attempts": []
+}

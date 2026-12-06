@@ -1,0 +1,40 @@
+// Pure pathway model derived from a validated ContentBundle. No curriculum is hardcoded here:
+// everything shown comes from the bundle. Status rule (FR-01): only "published" can be learned.
+import type { ContentBundle } from "../../../../packages/content-schema/src/schemas";
+
+type Stage = ContentBundle["stages"][number];
+type Lesson = ContentBundle["lessons"][number];
+
+export const isLearnable = (s: { status: string }) => s.status === "published";
+
+export function orderedStages(b: ContentBundle): Stage[] {
+  return [...b.stages].sort((a, c) => a.order - c.order);
+}
+
+export function lessonsOfStage(b: ContentBundle, stageId: string): Lesson[] {
+  return b.lessons.filter((l) => l.stage_id === stageId).sort((a, c) => a.order - c.order);
+}
+
+export const findStage = (b: ContentBundle, id: string) => b.stages.find((s) => s.stage_id === id);
+export const findLesson = (b: ContentBundle, id: string) => b.lessons.find((l) => l.lesson_id === id);
+
+/** Previous/next among learnable lessons of the same stage. */
+export function neighbours(b: ContentBundle, lessonId: string): { prev?: Lesson; next?: Lesson } {
+  const l = findLesson(b, lessonId);
+  if (!l) return {};
+  const list = lessonsOfStage(b, l.stage_id).filter(isLearnable);
+  const i = list.findIndex((x) => x.lesson_id === lessonId);
+  if (i < 0) return {};
+  return { prev: list[i - 1], next: list[i + 1] };
+}
+
+/** Search index: published lesson titles only. Draft/in_review/blocked titles, objectives, blocks,
+ * metadata and QA data are never indexed (FR-10). Vocabulary is not indexed (gap G-05). */
+export function searchLessons(b: ContentBundle, query: string): Lesson[] {
+  const q = query.trim().toLowerCase();
+  if (!q) return [];
+  return b.lessons
+    .filter(isLearnable)
+    .filter((l) => l.title.toLowerCase().includes(q))
+    .sort((a, c) => a.stage_id.localeCompare(c.stage_id) || a.order - c.order);
+}
