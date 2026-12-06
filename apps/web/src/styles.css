@@ -21,3 +21,8 @@ header { border-bottom:1px solid var(--border); }
 .prevnext { display:flex; justify-content:space-between; gap:1rem; flex-wrap:wrap; margin-top:1.5rem; }
 input, select, button { font:inherit; padding:.4rem; min-height:2.5rem; }
 @media (max-width:480px) { .bar { flex-direction:column; align-items:flex-start; } }
+.slot { border:2px dashed var(--border); border-radius:6px; padding:.75rem; margin:.5rem 0; }
+.steps { list-style:none; padding:0; display:flex; flex-wrap:wrap; gap:.5rem; }
+.steps button[aria-current="step"] { font-weight:700; border:3px solid #000; }
+.player figure { margin:0; }
+.player img { max-width:100%; height:auto; border:1px solid var(--border); }

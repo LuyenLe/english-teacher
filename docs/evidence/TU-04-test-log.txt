@@ -1,0 +1,88 @@
+TU-04 test evidence (2026-12-06T07:27:24Z) node v22.23.5 npm 10.9.9
+branch claude/tu-04-a1-lesson-player base b85ed69 ; Chrome: Google Chrome for Testing 158.0.8127.88 
+== npm run typecheck
+
+> english-teacher@0.0.0 typecheck
+> tsc --noEmit
+
+exit=0
+== npm test
+
+> english-teacher@0.0.0 test
+> vitest run
+
+
+ RUN  v5.1.2 /home/user/wt-tu04
+
+
+ Test Files  3 passed (3)
+      Tests  63 passed (63)
+   Start at  07:27:25
+   Duration  1.65s (tests 63%, environment 18%, import 17%, transform 2%)
+
+exit=0
+== npm run validate-content -- content/synthetic/pathway-fixture.json
+
+> english-teacher@0.0.0 validate-content
+> tsx scripts/validate-content/cli.ts content/synthetic/pathway-fixture.json
+
+OK   content/synthetic/pathway-fixture.json
+exit=0
+== npm run validate-content -- tests/fixtures/valid
+
+> english-teacher@0.0.0 validate-content
+> tsx scripts/validate-content/cli.ts tests/fixtures/valid
+
+OK   tests/fixtures/valid/synthetic-bundle.json
+exit=0
+== npm run license-check
+
+> english-teacher@0.0.0 license-check
+> node scripts/check-licenses.mjs
+
+{
+  'dev:MIT': 116,
+  'dev:Apache-2.0': 28,
+  'dev:MPL-2.0': 13,
+  'dev:BSD-2-Clause': 2,
+  'dev:BlueOak-1.0.0': 1,
+  'dev:ISC': 2,
+  'runtime:MIT': 4,
+  'dev:BSD-3-Clause': 2
+}
+license check OK
+exit=0
+== npm run build
+
+> english-teacher@0.0.0 build
+> vite build --config apps/web/vite.config.ts
+
+vite v8.4.1 building client environment for production...
+transforming...
+✓ 122 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/web/index.html                   0.40 kB │ gzip:   0.26 kB
+dist/web/assets/index-Bmp2WgIx.css    1.71 kB │ gzip:   0.76 kB
+dist/web/assets/index-CMICnKgN.js   339.58 kB │ gzip: 102.23 kB
+
+✓ built in 135ms
+exit=0
+== npx playwright test --reporter=list
+
+Running 11 tests using 1 worker
+
+  ✓   1 tests/e2e/shell.spec.ts:7:1 › pathway, navigation, gating and no external requests (415ms)
+  ✓   2 tests/e2e/shell.spec.ts:27:1 › keyboard: skip link reachable first (170ms)
+  ✓   3 tests/e2e/shell.spec.ts:34:3 › axe (automated, incl. colour contrast; not a WCAG claim) / (286ms)
+  ✓   4 tests/e2e/shell.spec.ts:34:3 › axe (automated, incl. colour contrast; not a WCAG claim) /#/stage/stage-00 (277ms)
+  ✓   5 tests/e2e/shell.spec.ts:34:3 › axe (automated, incl. colour contrast; not a WCAG claim) /#/lesson/lesson-synth-a1 (296ms)
+  ✓   6 tests/e2e/shell.spec.ts:34:3 › axe (automated, incl. colour contrast; not a WCAG claim) /#/search?q=lesson (267ms)
+  ✓   7 tests/e2e/shell.spec.ts:42:1 › mobile width has no horizontal scroll (140ms)
+  ✓   8 tests/e2e/shell.spec.ts:49:1 › lesson player: blocks, empty audio slot, gating, no external requests (344ms)
+  ✓   9 tests/e2e/shell.spec.ts:72:3 › axe (automated, incl. colour contrast; not a WCAG claim) every block /#/lesson/lesson-synth-a1 (667ms)
+  ✓  10 tests/e2e/shell.spec.ts:72:3 › axe (automated, incl. colour contrast; not a WCAG claim) every block /#/lesson/lesson-synth-a2 (570ms)
+  ✓  11 tests/e2e/shell.spec.ts:83:1 › player at 360px: no horizontal scroll (140ms)
+
+  11 passed (5.1s)
+exit=0

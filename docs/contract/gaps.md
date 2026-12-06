@@ -22,3 +22,13 @@ Schema `packages/content-schema` (phiên bản `1.0.0-draft`, chưa đóng; G2 l
 | Q-13 | FR-04 short written response | Có tên trong enum chỉ để bị từ chối (`FR04_NOT_IMPLEMENTED`); không engine/rubric |
 | Q-14 | PDF lesson / curriculum outline (G-14) | Không có; không đối chiếu |
 | Q-15 | Repo `docs/discovery/*` không có trong nhánh cha (nằm ở PR #3) | Không đọc được từ nhánh này; nội dung dựa vào ADR và Decision Log |
+
+## TU-04 (lesson player) additions
+
+| Mã | Còn thiếu | Cách xử lý tạm trong TU-04 |
+|---|---|---|
+| T4-1 | Audio: không có audio đã duyệt (G-09, B3). Playback, replay, tốc độ (FR-06) chưa làm | Block audio luôn là ô trống có nhãn "FIXTURE", nút phát bị vô hiệu, không có phần tử audio; không tạo tone. Fixture audio thật: UNKNOWN |
+| T4-2 | Ảnh tĩnh thật/metadata QA hiển thị (FR-07) | Chỉ ảnh `qa_status=approved` và URI cục bộ (data:image hoặc đường dẫn tương đối) mới hiển thị; fixture dùng SVG inline nhãn FIXTURE; alt text là placeholder, alt thật cần tác giả (schema không có trường alt) |
+| T4-3 | Block `exercise` chỉ hiện "chưa triển khai"; không hiện prompt/đáp án (TU-05) | Không render Exercise |
+| T4-4 | Lỗi Minor của TU-03 | Không có danh sách Minor trong repo; chỉ sửa tệp buộc phải đổi (App.tsx, strings.ts, test shell: bỏ chuỗi `lesson.playerStub`). Minor khác chưa xác định/chưa sửa |
+| T4-5 | Vị trí block hiện tại không lưu (không progress, TU-06) và không nằm trong URL | State React cục bộ, reset khi đổi bài |
