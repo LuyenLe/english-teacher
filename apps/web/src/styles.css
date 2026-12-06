@@ -25,3 +25,9 @@ input, select, button { font:inherit; padding:.4rem; min-height:2.5rem; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 table { border-collapse: collapse; max-width: 100%; }
 th, td { border: 1px solid currentColor; padding: 0.25rem 0.5rem; text-align: left; }
+
+.slot { border:2px dashed var(--border); border-radius:6px; padding:.75rem; margin:.5rem 0; }
+.steps { list-style:none; padding:0; display:flex; flex-wrap:wrap; gap:.5rem; }
+.steps button[aria-current="step"] { font-weight:700; border:3px solid #000; }
+.player figure { margin:0; }
+.player img { max-width:100%; height:auto; border:1px solid var(--border); }

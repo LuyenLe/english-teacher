@@ -57,3 +57,14 @@ Schema TU-02 và ADR KHÔNG bị sửa. Các điểm dưới là [ĐỀ XUẤT] 
 | P-7 | Không có IndexedDB (trình duyệt chặn, chế độ riêng tư) | Dự phòng in-memory, hiển thị cảnh báo "mất khi tải lại". Lỗi đọc/ghi hiển thị thông báo, không crash |
 | P-8 | Migration schema IndexedDB | `DB_VERSION = 1`; chưa có đường nâng cấp (chưa cần) |
 | P-9 | Xuất/nhập tiến độ cục bộ | Spec không yêu cầu; KHÔNG làm. Nếu cần: [ĐỀ XUẤT] cho PO |
+
+
+## TU-04 (lesson player) additions
+
+| Mã | Còn thiếu | Cách xử lý tạm trong TU-04 |
+|---|---|---|
+| T4-1 | Audio: không có audio đã duyệt (G-09, B3). Playback, replay, tốc độ (FR-06) chưa làm | Block audio luôn là ô trống có nhãn "FIXTURE", nút phát bị vô hiệu, không có phần tử audio; không tạo tone. Fixture audio thật: UNKNOWN |
+| T4-2 | Ảnh tĩnh thật/metadata QA hiển thị (FR-07) | Chỉ ảnh `qa_status=approved` và URI cục bộ (data:image hoặc đường dẫn tương đối) mới hiển thị; fixture dùng SVG inline nhãn FIXTURE; alt text là placeholder, alt thật cần tác giả (schema không có trường alt) |
+| T4-3 | Block `exercise` chỉ hiện "chưa triển khai"; không hiện prompt/đáp án (TU-05) | Không render Exercise |
+| T4-4 | Lỗi Minor của TU-03 | Không có danh sách Minor trong repo; chỉ sửa tệp buộc phải đổi (App.tsx, strings.ts, test shell: bỏ chuỗi `lesson.playerStub`). Minor khác chưa xác định/chưa sửa |
+| T4-5 | Vị trí block hiện tại không lưu (không progress, TU-06) và không nằm trong URL | State React cục bộ, reset khi đổi bài |

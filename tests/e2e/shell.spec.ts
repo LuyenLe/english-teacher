@@ -45,3 +45,43 @@ test("mobile width has no horizontal scroll", async ({ page }) => {
   const over = await page.evaluate(() => document.documentElement.scrollWidth > document.documentElement.clientWidth);
   expect(over).toBe(false);
 });
+
+test("lesson player: blocks, empty audio slot, gating, no external requests", async ({ page }) => {
+  const external: string[] = [];
+  page.on("request", (r) => {
+    const u = new URL(r.url());
+    if (u.hostname !== "127.0.0.1" && !/^(data|blob|about):/.test(r.url())) external.push(r.url());
+  });
+  await page.goto("/#/lesson/lesson-synth-a1");
+  await expect(page.locator("#blk-h")).toHaveText("Introduction and objectives");
+  for (let i = 0; i < 3; i++) await page.getByRole("button", { name: "Next block" }).click();
+  await expect(page.locator("#blk-h")).toHaveText("Audio");
+  await expect(page.getByText("Audio slot (empty, FIXTURE)")).toBeVisible();
+  expect(await page.locator("audio").count()).toBe(0);
+  await page.getByRole("button", { name: "Next block" }).click();
+  await expect(page.locator("img")).toBeVisible();
+  await page.getByRole("button", { name: "Next block" }).click();
+  await expect(page.getByText("Exercises are not implemented")).toBeVisible();
+  await page.goto("/#/lesson/lesson-synth-a3");
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("This lesson is not available yet.");
+  await expect(page.getByText("DRAFT-ONLY-SECRET-TEXT")).toHaveCount(0);
+  expect(external).toEqual([]);
+});
+
+for (const [route, steps] of [["/#/lesson/lesson-synth-a1", 6], ["/#/lesson/lesson-synth-a2", 4]] as const) {
+  test(`axe (automated, incl. colour contrast; not a WCAG claim) every block ${route}`, async ({ page }) => {
+    await page.goto(route);
+    await page.addScriptTag({ content: axeSource });
+    for (let n = 0; n <= steps; n++) {
+      const v = await page.evaluate(async () => (await (window as any).axe.run()).violations.map((x: any) => `${x.id}: ${x.nodes.length}`));
+      expect(v, `block ${n}`).toEqual([]);
+      if (n < steps) await page.getByRole("button", { name: "Next block" }).click();
+    }
+  });
+}
+
+test("player at 360px: no horizontal scroll", async ({ page }) => {
+  await page.setViewportSize({ width: 360, height: 700 });
+  await page.goto("/#/lesson/lesson-synth-a1");
+  expect(await page.evaluate(() => document.documentElement.scrollWidth > document.documentElement.clientWidth)).toBe(false);
+});

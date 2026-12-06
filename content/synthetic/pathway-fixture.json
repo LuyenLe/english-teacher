@@ -103,7 +103,86 @@
       "status": "published",
       "content_version": "0.0.0-synthetic",
       "prerequisites": [],
-      "blocks": []
+      "blocks": [
+        {
+          "block_id": "a1-explanation",
+          "type": "explanation",
+          "order": 1,
+          "body": "PLACEHOLDER explanation text",
+          "examples": [],
+          "asset_refs": [],
+          "metadata": {}
+        },
+        {
+          "block_id": "a1-intro",
+          "type": "intro_objectives",
+          "order": 0,
+          "body": "PLACEHOLDER introduction",
+          "examples": [],
+          "asset_refs": [],
+          "metadata": {}
+        },
+        {
+          "block_id": "a1-example",
+          "type": "example",
+          "order": 2,
+          "body": "PLACEHOLDER example intro",
+          "examples": [
+            "PLACEHOLDER example 1",
+            "PLACEHOLDER example 2"
+          ],
+          "asset_refs": [],
+          "metadata": {}
+        },
+        {
+          "block_id": "a1-audio",
+          "type": "audio",
+          "order": 3,
+          "body": "PLACEHOLDER audio caption",
+          "examples": [],
+          "asset_refs": [
+            {
+              "asset_id": "asset-synth-audio-approved",
+              "optional": false
+            }
+          ],
+          "metadata": {}
+        },
+        {
+          "block_id": "a1-image",
+          "type": "static_image",
+          "order": 4,
+          "body": "PLACEHOLDER image caption",
+          "examples": [],
+          "asset_refs": [
+            {
+              "asset_id": "asset-synth-img-ok",
+              "optional": false
+            }
+          ],
+          "metadata": {}
+        },
+        {
+          "block_id": "a1-exercise",
+          "type": "exercise",
+          "order": 5,
+          "body": null,
+          "examples": [],
+          "asset_refs": [],
+          "metadata": {
+            "exercise_id": "ex-synth-1"
+          }
+        },
+        {
+          "block_id": "a1-summary",
+          "type": "summary_next",
+          "order": 6,
+          "body": "PLACEHOLDER summary",
+          "examples": [],
+          "asset_refs": [],
+          "metadata": {}
+        }
+      ]
     },
     {
       "lesson_id": "lesson-synth-a2",
@@ -116,7 +195,78 @@
       "status": "published",
       "content_version": "0.0.0-synthetic",
       "prerequisites": [],
-      "blocks": [],
+      "blocks": [
+        {
+          "block_id": "a2-explanation",
+          "type": "explanation",
+          "order": 0,
+          "body": "PLACEHOLDER explanation",
+          "examples": [],
+          "asset_refs": [
+            {
+              "asset_id": "asset-synth-missing-optional",
+              "optional": true
+            }
+          ],
+          "metadata": {}
+        },
+        {
+          "block_id": "a2-audio-pending",
+          "type": "audio",
+          "order": 1,
+          "body": "PLACEHOLDER audio caption",
+          "examples": [],
+          "asset_refs": [
+            {
+              "asset_id": "asset-synth-audio-pending",
+              "optional": false
+            }
+          ],
+          "metadata": {}
+        },
+        {
+          "block_id": "a2-audio-missing",
+          "type": "audio",
+          "order": 2,
+          "body": null,
+          "examples": [],
+          "asset_refs": [
+            {
+              "asset_id": "asset-synth-missing-optional",
+              "optional": true
+            }
+          ],
+          "metadata": {}
+        },
+        {
+          "block_id": "a2-image-pending",
+          "type": "static_image",
+          "order": 3,
+          "body": "PLACEHOLDER image caption",
+          "examples": [],
+          "asset_refs": [
+            {
+              "asset_id": "asset-synth-img-pending",
+              "optional": false
+            }
+          ],
+          "metadata": {}
+        },
+        {
+          "block_id": "a2-image-missing",
+          "type": "static_image",
+          "order": 4,
+          "body": null,
+          "examples": [],
+          "asset_refs": [
+            {
+              "asset_id": "asset-synth-missing-optional",
+              "optional": true
+            }
+          ],
+          "metadata": {}
+        }
+      ],
       "estimated_duration": 10
     },
     {
@@ -130,7 +280,17 @@
       "status": "draft",
       "content_version": "0.0.0-synthetic",
       "prerequisites": [],
-      "blocks": []
+      "blocks": [
+        {
+          "block_id": "a3-secret",
+          "type": "explanation",
+          "order": 0,
+          "body": "DRAFT-ONLY-SECRET-TEXT",
+          "examples": [],
+          "asset_refs": [],
+          "metadata": {}
+        }
+      ]
     },
     {
       "lesson_id": "lesson-synth-b1",
@@ -172,8 +332,89 @@
       "blocks": []
     }
   ],
-  "exercises": [],
-  "assets": [],
+  "exercises": [
+    {
+      "exercise_id": "ex-synth-1",
+      "type": "single_choice",
+      "prompt": "PLACEHOLDER prompt",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "PLACEHOLDER A"
+        },
+        {
+          "id": "opt-b",
+          "text": "PLACEHOLDER B"
+        }
+      ],
+      "answer_key": [
+        "opt-a"
+      ],
+      "scoring": null,
+      "retry_policy": null,
+      "skill_tags": [
+        "synthetic"
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "asset_id": "asset-synth-img-ok",
+      "asset_type": "image",
+      "uri": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='90'%3E%3Crect width='160' height='90' fill='%23ddd' stroke='%23000'/%3E%3Ctext x='80' y='50' text-anchor='middle' font-size='12'%3EFIXTURE IMAGE%3C/text%3E%3C/svg%3E",
+      "mime_type": "image/svg+xml",
+      "locale": "und",
+      "target": null,
+      "source": "synthetic",
+      "creator": "synthetic",
+      "license": "synthetic-no-license-needed",
+      "version": "0.0.0",
+      "qa_status": "approved",
+      "transcript_match": null
+    },
+    {
+      "asset_id": "asset-synth-img-pending",
+      "asset_type": "image",
+      "uri": "placeholder://none",
+      "mime_type": "image/png",
+      "locale": "und",
+      "target": null,
+      "source": "synthetic",
+      "creator": "synthetic",
+      "license": "synthetic-no-license-needed",
+      "version": "0.0.0",
+      "qa_status": "pending",
+      "transcript_match": null
+    },
+    {
+      "asset_id": "asset-synth-audio-approved",
+      "asset_type": "audio",
+      "uri": "placeholder://none",
+      "mime_type": "audio/mpeg",
+      "locale": "und",
+      "target": null,
+      "source": "synthetic",
+      "creator": "synthetic",
+      "license": "synthetic-no-license-needed",
+      "version": "0.0.0",
+      "qa_status": "approved",
+      "transcript_match": null
+    },
+    {
+      "asset_id": "asset-synth-audio-pending",
+      "asset_type": "audio",
+      "uri": "placeholder://none",
+      "mime_type": "audio/mpeg",
+      "locale": "und",
+      "target": null,
+      "source": "synthetic",
+      "creator": "synthetic",
+      "license": "synthetic-no-license-needed",
+      "version": "0.0.0",
+      "qa_status": "pending",
+      "transcript_match": null
+    }
+  ],
   "qa_approved_lessons": [
     "lesson-synth-a1",
     "lesson-synth-a2",
