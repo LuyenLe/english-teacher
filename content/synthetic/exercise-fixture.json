@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0.0-draft",
+  "data_class": "synthetic",
+  "placeholder": true,
+  "label": "FIXTURE – NOT EDUCATIONAL CONTENT",
+  "stages": [],
+  "lessons": [],
+  "exercises": [
+    {
+      "exercise_id": "ex-synth-single", "type": "single_choice", "prompt": "PLACEHOLDER single choice: select option B",
+      "options": [{ "id": "opt-a", "text": "PLACEHOLDER A" }, { "id": "opt-b", "text": "PLACEHOLDER B" }, { "id": "opt-c", "text": "PLACEHOLDER C" }],
+      "answer_key": ["opt-b"], "feedback": [{ "feedback_id": "fb-synth-single", "text": "PLACEHOLDER feedback (single choice)" }],
+      "scoring": null, "retry_policy": null, "skill_tags": ["synthetic"]
+    },
+    {
+      "exercise_id": "ex-synth-multi", "type": "multiple_select", "prompt": "PLACEHOLDER multiple select: select A and C",
+      "options": [{ "id": "opt-a", "text": "PLACEHOLDER A" }, { "id": "opt-b", "text": "PLACEHOLDER B" }, { "id": "opt-c", "text": "PLACEHOLDER C" }],
+      "answer_key": ["opt-a", "opt-c"],
+      "scoring": null, "retry_policy": null, "skill_tags": ["synthetic"]
+    },
+    {
+      "exercise_id": "ex-synth-matching", "type": "matching", "prompt": "PLACEHOLDER matching: item N goes with option N",
+      "items": ["PLACEHOLDER item 0", "PLACEHOLDER item 1"],
+      "options": [{ "id": "opt-x", "text": "PLACEHOLDER option X" }, { "id": "opt-y", "text": "PLACEHOLDER option Y" }],
+      "answer_key": ["0:opt-x", "1:opt-y"],
+      "scoring": null, "retry_policy": null, "skill_tags": ["synthetic"]
+    },
+    {
+      "exercise_id": "ex-synth-ordering", "type": "ordering", "prompt": "PLACEHOLDER ordering: sort items 1, 2, 3",
+      "items": ["PLACEHOLDER item 3", "PLACEHOLDER item 1", "PLACEHOLDER item 2"],
+      "answer_key": ["PLACEHOLDER item 1", "PLACEHOLDER item 2", "PLACEHOLDER item 3"],
+      "scoring": null, "retry_policy": null, "skill_tags": ["synthetic"]
+    },
+    {
+      "exercise_id": "ex-synth-typed", "type": "typed_answer", "prompt": "PLACEHOLDER typed answer: type placeholder-answer",
+      "answer_key": ["placeholder-answer"], "accepted_answers": ["placeholder-variant"],
+      "scoring": null, "retry_policy": null, "skill_tags": ["synthetic"]
+    },
+    {
+      "exercise_id": "ex-synth-listen", "type": "listen_and_select", "prompt": "PLACEHOLDER listen and select: select option A (no approved audio exists)",
+      "options": [{ "id": "opt-a", "text": "PLACEHOLDER A" }, { "id": "opt-b", "text": "PLACEHOLDER B" }],
+      "answer_key": ["opt-a"],
+      "scoring": null, "retry_policy": null, "skill_tags": ["synthetic"]
+    },
+    {
+      "exercise_id": "ex-synth-passage", "type": "passage_response", "prompt": "PLACEHOLDER passage response: PLACEHOLDER passage text. Select option B",
+      "options": [{ "id": "opt-a", "text": "PLACEHOLDER A" }, { "id": "opt-b", "text": "PLACEHOLDER B" }],
+      "answer_key": ["opt-b"],
+      "scoring": null, "retry_policy": null, "skill_tags": ["synthetic"]
+    }
+  ],
+  "assets": [],
+  "qa_approved_lessons": [],
+  "learner_progress": [],
+  "attempts": []
+}

@@ -4,6 +4,7 @@ import type { LoadResult } from "./content/load";
 import { useI18n } from "./i18n/I18nContext";
 import type { Locale, StringKey } from "./i18n/strings";
 import { href, useRoute } from "./router";
+import { ExerciseListPage, ExercisePage } from "./exercises/ExercisePages";
 import { findLesson, findStage, isLearnable, lessonsOfStage, neighbours, orderedStages, searchLessons } from "./pathway/model";
 
 function Crumbs({ items }: { items: { label: string; to?: string }[] }) {
@@ -255,6 +256,8 @@ export function App({ load }: { load: LoadResult }) {
   else if (route.name === "stage") body = <StagePage b={bundle} id={route.id} />;
   else if (route.name === "lesson") body = <LessonPage b={bundle} id={route.id} />;
   else if (route.name === "search") body = <SearchPage b={bundle} q={route.q} />;
+  else if (route.name === "exercises") body = <ExerciseListPage />;
+  else if (route.name === "exercise") body = <ExercisePage id={route.id} />;
   else body = <h1>{t("notfound.heading")}</h1>;
 
   return (

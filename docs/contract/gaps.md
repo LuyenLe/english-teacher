@@ -22,3 +22,22 @@ Schema `packages/content-schema` (phiên bản `1.0.0-draft`, chưa đóng; G2 l
 | Q-13 | FR-04 short written response | Có tên trong enum chỉ để bị từ chối (`FR04_NOT_IMPLEMENTED`); không engine/rubric |
 | Q-14 | PDF lesson / curriculum outline (G-14) | Không có; không đối chiếu |
 | Q-15 | Repo `docs/discovery/*` không có trong nhánh cha (nằm ở PR #3) | Không đọc được từ nhánh này; nội dung dựa vào ADR và Decision Log |
+
+## TU-05 (Exercise engine) — bổ sung (do Claude tạo)
+
+Schema TU-02 KHÔNG bị sửa. Các định dạng dưới đây là [ĐỀ XUẤT] của Builder, chờ PO duyệt; engine chỉ cài theo đúng đó, không suy diễn thêm.
+
+| Mã | Còn thiếu / chưa quyết | Cách xử lý tạm trong TU-05 |
+|---|---|---|
+| E-1 (Q-5) | Định dạng `answer_key` theo loại bài | matching: `items`=nhãn trái, `options`=lựa chọn phải, key `"<chỉ số item>:<option id>"`, bài nộp là object `{"<chỉ số>":"<option id>"}`. ordering: `answer_key` = chuỗi đúng, là hoán vị của `items`. typed_answer: key = đáp án chuẩn. choice/listen/passage: key = tập option id (so khớp theo tập, không theo thứ tự) |
+| E-2 | Quy tắc chuẩn hoá typed answer (trim, hoa/thường, dấu) | Chỉ so khớp chính xác sau chuẩn hoá Unicode NFC. Biến thể chỉ được nhận khi nằm trong `accepted_answers` (FR-05). Chính sách trim/hoa-thường: UNKNOWN |
+| E-3 (G-07) | Quy tắc chọn feedback nào cho đúng/sai | UNKNOWN. UI hiển thị toàn bộ `Exercise.feedback` sau khi nộp; `Attempt.feedback_id` chỉ ghi khi bài có đúng 1 feedback, ngược lại null. Engine không soạn nội dung phản hồi |
+| E-4 | passage_response: vị trí văn bản passage; dạng trả lời | Không có trường passage: chỉ có `prompt`. Có `options` thì chấm như lựa chọn, không có thì chấm như typed_answer. Passage dài/audio gắn qua ContentBlock là việc TU-04 |
+| E-5 (G-09, B3) | listen_and_select cần audio đã duyệt; Exercise không có `asset_refs` (Q-6) | Ô audio để trống, hiển thị "không có audio"; việc chấm vẫn xác định theo key. Không có asset nào được phát |
+| E-6 (Q-4) | `retry_policy` và `scoring` UNKNOWN | Không giới hạn số lần thử, không đếm, mỗi lần nộp hợp lệ là một Attempt; `score` luôn null; không tổng hợp |
+| E-7 | Bài nộp không hợp lệ (rỗng, id lạ, thiếu mục) | Bị từ chối bằng mã `INVALID_SUBMISSION`, không tạo Attempt (vì không phải một lần làm bài chấm được). Cần PO xác nhận |
+| E-8 | Bài thiếu `answer_key` | `is_correct` = null (`not_checkable`), vẫn ghi Attempt. Validator TU-02 vốn đã từ chối bài như vậy khi nạp bundle |
+| E-9 | Thứ tự hiển thị items của ordering | Giữ thứ tự authored, không xáo ngẫu nhiên (xác định). Hệ quả: nếu thứ tự authored trùng đáp án thì bài hiển thị sẵn đáp án; tác giả nội dung phải tránh |
+| E-10 | Ranh giới persistence | TU-05 chỉ có `AttemptRepository` (interface) + `InMemoryAttemptRepository`. IndexedDB, LearnerProgress, resume, review thuộc TU-06. UI demo dùng bản in-memory nên reload sẽ mất attempt (đúng phạm vi) |
+| E-11 | Tích hợp vào lesson player | `ExercisePlayer` là component độc lập; TU-04 (song song) gắn vào block `exercise`. Route `#/exercises`, `#/exercise/:id` chỉ dùng fixture `content/synthetic/exercise-fixture.json` để thử |
+| E-12 | short_written_response (G-04, CEO Q-02) | Từ chối bằng `FR04_NOT_IMPLEMENTED`, không form, không rubric, không Attempt |
