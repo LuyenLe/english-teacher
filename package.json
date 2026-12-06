@@ -1,0 +1,22 @@
+{
+  "name": "english-teacher",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "English Teacher MVP (local-only). TU-02 content contract.",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "validate-content": "tsx scripts/validate-content/cli.ts",
+    "license-check": "node scripts/check-licenses.mjs"
+  },
+  "dependencies": {
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}

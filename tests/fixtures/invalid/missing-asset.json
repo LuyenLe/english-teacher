@@ -1,0 +1,155 @@
+{
+  "schema_version": "1.0.0-draft",
+  "data_class": "synthetic",
+  "placeholder": true,
+  "label": "FIXTURE – NOT EDUCATIONAL CONTENT",
+  "stages": [
+    {
+      "stage_id": "stage-00",
+      "title": "PLACEHOLDER stage 00",
+      "description": "PLACEHOLDER",
+      "order": 0,
+      "status": "draft",
+      "curriculum_version": "0.0.0-synthetic",
+      "prerequisites": []
+    },
+    {
+      "stage_id": "stage-01",
+      "title": "PLACEHOLDER stage 01",
+      "description": "PLACEHOLDER",
+      "order": 1,
+      "status": "draft",
+      "curriculum_version": "0.0.0-synthetic",
+      "prerequisites": [
+        "stage-00"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "lesson_id": "lesson-synth-1",
+      "stage_id": "stage-00",
+      "title": "PLACEHOLDER lesson",
+      "order": 0,
+      "objectives": [
+        "PLACEHOLDER objective"
+      ],
+      "status": "draft",
+      "content_version": "0.0.0-synthetic",
+      "prerequisites": [],
+      "blocks": [
+        {
+          "block_id": "block-synth-1",
+          "type": "explanation",
+          "order": 0,
+          "body": "PLACEHOLDER body",
+          "examples": [],
+          "asset_refs": [
+            {
+              "asset_id": "asset-synth-missing-optional",
+              "optional": true
+            }
+          ],
+          "metadata": {}
+        },
+        {
+          "block_id": "block-synth-2",
+          "type": "static_image",
+          "order": 1,
+          "body": null,
+          "examples": [],
+          "asset_refs": [
+            {
+              "asset_id": "does-not-exist",
+              "optional": false
+            }
+          ],
+          "metadata": {}
+        },
+        {
+          "block_id": "block-synth-3",
+          "type": "exercise",
+          "order": 2,
+          "body": null,
+          "examples": [],
+          "asset_refs": [],
+          "metadata": {
+            "exercise_id": "ex-synth-1"
+          }
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "exercise_id": "ex-synth-1",
+      "type": "single_choice",
+      "prompt": "PLACEHOLDER prompt",
+      "options": [
+        {
+          "id": "opt-a",
+          "text": "PLACEHOLDER A"
+        },
+        {
+          "id": "opt-b",
+          "text": "PLACEHOLDER B"
+        }
+      ],
+      "answer_key": [
+        "opt-a"
+      ],
+      "feedback": [
+        {
+          "feedback_id": "fb-synth-1",
+          "text": "PLACEHOLDER feedback"
+        }
+      ],
+      "scoring": null,
+      "retry_policy": null,
+      "skill_tags": [
+        "synthetic"
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "asset_id": "asset-synth-1",
+      "asset_type": "image",
+      "uri": "placeholder://none",
+      "mime_type": "image/png",
+      "locale": "und",
+      "target": null,
+      "source": "synthetic",
+      "creator": "synthetic",
+      "license": "synthetic-no-license-needed",
+      "version": "0.0.0",
+      "qa_status": "pending",
+      "transcript_match": null
+    }
+  ],
+  "qa_approved_lessons": [],
+  "learner_progress": [
+    {
+      "learner_id": "learner-local",
+      "lesson_id": "lesson-synth-1",
+      "status": "in_progress",
+      "attempts": 2,
+      "best_score": null,
+      "last_score": null,
+      "last_activity": "2026-01-01T00:00:00Z",
+      "mastery_state": "not_evaluated"
+    }
+  ],
+  "attempts": [
+    {
+      "attempt_id": "att-synth-1",
+      "learner_id": "learner-local",
+      "exercise_id": "ex-synth-1",
+      "submitted_answer": "opt-b",
+      "is_correct": false,
+      "score": null,
+      "feedback_id": "fb-synth-1",
+      "created_at": "2026-01-01T00:00:00Z"
+    }
+  ]
+}
