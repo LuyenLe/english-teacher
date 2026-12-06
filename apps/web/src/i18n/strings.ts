@@ -1,17 +1,19 @@
-// UI strings (TU-03). Decision B6 (UI language) is OPEN: every string here is a PLACEHOLDER label,
-// not a final wording and not curriculum content. Stage/lesson names come from content data, never from here.
+// UI strings (TU-03). Decision B6 resolved by CEO decision 7 (TU-11): Vietnamese UI (default), English learning content. Wording is a working draft (not editorially reviewed).
+// Stage/lesson names come from content data, never from here.
 export type Locale = "en" | "vi";
-export const DEFAULT_LOCALE: Locale = "en";
+export const DEFAULT_LOCALE: Locale = "vi"; // CEO decision 7 (06/12/2026, [APPROVED]): Vietnamese UI, English learning content.
+/** Language of learning content (stage/lesson/exercise text from content data); marked with lang= for assistive tech. */
+export const CONTENT_LANG = "en" as const;
 export const STRING_STATUS = "placeholder" as const;
 
 const en = {
   "app.title": "English Teacher",
-  "app.placeholderNotice": "UI labels are placeholders (language decision B6 is open).",
+  "app.placeholderNotice": "UI language is Vietnamese and learning content is English (approved). Label wording is a working draft, not editorially reviewed.",
   "nav.label": "Main navigation",
   "nav.pathway": "Pathway",
   "nav.search": "Search",
   "nav.skip": "Skip to main content",
-  "locale.label": "UI language (placeholder)",
+  "locale.label": "UI language",
   "pathway.heading": "Learning pathway",
   "pathway.stage": "Stage",
   "pathway.empty": "No stages are available.",
@@ -79,12 +81,12 @@ export type StringKey = keyof typeof en;
 
 const vi: Record<StringKey, string> = {
   "app.title": "English Teacher",
-  "app.placeholderNotice": "Nhãn giao diện là tạm (chưa chốt ngôn ngữ B6).",
+  "app.placeholderNotice": "Giao diện bằng tiếng Việt, nội dung học bằng tiếng Anh (đã được duyệt). Câu chữ nhãn là bản làm việc, chưa được biên tập duyệt.",
   "nav.label": "Điều hướng chính",
   "nav.pathway": "Lộ trình",
   "nav.search": "Tìm kiếm",
   "nav.skip": "Bỏ qua tới nội dung chính",
-  "locale.label": "Ngôn ngữ giao diện (tạm)",
+  "locale.label": "Ngôn ngữ giao diện",
   "pathway.heading": "Lộ trình học",
   "pathway.stage": "Giai đoạn",
   "pathway.empty": "Chưa có giai đoạn nào.",

@@ -15,7 +15,7 @@ const go = (hash: string) =>
   });
 const mount = () =>
   render(
-    <I18nProvider>
+    <I18nProvider initial="en">
       <App load={loadDefaultBundle()} />
     </I18nProvider>,
   );

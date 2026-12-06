@@ -34,9 +34,9 @@ Gaps/blockers của S0 (GAP-xx, B-01..B-06): xem `docs/discovery/*` ở PR #3. G
 | 2 | Chuẩn hóa `typed_answer` (trim, hoa/thường, dấu) | E-2 | [APPROVED 06/12, TU-10] trim, gộp khoảng trắng, không phân biệt hoa/thường, giữ dấu câu |
 | 3 | Quy tắc chọn feedback khi đúng/sai | E-3, G-07 | [APPROVED 06/12, TU-10] ưu tiên feedback riêng của đáp án sai (`for_wrong_answer`, [ĐỀ XUẤT] tên trường) nếu nội dung đã duyệt có, ngược lại feedback chung; nội dung thật vẫn BLOCKED (G-01) |
 | 4 | Quy tắc `completed` của lesson và "lesson tiếp theo" | P-2 | ĐÃ GIẢI phần `completed` ở TU-09 (CEO quyết định A4, [APPROVED]): `completed` khi người học chủ động bấm "Hoàn thành" sau khi xem hết khối, không phụ thuộc điểm. "Lesson tiếp theo" vẫn không gợi ý |
-| 5 | Xuất/nhập tiến độ cục bộ | P-9, ADR Q-A1 | Không làm |
-| 6 | Ngưỡng hiệu năng (G-10) và chuẩn a11y (G-11, hiện đề xuất WCAG 2.2 AA) | G-10, G-11 | Chỉ số đo tham khảo, không ngưỡng |
-| 7 | Ngôn ngữ UI chính thức (Việt/Anh/song ngữ) | B6 (G-13) | en + vi qua lớp i18n |
+| 5 | Xuất/nhập tiến độ cục bộ | P-9, ADR Q-A1 | [APPROVED 06/12, TU-11] chỉ xuất JSON, do người học bấm nút trên màn Ôn lại; KHÔNG có nhập (để sau). Định dạng `english-teacher.progress-export` v1 là [ĐỀ XUẤT] chờ PO |
+| 6 | Ngưỡng hiệu năng (G-10) và chuẩn a11y (G-11) | G-10, G-11 | [APPROVED 06/12, TU-11] WCAG 2.1 AA; màn đầu tương tác <= 3 giây (Android tầm trung, 4G, tải lạnh). Mới có bằng chứng MÔ PHỎNG và axe + kiểm tay đã ghi (docs/qa/TU-11-*.md); CHƯA đo trên thiết bị thật, CHƯA có tuyên bố tuân thủ WCAG |
+| 7 | Ngôn ngữ UI chính thức (Việt/Anh/song ngữ) | B6 (G-13) | [APPROVED 06/12, TU-11] UI tiếng Việt (mặc định), nội dung học tiếng Anh (gắn `lang="en"`). Còn công tắc en tạm thời; câu chữ nhãn chưa được biên tập duyệt |
 | 8 | Tích hợp player-exercise và nav tới `#/exercises` | OBS-1, E-11, T4-3 | Tách riêng |
 | 9 | Nhóm tuổi/dữ liệu trẻ em; public release; hosting | spec §14 | Local-only, pilot private |
 | 10 | Chuyển ADR-0001 sang Accepted; duyệt schema `1.0.0-draft` (G2) | ADR, G2 | PROPOSED / draft |

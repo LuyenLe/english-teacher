@@ -2,7 +2,7 @@ import { useEffect, useRef, useState, type FormEvent, type ReactNode } from "rea
 import type { ContentBundle } from "../../../packages/content-schema/src/schemas";
 import type { LoadResult } from "./content/load";
 import { useI18n } from "./i18n/I18nContext";
-import type { Locale, StringKey } from "./i18n/strings";
+import { CONTENT_LANG, type Locale, type StringKey } from "./i18n/strings";
 import { href, useRoute } from "./router";
 import { ExerciseListPage, ExercisePage, knownExerciseIds } from "./exercises/ExercisePages";
 import { ContinueLearning, ReviewPage } from "./progress/ProgressPages";
@@ -51,9 +51,9 @@ function Home({ b }: { b: ContentBundle }) {
           {stages.map((s) => (
             <li key={s.stage_id} className="card">
               <h2>
-                <a href={href.stage(s.stage_id)}>{s.title}</a>
+                <a href={href.stage(s.stage_id)} lang={CONTENT_LANG}>{s.title}</a>
               </h2>
-              <p>{s.description}</p>
+              <p lang={CONTENT_LANG}>{s.description}</p>
               <p>
                 <Status value={s.status} />
               </p>
@@ -75,8 +75,8 @@ function StagePage({ b, id }: { b: ContentBundle; id: string }) {
   return (
     <>
       <Crumbs items={[{ label: t("crumb.home"), to: href.home() }, { label: stage.title }]} />
-      <h1>{stage.title}</h1>
-      <p>{stage.description}</p>
+      <h1 lang={CONTENT_LANG}>{stage.title}</h1>
+      <p lang={CONTENT_LANG}>{stage.description}</p>
       <p>
         <Status value={stage.status} />
       </p>
@@ -95,7 +95,7 @@ function StagePage({ b, id }: { b: ContentBundle; id: string }) {
             const open = isLearnable(l) && isLearnable(stage);
             return (
               <li key={l.lesson_id} className="card">
-                <h3>{open ? <a href={href.lesson(l.lesson_id)}>{l.title}</a> : l.title}</h3>
+                <h3 lang={CONTENT_LANG}>{open ? <a href={href.lesson(l.lesson_id)}>{l.title}</a> : l.title}</h3>
                 <p>
                   <Status value={l.status} />
                 </p>
@@ -104,7 +104,7 @@ function StagePage({ b, id }: { b: ContentBundle; id: string }) {
                     <p>{t("lesson.objectives")}:</p>
                     <ul>
                       {l.objectives.map((o, i) => (
-                        <li key={i}>{o}</li>
+                        <li key={i} lang={CONTENT_LANG}>{o}</li>
                       ))}
                     </ul>
                   </>
@@ -160,14 +160,14 @@ function LessonPage({ b, id }: { b: ContentBundle; id: string }) {
   return (
     <>
       <Crumbs items={[...crumbs, { label: lesson.title }]} />
-      <h1>{lesson.title}</h1>
+      <h1 lang={CONTENT_LANG}>{lesson.title}</h1>
       <p>
         <Status value={lesson.status} />
       </p>
       <h2>{t("lesson.objectives")}</h2>
       <ul>
         {lesson.objectives.map((o, i) => (
-          <li key={i}>{o}</li>
+          <li key={i} lang={CONTENT_LANG}>{o}</li>
         ))}
       </ul>
       {lesson.estimated_duration != null && (

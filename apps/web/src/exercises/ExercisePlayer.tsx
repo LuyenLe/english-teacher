@@ -2,6 +2,7 @@ import { useId, useState, type FormEvent } from "react";
 import type { Exercise } from "../../../../packages/content-schema/src/schemas";
 import { selectFeedback, submitAnswer, type AttemptRepository, type CheckOutcome } from "../../../../packages/exercise-engine/src";
 import { useI18n } from "../i18n/I18nContext";
+import { CONTENT_LANG } from "../i18n/strings";
 import { exStrings, type ExKey } from "./strings";
 
 type Answer = string | string[] | Record<string, string>;
@@ -25,7 +26,7 @@ export function ExercisePlayer({ exercise, repo, learnerId }: { exercise: Exerci
   if (exercise.type === "short_written_response") {
     return (
       <section aria-labelledby={`${uid}-t`}>
-        <h2 id={`${uid}-t`}>{exercise.prompt}</h2>
+        <h2 id={`${uid}-t`} lang={CONTENT_LANG}>{exercise.prompt}</h2>
         <p role="status">{s("fr04")}</p>
       </section>
     );
@@ -65,7 +66,7 @@ export function ExercisePlayer({ exercise, repo, learnerId }: { exercise: Exerci
 
   return (
     <form onSubmit={onSubmit} aria-labelledby={`${uid}-t`}>
-      <h2 id={`${uid}-t`}>{exercise.prompt}</h2>
+      <h2 id={`${uid}-t`} lang={CONTENT_LANG}>{exercise.prompt}</h2>
 
       {exercise.type === "listen_and_select" && (
         <div role="group" aria-label={s("audioSlot")}>
@@ -76,7 +77,7 @@ export function ExercisePlayer({ exercise, repo, learnerId }: { exercise: Exerci
 
       {choiceLike && (
         <fieldset disabled={locked}>
-          <legend>{exercise.prompt}</legend>
+          <legend lang={CONTENT_LANG}>{exercise.prompt}</legend>
           {options.map((o) => {
             const checked = multi ? (answer as string[]).includes(o.id) : answer === o.id;
             return (
@@ -91,7 +92,7 @@ export function ExercisePlayer({ exercise, repo, learnerId }: { exercise: Exerci
                       setAnswer(multi ? (checked ? (answer as string[]).filter((x) => x !== o.id) : [...(answer as string[]), o.id]) : o.id)
                     }
                   />{" "}
-                  {o.text}
+                  <span lang={CONTENT_LANG}>{o.text}</span>
                 </label>
               </div>
             );
@@ -101,18 +102,18 @@ export function ExercisePlayer({ exercise, repo, learnerId }: { exercise: Exerci
 
       {exercise.type === "matching" && (
         <fieldset disabled={locked}>
-          <legend>{exercise.prompt}</legend>
+          <legend lang={CONTENT_LANG}>{exercise.prompt}</legend>
           {(exercise.items ?? []).map((item, i) => (
             <div key={i}>
               <label>
-                {s("matchTo")} {item}{" "}
+                {s("matchTo")} <span lang={CONTENT_LANG}>{item}</span>{" "}
                 <select
                   value={(answer as Record<string, string>)[String(i)] ?? ""}
                   onChange={(e) => setAnswer({ ...(answer as Record<string, string>), [String(i)]: e.target.value })}
                 >
                   <option value="">{s("choose")}</option>
                   {options.map((o) => (
-                    <option key={o.id} value={o.id}>{o.text}</option>
+                    <option key={o.id} value={o.id} lang={CONTENT_LANG}>{o.text}</option>
                   ))}
                 </select>
               </label>
@@ -127,7 +128,7 @@ export function ExercisePlayer({ exercise, repo, learnerId }: { exercise: Exerci
           <ol>
             {(answer as string[]).map((item, i) => (
               <li key={item + i}>
-                {item}{" "}
+                <span lang={CONTENT_LANG}>{item}</span>{" "}
                 <button type="button" onClick={() => move(i, -1)} disabled={i === 0} aria-label={`${s("moveUp")}: ${item}`}>↑</button>{" "}
                 <button type="button" onClick={() => move(i, 1)} disabled={i === (answer as string[]).length - 1} aria-label={`${s("moveDown")}: ${item}`}>↓</button>
               </li>
@@ -156,7 +157,7 @@ export function ExercisePlayer({ exercise, repo, learnerId }: { exercise: Exerci
               <section aria-label={s("feedback")}>
                 <h3>{s("feedback")}</h3>
                 {shownFeedback.map((f) => (
-                  <p key={f.feedback_id}>{f.text}</p>
+                  <p key={f.feedback_id} lang={CONTENT_LANG}>{f.text}</p>
                 ))}
               </section>
             )}
