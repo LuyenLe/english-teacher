@@ -30,3 +30,9 @@ export function blockAsset(b: ContentBundle, k: Block, kind: "audio" | "image"):
   const r = k.asset_refs[0];
   return r ? resolveAsset(b, r.asset_id, kind) : { state: "missing" };
 }
+
+/** Exercise id a block links to: ContentBlock.metadata.exercise_id (gaps.md Q-6), same convention as progress lessonOfExercise. */
+export const exerciseIdOf = (k: Block): string | null => {
+  const id = (k.metadata as Record<string, unknown> | undefined)?.exercise_id;
+  return typeof id === "string" && id !== "" ? id : null;
+};

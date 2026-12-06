@@ -2,10 +2,10 @@
   "note": "Informational only: headless system Chrome, local 127.0.0.1 preview server, no throttling. G-10 is [ĐỀ XUẤT]; no threshold is set.",
   "route": "/",
   "lcp_ms_samples": [
-    80,
+    108,
+    52,
+    60,
     56,
-    40,
-    48,
-    48
+    28
   ]
 }
