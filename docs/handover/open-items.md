@@ -14,7 +14,7 @@ Operational pilot – no Factory Acceptance claim. Chi tiết gốc: `../qa/TU-0
 ## B. Minor đã nêu, không sửa
 - TU-03 m-3: telemetry cây dev UNKNOWN.
 - TU-04: schema chấp nhận trùng `order`; alt ảnh là placeholder; vị trí block không lưu (T4-5).
-- TU-05: typed_answer không trim (E-2); `feedback_id` chỉ khi đúng 1 feedback (E-3); ordering giữ thứ tự authored (E-9).
+- TU-05: (E-2, E-3 đã được CEO duyệt 06/12 và triển khai ở TU-10: chuẩn hóa typed_answer; chọn feedback riêng/chung); ordering giữ thứ tự authored (E-9).
 - TU-06 #5: chưa xử lý `versionchange`/`blocked` của IndexedDB; race giữa nhiều tab chưa khóa; migration schema (P-8). `attempts` trong LearnerProgress có thể thấp hơn số attempt thật nếu cập nhật progress lỗi (chưa có đối soát).
 
 ## C. Gaps hợp đồng nội dung (`../contract/gaps.md`)
@@ -31,8 +31,8 @@ Gaps/blockers của S0 (GAP-xx, B-01..B-06): xem `docs/discovery/*` ở PR #3. G
 | # | Câu hỏi | Mã | Mặc định tạm thời trong code |
 |---|---|---|---|
 | 1 | Cung cấp nội dung giáo dục đã duyệt (tối thiểu 1 stage, 1 lesson đủ block và các loại bài có answer key) và chấp nhận "Product BLOCKED" khi chưa có | G-01 | Chỉ fixture có nhãn |
-| 2 | Chuẩn hóa `typed_answer` (trim, hoa/thường, dấu) | E-2 | So khớp chính xác sau NFC; biến thể chỉ khi `accepted_answers` |
-| 3 | Quy tắc chọn feedback khi đúng/sai | E-3, G-07 | Hiển thị mọi feedback; `feedback_id` chỉ khi có đúng 1 |
+| 2 | Chuẩn hóa `typed_answer` (trim, hoa/thường, dấu) | E-2 | [APPROVED 06/12, TU-10] trim, gộp khoảng trắng, không phân biệt hoa/thường, giữ dấu câu |
+| 3 | Quy tắc chọn feedback khi đúng/sai | E-3, G-07 | [APPROVED 06/12, TU-10] ưu tiên feedback riêng của đáp án sai (`for_wrong_answer`, [ĐỀ XUẤT] tên trường) nếu nội dung đã duyệt có, ngược lại feedback chung; nội dung thật vẫn BLOCKED (G-01) |
 | 4 | Quy tắc `completed` của lesson và "lesson tiếp theo" | P-2 | ĐÃ GIẢI phần `completed` ở TU-09 (CEO quyết định A4, [APPROVED]): `completed` khi người học chủ động bấm "Hoàn thành" sau khi xem hết khối, không phụ thuộc điểm. "Lesson tiếp theo" vẫn không gợi ý |
 | 5 | Xuất/nhập tiến độ cục bộ | P-9, ADR Q-A1 | Không làm |
 | 6 | Ngưỡng hiệu năng (G-10) và chuẩn a11y (G-11, hiện đề xuất WCAG 2.2 AA) | G-10, G-11 | Chỉ số đo tham khảo, không ngưỡng |
