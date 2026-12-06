@@ -40,6 +40,26 @@ describe("ExercisePlayer", () => {
     expect(screen.getByText("Result: correct")).toBeTruthy();
     expect((await repo.listByLearner("learner-local")).map((a) => a.is_correct)).toEqual([false, true]);
   });
+  it("typed: normalised answer is correct; wrong answer shows its specific feedback, else general (synthetic)", async () => {
+    const base = get("ex-synth-typed");
+    const e = { ...base, answer_key: ["Hello, World"], accepted_answers: undefined, feedback: [
+      { feedback_id: "fb-g", text: "PLACEHOLDER general" },
+      { feedback_id: "fb-s", text: "PLACEHOLDER specific", for_wrong_answer: "bad" },
+    ] } as Exercise;
+    const { unmount } = mountEx(e);
+    fireEvent.change(screen.getByLabelText("Your answer"), { target: { value: "  hello,   WORLD " } }); await check();
+    expect(screen.getByText("Result: correct")).toBeTruthy();
+    expect(screen.queryByText("PLACEHOLDER specific")).toBeNull();
+    unmount();
+    mountEx(e);
+    fireEvent.change(screen.getByLabelText("Your answer"), { target: { value: "Bad" } }); await check();
+    expect(screen.getByText("PLACEHOLDER specific")).toBeTruthy();
+    expect(screen.queryByText("PLACEHOLDER general")).toBeNull();
+    fireEvent.click(screen.getByRole("button", { name: "Try again" }));
+    fireEvent.change(screen.getByLabelText("Your answer"), { target: { value: "hello world" } }); await check();
+    expect(screen.getByText("PLACEHOLDER general")).toBeTruthy();
+    expect(screen.queryByText("PLACEHOLDER specific")).toBeNull();
+  });
   it("submitting nothing shows rejection and records nothing", async () => {
     const repo = repoOf();
     mountEx(get("ex-synth-single"), repo);

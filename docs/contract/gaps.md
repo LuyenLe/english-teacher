@@ -30,8 +30,8 @@ Schema TU-02 KHÔNG bị sửa. Các định dạng dưới đây là [ĐỀ XU�
 | Mã | Còn thiếu / chưa quyết | Cách xử lý tạm trong TU-05 |
 |---|---|---|
 | E-1 (Q-5) | Định dạng `answer_key` theo loại bài | matching: `items`=nhãn trái, `options`=lựa chọn phải, key `"<chỉ số item>:<option id>"`, bài nộp là object `{"<chỉ số>":"<option id>"}`. ordering: `answer_key` = chuỗi đúng, là hoán vị của `items`. typed_answer: key = đáp án chuẩn. choice/listen/passage: key = tập option id (so khớp theo tập, không theo thứ tự) |
-| E-2 | Quy tắc chuẩn hoá typed answer (trim, hoa/thường, dấu) | Chỉ so khớp chính xác sau chuẩn hoá Unicode NFC. Biến thể chỉ được nhận khi nằm trong `accepted_answers` (FR-05). Chính sách trim/hoa-thường: UNKNOWN |
-| E-3 (G-07) | Quy tắc chọn feedback nào cho đúng/sai | UNKNOWN. UI hiển thị toàn bộ `Exercise.feedback` sau khi nộp; `Attempt.feedback_id` chỉ ghi khi bài có đúng 1 feedback, ngược lại null. Engine không soạn nội dung phản hồi |
+| E-2 | Quy tắc chuẩn hoá typed answer | [APPROVED 06/12, TU-10] NFC, trim, gộp khoảng trắng thừa, không phân biệt hoa/thường, giữ dấu câu; `accepted_answers` vẫn dùng cho biến thể khác |
+| E-3 (G-07) | Quy tắc chọn feedback | [APPROVED 06/12, TU-10] Đáp án sai: dùng feedback có `for_wrong_answer` khớp (trường tùy chọn, tên [ĐỀ XUẤT]) nếu nội dung đã duyệt có; nếu không, feedback chung (mục không có `for_wrong_answer`). Đúng: feedback chung. `Attempt.feedback_id` chỉ ghi khi lựa chọn ra đúng 1 mục. Engine không soạn nội dung |
 | E-4 | passage_response: vị trí văn bản passage; dạng trả lời | Không có trường passage: chỉ có `prompt`. Có `options` thì chấm như lựa chọn, không có thì chấm như typed_answer. Passage dài/audio gắn qua ContentBlock là việc TU-04 |
 | E-5 (G-09, B3) | listen_and_select cần audio đã duyệt; Exercise không có `asset_refs` (Q-6) | Ô audio để trống, hiển thị "không có audio"; việc chấm vẫn xác định theo key. Không có asset nào được phát |
 | E-6 (Q-4) | `retry_policy` và `scoring` UNKNOWN | Không giới hạn số lần thử, không đếm, mỗi lần nộp hợp lệ là một Attempt; `score` luôn null; không tổng hợp |
