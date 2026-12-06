@@ -61,7 +61,7 @@ test("lesson player: blocks, empty audio slot, gating, no external requests", as
   await page.getByRole("button", { name: "Next block" }).click();
   await expect(page.locator("img")).toBeVisible();
   await page.getByRole("button", { name: "Next block" }).click();
-  await expect(page.getByText("Exercises are not implemented")).toBeVisible();
+  await expect(page.getByRole("link", { name: "Open exercise" })).toBeVisible();
   await page.goto("/#/lesson/lesson-synth-a3");
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("This lesson is not available yet.");
   await expect(page.getByText("DRAFT-ONLY-SECRET-TEXT")).toHaveCount(0);

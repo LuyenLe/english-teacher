@@ -2,7 +2,8 @@ import { useEffect, useRef, useState } from "react";
 import type { ContentBundle } from "../../../../packages/content-schema/src/schemas";
 import { useI18n } from "../i18n/I18nContext";
 import type { StringKey } from "../i18n/strings";
-import { blockAsset, orderedBlocks, type Block } from "./blocks";
+import { href } from "../router";
+import { blockAsset, exerciseIdOf, orderedBlocks, type Block } from "./blocks";
 
 type Lesson = ContentBundle["lessons"][number];
 
@@ -87,20 +88,47 @@ function BlockBody({ b, k, lesson }: { b: ContentBundle; k: Block; lesson: Lesso
         </>
       );
     }
-    case "exercise":
-      // TU-05 owns the exercise engine; nothing about the exercise (prompt, options, key) is rendered here.
-      return <p role="status">{t("exercise.notImplemented")}</p>;
+    case "exercise": {
+      // TU-09: link only. The exercise itself (prompt, options, key) is rendered and checked on the exercise screen, unchanged.
+      const id = exerciseIdOf(k);
+      if (!id || !b.exercises.some((e) => e.exercise_id === id)) return <p role="status">{t("exercise.notImplemented")}</p>;
+      return (
+        <>
+          {k.body && <p>{k.body}</p>}
+          <p>
+            <a href={href.exercise(id)}>{t("exercise.open")}</a>
+          </p>
+        </>
+      );
+    }
   }
 }
 
-export function LessonBlocks({ b, lesson, nextHref }: { b: ContentBundle; lesson: Lesson; nextHref?: { href: string; label: string } }) {
+export function LessonBlocks({
+  b,
+  lesson,
+  nextHref,
+  completed = false,
+  onComplete,
+}: {
+  b: ContentBundle;
+  lesson: Lesson;
+  nextHref?: { href: string; label: string };
+  /** Whether the learner has already marked this lesson complete (TU-09, P-2). */
+  completed?: boolean;
+  /** Called when the learner presses "Mark complete". Completion never depends on any exercise score. */
+  onComplete?: () => void | Promise<void>;
+}) {
   const { t } = useI18n();
   const blocks = orderedBlocks(lesson);
   const [i, setI] = useState(0);
   const head = useRef<HTMLHeadingElement>(null);
   const moved = useRef(false);
+  const [seen, setSeen] = useState<ReadonlySet<number>>(() => new Set([0]));
+  const [failed, setFailed] = useState(false);
   useEffect(() => {
     if (moved.current) head.current?.focus();
+    setSeen((p) => (p.has(i) ? p : new Set(p).add(i)));
   }, [i]);
   if (blocks.length === 0)
     return (
@@ -109,6 +137,15 @@ export function LessonBlocks({ b, lesson, nextHref }: { b: ContentBundle; lesson
       </p>
     );
   const k = blocks[i];
+  const allSeen = blocks.every((_, n) => seen.has(n));
+  const complete = async () => {
+    setFailed(false);
+    try {
+      await onComplete?.();
+    } catch {
+      setFailed(true);
+    }
+  };
   const go = (n: number) => {
     moved.current = true;
     setI(n);
@@ -141,6 +178,21 @@ export function LessonBlocks({ b, lesson, nextHref }: { b: ContentBundle; lesson
           </li>
         ))}
       </ol>
+      {onComplete &&
+        (completed ? (
+          <p role="status" data-testid="lesson-completed">
+            {t("lesson.completed")}
+          </p>
+        ) : allSeen ? (
+          <p>
+            <button type="button" onClick={complete}>
+              {t("lesson.markComplete")}
+            </button>
+            {failed && <span role="alert"> {t("lesson.completeFailed")}</span>}
+          </p>
+        ) : (
+          <p className="muted">{t("lesson.completeHint")}</p>
+        ))}
       {i === blocks.length - 1 && k.type === "summary_next" && nextHref && (
         <p>
           <a href={nextHref.href}>{nextHref.label}</a>
