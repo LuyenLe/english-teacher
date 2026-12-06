@@ -9,10 +9,19 @@ import { store } from "./singleton";
 export function LocalOnlyNotice() {
   const { locale } = useI18n();
   const s = pgStrings[locale];
+  // `persistent` can flip to false after the IndexedDB open attempt fails (TU-06 minor 1), so re-read once it settles.
+  const [persistent, setPersistent] = useState(store.persistent);
+  useEffect(() => {
+    let live = true;
+    store.ready.then(() => live && setPersistent(store.persistent));
+    return () => {
+      live = false;
+    };
+  }, []);
   return (
     <p className="muted">
       {s.localOnly}
-      {!store.persistent && <> {s.notPersistent}</>}
+      {!persistent && <> {s.notPersistent}</>}
     </p>
   );
 }
@@ -22,9 +31,17 @@ export function ReviewPage({ knownExercises }: { knownExercises: Set<string> }) 
   const s = pgStrings[locale];
   const [rows, setRows] = useState<Attempt[] | null>(null);
   const [failed, setFailed] = useState(false);
+  const [skipped, setSkipped] = useState(0);
   useEffect(() => {
     let live = true;
-    store.attempts.listByLearner(store.service.learnerId).then((r) => live && setRows(r), () => live && setFailed(true));
+    store.attempts.listByLearner(store.service.learnerId).then(
+      (r) => {
+        if (!live) return;
+        setSkipped(store.skippedRecords());
+        setRows(r);
+      },
+      () => live && setFailed(true),
+    );
     return () => {
       live = false;
     };
@@ -36,6 +53,7 @@ export function ReviewPage({ knownExercises }: { knownExercises: Set<string> }) 
       <p>{s.reviewIntro}</p>
       <LocalOnlyNotice />
       {failed && <p role="alert">{s.readFail}</p>}
+      {skipped > 0 && <p role="status">{s.skipped} {skipped}</p>}
       {!failed && rows === null && <p role="status">{s.loading}</p>}
       {rows !== null && list.length === 0 && <p role="status">{s.reviewEmpty}</p>}
       {list.length > 0 && (

@@ -263,7 +263,7 @@ export function App({ load }: { load: LoadResult }) {
   }, [routeKey]);
 
   const bundle = load.ok ? load.bundle : null;
-  const label = bundle && bundle.data_class === "synthetic" ? bundle.label : null;
+  const label = bundle ? (bundle.data_class === "synthetic" ? bundle.label : null) : load.ok ? null : load.fixtureLabel;
   let body: ReactNode;
   if (!bundle) body = <p role="alert">{load.ok ? "" : load.reason === "invalid" ? t("state.invalid") : t("state.error")}</p>;
   else if (route.name === "home") body = <Home b={bundle} />;

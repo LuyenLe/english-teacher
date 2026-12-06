@@ -21,6 +21,7 @@ const en = {
   lessonProgress: "Local record",
   attemptsCount: "Attempts",
   loading: "Loading…",
+  skipped: "Unreadable saved record(s) were skipped:",
 } as const;
 export type PgKey = keyof typeof en;
 const vi: Record<PgKey, string> = {
@@ -44,5 +45,6 @@ const vi: Record<PgKey, string> = {
   lessonProgress: "Bản ghi cục bộ",
   attemptsCount: "Số lần làm",
   loading: "Đang tải…",
+  skipped: "Có bản ghi đã lưu không đọc được và đã bị bỏ qua:",
 };
 export const pgStrings: Record<Locale, Record<PgKey, string>> = { en, vi };

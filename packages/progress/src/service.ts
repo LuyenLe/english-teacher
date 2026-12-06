@@ -15,7 +15,16 @@ export class ProgressService {
     readonly learnerId = LOCAL_LEARNER,
   ) {}
 
-  private async touch(lessonId: string, addAttempts: number): Promise<LearnerProgress> {
+  // Serialises read-modify-write so concurrent touches in this page do not lose updates (TU-06 minor 3).
+  // Not a cross-tab lock: two tabs writing the same lesson at once can still race (documented limitation).
+  private queue: Promise<unknown> = Promise.resolve();
+  private touch(lessonId: string, addAttempts: number): Promise<LearnerProgress> {
+    const run = this.queue.then(() => this.touchNow(lessonId, addAttempts));
+    this.queue = run.catch(() => undefined);
+    return run;
+  }
+
+  private async touchNow(lessonId: string, addAttempts: number): Promise<LearnerProgress> {
     const prev = await this.progress.get(this.learnerId, lessonId);
     const next: LearnerProgress = {
       learner_id: this.learnerId,
@@ -57,11 +66,20 @@ export class RecordingAttemptRepository implements AttemptRepository {
     private inner: AttemptRepository,
     private service: ProgressService,
     private lessonOf: (exerciseId: string) => string | null,
+    private onProgressError: (e: unknown) => void = (e) => console.warn("Progress update failed after the attempt was saved", e),
   ) {}
   async add(attempt: Attempt): Promise<void> {
     await this.inner.add(attempt);
     const lesson = this.lessonOf(attempt.exercise_id);
-    if (lesson) await this.service.recordAttempt(lesson);
+    // The attempt is already stored. If the derived progress update fails, resolve anyway (reported via onProgressError)
+    // so the UI does not tell the learner to retry and create a duplicate attempt (TU-06 minor 4).
+    if (lesson) {
+      try {
+        await this.service.recordAttempt(lesson);
+      } catch (e) {
+        this.onProgressError(e);
+      }
+    }
   }
   listByExercise(learnerId: string, exerciseId: string) {
     return this.inner.listByExercise(learnerId, exerciseId);

@@ -18,7 +18,23 @@ export function openLocalDb(name = DB_NAME): Promise<IDBPDatabase> {
   });
 }
 
+/** Parses rows one by one; a corrupt record is skipped (and counted) instead of failing the whole listing (TU-06 minor 2). */
+function parseLenient<T>(rows: unknown[], parse: (r: unknown) => T): { ok: T[]; skipped: number } {
+  const ok: T[] = [];
+  let skipped = 0;
+  for (const r of rows) {
+    try {
+      ok.push(parse(r));
+    } catch {
+      skipped++;
+    }
+  }
+  return { ok, skipped };
+}
+
 export class IndexedDbAttemptRepository implements AttemptRepository {
+  /** Number of corrupt records skipped by the most recent list call. */
+  skipped = 0;
   constructor(private db: Promise<IDBPDatabase>) {}
   async add(attempt: Attempt): Promise<void> {
     const a = Attempt.parse(attempt);
@@ -27,11 +43,15 @@ export class IndexedDbAttemptRepository implements AttemptRepository {
   }
   async listByExercise(learnerId: string, exerciseId: string): Promise<Attempt[]> {
     const rows = await (await this.db).getAllFromIndex("attempts", "by_learner_exercise", [learnerId, exerciseId]);
-    return rows.map((r) => Attempt.parse(r));
+    const r = parseLenient(rows, (x) => Attempt.parse(x));
+    this.skipped = r.skipped;
+    return r.ok;
   }
   async listByLearner(learnerId: string): Promise<Attempt[]> {
     const rows = await (await this.db).getAllFromIndex("attempts", "by_learner", learnerId);
-    return rows.map((r) => Attempt.parse(r));
+    const r = parseLenient(rows, (x) => Attempt.parse(x));
+    this.skipped = r.skipped;
+    return r.ok;
   }
 }
 
@@ -46,6 +66,7 @@ export class IndexedDbProgressRepository implements ProgressRepository {
   }
   async listByLearner(learnerId: string): Promise<LearnerProgress[]> {
     const all = await (await this.db).getAll("progress");
-    return all.filter((r) => r.learner_id === learnerId).map((r) => LearnerProgress.parse(r));
+    // A corrupt progress record is skipped rather than breaking resume (TU-06 minor 2).
+    return parseLenient(all.filter((r) => r?.learner_id === learnerId), (x) => LearnerProgress.parse(x)).ok;
   }
 }

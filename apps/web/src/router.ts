@@ -11,17 +11,35 @@ export type Route =
   | { name: "exercise"; id: string }
   | { name: "notfound" };
 
+// TU-07 (TU-03 m-1): a malformed %-escape in the URL must not throw; it routes to "notfound".
+const decode = (v: string): string | null => {
+  try {
+    return decodeURIComponent(v);
+  } catch {
+    return null;
+  }
+};
+
 export function parseHash(hash: string): Route {
   const raw = hash.replace(/^#/, "") || "/";
   const [path, query = ""] = raw.split("?");
   const seg = path.split("/").filter(Boolean);
   if (seg.length === 0) return { name: "home" };
-  if (seg[0] === "stage" && seg[1] && seg.length === 2) return { name: "stage", id: decodeURIComponent(seg[1]) };
-  if (seg[0] === "lesson" && seg[1] && seg.length === 2) return { name: "lesson", id: decodeURIComponent(seg[1]) };
+  if (seg[0] === "stage" && seg[1] && seg.length === 2) {
+    const id = decode(seg[1]);
+    return id === null ? { name: "notfound" } : { name: "stage", id };
+  }
+  if (seg[0] === "lesson" && seg[1] && seg.length === 2) {
+    const id = decode(seg[1]);
+    return id === null ? { name: "notfound" } : { name: "lesson", id };
+  }
   if (seg[0] === "search" && seg.length === 1) return { name: "search", q: new URLSearchParams(query).get("q") ?? "" };
   if (seg[0] === "review" && seg.length === 1) return { name: "review" };
   if (seg[0] === "exercises" && seg.length === 1) return { name: "exercises" };
-  if (seg[0] === "exercise" && seg[1] && seg.length === 2) return { name: "exercise", id: decodeURIComponent(seg[1]) };
+  if (seg[0] === "exercise" && seg[1] && seg.length === 2) {
+    const id = decode(seg[1]);
+    return id === null ? { name: "notfound" } : { name: "exercise", id };
+  }
   return { name: "notfound" };
 }
 
