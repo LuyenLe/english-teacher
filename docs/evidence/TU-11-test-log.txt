@@ -1,0 +1,77 @@
+# TU-11 test log (2026-12-06T15:18:16Z) - base integration 37195033325afdccce8f5f9561ab7f53f7248567; parents PR #13 5d499d0, PR #14 619a4e5
+node v22.23.5 / npm 10.9.9 / playwright Version 1.65.2
+Fixtures only: NOT EDUCATIONAL CONTENT. Performance numbers are SIMULATED. Not a WCAG, G3/G4 or DoD claim.
+
+$ npm run typecheck
+
+> english-teacher@0.0.0 typecheck
+> tsc --noEmit
+
+exit=0
+
+$ npx vitest run
+
+ RUN  v5.1.2 /home/user/english-teacher
+
+
+ Test Files  12 passed (12)
+      Tests  152 passed (152)
+   Start at  15:18:18
+   Duration  3.39s (tests 46%, environment 29%, import 22%, transform 2%)
+
+    Isolate  12 workers spawned · ~304ms startup each (spawn + environment, per file)
+             at least ~913ms faster with isolate: false — reuses workers across files instead of one per file
+
+exit=0
+
+$ npm run build
+
+> english-teacher@0.0.0 build
+> vite build --config apps/web/vite.config.ts
+
+vite v8.4.1 building client environment for production...
+transforming...
+✓ 140 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/web/index.html                   0.40 kB │ gzip:   0.27 kB
+dist/web/assets/index-D3JYRiOJ.css    1.92 kB │ gzip:   0.85 kB
+dist/web/assets/index-va7Q9RUa.js   370.17 kB │ gzip: 111.13 kB
+
+✓ built in 171ms
+exit=0
+
+$ npm run license-check
+
+> english-teacher@0.0.0 license-check
+> node scripts/check-licenses.mjs
+
+{
+  'dev:MIT': 116,
+  'dev:Apache-2.0': 29,
+  'dev:MPL-2.0': 13,
+  'dev:BSD-2-Clause': 2,
+  'runtime:ISC': 1,
+  'dev:BlueOak-1.0.0': 1,
+  'dev:ISC': 2,
+  'runtime:MIT': 4,
+  'dev:BSD-3-Clause': 2
+}
+license check OK
+exit=0
+
+
+$ npm run validate-content -- content/synthetic
+
+> english-teacher@0.0.0 validate-content
+> tsx scripts/validate-content/cli.ts content/synthetic
+
+OK   content/synthetic/exercise-fixture.json
+OK   content/synthetic/pathway-fixture.json
+exit=0
+
+$ npx playwright test (Chrome system, 27 tests)
+  ✓  27 tests/e2e/integration.spec.ts:197:1 › TU-09: learner marks a lesson complete after viewing all blocks; persists across reload; independent of score (584ms)
+  ✓  25 tests/e2e/tu11.spec.ts:154:1 › TU-11 performance (SIMULATED, not a real device): first screen interactive <= 3000 ms under CPU 4x + Slow-4G profile, cold load (10.2s)
+
+  27 passed (29.2s)

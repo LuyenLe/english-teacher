@@ -1,5 +1,6 @@
 // TU-07 end-to-end: shell -> lesson player -> exercise -> attempt stored in IndexedDB -> review (synthetic fixtures only).
-import { test, expect, type Page } from "@playwright/test";
+import type { Page } from "@playwright/test";
+import { test, expect } from "./base";
 import { readFileSync, writeFileSync } from "node:fs";
 import { createRequire } from "node:module";
 
@@ -48,10 +49,9 @@ test("journey A/B/C: shell -> lesson player -> exercise -> attempt in IndexedDB 
   // lesson player: walk every block up to the exercise block, which is a stub in TU-04 (T4-3)
   await expect(page.locator("#blk-h")).toHaveText("Introduction and objectives");
   for (let i = 0; i < 5; i++) await page.getByRole("button", { name: "Next block" }).click();
-  await expect(page.getByText("Exercises are not implemented")).toBeVisible();
-  // exercise (reached through the exercise list: the player does not embed exercises yet)
-  await page.goto("/#/exercises");
-  await page.getByRole("link", { name: "ex-synth-1", exact: true }).click();
+  // TU-09: the exercise block links to the exercise screen (no prompt/answer shown in the player)
+  await page.getByRole("link", { name: "Open exercise" }).click();
+  await expect(page).toHaveURL(/#\/exercise\/ex-synth-1$/);
   await page.getByLabel("PLACEHOLDER B").check();
   await page.getByRole("button", { name: "Check answer" }).click();
   await expect(page.getByText("Result: incorrect")).toBeVisible();
@@ -192,4 +192,16 @@ test("informational metrics (no thresholds: G-10 is [ĐỀ XUẤT])", async ({ p
   }
   writeFileSync("docs/evidence/TU-07-lcp.json", JSON.stringify({ note: "Informational only: headless system Chrome, local 127.0.0.1 preview server, no throttling. G-10 is [ĐỀ XUẤT]; no threshold is set.", route: "/", lcp_ms_samples: samples }, null, 2) + "\n");
   expect(samples.length).toBe(5);
+});
+
+test("TU-09: learner marks a lesson complete after viewing all blocks; persists across reload; independent of score", async ({ page }) => {
+  await page.goto("/#/lesson/lesson-synth-a1");
+  await expect(page.getByRole("button", { name: "Mark complete" })).toHaveCount(0);
+  for (let i = 0; i < 6; i++) await page.getByRole("button", { name: "Next block" }).click();
+  await page.getByRole("button", { name: "Mark complete" }).click();
+  await expect(page.getByTestId("lesson-completed")).toBeVisible();
+  await page.reload();
+  await expect(page.getByTestId("lesson-completed")).toBeVisible();
+  const dump = await idbDump(page);
+  expect(dump.progress.find((p: any) => p.lesson_id === "lesson-synth-a1")).toMatchObject({ status: "completed", best_score: null, last_score: null });
 });

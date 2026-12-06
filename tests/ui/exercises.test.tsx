@@ -13,7 +13,7 @@ import fixture from "../../content/synthetic/exercise-fixture.json";
 const exs = ContentBundle.parse(fixture).exercises;
 const get = (id: string) => exs.find((e) => e.exercise_id === id)!;
 const repoOf = () => new InMemoryAttemptRepository();
-const mountEx = (e: Exercise, repo = repoOf()) => render(<I18nProvider><main><ExercisePlayer exercise={e} repo={repo} /></main></I18nProvider>);
+const mountEx = (e: Exercise, repo = repoOf()) => render(<I18nProvider initial="en"><main><ExercisePlayer exercise={e} repo={repo} /></main></I18nProvider>);
 const go = (hash: string) => act(async () => { window.location.hash = hash; window.dispatchEvent(new HashChangeEvent("hashchange")); });
 const check = async () => { fireEvent.click(screen.getByRole("button", { name: "Check answer" })); await screen.findByText(/^Result:/); };
 
@@ -39,6 +39,26 @@ describe("ExercisePlayer", () => {
     await check();
     expect(screen.getByText("Result: correct")).toBeTruthy();
     expect((await repo.listByLearner("learner-local")).map((a) => a.is_correct)).toEqual([false, true]);
+  });
+  it("typed: normalised answer is correct; wrong answer shows its specific feedback, else general (synthetic)", async () => {
+    const base = get("ex-synth-typed");
+    const e = { ...base, answer_key: ["Hello, World"], accepted_answers: undefined, feedback: [
+      { feedback_id: "fb-g", text: "PLACEHOLDER general" },
+      { feedback_id: "fb-s", text: "PLACEHOLDER specific", for_wrong_answer: "bad" },
+    ] } as Exercise;
+    const { unmount } = mountEx(e);
+    fireEvent.change(screen.getByLabelText("Your answer"), { target: { value: "  hello,   WORLD " } }); await check();
+    expect(screen.getByText("Result: correct")).toBeTruthy();
+    expect(screen.queryByText("PLACEHOLDER specific")).toBeNull();
+    unmount();
+    mountEx(e);
+    fireEvent.change(screen.getByLabelText("Your answer"), { target: { value: "Bad" } }); await check();
+    expect(screen.getByText("PLACEHOLDER specific")).toBeTruthy();
+    expect(screen.queryByText("PLACEHOLDER general")).toBeNull();
+    fireEvent.click(screen.getByRole("button", { name: "Try again" }));
+    fireEvent.change(screen.getByLabelText("Your answer"), { target: { value: "hello world" } }); await check();
+    expect(screen.getByText("PLACEHOLDER general")).toBeTruthy();
+    expect(screen.queryByText("PLACEHOLDER specific")).toBeNull();
   });
   it("submitting nothing shows rejection and records nothing", async () => {
     const repo = repoOf();
@@ -87,7 +107,7 @@ describe("ExercisePlayer", () => {
 
 describe("routes", () => {
   it("lists exercises and opens one; unknown id shows not found", async () => {
-    render(<I18nProvider><App load={loadDefaultBundle()} /></I18nProvider>);
+    render(<I18nProvider initial="en"><App load={loadDefaultBundle()} /></I18nProvider>);
     await go("#/exercises");
     expect(screen.getAllByRole("listitem").some((li) => li.textContent === "ex-synth-single")).toBe(true);
     await go("#/exercise/ex-synth-typed");
