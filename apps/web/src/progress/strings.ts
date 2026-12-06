@@ -1,0 +1,48 @@
+// Progress/review UI labels (TU-06). PLACEHOLDER wording (decision B6 open). Not curriculum content.
+import type { Locale } from "../i18n/strings";
+const en = {
+  localOnly: "Progress is stored only in this browser on this device. It is not synchronised to other devices.",
+  notPersistent: "This browser does not provide local storage (IndexedDB): progress will be lost when the page is reloaded.",
+  readFail: "Saved progress could not be read.",
+  navReview: "Review",
+  reviewHeading: "Review: recorded attempts",
+  reviewIntro: "This lists the attempts recorded so far, with the raw result. It does not rank, score or suggest what to study.",
+  reviewEmpty: "No attempts recorded yet.",
+  colExercise: "Exercise",
+  colTime: "Time",
+  colResult: "Result",
+  correct: "correct",
+  incorrect: "incorrect",
+  not_checked: "not checked (no answer key)",
+  open: "Open exercise",
+  continue: "Continue learning",
+  continueNone: "No recent lesson yet.",
+  mastery: "Mastery state: not evaluated",
+  lessonProgress: "Local record",
+  attemptsCount: "Attempts",
+  loading: "Loading…",
+} as const;
+export type PgKey = keyof typeof en;
+const vi: Record<PgKey, string> = {
+  localOnly: "Tiến độ chỉ được lưu trong trình duyệt này, trên thiết bị này. Không đồng bộ sang thiết bị khác.",
+  notPersistent: "Trình duyệt này không có lưu trữ cục bộ (IndexedDB): tiến độ sẽ mất khi tải lại trang.",
+  readFail: "Không đọc được tiến độ đã lưu.",
+  navReview: "Ôn lại",
+  reviewHeading: "Ôn lại: các lần làm đã ghi",
+  reviewIntro: "Danh sách các lần làm đã ghi cùng kết quả thô. Không xếp hạng, không chấm điểm, không gợi ý nên học gì.",
+  reviewEmpty: "Chưa ghi lần làm nào.",
+  colExercise: "Bài tập",
+  colTime: "Thời gian",
+  colResult: "Kết quả",
+  correct: "đúng",
+  incorrect: "sai",
+  not_checked: "chưa chấm (không có đáp án)",
+  open: "Mở bài tập",
+  continue: "Tiếp tục học",
+  continueNone: "Chưa có bài học gần đây.",
+  mastery: "Mastery: chưa đánh giá",
+  lessonProgress: "Bản ghi cục bộ",
+  attemptsCount: "Số lần làm",
+  loading: "Đang tải…",
+};
+export const pgStrings: Record<Locale, Record<PgKey, string>> = { en, vi };

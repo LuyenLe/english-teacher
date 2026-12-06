@@ -41,3 +41,19 @@ Schema TU-02 KHÔNG bị sửa. Các định dạng dưới đây là [ĐỀ XU�
 | E-10 | Ranh giới persistence | TU-05 chỉ có `AttemptRepository` (interface) + `InMemoryAttemptRepository`. IndexedDB, LearnerProgress, resume, review thuộc TU-06. UI demo dùng bản in-memory nên reload sẽ mất attempt (đúng phạm vi) |
 | E-11 | Tích hợp vào lesson player | `ExercisePlayer` là component độc lập; TU-04 (song song) gắn vào block `exercise`. Route `#/exercises`, `#/exercise/:id` chỉ dùng fixture `content/synthetic/exercise-fixture.json` để thử |
 | E-12 | short_written_response (G-04, CEO Q-02) | Từ chối bằng `FR04_NOT_IMPLEMENTED`, không form, không rubric, không Attempt |
+
+## TU-06 (Progress & review) — bổ sung (do Claude tạo)
+
+Schema TU-02 và ADR KHÔNG bị sửa. Các điểm dưới là [ĐỀ XUẤT] của Builder, chờ PO duyệt.
+
+| Mã | Còn thiếu / chưa quyết | Cách xử lý tạm trong TU-06 |
+|---|---|---|
+| P-1 | Resume mức block: `LearnerProgress` (spec §7) không có trường vị trí block; journey B chỉ nói "Continue Learning/lesson tiếp theo" | Resume mức lesson: lesson có `last_activity` mới nhất. Không lưu vị trí block. Lesson player (TU-04) chưa có trong nhánh này |
+| P-2 | Quy tắc `completed` của lesson (và "lesson tiếp theo") | Không có. Trạng thái chỉ `in_progress` khi mở lesson/có attempt; không bao giờ tự đặt `completed`; không gợi ý lesson tiếp theo |
+| P-3 | Liên kết exercise -> lesson để tăng `LearnerProgress.attempts` | Dùng `ContentBlock.metadata.exercise_id` (gaps Q-6). Exercise không map được tới lesson thì vẫn ghi Attempt nhưng không tạo LearnerProgress. Fixture hiện chưa có block liên kết nên chỉ có test đơn vị cho nhánh này |
+| P-4 | `best_score`/`last_score` | Luôn null (Q-03, không công thức); `mastery_state` luôn `not_evaluated` |
+| P-5 | FR-09 "danh sách ôn từ lỗi" và "làm lại -> cập nhật tiến độ theo rule deterministic" | Màn Review chỉ liệt kê mọi attempt (mới nhất trước) với kết quả thô và link mở lại bài; không lọc lỗi, không xếp hạng, không gợi ý, không quy tắc ôn lặp. Retry là làm lại bài ở trang exercise, ghi attempt mới |
+| P-6 | Một learner profile: `learner_id` | Hằng `learner-local` (trùng TU-05). Không có UI đổi/xoá profile; xoá dữ liệu cục bộ qua cài đặt trình duyệt. Chưa có chức năng xoá/reset trong app |
+| P-7 | Không có IndexedDB (trình duyệt chặn, chế độ riêng tư) | Dự phòng in-memory, hiển thị cảnh báo "mất khi tải lại". Lỗi đọc/ghi hiển thị thông báo, không crash |
+| P-8 | Migration schema IndexedDB | `DB_VERSION = 1`; chưa có đường nâng cấp (chưa cần) |
+| P-9 | Xuất/nhập tiến độ cục bộ | Spec không yêu cầu; KHÔNG làm. Nếu cần: [ĐỀ XUẤT] cho PO |
