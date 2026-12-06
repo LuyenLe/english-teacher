@@ -7,7 +7,7 @@ Operational pilot – no Factory Acceptance claim. Chi tiết gốc: `../qa/TU-0
 |---|---|---|---|
 | DEF-TU07-01 | Minor | Trang "bài tập không tìm thấy" (`ExercisePage`) không có `<h1>`; axe `page-has-heading-one` (moderate) | TU-05 |
 | DEF-TU07-02 | Minor | Không có favicon: mỗi lần tải Chrome ghi lỗi console 404 `/favicon.ico` (E2E bỏ qua đúng thông báo này) | TU-03 |
-| OBS-1 | ĐÃ GIẢI ở TU-09 (CEO quyết định 1, [APPROVED]): khối `exercise` có liên kết "Open exercise" tới `#/exercise/:id` (không nhúng, không đổi cách chấm); nav chung tới `#/exercises` vẫn chưa có. Gốc: | Block `exercise` trong player là stub (T4-3); `ExercisePlayer` chưa nhúng vào lesson (E-11); shell không có liên kết nav tới `#/exercises` | Cần quyết định PO/TU tích hợp |
+| OBS-1 | Khoảng trống tích hợp (đã giải một phần ở TU-09) | Gốc: block `exercise` trong player là stub (T4-3); `ExercisePlayer` chưa nhúng vào lesson (E-11); shell không có liên kết nav tới `#/exercises`. Đã giải ở TU-09 (CEO quyết định A1, [APPROVED]): khối `exercise` có liên kết "Open exercise" tới `#/exercise/:id` (không nhúng, không đổi cách chấm). Còn mở: nav chung tới `#/exercises` | Đã xử lý ở TU-09; phần nav còn chờ PO/TU tích hợp |
 | OBS-2 | Môi trường | `npx playwright test` ngay sau lần chạy trước từng báo "webServer was not able to start"; chạy lại sau vài giây pass. Nguyên nhân UNKNOWN | - |
 | Không có defect critical/major trong phạm vi đã kiểm | | | |
 
@@ -33,7 +33,7 @@ Gaps/blockers của S0 (GAP-xx, B-01..B-06): xem `docs/discovery/*` ở PR #3. G
 | 1 | Cung cấp nội dung giáo dục đã duyệt (tối thiểu 1 stage, 1 lesson đủ block và các loại bài có answer key) và chấp nhận "Product BLOCKED" khi chưa có | G-01 | Chỉ fixture có nhãn |
 | 2 | Chuẩn hóa `typed_answer` (trim, hoa/thường, dấu) | E-2 | So khớp chính xác sau NFC; biến thể chỉ khi `accepted_answers` |
 | 3 | Quy tắc chọn feedback khi đúng/sai | E-3, G-07 | Hiển thị mọi feedback; `feedback_id` chỉ khi có đúng 1 |
-| 4 | Quy tắc `completed` của lesson và "lesson tiếp theo" | P-2 | ĐÃ GIẢI phần `completed` ở TU-09 (CEO quyết định 4, [APPROVED]): `completed` khi người học bấm "Hoàn thành" sau khi xem hết khối, không phụ thuộc điểm. "Lesson tiếp theo" vẫn không gợi ý |
+| 4 | Quy tắc `completed` của lesson và "lesson tiếp theo" | P-2 | ĐÃ GIẢI phần `completed` ở TU-09 (CEO quyết định A4, [APPROVED]): `completed` khi người học chủ động bấm "Hoàn thành" sau khi xem hết khối, không phụ thuộc điểm. "Lesson tiếp theo" vẫn không gợi ý |
 | 5 | Xuất/nhập tiến độ cục bộ | P-9, ADR Q-A1 | Không làm |
 | 6 | Ngưỡng hiệu năng (G-10) và chuẩn a11y (G-11, hiện đề xuất WCAG 2.2 AA) | G-10, G-11 | Chỉ số đo tham khảo, không ngưỡng |
 | 7 | Ngôn ngữ UI chính thức (Việt/Anh/song ngữ) | B6 (G-13) | en + vi qua lớp i18n |
