@@ -1,6 +1,7 @@
 // Records raw progress facts only. No mastery rule, no score formula, no completion rule, no recommendation (CEO Q-03).
-// - status becomes "in_progress" when a lesson is opened or an attempt is recorded; "completed" is never set here
-//   (no approved completion rule: gaps.md P-2).
+// - status becomes "in_progress" when a lesson is opened or an attempt is recorded. "completed" is set ONLY by
+//   markLessonCompleted (learner presses "Complete" after viewing all content; CEO decision 4, TU-09, P-2). It never
+//   depends on score or attempts, and later visits/attempts never revert it.
 // - best_score / last_score stay null (no scoring rule); mastery_state is always "not_evaluated".
 import type { Attempt, LearnerProgress } from "../../content-schema/src/schemas";
 import type { AttemptRepository } from "../../exercise-engine/src/repository";
@@ -18,18 +19,18 @@ export class ProgressService {
   // Serialises read-modify-write so concurrent touches in this page do not lose updates (TU-06 minor 3).
   // Not a cross-tab lock: two tabs writing the same lesson at once can still race (documented limitation).
   private queue: Promise<unknown> = Promise.resolve();
-  private touch(lessonId: string, addAttempts: number): Promise<LearnerProgress> {
-    const run = this.queue.then(() => this.touchNow(lessonId, addAttempts));
+  private touch(lessonId: string, addAttempts: number, complete = false): Promise<LearnerProgress> {
+    const run = this.queue.then(() => this.touchNow(lessonId, addAttempts, complete));
     this.queue = run.catch(() => undefined);
     return run;
   }
 
-  private async touchNow(lessonId: string, addAttempts: number): Promise<LearnerProgress> {
+  private async touchNow(lessonId: string, addAttempts: number, complete = false): Promise<LearnerProgress> {
     const prev = await this.progress.get(this.learnerId, lessonId);
     const next: LearnerProgress = {
       learner_id: this.learnerId,
       lesson_id: lessonId,
-      status: prev && prev.status === "completed" ? "completed" : "in_progress",
+      status: complete || prev?.status === "completed" ? "completed" : "in_progress",
       attempts: (prev?.attempts ?? 0) + addAttempts,
       best_score: prev?.best_score ?? null,
       last_score: prev?.last_score ?? null,
@@ -42,6 +43,15 @@ export class ProgressService {
 
   recordLessonVisit(lessonId: string) {
     return this.touch(lessonId, 0);
+  }
+
+  /** Learner-initiated completion. Idempotent. Leaves scores untouched (no scoring rule). */
+  markLessonCompleted(lessonId: string) {
+    return this.touch(lessonId, 0, true);
+  }
+
+  async getLessonProgress(lessonId: string): Promise<LearnerProgress | null> {
+    return this.progress.get(this.learnerId, lessonId);
   }
 
   recordAttempt(lessonId: string) {

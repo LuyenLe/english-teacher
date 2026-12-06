@@ -81,13 +81,14 @@ describe("player UI", () => {
     expect(screen.getByText(/Audio slot \(empty, FIXTURE\)/)).toBeTruthy();
     expect((screen.getByRole("button", { name: /Play/ }) as HTMLButtonElement).disabled).toBe(true);
   });
-  it("approved local image renders; exercise shows only not-implemented (no prompt/options/key)", async () => {
+  it("approved local image renders; exercise block shows only a link to the exercise screen (no prompt/options/key)", async () => {
     mount();
     await go("#/lesson/lesson-synth-a1");
     fireEvent.click(screen.getByRole("button", { name: /5\. Image/ }));
     expect(document.querySelector("img")!.getAttribute("src")).toMatch(/^data:image\//);
     fireEvent.click(screen.getByRole("button", { name: /6\. Exercise/ }));
-    expect(screen.getByText("Exercises are not implemented in this version.")).toBeTruthy();
+    expect(screen.getByRole("link", { name: "Open exercise" }).getAttribute("href")).toBe("#/exercise/ex-synth-1");
+    expect(screen.queryByText("Exercises are not implemented in this version.")).toBeNull();
     expect(document.body.textContent).not.toMatch(/PLACEHOLDER prompt|PLACEHOLDER A|opt-a/);
     expect(document.querySelector("input")).toBeNull();
   });

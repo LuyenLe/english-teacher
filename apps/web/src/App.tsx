@@ -129,6 +129,15 @@ function LessonPage({ b, id }: { b: ContentBundle; id: string }) {
   const lesson = findLesson(b, id);
   const stage = lesson ? findStage(b, lesson.stage_id) : undefined;
   const learnable = !!lesson && isLearnable(lesson) && (!stage || isLearnable(stage));
+  const [completed, setCompleted] = useState(false);
+  useEffect(() => {
+    let live = true;
+    setCompleted(false);
+    if (learnable) store.service.getLessonProgress(id).then((r) => live && setCompleted(r?.status === "completed"), () => {});
+    return () => {
+      live = false;
+    };
+  }, [id, learnable]);
   useEffect(() => {
     // Resume record: only for lessons the learner can actually open (never draft/unavailable).
     if (learnable) void store.service.recordLessonVisit(id).catch(() => {});
@@ -170,6 +179,11 @@ function LessonPage({ b, id }: { b: ContentBundle; id: string }) {
         key={lesson.lesson_id}
         b={b}
         lesson={lesson}
+        completed={completed}
+        onComplete={async () => {
+          await store.service.markLessonCompleted(id);
+          setCompleted(true);
+        }}
         nextHref={next ? { href: href.lesson(next.lesson_id), label: `${t("lesson.next")}: ${next.title}` } : undefined}
       />
       <nav aria-label={`${t("lesson.prev")} / ${t("lesson.next")}`} className="prevnext">

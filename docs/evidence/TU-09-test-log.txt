@@ -1,0 +1,120 @@
+# TU-09 test log (2026-12-06T10:49:32Z) - base 37195033325afdccce8f5f9561ab7f53f7248567
+node v22.23.5 / npm 10.9.9 / playwright Version 1.65.2
+Fixtures only: NOT EDUCATIONAL CONTENT. Not a G3/G4/DoD claim.
+
+$ npm ci
+
+added 101 packages, and audited 102 packages in 3s
+
+23 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+exit=0
+
+$ npm run typecheck
+
+> english-teacher@0.0.0 typecheck
+> tsc --noEmit
+
+exit=0
+
+$ npm test
+
+> english-teacher@0.0.0 test
+> vitest run
+
+
+ RUN  v5.1.2 /home/user/english-teacher
+
+
+ Test Files  10 passed (10)
+      Tests  138 passed (138)
+   Start at  10:48:56
+   Duration  4.50s (tests 47%, environment 28%, import 19%, transform 6%)
+
+    Isolate  10 workers spawned · ~397ms startup each (spawn + environment, per file)
+             at least ~926ms faster with isolate: false — reuses workers across files instead of one per file
+
+exit=0
+
+$ npm run validate-content
+
+> english-teacher@0.0.0 validate-content
+> tsx scripts/validate-content/cli.ts
+
+usage: validate-content <file-or-dir>...
+exit=2 (no args: usage only; see next command)
+
+$ npm run license-check
+
+> english-teacher@0.0.0 license-check
+> node scripts/check-licenses.mjs
+
+{
+  'dev:MIT': 116,
+  'dev:Apache-2.0': 29,
+  'dev:MPL-2.0': 13,
+  'dev:BSD-2-Clause': 2,
+  'runtime:ISC': 1,
+  'dev:BlueOak-1.0.0': 1,
+  'dev:ISC': 2,
+  'runtime:MIT': 4,
+  'dev:BSD-3-Clause': 2
+}
+license check OK
+exit=0
+
+$ npm run build
+
+> english-teacher@0.0.0 build
+> vite build --config apps/web/vite.config.ts
+
+vite v8.4.1 building client environment for production...
+transforming...
+✓ 139 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/web/index.html                   0.40 kB │ gzip:   0.27 kB
+dist/web/assets/index-DU7yLerG.css    1.91 kB │ gzip:   0.84 kB
+dist/web/assets/index-R7gOIv44.js   367.15 kB │ gzip: 110.23 kB
+
+✓ built in 183ms
+exit=0
+
+$ npm run test:e2e
+Running 21 tests using 2 workers
+
+  ✓   2 tests/e2e/integration.spec.ts:35:1 › journey A/B/C: shell -> lesson player -> exercise -> attempt in IndexedDB -> review -> retry -> resume; no console errors (1.5s)
+  ✓   1 tests/e2e/exercises.spec.ts:7:1 › exercise flow in Chrome: wrong, retry, right; ordering by keyboard buttons; axe incl. contrast; no external requests (1.6s)
+  ✓   3 tests/e2e/integration.spec.ts:96:1 › journey D: draft/blocked/in_review content is marked unavailable and shows no draft text (310ms)
+  ✓   5 tests/e2e/integration.spec.ts:106:1 › FR-04 stays not implemented and an exercise without link does not create progress (299ms)
+  ✓   6 tests/e2e/integration.spec.ts:117:1 › IndexedDB unavailable: warning shown, exercise still works in memory (273ms)
+  ✓   7 tests/e2e/integration.spec.ts:128:1 › malformed URL escape shows not-found and <html lang> follows locale (223ms)
+  ✓   4 tests/e2e/progress.spec.ts:7:1 › attempts and resume survive reload (real IndexedDB in Chrome); review lists raw results; local-only notice; no external requests (1.4s)
+  ✓   9 tests/e2e/shell.spec.ts:7:1 › pathway, navigation, gating and no external requests (398ms)
+  ✓  10 tests/e2e/shell.spec.ts:27:1 › keyboard: skip link reachable first (191ms)
+  ✓  11 tests/e2e/shell.spec.ts:34:3 › axe (automated, incl. colour contrast; not a WCAG claim) / (405ms)
+  ✓  12 tests/e2e/shell.spec.ts:34:3 › axe (automated, incl. colour contrast; not a WCAG claim) /#/stage/stage-00 (364ms)
+  ✓  13 tests/e2e/shell.spec.ts:34:3 › axe (automated, incl. colour contrast; not a WCAG claim) /#/lesson/lesson-synth-a1 (372ms)
+  ✓  14 tests/e2e/shell.spec.ts:34:3 › axe (automated, incl. colour contrast; not a WCAG claim) /#/search?q=lesson (351ms)
+  ✓  15 tests/e2e/shell.spec.ts:42:1 › mobile width has no horizontal scroll (189ms)
+  ✓  16 tests/e2e/shell.spec.ts:49:1 › lesson player: blocks, empty audio slot, gating, no external requests (427ms)
+  ✓  17 tests/e2e/shell.spec.ts:72:3 › axe (automated, incl. colour contrast; not a WCAG claim) every block /#/lesson/lesson-synth-a1 (811ms)
+  ✓  18 tests/e2e/shell.spec.ts:72:3 › axe (automated, incl. colour contrast; not a WCAG claim) every block /#/lesson/lesson-synth-a2 (685ms)
+  ✓  19 tests/e2e/shell.spec.ts:83:1 › player at 360px: no horizontal scroll (207ms)
+  ✓   8 tests/e2e/integration.spec.ts:146:1 › axe (automated only; not a WCAG claim) on every route, en and vi, plus mobile overflow (14.9s)
+  ✓  20 tests/e2e/integration.spec.ts:179:1 › informational metrics (no thresholds: G-10 is [ĐỀ XUẤT]) (2.0s)
+  ✓  21 tests/e2e/integration.spec.ts:196:1 › TU-09: learner marks a lesson complete after viewing all blocks; persists across reload; independent of score (556ms)
+
+  21 passed (22.4s)
+exit=0
+
+$ npm run validate-content -- content/synthetic tests/fixtures/valid
+
+> english-teacher@0.0.0 validate-content
+> tsx scripts/validate-content/cli.ts content/synthetic tests/fixtures/valid
+
+OK   content/synthetic/exercise-fixture.json
+OK   content/synthetic/pathway-fixture.json
+OK   tests/fixtures/valid/synthetic-bundle.json
