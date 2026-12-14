@@ -14,7 +14,7 @@ import type { Attempt } from "../../packages/content-schema/src/schemas";
 import pathway from "../../content/synthetic/pathway-fixture.json";
 
 const go = (hash: string) => act(async () => { window.location.hash = hash; window.dispatchEvent(new HashChangeEvent("hashchange")); });
-const mount = (load = loadDefaultBundle()) => render(<I18nProvider><App load={load} /></I18nProvider>);
+const mount = (load = loadDefaultBundle()) => render(<I18nProvider initial="en"><App load={load} /></I18nProvider>);
 const att = (id: string, at = "2026-01-01T00:00:00.000Z"): Attempt => ({ attempt_id: id, learner_id: "learner-local", exercise_id: "ex-synth-1", submitted_answer: ["opt-a"], is_correct: true, score: null, feedback_id: null, created_at: at });
 let n = 0;
 const dbName = () => `hardening-db-${++n}`;
@@ -79,7 +79,7 @@ describe("TU-06 minor 1: IndexedDB open failure falls back to memory with a warn
     const { App: FreshApp } = await import("../../apps/web/src/App");
     const { I18nProvider: P } = await import("../../apps/web/src/i18n/I18nContext");
     const { loadDefaultBundle: ld } = await import("../../apps/web/src/content/load");
-    render(<P><FreshApp load={ld()} /></P>);
+    render(<P initial="en"><FreshApp load={ld()} /></P>);
     await go("#/review");
     expect(await screen.findByText(/will be lost when the page is reloaded/)).toBeTruthy();
   });
@@ -121,7 +121,7 @@ describe("TU-06 minor 2: a corrupt record does not break Review", () => {
     const { App: A } = await import("../../apps/web/src/App");
     const { I18nProvider: P } = await import("../../apps/web/src/i18n/I18nContext");
     const { loadDefaultBundle: ld } = await import("../../apps/web/src/content/load");
-    render(<P><A load={ld()} /></P>);
+    render(<P initial="en"><A load={ld()} /></P>);
     await go("#/review");
     await waitFor(() => expect(screen.getByRole("table")).toBeTruthy());
     expect(screen.queryByText("Saved progress could not be read.")).toBeNull();

@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import type { Attempt, LearnerProgress } from "../../../../packages/content-schema/src/schemas";
-import { toReviewRows } from "../../../../packages/progress/src";
+import { exportFileName, exportProgress, toReviewRows } from "../../../../packages/progress/src";
 import { useI18n } from "../i18n/I18nContext";
 import { href } from "../router";
 import { pgStrings } from "./strings";
@@ -23,6 +23,45 @@ export function LocalOnlyNotice() {
       {s.localOnly}
       {!persistent && <> {s.notPersistent}</>}
     </p>
+  );
+}
+
+/** Learner-initiated JSON export (CEO decision 5). Runs only on button press; builds a Blob and downloads it locally. */
+export function ExportProgress() {
+  const { locale } = useI18n();
+  const s = pgStrings[locale];
+  const [msg, setMsg] = useState<"done" | "fail" | null>(null);
+  const run = async () => {
+    setMsg(null);
+    try {
+      await store.ready;
+      const now = new Date();
+      const data = await exportProgress(store.service, store.attempts, now);
+      const url = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2) + "\n"], { type: "application/json" }));
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = exportFileName(now);
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 0);
+      setMsg("done");
+    } catch {
+      setMsg("fail");
+    }
+  };
+  return (
+    <section aria-labelledby="exp-h">
+      <h2 id="exp-h">{s.exportButton}</h2>
+      <p id="exp-help">{s.exportHelp}</p>
+      <button type="button" aria-describedby="exp-help" onClick={run}>
+        {s.exportButton}
+      </button>
+      <div aria-live="polite">
+        {msg === "done" && <p role="status">{s.exportDone}</p>}
+        {msg === "fail" && <p role="alert">{s.exportFail}</p>}
+      </div>
+    </section>
   );
 }
 
@@ -79,6 +118,7 @@ export function ReviewPage({ knownExercises }: { knownExercises: Set<string> }) 
           </tbody>
         </table>
       )}
+      <ExportProgress />
     </>
   );
 }

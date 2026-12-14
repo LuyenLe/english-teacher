@@ -13,7 +13,7 @@ header { border-bottom:1px solid var(--border); }
 .notice { padding:0 1rem; margin:.5rem 0; }
 .skip { position:absolute; left:-999px; }
 .skip:focus { left:0; background:#fff; padding:.5rem; z-index:10; }
-.cards { list-style:none; padding:0; display:grid; gap:1rem; grid-template-columns:repeat(auto-fill,minmax(16rem,1fr)); }
+.cards { list-style:none; padding:0; display:grid; gap:1rem; grid-template-columns:repeat(auto-fill,minmax(min(16rem,100%),1fr)); }
 .card { border:1px solid var(--border); border-radius:6px; padding:1rem; }
 .status { border:1px solid var(--border); border-radius:4px; padding:0 .4rem; }
 .crumbs ol { list-style:none; display:flex; flex-wrap:wrap; gap:.5rem; padding:0; }

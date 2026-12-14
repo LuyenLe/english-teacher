@@ -1,0 +1,107 @@
+{
+  "tool": "axe-core 4.14.1",
+  "tags": [
+    "wcag2a",
+    "wcag2aa",
+    "wcag21a",
+    "wcag21aa"
+  ],
+  "locale": "vi",
+  "routes": 21,
+  "note": "Automated rules only. Not a WCAG 2.1 AA conformance claim; see docs/qa/TU-11-wcag-manual-checklist.md for the manual checks that were done and those still open.",
+  "results": {
+    "/": {
+      "violations": [],
+      "incomplete": []
+    },
+    "/#/stage/stage-00": {
+      "violations": [],
+      "incomplete": []
+    },
+    "/#/lesson/lesson-synth-a1": {
+      "violations": [],
+      "incomplete": []
+    },
+    "/#/lesson/lesson-synth-a2": {
+      "violations": [],
+      "incomplete": []
+    },
+    "/#/lesson/lesson-synth-a3": {
+      "violations": [],
+      "incomplete": []
+    },
+    "/#/lesson/lesson-synth-b2": {
+      "violations": [],
+      "incomplete": []
+    },
+    "/#/search": {
+      "violations": [],
+      "incomplete": []
+    },
+    "/#/search?q=lesson": {
+      "violations": [],
+      "incomplete": []
+    },
+    "/#/review": {
+      "violations": [],
+      "incomplete": []
+    },
+    "/#/exercises": {
+      "violations": [],
+      "incomplete": []
+    },
+    "/#/exercise/ex-synth-single": {
+      "violations": [],
+      "incomplete": []
+    },
+    "/#/exercise/ex-synth-multi": {
+      "violations": [],
+      "incomplete": []
+    },
+    "/#/exercise/ex-synth-matching": {
+      "violations": [],
+      "incomplete": []
+    },
+    "/#/exercise/ex-synth-ordering": {
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 4
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "nodes": 6
+        }
+      ]
+    },
+    "/#/exercise/ex-synth-typed": {
+      "violations": [],
+      "incomplete": []
+    },
+    "/#/exercise/ex-synth-listen": {
+      "violations": [],
+      "incomplete": []
+    },
+    "/#/exercise/ex-synth-passage": {
+      "violations": [],
+      "incomplete": []
+    },
+    "/#/exercise/ex-synth-1": {
+      "violations": [],
+      "incomplete": []
+    },
+    "/#/exercise/does-not-exist": {
+      "violations": [],
+      "incomplete": []
+    },
+    "/#/nope": {
+      "violations": [],
+      "incomplete": []
+    },
+    "/#/lesson/%E0%A4%A": {
+      "violations": [],
+      "incomplete": []
+    }
+  }
+}

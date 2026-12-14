@@ -8,7 +8,7 @@ import { I18nProvider } from "../../apps/web/src/i18n/I18nContext";
 import { loadDefaultBundle } from "../../apps/web/src/content/load";
 
 const go = (hash: string) => act(async () => { window.location.hash = hash; window.dispatchEvent(new HashChangeEvent("hashchange")); });
-const mount = () => render(<I18nProvider><App load={loadDefaultBundle()} /></I18nProvider>);
+const mount = () => render(<I18nProvider initial="en"><App load={loadDefaultBundle()} /></I18nProvider>);
 beforeEach(() => { window.location.hash = ""; });
 afterEach(cleanup);
 

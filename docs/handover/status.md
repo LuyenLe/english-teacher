@@ -28,7 +28,7 @@ Toàn bộ kết quả do Builder chạy, chưa có Verifier/Auditor độc lậ
 | Maintainability (typed contracts, ranh giới feature) | Đạt (fixture): typecheck 0 lỗi; schema Zod; package tách | QA §1 |
 | Security (validate input; bảo vệ admin/import) | Một phần: schema/validator từ chối dữ liệu lỗi; không có admin/import runtime nên không có gì để bảo vệ; không có test bảo mật chuyên biệt; không secrets trong repo (chưa quét tự động ngoài lockfile) | QA §9 |
 | Privacy (dữ liệu tối thiểu, dữ liệu trẻ em) | Không kiểm: dữ liệu chỉ ở IndexedDB cục bộ, không gửi đi (E2E: chỉ request tới 127.0.0.1). Quyết định nhóm tuổi/dữ liệu trẻ em: [PENDING] (PO) | QA §4, §9 |
-| Portability (không khóa vendor) | Một phần: JSON + repository interface; không có xuất/nhập tiến độ (P-9, [PENDING]) | ADR §4.4, GAPS P-9 |
+| Portability (không khóa vendor) | Một phần: JSON + repository interface; xuất tiến độ JSON do người học bấm (TU-11, [APPROVED]); không có nhập (để sau) | ADR §4.4, GAPS P-9 |
 
 ## 3. DoD (spec §13)
 | # | Điều kiện | Trạng thái | Lý do / bằng chứng |

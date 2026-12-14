@@ -13,7 +13,7 @@ import fixture from "../../content/synthetic/exercise-fixture.json";
 const exs = ContentBundle.parse(fixture).exercises;
 const get = (id: string) => exs.find((e) => e.exercise_id === id)!;
 const repoOf = () => new InMemoryAttemptRepository();
-const mountEx = (e: Exercise, repo = repoOf()) => render(<I18nProvider><main><ExercisePlayer exercise={e} repo={repo} /></main></I18nProvider>);
+const mountEx = (e: Exercise, repo = repoOf()) => render(<I18nProvider initial="en"><main><ExercisePlayer exercise={e} repo={repo} /></main></I18nProvider>);
 const go = (hash: string) => act(async () => { window.location.hash = hash; window.dispatchEvent(new HashChangeEvent("hashchange")); });
 const check = async () => { fireEvent.click(screen.getByRole("button", { name: "Check answer" })); await screen.findByText(/^Result:/); };
 
@@ -107,7 +107,7 @@ describe("ExercisePlayer", () => {
 
 describe("routes", () => {
   it("lists exercises and opens one; unknown id shows not found", async () => {
-    render(<I18nProvider><App load={loadDefaultBundle()} /></I18nProvider>);
+    render(<I18nProvider initial="en"><App load={loadDefaultBundle()} /></I18nProvider>);
     await go("#/exercises");
     expect(screen.getAllByRole("listitem").some((li) => li.textContent === "ex-synth-single")).toBe(true);
     await go("#/exercise/ex-synth-typed");

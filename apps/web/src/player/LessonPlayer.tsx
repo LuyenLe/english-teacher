@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import type { ContentBundle } from "../../../../packages/content-schema/src/schemas";
 import { useI18n } from "../i18n/I18nContext";
-import type { StringKey } from "../i18n/strings";
+import { CONTENT_LANG, type StringKey } from "../i18n/strings";
 import { href } from "../router";
 import { blockAsset, exerciseIdOf, orderedBlocks, type Block } from "./blocks";
 
@@ -29,24 +29,24 @@ function BlockBody({ b, k, lesson }: { b: ContentBundle; k: Block; lesson: Lesso
     case "intro_objectives":
       return (
         <>
-          {k.body && <p>{k.body}</p>}
+          {k.body && <p lang={CONTENT_LANG}>{k.body}</p>}
           <ul>
             {lesson.objectives.map((o, i) => (
-              <li key={i}>{o}</li>
+              <li key={i} lang={CONTENT_LANG}>{o}</li>
             ))}
           </ul>
         </>
       );
     case "explanation":
     case "summary_next":
-      return k.body ? <p>{k.body}</p> : null;
+      return k.body ? <p lang={CONTENT_LANG}>{k.body}</p> : null;
     case "example":
       return (
         <>
-          {k.body && <p>{k.body}</p>}
+          {k.body && <p lang={CONTENT_LANG}>{k.body}</p>}
           <ul>
             {k.examples.map((e, i) => (
-              <li key={i}>{e}</li>
+              <li key={i} lang={CONTENT_LANG}>{e}</li>
             ))}
           </ul>
         </>
@@ -56,7 +56,7 @@ function BlockBody({ b, k, lesson }: { b: ContentBundle; k: Block; lesson: Lesso
       const a = blockAsset(b, k, "audio");
       return (
         <>
-          {k.body && <p>{k.body}</p>}
+          {k.body && <p lang={CONTENT_LANG}>{k.body}</p>}
           <div className="slot" role="group" aria-label={t("audio.slot")}>
             <strong>{t("audio.slot")}</strong>
             <p>{t("audio.empty")}</p>
@@ -75,11 +75,11 @@ function BlockBody({ b, k, lesson }: { b: ContentBundle; k: Block; lesson: Lesso
           {a.state === "ok" ? (
             <figure>
               <img src={a.asset.uri} alt={t("image.alt")} width={160} height={90} />
-              {k.body && <figcaption>{k.body}</figcaption>}
+              {k.body && <figcaption lang={CONTENT_LANG}>{k.body}</figcaption>}
             </figure>
           ) : (
             <>
-              {k.body && <p>{k.body}</p>}
+              {k.body && <p lang={CONTENT_LANG}>{k.body}</p>}
               <div className="slot">
                 <AssetNote state={a.state} />
               </div>
@@ -94,7 +94,7 @@ function BlockBody({ b, k, lesson }: { b: ContentBundle; k: Block; lesson: Lesso
       if (!id || !b.exercises.some((e) => e.exercise_id === id)) return <p role="status">{t("exercise.notImplemented")}</p>;
       return (
         <>
-          {k.body && <p>{k.body}</p>}
+          {k.body && <p lang={CONTENT_LANG}>{k.body}</p>}
           <p>
             <a href={href.exercise(id)}>{t("exercise.open")}</a>
           </p>

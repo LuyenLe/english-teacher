@@ -1,5 +1,6 @@
 // TU-07 end-to-end: shell -> lesson player -> exercise -> attempt stored in IndexedDB -> review (synthetic fixtures only).
-import { test, expect, type Page } from "@playwright/test";
+import type { Page } from "@playwright/test";
+import { test, expect } from "./base";
 import { readFileSync, writeFileSync } from "node:fs";
 import { createRequire } from "node:module";
 

@@ -22,6 +22,10 @@ const en = {
   attemptsCount: "Attempts",
   loading: "Loading…",
   skipped: "Unreadable saved record(s) were skipped:",
+  exportButton: "Export progress (JSON)",
+  exportHelp: "Downloads a JSON file of your recorded progress and attempts from this browser. Nothing is uploaded. Importing is not supported.",
+  exportDone: "Export file created.",
+  exportFail: "The export could not be created.",
 } as const;
 export type PgKey = keyof typeof en;
 const vi: Record<PgKey, string> = {
@@ -46,5 +50,9 @@ const vi: Record<PgKey, string> = {
   attemptsCount: "Số lần làm",
   loading: "Đang tải…",
   skipped: "Có bản ghi đã lưu không đọc được và đã bị bỏ qua:",
+  exportButton: "Xuất tiến độ (JSON)",
+  exportHelp: "Tải về tệp JSON chứa tiến độ và các lần làm đã ghi trong trình duyệt này. Không tải lên đâu cả. Chưa hỗ trợ nhập lại.",
+  exportDone: "Đã tạo tệp xuất.",
+  exportFail: "Không tạo được tệp xuất.",
 };
 export const pgStrings: Record<Locale, Record<PgKey, string>> = { en, vi };
