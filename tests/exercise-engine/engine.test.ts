@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { readdirSync, readFileSync, statSync } from "node:fs";
 import { join } from "node:path";
 import { ContentBundle, validateBundle, type Exercise } from "../../packages/content-schema/src";
-import { InMemoryAttemptRepository, checkAnswer, submitAnswer } from "../../packages/exercise-engine/src";
+import { InMemoryAttemptRepository, checkAnswer, selectFeedback, submitAnswer } from "../../packages/exercise-engine/src";
 import fixture from "../../content/synthetic/exercise-fixture.json";
 
 const bundle = ContentBundle.parse(fixture);
@@ -76,8 +76,14 @@ describe("typed_answer", () => {
     expect(verdict("ex-synth-typed", "placeholder-answer")).toBe(true);
     expect(verdict("ex-synth-typed", "placeholder-variant")).toBe(true);
   });
-  it("incorrect: wrong, different case, surrounding space (variants only when metadata allows)", () => {
-    for (const a of ["other", "Placeholder-Answer", " placeholder-answer"]) expect(verdict("ex-synth-typed", a)).toBe(false);
+  it("incorrect: wrong text, or punctuation changed (punctuation is kept)", () => {
+    for (const a of ["other", "placeholder answer", "placeholder-answer.", "placeholder--answer"]) expect(verdict("ex-synth-typed", a)).toBe(false);
+  });
+  it("normalised (CEO decision 2): trim, collapse inner whitespace, case-insensitive", () => {
+    for (const a of ["Placeholder-Answer", " placeholder-answer ", "PLACEHOLDER-ANSWER\t", "\n placeholder-variant"]) expect(verdict("ex-synth-typed", a)).toBe(true);
+    const multiWord = { ...ex("ex-synth-typed"), answer_key: ["Hello, World!"], accepted_answers: undefined };
+    for (const a of ["hello,   world!", "  HELLO,\tWORLD! "]) expect(checkAnswer(multiWord, a)).toMatchObject({ is_correct: true });
+    for (const a of ["hello world", "hello, world", "hello,world!"]) expect(checkAnswer(multiWord, a)).toMatchObject({ is_correct: false });
   });
   it("variant without accepted_answers is not accepted", () =>
     expect(checkAnswer({ ...ex("ex-synth-typed"), accepted_answers: undefined }, "placeholder-variant")).toMatchObject({ is_correct: false }));
@@ -188,5 +194,32 @@ describe("attempts through the repository", () => {
     (await repo.listByLearner("learner-local"))[0].is_correct = true;
     expect((await repo.listByLearner("learner-local"))[0].is_correct).toBe(false);
     await expect(repo.add(r.attempt!)).rejects.toThrow(/duplicate/);
+  });
+});
+
+describe("feedback selection (CEO decision 3; synthetic, NOT EDUCATIONAL CONTENT)", () => {
+  const gen = { feedback_id: "fb-general", text: "PLACEHOLDER general" };
+  const spec = { feedback_id: "fb-wrong-x", text: "PLACEHOLDER specific", for_wrong_answer: "Wrong-X" };
+  const typed = (fb: Exercise["feedback"]) => ({ ...ex("ex-synth-typed"), feedback: fb }) as Exercise;
+  it("wrong answer with a specific item: that item wins (typed compared normalised)", () => {
+    const e = typed([gen, spec]);
+    expect(selectFeedback(e, "  wrong-x ", false)).toEqual([spec]);
+    expect(checkAnswer(e, "wrong-x")).toMatchObject({ is_correct: false, feedback_id: "fb-wrong-x" });
+  });
+  it("wrong answer without a specific item: general feedback", () => {
+    const e = typed([gen, spec]);
+    expect(selectFeedback(e, "other", false)).toEqual([gen]);
+    expect(checkAnswer(e, "other")).toMatchObject({ feedback_id: "fb-general" });
+    expect(selectFeedback(typed([gen]), "wrong-x", false)).toEqual([gen]);
+  });
+  it("correct answer never gets the wrong-answer item; none approved: empty", () => {
+    expect(selectFeedback(typed([gen, spec]), "placeholder-answer", true)).toEqual([gen]);
+    expect(selectFeedback(typed(undefined), "x", false)).toEqual([]);
+  });
+  it("single_choice: specific item matches by option id", () => {
+    const e = { ...ex("ex-synth-single"), feedback: [gen, { feedback_id: "fb-a", text: "PLACEHOLDER a", for_wrong_answer: "opt-a" }] } as Exercise;
+    expect(checkAnswer(e, "opt-a")).toMatchObject({ feedback_id: "fb-a" });
+    expect(checkAnswer(e, "opt-c")).toMatchObject({ feedback_id: "fb-general" });
+    expect(checkAnswer(e, "opt-b")).toMatchObject({ is_correct: true, feedback_id: "fb-general" });
   });
 });

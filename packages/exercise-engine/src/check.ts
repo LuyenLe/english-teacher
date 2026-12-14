@@ -11,15 +11,33 @@ export type CheckOutcome =
   // Nothing is recorded as an attempt for a rejected call.
   | { status: "rejected"; code: RejectCode; message: string };
 
+type FeedbackItem = NonNullable<Exercise["feedback"]>[number];
 const reject = (code: RejectCode, message: string): CheckOutcome => ({ status: "rejected", code, message });
 const nfc = (s: string) => s.normalize("NFC");
 const isStr = (v: unknown): v is string => typeof v === "string";
 const isStrArr = (v: unknown): v is string[] => Array.isArray(v) && v.every(isStr);
 
-/** G-07: feedback comes only from Exercise.feedback. The selection rule (which item for correct/incorrect) is UNKNOWN,
- *  so a feedback_id is recorded only when the exercise has exactly one feedback item; otherwise null. */
-export function feedbackIdFor(ex: Exercise): string | null {
-  return ex.feedback && ex.feedback.length === 1 ? ex.feedback[0].feedback_id : null;
+/** Typed-answer normalisation (CEO decision 2, 06/12): NFC, trim, collapse runs of whitespace, case-insensitive; punctuation kept. */
+export const normalizeTyped = (s: string) => nfc(s).trim().replace(/\s+/g, " ").toLowerCase();
+
+/** Feedback selection (CEO decision 3, 06/12). Only Exercise.feedback is used; nothing is authored here.
+ *  Wrong answer: the item specific to that answer (for_wrong_answer) if the approved content has one, else the exercise's
+ *  general items (those without for_wrong_answer). Correct answer: general items. */
+export function selectFeedback(ex: Exercise, answer: unknown, isCorrect: boolean | null): FeedbackItem[] {
+  const all = ex.feedback ?? [];
+  const general = all.filter((f) => f.for_wrong_answer === undefined);
+  if (isCorrect !== false || !isStr(answer)) return general;
+  const typed = ex.type === "typed_answer" || (ex.type === "passage_response" && (ex.options?.length ?? 0) === 0);
+  if (!typed && ex.type !== "single_choice") return general;
+  const norm = (x: string) => (typed ? normalizeTyped(x) : x);
+  const specific = all.find((f) => f.for_wrong_answer !== undefined && norm(f.for_wrong_answer) === norm(answer));
+  return specific ? [specific] : general;
+}
+
+/** feedback_id is recorded only when the selection is exactly one item; otherwise null. */
+export function feedbackIdFor(ex: Exercise, answer?: unknown, isCorrect: boolean | null = null): string | null {
+  const sel = selectFeedback(ex, answer, isCorrect);
+  return sel.length === 1 ? sel[0].feedback_id : null;
 }
 
 const sameSet = (a: string[], b: string[]) => a.length === b.length && new Set(a).size === a.length && b.every((x) => a.includes(x));
@@ -46,7 +64,7 @@ function checkChoice(ex: Exercise, key: string[], answer: unknown): CheckOutcome
   if (picked.length === 0) return reject("INVALID_SUBMISSION", "no option selected");
   if (!dupFree(picked)) return reject("INVALID_SUBMISSION", "duplicate option ids");
   if (!picked.every((p) => optIds.includes(p))) return reject("INVALID_SUBMISSION", "unknown option id");
-  return { status: "checked", is_correct: sameSet(picked, key), feedback_id: feedbackIdFor(ex) };
+  return { status: "checked", is_correct: sameSet(picked, key), feedback_id: feedbackIdFor(ex, answer, sameSet(picked, key)) };
 }
 
 // matching: items = left-hand labels, options = right-hand choices, answer_key entries "<itemIndex>:<optionId>".
@@ -69,7 +87,7 @@ function checkMatching(ex: Exercise, key: string[], answer: unknown): CheckOutco
   if (keys.length !== items.length || !items.every((_, i) => String(i) in sub)) return reject("INVALID_SUBMISSION", "every item needs exactly one match");
   for (const v of Object.values(sub)) if (!isStr(v) || !optIds.includes(v)) return reject("INVALID_SUBMISSION", "unknown option id");
   const ok = [...expected].every(([i, o]) => sub[i] === o);
-  return { status: "checked", is_correct: ok, feedback_id: feedbackIdFor(ex) };
+  return { status: "checked", is_correct: ok, feedback_id: feedbackIdFor(ex, answer, ok) };
 }
 
 // ordering: items = the items shown; answer_key = the correct sequence (same multiset as items). Submission: string[].
@@ -81,16 +99,17 @@ function checkOrdering(ex: Exercise, key: string[], answer: unknown): CheckOutco
   if (!isStrArr(answer)) return reject("INVALID_SUBMISSION", "ordering expects an array of items");
   if (JSON.stringify(sorted(answer)) !== JSON.stringify(sorted(items))) return reject("INVALID_SUBMISSION", "submission must contain exactly the exercise items");
   const ok = answer.every((a, i) => nfc(a) === nfc(key[i]));
-  return { status: "checked", is_correct: ok, feedback_id: feedbackIdFor(ex) };
+  return { status: "checked", is_correct: ok, feedback_id: feedbackIdFor(ex, answer, ok) };
 }
 
-// typed_answer: exact string match (Unicode NFC only; no trim/case folding: those would be variants) against
-// answer_key, plus accepted_answers, which is the only place variants are allowed (FR-05).
+// typed_answer: match after normalizeTyped (trim, collapse whitespace, case-insensitive, punctuation kept) against
+// answer_key plus accepted_answers (CEO decision 2).
 function checkTyped(ex: Exercise, key: string[], answer: unknown): CheckOutcome {
   if (!isStr(answer)) return reject("INVALID_SUBMISSION", "typed answer expects a string");
   if (answer.trim() === "") return reject("INVALID_SUBMISSION", "empty answer");
-  const allowed = [...key, ...(ex.accepted_answers ?? [])].map(nfc);
-  return { status: "checked", is_correct: allowed.includes(nfc(answer)), feedback_id: feedbackIdFor(ex) };
+  const allowed = [...key, ...(ex.accepted_answers ?? [])].map(normalizeTyped);
+  const ok = allowed.includes(normalizeTyped(answer));
+  return { status: "checked", is_correct: ok, feedback_id: feedbackIdFor(ex, answer, ok) };
 }
 
 export function checkAnswer(ex: Exercise, answer: unknown): CheckOutcome {
