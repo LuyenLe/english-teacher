@@ -45,13 +45,24 @@ describe("ProgressService", () => {
     let t = 0;
     return new ProgressService(new InMemoryProgressRepository(), () => new Date(Date.UTC(2026, 0, 1, 0, 0, ++t)));
   };
-  it("visit then attempts: in_progress, counts attempts, scores null, mastery not_evaluated, never completed", async () => {
+  it("visit then attempts: in_progress, counts attempts, scores null, mastery not_evaluated, attempts alone never complete", async () => {
     const s = mk();
     await s.recordLessonVisit("l1");
     await s.recordAttempt("l1");
     const p = await s.recordAttempt("l1");
     expect(p).toMatchObject({ status: "in_progress", attempts: 2, best_score: null, last_score: null, mastery_state: "not_evaluated" });
     expect((await s.listProgress())[0].status).not.toBe("completed");
+  });
+  it("TU-09: markLessonCompleted sets completed regardless of score/attempts; idempotent; later visit/attempt keep it; scores stay null", async () => {
+    const s = mk();
+    expect(await s.getLessonProgress("l1")).toBeNull();
+    const c = await s.markLessonCompleted("l1"); // no attempts at all
+    expect(c).toMatchObject({ status: "completed", attempts: 0, best_score: null, last_score: null, mastery_state: "not_evaluated" });
+    expect((await s.markLessonCompleted("l1")).status).toBe("completed");
+    await s.recordLessonVisit("l1");
+    expect((await s.recordAttempt("l1")).status).toBe("completed");
+    expect((await s.getLessonProgress("l1"))?.attempts).toBe(1);
+    expect((await s.recordLessonVisit("l2")).status).toBe("in_progress"); // other lessons unaffected
   });
   it("lastActiveLesson returns the most recent activity (resume), null when empty", async () => {
     const s = mk();

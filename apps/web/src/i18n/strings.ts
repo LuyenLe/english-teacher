@@ -68,6 +68,11 @@ const en = {
   "asset.noFile": "No media file is available for this item.",
   "image.alt": "Fixture placeholder image",
   "exercise.notImplemented": "Exercises are not implemented in this version.",
+  "exercise.open": "Open exercise",
+  "lesson.markComplete": "Mark complete",
+  "lesson.completed": "Lesson marked complete.",
+  "lesson.completeHint": "View every block, then you can mark this lesson complete.",
+  "lesson.completeFailed": "Could not save. Please try again.",
 } as const;
 
 export type StringKey = keyof typeof en;
@@ -136,6 +141,11 @@ const vi: Record<StringKey, string> = {
   "asset.noFile": "Không có tệp phương tiện cho mục này.",
   "image.alt": "Hình giữ chỗ fixture",
   "exercise.notImplemented": "Bài tập chưa được triển khai ở phiên bản này.",
+  "exercise.open": "Mở bài tập",
+  "lesson.markComplete": "Hoàn thành",
+  "lesson.completed": "Bạn đã đánh dấu hoàn thành bài học này.",
+  "lesson.completeHint": "Xem hết các khối nội dung, sau đó bạn có thể bấm \"Hoàn thành\".",
+  "lesson.completeFailed": "Không lưu được. Vui lòng thử lại.",
 };
 
 export const catalogs: Record<Locale, Record<StringKey, string>> = { en, vi };
