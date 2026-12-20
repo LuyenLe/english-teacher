@@ -1,0 +1,1664 @@
+{
+  "lesson_id": "L01-01",
+  "content_version": "0.1.0-draft",
+  "exercises": [
+    {
+      "exercise_id": "EX-L01-01-01",
+      "type": "single_choice",
+      "prompt": "In what direction do we read the letters in a word?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "From left to right"
+        },
+        {
+          "id": "o2",
+          "text": "From right to left"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o1",
+      "feedback": {
+        "correct": "Yes! We read letters in a word from left to right, like a line of print.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "We read letters in a word from left to right, like a line of print."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "print.concepts"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-01",
+      "x_phase": "review",
+      "x_objective_ids": [
+        "L01-01.O1"
+      ],
+      "x_instructions": "Tap one answer.",
+      "x_decodable_check": {
+        "lesson_id": "L01-01",
+        "texts": []
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L00-01",
+        "block_id": "BL-L00-01-03",
+        "note": "Review of L00-01"
+      }
+    },
+    {
+      "exercise_id": "EX-L01-01-02",
+      "type": "listen_and_select",
+      "prompt": "Which letter is it?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "q"
+        },
+        {
+          "id": "o2",
+          "text": "p"
+        },
+        {
+          "id": "o3",
+          "text": "b"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o2",
+      "feedback": {
+        "correct": "Yes! This is the letter p.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "This is the letter p."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "alphabet.letter_names"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-01",
+      "x_phase": "review",
+      "x_objective_ids": [
+        "L01-01.O1"
+      ],
+      "x_instructions": "Listen. Tap the letter you hear.",
+      "x_decodable_check": {
+        "lesson_id": "L01-01",
+        "texts": []
+      },
+      "x_asset_refs": [
+        "AUD-LN-p"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L00-04",
+        "block_id": "BL-L00-04-02",
+        "note": "Review of letter names"
+      }
+    },
+    {
+      "exercise_id": "EX-L01-01-03",
+      "type": "listen_and_select",
+      "prompt": "Which letter makes this sound?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "s"
+        },
+        {
+          "id": "o2",
+          "text": "t"
+        },
+        {
+          "id": "o3",
+          "text": "p"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o1",
+      "feedback": {
+        "correct": "Yes! The letter s makes the sound /s/, as in 'sat'.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The letter s makes the sound /s/, as in 'sat'.",
+        "hint": "Say the sound yourself, then look at each letter."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.gpc"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-01",
+      "x_phase": "guided",
+      "x_objective_ids": [
+        "L01-01.O2"
+      ],
+      "x_instructions": "Listen. Tap the letter that makes this sound.",
+      "x_decodable_check": {
+        "lesson_id": "L01-01",
+        "texts": [],
+        "graphemes": [
+          "s",
+          "t",
+          "p"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-PH-s"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L01-01",
+        "block_id": "BL-L01-01-03",
+        "note": "Teaches s->/s/"
+      }
+    },
+    {
+      "exercise_id": "EX-L01-01-04",
+      "type": "listen_and_select",
+      "prompt": "Which letter makes this sound?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "s"
+        },
+        {
+          "id": "o2",
+          "text": "a"
+        },
+        {
+          "id": "o3",
+          "text": "p"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o2",
+      "feedback": {
+        "correct": "Yes! The letter a makes the sound /æ/, as in 'at'.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The letter a makes the sound /æ/, as in 'at'.",
+        "hint": "Say the sound yourself, then look at each letter."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.gpc"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-01",
+      "x_phase": "guided",
+      "x_objective_ids": [
+        "L01-01.O2"
+      ],
+      "x_instructions": "Listen. Tap the letter that makes this sound.",
+      "x_decodable_check": {
+        "lesson_id": "L01-01",
+        "texts": [],
+        "graphemes": [
+          "s",
+          "a",
+          "p"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-PH-a"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L01-01",
+        "block_id": "BL-L01-01-04",
+        "note": "Teaches a->/æ/"
+      }
+    },
+    {
+      "exercise_id": "EX-L01-01-05",
+      "type": "listen_and_select",
+      "prompt": "Which letter makes this sound?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "p"
+        },
+        {
+          "id": "o2",
+          "text": "a"
+        },
+        {
+          "id": "o3",
+          "text": "t"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o3",
+      "feedback": {
+        "correct": "Yes! The letter t makes the sound /t/, as in 'tap'.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The letter t makes the sound /t/, as in 'tap'.",
+        "hint": "Say the sound yourself, then look at each letter."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.gpc"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-01",
+      "x_phase": "guided",
+      "x_objective_ids": [
+        "L01-01.O2"
+      ],
+      "x_instructions": "Listen. Tap the letter that makes this sound.",
+      "x_decodable_check": {
+        "lesson_id": "L01-01",
+        "texts": [],
+        "graphemes": [
+          "p",
+          "a",
+          "t"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-PH-t"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L01-01",
+        "block_id": "BL-L01-01-05",
+        "note": "Teaches t->/t/"
+      }
+    },
+    {
+      "exercise_id": "EX-L01-01-06",
+      "type": "listen_and_select",
+      "prompt": "Which letter makes this sound?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "p"
+        },
+        {
+          "id": "o2",
+          "text": "t"
+        },
+        {
+          "id": "o3",
+          "text": "s"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o1",
+      "feedback": {
+        "correct": "Yes! The letter p makes the sound /p/, as in 'pat'.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The letter p makes the sound /p/, as in 'pat'.",
+        "hint": "Say the sound yourself, then look at each letter."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.gpc"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-01",
+      "x_phase": "guided",
+      "x_objective_ids": [
+        "L01-01.O2"
+      ],
+      "x_instructions": "Listen. Tap the letter that makes this sound.",
+      "x_decodable_check": {
+        "lesson_id": "L01-01",
+        "texts": [],
+        "graphemes": [
+          "p",
+          "t",
+          "s"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-PH-p"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L01-01",
+        "block_id": "BL-L01-01-06",
+        "note": "Teaches p->/p/"
+      }
+    },
+    {
+      "exercise_id": "EX-L01-01-07",
+      "type": "matching",
+      "prompt": "Match the letter and the word.",
+      "options": null,
+      "items": {
+        "left": [
+          {
+            "id": "l1",
+            "text": "s"
+          },
+          {
+            "id": "l2",
+            "text": "a"
+          },
+          {
+            "id": "l3",
+            "text": "t"
+          },
+          {
+            "id": "l4",
+            "text": "p"
+          }
+        ],
+        "right": [
+          {
+            "id": "r1",
+            "text": "pat"
+          },
+          {
+            "id": "r2",
+            "text": "tap"
+          },
+          {
+            "id": "r3",
+            "text": "at"
+          },
+          {
+            "id": "r4",
+            "text": "sat"
+          }
+        ]
+      },
+      "accepted_answers": null,
+      "answer_key": [
+        [
+          "l1",
+          "r4"
+        ],
+        [
+          "l2",
+          "r3"
+        ],
+        [
+          "l3",
+          "r2"
+        ],
+        [
+          "l4",
+          "r1"
+        ]
+      ],
+      "feedback": {
+        "correct": "Yes! Each letter is matched with a word that starts with (or contains) its sound.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "Each letter is matched with a word that starts with (or contains) its sound."
+      },
+      "scoring": {
+        "method": "proportional_per_pair",
+        "max_points": 4
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.gpc"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-01",
+      "x_phase": "guided",
+      "x_objective_ids": [
+        "L01-01.O1",
+        "L01-01.O2"
+      ],
+      "x_instructions": "Match each letter to a word that has its sound.",
+      "x_decodable_check": {
+        "lesson_id": "L01-01",
+        "texts": [
+          "sat",
+          "at",
+          "tap",
+          "pat"
+        ],
+        "graphemes": [
+          "s",
+          "a",
+          "t",
+          "p"
+        ]
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L01-01",
+        "block_id": "BL-L01-01-03",
+        "note": "Letter-sound keywords"
+      }
+    },
+    {
+      "exercise_id": "EX-L01-01-08",
+      "type": "ordering",
+      "prompt": "Build the word: sat",
+      "options": null,
+      "items": [
+        {
+          "id": "i1",
+          "text": "t"
+        },
+        {
+          "id": "i2",
+          "text": "a"
+        },
+        {
+          "id": "i3",
+          "text": "s"
+        }
+      ],
+      "accepted_answers": null,
+      "answer_key": [
+        "i3",
+        "i2",
+        "i1"
+      ],
+      "feedback": {
+        "correct": "Yes! The word 'sat' has 3 sounds: s - a - t.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The word 'sat' has 3 sounds: s - a - t.",
+        "hint": "Say the word slowly. Which sound do you hear first?"
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.segmenting",
+        "phonics.encoding"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-01",
+      "x_phase": "guided",
+      "x_objective_ids": [
+        "L01-01.O4"
+      ],
+      "x_instructions": "Put the letters in order to build the word.",
+      "x_decodable_check": {
+        "lesson_id": "L01-01",
+        "texts": [
+          "sat"
+        ],
+        "graphemes": [
+          "s",
+          "a",
+          "t"
+        ]
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L01-01",
+        "block_id": "BL-L01-01-09",
+        "note": "Segmenting and spelling"
+      }
+    },
+    {
+      "exercise_id": "EX-L01-01-09",
+      "type": "ordering",
+      "prompt": "Build the word: tap",
+      "options": null,
+      "items": [
+        {
+          "id": "i1",
+          "text": "p"
+        },
+        {
+          "id": "i2",
+          "text": "a"
+        },
+        {
+          "id": "i3",
+          "text": "t"
+        }
+      ],
+      "accepted_answers": null,
+      "answer_key": [
+        "i3",
+        "i2",
+        "i1"
+      ],
+      "feedback": {
+        "correct": "Yes! The word 'tap' has 3 sounds: t - a - p.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The word 'tap' has 3 sounds: t - a - p.",
+        "hint": "Say the word slowly. Which sound do you hear first?"
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.segmenting",
+        "phonics.encoding"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-01",
+      "x_phase": "guided",
+      "x_objective_ids": [
+        "L01-01.O4"
+      ],
+      "x_instructions": "Put the letters in order to build the word.",
+      "x_decodable_check": {
+        "lesson_id": "L01-01",
+        "texts": [
+          "tap"
+        ],
+        "graphemes": [
+          "t",
+          "a",
+          "p"
+        ]
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L01-01",
+        "block_id": "BL-L01-01-09",
+        "note": "Segmenting and spelling"
+      }
+    },
+    {
+      "exercise_id": "EX-L01-01-10",
+      "type": "single_choice",
+      "prompt": "Which word starts with the sound /s/?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "tap"
+        },
+        {
+          "id": "o2",
+          "text": "sat"
+        },
+        {
+          "id": "o3",
+          "text": "at"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o2",
+      "feedback": {
+        "correct": "Yes! 'sat' begins with s, which says /s/.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "'sat' begins with s, which says /s/.",
+        "hint": "Sound out each word."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.gpc",
+        "decoding.word_reading"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-01",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L01-01.O3"
+      ],
+      "x_instructions": "Read each word. Tap the right word.",
+      "x_decodable_check": {
+        "lesson_id": "L01-01",
+        "texts": [
+          "tap",
+          "sat",
+          "at"
+        ]
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L01-01",
+        "block_id": "BL-L01-01-09",
+        "note": "Decoding practice"
+      },
+      "x_logic": {
+        "kind": "initial",
+        "target": "/s/",
+        "expected": [
+          "sat"
+        ]
+      }
+    },
+    {
+      "exercise_id": "EX-L01-01-11",
+      "type": "single_choice",
+      "prompt": "Which word ends with the sound /t/?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "sap"
+        },
+        {
+          "id": "o2",
+          "text": "tap"
+        },
+        {
+          "id": "o3",
+          "text": "pat"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o3",
+      "feedback": {
+        "correct": "Yes! 'pat' ends with t, which says /t/.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "'pat' ends with t, which says /t/.",
+        "hint": "Sound out each word."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.gpc",
+        "decoding.word_reading"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-01",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L01-01.O3"
+      ],
+      "x_instructions": "Read each word. Tap the right word.",
+      "x_decodable_check": {
+        "lesson_id": "L01-01",
+        "texts": [
+          "sap",
+          "pat",
+          "tap"
+        ]
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L01-01",
+        "block_id": "BL-L01-01-09",
+        "note": "Decoding practice"
+      },
+      "x_logic": {
+        "kind": "final",
+        "target": "/t/",
+        "expected": [
+          "pat"
+        ]
+      }
+    },
+    {
+      "exercise_id": "EX-L01-01-12",
+      "type": "single_choice",
+      "prompt": "Which word rhymes with sat?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "pat"
+        },
+        {
+          "id": "o2",
+          "text": "tap"
+        },
+        {
+          "id": "o3",
+          "text": "sap"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o1",
+      "feedback": {
+        "correct": "Yes! 'pat' and 'sat' end with the same sounds (a-t).",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "'pat' and 'sat' end with the same sounds (a-t).",
+        "hint": "Sound out each word."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.gpc",
+        "decoding.word_reading"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-01",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L01-01.O3"
+      ],
+      "x_instructions": "Read each word. Tap the right word.",
+      "x_decodable_check": {
+        "lesson_id": "L01-01",
+        "texts": [
+          "pat",
+          "tap",
+          "sap",
+          "sat"
+        ]
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L01-01",
+        "block_id": "BL-L01-01-09",
+        "note": "Decoding practice"
+      },
+      "x_logic": {
+        "kind": "rhyme",
+        "target": "sat",
+        "expected": [
+          "pat"
+        ]
+      }
+    },
+    {
+      "exercise_id": "EX-L01-01-13",
+      "type": "multiple_select",
+      "prompt": "Tap ALL the words that end with the sound /t/.",
+      "options": [
+        {
+          "id": "o1",
+          "text": "sat"
+        },
+        {
+          "id": "o2",
+          "text": "pat"
+        },
+        {
+          "id": "o3",
+          "text": "tap"
+        },
+        {
+          "id": "o4",
+          "text": "sap"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": [
+        "o1",
+        "o2"
+      ],
+      "feedback": {
+        "correct": "Yes! 'sat' ends with t, which says /t/; 'pat' ends with t, which says /t/.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "'sat' ends with t, which says /t/; 'pat' ends with t, which says /t/.",
+        "hint": "Sound out each word."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.gpc",
+        "decoding.word_reading"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-01",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L01-01.O3"
+      ],
+      "x_instructions": "Read each word. Tap ALL the right words.",
+      "x_decodable_check": {
+        "lesson_id": "L01-01",
+        "texts": [
+          "sat",
+          "pat",
+          "tap",
+          "sap"
+        ]
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L01-01",
+        "block_id": "BL-L01-01-09",
+        "note": "Decoding practice"
+      },
+      "x_logic": {
+        "kind": "final",
+        "target": "/t/",
+        "expected": [
+          "pat",
+          "sat"
+        ]
+      }
+    },
+    {
+      "exercise_id": "EX-L01-01-14",
+      "type": "listen_and_select",
+      "prompt": "Which word do you hear?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "pat"
+        },
+        {
+          "id": "o2",
+          "text": "tap"
+        },
+        {
+          "id": "o3",
+          "text": "sap"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o2",
+      "feedback": {
+        "correct": "Yes! You heard 'tap'. Say each sound in your head and check each letter.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "You heard 'tap'. Say each sound in your head and check each letter.",
+        "hint": "Sound out each word and compare."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "decoding.word_reading",
+        "phonemic.awareness"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-01",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L01-01.O3"
+      ],
+      "x_instructions": "Listen. Tap the word you hear.",
+      "x_decodable_check": {
+        "lesson_id": "L01-01",
+        "texts": [
+          "pat",
+          "tap",
+          "sap"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-WD-tap"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L01-01",
+        "block_id": "BL-L01-01-09",
+        "note": "Blending practice"
+      }
+    },
+    {
+      "exercise_id": "EX-L01-01-15",
+      "type": "fill_in",
+      "prompt": "Type the word.",
+      "options": null,
+      "items": null,
+      "accepted_answers": [
+        "pat"
+      ],
+      "answer_key": "pat",
+      "feedback": {
+        "correct": "Yes! The word is 'pat': p - a - t. One code for each sound.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The word is 'pat': p - a - t. One code for each sound.",
+        "hint": "Say the word, say each sound, then write a letter for each sound."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.encoding",
+        "writing.spelling"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-01",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L01-01.O4"
+      ],
+      "x_instructions": "Listen. Type the word you hear.",
+      "x_decodable_check": {
+        "lesson_id": "L01-01",
+        "texts": [
+          "pat"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-WD-pat"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L01-01",
+        "block_id": "BL-L01-01-09",
+        "note": "Encoding practice"
+      },
+      "x_case_sensitive": true,
+      "x_trim_whitespace": true
+    },
+    {
+      "exercise_id": "EX-L01-01-16",
+      "type": "fill_in",
+      "prompt": "Type the word.",
+      "options": null,
+      "items": null,
+      "accepted_answers": [
+        "sat"
+      ],
+      "answer_key": "sat",
+      "feedback": {
+        "correct": "Yes! The word is 'sat': s - a - t. One code for each sound.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The word is 'sat': s - a - t. One code for each sound.",
+        "hint": "Say the word, say each sound, then write a letter for each sound."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.encoding",
+        "writing.spelling"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-01",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L01-01.O4"
+      ],
+      "x_instructions": "Listen. Type the word you hear.",
+      "x_decodable_check": {
+        "lesson_id": "L01-01",
+        "texts": [
+          "sat"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-WD-sat"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L01-01",
+        "block_id": "BL-L01-01-09",
+        "note": "Encoding practice"
+      },
+      "x_case_sensitive": true,
+      "x_trim_whitespace": true
+    },
+    {
+      "exercise_id": "EX-L01-01-17",
+      "type": "read_passage_answer",
+      "prompt": "Read the passage. Then answer the questions.",
+      "options": null,
+      "items": [
+        {
+          "question_id": "q1",
+          "prompt": "Who sat?",
+          "options": [
+            {
+              "id": "o1",
+              "text": "Pat"
+            },
+            {
+              "id": "o2",
+              "text": "at"
+            },
+            {
+              "id": "o3",
+              "text": "tap"
+            }
+          ],
+          "feedback": "The sentence says Pat sat."
+        }
+      ],
+      "accepted_answers": null,
+      "answer_key": {
+        "q1": "o1"
+      },
+      "feedback": {
+        "correct": "Yes! Read each word, then the whole sentence.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "Read each word, then the whole sentence."
+      },
+      "scoring": {
+        "method": "proportional_per_question",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "reading.sentence",
+        "comprehension.literal"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-01",
+      "x_phase": "reading",
+      "x_objective_ids": [
+        "L01-01.O3"
+      ],
+      "x_instructions": "Read the sentence. Tap the answer.",
+      "x_decodable_check": {
+        "lesson_id": "L01-01",
+        "texts": []
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L01-01",
+        "block_id": "BL-L01-01-09",
+        "note": "Blending"
+      },
+      "x_passage_block_id": "BL-L01-01-12"
+    },
+    {
+      "exercise_id": "EX-L01-01-18",
+      "type": "short_written_response",
+      "prompt": "Write each letter three times on the line, saying the cue as you write: s, a, t, p.",
+      "options": null,
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": {
+        "type": "rubric",
+        "rubric_id": "RUB-S01-LETTER"
+      },
+      "feedback": {
+        "correct": "Compare your writing with the checklist. Your letters have the right shape and size.",
+        "incorrect": "Check each line of the checklist. Look at the cue again and trace the letter before you write it."
+      },
+      "scoring": {
+        "method": "rubric",
+        "max_points": 7,
+        "rubric_id": "RUB-S01-LETTER",
+        "scored_by": "adult reviewer or learner self-check; AI may not assign the official score"
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "writing.letter_formation"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-01",
+      "x_phase": "writing",
+      "x_objective_ids": [
+        "L01-01.O5"
+      ],
+      "x_instructions": "Do this on paper. Check with the list.",
+      "x_decodable_check": {
+        "lesson_id": "L01-01",
+        "texts": []
+      },
+      "x_asset_refs": [
+        "IMG-FORM-s",
+        "IMG-FORM-a",
+        "IMG-FORM-t",
+        "IMG-FORM-p"
+      ],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L01-01",
+        "block_id": "BL-L01-01-07",
+        "note": ""
+      },
+      "x_model_responses": [
+        "sss aaa ttt ppp"
+      ],
+      "x_common_errors": [
+        "Wrong start point or direction",
+        "Reversed letters",
+        "Letters floating above the line"
+      ],
+      "x_correction_guidance": "Trace the model three times while saying the cue, then copy once from memory.",
+      "x_response_mode": "on_paper_then_self_check",
+      "x_engine_note": "short_written_response is NOT implemented by the app under default B1"
+    },
+    {
+      "exercise_id": "EX-L01-01-19",
+      "type": "short_written_response",
+      "prompt": "Write these words: at, sat, pat.",
+      "options": null,
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": {
+        "type": "rubric",
+        "rubric_id": "RUB-S01-WORD"
+      },
+      "feedback": {
+        "correct": "Compare your writing with the checklist. You wrote a letter for every sound.",
+        "incorrect": "Check each line of the checklist. Say the word slowly again. Tap each sound. Is there a letter for each tap?"
+      },
+      "scoring": {
+        "method": "rubric",
+        "max_points": 8,
+        "rubric_id": "RUB-S01-WORD",
+        "scored_by": "adult reviewer or learner self-check; AI may not assign the official score"
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "writing.spelling",
+        "phonics.encoding"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-01",
+      "x_phase": "writing",
+      "x_objective_ids": [
+        "L01-01.O4"
+      ],
+      "x_instructions": "Do this on paper. Listen to each word, then write it. Check with the list.",
+      "x_decodable_check": {
+        "lesson_id": "L01-01",
+        "texts": [
+          "at",
+          "sat",
+          "pat"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-WD-at",
+        "AUD-WD-sat",
+        "AUD-WD-pat"
+      ],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L01-01",
+        "block_id": "BL-L01-01-09",
+        "note": ""
+      },
+      "x_model_responses": [
+        "at, sat, pat"
+      ],
+      "x_common_errors": [
+        "A sound has no letter (missing letter)",
+        "Letters in the wrong order",
+        "A letter reversed"
+      ],
+      "x_correction_guidance": "Say the word slowly, tap one finger per sound, then write one letter (or digraph) for each tap.",
+      "x_response_mode": "on_paper_then_self_check",
+      "x_engine_note": "short_written_response is NOT implemented by the app under default B1"
+    },
+    {
+      "exercise_id": "EX-L01-01-20",
+      "type": "listen_and_select",
+      "prompt": "Which letter makes this sound?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "t"
+        },
+        {
+          "id": "o2",
+          "text": "s"
+        },
+        {
+          "id": "o3",
+          "text": "p"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o3",
+      "feedback": {
+        "correct": "Yes! The letter p makes the sound /p/, as in 'pat'.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The letter p makes the sound /p/, as in 'pat'.",
+        "hint": "Say the sound yourself, then look at each letter."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.gpc"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-01",
+      "x_phase": "assessment",
+      "x_objective_ids": [
+        "L01-01.O2"
+      ],
+      "x_instructions": "Listen. Tap the letter that makes this sound.",
+      "x_decodable_check": {
+        "lesson_id": "L01-01",
+        "texts": [],
+        "graphemes": [
+          "t",
+          "s",
+          "p"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-PH-p"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L01-01",
+        "block_id": "BL-L01-01-06",
+        "note": "Teaches p->/p/"
+      }
+    },
+    {
+      "exercise_id": "EX-L01-01-21",
+      "type": "listen_and_select",
+      "prompt": "Which word do you hear?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "sat"
+        },
+        {
+          "id": "o2",
+          "text": "sap"
+        },
+        {
+          "id": "o3",
+          "text": "pat"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o1",
+      "feedback": {
+        "correct": "Yes! You heard 'sat'. Say each sound in your head and check each letter.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "You heard 'sat'. Say each sound in your head and check each letter.",
+        "hint": "Sound out each word and compare."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "decoding.word_reading",
+        "phonemic.awareness"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-01",
+      "x_phase": "assessment",
+      "x_objective_ids": [
+        "L01-01.O3"
+      ],
+      "x_instructions": "Listen. Tap the word you hear.",
+      "x_decodable_check": {
+        "lesson_id": "L01-01",
+        "texts": [
+          "sat",
+          "sap",
+          "pat"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-WD-sat"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L01-01",
+        "block_id": "BL-L01-01-09",
+        "note": "Blending practice"
+      }
+    },
+    {
+      "exercise_id": "EX-L01-01-22",
+      "type": "single_choice",
+      "prompt": "Which word starts with the sound /t/?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "sat"
+        },
+        {
+          "id": "o2",
+          "text": "tap"
+        },
+        {
+          "id": "o3",
+          "text": "pat"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o2",
+      "feedback": {
+        "correct": "Yes! 'tap' begins with t, which says /t/.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "'tap' begins with t, which says /t/.",
+        "hint": "Sound out each word."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.gpc",
+        "decoding.word_reading"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-01",
+      "x_phase": "assessment",
+      "x_objective_ids": [
+        "L01-01.O3"
+      ],
+      "x_instructions": "Read each word. Tap the right word.",
+      "x_decodable_check": {
+        "lesson_id": "L01-01",
+        "texts": [
+          "sat",
+          "tap",
+          "pat"
+        ]
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L01-01",
+        "block_id": "BL-L01-01-09",
+        "note": "Decoding practice"
+      },
+      "x_logic": {
+        "kind": "initial",
+        "target": "/t/",
+        "expected": [
+          "tap"
+        ]
+      }
+    },
+    {
+      "exercise_id": "EX-L01-01-23",
+      "type": "fill_in",
+      "prompt": "Type the word.",
+      "options": null,
+      "items": null,
+      "accepted_answers": [
+        "sap"
+      ],
+      "answer_key": "sap",
+      "feedback": {
+        "correct": "Yes! The word is 'sap': s - a - p. One code for each sound.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The word is 'sap': s - a - p. One code for each sound.",
+        "hint": "Say the word, say each sound, then write a letter for each sound."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.encoding",
+        "writing.spelling"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-01",
+      "x_phase": "assessment",
+      "x_objective_ids": [
+        "L01-01.O4"
+      ],
+      "x_instructions": "Listen. Type the word you hear.",
+      "x_decodable_check": {
+        "lesson_id": "L01-01",
+        "texts": [
+          "sap"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-WD-sap"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L01-01",
+        "block_id": "BL-L01-01-09",
+        "note": "Encoding practice"
+      },
+      "x_case_sensitive": true,
+      "x_trim_whitespace": true
+    },
+    {
+      "exercise_id": "EX-L01-01-24",
+      "type": "single_choice",
+      "prompt": "Which word rhymes with tap?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "sap"
+        },
+        {
+          "id": "o2",
+          "text": "pat"
+        },
+        {
+          "id": "o3",
+          "text": "sat"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o1",
+      "feedback": {
+        "correct": "Yes! 'sap' and 'tap' end with the same sounds (a-p).",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "'sap' and 'tap' end with the same sounds (a-p).",
+        "hint": "Sound out each word."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.gpc",
+        "decoding.word_reading"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-01",
+      "x_phase": "assessment",
+      "x_objective_ids": [
+        "L01-01.O3"
+      ],
+      "x_instructions": "Read each word. Tap the right word.",
+      "x_decodable_check": {
+        "lesson_id": "L01-01",
+        "texts": [
+          "sap",
+          "pat",
+          "sat",
+          "tap"
+        ]
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L01-01",
+        "block_id": "BL-L01-01-09",
+        "note": "Decoding practice"
+      },
+      "x_logic": {
+        "kind": "rhyme",
+        "target": "tap",
+        "expected": [
+          "sap"
+        ]
+      }
+    }
+  ]
+}

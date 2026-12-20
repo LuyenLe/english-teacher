@@ -1,0 +1,486 @@
+{
+  "lesson_id": "L02-02",
+  "stage_id": "S02",
+  "title": "Double letters at the end: ck, ff, ll, ss, zz",
+  "order": 13,
+  "objectives": [
+    {
+      "objective_id": "L02-02.O1",
+      "text": "Know that ck, ff, ll, ss and zz are two letters that make ONE sound at the end of a short word."
+    },
+    {
+      "objective_id": "L02-02.O2",
+      "text": "Read CVC words that end in ck, ff, ll, ss or zz."
+    },
+    {
+      "objective_id": "L02-02.O3",
+      "text": "Count the sounds in these words and spell them with the right ending."
+    },
+    {
+      "objective_id": "L02-02.O4",
+      "text": "Read a story that uses these words and answer questions."
+    },
+    {
+      "objective_id": "L02-02.O5",
+      "text": "Write words with these endings and a dictated sentence."
+    }
+  ],
+  "status": "draft",
+  "content_version": "0.1.0-draft",
+  "prerequisites": [
+    "L02-01"
+  ],
+  "blocks": [
+    {
+      "block_id": "BL-L02-02-01",
+      "type": "intro",
+      "order": 1,
+      "body": "Today you learn five more digraphs. They come at the END of short words: duck, off, bell, miss, buzz.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "What you will learn",
+        "x_phase": "intro"
+      }
+    },
+    {
+      "block_id": "BL-L02-02-02",
+      "type": "exercise",
+      "order": 2,
+      "body": "Remember what you learned before.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Warm-up",
+        "x_phase": "review",
+        "exercise_ids": [
+          "EX-L02-02-01",
+          "EX-L02-02-02"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L02-02-03",
+      "type": "explanation",
+      "order": 3,
+      "body": "In a short word with one vowel, the last sound is often written with two letters: ck for /k/ (duck), and a double letter for /f/, /l/, /s/ and /z/ (off, bell, miss, buzz). The two letters make ONE sound.",
+      "examples": [
+        "duck = d - u - ck",
+        "bell = b - e - ll",
+        "miss = m - i - ss",
+        "buzz = b - u - zz",
+        "off = o - ff"
+      ],
+      "asset_refs": [],
+      "metadata": {
+        "title": "The end-of-word pattern",
+        "x_phase": "teach"
+      }
+    },
+    {
+      "block_id": "BL-L02-02-04",
+      "type": "explanation",
+      "order": 4,
+      "body": "The letters ck make the sound /k/, as in the word 'back'. How to say it: Same sound as c and k. Used right after a short vowel at the end of a word.",
+      "examples": [
+        "back"
+      ],
+      "asset_refs": [
+        "AUD-PH-ck",
+        "IMG-MOUTH-ck"
+      ],
+      "metadata": {
+        "title": "New code: ck says /k/",
+        "x_phase": "teach",
+        "x_gpc": "ck->/k/"
+      }
+    },
+    {
+      "block_id": "BL-L02-02-05",
+      "type": "explanation",
+      "order": 5,
+      "body": "The letters ff make the sound /f/, as in the word 'off'. How to say it: Same sound as f. Doubled letter, one sound, at the end of a short word.",
+      "examples": [
+        "off"
+      ],
+      "asset_refs": [
+        "AUD-PH-ff",
+        "IMG-MOUTH-ff"
+      ],
+      "metadata": {
+        "title": "New code: ff says /f/",
+        "x_phase": "teach",
+        "x_gpc": "ff->/f/"
+      }
+    },
+    {
+      "block_id": "BL-L02-02-06",
+      "type": "explanation",
+      "order": 6,
+      "body": "The letters ll make the sound /l/, as in the word 'bell'. How to say it: Same sound as l. Doubled letter, one sound, at the end of a short word.",
+      "examples": [
+        "bell"
+      ],
+      "asset_refs": [
+        "AUD-PH-ll",
+        "IMG-MOUTH-ll"
+      ],
+      "metadata": {
+        "title": "New code: ll says /l/",
+        "x_phase": "teach",
+        "x_gpc": "ll->/l/"
+      }
+    },
+    {
+      "block_id": "BL-L02-02-07",
+      "type": "explanation",
+      "order": 7,
+      "body": "The letters ss make the sound /s/, as in the word 'miss'. How to say it: Same sound as s. Doubled letter, one sound, at the end of a short word.",
+      "examples": [
+        "miss"
+      ],
+      "asset_refs": [
+        "AUD-PH-ss",
+        "IMG-MOUTH-ss"
+      ],
+      "metadata": {
+        "title": "New code: ss says /s/",
+        "x_phase": "teach",
+        "x_gpc": "ss->/s/"
+      }
+    },
+    {
+      "block_id": "BL-L02-02-08",
+      "type": "explanation",
+      "order": 8,
+      "body": "The letters zz make the sound /z/, as in the word 'buzz'. How to say it: Same sound as z. Doubled letter, one sound, at the end of a short word.",
+      "examples": [
+        "buzz"
+      ],
+      "asset_refs": [
+        "AUD-PH-zz",
+        "IMG-MOUTH-zz"
+      ],
+      "metadata": {
+        "title": "New code: zz says /z/",
+        "x_phase": "teach",
+        "x_gpc": "zz->/z/"
+      }
+    },
+    {
+      "block_id": "BL-L02-02-09",
+      "type": "audio",
+      "order": 9,
+      "body": "Listen to each word said sound by sound, then blended: back, duck, off, bell, miss, buzz.",
+      "examples": [
+        "back",
+        "duck",
+        "off",
+        "bell",
+        "miss",
+        "buzz"
+      ],
+      "asset_refs": [
+        "AUD-WD-back",
+        "AUD-WD-duck",
+        "AUD-WD-off",
+        "AUD-WD-bell",
+        "AUD-WD-miss",
+        "AUD-WD-buzz"
+      ],
+      "metadata": {
+        "title": "Listen: sounds, then the word",
+        "x_phase": "worked_example"
+      }
+    },
+    {
+      "block_id": "BL-L02-02-10",
+      "type": "example",
+      "order": 10,
+      "body": "Say each sound in order, with a short touch under each letter (or letters, for a digraph). Then slide the sounds together to say the word. To spell, do the same in reverse: say the word, say each sound, and write one letter (or digraph) for each sound.",
+      "examples": [
+        "d - u - ck  ->  duck",
+        "b - e - ll  ->  bell",
+        "m - i - ss  ->  miss",
+        "b - u - zz  ->  buzz",
+        "o - ff  ->  off"
+      ],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Worked example: blend and segment",
+        "x_phase": "worked_example"
+      }
+    },
+    {
+      "block_id": "BL-L02-02-11",
+      "type": "exercise",
+      "order": 11,
+      "body": "Try these with help. Listen, look and say the sounds.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Guided practice",
+        "x_phase": "guided",
+        "exercise_ids": [
+          "EX-L02-02-03",
+          "EX-L02-02-04",
+          "EX-L02-02-05",
+          "EX-L02-02-06",
+          "EX-L02-02-07",
+          "EX-L02-02-08"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L02-02-12",
+      "type": "exercise",
+      "order": 12,
+      "body": "Now try these by yourself.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Independent practice",
+        "x_phase": "independent",
+        "exercise_ids": [
+          "EX-L02-02-09",
+          "EX-L02-02-10",
+          "EX-L02-02-11",
+          "EX-L02-02-12",
+          "EX-L02-02-13",
+          "EX-L02-02-14",
+          "EX-L02-02-15",
+          "EX-L02-02-16"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L02-02-13",
+      "type": "example",
+      "order": 13,
+      "body": "Read the passage aloud, then check the words you found hard.",
+      "examples": [
+        "Jack has a pet duck. The duck sat on a rock. Jack got a bell. The bell is on the duck! The duck can hop on the dock. Tick, tock, tick, tock. Jack and the duck did hop, hop, hop."
+      ],
+      "asset_refs": [
+        "AUD-PS-L02-02",
+        "IMG-ILL-L02-02-01"
+      ],
+      "metadata": {
+        "title": "Read: Jack and the duck",
+        "x_phase": "reading",
+        "kind": "decodable_passage",
+        "passage": {
+          "title": "Jack and the duck",
+          "text": "Jack has a pet duck. The duck sat on a rock. Jack got a bell. The bell is on the duck! The duck can hop on the dock. Tick, tock, tick, tock. Jack and the duck did hop, hop, hop.",
+          "locale": "en-US",
+          "grapheme_scope": [
+            "a->/æ/",
+            "b->/b/",
+            "c->/k/",
+            "ck->/k/",
+            "d->/d/",
+            "e->/ɛ/",
+            "g->/ɡ/",
+            "h->/h/",
+            "i->/ɪ/",
+            "j->/dʒ/",
+            "ll->/l/",
+            "n->/n/",
+            "o->/ɑ/",
+            "p->/p/",
+            "r->/r/",
+            "s->/s/",
+            "s->/z/",
+            "t->/t/",
+            "u->/ʌ/"
+          ],
+          "new_in_this_lesson": [
+            "ck->/k/",
+            "ll->/l/"
+          ],
+          "exception_words": [
+            "a",
+            "the"
+          ],
+          "stats": {
+            "word_count": 40,
+            "unique_words": 19,
+            "sentence_count": 7,
+            "avg_words_per_sentence": 5.7,
+            "max_phonemes_in_word": 3,
+            "tricky_ratio": 0.23
+          },
+          "x_naturalness_self_assessment": "Natural and coherent for a picture-book tone; ends with a rhythmic line. Needs human judgement.",
+          "x_naturalness_review": "PENDING_HUMAN_REVIEW"
+        }
+      }
+    },
+    {
+      "block_id": "BL-L02-02-14",
+      "type": "exercise",
+      "order": 14,
+      "body": "Read, then answer.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Read the story",
+        "x_phase": "reading",
+        "exercise_ids": [
+          "EX-L02-02-17"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L02-02-15",
+      "type": "exercise",
+      "order": 15,
+      "body": "Write on paper.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Write",
+        "x_phase": "writing",
+        "exercise_ids": [
+          "EX-L02-02-18",
+          "EX-L02-02-19"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L02-02-16",
+      "type": "exercise",
+      "order": 16,
+      "body": "Five questions. Try to get at least 4 right (PROPOSAL, not decided).",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Check what you learned",
+        "x_phase": "assessment",
+        "exercise_ids": [
+          "EX-L02-02-20",
+          "EX-L02-02-21",
+          "EX-L02-02-22",
+          "EX-L02-02-23",
+          "EX-L02-02-24"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L02-02-17",
+      "type": "summary",
+      "order": 17,
+      "body": "ck, ff, ll, ss and zz are digraphs at the end of short words. Next (not yet authored): consonant blends and more digraphs.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Summary and next step",
+        "x_phase": "summary"
+      }
+    }
+  ],
+  "x_prerequisite_knowledge": "Digraphs sh, ch; counting sounds with digraphs; tricky word she; sentence writing.",
+  "x_new_knowledge": "Codes: ck->/k/, ff->/f/, ll->/l/, ss->/s/, zz->/z/ (digraphs at the end of a short word).",
+  "x_review_knowledge": "L02-01: digraphs sh and ch; sound counting.",
+  "x_approval": {
+    "state": "DRAFT",
+    "approved_by": null,
+    "origin": "AUTHORED_BY_CLAUDE_UNDER_PO_AUTHORIZATION (DR-001); not reviewed by a literacy expert"
+  },
+  "x_assessment_threshold_proposal": {
+    "exercise_ids": [
+      "EX-L02-02-20",
+      "EX-L02-02-21",
+      "EX-L02-02-22",
+      "EX-L02-02-23",
+      "EX-L02-02-24"
+    ],
+    "pass": "4 of 5",
+    "status": "PROPOSAL - mastery thresholds are an open PO decision"
+  },
+  "x_remediation_recommendation": "Wrong on choosing the ending: replay the end-of-word pattern block and compare duck/dug, bell/bed, miss/mix. Wrong on counting sounds: repeat the sound-counting work from L02-01.",
+  "x_known_gaps": [
+    "Audio and images MISSING.",
+    "The pattern is explained as a tendency ('often'); the full rules (e.g. when -ck is used, exceptions such as 'bus', 'yes', 'if') are not authored.",
+    "Consonant blends, th, qu, ng, nk are not authored (rest of Stage 02)."
+  ],
+  "x_gpc_scope": {
+    "taught_before": [
+      "s->/s/",
+      "a->/æ/",
+      "t->/t/",
+      "p->/p/",
+      "i->/ɪ/",
+      "n->/n/",
+      "m->/m/",
+      "d->/d/",
+      "g->/ɡ/",
+      "o->/ɑ/",
+      "c->/k/",
+      "k->/k/",
+      "e->/ɛ/",
+      "u->/ʌ/",
+      "r->/r/",
+      "h->/h/",
+      "b->/b/",
+      "f->/f/",
+      "l->/l/",
+      "j->/dʒ/",
+      "v->/v/",
+      "w->/w/",
+      "y->/j/",
+      "z->/z/",
+      "x->/ks/",
+      "s->/z/",
+      "sh->/ʃ/",
+      "ch->/tʃ/"
+    ],
+    "new_in_this_lesson": [
+      "ck->/k/",
+      "ff->/f/",
+      "ll->/l/",
+      "ss->/s/",
+      "zz->/z/"
+    ],
+    "tricky_words_taught_before": [
+      "I",
+      "a",
+      "be",
+      "go",
+      "he",
+      "me",
+      "no",
+      "she",
+      "the",
+      "to",
+      "was",
+      "we"
+    ],
+    "tricky_words_new": []
+  },
+  "x_exercise_ids": [
+    "EX-L02-02-01",
+    "EX-L02-02-02",
+    "EX-L02-02-03",
+    "EX-L02-02-04",
+    "EX-L02-02-05",
+    "EX-L02-02-06",
+    "EX-L02-02-07",
+    "EX-L02-02-08",
+    "EX-L02-02-09",
+    "EX-L02-02-10",
+    "EX-L02-02-11",
+    "EX-L02-02-12",
+    "EX-L02-02-13",
+    "EX-L02-02-14",
+    "EX-L02-02-15",
+    "EX-L02-02-16",
+    "EX-L02-02-17",
+    "EX-L02-02-18",
+    "EX-L02-02-19",
+    "EX-L02-02-20",
+    "EX-L02-02-21",
+    "EX-L02-02-22",
+    "EX-L02-02-23",
+    "EX-L02-02-24"
+  ]
+}

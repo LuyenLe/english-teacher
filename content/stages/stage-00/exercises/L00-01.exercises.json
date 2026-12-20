@@ -1,0 +1,792 @@
+{
+  "lesson_id": "L00-01",
+  "content_version": "0.1.0-draft",
+  "exercises": [
+    {
+      "exercise_id": "EX-L00-01-01",
+      "type": "single_choice",
+      "prompt": "Which one is print?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "a picture of a dog"
+        },
+        {
+          "id": "o2",
+          "text": "the word dog"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o2",
+      "feedback": {
+        "correct": "Yes! Print is made of letters. The word dog is print. A picture is not print.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "Print is made of letters. The word dog is print. A picture is not print.",
+        "hint": "Print is writing with letters."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "print.concepts"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L00-01",
+      "x_phase": "guided",
+      "x_objective_ids": [
+        "L00-01.O1"
+      ],
+      "x_instructions": "Tap one answer.",
+      "x_decodable_check": {
+        "lesson_id": "L00-01",
+        "texts": []
+      },
+      "x_asset_refs": [
+        "IMG-ILL-L00-01-02"
+      ],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L00-01",
+        "block_id": "BL-L00-01-02",
+        "note": "Print vs picture"
+      }
+    },
+    {
+      "exercise_id": "EX-L00-01-02",
+      "type": "single_choice",
+      "prompt": "Where do you start reading a line?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "At the left"
+        },
+        {
+          "id": "o2",
+          "text": "At the right"
+        },
+        {
+          "id": "o3",
+          "text": "In the middle"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o1",
+      "feedback": {
+        "correct": "Yes! You start at the left end of the line and move to the right.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "You start at the left end of the line and move to the right."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "print.concepts"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L00-01",
+      "x_phase": "guided",
+      "x_objective_ids": [
+        "L00-01.O2"
+      ],
+      "x_instructions": "Tap one answer.",
+      "x_decodable_check": {
+        "lesson_id": "L00-01",
+        "texts": []
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L00-01",
+        "block_id": "BL-L00-01-03",
+        "note": ""
+      }
+    },
+    {
+      "exercise_id": "EX-L00-01-03",
+      "type": "ordering",
+      "prompt": "Tap the words in reading order.",
+      "options": null,
+      "items": [
+        {
+          "id": "i1",
+          "text": "The"
+        },
+        {
+          "id": "i2",
+          "text": "dog"
+        },
+        {
+          "id": "i3",
+          "text": "sat."
+        }
+      ],
+      "accepted_answers": null,
+      "answer_key": [
+        "i1",
+        "i2",
+        "i3"
+      ],
+      "feedback": {
+        "correct": "Yes! You read from left to right: the left word first.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "You read from left to right: the left word first."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "print.concepts"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L00-01",
+      "x_phase": "guided",
+      "x_objective_ids": [
+        "L00-01.O2"
+      ],
+      "x_instructions": "Tap the words in the order you read them. You do not have to read the words; use their places.",
+      "x_decodable_check": {
+        "lesson_id": "L00-01",
+        "texts": []
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L00-01",
+        "block_id": "BL-L00-01-03",
+        "note": ""
+      },
+      "x_layout": [
+        [
+          "The",
+          "dog",
+          "sat."
+        ]
+      ],
+      "x_interaction": "tap_in_reading_order"
+    },
+    {
+      "exercise_id": "EX-L00-01-04",
+      "type": "single_choice",
+      "prompt": "Look at the line: The dog sat. Which word do you read first?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "The"
+        },
+        {
+          "id": "o2",
+          "text": "dog"
+        },
+        {
+          "id": "o3",
+          "text": "sat."
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o1",
+      "feedback": {
+        "correct": "Yes! The first word is the one on the left.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The first word is the one on the left."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "print.concepts"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L00-01",
+      "x_phase": "guided",
+      "x_objective_ids": [
+        "L00-01.O4"
+      ],
+      "x_instructions": "Tap one answer.",
+      "x_decodable_check": {
+        "lesson_id": "L00-01",
+        "texts": []
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L00-01",
+        "block_id": "BL-L00-01-05",
+        "note": ""
+      }
+    },
+    {
+      "exercise_id": "EX-L00-01-05",
+      "type": "ordering",
+      "prompt": "Tap the words in reading order.",
+      "options": null,
+      "items": [
+        {
+          "id": "i1",
+          "text": "A"
+        },
+        {
+          "id": "i2",
+          "text": "cat"
+        },
+        {
+          "id": "i3",
+          "text": "ran"
+        },
+        {
+          "id": "i4",
+          "text": "to"
+        },
+        {
+          "id": "i5",
+          "text": "the"
+        },
+        {
+          "id": "i6",
+          "text": "box."
+        }
+      ],
+      "accepted_answers": null,
+      "answer_key": [
+        "i1",
+        "i2",
+        "i3",
+        "i4",
+        "i5",
+        "i6"
+      ],
+      "feedback": {
+        "correct": "Yes! Read the top line from left to right, then go to the left of the next line.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "Read the top line from left to right, then go to the left of the next line."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "print.concepts"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L00-01",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L00-01.O2",
+        "L00-01.O3"
+      ],
+      "x_instructions": "Tap the words in the order you read them.",
+      "x_decodable_check": {
+        "lesson_id": "L00-01",
+        "texts": []
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L00-01",
+        "block_id": "BL-L00-01-05",
+        "note": ""
+      },
+      "x_layout": [
+        [
+          "A",
+          "cat",
+          "ran"
+        ],
+        [
+          "to",
+          "the",
+          "box."
+        ]
+      ],
+      "x_interaction": "tap_in_reading_order"
+    },
+    {
+      "exercise_id": "EX-L00-01-06",
+      "type": "single_choice",
+      "prompt": "You reached the end of the first line. Where do you go next?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "To the left start of the next line"
+        },
+        {
+          "id": "o2",
+          "text": "Back to the top of the first line"
+        },
+        {
+          "id": "o3",
+          "text": "To the right of the next line"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o1",
+      "feedback": {
+        "correct": "Yes! After the end of a line you sweep back to the left of the next line.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "After the end of a line you sweep back to the left of the next line."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "print.concepts"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L00-01",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L00-01.O3"
+      ],
+      "x_instructions": "Tap one answer.",
+      "x_decodable_check": {
+        "lesson_id": "L00-01",
+        "texts": []
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L00-01",
+        "block_id": "BL-L00-01-03",
+        "note": ""
+      }
+    },
+    {
+      "exercise_id": "EX-L00-01-07",
+      "type": "single_choice",
+      "prompt": "Look at the line: The dog sat on a log. Which word do you read last?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "The"
+        },
+        {
+          "id": "o2",
+          "text": "a"
+        },
+        {
+          "id": "o3",
+          "text": "log."
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o3",
+      "feedback": {
+        "correct": "Yes! The last word is on the right end of the line.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The last word is on the right end of the line."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "print.concepts"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L00-01",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L00-01.O4"
+      ],
+      "x_instructions": "Tap one answer.",
+      "x_decodable_check": {
+        "lesson_id": "L00-01",
+        "texts": []
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L00-01",
+        "block_id": "BL-L00-01-05",
+        "note": ""
+      }
+    },
+    {
+      "exercise_id": "EX-L00-01-08",
+      "type": "short_written_response",
+      "prompt": "On a printed page, draw a line under each printed line. Start on the left, go to the right, then start the next line on the left.",
+      "options": null,
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": {
+        "type": "rubric",
+        "rubric_id": "RUB-S00-DIRECTION"
+      },
+      "feedback": {
+        "correct": "Compare your writing with the checklist. Great tracking: you started on the left and moved to the right.",
+        "incorrect": "Check each line of the checklist. Look for the green dot on the left. Start there and move to the right."
+      },
+      "scoring": {
+        "method": "rubric",
+        "max_points": 3,
+        "rubric_id": "RUB-S00-DIRECTION",
+        "scored_by": "adult reviewer or learner self-check; AI may not assign the official score"
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "print.concepts",
+        "writing.prewriting"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L00-01",
+      "x_phase": "writing",
+      "x_objective_ids": [
+        "L00-01.O2",
+        "L00-01.O3"
+      ],
+      "x_instructions": "Do this on paper. A helper or you can check with the list.",
+      "x_decodable_check": {
+        "lesson_id": "L00-01",
+        "texts": []
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L00-01",
+        "block_id": "BL-L00-01-03",
+        "note": ""
+      },
+      "x_model_responses": [
+        "A line under line 1 drawn left to right, then a new line under line 2 drawn left to right"
+      ],
+      "x_common_errors": [
+        "Starting at the right",
+        "Going back to the start of the same line"
+      ],
+      "x_correction_guidance": "Put a green dot at the left of each line and ask the learner to start there.",
+      "x_response_mode": "on_paper_then_self_check",
+      "x_engine_note": "short_written_response is NOT implemented by the app under default B1"
+    },
+    {
+      "exercise_id": "EX-L00-01-09",
+      "type": "single_choice",
+      "prompt": "Which one is print?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "a picture of a cat"
+        },
+        {
+          "id": "o2",
+          "text": "the word cat"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o2",
+      "feedback": {
+        "correct": "Yes! Print is made of letters. A picture is not print.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "Print is made of letters. A picture is not print."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "print.concepts"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L00-01",
+      "x_phase": "assessment",
+      "x_objective_ids": [
+        "L00-01.O1"
+      ],
+      "x_instructions": "Tap one answer.",
+      "x_decodable_check": {
+        "lesson_id": "L00-01",
+        "texts": []
+      },
+      "x_asset_refs": [
+        "IMG-ILL-L00-01-03"
+      ],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L00-01",
+        "block_id": "BL-L00-01-02",
+        "note": ""
+      }
+    },
+    {
+      "exercise_id": "EX-L00-01-10",
+      "type": "ordering",
+      "prompt": "Tap the words in reading order.",
+      "options": null,
+      "items": [
+        {
+          "id": "i1",
+          "text": "A"
+        },
+        {
+          "id": "i2",
+          "text": "pig"
+        },
+        {
+          "id": "i3",
+          "text": "ran"
+        },
+        {
+          "id": "i4",
+          "text": "to"
+        },
+        {
+          "id": "i5",
+          "text": "a"
+        },
+        {
+          "id": "i6",
+          "text": "pen."
+        }
+      ],
+      "accepted_answers": null,
+      "answer_key": [
+        "i1",
+        "i2",
+        "i3",
+        "i4",
+        "i5",
+        "i6"
+      ],
+      "feedback": {
+        "correct": "Yes! Top line left to right, then the next line left to right.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "Top line left to right, then the next line left to right."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "print.concepts"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L00-01",
+      "x_phase": "assessment",
+      "x_objective_ids": [
+        "L00-01.O2",
+        "L00-01.O3"
+      ],
+      "x_instructions": "Tap the words in the order you read them.",
+      "x_decodable_check": {
+        "lesson_id": "L00-01",
+        "texts": []
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L00-01",
+        "block_id": "BL-L00-01-05",
+        "note": ""
+      },
+      "x_layout": [
+        [
+          "A",
+          "pig",
+          "ran"
+        ],
+        [
+          "to",
+          "a",
+          "pen."
+        ]
+      ],
+      "x_interaction": "tap_in_reading_order"
+    },
+    {
+      "exercise_id": "EX-L00-01-11",
+      "type": "single_choice",
+      "prompt": "You finished the last word on a line. What do you do?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "Go to the left start of the next line"
+        },
+        {
+          "id": "o2",
+          "text": "Stop reading"
+        },
+        {
+          "id": "o3",
+          "text": "Go back to the first line"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o1",
+      "feedback": {
+        "correct": "Yes! You sweep back to the left of the next line.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "You sweep back to the left of the next line."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "print.concepts"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L00-01",
+      "x_phase": "assessment",
+      "x_objective_ids": [
+        "L00-01.O3"
+      ],
+      "x_instructions": "Tap one answer.",
+      "x_decodable_check": {
+        "lesson_id": "L00-01",
+        "texts": []
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L00-01",
+        "block_id": "BL-L00-01-03",
+        "note": ""
+      }
+    },
+    {
+      "exercise_id": "EX-L00-01-12",
+      "type": "single_choice",
+      "prompt": "Look at the line: My cat is big. Which word do you read first?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "My"
+        },
+        {
+          "id": "o2",
+          "text": "cat"
+        },
+        {
+          "id": "o3",
+          "text": "big."
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o1",
+      "feedback": {
+        "correct": "Yes! The word on the far left is read first.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The word on the far left is read first."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "print.concepts"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L00-01",
+      "x_phase": "assessment",
+      "x_objective_ids": [
+        "L00-01.O4"
+      ],
+      "x_instructions": "Tap one answer.",
+      "x_decodable_check": {
+        "lesson_id": "L00-01",
+        "texts": []
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L00-01",
+        "block_id": "BL-L00-01-05",
+        "note": ""
+      }
+    }
+  ]
+}

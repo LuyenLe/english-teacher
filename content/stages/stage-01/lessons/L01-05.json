@@ -1,0 +1,493 @@
+{
+  "lesson_id": "L01-05",
+  "stage_id": "S01",
+  "title": "More sounds: b, f, l, j",
+  "order": 9,
+  "objectives": [
+    {
+      "objective_id": "L01-05.O1",
+      "text": "Learn the sound each new letter makes (/b/, /f/, /l/, /dʒ/): hear it, say it, and link it to a keyword word."
+    },
+    {
+      "objective_id": "L01-05.O2",
+      "text": "Choose the letter that makes a sound you hear (b, f, l, j)."
+    },
+    {
+      "objective_id": "L01-05.O3",
+      "text": "Read and spell CVC words with the letters taught so far."
+    },
+    {
+      "objective_id": "L01-05.O4",
+      "text": "Read the tricky words 'no' and 'go' and know what a comma is for."
+    },
+    {
+      "objective_id": "L01-05.O5",
+      "text": "Read a five-sentence passage and write a dictated sentence."
+    },
+    {
+      "objective_id": "L01-05.O6",
+      "text": "Form the letters b, f, l and j."
+    }
+  ],
+  "status": "draft",
+  "content_version": "0.1.0-draft",
+  "prerequisites": [
+    "L01-04"
+  ],
+  "blocks": [
+    {
+      "block_id": "BL-L01-05-01",
+      "type": "intro",
+      "order": 1,
+      "body": "Today: b, f, l, j, the tricky words 'no' and 'go', and the comma.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "What you will learn",
+        "x_phase": "intro"
+      }
+    },
+    {
+      "block_id": "BL-L01-05-02",
+      "type": "exercise",
+      "order": 2,
+      "body": "Remember what you learned before.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Warm-up",
+        "x_phase": "review",
+        "exercise_ids": [
+          "EX-L01-05-01",
+          "EX-L01-05-02"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L01-05-03",
+      "type": "explanation",
+      "order": 3,
+      "body": "The letter b makes the sound /b/, as in the word 'bat'. How to say it: Lips together, voiced pop. Clip it.",
+      "examples": [
+        "bat"
+      ],
+      "asset_refs": [
+        "AUD-PH-b",
+        "IMG-MOUTH-b"
+      ],
+      "metadata": {
+        "title": "New code: b says /b/",
+        "x_phase": "teach",
+        "x_gpc": "b->/b/"
+      }
+    },
+    {
+      "block_id": "BL-L01-05-04",
+      "type": "explanation",
+      "order": 4,
+      "body": "The letter f makes the sound /f/, as in the word 'fan'. How to say it: Top teeth rest on the bottom lip, blow air. No voice. Can be held.",
+      "examples": [
+        "fan"
+      ],
+      "asset_refs": [
+        "AUD-PH-f",
+        "IMG-MOUTH-f"
+      ],
+      "metadata": {
+        "title": "New code: f says /f/",
+        "x_phase": "teach",
+        "x_gpc": "f->/f/"
+      }
+    },
+    {
+      "block_id": "BL-L01-05-05",
+      "type": "explanation",
+      "order": 5,
+      "body": "The letter l makes the sound /l/, as in the word 'lap'. How to say it: Tongue tip behind the top teeth, voice flows around the sides. Can be held.",
+      "examples": [
+        "lap"
+      ],
+      "asset_refs": [
+        "AUD-PH-l",
+        "IMG-MOUTH-l"
+      ],
+      "metadata": {
+        "title": "New code: l says /l/",
+        "x_phase": "teach",
+        "x_gpc": "l->/l/"
+      }
+    },
+    {
+      "block_id": "BL-L01-05-06",
+      "type": "explanation",
+      "order": 6,
+      "body": "The letter j makes the sound /dʒ/, as in the word 'jam'. How to say it: Tongue touches the roof then releases, lips slightly rounded, voiced. Clip it.",
+      "examples": [
+        "jam"
+      ],
+      "asset_refs": [
+        "AUD-PH-j",
+        "IMG-MOUTH-j"
+      ],
+      "metadata": {
+        "title": "New code: j says /dʒ/",
+        "x_phase": "teach",
+        "x_gpc": "j->/dʒ/"
+      }
+    },
+    {
+      "block_id": "BL-L01-05-07",
+      "type": "image",
+      "order": 7,
+      "body": "Say the cue while you write. Cues: b: Start at the top. Draw a straight line down. Go back up the line to the middle, then draw a round bump to the right and back to the line. / f: Start on the right near the top. Curve over to the left and go straight down. Lift your pencil. Draw a short line across the middle. / l: Start at the top. Draw one straight line down. / j: Start just below the top. Draw a straight line down past the line and hook to the left. Lift your pencil. Add a dot above.",
+      "examples": [],
+      "asset_refs": [
+        "IMG-FORM-b",
+        "IMG-FORM-f",
+        "IMG-FORM-l",
+        "IMG-FORM-j"
+      ],
+      "metadata": {
+        "title": "How to write the letters",
+        "x_phase": "teach"
+      }
+    },
+    {
+      "block_id": "BL-L01-05-08",
+      "type": "explanation",
+      "order": 8,
+      "body": "Some words have a part that does not follow the codes you know yet. We mark that part and learn the whole word by heart. Learn: no, go.",
+      "examples": [
+        "no  /noʊ/  - o says its name /oʊ/; learn the whole word.",
+        "go  /ɡoʊ/  - o says its name /oʊ/; learn the whole word."
+      ],
+      "asset_refs": [
+        "AUD-WD-no",
+        "AUD-WD-go"
+      ],
+      "metadata": {
+        "title": "Tricky words",
+        "x_phase": "teach",
+        "x_tricky_words": [
+          "no",
+          "go"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L01-05-09",
+      "type": "explanation",
+      "order": 9,
+      "body": "A comma (,) is a small mark. It shows a short pause. We use commas between things in a list, and after a word like 'yes' or 'no'.",
+      "examples": [
+        "a bun, a jug, and a bag"
+      ],
+      "asset_refs": [],
+      "metadata": {
+        "title": "The comma",
+        "x_phase": "teach",
+        "x_punctuation": ","
+      }
+    },
+    {
+      "block_id": "BL-L01-05-10",
+      "type": "audio",
+      "order": 10,
+      "body": "Listen to each word said sound by sound, then blended: bat, fan, lap, jam, big, jug.",
+      "examples": [
+        "bat",
+        "fan",
+        "lap",
+        "jam",
+        "big",
+        "jug"
+      ],
+      "asset_refs": [
+        "AUD-WD-bat",
+        "AUD-WD-fan",
+        "AUD-WD-lap",
+        "AUD-WD-jam",
+        "AUD-WD-big",
+        "AUD-WD-jug"
+      ],
+      "metadata": {
+        "title": "Listen: sounds, then the word",
+        "x_phase": "worked_example"
+      }
+    },
+    {
+      "block_id": "BL-L01-05-11",
+      "type": "example",
+      "order": 11,
+      "body": "Say each sound in order, with a short touch under each letter (or letters, for a digraph). Then slide the sounds together to say the word. To spell, do the same in reverse: say the word, say each sound, and write one letter (or digraph) for each sound.",
+      "examples": [
+        "b - i - g  ->  big",
+        "f - u - n  ->  fun",
+        "l - a - p  ->  lap",
+        "j - e - t  ->  jet"
+      ],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Worked example: blend and segment",
+        "x_phase": "worked_example"
+      }
+    },
+    {
+      "block_id": "BL-L01-05-12",
+      "type": "exercise",
+      "order": 12,
+      "body": "Try these with help. Listen, look and say the sounds.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Guided practice",
+        "x_phase": "guided",
+        "exercise_ids": [
+          "EX-L01-05-03",
+          "EX-L01-05-04",
+          "EX-L01-05-05",
+          "EX-L01-05-06",
+          "EX-L01-05-07",
+          "EX-L01-05-08",
+          "EX-L01-05-09",
+          "EX-L01-05-10"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L01-05-13",
+      "type": "exercise",
+      "order": 13,
+      "body": "Now try these by yourself.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Independent practice",
+        "x_phase": "independent",
+        "exercise_ids": [
+          "EX-L01-05-11",
+          "EX-L01-05-12",
+          "EX-L01-05-13",
+          "EX-L01-05-14",
+          "EX-L01-05-15",
+          "EX-L01-05-16",
+          "EX-L01-05-17",
+          "EX-L01-05-18",
+          "EX-L01-05-19"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L01-05-14",
+      "type": "example",
+      "order": 14,
+      "body": "Read the passage aloud, then check the words you found hard.",
+      "examples": [
+        "Jen and Jim go to a log. Jim got a big bag. Jen got a bun, a jug, and the jam. Jen and Jim sat on the log. A bug sat on the jam!"
+      ],
+      "asset_refs": [
+        "AUD-PS-L01-05",
+        "IMG-ILL-L01-05-01"
+      ],
+      "metadata": {
+        "title": "Read: A bug on the jam",
+        "x_phase": "reading",
+        "kind": "decodable_passage",
+        "passage": {
+          "title": "A bug on the jam",
+          "text": "Jen and Jim go to a log. Jim got a big bag. Jen got a bun, a jug, and the jam. Jen and Jim sat on the log. A bug sat on the jam!",
+          "locale": "en-US",
+          "grapheme_scope": [
+            "a->/æ/",
+            "b->/b/",
+            "d->/d/",
+            "e->/ɛ/",
+            "g->/ɡ/",
+            "i->/ɪ/",
+            "j->/dʒ/",
+            "l->/l/",
+            "m->/m/",
+            "n->/n/",
+            "o->/ɑ/",
+            "s->/s/",
+            "t->/t/",
+            "u->/ʌ/"
+          ],
+          "new_in_this_lesson": [
+            "b->/b/",
+            "j->/dʒ/",
+            "l->/l/"
+          ],
+          "exception_words": [
+            "a",
+            "go",
+            "the",
+            "to"
+          ],
+          "stats": {
+            "word_count": 34,
+            "unique_words": 17,
+            "sentence_count": 5,
+            "avg_words_per_sentence": 6.8,
+            "max_phonemes_in_word": 3,
+            "tricky_ratio": 0.29
+          },
+          "x_naturalness_self_assessment": "Natural and coherent: a small picnic with a funny ending. Needs human judgement.",
+          "x_naturalness_review": "PENDING_HUMAN_REVIEW"
+        }
+      }
+    },
+    {
+      "block_id": "BL-L01-05-15",
+      "type": "exercise",
+      "order": 15,
+      "body": "Read, then answer.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Read the passage",
+        "x_phase": "reading",
+        "exercise_ids": [
+          "EX-L01-05-20"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L01-05-16",
+      "type": "exercise",
+      "order": 16,
+      "body": "Write on paper.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Write",
+        "x_phase": "writing",
+        "exercise_ids": [
+          "EX-L01-05-21",
+          "EX-L01-05-22",
+          "EX-L01-05-23"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L01-05-17",
+      "type": "exercise",
+      "order": 17,
+      "body": "Five questions. Try to get at least 4 right (PROPOSAL, not decided).",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Check what you learned",
+        "x_phase": "assessment",
+        "exercise_ids": [
+          "EX-L01-05-24",
+          "EX-L01-05-25",
+          "EX-L01-05-26",
+          "EX-L01-05-27",
+          "EX-L01-05-28"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L01-05-18",
+      "type": "summary",
+      "order": 18,
+      "body": "You know b, f, l, j, the tricky words no and go, and the comma. Next: v, w, y, z, x.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Summary and next step",
+        "x_phase": "summary"
+      }
+    }
+  ],
+  "x_prerequisite_knowledge": "Codes through e u r h; tricky words a, I, the, to; sentence dictation.",
+  "x_new_knowledge": "Codes: b->/b/, f->/f/, l->/l/, j->/dʒ/. Tricky words: no, go. Punctuation: comma (reading).",
+  "x_review_knowledge": "L01-04: e u r h; the tricky word 'to'.",
+  "x_approval": {
+    "state": "DRAFT",
+    "approved_by": null,
+    "origin": "AUTHORED_BY_CLAUDE_UNDER_PO_AUTHORIZATION (DR-001); not reviewed by a literacy expert"
+  },
+  "x_assessment_threshold_proposal": {
+    "exercise_ids": [
+      "EX-L01-05-24",
+      "EX-L01-05-25",
+      "EX-L01-05-26",
+      "EX-L01-05-27",
+      "EX-L01-05-28"
+    ],
+    "pass": "4 of 5",
+    "status": "PROPOSAL - mastery thresholds are an open PO decision"
+  },
+  "x_remediation_recommendation": "Wrong on b vs d or b vs p: replay the new-code block for b and the formation block; practise with letter tiles. Wrong on tricky words: repeat the tricky-word block.",
+  "x_known_gaps": [
+    "Audio and images MISSING."
+  ],
+  "x_gpc_scope": {
+    "taught_before": [
+      "s->/s/",
+      "a->/æ/",
+      "t->/t/",
+      "p->/p/",
+      "i->/ɪ/",
+      "n->/n/",
+      "m->/m/",
+      "d->/d/",
+      "g->/ɡ/",
+      "o->/ɑ/",
+      "c->/k/",
+      "k->/k/",
+      "e->/ɛ/",
+      "u->/ʌ/",
+      "r->/r/",
+      "h->/h/"
+    ],
+    "new_in_this_lesson": [
+      "b->/b/",
+      "f->/f/",
+      "l->/l/",
+      "j->/dʒ/"
+    ],
+    "tricky_words_taught_before": [
+      "I",
+      "a",
+      "the",
+      "to"
+    ],
+    "tricky_words_new": [
+      "go",
+      "no"
+    ]
+  },
+  "x_exercise_ids": [
+    "EX-L01-05-01",
+    "EX-L01-05-02",
+    "EX-L01-05-03",
+    "EX-L01-05-04",
+    "EX-L01-05-05",
+    "EX-L01-05-06",
+    "EX-L01-05-07",
+    "EX-L01-05-08",
+    "EX-L01-05-09",
+    "EX-L01-05-10",
+    "EX-L01-05-11",
+    "EX-L01-05-12",
+    "EX-L01-05-13",
+    "EX-L01-05-14",
+    "EX-L01-05-15",
+    "EX-L01-05-16",
+    "EX-L01-05-17",
+    "EX-L01-05-18",
+    "EX-L01-05-19",
+    "EX-L01-05-20",
+    "EX-L01-05-21",
+    "EX-L01-05-22",
+    "EX-L01-05-23",
+    "EX-L01-05-24",
+    "EX-L01-05-25",
+    "EX-L01-05-26",
+    "EX-L01-05-27",
+    "EX-L01-05-28"
+  ]
+}

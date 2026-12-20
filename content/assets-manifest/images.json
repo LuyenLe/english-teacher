@@ -1,0 +1,1433 @@
+{
+  "status": "all MISSING - no image exists",
+  "assets": [
+    {
+      "asset_id": "IMG-FORM-a",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "a",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "letter_formation",
+      "x_script_or_description": "Static stroke-order diagram for lower-case 'a' with numbered arrows and start dot.",
+      "x_notes": "Alt text = the formation cue in letter_formation.json.",
+      "x_used_by": [
+        "L00-03",
+        "L01-01"
+      ]
+    },
+    {
+      "asset_id": "IMG-FORM-b",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "b",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "letter_formation",
+      "x_script_or_description": "Static stroke-order diagram for lower-case 'b' with numbered arrows and start dot.",
+      "x_notes": "Alt text = the formation cue in letter_formation.json.",
+      "x_used_by": [
+        "L00-03",
+        "L01-05"
+      ]
+    },
+    {
+      "asset_id": "IMG-FORM-c",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "c",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "letter_formation",
+      "x_script_or_description": "Static stroke-order diagram for lower-case 'c' with numbered arrows and start dot.",
+      "x_notes": "Alt text = the formation cue in letter_formation.json.",
+      "x_used_by": [
+        "L00-03",
+        "L01-03"
+      ]
+    },
+    {
+      "asset_id": "IMG-FORM-d",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "d",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "letter_formation",
+      "x_script_or_description": "Static stroke-order diagram for lower-case 'd' with numbered arrows and start dot.",
+      "x_notes": "Alt text = the formation cue in letter_formation.json.",
+      "x_used_by": [
+        "L00-03",
+        "L01-02"
+      ]
+    },
+    {
+      "asset_id": "IMG-FORM-e",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "e",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "letter_formation",
+      "x_script_or_description": "Static stroke-order diagram for lower-case 'e' with numbered arrows and start dot.",
+      "x_notes": "Alt text = the formation cue in letter_formation.json.",
+      "x_used_by": [
+        "L01-04"
+      ]
+    },
+    {
+      "asset_id": "IMG-FORM-f",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "f",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "letter_formation",
+      "x_script_or_description": "Static stroke-order diagram for lower-case 'f' with numbered arrows and start dot.",
+      "x_notes": "Alt text = the formation cue in letter_formation.json.",
+      "x_used_by": [
+        "L01-05"
+      ]
+    },
+    {
+      "asset_id": "IMG-FORM-g",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "g",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "letter_formation",
+      "x_script_or_description": "Static stroke-order diagram for lower-case 'g' with numbered arrows and start dot.",
+      "x_notes": "Alt text = the formation cue in letter_formation.json.",
+      "x_used_by": [
+        "L01-03"
+      ]
+    },
+    {
+      "asset_id": "IMG-FORM-h",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "h",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "letter_formation",
+      "x_script_or_description": "Static stroke-order diagram for lower-case 'h' with numbered arrows and start dot.",
+      "x_notes": "Alt text = the formation cue in letter_formation.json.",
+      "x_used_by": [
+        "L01-04"
+      ]
+    },
+    {
+      "asset_id": "IMG-FORM-i",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "i",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "letter_formation",
+      "x_script_or_description": "Static stroke-order diagram for lower-case 'i' with numbered arrows and start dot.",
+      "x_notes": "Alt text = the formation cue in letter_formation.json.",
+      "x_used_by": [
+        "L01-02"
+      ]
+    },
+    {
+      "asset_id": "IMG-FORM-j",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "j",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "letter_formation",
+      "x_script_or_description": "Static stroke-order diagram for lower-case 'j' with numbered arrows and start dot.",
+      "x_notes": "Alt text = the formation cue in letter_formation.json.",
+      "x_used_by": [
+        "L01-05"
+      ]
+    },
+    {
+      "asset_id": "IMG-FORM-k",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "k",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "letter_formation",
+      "x_script_or_description": "Static stroke-order diagram for lower-case 'k' with numbered arrows and start dot.",
+      "x_notes": "Alt text = the formation cue in letter_formation.json.",
+      "x_used_by": [
+        "L01-03"
+      ]
+    },
+    {
+      "asset_id": "IMG-FORM-l",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "l",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "letter_formation",
+      "x_script_or_description": "Static stroke-order diagram for lower-case 'l' with numbered arrows and start dot.",
+      "x_notes": "Alt text = the formation cue in letter_formation.json.",
+      "x_used_by": [
+        "L01-05"
+      ]
+    },
+    {
+      "asset_id": "IMG-FORM-m",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "m",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "letter_formation",
+      "x_script_or_description": "Static stroke-order diagram for lower-case 'm' with numbered arrows and start dot.",
+      "x_notes": "Alt text = the formation cue in letter_formation.json.",
+      "x_used_by": [
+        "L01-02"
+      ]
+    },
+    {
+      "asset_id": "IMG-FORM-n",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "n",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "letter_formation",
+      "x_script_or_description": "Static stroke-order diagram for lower-case 'n' with numbered arrows and start dot.",
+      "x_notes": "Alt text = the formation cue in letter_formation.json.",
+      "x_used_by": [
+        "L00-04",
+        "L01-02"
+      ]
+    },
+    {
+      "asset_id": "IMG-FORM-o",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "o",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "letter_formation",
+      "x_script_or_description": "Static stroke-order diagram for lower-case 'o' with numbered arrows and start dot.",
+      "x_notes": "Alt text = the formation cue in letter_formation.json.",
+      "x_used_by": [
+        "L01-03"
+      ]
+    },
+    {
+      "asset_id": "IMG-FORM-p",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "p",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "letter_formation",
+      "x_script_or_description": "Static stroke-order diagram for lower-case 'p' with numbered arrows and start dot.",
+      "x_notes": "Alt text = the formation cue in letter_formation.json.",
+      "x_used_by": [
+        "L00-04",
+        "L01-01"
+      ]
+    },
+    {
+      "asset_id": "IMG-FORM-r",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "r",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "letter_formation",
+      "x_script_or_description": "Static stroke-order diagram for lower-case 'r' with numbered arrows and start dot.",
+      "x_notes": "Alt text = the formation cue in letter_formation.json.",
+      "x_used_by": [
+        "L01-04"
+      ]
+    },
+    {
+      "asset_id": "IMG-FORM-s",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "s",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "letter_formation",
+      "x_script_or_description": "Static stroke-order diagram for lower-case 's' with numbered arrows and start dot.",
+      "x_notes": "Alt text = the formation cue in letter_formation.json.",
+      "x_used_by": [
+        "L00-04",
+        "L01-01"
+      ]
+    },
+    {
+      "asset_id": "IMG-FORM-t",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "t",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "letter_formation",
+      "x_script_or_description": "Static stroke-order diagram for lower-case 't' with numbered arrows and start dot.",
+      "x_notes": "Alt text = the formation cue in letter_formation.json.",
+      "x_used_by": [
+        "L00-04",
+        "L01-01"
+      ]
+    },
+    {
+      "asset_id": "IMG-FORM-u",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "u",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "letter_formation",
+      "x_script_or_description": "Static stroke-order diagram for lower-case 'u' with numbered arrows and start dot.",
+      "x_notes": "Alt text = the formation cue in letter_formation.json.",
+      "x_used_by": [
+        "L01-04"
+      ]
+    },
+    {
+      "asset_id": "IMG-FORM-v",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "v",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "letter_formation",
+      "x_script_or_description": "Static stroke-order diagram for lower-case 'v' with numbered arrows and start dot.",
+      "x_notes": "Alt text = the formation cue in letter_formation.json.",
+      "x_used_by": [
+        "L01-06"
+      ]
+    },
+    {
+      "asset_id": "IMG-FORM-w",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "w",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "letter_formation",
+      "x_script_or_description": "Static stroke-order diagram for lower-case 'w' with numbered arrows and start dot.",
+      "x_notes": "Alt text = the formation cue in letter_formation.json.",
+      "x_used_by": [
+        "L01-06"
+      ]
+    },
+    {
+      "asset_id": "IMG-FORM-x",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "x",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "letter_formation",
+      "x_script_or_description": "Static stroke-order diagram for lower-case 'x' with numbered arrows and start dot.",
+      "x_notes": "Alt text = the formation cue in letter_formation.json.",
+      "x_used_by": [
+        "L01-06"
+      ]
+    },
+    {
+      "asset_id": "IMG-FORM-y",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "y",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "letter_formation",
+      "x_script_or_description": "Static stroke-order diagram for lower-case 'y' with numbered arrows and start dot.",
+      "x_notes": "Alt text = the formation cue in letter_formation.json.",
+      "x_used_by": [
+        "L01-06"
+      ]
+    },
+    {
+      "asset_id": "IMG-FORM-z",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "z",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "letter_formation",
+      "x_script_or_description": "Static stroke-order diagram for lower-case 'z' with numbered arrows and start dot.",
+      "x_notes": "Alt text = the formation cue in letter_formation.json.",
+      "x_used_by": [
+        "L01-06"
+      ]
+    },
+    {
+      "asset_id": "IMG-ILL-L00-01-01",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "Two printed lines with a green start dot at the left end of each line and arrows showing left-to-right, then down-and-back to the left of the next line. The print itself is exposure text only.",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "illustration",
+      "x_script_or_description": "Two printed lines with a green start dot at the left end of each line and arrows showing left-to-right, then down-and-back to the left of the next line. The print itself is exposure text only.",
+      "x_notes": "Illustration must support meaning only; no text in picture.",
+      "x_used_by": [
+        "L00-01"
+      ]
+    },
+    {
+      "asset_id": "IMG-ILL-L00-01-02",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "A simple line picture of a dog, no text",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "illustration",
+      "x_script_or_description": "A simple line picture of a dog, no text",
+      "x_notes": "Illustration must support meaning only; no text in picture.",
+      "x_used_by": [
+        "L00-01"
+      ]
+    },
+    {
+      "asset_id": "IMG-ILL-L00-01-03",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "A simple line picture of a cat, no text",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "illustration",
+      "x_script_or_description": "A simple line picture of a cat, no text",
+      "x_notes": "Illustration must support meaning only; no text in picture.",
+      "x_used_by": [
+        "L00-01"
+      ]
+    },
+    {
+      "asset_id": "IMG-ILL-L00-02-01",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "Four stroke models with start dots and arrows: vertical line down, horizontal line to the right, anticlockwise circle, slanted line down.",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "illustration",
+      "x_script_or_description": "Four stroke models with start dots and arrows: vertical line down, horizontal line to the right, anticlockwise circle, slanted line down.",
+      "x_notes": "Illustration must support meaning only; no text in picture.",
+      "x_used_by": [
+        "L00-02"
+      ]
+    },
+    {
+      "asset_id": "IMG-ILL-L01-01-01",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "A child called Pat sitting on a mat",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "illustration",
+      "x_script_or_description": "A child called Pat sitting on a mat",
+      "x_notes": "Illustration must support meaning only; no text in picture.",
+      "x_used_by": [
+        "L01-01"
+      ]
+    },
+    {
+      "asset_id": "IMG-ILL-L01-02-01",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "Four small scenes: Tim in a tin, Pam in a pan, Dad in a pit, Dan asleep",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "illustration",
+      "x_script_or_description": "Four small scenes: Tim in a tin, Pam in a pan, Dad in a pit, Dan asleep",
+      "x_notes": "Illustration must support meaning only; no text in picture.",
+      "x_used_by": [
+        "L01-02"
+      ]
+    },
+    {
+      "asset_id": "IMG-ILL-L01-03-01",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "Tom with a cat on a mat, a dog digging, and a cot",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "illustration",
+      "x_script_or_description": "Tom with a cat on a mat, a dog digging, and a cot",
+      "x_notes": "Illustration must support meaning only; no text in picture.",
+      "x_used_by": [
+        "L01-03"
+      ]
+    },
+    {
+      "asset_id": "IMG-ILL-L01-04-01",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "Ted holding a hen, then both sitting on a rug",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "illustration",
+      "x_script_or_description": "Ted holding a hen, then both sitting on a rug",
+      "x_notes": "Illustration must support meaning only; no text in picture.",
+      "x_used_by": [
+        "L01-04"
+      ]
+    },
+    {
+      "asset_id": "IMG-ILL-L01-05-01",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "Jen and Jim on a log with a bag, a bun, a jug and jam; a bug on the jam",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "illustration",
+      "x_script_or_description": "Jen and Jim on a log with a bag, a bun, a jug and jam; a bug on the jam",
+      "x_notes": "Illustration must support meaning only; no text in picture.",
+      "x_used_by": [
+        "L01-05"
+      ]
+    },
+    {
+      "asset_id": "IMG-ILL-L01-06-01",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "Wes with a fox, the fox in a box, then Wes, Zed and the fox in a van",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "illustration",
+      "x_script_or_description": "Wes with a fox, the fox in a box, then Wes, Zed and the fox in a van",
+      "x_notes": "Illustration must support meaning only; no text in picture.",
+      "x_used_by": [
+        "L01-06"
+      ]
+    },
+    {
+      "asset_id": "IMG-ILL-L01-07-01",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "Tom and his dog Rex: Rex in the mud, Tom upset, Rex in a tub, then both on a rug",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "illustration",
+      "x_script_or_description": "Tom and his dog Rex: Rex in the mud, Tom upset, Rex in a tub, then both on a rug",
+      "x_notes": "Illustration must support meaning only; no text in picture.",
+      "x_used_by": [
+        "L01-07"
+      ]
+    },
+    {
+      "asset_id": "IMG-ILL-L02-01-01",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "Chad and Mom at a shop with a pet fish and a dish; then in a van",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "illustration",
+      "x_script_or_description": "Chad and Mom at a shop with a pet fish and a dish; then in a van",
+      "x_notes": "Illustration must support meaning only; no text in picture.",
+      "x_used_by": [
+        "L02-01"
+      ]
+    },
+    {
+      "asset_id": "IMG-ILL-L02-02-01",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "Jack with a duck wearing a bell, on a rock, then hopping on a dock",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "illustration",
+      "x_script_or_description": "Jack with a duck wearing a bell, on a rock, then hopping on a dock",
+      "x_notes": "Illustration must support meaning only; no text in picture.",
+      "x_used_by": [
+        "L02-02"
+      ]
+    },
+    {
+      "asset_id": "IMG-MOUTH-a",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "a",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "mouth_position",
+      "x_script_or_description": "Static side-view mouth/tongue position for the sound of 'a'.",
+      "x_notes": "Needs phonetics/speech-language specialist review.",
+      "x_used_by": [
+        "L01-01"
+      ]
+    },
+    {
+      "asset_id": "IMG-MOUTH-b",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "b",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "mouth_position",
+      "x_script_or_description": "Static side-view mouth/tongue position for the sound of 'b'.",
+      "x_notes": "Needs phonetics/speech-language specialist review.",
+      "x_used_by": [
+        "L01-05"
+      ]
+    },
+    {
+      "asset_id": "IMG-MOUTH-c",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "c",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "mouth_position",
+      "x_script_or_description": "Static side-view mouth/tongue position for the sound of 'c'.",
+      "x_notes": "Needs phonetics/speech-language specialist review.",
+      "x_used_by": [
+        "L01-03"
+      ]
+    },
+    {
+      "asset_id": "IMG-MOUTH-ch",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "ch",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "mouth_position",
+      "x_script_or_description": "Static side-view mouth/tongue position for the sound of 'ch'.",
+      "x_notes": "Needs phonetics/speech-language specialist review.",
+      "x_used_by": [
+        "L02-01"
+      ]
+    },
+    {
+      "asset_id": "IMG-MOUTH-ck",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "ck",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "mouth_position",
+      "x_script_or_description": "Static side-view mouth/tongue position for the sound of 'ck'.",
+      "x_notes": "Needs phonetics/speech-language specialist review.",
+      "x_used_by": [
+        "L02-02"
+      ]
+    },
+    {
+      "asset_id": "IMG-MOUTH-d",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "d",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "mouth_position",
+      "x_script_or_description": "Static side-view mouth/tongue position for the sound of 'd'.",
+      "x_notes": "Needs phonetics/speech-language specialist review.",
+      "x_used_by": [
+        "L01-02"
+      ]
+    },
+    {
+      "asset_id": "IMG-MOUTH-e",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "e",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "mouth_position",
+      "x_script_or_description": "Static side-view mouth/tongue position for the sound of 'e'.",
+      "x_notes": "Needs phonetics/speech-language specialist review.",
+      "x_used_by": [
+        "L01-04"
+      ]
+    },
+    {
+      "asset_id": "IMG-MOUTH-f",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "f",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "mouth_position",
+      "x_script_or_description": "Static side-view mouth/tongue position for the sound of 'f'.",
+      "x_notes": "Needs phonetics/speech-language specialist review.",
+      "x_used_by": [
+        "L01-05"
+      ]
+    },
+    {
+      "asset_id": "IMG-MOUTH-ff",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "ff",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "mouth_position",
+      "x_script_or_description": "Static side-view mouth/tongue position for the sound of 'ff'.",
+      "x_notes": "Needs phonetics/speech-language specialist review.",
+      "x_used_by": [
+        "L02-02"
+      ]
+    },
+    {
+      "asset_id": "IMG-MOUTH-g",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "g",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "mouth_position",
+      "x_script_or_description": "Static side-view mouth/tongue position for the sound of 'g'.",
+      "x_notes": "Needs phonetics/speech-language specialist review.",
+      "x_used_by": [
+        "L01-03"
+      ]
+    },
+    {
+      "asset_id": "IMG-MOUTH-h",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "h",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "mouth_position",
+      "x_script_or_description": "Static side-view mouth/tongue position for the sound of 'h'.",
+      "x_notes": "Needs phonetics/speech-language specialist review.",
+      "x_used_by": [
+        "L01-04"
+      ]
+    },
+    {
+      "asset_id": "IMG-MOUTH-i",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "i",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "mouth_position",
+      "x_script_or_description": "Static side-view mouth/tongue position for the sound of 'i'.",
+      "x_notes": "Needs phonetics/speech-language specialist review.",
+      "x_used_by": [
+        "L01-02"
+      ]
+    },
+    {
+      "asset_id": "IMG-MOUTH-j",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "j",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "mouth_position",
+      "x_script_or_description": "Static side-view mouth/tongue position for the sound of 'j'.",
+      "x_notes": "Needs phonetics/speech-language specialist review.",
+      "x_used_by": [
+        "L01-05"
+      ]
+    },
+    {
+      "asset_id": "IMG-MOUTH-k",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "k",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "mouth_position",
+      "x_script_or_description": "Static side-view mouth/tongue position for the sound of 'k'.",
+      "x_notes": "Needs phonetics/speech-language specialist review.",
+      "x_used_by": [
+        "L01-03"
+      ]
+    },
+    {
+      "asset_id": "IMG-MOUTH-l",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "l",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "mouth_position",
+      "x_script_or_description": "Static side-view mouth/tongue position for the sound of 'l'.",
+      "x_notes": "Needs phonetics/speech-language specialist review.",
+      "x_used_by": [
+        "L01-05"
+      ]
+    },
+    {
+      "asset_id": "IMG-MOUTH-ll",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "ll",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "mouth_position",
+      "x_script_or_description": "Static side-view mouth/tongue position for the sound of 'll'.",
+      "x_notes": "Needs phonetics/speech-language specialist review.",
+      "x_used_by": [
+        "L02-02"
+      ]
+    },
+    {
+      "asset_id": "IMG-MOUTH-m",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "m",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "mouth_position",
+      "x_script_or_description": "Static side-view mouth/tongue position for the sound of 'm'.",
+      "x_notes": "Needs phonetics/speech-language specialist review.",
+      "x_used_by": [
+        "L01-02"
+      ]
+    },
+    {
+      "asset_id": "IMG-MOUTH-n",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "n",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "mouth_position",
+      "x_script_or_description": "Static side-view mouth/tongue position for the sound of 'n'.",
+      "x_notes": "Needs phonetics/speech-language specialist review.",
+      "x_used_by": [
+        "L01-02"
+      ]
+    },
+    {
+      "asset_id": "IMG-MOUTH-o",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "o",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "mouth_position",
+      "x_script_or_description": "Static side-view mouth/tongue position for the sound of 'o'.",
+      "x_notes": "Needs phonetics/speech-language specialist review.",
+      "x_used_by": [
+        "L01-03"
+      ]
+    },
+    {
+      "asset_id": "IMG-MOUTH-p",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "p",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "mouth_position",
+      "x_script_or_description": "Static side-view mouth/tongue position for the sound of 'p'.",
+      "x_notes": "Needs phonetics/speech-language specialist review.",
+      "x_used_by": [
+        "L01-01"
+      ]
+    },
+    {
+      "asset_id": "IMG-MOUTH-r",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "r",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "mouth_position",
+      "x_script_or_description": "Static side-view mouth/tongue position for the sound of 'r'.",
+      "x_notes": "Needs phonetics/speech-language specialist review.",
+      "x_used_by": [
+        "L01-04"
+      ]
+    },
+    {
+      "asset_id": "IMG-MOUTH-s",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "s",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "mouth_position",
+      "x_script_or_description": "Static side-view mouth/tongue position for the sound of 's'.",
+      "x_notes": "Needs phonetics/speech-language specialist review.",
+      "x_used_by": [
+        "L01-01"
+      ]
+    },
+    {
+      "asset_id": "IMG-MOUTH-s-z",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "s-z",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "mouth_position",
+      "x_script_or_description": "Static side-view mouth/tongue position for the sound of 's-z'.",
+      "x_notes": "Needs phonetics/speech-language specialist review.",
+      "x_used_by": [
+        "L01-07"
+      ]
+    },
+    {
+      "asset_id": "IMG-MOUTH-sh",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "sh",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "mouth_position",
+      "x_script_or_description": "Static side-view mouth/tongue position for the sound of 'sh'.",
+      "x_notes": "Needs phonetics/speech-language specialist review.",
+      "x_used_by": [
+        "L02-01"
+      ]
+    },
+    {
+      "asset_id": "IMG-MOUTH-ss",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "ss",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "mouth_position",
+      "x_script_or_description": "Static side-view mouth/tongue position for the sound of 'ss'.",
+      "x_notes": "Needs phonetics/speech-language specialist review.",
+      "x_used_by": [
+        "L02-02"
+      ]
+    },
+    {
+      "asset_id": "IMG-MOUTH-t",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "t",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "mouth_position",
+      "x_script_or_description": "Static side-view mouth/tongue position for the sound of 't'.",
+      "x_notes": "Needs phonetics/speech-language specialist review.",
+      "x_used_by": [
+        "L01-01"
+      ]
+    },
+    {
+      "asset_id": "IMG-MOUTH-u",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "u",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "mouth_position",
+      "x_script_or_description": "Static side-view mouth/tongue position for the sound of 'u'.",
+      "x_notes": "Needs phonetics/speech-language specialist review.",
+      "x_used_by": [
+        "L01-04"
+      ]
+    },
+    {
+      "asset_id": "IMG-MOUTH-v",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "v",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "mouth_position",
+      "x_script_or_description": "Static side-view mouth/tongue position for the sound of 'v'.",
+      "x_notes": "Needs phonetics/speech-language specialist review.",
+      "x_used_by": [
+        "L01-06"
+      ]
+    },
+    {
+      "asset_id": "IMG-MOUTH-w",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "w",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "mouth_position",
+      "x_script_or_description": "Static side-view mouth/tongue position for the sound of 'w'.",
+      "x_notes": "Needs phonetics/speech-language specialist review.",
+      "x_used_by": [
+        "L01-06"
+      ]
+    },
+    {
+      "asset_id": "IMG-MOUTH-x",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "x",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "mouth_position",
+      "x_script_or_description": "Static side-view mouth/tongue position for the sound of 'x'.",
+      "x_notes": "Needs phonetics/speech-language specialist review.",
+      "x_used_by": [
+        "L01-06"
+      ]
+    },
+    {
+      "asset_id": "IMG-MOUTH-y",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "y",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "mouth_position",
+      "x_script_or_description": "Static side-view mouth/tongue position for the sound of 'y'.",
+      "x_notes": "Needs phonetics/speech-language specialist review.",
+      "x_used_by": [
+        "L01-06"
+      ]
+    },
+    {
+      "asset_id": "IMG-MOUTH-z",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "z",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "mouth_position",
+      "x_script_or_description": "Static side-view mouth/tongue position for the sound of 'z'.",
+      "x_notes": "Needs phonetics/speech-language specialist review.",
+      "x_used_by": [
+        "L01-06"
+      ]
+    },
+    {
+      "asset_id": "IMG-MOUTH-zz",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "zz",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "mouth_position",
+      "x_script_or_description": "Static side-view mouth/tongue position for the sound of 'zz'.",
+      "x_notes": "Needs phonetics/speech-language specialist review.",
+      "x_used_by": [
+        "L02-02"
+      ]
+    }
+  ]
+}

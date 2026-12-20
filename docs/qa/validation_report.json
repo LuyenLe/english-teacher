@@ -1,0 +1,123 @@
+{
+  "errors": [],
+  "warnings": [],
+  "metrics": {
+    "lessons": 13,
+    "exercises": 296,
+    "exercises_with_key": 296,
+    "passages": 8,
+    "captions": 1,
+    "passages_gpc_ok": 9,
+    "writing_activities": 26,
+    "requires_audio": 109,
+    "text_only_testable": 159,
+    "assets_missing": 233
+  },
+  "gates": {
+    "L00-01": {
+      "A": "PASS_AUTOMATED",
+      "B": "PASS_AUTOMATED",
+      "C": "PASS_AUTOMATED",
+      "D": "PASS_AUTOMATED",
+      "E": "PASS_AUTOMATED",
+      "F": "PENDING_HUMAN_REVIEW"
+    },
+    "L00-02": {
+      "A": "PASS_AUTOMATED",
+      "B": "PASS_AUTOMATED",
+      "C": "PASS_AUTOMATED",
+      "D": "PASS_AUTOMATED",
+      "E": "PASS_AUTOMATED",
+      "F": "PENDING_HUMAN_REVIEW"
+    },
+    "L00-03": {
+      "A": "PASS_AUTOMATED",
+      "B": "PASS_AUTOMATED",
+      "C": "PASS_AUTOMATED",
+      "D": "PASS_AUTOMATED",
+      "E": "PASS_AUTOMATED",
+      "F": "PENDING_HUMAN_REVIEW"
+    },
+    "L00-04": {
+      "A": "PASS_AUTOMATED",
+      "B": "PASS_AUTOMATED",
+      "C": "PASS_AUTOMATED",
+      "D": "PASS_AUTOMATED",
+      "E": "PASS_AUTOMATED",
+      "F": "PENDING_HUMAN_REVIEW"
+    },
+    "L01-01": {
+      "A": "PASS_AUTOMATED",
+      "B": "PASS_AUTOMATED",
+      "C": "PASS_AUTOMATED",
+      "D": "PASS_AUTOMATED",
+      "E": "PASS_AUTOMATED",
+      "F": "PENDING_HUMAN_REVIEW"
+    },
+    "L01-02": {
+      "A": "PASS_AUTOMATED",
+      "B": "PASS_AUTOMATED",
+      "C": "PASS_AUTOMATED",
+      "D": "PASS_AUTOMATED",
+      "E": "PASS_AUTOMATED",
+      "F": "PENDING_HUMAN_REVIEW"
+    },
+    "L01-03": {
+      "A": "PASS_AUTOMATED",
+      "B": "PASS_AUTOMATED",
+      "C": "PASS_AUTOMATED",
+      "D": "PASS_AUTOMATED",
+      "E": "PASS_AUTOMATED",
+      "F": "PENDING_HUMAN_REVIEW"
+    },
+    "L01-04": {
+      "A": "PASS_AUTOMATED",
+      "B": "PASS_AUTOMATED",
+      "C": "PASS_AUTOMATED",
+      "D": "PASS_AUTOMATED",
+      "E": "PASS_AUTOMATED",
+      "F": "PENDING_HUMAN_REVIEW"
+    },
+    "L01-05": {
+      "A": "PASS_AUTOMATED",
+      "B": "PASS_AUTOMATED",
+      "C": "PASS_AUTOMATED",
+      "D": "PASS_AUTOMATED",
+      "E": "PASS_AUTOMATED",
+      "F": "PENDING_HUMAN_REVIEW"
+    },
+    "L01-06": {
+      "A": "PASS_AUTOMATED",
+      "B": "PASS_AUTOMATED",
+      "C": "PASS_AUTOMATED",
+      "D": "PASS_AUTOMATED",
+      "E": "PASS_AUTOMATED",
+      "F": "PENDING_HUMAN_REVIEW"
+    },
+    "L01-07": {
+      "A": "PASS_AUTOMATED",
+      "B": "PASS_AUTOMATED",
+      "C": "PASS_AUTOMATED",
+      "D": "PASS_AUTOMATED",
+      "E": "PASS_AUTOMATED",
+      "F": "PENDING_HUMAN_REVIEW"
+    },
+    "L02-01": {
+      "A": "PASS_AUTOMATED",
+      "B": "PASS_AUTOMATED",
+      "C": "PASS_AUTOMATED",
+      "D": "PASS_AUTOMATED",
+      "E": "PASS_AUTOMATED",
+      "F": "PENDING_HUMAN_REVIEW"
+    },
+    "L02-02": {
+      "A": "PASS_AUTOMATED",
+      "B": "PASS_AUTOMATED",
+      "C": "PASS_AUTOMATED",
+      "D": "PASS_AUTOMATED",
+      "E": "PASS_AUTOMATED",
+      "F": "PENDING_HUMAN_REVIEW"
+    }
+  },
+  "unused_assets": []
+}

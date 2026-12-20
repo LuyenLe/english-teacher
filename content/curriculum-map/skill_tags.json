@@ -1,0 +1,27 @@
+{
+  "skill_tags": {
+    "alphabet.case_matching": "Match upper- and lower-case forms",
+    "alphabet.letter_names": "Recognise and name letters",
+    "alphabet.order": "Alphabet order",
+    "comprehension.literal": "Literal comprehension of a decodable text",
+    "comprehension.sequencing": "Sequence events",
+    "comprehension.vocabulary": "Vocabulary in context",
+    "decoding.tricky_words": "Read tricky (exception) words",
+    "decoding.word_reading": "Read decodable words",
+    "phonemic.awareness": "Hear and manipulate sounds in spoken words (audio-dependent)",
+    "phonics.blending": "Blend sounds to read a word",
+    "phonics.encoding": "Spell a word from its sounds (grapheme choice)",
+    "phonics.gpc": "Grapheme-phoneme correspondence (sound to letter, letter to sound)",
+    "phonics.segmenting": "Segment a word into sounds / graphemes",
+    "print.concepts": "Concepts of print: direction, return sweep, spaces, picture vs print",
+    "print.word_sentence": "Distinguish letter, word, sentence; sentence punctuation and capitals (recognition)",
+    "reading.fluency.accuracy": "Accurate reading of connected text",
+    "reading.sentence": "Read decodable sentences",
+    "writing.dictation": "Write a dictated word or sentence",
+    "writing.letter_formation": "Letter formation",
+    "writing.prewriting": "Pre-writing strokes and posture",
+    "writing.punctuation": "Use sentence punctuation",
+    "writing.sentence": "Write a sentence (capital, spaces, end mark)",
+    "writing.spelling": "Spell words"
+  }
+}

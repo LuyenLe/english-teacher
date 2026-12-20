@@ -1,0 +1,1994 @@
+{
+  "lesson_id": "L01-05",
+  "content_version": "0.1.0-draft",
+  "exercises": [
+    {
+      "exercise_id": "EX-L01-05-01",
+      "type": "listen_and_select",
+      "prompt": "Which letter makes this sound?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "o"
+        },
+        {
+          "id": "o2",
+          "text": "a"
+        },
+        {
+          "id": "o3",
+          "text": "u"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o3",
+      "feedback": {
+        "correct": "Yes! The letter u makes the sound /ʌ/ as in 'sun'.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The letter u makes the sound /ʌ/ as in 'sun'."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.gpc"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-05",
+      "x_phase": "review",
+      "x_objective_ids": [
+        "L01-05.O2"
+      ],
+      "x_instructions": "Listen. Tap the letter that makes this sound.",
+      "x_decodable_check": {
+        "lesson_id": "L01-05",
+        "texts": [],
+        "graphemes": [
+          "u",
+          "o",
+          "a"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-PH-u"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L01-04",
+        "block_id": "BL-L01-04-04",
+        "note": "Review of L01-04"
+      }
+    },
+    {
+      "exercise_id": "EX-L01-05-02",
+      "type": "single_choice",
+      "prompt": "Which word rhymes with pen?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "ten"
+        },
+        {
+          "id": "o2",
+          "text": "pin"
+        },
+        {
+          "id": "o3",
+          "text": "pan"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o1",
+      "feedback": {
+        "correct": "Yes! 'ten' and 'pen' end with the same sounds (e-n).",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "'ten' and 'pen' end with the same sounds (e-n).",
+        "hint": "Sound out each word."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.gpc",
+        "decoding.word_reading"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-05",
+      "x_phase": "review",
+      "x_objective_ids": [
+        "L01-05.O3"
+      ],
+      "x_instructions": "Read each word. Tap the right word.",
+      "x_decodable_check": {
+        "lesson_id": "L01-05",
+        "texts": [
+          "ten",
+          "pin",
+          "pan",
+          "pen"
+        ]
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L01-04",
+        "block_id": "BL-L01-04-10",
+        "note": "Decoding practice"
+      },
+      "x_logic": {
+        "kind": "rhyme",
+        "target": "pen",
+        "expected": [
+          "ten"
+        ]
+      }
+    },
+    {
+      "exercise_id": "EX-L01-05-03",
+      "type": "listen_and_select",
+      "prompt": "Which letter makes this sound?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "b"
+        },
+        {
+          "id": "o2",
+          "text": "d"
+        },
+        {
+          "id": "o3",
+          "text": "p"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o1",
+      "feedback": {
+        "correct": "Yes! The letter b makes the sound /b/, as in 'bat'.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The letter b makes the sound /b/, as in 'bat'.",
+        "hint": "Say the sound yourself, then look at each letter."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.gpc"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-05",
+      "x_phase": "guided",
+      "x_objective_ids": [
+        "L01-05.O2"
+      ],
+      "x_instructions": "Listen. Tap the letter that makes this sound.",
+      "x_decodable_check": {
+        "lesson_id": "L01-05",
+        "texts": [],
+        "graphemes": [
+          "b",
+          "d",
+          "p"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-PH-b"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L01-05",
+        "block_id": "BL-L01-05-03",
+        "note": "Teaches b->/b/"
+      }
+    },
+    {
+      "exercise_id": "EX-L01-05-04",
+      "type": "listen_and_select",
+      "prompt": "Which letter makes this sound?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "t"
+        },
+        {
+          "id": "o2",
+          "text": "f"
+        },
+        {
+          "id": "o3",
+          "text": "h"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o2",
+      "feedback": {
+        "correct": "Yes! The letter f makes the sound /f/, as in 'fan'.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The letter f makes the sound /f/, as in 'fan'.",
+        "hint": "Say the sound yourself, then look at each letter."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.gpc"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-05",
+      "x_phase": "guided",
+      "x_objective_ids": [
+        "L01-05.O2"
+      ],
+      "x_instructions": "Listen. Tap the letter that makes this sound.",
+      "x_decodable_check": {
+        "lesson_id": "L01-05",
+        "texts": [],
+        "graphemes": [
+          "t",
+          "f",
+          "h"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-PH-f"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L01-05",
+        "block_id": "BL-L01-05-04",
+        "note": "Teaches f->/f/"
+      }
+    },
+    {
+      "exercise_id": "EX-L01-05-05",
+      "type": "listen_and_select",
+      "prompt": "Which letter makes this sound?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "i"
+        },
+        {
+          "id": "o2",
+          "text": "r"
+        },
+        {
+          "id": "o3",
+          "text": "l"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o3",
+      "feedback": {
+        "correct": "Yes! The letter l makes the sound /l/, as in 'lap'.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The letter l makes the sound /l/, as in 'lap'.",
+        "hint": "Say the sound yourself, then look at each letter."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.gpc"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-05",
+      "x_phase": "guided",
+      "x_objective_ids": [
+        "L01-05.O2"
+      ],
+      "x_instructions": "Listen. Tap the letter that makes this sound.",
+      "x_decodable_check": {
+        "lesson_id": "L01-05",
+        "texts": [],
+        "graphemes": [
+          "i",
+          "r",
+          "l"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-PH-l"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L01-05",
+        "block_id": "BL-L01-05-05",
+        "note": "Teaches l->/l/"
+      }
+    },
+    {
+      "exercise_id": "EX-L01-05-06",
+      "type": "listen_and_select",
+      "prompt": "Which letter makes this sound?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "j"
+        },
+        {
+          "id": "o2",
+          "text": "g"
+        },
+        {
+          "id": "o3",
+          "text": "c"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o1",
+      "feedback": {
+        "correct": "Yes! The letter j makes the sound /dʒ/, as in 'jam'.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The letter j makes the sound /dʒ/, as in 'jam'.",
+        "hint": "Say the sound yourself, then look at each letter."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.gpc"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-05",
+      "x_phase": "guided",
+      "x_objective_ids": [
+        "L01-05.O2"
+      ],
+      "x_instructions": "Listen. Tap the letter that makes this sound.",
+      "x_decodable_check": {
+        "lesson_id": "L01-05",
+        "texts": [],
+        "graphemes": [
+          "j",
+          "g",
+          "c"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-PH-j"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L01-05",
+        "block_id": "BL-L01-05-06",
+        "note": "Teaches j->/dʒ/"
+      }
+    },
+    {
+      "exercise_id": "EX-L01-05-07",
+      "type": "matching",
+      "prompt": "Match the letter and the word.",
+      "options": null,
+      "items": {
+        "left": [
+          {
+            "id": "l1",
+            "text": "b"
+          },
+          {
+            "id": "l2",
+            "text": "f"
+          },
+          {
+            "id": "l3",
+            "text": "l"
+          },
+          {
+            "id": "l4",
+            "text": "j"
+          }
+        ],
+        "right": [
+          {
+            "id": "r1",
+            "text": "jam"
+          },
+          {
+            "id": "r2",
+            "text": "lap"
+          },
+          {
+            "id": "r3",
+            "text": "fan"
+          },
+          {
+            "id": "r4",
+            "text": "bat"
+          }
+        ]
+      },
+      "accepted_answers": null,
+      "answer_key": [
+        [
+          "l1",
+          "r4"
+        ],
+        [
+          "l2",
+          "r3"
+        ],
+        [
+          "l3",
+          "r2"
+        ],
+        [
+          "l4",
+          "r1"
+        ]
+      ],
+      "feedback": {
+        "correct": "Yes! Each letter is matched with a word that starts with (or contains) its sound.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "Each letter is matched with a word that starts with (or contains) its sound."
+      },
+      "scoring": {
+        "method": "proportional_per_pair",
+        "max_points": 4
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.gpc"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-05",
+      "x_phase": "guided",
+      "x_objective_ids": [
+        "L01-05.O1",
+        "L01-05.O2"
+      ],
+      "x_instructions": "Match each letter to a word that has its sound.",
+      "x_decodable_check": {
+        "lesson_id": "L01-05",
+        "texts": [
+          "bat",
+          "fan",
+          "lap",
+          "jam"
+        ],
+        "graphemes": [
+          "b",
+          "f",
+          "l",
+          "j"
+        ]
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L01-05",
+        "block_id": "BL-L01-05-03",
+        "note": "Letter-sound keywords"
+      }
+    },
+    {
+      "exercise_id": "EX-L01-05-08",
+      "type": "ordering",
+      "prompt": "Build the word: big",
+      "options": null,
+      "items": [
+        {
+          "id": "i1",
+          "text": "g"
+        },
+        {
+          "id": "i2",
+          "text": "i"
+        },
+        {
+          "id": "i3",
+          "text": "b"
+        }
+      ],
+      "accepted_answers": null,
+      "answer_key": [
+        "i3",
+        "i2",
+        "i1"
+      ],
+      "feedback": {
+        "correct": "Yes! The word 'big' has 3 sounds: b - i - g.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The word 'big' has 3 sounds: b - i - g.",
+        "hint": "Say the word slowly. Which sound do you hear first?"
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.segmenting",
+        "phonics.encoding"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-05",
+      "x_phase": "guided",
+      "x_objective_ids": [
+        "L01-05.O4"
+      ],
+      "x_instructions": "Put the letters in order to build the word.",
+      "x_decodable_check": {
+        "lesson_id": "L01-05",
+        "texts": [
+          "big"
+        ],
+        "graphemes": [
+          "b",
+          "i",
+          "g"
+        ]
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L01-05",
+        "block_id": "BL-L01-05-11",
+        "note": "Segmenting and spelling"
+      }
+    },
+    {
+      "exercise_id": "EX-L01-05-09",
+      "type": "ordering",
+      "prompt": "Build the word: jet",
+      "options": null,
+      "items": [
+        {
+          "id": "i1",
+          "text": "t"
+        },
+        {
+          "id": "i2",
+          "text": "e"
+        },
+        {
+          "id": "i3",
+          "text": "j"
+        }
+      ],
+      "accepted_answers": null,
+      "answer_key": [
+        "i3",
+        "i2",
+        "i1"
+      ],
+      "feedback": {
+        "correct": "Yes! The word 'jet' has 3 sounds: j - e - t.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The word 'jet' has 3 sounds: j - e - t.",
+        "hint": "Say the word slowly. Which sound do you hear first?"
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.segmenting",
+        "phonics.encoding"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-05",
+      "x_phase": "guided",
+      "x_objective_ids": [
+        "L01-05.O4"
+      ],
+      "x_instructions": "Put the letters in order to build the word.",
+      "x_decodable_check": {
+        "lesson_id": "L01-05",
+        "texts": [
+          "jet"
+        ],
+        "graphemes": [
+          "j",
+          "e",
+          "t"
+        ]
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L01-05",
+        "block_id": "BL-L01-05-11",
+        "note": "Segmenting and spelling"
+      }
+    },
+    {
+      "exercise_id": "EX-L01-05-10",
+      "type": "single_choice",
+      "prompt": "Which mark is a comma?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "."
+        },
+        {
+          "id": "o2",
+          "text": ","
+        },
+        {
+          "id": "o3",
+          "text": "?"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o2",
+      "feedback": {
+        "correct": "Yes! A comma is a small mark with a tail: ,",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "A comma is a small mark with a tail: ,"
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "print.word_sentence"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-05",
+      "x_phase": "guided",
+      "x_objective_ids": [
+        "L01-05.O4"
+      ],
+      "x_instructions": "Tap one answer.",
+      "x_decodable_check": {
+        "lesson_id": "L01-05",
+        "texts": []
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L01-05",
+        "block_id": "BL-L01-05-09",
+        "note": "Comma"
+      }
+    },
+    {
+      "exercise_id": "EX-L01-05-11",
+      "type": "single_choice",
+      "prompt": "Which word starts with the sound /b/?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "big"
+        },
+        {
+          "id": "o2",
+          "text": "dig"
+        },
+        {
+          "id": "o3",
+          "text": "pig"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o1",
+      "feedback": {
+        "correct": "Yes! 'big' begins with b, which says /b/.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "'big' begins with b, which says /b/.",
+        "hint": "Sound out each word."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.gpc",
+        "decoding.word_reading"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-05",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L01-05.O3"
+      ],
+      "x_instructions": "Read each word. Tap the right word.",
+      "x_decodable_check": {
+        "lesson_id": "L01-05",
+        "texts": [
+          "big",
+          "dig",
+          "pig"
+        ]
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L01-05",
+        "block_id": "BL-L01-05-11",
+        "note": "Decoding practice"
+      },
+      "x_logic": {
+        "kind": "initial",
+        "target": "/b/",
+        "expected": [
+          "big"
+        ]
+      }
+    },
+    {
+      "exercise_id": "EX-L01-05-12",
+      "type": "single_choice",
+      "prompt": "Which word rhymes with jam?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "jug"
+        },
+        {
+          "id": "o2",
+          "text": "ham"
+        },
+        {
+          "id": "o3",
+          "text": "jet"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o2",
+      "feedback": {
+        "correct": "Yes! 'ham' and 'jam' end with the same sounds (a-m).",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "'ham' and 'jam' end with the same sounds (a-m).",
+        "hint": "Sound out each word."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.gpc",
+        "decoding.word_reading"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-05",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L01-05.O3"
+      ],
+      "x_instructions": "Read each word. Tap the right word.",
+      "x_decodable_check": {
+        "lesson_id": "L01-05",
+        "texts": [
+          "ham",
+          "jug",
+          "jet",
+          "jam"
+        ]
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L01-05",
+        "block_id": "BL-L01-05-11",
+        "note": "Decoding practice"
+      },
+      "x_logic": {
+        "kind": "rhyme",
+        "target": "jam",
+        "expected": [
+          "ham"
+        ]
+      }
+    },
+    {
+      "exercise_id": "EX-L01-05-13",
+      "type": "multiple_select",
+      "prompt": "Tap ALL the words that start with the sound /b/.",
+      "options": [
+        {
+          "id": "o1",
+          "text": "bat"
+        },
+        {
+          "id": "o2",
+          "text": "cab"
+        },
+        {
+          "id": "o3",
+          "text": "bug"
+        },
+        {
+          "id": "o4",
+          "text": "cub"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": [
+        "o1",
+        "o3"
+      ],
+      "feedback": {
+        "correct": "Yes! 'bat' begins with b, which says /b/; 'bug' begins with b, which says /b/.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "'bat' begins with b, which says /b/; 'bug' begins with b, which says /b/.",
+        "hint": "Sound out each word."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.gpc",
+        "decoding.word_reading"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-05",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L01-05.O3"
+      ],
+      "x_instructions": "Read each word. Tap ALL the right words.",
+      "x_decodable_check": {
+        "lesson_id": "L01-05",
+        "texts": [
+          "bat",
+          "cab",
+          "bug",
+          "cub"
+        ]
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L01-05",
+        "block_id": "BL-L01-05-11",
+        "note": "Decoding practice"
+      },
+      "x_logic": {
+        "kind": "initial",
+        "target": "/b/",
+        "expected": [
+          "bat",
+          "bug"
+        ]
+      }
+    },
+    {
+      "exercise_id": "EX-L01-05-14",
+      "type": "single_choice",
+      "prompt": "Jim and Jen go to the ___.",
+      "options": [
+        {
+          "id": "o1",
+          "text": "bus"
+        },
+        {
+          "id": "o2",
+          "text": "bud"
+        },
+        {
+          "id": "o3",
+          "text": "bun"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o1",
+      "feedback": {
+        "correct": "Yes! You can go to the bus. You cannot go to a bud or a bun.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "You can go to the bus. You cannot go to a bud or a bun.",
+        "hint": "Read the sentence with each word. Which one makes sense?"
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "reading.sentence",
+        "comprehension.vocabulary"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-05",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L01-05.O3",
+        "L01-05.O4"
+      ],
+      "x_instructions": "Read the sentence. Tap the word that fits.",
+      "x_decodable_check": {
+        "lesson_id": "L01-05",
+        "texts": [
+          "Jim and Jen go to the bus.",
+          "Jim and Jen go to the bud.",
+          "Jim and Jen go to the bun."
+        ]
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L01-05",
+        "block_id": "BL-L01-05-11",
+        "note": "Reading sentences"
+      }
+    },
+    {
+      "exercise_id": "EX-L01-05-15",
+      "type": "listen_and_select",
+      "prompt": "Which word do you hear?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "jug"
+        },
+        {
+          "id": "o2",
+          "text": "jig"
+        },
+        {
+          "id": "o3",
+          "text": "jog"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o1",
+      "feedback": {
+        "correct": "Yes! You heard 'jug'. Say each sound in your head and check each letter.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "You heard 'jug'. Say each sound in your head and check each letter.",
+        "hint": "Sound out each word and compare."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "decoding.word_reading",
+        "phonemic.awareness"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-05",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L01-05.O3"
+      ],
+      "x_instructions": "Listen. Tap the word you hear.",
+      "x_decodable_check": {
+        "lesson_id": "L01-05",
+        "texts": [
+          "jug",
+          "jig",
+          "jog"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-WD-jug"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L01-05",
+        "block_id": "BL-L01-05-11",
+        "note": "Blending practice"
+      }
+    },
+    {
+      "exercise_id": "EX-L01-05-16",
+      "type": "listen_and_select",
+      "prompt": "Which word do you hear?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "on"
+        },
+        {
+          "id": "o2",
+          "text": "no"
+        },
+        {
+          "id": "o3",
+          "text": "not"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o2",
+      "feedback": {
+        "correct": "Yes! 'no' is a tricky word: learn it by heart.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "'no' is a tricky word: learn it by heart."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "decoding.tricky_words"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-05",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L01-05.O4"
+      ],
+      "x_instructions": "Listen. Tap the word you hear.",
+      "x_decodable_check": {
+        "lesson_id": "L01-05",
+        "texts": [
+          "on",
+          "no",
+          "not"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-WD-no"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L01-05",
+        "block_id": "BL-L01-05-08",
+        "note": "Tricky word 'no'"
+      }
+    },
+    {
+      "exercise_id": "EX-L01-05-17",
+      "type": "listen_and_select",
+      "prompt": "Which word do you hear?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "on"
+        },
+        {
+          "id": "o2",
+          "text": "got"
+        },
+        {
+          "id": "o3",
+          "text": "go"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o3",
+      "feedback": {
+        "correct": "Yes! 'go' is a tricky word: learn it by heart.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "'go' is a tricky word: learn it by heart."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "decoding.tricky_words"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-05",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L01-05.O4"
+      ],
+      "x_instructions": "Listen. Tap the word you hear.",
+      "x_decodable_check": {
+        "lesson_id": "L01-05",
+        "texts": [
+          "on",
+          "got",
+          "go"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-WD-go"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L01-05",
+        "block_id": "BL-L01-05-08",
+        "note": "Tricky word 'go'"
+      }
+    },
+    {
+      "exercise_id": "EX-L01-05-18",
+      "type": "fill_in",
+      "prompt": "Type the word.",
+      "options": null,
+      "items": null,
+      "accepted_answers": [
+        "bat"
+      ],
+      "answer_key": "bat",
+      "feedback": {
+        "correct": "Yes! The word is 'bat': b - a - t. One code for each sound.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The word is 'bat': b - a - t. One code for each sound.",
+        "hint": "Say the word, say each sound, then write a letter for each sound."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.encoding",
+        "writing.spelling"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-05",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L01-05.O4"
+      ],
+      "x_instructions": "Listen. Type the word you hear.",
+      "x_decodable_check": {
+        "lesson_id": "L01-05",
+        "texts": [
+          "bat"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-WD-bat"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L01-05",
+        "block_id": "BL-L01-05-11",
+        "note": "Encoding practice"
+      },
+      "x_case_sensitive": true,
+      "x_trim_whitespace": true
+    },
+    {
+      "exercise_id": "EX-L01-05-19",
+      "type": "fill_in",
+      "prompt": "Type the sentence.",
+      "options": null,
+      "items": null,
+      "accepted_answers": [
+        "Jim got the jam."
+      ],
+      "answer_key": "Jim got the jam.",
+      "feedback": {
+        "correct": "Yes! The sentence is: Jim got the jam.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The sentence is: Jim got the jam.",
+        "hint": "Say the sentence again. Count the words."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "writing.dictation",
+        "writing.sentence"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-05",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L01-05.O5"
+      ],
+      "x_instructions": "Listen. Type the sentence you hear. Start with a capital letter and end with a mark.",
+      "x_decodable_check": {
+        "lesson_id": "L01-05",
+        "texts": [
+          "Jim got the jam."
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-SN-L01-05-01"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L01-05",
+        "block_id": "BL-L01-05-08",
+        "note": "Sentence dictation"
+      },
+      "x_case_sensitive": true,
+      "x_trim_whitespace": true
+    },
+    {
+      "exercise_id": "EX-L01-05-20",
+      "type": "read_passage_answer",
+      "prompt": "Read the passage. Then answer the questions.",
+      "options": null,
+      "items": [
+        {
+          "question_id": "q1",
+          "prompt": "Who got a big bag?",
+          "options": [
+            {
+              "id": "o1",
+              "text": "Jim"
+            },
+            {
+              "id": "o2",
+              "text": "Jen"
+            },
+            {
+              "id": "o3",
+              "text": "Ben"
+            }
+          ],
+          "feedback": "The passage says Jim got a big bag."
+        },
+        {
+          "question_id": "q2",
+          "prompt": "What did Jen get?",
+          "options": [
+            {
+              "id": "o1",
+              "text": "a bun, a jug, and the jam"
+            },
+            {
+              "id": "o2",
+              "text": "a bun and a bag"
+            },
+            {
+              "id": "o3",
+              "text": "a jug and a bug"
+            }
+          ],
+          "feedback": "The passage says Jen got a bun, a jug, and the jam."
+        },
+        {
+          "question_id": "q3",
+          "prompt": "Where did Jen and Jim sit?",
+          "options": [
+            {
+              "id": "o1",
+              "text": "on the log"
+            },
+            {
+              "id": "o2",
+              "text": "on a bag"
+            },
+            {
+              "id": "o3",
+              "text": "in a jug"
+            }
+          ],
+          "feedback": "The passage says Jen and Jim sat on the log."
+        },
+        {
+          "question_id": "q4",
+          "prompt": "What sat on the jam?",
+          "options": [
+            {
+              "id": "o1",
+              "text": "a bug"
+            },
+            {
+              "id": "o2",
+              "text": "a bun"
+            },
+            {
+              "id": "o3",
+              "text": "a jug"
+            }
+          ],
+          "feedback": "The last sentence says a bug sat on the jam."
+        }
+      ],
+      "accepted_answers": null,
+      "answer_key": {
+        "q1": "o1",
+        "q2": "o1",
+        "q3": "o1",
+        "q4": "o1"
+      },
+      "feedback": {
+        "correct": "Yes! Read each sentence slowly and find the answer.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "Read each sentence slowly and find the answer."
+      },
+      "scoring": {
+        "method": "proportional_per_question",
+        "max_points": 4
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "reading.sentence",
+        "comprehension.literal"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-05",
+      "x_phase": "reading",
+      "x_objective_ids": [
+        "L01-05.O5"
+      ],
+      "x_instructions": "Read the passage. Tap the answers.",
+      "x_decodable_check": {
+        "lesson_id": "L01-05",
+        "texts": []
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L01-05",
+        "block_id": "BL-L01-05-11",
+        "note": "Blending"
+      },
+      "x_passage_block_id": "BL-L01-05-14"
+    },
+    {
+      "exercise_id": "EX-L01-05-21",
+      "type": "short_written_response",
+      "prompt": "Write each letter three times on the line, saying the cue as you write: b, f, l, j.",
+      "options": null,
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": {
+        "type": "rubric",
+        "rubric_id": "RUB-S01-LETTER"
+      },
+      "feedback": {
+        "correct": "Compare your writing with the checklist. Your letters have the right shape and size.",
+        "incorrect": "Check each line of the checklist. Look at the cue again and trace the letter before you write it."
+      },
+      "scoring": {
+        "method": "rubric",
+        "max_points": 7,
+        "rubric_id": "RUB-S01-LETTER",
+        "scored_by": "adult reviewer or learner self-check; AI may not assign the official score"
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "writing.letter_formation"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-05",
+      "x_phase": "writing",
+      "x_objective_ids": [
+        "L01-05.O6"
+      ],
+      "x_instructions": "Do this on paper. Check with the list.",
+      "x_decodable_check": {
+        "lesson_id": "L01-05",
+        "texts": []
+      },
+      "x_asset_refs": [
+        "IMG-FORM-b",
+        "IMG-FORM-f",
+        "IMG-FORM-l",
+        "IMG-FORM-j"
+      ],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L01-05",
+        "block_id": "BL-L01-05-07",
+        "note": ""
+      },
+      "x_model_responses": [
+        "bbb fff lll jjj"
+      ],
+      "x_common_errors": [
+        "Wrong start point or direction",
+        "Reversed letters",
+        "Letters floating above the line"
+      ],
+      "x_correction_guidance": "Trace the model three times while saying the cue, then copy once from memory.",
+      "x_response_mode": "on_paper_then_self_check",
+      "x_engine_note": "short_written_response is NOT implemented by the app under default B1"
+    },
+    {
+      "exercise_id": "EX-L01-05-22",
+      "type": "short_written_response",
+      "prompt": "Write these words: bag, fan, jug.",
+      "options": null,
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": {
+        "type": "rubric",
+        "rubric_id": "RUB-S01-WORD"
+      },
+      "feedback": {
+        "correct": "Compare your writing with the checklist. You wrote a letter for every sound.",
+        "incorrect": "Check each line of the checklist. Say the word slowly again. Tap each sound. Is there a letter for each tap?"
+      },
+      "scoring": {
+        "method": "rubric",
+        "max_points": 8,
+        "rubric_id": "RUB-S01-WORD",
+        "scored_by": "adult reviewer or learner self-check; AI may not assign the official score"
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "writing.spelling",
+        "phonics.encoding"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-05",
+      "x_phase": "writing",
+      "x_objective_ids": [
+        "L01-05.O4"
+      ],
+      "x_instructions": "Do this on paper. Listen to each word, then write it. Check with the list.",
+      "x_decodable_check": {
+        "lesson_id": "L01-05",
+        "texts": [
+          "bag",
+          "fan",
+          "jug"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-WD-bag",
+        "AUD-WD-fan",
+        "AUD-WD-jug"
+      ],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L01-05",
+        "block_id": "BL-L01-05-11",
+        "note": ""
+      },
+      "x_model_responses": [
+        "bag, fan, jug"
+      ],
+      "x_common_errors": [
+        "A sound has no letter (missing letter)",
+        "Letters in the wrong order",
+        "A letter reversed"
+      ],
+      "x_correction_guidance": "Say the word slowly, tap one finger per sound, then write one letter (or digraph) for each tap.",
+      "x_response_mode": "on_paper_then_self_check",
+      "x_engine_note": "short_written_response is NOT implemented by the app under default B1"
+    },
+    {
+      "exercise_id": "EX-L01-05-23",
+      "type": "short_written_response",
+      "prompt": "Write this sentence: Jim got the jam.",
+      "options": null,
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": {
+        "type": "rubric",
+        "rubric_id": "RUB-S01-SENT"
+      },
+      "feedback": {
+        "correct": "Compare your writing with the checklist. You wrote the sentence with a capital, spaces and an end mark.",
+        "incorrect": "Check each line of the checklist. Read your sentence back, touching each word. Check the capital, the spaces and the end mark."
+      },
+      "scoring": {
+        "method": "rubric",
+        "max_points": 8,
+        "rubric_id": "RUB-S01-SENT",
+        "scored_by": "adult reviewer or learner self-check; AI may not assign the official score"
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "writing.dictation",
+        "writing.sentence"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-05",
+      "x_phase": "writing",
+      "x_objective_ids": [
+        "L01-05.O5"
+      ],
+      "x_instructions": "Do this on paper. Listen to the sentence, then write it. Check with the list.",
+      "x_decodable_check": {
+        "lesson_id": "L01-05",
+        "texts": [
+          "Jim got the jam."
+        ]
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L01-05",
+        "block_id": "BL-L01-05-08",
+        "note": ""
+      },
+      "x_model_responses": [
+        "Jim got the jam."
+      ],
+      "x_common_errors": [
+        "No capital letter at the start",
+        "No mark at the end",
+        "No spaces between words"
+      ],
+      "x_correction_guidance": "Say the sentence, count the words on your fingers, then write one word at a time with a finger space between words.",
+      "x_response_mode": "on_paper_then_self_check",
+      "x_engine_note": "short_written_response is NOT implemented by the app under default B1"
+    },
+    {
+      "exercise_id": "EX-L01-05-24",
+      "type": "listen_and_select",
+      "prompt": "Which letter makes this sound?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "f"
+        },
+        {
+          "id": "o2",
+          "text": "l"
+        },
+        {
+          "id": "o3",
+          "text": "b"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o1",
+      "feedback": {
+        "correct": "Yes! The letter f makes the sound /f/, as in 'fan'.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The letter f makes the sound /f/, as in 'fan'.",
+        "hint": "Say the sound yourself, then look at each letter."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.gpc"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-05",
+      "x_phase": "assessment",
+      "x_objective_ids": [
+        "L01-05.O2"
+      ],
+      "x_instructions": "Listen. Tap the letter that makes this sound.",
+      "x_decodable_check": {
+        "lesson_id": "L01-05",
+        "texts": [],
+        "graphemes": [
+          "f",
+          "l",
+          "b"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-PH-f"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L01-05",
+        "block_id": "BL-L01-05-04",
+        "note": "Teaches f->/f/"
+      }
+    },
+    {
+      "exercise_id": "EX-L01-05-25",
+      "type": "listen_and_select",
+      "prompt": "Which word do you hear?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "bin"
+        },
+        {
+          "id": "o2",
+          "text": "big"
+        },
+        {
+          "id": "o3",
+          "text": "bit"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o1",
+      "feedback": {
+        "correct": "Yes! You heard 'bin'. Say each sound in your head and check each letter.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "You heard 'bin'. Say each sound in your head and check each letter.",
+        "hint": "Sound out each word and compare."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "decoding.word_reading",
+        "phonemic.awareness"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-05",
+      "x_phase": "assessment",
+      "x_objective_ids": [
+        "L01-05.O3"
+      ],
+      "x_instructions": "Listen. Tap the word you hear.",
+      "x_decodable_check": {
+        "lesson_id": "L01-05",
+        "texts": [
+          "bin",
+          "big",
+          "bit"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-WD-bin"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L01-05",
+        "block_id": "BL-L01-05-11",
+        "note": "Blending practice"
+      }
+    },
+    {
+      "exercise_id": "EX-L01-05-26",
+      "type": "single_choice",
+      "prompt": "Which word starts with the sound /l/?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "lap"
+        },
+        {
+          "id": "o2",
+          "text": "jam"
+        },
+        {
+          "id": "o3",
+          "text": "bat"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o1",
+      "feedback": {
+        "correct": "Yes! 'lap' begins with l, which says /l/.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "'lap' begins with l, which says /l/.",
+        "hint": "Sound out each word."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.gpc",
+        "decoding.word_reading"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-05",
+      "x_phase": "assessment",
+      "x_objective_ids": [
+        "L01-05.O3"
+      ],
+      "x_instructions": "Read each word. Tap the right word.",
+      "x_decodable_check": {
+        "lesson_id": "L01-05",
+        "texts": [
+          "lap",
+          "jam",
+          "bat"
+        ]
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L01-05",
+        "block_id": "BL-L01-05-11",
+        "note": "Decoding practice"
+      },
+      "x_logic": {
+        "kind": "initial",
+        "target": "/l/",
+        "expected": [
+          "lap"
+        ]
+      }
+    },
+    {
+      "exercise_id": "EX-L01-05-27",
+      "type": "fill_in",
+      "prompt": "Type the word.",
+      "options": null,
+      "items": null,
+      "accepted_answers": [
+        "jet"
+      ],
+      "answer_key": "jet",
+      "feedback": {
+        "correct": "Yes! The word is 'jet': j - e - t. One code for each sound.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The word is 'jet': j - e - t. One code for each sound.",
+        "hint": "Say the word, say each sound, then write a letter for each sound."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.encoding",
+        "writing.spelling"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-05",
+      "x_phase": "assessment",
+      "x_objective_ids": [
+        "L01-05.O4"
+      ],
+      "x_instructions": "Listen. Type the word you hear.",
+      "x_decodable_check": {
+        "lesson_id": "L01-05",
+        "texts": [
+          "jet"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-WD-jet"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L01-05",
+        "block_id": "BL-L01-05-11",
+        "note": "Encoding practice"
+      },
+      "x_case_sensitive": true,
+      "x_trim_whitespace": true
+    },
+    {
+      "exercise_id": "EX-L01-05-28",
+      "type": "single_choice",
+      "prompt": "Which word rhymes with big?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "jig"
+        },
+        {
+          "id": "o2",
+          "text": "bag"
+        },
+        {
+          "id": "o3",
+          "text": "bug"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o1",
+      "feedback": {
+        "correct": "Yes! 'jig' and 'big' end with the same sounds (i-g).",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "'jig' and 'big' end with the same sounds (i-g).",
+        "hint": "Sound out each word."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.gpc",
+        "decoding.word_reading"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-05",
+      "x_phase": "assessment",
+      "x_objective_ids": [
+        "L01-05.O3"
+      ],
+      "x_instructions": "Read each word. Tap the right word.",
+      "x_decodable_check": {
+        "lesson_id": "L01-05",
+        "texts": [
+          "jig",
+          "bag",
+          "bug",
+          "big"
+        ]
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L01-05",
+        "block_id": "BL-L01-05-11",
+        "note": "Decoding practice"
+      },
+      "x_logic": {
+        "kind": "rhyme",
+        "target": "big",
+        "expected": [
+          "jig"
+        ]
+      }
+    }
+  ]
+}

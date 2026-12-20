@@ -1,0 +1,893 @@
+{
+  "status": "draft",
+  "rubrics": [
+    {
+      "rubric_id": "RUB-S00-DIRECTION",
+      "stage_id": "S00",
+      "applies_to": "Showing reading direction on paper (adult observes or learner self-checks)",
+      "criteria": [
+        {
+          "criterion_id": "start",
+          "description": "Starts at the left end of the line",
+          "levels": [
+            {
+              "score": 0,
+              "descriptor": "Starts at the right or in the middle"
+            },
+            {
+              "score": 1,
+              "descriptor": "Starts at the left"
+            }
+          ]
+        },
+        {
+          "criterion_id": "direction",
+          "description": "Moves left to right along the line",
+          "levels": [
+            {
+              "score": 0,
+              "descriptor": "Moves right to left or jumps about"
+            },
+            {
+              "score": 1,
+              "descriptor": "Moves left to right"
+            }
+          ]
+        },
+        {
+          "criterion_id": "sweep",
+          "description": "At the end of a line goes to the left start of the NEXT line, not back up",
+          "levels": [
+            {
+              "score": 0,
+              "descriptor": "Goes back up or to the right"
+            },
+            {
+              "score": 1,
+              "descriptor": "Goes to the start of the next line"
+            }
+          ]
+        }
+      ],
+      "max_points": 3,
+      "x_common_errors": [
+        "Starts in the middle of the line",
+        "Moves right to left",
+        "Returns to the start of the same line instead of the next"
+      ],
+      "x_correction_guidance": "Model it with your own finger on a printed line, then do it hand-over-hand once. Use a coloured dot at the left end of each line.",
+      "x_feedback_pass": "Great tracking: you started on the left and moved to the right.",
+      "x_feedback_revise": "Look for the green dot on the left. Start there and move to the right.",
+      "x_pass_proposal": "3 of 3 on two lines (PROPOSAL - mastery thresholds are an open PO decision, Spec 14)",
+      "x_scored_by": "adult reviewer or learner self-check; AI may not assign the official score",
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_approval": {
+        "state": "DRAFT",
+        "approved_by": null,
+        "origin": "AUTHORED_BY_CLAUDE_UNDER_PO_AUTHORIZATION (DR-001); not reviewed by a literacy expert"
+      }
+    },
+    {
+      "rubric_id": "RUB-S00-LETTER-COPY",
+      "stage_id": "S00",
+      "applies_to": "Copying lower-case letters from a formation model",
+      "criteria": [
+        {
+          "criterion_id": "shape",
+          "description": "Letter shape is recognisable",
+          "levels": [
+            {
+              "score": 0,
+              "descriptor": "Not recognisable"
+            },
+            {
+              "score": 1,
+              "descriptor": "Recognisable with errors"
+            },
+            {
+              "score": 2,
+              "descriptor": "Clear shape"
+            }
+          ]
+        },
+        {
+          "criterion_id": "stroke",
+          "description": "Starts at the right point and follows the stroke direction in the cue",
+          "levels": [
+            {
+              "score": 0,
+              "descriptor": "Different start/direction"
+            },
+            {
+              "score": 1,
+              "descriptor": "Partly follows cue"
+            },
+            {
+              "score": 2,
+              "descriptor": "Follows cue"
+            }
+          ]
+        },
+        {
+          "criterion_id": "size",
+          "description": "Letter sits on the line; tall and short parts are different heights",
+          "levels": [
+            {
+              "score": 0,
+              "descriptor": "Floats or crosses the line"
+            },
+            {
+              "score": 1,
+              "descriptor": "Mostly on the line"
+            },
+            {
+              "score": 2,
+              "descriptor": "On the line, sensible heights"
+            }
+          ]
+        },
+        {
+          "criterion_id": "orient",
+          "description": "Not reversed or rotated (b/d, p/q)",
+          "levels": [
+            {
+              "score": 0,
+              "descriptor": "Reversed or rotated"
+            },
+            {
+              "score": 1,
+              "descriptor": "Correct"
+            }
+          ]
+        }
+      ],
+      "max_points": 7,
+      "x_common_errors": [
+        "b and d reversed",
+        "Circle letters started at the bottom",
+        "Letters floating above the line"
+      ],
+      "x_correction_guidance": "Say the cue while the learner traces. Colour the start dot green. Have the learner trace three times, then copy once from memory.",
+      "x_feedback_pass": "Your letters have the right shape and start in the right place.",
+      "x_feedback_revise": "Look at the start dot. Trace the letter again and say the cue as you go.",
+      "x_pass_proposal": "7 of 9 per letter group (PROPOSAL) (PROPOSAL - mastery thresholds are an open PO decision, Spec 14)",
+      "x_scored_by": "adult reviewer or learner self-check; AI may not assign the official score",
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_approval": {
+        "state": "DRAFT",
+        "approved_by": null,
+        "origin": "AUTHORED_BY_CLAUDE_UNDER_PO_AUTHORIZATION (DR-001); not reviewed by a literacy expert"
+      }
+    },
+    {
+      "rubric_id": "RUB-S00-PREWRITE",
+      "stage_id": "S00",
+      "applies_to": "Pre-writing strokes on paper",
+      "criteria": [
+        {
+          "criterion_id": "vertical",
+          "description": "Vertical line drawn from top to bottom",
+          "levels": [
+            {
+              "score": 0,
+              "descriptor": "Not attempted or no clear line"
+            },
+            {
+              "score": 1,
+              "descriptor": "Recognisable line"
+            },
+            {
+              "score": 2,
+              "descriptor": "Straight, top to bottom"
+            }
+          ]
+        },
+        {
+          "criterion_id": "horizontal",
+          "description": "Horizontal line drawn from left to right",
+          "levels": [
+            {
+              "score": 0,
+              "descriptor": "Not attempted or no clear line"
+            },
+            {
+              "score": 1,
+              "descriptor": "Recognisable line"
+            },
+            {
+              "score": 2,
+              "descriptor": "Straight, left to right"
+            }
+          ]
+        },
+        {
+          "criterion_id": "circle",
+          "description": "Circle drawn anticlockwise and closed",
+          "levels": [
+            {
+              "score": 0,
+              "descriptor": "Not attempted"
+            },
+            {
+              "score": 1,
+              "descriptor": "Round shape, not closed or other direction"
+            },
+            {
+              "score": 2,
+              "descriptor": "Closed, anticlockwise"
+            }
+          ]
+        },
+        {
+          "criterion_id": "slant",
+          "description": "Slanted line drawn top to bottom",
+          "levels": [
+            {
+              "score": 0,
+              "descriptor": "Not attempted"
+            },
+            {
+              "score": 1,
+              "descriptor": "Recognisable slant"
+            },
+            {
+              "score": 2,
+              "descriptor": "Controlled slant"
+            }
+          ]
+        }
+      ],
+      "max_points": 8,
+      "x_common_errors": [
+        "Lines drawn bottom to top",
+        "Circle left open",
+        "Pencil pressed so hard the paper tears (grip/posture)"
+      ],
+      "x_correction_guidance": "Show the stroke with the pencil, say the direction aloud, then trace over a dotted model; repeat before moving on.",
+      "x_feedback_pass": "Your strokes are ready for writing letters.",
+      "x_feedback_revise": "Try the stroke again, starting at the dot and following the arrow.",
+      "x_pass_proposal": "6 of 8 with no 0 scores (PROPOSAL - mastery thresholds are an open PO decision, Spec 14)",
+      "x_scored_by": "adult reviewer or learner self-check; AI may not assign the official score",
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_approval": {
+        "state": "DRAFT",
+        "approved_by": null,
+        "origin": "AUTHORED_BY_CLAUDE_UNDER_PO_AUTHORIZATION (DR-001); not reviewed by a literacy expert"
+      }
+    },
+    {
+      "rubric_id": "RUB-S01-LETTER",
+      "stage_id": "S01",
+      "applies_to": "Forming the lower-case letters taught in a Stage 01 lesson",
+      "criteria": [
+        {
+          "criterion_id": "start",
+          "description": "Starts at the right point and follows the stroke order in the cue",
+          "levels": [
+            {
+              "score": 0,
+              "descriptor": "Different start/order"
+            },
+            {
+              "score": 1,
+              "descriptor": "Partly follows the cue"
+            },
+            {
+              "score": 2,
+              "descriptor": "Follows the cue"
+            }
+          ]
+        },
+        {
+          "criterion_id": "shape",
+          "description": "Shape is clear and closed or open where it should be",
+          "levels": [
+            {
+              "score": 0,
+              "descriptor": "Hard to recognise"
+            },
+            {
+              "score": 1,
+              "descriptor": "Recognisable, small errors"
+            },
+            {
+              "score": 2,
+              "descriptor": "Clear"
+            }
+          ]
+        },
+        {
+          "criterion_id": "size",
+          "description": "Sits on the line; tall letters (b d f h k l t) are taller than short letters",
+          "levels": [
+            {
+              "score": 0,
+              "descriptor": "Floating or crossing the line"
+            },
+            {
+              "score": 1,
+              "descriptor": "Mostly on the line"
+            },
+            {
+              "score": 2,
+              "descriptor": "On the line, correct heights"
+            }
+          ]
+        },
+        {
+          "criterion_id": "orient",
+          "description": "Not reversed (b/d, p/q, s, g, j)",
+          "levels": [
+            {
+              "score": 0,
+              "descriptor": "Reversed"
+            },
+            {
+              "score": 1,
+              "descriptor": "Correct"
+            }
+          ]
+        }
+      ],
+      "max_points": 7,
+      "x_common_errors": [
+        "b/d and p/q reversals",
+        "s written backwards",
+        "Letters not sitting on the line",
+        "Circle letters (a, d, g, o, c) started at the bottom"
+      ],
+      "x_correction_guidance": "Trace the model three times saying the cue; then write it with eyes closed on the table; then on the line.",
+      "x_feedback_pass": "Your letters have the right shape and size.",
+      "x_feedback_revise": "Look at the cue again and trace the letter before you write it.",
+      "x_pass_proposal": "per letter: 6 of 8 (PROPOSAL) (PROPOSAL - mastery thresholds are an open PO decision, Spec 14)",
+      "x_scored_by": "adult reviewer or learner self-check; AI may not assign the official score",
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_approval": {
+        "state": "DRAFT",
+        "approved_by": null,
+        "origin": "AUTHORED_BY_CLAUDE_UNDER_PO_AUTHORIZATION (DR-001); not reviewed by a literacy expert"
+      }
+    },
+    {
+      "rubric_id": "RUB-S01-OWN",
+      "stage_id": "S01",
+      "applies_to": "Writing one sentence of your own from a word bank",
+      "criteria": [
+        {
+          "criterion_id": "idea",
+          "description": "Says one complete idea that makes sense",
+          "levels": [
+            {
+              "score": 0,
+              "descriptor": "Not a complete idea"
+            },
+            {
+              "score": 1,
+              "descriptor": "Complete but unclear"
+            },
+            {
+              "score": 2,
+              "descriptor": "Complete and clear"
+            }
+          ]
+        },
+        {
+          "criterion_id": "capital",
+          "description": "Capital letter at the start",
+          "levels": [
+            {
+              "score": 0,
+              "descriptor": "No"
+            },
+            {
+              "score": 1,
+              "descriptor": "Yes"
+            }
+          ]
+        },
+        {
+          "criterion_id": "spaces",
+          "description": "Spaces between words",
+          "levels": [
+            {
+              "score": 0,
+              "descriptor": "No spaces"
+            },
+            {
+              "score": 1,
+              "descriptor": "Some spaces"
+            },
+            {
+              "score": 2,
+              "descriptor": "All words separate"
+            }
+          ]
+        },
+        {
+          "criterion_id": "endmark",
+          "description": "End mark",
+          "levels": [
+            {
+              "score": 0,
+              "descriptor": "No"
+            },
+            {
+              "score": 1,
+              "descriptor": "Yes"
+            }
+          ]
+        },
+        {
+          "criterion_id": "words",
+          "description": "Words from the bank spelled correctly",
+          "levels": [
+            {
+              "score": 0,
+              "descriptor": "Many errors"
+            },
+            {
+              "score": 1,
+              "descriptor": "1-2 errors"
+            },
+            {
+              "score": 2,
+              "descriptor": "All correct"
+            }
+          ]
+        }
+      ],
+      "max_points": 8,
+      "x_common_errors": [
+        "Words in the wrong order so the idea is unclear",
+        "Missing capital or end mark"
+      ],
+      "x_correction_guidance": "Re-read your sentence aloud: does it sound right? Then check the capital, spaces and end mark.",
+      "x_feedback_pass": "Your sentence says a complete idea.",
+      "x_feedback_revise": "Read it aloud. Does it make sense? Check the capital letter, spaces and end mark.",
+      "x_pass_proposal": "9 of 12 (PROPOSAL) (PROPOSAL - mastery thresholds are an open PO decision, Spec 14)",
+      "x_scored_by": "adult reviewer or learner self-check; AI may not assign the official score",
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_approval": {
+        "state": "DRAFT",
+        "approved_by": null,
+        "origin": "AUTHORED_BY_CLAUDE_UNDER_PO_AUTHORIZATION (DR-001); not reviewed by a literacy expert"
+      }
+    },
+    {
+      "rubric_id": "RUB-S01-SENT",
+      "stage_id": "S01",
+      "applies_to": "Writing a dictated sentence of 3-6 words using taught codes and tricky words",
+      "criteria": [
+        {
+          "criterion_id": "capital",
+          "description": "Starts with a capital letter (and names have a capital)",
+          "levels": [
+            {
+              "score": 0,
+              "descriptor": "No capital"
+            },
+            {
+              "score": 1,
+              "descriptor": "Capital present"
+            }
+          ]
+        },
+        {
+          "criterion_id": "spaces",
+          "description": "Spaces between words",
+          "levels": [
+            {
+              "score": 0,
+              "descriptor": "No spaces"
+            },
+            {
+              "score": 1,
+              "descriptor": "Some spaces"
+            },
+            {
+              "score": 2,
+              "descriptor": "Spaces between all words"
+            }
+          ]
+        },
+        {
+          "criterion_id": "endmark",
+          "description": "Ends with the right mark",
+          "levels": [
+            {
+              "score": 0,
+              "descriptor": "No end mark"
+            },
+            {
+              "score": 1,
+              "descriptor": "Mark present"
+            }
+          ]
+        },
+        {
+          "criterion_id": "words",
+          "description": "All words spelled correctly (tricky words learned by heart)",
+          "levels": [
+            {
+              "score": 0,
+              "descriptor": "Many errors"
+            },
+            {
+              "score": 1,
+              "descriptor": "1-2 errors"
+            },
+            {
+              "score": 2,
+              "descriptor": "All correct"
+            }
+          ]
+        },
+        {
+          "criterion_id": "legible",
+          "description": "Letters are readable",
+          "levels": [
+            {
+              "score": 0,
+              "descriptor": "Hard to read"
+            },
+            {
+              "score": 1,
+              "descriptor": "Readable"
+            },
+            {
+              "score": 2,
+              "descriptor": "Clear"
+            }
+          ]
+        }
+      ],
+      "max_points": 8,
+      "x_common_errors": [
+        "Missing capital or full stop",
+        "Words run together",
+        "Tricky word spelled by sound (e.g. 'tha' for the)"
+      ],
+      "x_correction_guidance": "Hold the sentence in your head, say it, count the words, write word by word, then re-read touching each word. Fix one type of error at a time.",
+      "x_feedback_pass": "You wrote the sentence with a capital, spaces and an end mark.",
+      "x_feedback_revise": "Read your sentence back, touching each word. Check the capital, the spaces and the end mark.",
+      "x_pass_proposal": "8 of 10 (PROPOSAL) (PROPOSAL - mastery thresholds are an open PO decision, Spec 14)",
+      "x_scored_by": "adult reviewer or learner self-check; AI may not assign the official score",
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_approval": {
+        "state": "DRAFT",
+        "approved_by": null,
+        "origin": "AUTHORED_BY_CLAUDE_UNDER_PO_AUTHORIZATION (DR-001); not reviewed by a literacy expert"
+      }
+    },
+    {
+      "rubric_id": "RUB-S01-WORD",
+      "stage_id": "S01",
+      "applies_to": "Writing a dictated CVC word (adult checks; learner self-check allowed)",
+      "criteria": [
+        {
+          "criterion_id": "every_sound",
+          "description": "Every sound in the word has a letter (no missing sound)",
+          "levels": [
+            {
+              "score": 0,
+              "descriptor": "Two or more sounds missing"
+            },
+            {
+              "score": 1,
+              "descriptor": "One sound missing"
+            },
+            {
+              "score": 2,
+              "descriptor": "All sounds have a letter"
+            }
+          ]
+        },
+        {
+          "criterion_id": "order",
+          "description": "Letters are in the right order",
+          "levels": [
+            {
+              "score": 0,
+              "descriptor": "Mostly wrong order"
+            },
+            {
+              "score": 1,
+              "descriptor": "One swap"
+            },
+            {
+              "score": 2,
+              "descriptor": "Correct"
+            }
+          ]
+        },
+        {
+          "criterion_id": "code",
+          "description": "Taught codes are used for each sound (e.g. c or k for /k/ as in the word)",
+          "levels": [
+            {
+              "score": 0,
+              "descriptor": "Several wrong codes"
+            },
+            {
+              "score": 1,
+              "descriptor": "One wrong code"
+            },
+            {
+              "score": 2,
+              "descriptor": "All correct"
+            }
+          ]
+        },
+        {
+          "criterion_id": "legible",
+          "description": "Letters are readable and not reversed",
+          "levels": [
+            {
+              "score": 0,
+              "descriptor": "Hard to read"
+            },
+            {
+              "score": 1,
+              "descriptor": "Readable, some errors"
+            },
+            {
+              "score": 2,
+              "descriptor": "Clear"
+            }
+          ]
+        }
+      ],
+      "max_points": 8,
+      "x_common_errors": [
+        "Missing middle vowel (e.g. 'st' for sit)",
+        "Reversed letters",
+        "Spelling /k/ with the wrong letter (kat for cat)"
+      ],
+      "x_correction_guidance": "Segment together: say the word, tap one finger per sound, write one letter per tap. Compare with the model and fix ONE thing at a time.",
+      "x_feedback_pass": "You wrote a letter for every sound.",
+      "x_feedback_revise": "Say the word slowly again. Tap each sound. Is there a letter for each tap?",
+      "x_pass_proposal": "7 of 8 per word (PROPOSAL) (PROPOSAL - mastery thresholds are an open PO decision, Spec 14)",
+      "x_scored_by": "adult reviewer or learner self-check; AI may not assign the official score",
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_approval": {
+        "state": "DRAFT",
+        "approved_by": null,
+        "origin": "AUTHORED_BY_CLAUDE_UNDER_PO_AUTHORIZATION (DR-001); not reviewed by a literacy expert"
+      }
+    },
+    {
+      "rubric_id": "RUB-S02-SENT",
+      "stage_id": "S02",
+      "applies_to": "Writing a dictated sentence with digraph words, tricky words and names",
+      "criteria": [
+        {
+          "criterion_id": "capital",
+          "description": "Capital letter at the start and for names",
+          "levels": [
+            {
+              "score": 0,
+              "descriptor": "Missing"
+            },
+            {
+              "score": 1,
+              "descriptor": "Some"
+            },
+            {
+              "score": 2,
+              "descriptor": "All"
+            }
+          ]
+        },
+        {
+          "criterion_id": "spaces",
+          "description": "Spaces between words",
+          "levels": [
+            {
+              "score": 0,
+              "descriptor": "None"
+            },
+            {
+              "score": 1,
+              "descriptor": "Some"
+            },
+            {
+              "score": 2,
+              "descriptor": "All"
+            }
+          ]
+        },
+        {
+          "criterion_id": "endmark",
+          "description": "End mark",
+          "levels": [
+            {
+              "score": 0,
+              "descriptor": "Missing"
+            },
+            {
+              "score": 1,
+              "descriptor": "Present"
+            }
+          ]
+        },
+        {
+          "criterion_id": "digraphs",
+          "description": "Digraph words spelled correctly",
+          "levels": [
+            {
+              "score": 0,
+              "descriptor": "Most wrong"
+            },
+            {
+              "score": 1,
+              "descriptor": "Some wrong"
+            },
+            {
+              "score": 2,
+              "descriptor": "All correct"
+            }
+          ]
+        },
+        {
+          "criterion_id": "tricky",
+          "description": "Tricky words spelled correctly (she, the, to, was...)",
+          "levels": [
+            {
+              "score": 0,
+              "descriptor": "Most wrong"
+            },
+            {
+              "score": 1,
+              "descriptor": "Some wrong"
+            },
+            {
+              "score": 2,
+              "descriptor": "All correct"
+            }
+          ]
+        },
+        {
+          "criterion_id": "legible",
+          "description": "Letters readable",
+          "levels": [
+            {
+              "score": 0,
+              "descriptor": "Hard to read"
+            },
+            {
+              "score": 1,
+              "descriptor": "Readable"
+            },
+            {
+              "score": 2,
+              "descriptor": "Clear"
+            }
+          ]
+        }
+      ],
+      "max_points": 11,
+      "x_common_errors": [
+        "Missing capital for a name (Jack, Chad)",
+        "Tricky word spelled by sound",
+        "Digraph written as single letters"
+      ],
+      "x_correction_guidance": "Say the sentence, count the words, write word by word. After writing, re-read touching each word; check digraph words and tricky words last.",
+      "x_feedback_pass": "Your sentence has a capital, spaces, an end mark and the right digraphs.",
+      "x_feedback_revise": "Read it back, touching each word. Check the names, the digraph words and the tricky words.",
+      "x_pass_proposal": "10 of 13 (PROPOSAL) (PROPOSAL - mastery thresholds are an open PO decision, Spec 14)",
+      "x_scored_by": "adult reviewer or learner self-check; AI may not assign the official score",
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_approval": {
+        "state": "DRAFT",
+        "approved_by": null,
+        "origin": "AUTHORED_BY_CLAUDE_UNDER_PO_AUTHORIZATION (DR-001); not reviewed by a literacy expert"
+      }
+    },
+    {
+      "rubric_id": "RUB-S02-WORD",
+      "stage_id": "S02",
+      "applies_to": "Writing a dictated word that contains a digraph (sh, ch, ck, ff, ll, ss, zz)",
+      "criteria": [
+        {
+          "criterion_id": "every_sound",
+          "description": "Every sound has a code (digraph counts as ONE sound)",
+          "levels": [
+            {
+              "score": 0,
+              "descriptor": "Two or more sounds missing"
+            },
+            {
+              "score": 1,
+              "descriptor": "One sound missing"
+            },
+            {
+              "score": 2,
+              "descriptor": "All sounds have a code"
+            }
+          ]
+        },
+        {
+          "criterion_id": "digraph",
+          "description": "Uses the correct digraph for the sound (sh, ch, ck, ff, ll, ss, zz)",
+          "levels": [
+            {
+              "score": 0,
+              "descriptor": "Uses single letters instead of the digraph"
+            },
+            {
+              "score": 1,
+              "descriptor": "Digraph partly right"
+            },
+            {
+              "score": 2,
+              "descriptor": "Correct digraph"
+            }
+          ]
+        },
+        {
+          "criterion_id": "order",
+          "description": "Letters in the right order",
+          "levels": [
+            {
+              "score": 0,
+              "descriptor": "Mostly wrong"
+            },
+            {
+              "score": 1,
+              "descriptor": "One swap"
+            },
+            {
+              "score": 2,
+              "descriptor": "Correct"
+            }
+          ]
+        },
+        {
+          "criterion_id": "legible",
+          "description": "Letters readable; digraph letters are not split by a space",
+          "levels": [
+            {
+              "score": 0,
+              "descriptor": "Hard to read"
+            },
+            {
+              "score": 1,
+              "descriptor": "Readable"
+            },
+            {
+              "score": 2,
+              "descriptor": "Clear"
+            }
+          ]
+        }
+      ],
+      "max_points": 8,
+      "x_common_errors": [
+        "Single letter for a digraph sound (e.g. 'dis' for dish)",
+        "Writing 'k' or 'c' at the end instead of 'ck' (e.g. 'duk')",
+        "Single l/s/f at the end of short words (e.g. 'bel')",
+        "Spaces inside a digraph"
+      ],
+      "x_correction_guidance": "Count sounds on fingers (a digraph is ONE tap), underline each digraph with a 'sound button', then compare with the model.",
+      "x_feedback_pass": "You used the right digraph and a code for every sound.",
+      "x_feedback_revise": "Tap the sounds again. Which two letters make ONE sound in this word?",
+      "x_pass_proposal": "7 of 8 per word (PROPOSAL) (PROPOSAL - mastery thresholds are an open PO decision, Spec 14)",
+      "x_scored_by": "adult reviewer or learner self-check; AI may not assign the official score",
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_approval": {
+        "state": "DRAFT",
+        "approved_by": null,
+        "origin": "AUTHORED_BY_CLAUDE_UNDER_PO_AUTHORIZATION (DR-001); not reviewed by a literacy expert"
+      }
+    }
+  ]
+}

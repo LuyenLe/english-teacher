@@ -1,0 +1,404 @@
+{
+  "lesson_id": "L01-01",
+  "stage_id": "S01",
+  "title": "First sounds: s, a, t, p",
+  "order": 5,
+  "objectives": [
+    {
+      "objective_id": "L01-01.O1",
+      "text": "Learn the sound each new letter makes (/s/, /æ/, /t/, /p/): hear it, say it, and link it to a keyword word."
+    },
+    {
+      "objective_id": "L01-01.O2",
+      "text": "Choose the letter that makes a sound you hear (s, a, t, p)."
+    },
+    {
+      "objective_id": "L01-01.O3",
+      "text": "Blend sounds from left to right to read the words at, sat, pat, tap and sap."
+    },
+    {
+      "objective_id": "L01-01.O4",
+      "text": "Segment words into sounds and spell them with letters (at, sat, pat, tap, sap)."
+    },
+    {
+      "objective_id": "L01-01.O5",
+      "text": "Form the letters s, a, t and p."
+    }
+  ],
+  "status": "draft",
+  "content_version": "0.1.0-draft",
+  "prerequisites": [
+    "L00-04"
+  ],
+  "blocks": [
+    {
+      "block_id": "BL-L01-01-01",
+      "type": "intro",
+      "order": 1,
+      "body": "Letters make sounds. Today you will learn four letter-sounds and use them to read and spell your first words: at, sat, pat, tap, sap.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "What you will learn",
+        "x_phase": "intro"
+      }
+    },
+    {
+      "block_id": "BL-L01-01-02",
+      "type": "exercise",
+      "order": 2,
+      "body": "Remember what you learned before.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Warm-up",
+        "x_phase": "review",
+        "exercise_ids": [
+          "EX-L01-01-01",
+          "EX-L01-01-02"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L01-01-03",
+      "type": "explanation",
+      "order": 3,
+      "body": "The letter s makes the sound /s/, as in the word 'sat'. How to say it: Teeth close together, tongue behind the top teeth, air hisses. No voice. Can be held: ssss.",
+      "examples": [
+        "sat"
+      ],
+      "asset_refs": [
+        "AUD-PH-s",
+        "IMG-MOUTH-s"
+      ],
+      "metadata": {
+        "title": "New code: s says /s/",
+        "x_phase": "teach",
+        "x_gpc": "s->/s/"
+      }
+    },
+    {
+      "block_id": "BL-L01-01-04",
+      "type": "explanation",
+      "order": 4,
+      "body": "The letter a makes the sound /æ/, as in the word 'at'. How to say it: Mouth open wide, jaw drops, tongue low. Short vowel.",
+      "examples": [
+        "at"
+      ],
+      "asset_refs": [
+        "AUD-PH-a",
+        "IMG-MOUTH-a"
+      ],
+      "metadata": {
+        "title": "New code: a says /æ/",
+        "x_phase": "teach",
+        "x_gpc": "a->/æ/"
+      }
+    },
+    {
+      "block_id": "BL-L01-01-05",
+      "type": "explanation",
+      "order": 5,
+      "body": "The letter t makes the sound /t/, as in the word 'tap'. How to say it: Tongue tip taps behind the top teeth, small puff of air. No voice. Clip it: no 'tuh'.",
+      "examples": [
+        "tap"
+      ],
+      "asset_refs": [
+        "AUD-PH-t",
+        "IMG-MOUTH-t"
+      ],
+      "metadata": {
+        "title": "New code: t says /t/",
+        "x_phase": "teach",
+        "x_gpc": "t->/t/"
+      }
+    },
+    {
+      "block_id": "BL-L01-01-06",
+      "type": "explanation",
+      "order": 6,
+      "body": "The letter p makes the sound /p/, as in the word 'pat'. How to say it: Lips together, pop them open with a puff of air. No voice. Clip it: no 'puh'.",
+      "examples": [
+        "pat"
+      ],
+      "asset_refs": [
+        "AUD-PH-p",
+        "IMG-MOUTH-p"
+      ],
+      "metadata": {
+        "title": "New code: p says /p/",
+        "x_phase": "teach",
+        "x_gpc": "p->/p/"
+      }
+    },
+    {
+      "block_id": "BL-L01-01-07",
+      "type": "image",
+      "order": 7,
+      "body": "Say the cue while you write. Cues: s: Start on the right near the top. Curve to the left, slant down through the middle, curve to the right at the bottom, and finish by curling back to the left. / a: Start just below the top on the right. Go round to the left and down in a circle (anticlockwise) until it closes. Then draw a straight line down the right side. / t: Start at the top. Draw a straight line down. Lift your pencil. Draw a short line across. / p: Start just below the top. Draw a straight line down past the line. Go back up to the top of the line, make a round bump to the right and back to the line.",
+      "examples": [],
+      "asset_refs": [
+        "IMG-FORM-s",
+        "IMG-FORM-a",
+        "IMG-FORM-t",
+        "IMG-FORM-p"
+      ],
+      "metadata": {
+        "title": "How to write the letters",
+        "x_phase": "teach"
+      }
+    },
+    {
+      "block_id": "BL-L01-01-08",
+      "type": "audio",
+      "order": 8,
+      "body": "Listen to each word said sound by sound, then blended: at, sat, pat, tap, sap.",
+      "examples": [
+        "at",
+        "sat",
+        "pat",
+        "tap",
+        "sap"
+      ],
+      "asset_refs": [
+        "AUD-WD-at",
+        "AUD-WD-sat",
+        "AUD-WD-pat",
+        "AUD-WD-tap",
+        "AUD-WD-sap"
+      ],
+      "metadata": {
+        "title": "Listen: sounds, then the word",
+        "x_phase": "worked_example"
+      }
+    },
+    {
+      "block_id": "BL-L01-01-09",
+      "type": "example",
+      "order": 9,
+      "body": "Say each sound in order, with a short touch under each letter (or letters, for a digraph). Then slide the sounds together to say the word. To spell, do the same in reverse: say the word, say each sound, and write one letter (or digraph) for each sound.",
+      "examples": [
+        "a - t  ->  at",
+        "s - a - t  ->  sat",
+        "p - a - t  ->  pat",
+        "t - a - p  ->  tap"
+      ],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Worked example: blend and segment",
+        "x_phase": "worked_example"
+      }
+    },
+    {
+      "block_id": "BL-L01-01-10",
+      "type": "exercise",
+      "order": 10,
+      "body": "Try these with help. Listen, look and say the sounds.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Guided practice",
+        "x_phase": "guided",
+        "exercise_ids": [
+          "EX-L01-01-03",
+          "EX-L01-01-04",
+          "EX-L01-01-05",
+          "EX-L01-01-06",
+          "EX-L01-01-07",
+          "EX-L01-01-08",
+          "EX-L01-01-09"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L01-01-11",
+      "type": "exercise",
+      "order": 11,
+      "body": "Now try these by yourself.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Independent practice",
+        "x_phase": "independent",
+        "exercise_ids": [
+          "EX-L01-01-10",
+          "EX-L01-01-11",
+          "EX-L01-01-12",
+          "EX-L01-01-13",
+          "EX-L01-01-14",
+          "EX-L01-01-15",
+          "EX-L01-01-16"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L01-01-12",
+      "type": "example",
+      "order": 12,
+      "body": "Read the passage aloud, then check the words you found hard.",
+      "examples": [
+        "Pat sat."
+      ],
+      "asset_refs": [
+        "AUD-PS-L01-01",
+        "IMG-ILL-L01-01-01"
+      ],
+      "metadata": {
+        "title": "Read: Pat sat.",
+        "x_phase": "reading",
+        "kind": "decodable_caption",
+        "passage": {
+          "title": "Pat sat.",
+          "text": "Pat sat.",
+          "locale": "en-US",
+          "grapheme_scope": [
+            "a->/æ/",
+            "p->/p/",
+            "s->/s/",
+            "t->/t/"
+          ],
+          "new_in_this_lesson": [
+            "a->/æ/",
+            "p->/p/",
+            "s->/s/",
+            "t->/t/"
+          ],
+          "exception_words": [],
+          "stats": {
+            "word_count": 2,
+            "unique_words": 2,
+            "sentence_count": 1,
+            "avg_words_per_sentence": 2.0,
+            "max_phonemes_in_word": 3,
+            "tricky_ratio": 0.0
+          },
+          "x_naturalness_self_assessment": "CAPTION ONLY: four letters give too few words for a natural passage; use an illustrated caption. Proposal: do not force a longer text at this stage.",
+          "x_naturalness_review": "PENDING_HUMAN_REVIEW"
+        }
+      }
+    },
+    {
+      "block_id": "BL-L01-01-13",
+      "type": "exercise",
+      "order": 13,
+      "body": "Read the sentence and answer.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Read the caption",
+        "x_phase": "reading",
+        "exercise_ids": [
+          "EX-L01-01-17"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L01-01-14",
+      "type": "exercise",
+      "order": 14,
+      "body": "Write on paper.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Write",
+        "x_phase": "writing",
+        "exercise_ids": [
+          "EX-L01-01-18",
+          "EX-L01-01-19"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L01-01-15",
+      "type": "exercise",
+      "order": 15,
+      "body": "Five questions. Try to get at least 4 right (PROPOSAL, not decided).",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Check what you learned",
+        "x_phase": "assessment",
+        "exercise_ids": [
+          "EX-L01-01-20",
+          "EX-L01-01-21",
+          "EX-L01-01-22",
+          "EX-L01-01-23",
+          "EX-L01-01-24"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L01-01-16",
+      "type": "summary",
+      "order": 16,
+      "body": "You know s, a, t, p and can read and spell at, sat, pat, tap, sap. Next: i, n, m, d.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Summary and next step",
+        "x_phase": "summary"
+      }
+    }
+  ],
+  "x_prerequisite_knowledge": "Letter names and shapes of s, a, t, p; reading direction left to right; the idea of a word.",
+  "x_new_knowledge": "Codes: s->/s/, a->/æ/, t->/t/, p->/p/. Skills: blending, segmenting, encoding of VC/CVC words; letter formation.",
+  "x_review_knowledge": "L00-01 direction; L00-03/04 letter names and shapes.",
+  "x_approval": {
+    "state": "DRAFT",
+    "approved_by": null,
+    "origin": "AUTHORED_BY_CLAUDE_UNDER_PO_AUTHORIZATION (DR-001); not reviewed by a literacy expert"
+  },
+  "x_assessment_threshold_proposal": {
+    "exercise_ids": [
+      "EX-L01-01-20",
+      "EX-L01-01-21",
+      "EX-L01-01-22",
+      "EX-L01-01-23",
+      "EX-L01-01-24"
+    ],
+    "pass": "4 of 5",
+    "status": "PROPOSAL - mastery thresholds are an open PO decision"
+  },
+  "x_remediation_recommendation": "Wrong on sound-letter items: repeat the explanation blocks and the guided listening items. Wrong on blending: repeat the worked example with letter tiles.",
+  "x_known_gaps": [
+    "Only caption-level reading (five real words); a passage is not possible without breaking naturalness.",
+    "All phoneme/word audio and mouth/formation images are MISSING."
+  ],
+  "x_gpc_scope": {
+    "taught_before": [],
+    "new_in_this_lesson": [
+      "s->/s/",
+      "a->/æ/",
+      "t->/t/",
+      "p->/p/"
+    ],
+    "tricky_words_taught_before": [],
+    "tricky_words_new": []
+  },
+  "x_exercise_ids": [
+    "EX-L01-01-01",
+    "EX-L01-01-02",
+    "EX-L01-01-03",
+    "EX-L01-01-04",
+    "EX-L01-01-05",
+    "EX-L01-01-06",
+    "EX-L01-01-07",
+    "EX-L01-01-08",
+    "EX-L01-01-09",
+    "EX-L01-01-10",
+    "EX-L01-01-11",
+    "EX-L01-01-12",
+    "EX-L01-01-13",
+    "EX-L01-01-14",
+    "EX-L01-01-15",
+    "EX-L01-01-16",
+    "EX-L01-01-17",
+    "EX-L01-01-18",
+    "EX-L01-01-19",
+    "EX-L01-01-20",
+    "EX-L01-01-21",
+    "EX-L01-01-22",
+    "EX-L01-01-23",
+    "EX-L01-01-24"
+  ]
+}
