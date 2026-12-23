@@ -3,7 +3,7 @@ plus clearly named `x_` extension fields (see docs/content-contract/CONTENT_SCHE
 
 Everything produced is status "draft". Nothing here approves or publishes.
 """
-import json, os, re
+import hashlib, json, os, re
 from gpc_data import GPCS, TRICKY, LESSON_ORDER, ORD
 from gpc_check import analyze_text, LEX
 
@@ -113,6 +113,11 @@ def a_letter_name(letter, lesson):
 
 
 # ---------------------------------------------------------------- lesson
+def stable_shuffle(seq, seed):
+    """Same input, same order on every build, so generated files stay reproducible."""
+    return [x for _, x in sorted(enumerate(seq), key=lambda p: hashlib.sha256(f"{seed}|{p[0]}".encode()).hexdigest())]
+
+
 class Lesson:
     def __init__(self, lid, stage_id, order, title, objectives, prereq_lessons,
                  prereq_knowledge, new_knowledge, review_knowledge):
@@ -242,9 +247,13 @@ class Lesson:
     def order(self, phase, obj, instr, prompt, correct_order, why, tags, hint=None, text=None,
               remed=None, rem_note="", scramble=True, layout=None):
         n = len(correct_order)
-        perm = list(range(n))[::-1] if n > 2 else [1, 0]
-        shown = [correct_order[i] for i in perm]
-        if shown == list(correct_order):
+        # Neither the answer order nor its mirror image: tapping left-to-right or right-to-left must not pass.
+        shown, right = list(correct_order), list(correct_order)
+        for attempt in range(20):
+            shown = stable_shuffle(right, f"{self.lid}|{prompt}|{right}|{attempt}")
+            if shown != right and (n < 3 or shown != right[::-1]):
+                break
+        if shown == right:
             shown = shown[1:] + shown[:1]
         if not scramble:   # items are displayed in a fixed layout; learner taps them in reading order
             shown = list(correct_order)
@@ -278,7 +287,7 @@ class Lesson:
         """read_passage_answer. questions: list of (prompt, options, answer, why)."""
         items, key = [], {}
         for qi, (q, opts, ans, why) in enumerate(questions):
-            o = self._opts(opts)
+            o = self._opts(stable_shuffle(opts, f"{self.lid}|{q}"))
             qid = f"q{qi+1}"
             items.append({"question_id": qid, "prompt": q, "options": o, "feedback": why})
             key[qid] = next(x["id"] for x in o if x["text"] == ans)

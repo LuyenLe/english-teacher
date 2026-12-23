@@ -473,17 +473,17 @@
         },
         {
           "id": "i2",
-          "text": "o"
+          "text": "d"
         },
         {
           "id": "i3",
-          "text": "d"
+          "text": "o"
         }
       ],
       "accepted_answers": null,
       "answer_key": [
-        "i3",
         "i2",
+        "i3",
         "i1"
       ],
       "feedback": {
@@ -541,22 +541,22 @@
       "items": [
         {
           "id": "i1",
-          "text": "t"
+          "text": "c"
         },
         {
           "id": "i2",
-          "text": "a"
+          "text": "t"
         },
         {
           "id": "i3",
-          "text": "c"
+          "text": "a"
         }
       ],
       "accepted_answers": null,
       "answer_key": [
+        "i1",
         "i3",
-        "i2",
-        "i1"
+        "i2"
       ],
       "feedback": {
         "correct": "Yes! The word 'cat' has 3 sounds: c - a - t.",
@@ -613,7 +613,7 @@
       "items": [
         {
           "id": "i1",
-          "text": "dog."
+          "text": "got"
         },
         {
           "id": "i2",
@@ -621,19 +621,19 @@
         },
         {
           "id": "i3",
-          "text": "got"
+          "text": "Tom"
         },
         {
           "id": "i4",
-          "text": "Tom"
+          "text": "dog."
         }
       ],
       "accepted_answers": null,
       "answer_key": [
-        "i4",
         "i3",
+        "i1",
         "i2",
-        "i1"
+        "i4"
       ],
       "feedback": {
         "correct": "Yes! The sentence is: Tom got a dog.",
@@ -1363,15 +1363,15 @@
           "options": [
             {
               "id": "o1",
-              "text": "a cat and a dog"
+              "text": "a dog and a mat"
             },
             {
               "id": "o2",
-              "text": "a cat and a cot"
+              "text": "a cat and a dog"
             },
             {
               "id": "o3",
-              "text": "a dog and a mat"
+              "text": "a cat and a cot"
             }
           ],
           "feedback": "The passage says Tom got a cat and a dog."
@@ -1386,11 +1386,11 @@
             },
             {
               "id": "o2",
-              "text": "on a cot"
+              "text": "in a tin"
             },
             {
               "id": "o3",
-              "text": "in a tin"
+              "text": "on a cot"
             }
           ],
           "feedback": "The passage says the cat sat on a mat."
@@ -1420,11 +1420,11 @@
           "options": [
             {
               "id": "o1",
-              "text": "on a cot"
+              "text": "on a mat"
             },
             {
               "id": "o2",
-              "text": "on a mat"
+              "text": "on a cot"
             },
             {
               "id": "o3",
@@ -1436,10 +1436,10 @@
       ],
       "accepted_answers": null,
       "answer_key": {
-        "q1": "o1",
+        "q1": "o2",
         "q2": "o1",
         "q3": "o1",
-        "q4": "o1"
+        "q4": "o2"
       },
       "feedback": {
         "correct": "Yes! Read each sentence slowly and find the answer.",

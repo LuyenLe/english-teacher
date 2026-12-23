@@ -435,11 +435,11 @@
       "items": [
         {
           "id": "i1",
-          "text": "p"
+          "text": "o"
         },
         {
           "id": "i2",
-          "text": "o"
+          "text": "p"
         },
         {
           "id": "i3",
@@ -449,8 +449,8 @@
       "accepted_answers": null,
       "answer_key": [
         "i3",
-        "i2",
-        "i1"
+        "i1",
+        "i2"
       ],
       "feedback": {
         "correct": "Yes! The word 'shop' has 3 sounds: sh - o - p.",
@@ -507,22 +507,22 @@
       "items": [
         {
           "id": "i1",
-          "text": "n"
+          "text": "ch"
         },
         {
           "id": "i2",
-          "text": "i"
+          "text": "n"
         },
         {
           "id": "i3",
-          "text": "ch"
+          "text": "i"
         }
       ],
       "accepted_answers": null,
       "answer_key": [
+        "i1",
         "i3",
-        "i2",
-        "i1"
+        "i2"
       ],
       "feedback": {
         "correct": "Yes! The word 'chin' has 3 sounds: ch - i - n.",
@@ -579,11 +579,11 @@
       "items": [
         {
           "id": "i1",
-          "text": "sh"
+          "text": "i"
         },
         {
           "id": "i2",
-          "text": "i"
+          "text": "sh"
         },
         {
           "id": "i3",
@@ -593,8 +593,8 @@
       "accepted_answers": null,
       "answer_key": [
         "i3",
-        "i2",
-        "i1"
+        "i1",
+        "i2"
       ],
       "feedback": {
         "correct": "Yes! The word 'dish' has 3 sounds: d - i - sh.",
@@ -651,27 +651,27 @@
       "items": [
         {
           "id": "i1",
-          "text": "fish."
+          "text": "She"
         },
         {
           "id": "i2",
-          "text": "a"
-        },
-        {
-          "id": "i3",
           "text": "got"
         },
         {
+          "id": "i3",
+          "text": "fish."
+        },
+        {
           "id": "i4",
-          "text": "She"
+          "text": "a"
         }
       ],
       "accepted_answers": null,
       "answer_key": [
-        "i4",
-        "i3",
+        "i1",
         "i2",
-        "i1"
+        "i4",
+        "i3"
       ],
       "feedback": {
         "correct": "Yes! The sentence is: She got a fish.",
@@ -1401,7 +1401,7 @@
           "options": [
             {
               "id": "o1",
-              "text": "Chad"
+              "text": "Dad"
             },
             {
               "id": "o2",
@@ -1409,7 +1409,7 @@
             },
             {
               "id": "o3",
-              "text": "Dad"
+              "text": "Chad"
             }
           ],
           "feedback": "The story says Chad got a pet fish."
@@ -1420,15 +1420,15 @@
           "options": [
             {
               "id": "o1",
-              "text": "a big dish"
+              "text": "a big fish"
             },
             {
               "id": "o2",
-              "text": "a big ship"
+              "text": "a big dish"
             },
             {
               "id": "o3",
-              "text": "a big fish"
+              "text": "a big ship"
             }
           ],
           "feedback": "The story says Mom got a big dish."
@@ -1443,11 +1443,11 @@
             },
             {
               "id": "o2",
-              "text": "in the van"
+              "text": "in the shed"
             },
             {
               "id": "o3",
-              "text": "in the shed"
+              "text": "in the van"
             }
           ],
           "feedback": "The story says she got the fish in the dish."
@@ -1458,11 +1458,11 @@
           "options": [
             {
               "id": "o1",
-              "text": "Chad"
+              "text": "Mom"
             },
             {
               "id": "o2",
-              "text": "Mom"
+              "text": "Chad"
             },
             {
               "id": "o3",
@@ -1474,10 +1474,10 @@
       ],
       "accepted_answers": null,
       "answer_key": {
-        "q1": "o1",
-        "q2": "o1",
+        "q1": "o3",
+        "q2": "o2",
         "q3": "o1",
-        "q4": "o1"
+        "q4": "o2"
       },
       "feedback": {
         "correct": "Yes! Read each sentence slowly and find the answer.",

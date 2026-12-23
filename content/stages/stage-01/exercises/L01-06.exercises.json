@@ -602,22 +602,22 @@
       "items": [
         {
           "id": "i1",
-          "text": "n"
-        },
-        {
-          "id": "i2",
           "text": "a"
         },
         {
-          "id": "i3",
+          "id": "i2",
           "text": "v"
+        },
+        {
+          "id": "i3",
+          "text": "n"
         }
       ],
       "accepted_answers": null,
       "answer_key": [
-        "i3",
         "i2",
-        "i1"
+        "i1",
+        "i3"
       ],
       "feedback": {
         "correct": "Yes! The word 'van' has 3 sounds: v - a - n.",
@@ -678,17 +678,17 @@
         },
         {
           "id": "i2",
-          "text": "o"
+          "text": "f"
         },
         {
           "id": "i3",
-          "text": "f"
+          "text": "o"
         }
       ],
       "accepted_answers": null,
       "answer_key": [
-        "i3",
         "i2",
+        "i3",
         "i1"
       ],
       "feedback": {
@@ -1423,11 +1423,11 @@
           "options": [
             {
               "id": "o1",
-              "text": "a fox"
+              "text": "a hen"
             },
             {
               "id": "o2",
-              "text": "a hen"
+              "text": "a fox"
             },
             {
               "id": "o3",
@@ -1442,11 +1442,11 @@
           "options": [
             {
               "id": "o1",
-              "text": "in the box"
+              "text": "in a tin"
             },
             {
               "id": "o2",
-              "text": "in a tin"
+              "text": "in the box"
             },
             {
               "id": "o3",
@@ -1465,11 +1465,11 @@
             },
             {
               "id": "o2",
-              "text": "Wes and Dad"
+              "text": "Zed and Tom"
             },
             {
               "id": "o3",
-              "text": "Zed and Tom"
+              "text": "Wes and Dad"
             }
           ],
           "feedback": "The passage says Wes, Zed, and the fox sat in the van."
@@ -1477,8 +1477,8 @@
       ],
       "accepted_answers": null,
       "answer_key": {
-        "q1": "o1",
-        "q2": "o1",
+        "q1": "o2",
+        "q2": "o2",
         "q3": "o1"
       },
       "feedback": {

@@ -528,11 +528,11 @@
       "items": [
         {
           "id": "i1",
-          "text": "t"
+          "text": "i"
         },
         {
           "id": "i2",
-          "text": "i"
+          "text": "t"
         },
         {
           "id": "i3",
@@ -542,8 +542,8 @@
       "accepted_answers": null,
       "answer_key": [
         "i3",
-        "i2",
-        "i1"
+        "i1",
+        "i2"
       ],
       "feedback": {
         "correct": "Yes! The word 'sit' has 3 sounds: s - i - t.",
@@ -600,11 +600,11 @@
       "items": [
         {
           "id": "i1",
-          "text": "n"
+          "text": "a"
         },
         {
           "id": "i2",
-          "text": "a"
+          "text": "n"
         },
         {
           "id": "i3",
@@ -614,8 +614,8 @@
       "accepted_answers": null,
       "answer_key": [
         "i3",
-        "i2",
-        "i1"
+        "i1",
+        "i2"
       ],
       "feedback": {
         "correct": "Yes! The word 'man' has 3 sounds: m - a - n.",
@@ -1256,15 +1256,15 @@
           "options": [
             {
               "id": "o1",
-              "text": "Tim"
+              "text": "Pam"
             },
             {
               "id": "o2",
-              "text": "Dan"
+              "text": "Tim"
             },
             {
               "id": "o3",
-              "text": "Pam"
+              "text": "Dan"
             }
           ],
           "feedback": "The passage says Dan did nap."
@@ -1274,7 +1274,7 @@
       "answer_key": {
         "q1": "o1",
         "q2": "o1",
-        "q3": "o2"
+        "q3": "o3"
       },
       "feedback": {
         "correct": "Yes! Read each sentence slowly and find the name.",

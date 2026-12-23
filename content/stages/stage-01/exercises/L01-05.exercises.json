@@ -529,22 +529,22 @@
       "items": [
         {
           "id": "i1",
-          "text": "g"
+          "text": "b"
         },
         {
           "id": "i2",
-          "text": "i"
+          "text": "g"
         },
         {
           "id": "i3",
-          "text": "b"
+          "text": "i"
         }
       ],
       "accepted_answers": null,
       "answer_key": [
+        "i1",
         "i3",
-        "i2",
-        "i1"
+        "i2"
       ],
       "feedback": {
         "correct": "Yes! The word 'big' has 3 sounds: b - i - g.",
@@ -605,17 +605,17 @@
         },
         {
           "id": "i2",
-          "text": "e"
+          "text": "j"
         },
         {
           "id": "i3",
-          "text": "j"
+          "text": "e"
         }
       ],
       "accepted_answers": null,
       "answer_key": [
-        "i3",
         "i2",
+        "i3",
         "i1"
       ],
       "feedback": {
@@ -1337,7 +1337,7 @@
           "options": [
             {
               "id": "o1",
-              "text": "Jim"
+              "text": "Ben"
             },
             {
               "id": "o2",
@@ -1345,7 +1345,7 @@
             },
             {
               "id": "o3",
-              "text": "Ben"
+              "text": "Jim"
             }
           ],
           "feedback": "The passage says Jim got a big bag."
@@ -1356,11 +1356,11 @@
           "options": [
             {
               "id": "o1",
-              "text": "a bun, a jug, and the jam"
+              "text": "a bun and a bag"
             },
             {
               "id": "o2",
-              "text": "a bun and a bag"
+              "text": "a bun, a jug, and the jam"
             },
             {
               "id": "o3",
@@ -1375,15 +1375,15 @@
           "options": [
             {
               "id": "o1",
-              "text": "on the log"
-            },
-            {
-              "id": "o2",
               "text": "on a bag"
             },
             {
-              "id": "o3",
+              "id": "o2",
               "text": "in a jug"
+            },
+            {
+              "id": "o3",
+              "text": "on the log"
             }
           ],
           "feedback": "The passage says Jen and Jim sat on the log."
@@ -1410,9 +1410,9 @@
       ],
       "accepted_answers": null,
       "answer_key": {
-        "q1": "o1",
-        "q2": "o1",
-        "q3": "o1",
+        "q1": "o3",
+        "q2": "o2",
+        "q3": "o3",
         "q4": "o1"
       },
       "feedback": {

@@ -506,22 +506,22 @@
       "items": [
         {
           "id": "i1",
-          "text": "t"
+          "text": "s"
         },
         {
           "id": "i2",
-          "text": "a"
+          "text": "t"
         },
         {
           "id": "i3",
-          "text": "s"
+          "text": "a"
         }
       ],
       "accepted_answers": null,
       "answer_key": [
+        "i1",
         "i3",
-        "i2",
-        "i1"
+        "i2"
       ],
       "feedback": {
         "correct": "Yes! The word 'sat' has 3 sounds: s - a - t.",
@@ -578,11 +578,11 @@
       "items": [
         {
           "id": "i1",
-          "text": "p"
+          "text": "a"
         },
         {
           "id": "i2",
-          "text": "a"
+          "text": "p"
         },
         {
           "id": "i3",
@@ -592,8 +592,8 @@
       "accepted_answers": null,
       "answer_key": [
         "i3",
-        "i2",
-        "i1"
+        "i1",
+        "i2"
       ],
       "feedback": {
         "correct": "Yes! The word 'tap' has 3 sounds: t - a - p.",
@@ -1135,11 +1135,11 @@
             },
             {
               "id": "o2",
-              "text": "at"
+              "text": "tap"
             },
             {
               "id": "o3",
-              "text": "tap"
+              "text": "at"
             }
           ],
           "feedback": "The sentence says Pat sat."

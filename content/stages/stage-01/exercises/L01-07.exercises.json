@@ -300,17 +300,17 @@
         },
         {
           "id": "i2",
-          "text": "i"
+          "text": "h"
         },
         {
           "id": "i3",
-          "text": "h"
+          "text": "i"
         }
       ],
       "accepted_answers": null,
       "answer_key": [
-        "i3",
         "i2",
+        "i3",
         "i1"
       ],
       "feedback": {
@@ -368,22 +368,22 @@
       "items": [
         {
           "id": "i1",
-          "text": "s"
+          "text": "h"
         },
         {
           "id": "i2",
-          "text": "a"
+          "text": "s"
         },
         {
           "id": "i3",
-          "text": "h"
+          "text": "a"
         }
       ],
       "accepted_answers": null,
       "answer_key": [
+        "i1",
         "i3",
-        "i2",
-        "i1"
+        "i2"
       ],
       "feedback": {
         "correct": "Yes! The word 'has' has 3 sounds: h - a - s.",
@@ -440,27 +440,27 @@
       "items": [
         {
           "id": "i1",
-          "text": "dog."
-        },
-        {
-          "id": "i2",
-          "text": "a"
-        },
-        {
-          "id": "i3",
           "text": "has"
         },
         {
-          "id": "i4",
+          "id": "i2",
           "text": "Tom"
+        },
+        {
+          "id": "i3",
+          "text": "a"
+        },
+        {
+          "id": "i4",
+          "text": "dog."
         }
       ],
       "accepted_answers": null,
       "answer_key": [
-        "i4",
-        "i3",
         "i2",
-        "i1"
+        "i1",
+        "i3",
+        "i4"
       ],
       "feedback": {
         "correct": "Yes! The sentence is: Tom has a dog.",
@@ -995,11 +995,11 @@
             },
             {
               "id": "o2",
-              "text": "Tom"
+              "text": "Ted"
             },
             {
               "id": "o3",
-              "text": "Ted"
+              "text": "Tom"
             }
           ],
           "feedback": "The story says the dog is Rex."
@@ -1010,15 +1010,15 @@
           "options": [
             {
               "id": "o1",
-              "text": "dug and dug"
-            },
-            {
-              "id": "o2",
               "text": "sat and sat"
             },
             {
-              "id": "o3",
+              "id": "o2",
               "text": "ran to the hen"
+            },
+            {
+              "id": "o3",
+              "text": "dug and dug"
             }
           ],
           "feedback": "The story says Rex dug and dug."
@@ -1029,7 +1029,7 @@
           "options": [
             {
               "id": "o1",
-              "text": "The mud is on Rex."
+              "text": "The rug is red."
             },
             {
               "id": "o2",
@@ -1037,7 +1037,7 @@
             },
             {
               "id": "o3",
-              "text": "The rug is red."
+              "text": "The mud is on Rex."
             }
           ],
           "feedback": "The story says the mud is on Rex, and then Tom is mad."
@@ -1052,11 +1052,11 @@
             },
             {
               "id": "o2",
-              "text": "in the van"
+              "text": "in a pit"
             },
             {
               "id": "o3",
-              "text": "in a pit"
+              "text": "in the van"
             }
           ],
           "feedback": "The story says Tom got Rex in the tub."
@@ -1065,8 +1065,8 @@
       "accepted_answers": null,
       "answer_key": {
         "q1": "o1",
-        "q2": "o1",
-        "q3": "o1",
+        "q2": "o3",
+        "q3": "o3",
         "q4": "o1"
       },
       "feedback": {
@@ -1117,22 +1117,22 @@
       "items": [
         {
           "id": "i1",
-          "text": "Tom and Rex sat on the rug."
-        },
-        {
-          "id": "i2",
           "text": "Tom got Rex in the tub."
         },
         {
-          "id": "i3",
+          "id": "i2",
           "text": "Rex dug in the mud."
+        },
+        {
+          "id": "i3",
+          "text": "Tom and Rex sat on the rug."
         }
       ],
       "accepted_answers": null,
       "answer_key": [
-        "i3",
         "i2",
-        "i1"
+        "i1",
+        "i3"
       ],
       "feedback": {
         "correct": "Yes! First Rex dug in the mud, then Tom got Rex in the tub, and last they sat on the rug.",

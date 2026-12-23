@@ -622,11 +622,11 @@
       "items": [
         {
           "id": "i1",
-          "text": "W"
+          "text": "R"
         },
         {
           "id": "i2",
-          "text": "R"
+          "text": "W"
         },
         {
           "id": "i3",
@@ -634,20 +634,20 @@
         },
         {
           "id": "i4",
-          "text": "F"
+          "text": "C"
         },
         {
           "id": "i5",
-          "text": "C"
+          "text": "F"
         }
       ],
       "accepted_answers": null,
       "answer_key": [
-        "i5",
         "i4",
+        "i5",
         "i3",
-        "i2",
-        "i1"
+        "i1",
+        "i2"
       ],
       "feedback": {
         "correct": "Yes! Earlier letters come first: C, F, M, R, W.",
@@ -998,19 +998,19 @@
       "items": [
         {
           "id": "i1",
-          "text": "X"
-        },
-        {
-          "id": "i2",
           "text": "T"
         },
         {
-          "id": "i3",
+          "id": "i2",
           "text": "P"
         },
         {
-          "id": "i4",
+          "id": "i3",
           "text": "H"
+        },
+        {
+          "id": "i4",
+          "text": "X"
         },
         {
           "id": "i5",
@@ -1020,10 +1020,10 @@
       "accepted_answers": null,
       "answer_key": [
         "i5",
-        "i4",
         "i3",
         "i2",
-        "i1"
+        "i1",
+        "i4"
       ],
       "feedback": {
         "correct": "Yes! Earlier letters come first: B, H, P, T, X.",

@@ -531,17 +531,17 @@
         },
         {
           "id": "i2",
-          "text": "e"
+          "text": "h"
         },
         {
           "id": "i3",
-          "text": "h"
+          "text": "e"
         }
       ],
       "accepted_answers": null,
       "answer_key": [
-        "i3",
         "i2",
+        "i3",
         "i1"
       ],
       "feedback": {
@@ -599,22 +599,22 @@
       "items": [
         {
           "id": "i1",
-          "text": "n"
+          "text": "r"
         },
         {
           "id": "i2",
-          "text": "u"
+          "text": "n"
         },
         {
           "id": "i3",
-          "text": "r"
+          "text": "u"
         }
       ],
       "accepted_answers": null,
       "answer_key": [
+        "i1",
         "i3",
-        "i2",
-        "i1"
+        "i2"
       ],
       "feedback": {
         "correct": "Yes! The word 'run' has 3 sounds: r - u - n.",
@@ -671,15 +671,15 @@
       "items": [
         {
           "id": "i1",
-          "text": "hen."
-        },
-        {
-          "id": "i2",
           "text": "the"
         },
         {
+          "id": "i2",
+          "text": "hen."
+        },
+        {
           "id": "i3",
-          "text": "to"
+          "text": "Ted"
         },
         {
           "id": "i4",
@@ -687,16 +687,16 @@
         },
         {
           "id": "i5",
-          "text": "Ted"
+          "text": "to"
         }
       ],
       "accepted_answers": null,
       "answer_key": [
-        "i5",
-        "i4",
         "i3",
-        "i2",
-        "i1"
+        "i4",
+        "i5",
+        "i1",
+        "i2"
       ],
       "feedback": {
         "correct": "Yes! The sentence is: Ted ran to the hen.",
@@ -1361,11 +1361,11 @@
           "options": [
             {
               "id": "o1",
-              "text": "a pet hen"
+              "text": "a pet dog"
             },
             {
               "id": "o2",
-              "text": "a pet dog"
+              "text": "a pet hen"
             },
             {
               "id": "o3",
@@ -1380,11 +1380,11 @@
           "options": [
             {
               "id": "o1",
-              "text": "run"
+              "text": "dig"
             },
             {
               "id": "o2",
-              "text": "dig"
+              "text": "run"
             },
             {
               "id": "o3",
@@ -1399,15 +1399,15 @@
           "options": [
             {
               "id": "o1",
-              "text": "Ted"
+              "text": "Tim"
             },
             {
               "id": "o2",
-              "text": "Tom"
+              "text": "Ted"
             },
             {
               "id": "o3",
-              "text": "Tim"
+              "text": "Tom"
             }
           ],
           "feedback": "The passage says Ted ran to the hen."
@@ -1434,9 +1434,9 @@
       ],
       "accepted_answers": null,
       "answer_key": {
-        "q1": "o1",
-        "q2": "o1",
-        "q3": "o1",
+        "q1": "o2",
+        "q2": "o2",
+        "q3": "o2",
         "q4": "o1"
       },
       "feedback": {

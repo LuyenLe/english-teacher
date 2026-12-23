@@ -680,17 +680,17 @@
         },
         {
           "id": "i3",
-          "text": "B"
+          "text": "A"
         },
         {
           "id": "i4",
-          "text": "A"
+          "text": "B"
         }
       ],
       "accepted_answers": null,
       "answer_key": [
-        "i4",
         "i3",
+        "i4",
         "i2",
         "i1"
       ],

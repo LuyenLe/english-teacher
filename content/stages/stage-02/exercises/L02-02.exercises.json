@@ -340,22 +340,22 @@
       "items": [
         {
           "id": "i1",
-          "text": "ck"
-        },
-        {
-          "id": "i2",
           "text": "u"
         },
         {
-          "id": "i3",
+          "id": "i2",
           "text": "d"
+        },
+        {
+          "id": "i3",
+          "text": "ck"
         }
       ],
       "accepted_answers": null,
       "answer_key": [
-        "i3",
         "i2",
-        "i1"
+        "i1",
+        "i3"
       ],
       "feedback": {
         "correct": "Yes! The word 'duck' has 3 sounds: d - u - ck.",
@@ -416,17 +416,17 @@
         },
         {
           "id": "i2",
-          "text": "e"
+          "text": "b"
         },
         {
           "id": "i3",
-          "text": "b"
+          "text": "e"
         }
       ],
       "accepted_answers": null,
       "answer_key": [
-        "i3",
         "i2",
+        "i3",
         "i1"
       ],
       "feedback": {
@@ -488,17 +488,17 @@
         },
         {
           "id": "i2",
-          "text": "i"
+          "text": "m"
         },
         {
           "id": "i3",
-          "text": "m"
+          "text": "i"
         }
       ],
       "accepted_answers": null,
       "answer_key": [
-        "i3",
         "i2",
+        "i3",
         "i1"
       ],
       "feedback": {
@@ -1169,11 +1169,11 @@
           "options": [
             {
               "id": "o1",
-              "text": "a bell"
+              "text": "a rock"
             },
             {
               "id": "o2",
-              "text": "a rock"
+              "text": "a bell"
             },
             {
               "id": "o3",
@@ -1188,15 +1188,15 @@
           "options": [
             {
               "id": "o1",
-              "text": "on a rock"
-            },
-            {
-              "id": "o2",
               "text": "on a dock"
             },
             {
-              "id": "o3",
+              "id": "o2",
               "text": "in a tin"
+            },
+            {
+              "id": "o3",
+              "text": "on a rock"
             }
           ],
           "feedback": "The story says the duck sat on a rock."
@@ -1223,8 +1223,8 @@
       ],
       "accepted_answers": null,
       "answer_key": {
-        "q1": "o1",
-        "q2": "o1",
+        "q1": "o2",
+        "q2": "o3",
         "q3": "o1"
       },
       "feedback": {
