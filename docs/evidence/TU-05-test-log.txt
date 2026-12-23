@@ -1,0 +1,68 @@
+TU-05 test evidence (2026-12-06T07:28:33Z) node v22.23.5 npm 10.9.9
+branch claude/tu-05-a1-exercise-engine base b85ed69 ; Chrome: Google Chrome for Testing 158.0.8127.88 
+== npm run typecheck
+
+> english-teacher@0.0.0 typecheck
+> tsc --noEmit
+
+exit=0
+== npm test
+
+> english-teacher@0.0.0 test
+> vitest run
+
+
+ RUN  v5.1.2 /home/user/wt-tu05
+
+
+ Test Files  4 passed (4)
+      Tests  86 passed (86)
+   Start at  07:28:34
+   Duration  1.69s (tests 65%, environment 16%, import 15%, transform 5%)
+
+exit=0
+== npm run validate-content -- content/synthetic
+
+> english-teacher@0.0.0 validate-content
+> tsx scripts/validate-content/cli.ts content/synthetic
+
+OK   content/synthetic/exercise-fixture.json
+OK   content/synthetic/pathway-fixture.json
+exit=0
+== npm run license-check
+
+> english-teacher@0.0.0 license-check
+> node scripts/check-licenses.mjs
+
+{
+  'dev:MIT': 116,
+  'dev:Apache-2.0': 28,
+  'dev:MPL-2.0': 13,
+  'dev:BSD-2-Clause': 2,
+  'dev:BlueOak-1.0.0': 1,
+  'dev:ISC': 2,
+  'runtime:MIT': 4,
+  'dev:BSD-3-Clause': 2
+}
+license check OK
+exit=0
+== playwright (system Chrome)
+
+Running 8 tests using 2 workers
+
+  ✓  2 tests/e2e/shell.spec.ts:7:1 › pathway, navigation, gating and no external requests (562ms)
+  ✓  3 tests/e2e/shell.spec.ts:27:1 › keyboard: skip link reachable first (161ms)
+  ✓  4 tests/e2e/shell.spec.ts:34:3 › axe (automated, incl. colour contrast; not a WCAG claim) / (311ms)
+  ✓  1 tests/e2e/exercises.spec.ts:7:1 › exercise flow in Chrome: wrong, retry, right; ordering by keyboard buttons; axe incl. contrast; no external requests (1.2s)
+  ✓  5 tests/e2e/shell.spec.ts:34:3 › axe (automated, incl. colour contrast; not a WCAG claim) /#/stage/stage-00 (324ms)
+  ✓  6 tests/e2e/shell.spec.ts:34:3 › axe (automated, incl. colour contrast; not a WCAG claim) /#/lesson/lesson-synth-a1 (257ms)
+  ✓  7 tests/e2e/shell.spec.ts:34:3 › axe (automated, incl. colour contrast; not a WCAG claim) /#/search?q=lesson (307ms)
+  ✓  8 tests/e2e/shell.spec.ts:42:1 › mobile width has no horizontal scroll (163ms)
+
+  8 passed (3.6s)
+exit=0
+== notes
+- Deterministic checks only; no LLM/network in engine (test-enforced by source scan). Same input x100 identical for all 7 types.
+- E5 error seeding not performed by Builder (plan B). TP/FP/FN not computed.
+- axe-core: jsdom (contrast rule off) and Chrome E2E (all rules) 0 violations. Automated only, not a WCAG claim.
+- Telemetry in dependency tree: UNKNOWN (no new dependencies added in TU-05).

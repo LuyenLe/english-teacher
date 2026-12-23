@@ -1,0 +1,67 @@
+{
+  "kind": "SIMULATION ONLY (mô phỏng). Not measured on a real Android device; does not establish the CEO target on real hardware.",
+  "environment": "headless system Chrome via Playwright, local preview server on 127.0.0.1 (production build), mobile viewport 360x740, DPR 2",
+  "profile": {
+    "cpuSlowdown": 4,
+    "downloadKbps": 1600,
+    "uploadKbps": 750,
+    "rttMs": 150
+  },
+  "cold_load": "fresh browser context per run, cache disabled, empty IndexedDB",
+  "definitions": {
+    "first_screen_rendered_ms": "navigation start to first <h1> in main (client-rendered)",
+    "interactive_ms": "navigation start to a React event handler visibly taking effect (language select -> <html lang>)"
+  },
+  "runs": 7,
+  "summary": {
+    "median_interactive_ms": 1098,
+    "max_interactive_ms": 1187,
+    "min_interactive_ms": 1021,
+    "target_ms": 3000,
+    "within_target_in_simulation": true
+  },
+  "samples": [
+    {
+      "first_screen_rendered_ms": 1089,
+      "interactive_ms": 1109,
+      "load_event_ms": 1042,
+      "transfer_bytes": 111276
+    },
+    {
+      "first_screen_rendered_ms": 1011,
+      "interactive_ms": 1021,
+      "load_event_ms": 979,
+      "transfer_bytes": 111276
+    },
+    {
+      "first_screen_rendered_ms": 1095,
+      "interactive_ms": 1106,
+      "load_event_ms": 1063,
+      "transfer_bytes": 111276
+    },
+    {
+      "first_screen_rendered_ms": 1082,
+      "interactive_ms": 1098,
+      "load_event_ms": 1035,
+      "transfer_bytes": 111276
+    },
+    {
+      "first_screen_rendered_ms": 1161,
+      "interactive_ms": 1187,
+      "load_event_ms": 1093,
+      "transfer_bytes": 111276
+    },
+    {
+      "first_screen_rendered_ms": 1019,
+      "interactive_ms": 1032,
+      "load_event_ms": 985,
+      "transfer_bytes": 111276
+    },
+    {
+      "first_screen_rendered_ms": 1022,
+      "interactive_ms": 1034,
+      "load_event_ms": 987,
+      "transfer_bytes": 111276
+    }
+  ]
+}

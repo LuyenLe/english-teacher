@@ -1,0 +1,48 @@
+TU-02 test evidence (2026-12-06T07:00:42Z) node v22.23.5 npm 10.9.9
+== npm run typecheck
+
+> english-teacher@0.0.0 typecheck
+> tsc --noEmit
+
+exit=0
+== npm test
+
+> english-teacher@0.0.0 test
+> vitest run
+
+
+ RUN  v5.1.2 /home/user/english-teacher
+
+
+ Test Files  1 passed (1)
+      Tests  29 passed (29)
+   Start at  07:00:42
+   Duration  1.07s (tests 95%, import 4%, transform 1%)
+
+== npm run license-check (runtime: MIT/Apache/BSD/ISC; dev may include MPL-2.0, BlueOak-1.0.0)
+
+> english-teacher@0.0.0 license-check
+> node scripts/check-licenses.mjs
+
+{
+  'dev:MIT': 76,
+  'dev:Apache-2.0': 23,
+  'dev:MPL-2.0': 12,
+  'dev:ISC': 1,
+  'dev:BSD-3-Clause': 1,
+  'runtime:MIT': 1
+}
+license check OK
+== validate-content valid fixtures
+
+> english-teacher@0.0.0 validate-content
+> tsx scripts/validate-content/cli.ts tests/fixtures/valid
+
+OK   tests/fixtures/valid/synthetic-bundle.json
+== validate-content invalid fixtures (expected exit 1)
+
+> english-teacher@0.0.0 validate-content
+> tsx scripts/validate-content/cli.ts tests/fixtures/invalid
+
+FAIL tests/fixtures/invalid/missing-asset.json
+  [MISSING_ASSET] lessons.0.blocks.1.asset_refs.0: asset does-not-exist does not exist and is not optional
