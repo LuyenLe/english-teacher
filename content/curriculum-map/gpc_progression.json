@@ -1,0 +1,475 @@
+{
+  "status": "draft",
+  "origin": "AUTHORED_BY_CLAUDE_UNDER_PO_AUTHORIZATION (DR-001); not reviewed by a literacy expert",
+  "locale": "en-US",
+  "order_basis": "AUTHORING RECOMMENDATION modelled on common systematic synthetic phonics practice; not copied from one programme; not yet checked by a literacy expert.",
+  "lesson_order": [
+    "L00-01",
+    "L00-02",
+    "L00-03",
+    "L00-04",
+    "L01-01",
+    "L01-02",
+    "L01-03",
+    "L01-04",
+    "L01-05",
+    "L01-06",
+    "L01-07",
+    "L02-01",
+    "L02-02"
+  ],
+  "gpcs": [
+    {
+      "grapheme": "s",
+      "phoneme": "/s/",
+      "introduced_in": "L01-01",
+      "kind": "single",
+      "keyword": "sat",
+      "mouth_cue": "Teeth close together, tongue behind the top teeth, air hisses. No voice. Can be held: ssss.",
+      "flags": {}
+    },
+    {
+      "grapheme": "a",
+      "phoneme": "/æ/",
+      "introduced_in": "L01-01",
+      "kind": "single",
+      "keyword": "at",
+      "mouth_cue": "Mouth open wide, jaw drops, tongue low. Short vowel.",
+      "flags": {}
+    },
+    {
+      "grapheme": "t",
+      "phoneme": "/t/",
+      "introduced_in": "L01-01",
+      "kind": "single",
+      "keyword": "tap",
+      "mouth_cue": "Tongue tip taps behind the top teeth, small puff of air. No voice. Clip it: no 'tuh'.",
+      "flags": {}
+    },
+    {
+      "grapheme": "p",
+      "phoneme": "/p/",
+      "introduced_in": "L01-01",
+      "kind": "single",
+      "keyword": "pat",
+      "mouth_cue": "Lips together, pop them open with a puff of air. No voice. Clip it: no 'puh'.",
+      "flags": {}
+    },
+    {
+      "grapheme": "i",
+      "phoneme": "/ɪ/",
+      "introduced_in": "L01-02",
+      "kind": "single",
+      "keyword": "sit",
+      "mouth_cue": "Mouth slightly open, tongue high and forward, relaxed. Short vowel.",
+      "flags": {}
+    },
+    {
+      "grapheme": "n",
+      "phoneme": "/n/",
+      "introduced_in": "L01-02",
+      "kind": "single",
+      "keyword": "nap",
+      "mouth_cue": "Tongue tip behind the top teeth, voice comes out through the nose. Can be held.",
+      "flags": {}
+    },
+    {
+      "grapheme": "m",
+      "phoneme": "/m/",
+      "introduced_in": "L01-02",
+      "kind": "single",
+      "keyword": "map",
+      "mouth_cue": "Lips closed, hum through the nose. Can be held.",
+      "flags": {}
+    },
+    {
+      "grapheme": "d",
+      "phoneme": "/d/",
+      "introduced_in": "L01-02",
+      "kind": "single",
+      "keyword": "dad",
+      "mouth_cue": "Tongue tip behind the top teeth, voiced tap. Clip it: no 'duh'.",
+      "flags": {}
+    },
+    {
+      "grapheme": "g",
+      "phoneme": "/ɡ/",
+      "introduced_in": "L01-03",
+      "kind": "single",
+      "keyword": "got",
+      "mouth_cue": "Back of the tongue lifts to the roof of the mouth, voiced pop. Clip it.",
+      "flags": {}
+    },
+    {
+      "grapheme": "o",
+      "phoneme": "/ɑ/",
+      "introduced_in": "L01-03",
+      "kind": "single",
+      "keyword": "on",
+      "mouth_cue": "Mouth open, tongue low and back, lips relaxed (not rounded). Short vowel; accent variants such as [ɔ] in dog/log/fog are accepted.",
+      "flags": {}
+    },
+    {
+      "grapheme": "c",
+      "phoneme": "/k/",
+      "introduced_in": "L01-03",
+      "kind": "single",
+      "keyword": "cat",
+      "mouth_cue": "Back of the tongue lifts to the roof of the mouth, no voice, puff of air. Clip it.",
+      "flags": {}
+    },
+    {
+      "grapheme": "k",
+      "phoneme": "/k/",
+      "introduced_in": "L01-03",
+      "kind": "single",
+      "keyword": "kid",
+      "mouth_cue": "Same sound as c. Clip it.",
+      "flags": {}
+    },
+    {
+      "grapheme": "e",
+      "phoneme": "/ɛ/",
+      "introduced_in": "L01-04",
+      "kind": "single",
+      "keyword": "pen",
+      "mouth_cue": "Mouth half open, tongue mid-front. Short vowel.",
+      "flags": {}
+    },
+    {
+      "grapheme": "u",
+      "phoneme": "/ʌ/",
+      "introduced_in": "L01-04",
+      "kind": "single",
+      "keyword": "sun",
+      "mouth_cue": "Mouth relaxed and half open, tongue central. Short vowel.",
+      "flags": {}
+    },
+    {
+      "grapheme": "r",
+      "phoneme": "/r/",
+      "introduced_in": "L01-04",
+      "kind": "single",
+      "keyword": "run",
+      "mouth_cue": "Tongue pulled back and bunched, lips slightly rounded, voiced. Can be held.",
+      "flags": {}
+    },
+    {
+      "grapheme": "h",
+      "phoneme": "/h/",
+      "introduced_in": "L01-04",
+      "kind": "single",
+      "keyword": "hat",
+      "mouth_cue": "Mouth open, breathe out softly like fogging a mirror. No voice.",
+      "flags": {}
+    },
+    {
+      "grapheme": "b",
+      "phoneme": "/b/",
+      "introduced_in": "L01-05",
+      "kind": "single",
+      "keyword": "bat",
+      "mouth_cue": "Lips together, voiced pop. Clip it.",
+      "flags": {}
+    },
+    {
+      "grapheme": "f",
+      "phoneme": "/f/",
+      "introduced_in": "L01-05",
+      "kind": "single",
+      "keyword": "fan",
+      "mouth_cue": "Top teeth rest on the bottom lip, blow air. No voice. Can be held.",
+      "flags": {}
+    },
+    {
+      "grapheme": "l",
+      "phoneme": "/l/",
+      "introduced_in": "L01-05",
+      "kind": "single",
+      "keyword": "lap",
+      "mouth_cue": "Tongue tip behind the top teeth, voice flows around the sides. Can be held.",
+      "flags": {}
+    },
+    {
+      "grapheme": "j",
+      "phoneme": "/dʒ/",
+      "introduced_in": "L01-05",
+      "kind": "single",
+      "keyword": "jam",
+      "mouth_cue": "Tongue touches the roof then releases, lips slightly rounded, voiced. Clip it.",
+      "flags": {}
+    },
+    {
+      "grapheme": "v",
+      "phoneme": "/v/",
+      "introduced_in": "L01-06",
+      "kind": "single",
+      "keyword": "van",
+      "mouth_cue": "Top teeth on the bottom lip, voice on (feel the buzz). Can be held.",
+      "flags": {}
+    },
+    {
+      "grapheme": "w",
+      "phoneme": "/w/",
+      "introduced_in": "L01-06",
+      "kind": "single",
+      "keyword": "wet",
+      "mouth_cue": "Lips rounded, then open quickly. Voiced.",
+      "flags": {}
+    },
+    {
+      "grapheme": "y",
+      "phoneme": "/j/",
+      "introduced_in": "L01-06",
+      "kind": "single",
+      "keyword": "yes",
+      "mouth_cue": "Tongue high and close to the roof, voiced, glides into the vowel. Used at the start of a word here.",
+      "flags": {
+        "initial_only": true
+      }
+    },
+    {
+      "grapheme": "z",
+      "phoneme": "/z/",
+      "introduced_in": "L01-06",
+      "kind": "single",
+      "keyword": "zip",
+      "mouth_cue": "Like /s/ but with the voice on: teeth together, buzz. Can be held.",
+      "flags": {}
+    },
+    {
+      "grapheme": "x",
+      "phoneme": "/ks/",
+      "introduced_in": "L01-06",
+      "kind": "single",
+      "keyword": "six",
+      "mouth_cue": "One letter, two sounds: /k/ then /s/ together. Used at the end of a word here.",
+      "flags": {
+        "final_only": true
+      }
+    },
+    {
+      "grapheme": "s",
+      "phoneme": "/z/",
+      "introduced_in": "L01-07",
+      "kind": "single",
+      "keyword": "is",
+      "mouth_cue": "Second sound for the letter s: /z/ (voice on). Used at the end of a word here.",
+      "flags": {
+        "final_only": true
+      }
+    },
+    {
+      "grapheme": "sh",
+      "phoneme": "/ʃ/",
+      "introduced_in": "L02-01",
+      "kind": "digraph",
+      "keyword": "ship",
+      "mouth_cue": "Lips pushed forward, teeth close, air flows. No voice. Can be held: shhh.",
+      "flags": {
+        "two_letters_one_sound": true
+      }
+    },
+    {
+      "grapheme": "ch",
+      "phoneme": "/tʃ/",
+      "introduced_in": "L02-01",
+      "kind": "digraph",
+      "keyword": "chip",
+      "mouth_cue": "Tongue touches the roof then releases with a hiss: /t/ + /ʃ/ said as one quick sound. No voice. Clip it.",
+      "flags": {
+        "two_letters_one_sound": true
+      }
+    },
+    {
+      "grapheme": "ck",
+      "phoneme": "/k/",
+      "introduced_in": "L02-02",
+      "kind": "digraph",
+      "keyword": "back",
+      "mouth_cue": "Same sound as c and k. Used right after a short vowel at the end of a word.",
+      "flags": {
+        "not_initial": true
+      }
+    },
+    {
+      "grapheme": "ff",
+      "phoneme": "/f/",
+      "introduced_in": "L02-02",
+      "kind": "digraph",
+      "keyword": "off",
+      "mouth_cue": "Same sound as f. Doubled letter, one sound, at the end of a short word.",
+      "flags": {
+        "not_initial": true
+      }
+    },
+    {
+      "grapheme": "ll",
+      "phoneme": "/l/",
+      "introduced_in": "L02-02",
+      "kind": "digraph",
+      "keyword": "bell",
+      "mouth_cue": "Same sound as l. Doubled letter, one sound, at the end of a short word.",
+      "flags": {
+        "not_initial": true
+      }
+    },
+    {
+      "grapheme": "ss",
+      "phoneme": "/s/",
+      "introduced_in": "L02-02",
+      "kind": "digraph",
+      "keyword": "miss",
+      "mouth_cue": "Same sound as s. Doubled letter, one sound, at the end of a short word.",
+      "flags": {
+        "not_initial": true
+      }
+    },
+    {
+      "grapheme": "zz",
+      "phoneme": "/z/",
+      "introduced_in": "L02-02",
+      "kind": "digraph",
+      "keyword": "buzz",
+      "mouth_cue": "Same sound as z. Doubled letter, one sound, at the end of a short word.",
+      "flags": {
+        "not_initial": true
+      }
+    }
+  ],
+  "tricky_words": [
+    {
+      "word": "a",
+      "taught_in": "L01-02",
+      "pronunciation": "/ə/",
+      "irregular_part": "The letter a says /ə/ (a weak 'uh') when it is a word by itself."
+    },
+    {
+      "word": "I",
+      "taught_in": "L01-03",
+      "pronunciation": "/aɪ/",
+      "irregular_part": "The letter i says its name /aɪ/ when it is a word by itself."
+    },
+    {
+      "word": "the",
+      "taught_in": "L01-03",
+      "pronunciation": "/ðə/",
+      "irregular_part": "th and e are not taught yet as a code; learn the whole word."
+    },
+    {
+      "word": "to",
+      "taught_in": "L01-04",
+      "pronunciation": "/tuː/",
+      "irregular_part": "o says /uː/ here; learn the whole word."
+    },
+    {
+      "word": "no",
+      "taught_in": "L01-05",
+      "pronunciation": "/noʊ/",
+      "irregular_part": "o says its name /oʊ/; learn the whole word."
+    },
+    {
+      "word": "go",
+      "taught_in": "L01-05",
+      "pronunciation": "/ɡoʊ/",
+      "irregular_part": "o says its name /oʊ/; learn the whole word."
+    },
+    {
+      "word": "he",
+      "taught_in": "L01-06",
+      "pronunciation": "/hiː/",
+      "irregular_part": "e says its name /iː/; learn the whole word."
+    },
+    {
+      "word": "we",
+      "taught_in": "L01-06",
+      "pronunciation": "/wiː/",
+      "irregular_part": "e says its name /iː/; learn the whole word."
+    },
+    {
+      "word": "me",
+      "taught_in": "L01-06",
+      "pronunciation": "/miː/",
+      "irregular_part": "e says its name /iː/; learn the whole word."
+    },
+    {
+      "word": "be",
+      "taught_in": "L01-06",
+      "pronunciation": "/biː/",
+      "irregular_part": "e says its name /iː/; learn the whole word."
+    },
+    {
+      "word": "was",
+      "taught_in": "L01-07",
+      "pronunciation": "/wʌz/",
+      "irregular_part": "a says /ʌ/ and s says /z/ here; learn the whole word."
+    },
+    {
+      "word": "she",
+      "taught_in": "L02-01",
+      "pronunciation": "/ʃiː/",
+      "irregular_part": "sh is taught, but e says its name /iː/; learn the whole word."
+    }
+  ],
+  "punctuation": [
+    {
+      "mark": ".",
+      "taught_in": "L00-02"
+    },
+    {
+      "mark": "?",
+      "taught_in": "L00-02"
+    },
+    {
+      "mark": "!",
+      "taught_in": "L00-02"
+    },
+    {
+      "mark": ",",
+      "taught_in": "L01-05"
+    }
+  ],
+  "planned_not_authored": {
+    "note": "OUTLINE ONLY (PROPOSAL). Not authored, not validated. Codes and order need expert review before any lesson is written.",
+    "S02": [
+      "th /θ/ and /ð/",
+      "qu /kw/",
+      "ng /ŋ/",
+      "nk /ŋk/",
+      "adjacent consonant blends (no new codes)"
+    ],
+    "S03": [
+      "a_e /eɪ/",
+      "i_e /aɪ/",
+      "o_e /oʊ/",
+      "u_e /uː/ /juː/",
+      "e_e /iː/",
+      "ai ay /eɪ/",
+      "ee ea /iː/",
+      "igh ie y /aɪ/",
+      "oa ow oe /oʊ/",
+      "oo /uː/ /ʊ/",
+      "ew ue /uː/ /juː/"
+    ],
+    "S04": [
+      "ar /ɑr/",
+      "or /ɔr/",
+      "er ir ur /ɜr/",
+      "air are /ɛr/",
+      "ear /ɪr/",
+      "oi oy /ɔɪ/",
+      "ou ow /aʊ/",
+      "au aw /ɔ/"
+    ],
+    "S05": [
+      "soft c /s/ and soft g /dʒ/",
+      "tch /tʃ/",
+      "dge /dʒ/",
+      "kn /n/",
+      "wr /r/",
+      "gn /n/",
+      "ph /f/",
+      "wh /w/"
+    ]
+  }
+}

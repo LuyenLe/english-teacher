@@ -1,0 +1,1006 @@
+{
+  "status": "draft",
+  "origin": "AUTHORED_BY_CLAUDE_UNDER_PO_AUTHORIZATION (DR-001); not reviewed by a literacy expert",
+  "curriculum_version": "0.1.0-draft",
+  "spec_stage_descriptions": {
+    "S00": "print awareness và nền tảng bảng chữ cái.",
+    "S01": "phonics cơ bản và giải mã CVC.",
+    "S02": "digraphs và consonant blends.",
+    "S03": "long vowels, silent-e và vowel teams.",
+    "S04": "r-controlled vowels, diphthongs và syllables.",
+    "S05": "spelling patterns, irregular words và morphology.",
+    "S06": "reading fluency, vocabulary và comprehension.",
+    "S07": "independent writing, organization và editing."
+  },
+  "title_en_proposal": {
+    "S00": "Print awareness and alphabet foundations",
+    "S01": "Basic phonics and CVC decoding",
+    "S02": "Digraphs and consonant blends",
+    "S03": "Long vowels, silent-e and vowel teams",
+    "S04": "R-controlled vowels, diphthongs and syllables",
+    "S05": "Spelling patterns, irregular words and morphology",
+    "S06": "Reading fluency, vocabulary and comprehension",
+    "S07": "Independent writing, organization and editing"
+  },
+  "domains": [
+    {
+      "id": "A",
+      "name": "Print awareness",
+      "emphasis_by_stage": {
+        "S00": "develop",
+        "S01": "consolidate",
+        "S02": "maintain",
+        "S03": "-",
+        "S04": "-",
+        "S05": "-",
+        "S06": "-",
+        "S07": "-"
+      }
+    },
+    {
+      "id": "B",
+      "name": "Phonological and phonemic awareness",
+      "emphasis_by_stage": {
+        "S00": "introduce",
+        "S01": "develop",
+        "S02": "consolidate",
+        "S03": "maintain",
+        "S04": "maintain",
+        "S05": "-",
+        "S06": "-",
+        "S07": "-"
+      }
+    },
+    {
+      "id": "C",
+      "name": "Phonics and decoding",
+      "emphasis_by_stage": {
+        "S00": "-",
+        "S01": "introduce",
+        "S02": "develop",
+        "S03": "develop",
+        "S04": "develop",
+        "S05": "consolidate",
+        "S06": "maintain",
+        "S07": "-"
+      }
+    },
+    {
+      "id": "D",
+      "name": "Word recognition and spelling",
+      "emphasis_by_stage": {
+        "S00": "-",
+        "S01": "introduce",
+        "S02": "develop",
+        "S03": "develop",
+        "S04": "develop",
+        "S05": "develop (spelling, morphology)",
+        "S06": "maintain",
+        "S07": "maintain"
+      }
+    },
+    {
+      "id": "E",
+      "name": "Reading fluency",
+      "emphasis_by_stage": {
+        "S00": "-",
+        "S01": "introduce (accuracy)",
+        "S02": "develop (accuracy)",
+        "S03": "develop (automaticity)",
+        "S04": "develop (automaticity)",
+        "S05": "develop",
+        "S06": "develop (phrasing, prosody)",
+        "S07": "-"
+      }
+    },
+    {
+      "id": "F",
+      "name": "Reading comprehension",
+      "emphasis_by_stage": {
+        "S00": "-",
+        "S01": "introduce (literal)",
+        "S02": "develop (literal, sequencing)",
+        "S03": "develop",
+        "S04": "develop",
+        "S05": "develop",
+        "S06": "main focus",
+        "S07": "maintain"
+      }
+    },
+    {
+      "id": "G",
+      "name": "Writing development",
+      "emphasis_by_stage": {
+        "S00": "introduce (letter formation)",
+        "S01": "develop (spelling, dictated sentences)",
+        "S02": "develop (sentences, punctuation)",
+        "S03": "develop",
+        "S04": "develop",
+        "S05": "develop (spelling in writing)",
+        "S06": "maintain",
+        "S07": "main focus (paragraphs, independent writing)"
+      }
+    }
+  ],
+  "stages": [
+    {
+      "stage_id": "S00",
+      "planned_prerequisites": [],
+      "outcomes": [
+        "Distinguish print from pictures and know the direction of reading (left to right, top to bottom, return sweep).",
+        "Distinguish a letter, a word and a sentence; recognise . ? ! as sentence-end marks and the capital letter at the start.",
+        "Name all 26 letters in capital and lower case and put them in alphabet order.",
+        "Hear and play with spoken words: rhyme, syllables, first sounds (audio-dependent).",
+        "Make the pre-writing strokes and form lower-case letters in groups with the same starting movement."
+      ],
+      "prerequisite_knowledge": [
+        "None assumed. The learner can look at a screen/page and tap, click or point."
+      ],
+      "skills": [
+        "visual tracking left to right",
+        "letter recognition",
+        "letter-name recall",
+        "fine-motor control for strokes"
+      ],
+      "teaching_sequence": "Print concepts -> letter/word/sentence -> letter names in groups -> alphabet order -> pre-writing strokes -> lower-case formation by movement family -> oral sound play.",
+      "knowledge_introduced": [
+        "print concepts",
+        "letter names A-Z",
+        "capital/lower-case pairs",
+        "alphabet order",
+        "pre-writing strokes",
+        "formation of lower-case letters"
+      ],
+      "knowledge_mastered_before": [],
+      "assessment_criteria": [
+        "Shows reading direction and return sweep on a line of print",
+        "Names letters shown in random order",
+        "Matches capital and lower-case pairs",
+        "Forms letters with correct start point and direction"
+      ],
+      "exit_criteria": [
+        "Can show where to start reading and which way to go (observed).",
+        "Can name the letters (capital and lower case) shown in random order [threshold: PO decision].",
+        "Can write the lower-case letters needed in Stage 01 with the correct stroke start [threshold: PO decision]."
+      ],
+      "relation_to_next": "Stage 01 uses letter shapes and names, left-to-right tracking (blending) and pencil control (letter formation with sounds).",
+      "lessons": [
+        {
+          "lesson_id": "L00-01",
+          "title": "Print: pictures, words, and where to start",
+          "focus": "print concepts, direction, return sweep",
+          "status": "AUTHORED_DRAFT"
+        },
+        {
+          "lesson_id": "L00-02",
+          "title": "Letters, words and sentences",
+          "focus": "letter/word/sentence, end marks, counting words, pre-writing strokes",
+          "status": "AUTHORED_DRAFT"
+        },
+        {
+          "lesson_id": "L00-03",
+          "title": "Letter names and shapes: A to M",
+          "focus": "names, case matching, b/d, copy a b c d",
+          "status": "AUTHORED_DRAFT"
+        },
+        {
+          "lesson_id": "L00-04",
+          "title": "Letter names and shapes: N to Z, and alphabet order",
+          "focus": "names, case matching, alphabet order, copy s t p n",
+          "status": "AUTHORED_DRAFT"
+        },
+        {
+          "lesson_id": "L00-05",
+          "title": "Lower-case formation: round letters",
+          "focus": "formation family c o a d g q e",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L00-06",
+          "title": "Lower-case formation: line, hump and slant letters",
+          "focus": "formation families l t i j u y / h b n m r p k / v w x z",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L00-07",
+          "title": "Capital-letter formation",
+          "focus": "capital letters (style decision needed)",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L00-08",
+          "title": "Sound play 1: rhyme and syllables (oral)",
+          "focus": "phonological awareness; needs audio",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L00-09",
+          "title": "Sound play 2: first sounds (oral)",
+          "focus": "phonemic awareness: isolating the first sound; needs audio",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L00-10",
+          "title": "Stage 00 consolidation and checkpoint",
+          "focus": "review of all Stage 00 outcomes",
+          "status": "PLANNED_NOT_AUTHORED"
+        }
+      ]
+    },
+    {
+      "stage_id": "S01",
+      "planned_prerequisites": [
+        "S00"
+      ],
+      "outcomes": [
+        "Say the single sound for each of 25 letters (all except q) and the second sound /z/ for s at the end of a word.",
+        "Blend sounds left to right to read VC and CVC words accurately.",
+        "Segment spoken VC/CVC words into sounds and spell them with the taught letters.",
+        "Read the tricky words taught in this stage by sight: a, I, the, to, no, go, he, we, me, be, was.",
+        "Read decodable sentences and short passages built only from taught codes and tricky words, and answer literal questions.",
+        "Write dictated CVC words and short sentences with a capital letter, spaces and an end mark; form lower-case letters legibly."
+      ],
+      "prerequisite_knowledge": [
+        "Stage 00 exit criteria: letter shapes/names, left-to-right tracking, basic pencil control."
+      ],
+      "skills": [
+        "blending",
+        "segmenting",
+        "grapheme-phoneme recall",
+        "tricky-word recognition",
+        "decoding accuracy",
+        "dictation"
+      ],
+      "teaching_sequence": "Letter-sounds in groups of 4-5 (s a t p / i n m d / g o c k / e u r h / b f l j / v w y z x) -> blend and segment -> read decodable text -> spell -> sentence writing. s=/z/ taught last.",
+      "knowledge_introduced": [
+        "25 single-letter GPCs",
+        "s as /z/",
+        "11 tricky words",
+        "comma",
+        "sentence dictation"
+      ],
+      "knowledge_mastered_before": [
+        "Stage 00 outcomes"
+      ],
+      "assessment_criteria": [
+        "Sound-letter recall (both directions)",
+        "Accuracy reading CVC words and pseudo-free decodable sentences",
+        "Spelling CVC words by encoding",
+        "Dictated sentence conventions"
+      ],
+      "exit_criteria": [
+        "Can read a Stage 01 decodable passage of about 50-70 words with accuracy at a level set by the PO [threshold: PO decision].",
+        "Can spell dictated CVC words and a 4-word sentence [threshold: PO decision]."
+      ],
+      "relation_to_next": "Stage 02 builds on single-letter codes: two letters for one sound (digraphs) and adjacent consonants (blends), reading longer words.",
+      "lessons": [
+        {
+          "lesson_id": "L01-01",
+          "title": "First sounds: s, a, t, p",
+          "focus": "s a t p; blending VC/CVC",
+          "status": "AUTHORED_DRAFT"
+        },
+        {
+          "lesson_id": "L01-02",
+          "title": "More sounds: i, n, m, d",
+          "focus": "i n m d; tricky word a",
+          "status": "AUTHORED_DRAFT"
+        },
+        {
+          "lesson_id": "L01-03",
+          "title": "More sounds: g, o, c, k",
+          "focus": "g o c k; tricky words I, the",
+          "status": "AUTHORED_DRAFT"
+        },
+        {
+          "lesson_id": "L01-04",
+          "title": "More sounds: e, u, r, h",
+          "focus": "e u r h; tricky word to",
+          "status": "AUTHORED_DRAFT"
+        },
+        {
+          "lesson_id": "L01-05",
+          "title": "More sounds: b, f, l, j",
+          "focus": "b f l j; tricky words no, go; comma",
+          "status": "AUTHORED_DRAFT"
+        },
+        {
+          "lesson_id": "L01-06",
+          "title": "More sounds: v, w, y, z, x",
+          "focus": "v w y z x; tricky words he we me be",
+          "status": "AUTHORED_DRAFT"
+        },
+        {
+          "lesson_id": "L01-07",
+          "title": "s can say /z/; reading sentences and a story",
+          "focus": "s=/z/; tricky word was; Stage 01 checkpoint",
+          "status": "AUTHORED_DRAFT"
+        },
+        {
+          "lesson_id": "L01-08",
+          "title": "Stage 01 consolidation and exit assessment",
+          "focus": "mixed reading/spelling review; fluency checks; exit assessment",
+          "status": "PLANNED_NOT_AUTHORED"
+        }
+      ]
+    },
+    {
+      "stage_id": "S02",
+      "planned_prerequisites": [
+        "S01"
+      ],
+      "outcomes": [
+        "Read and spell words with the digraphs sh, ch, th, ck, ff, ll, ss, zz, qu, ng, nk.",
+        "Read and spell words with adjacent consonants (blends) at the start and end of words (CCVC, CVCC, CCVCC).",
+        "Read decodable passages of about 80-120 words with accuracy and answer literal and sequencing questions.",
+        "Write dictated words and sentences that use digraphs and blends, with correct end marks and capitals."
+      ],
+      "prerequisite_knowledge": [
+        "All Stage 01 codes and tricky words."
+      ],
+      "skills": [
+        "recognising two-letter codes as one sound",
+        "blending 4-5 sounds",
+        "segmenting with digraphs/blends",
+        "reading sentences fluently"
+      ],
+      "teaching_sequence": "Digraphs one pair at a time with CVC words -> final consonant patterns -> blends in CVCC then CCVC words -> longer words -> passages.",
+      "knowledge_introduced": [
+        "digraphs",
+        "consonant blends",
+        "plural -s as /s/ and /z/ (to be confirmed in Stage 05 morphology)"
+      ],
+      "knowledge_mastered_before": [
+        "S01 codes"
+      ],
+      "assessment_criteria": [
+        "Digraph recognition (read and spell)",
+        "Blend reading accuracy",
+        "Passage accuracy and literal comprehension"
+      ],
+      "exit_criteria": [
+        "Can read and spell Stage 02 decodable words [threshold: PO decision]."
+      ],
+      "relation_to_next": "Stage 03 teaches that one sound can be written several ways: long vowels with silent-e and vowel teams.",
+      "lessons": [
+        {
+          "lesson_id": "L02-01",
+          "title": "Two letters, one sound: sh and ch",
+          "focus": "sh ch; tricky word she",
+          "status": "AUTHORED_DRAFT"
+        },
+        {
+          "lesson_id": "L02-02",
+          "title": "Double letters at the end: ck, ff, ll, ss, zz",
+          "focus": "ck ff ll ss zz",
+          "status": "AUTHORED_DRAFT"
+        },
+        {
+          "lesson_id": "L02-03",
+          "title": "th (two sounds)",
+          "focus": "th /θ/ /ð/; 'the' becomes decodable-by-pattern",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L02-04",
+          "title": "qu, ng, nk",
+          "focus": "qu /kw/, ng /ŋ/, nk /ŋk/",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L02-05",
+          "title": "Final blends",
+          "focus": "nd nt mp st ft lt sk ...",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L02-06",
+          "title": "Initial blends: l-blends",
+          "focus": "bl cl fl gl pl sl",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L02-07",
+          "title": "Initial blends: r-blends",
+          "focus": "br cr dr fr gr pr tr",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L02-08",
+          "title": "Initial blends: s-blends",
+          "focus": "sc sk sm sn sp st sw",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L02-09",
+          "title": "Three-consonant blends",
+          "focus": "spl str spr scr",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L02-10",
+          "title": "Digraphs and blends in longer words and sentences",
+          "focus": "mixed practice",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L02-11",
+          "title": "Stage 02 consolidation and exit assessment",
+          "focus": "review; exit assessment",
+          "status": "PLANNED_NOT_AUTHORED"
+        }
+      ]
+    },
+    {
+      "stage_id": "S03",
+      "planned_prerequisites": [
+        "S02"
+      ],
+      "outcomes": [
+        "Read and spell long-vowel words with split digraphs (a_e, i_e, o_e, u_e, e_e).",
+        "Read and spell common vowel teams (ai, ay, ee, ea, igh, oa, ow, oo, ew, ue) and know that one sound can have several spellings.",
+        "Read open syllables and y as a vowel (for example he, go, my).",
+        "Read passages of about 120-200 words and answer literal and simple inferential questions."
+      ],
+      "prerequisite_knowledge": [
+        "Stage 02 codes; reading CVCC/CCVC words."
+      ],
+      "skills": [
+        "recognising vowel-pattern choices",
+        "choosing between spellings with guidance",
+        "reading longer connected text"
+      ],
+      "teaching_sequence": "Split digraphs one at a time -> vowel teams grouped by sound -> alternative spellings and choosing between them -> tricky words.",
+      "knowledge_introduced": [
+        "long vowel spellings",
+        "alternative spellings for one sound"
+      ],
+      "knowledge_mastered_before": [
+        "S01-S02 codes"
+      ],
+      "assessment_criteria": [
+        "Reading words with each vowel pattern",
+        "Spelling choice with feedback",
+        "Passage accuracy"
+      ],
+      "exit_criteria": [
+        "Can read and spell Stage 03 decodable words [threshold: PO decision]."
+      ],
+      "relation_to_next": "Stage 04 continues with vowel sounds changed by r, diphthongs and the idea of syllables for longer words.",
+      "lessons": [
+        {
+          "lesson_id": "L03-01",
+          "title": "Split digraph a_e",
+          "focus": "a_e /eɪ/",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L03-02",
+          "title": "Split digraphs i_e and o_e",
+          "focus": "i_e o_e",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L03-03",
+          "title": "Split digraphs u_e and e_e",
+          "focus": "u_e e_e",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L03-04",
+          "title": "ai and ay",
+          "focus": "ai ay",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L03-05",
+          "title": "ee and ea",
+          "focus": "ee ea",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L03-06",
+          "title": "igh, ie, y as /aɪ/",
+          "focus": "igh ie y",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L03-07",
+          "title": "oa, ow, oe",
+          "focus": "oa ow oe",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L03-08",
+          "title": "oo (two sounds), ew, ue",
+          "focus": "oo ew ue",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L03-09",
+          "title": "Open syllables and y as a vowel",
+          "focus": "he go my",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L03-10",
+          "title": "Choosing between spellings",
+          "focus": "mixed practice",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L03-11",
+          "title": "Tricky words for Stage 03",
+          "focus": "irregular words with long vowels",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L03-12",
+          "title": "Stage 03 consolidation and exit assessment",
+          "focus": "review; exit",
+          "status": "PLANNED_NOT_AUTHORED"
+        }
+      ]
+    },
+    {
+      "stage_id": "S04",
+      "planned_prerequisites": [
+        "S03"
+      ],
+      "outcomes": [
+        "Read and spell words with r-controlled vowels (ar, or, er/ir/ur, air, ear) and diphthongs (oi/oy, ou/ow, au/aw).",
+        "Name and use syllable types (closed, open, silent-e, vowel team, r-controlled, consonant-le) to read two- and three-syllable words.",
+        "Read passages of about 200-300 words with growing accuracy and ease.",
+        "Write words with these patterns in dictated sentences."
+      ],
+      "prerequisite_knowledge": [
+        "Stage 03 codes."
+      ],
+      "skills": [
+        "syllable division",
+        "decoding multisyllabic words",
+        "choosing spelling by position in word"
+      ],
+      "teaching_sequence": "r-controlled vowels -> diphthongs -> syllable types -> dividing words -> multisyllable reading and spelling.",
+      "knowledge_introduced": [
+        "r-controlled vowels",
+        "diphthongs",
+        "syllables and syllable types"
+      ],
+      "knowledge_mastered_before": [
+        "S01-S03 codes"
+      ],
+      "assessment_criteria": [
+        "Pattern reading and spelling",
+        "Syllable division",
+        "Multisyllable word reading"
+      ],
+      "exit_criteria": [
+        "Can read and spell Stage 04 words including two-syllable words [threshold: PO decision]."
+      ],
+      "relation_to_next": "Stage 05 turns to spelling patterns, irregular words and word parts (morphology).",
+      "lessons": [
+        {
+          "lesson_id": "L04-01",
+          "title": "ar and or",
+          "focus": "ar or",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L04-02",
+          "title": "er, ir, ur",
+          "focus": "er ir ur",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L04-03",
+          "title": "air, are, ear",
+          "focus": "air are ear",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L04-04",
+          "title": "oi and oy",
+          "focus": "oi oy",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L04-05",
+          "title": "ou and ow",
+          "focus": "ou ow",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L04-06",
+          "title": "au and aw",
+          "focus": "au aw",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L04-07",
+          "title": "Syllables: closed and open",
+          "focus": "syllable types 1",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L04-08",
+          "title": "Syllables: silent-e, vowel team",
+          "focus": "syllable types 2",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L04-09",
+          "title": "Syllables: r-controlled and consonant-le",
+          "focus": "syllable types 3",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L04-10",
+          "title": "Reading two-syllable words",
+          "focus": "division and blending",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L04-11",
+          "title": "Spelling two-syllable words",
+          "focus": "encoding syllables",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L04-12",
+          "title": "Stage 04 consolidation and exit assessment",
+          "focus": "review; exit",
+          "status": "PLANNED_NOT_AUTHORED"
+        }
+      ]
+    },
+    {
+      "stage_id": "S05",
+      "planned_prerequisites": [
+        "S04"
+      ],
+      "outcomes": [
+        "Spell using common patterns: doubling, soft c and g, tch/dge, kn/wr/gn, ph, wh.",
+        "Read and spell inflections and common prefixes/suffixes (-s, -es, -ed, -ing, -er, -est, -ful, -less, -ly, un-, re-).",
+        "Read and spell high-frequency irregular words and contractions.",
+        "Use word parts to read and understand new words."
+      ],
+      "prerequisite_knowledge": [
+        "Stage 04 codes and syllable knowledge."
+      ],
+      "skills": [
+        "applying spelling rules",
+        "morphological analysis",
+        "remembering irregular spellings"
+      ],
+      "teaching_sequence": "Spelling patterns by position -> inflectional endings -> prefixes/suffixes -> contractions -> irregular words.",
+      "knowledge_introduced": [
+        "spelling rules",
+        "morphemes",
+        "irregular high-frequency words"
+      ],
+      "knowledge_mastered_before": [
+        "S01-S04 codes"
+      ],
+      "assessment_criteria": [
+        "Spelling with patterns",
+        "Word-part analysis",
+        "Irregular word recall"
+      ],
+      "exit_criteria": [
+        "Can read and spell Stage 05 words and word parts [threshold: PO decision]."
+      ],
+      "relation_to_next": "Stage 06 moves from word-level work to reading connected text with fluency, vocabulary and comprehension.",
+      "lessons": [
+        {
+          "lesson_id": "L05-01",
+          "title": "Doubling rule",
+          "focus": "bigger, running",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L05-02",
+          "title": "Plurals -s and -es",
+          "focus": "cats, boxes",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L05-03",
+          "title": "Endings -ed and -ing",
+          "focus": "inflections",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L05-04",
+          "title": "Soft c and soft g",
+          "focus": "ce ci cy ge gi gy",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L05-05",
+          "title": "tch and dge",
+          "focus": "patterns after short vowels",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L05-06",
+          "title": "kn, wr, gn",
+          "focus": "silent letters",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L05-07",
+          "title": "ph and wh",
+          "focus": "ph wh",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L05-08",
+          "title": "Homophones",
+          "focus": "meaning and spelling",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L05-09",
+          "title": "Contractions",
+          "focus": "apostrophes",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L05-10",
+          "title": "Prefixes",
+          "focus": "un- re- dis-",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L05-11",
+          "title": "Suffixes 1",
+          "focus": "-ful -less -ly",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L05-12",
+          "title": "Suffixes 2",
+          "focus": "-er -est -ment -ness",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L05-13",
+          "title": "Irregular high-frequency words",
+          "focus": "sets of words by pattern",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L05-14",
+          "title": "Stage 05 consolidation and exit assessment",
+          "focus": "review; exit",
+          "status": "PLANNED_NOT_AUTHORED"
+        }
+      ]
+    },
+    {
+      "stage_id": "S06",
+      "planned_prerequisites": [
+        "S05"
+      ],
+      "outcomes": [
+        "Read grade-appropriate passages accurately, at a comfortable pace and with phrasing that follows punctuation (prosody).",
+        "Work out the meaning of unknown words from context and word parts; use words in new contexts.",
+        "Answer literal, sequencing, main-idea and inference questions about narrative and information texts.",
+        "Summarise a text in a few sentences."
+      ],
+      "prerequisite_knowledge": [
+        "Stage 05 decoding and spelling."
+      ],
+      "skills": [
+        "fluency (accuracy, rate, prosody)",
+        "vocabulary in context",
+        "comprehension strategies"
+      ],
+      "teaching_sequence": "Phrasing and punctuation -> vocabulary in context -> narrative comprehension -> information text features -> main idea/inference -> summary.",
+      "knowledge_introduced": [
+        "text types",
+        "comprehension strategies",
+        "fluency routines"
+      ],
+      "knowledge_mastered_before": [
+        "S01-S05 decoding"
+      ],
+      "assessment_criteria": [
+        "Passage accuracy and phrasing",
+        "Vocabulary items",
+        "Comprehension question types"
+      ],
+      "exit_criteria": [
+        "Can read and understand a Stage 06 level text and summarise it [threshold: PO decision]."
+      ],
+      "relation_to_next": "Stage 07 uses reading models to write independently: organisation, drafting and editing.",
+      "lessons": [
+        {
+          "lesson_id": "L06-01",
+          "title": "Reading with phrasing",
+          "focus": "punctuation and phrases",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L06-02",
+          "title": "Reading with expression",
+          "focus": "prosody",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L06-03",
+          "title": "Words in context 1",
+          "focus": "context clues",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L06-04",
+          "title": "Words in context 2",
+          "focus": "word parts",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L06-05",
+          "title": "Words in context 3",
+          "focus": "multiple meanings",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L06-06",
+          "title": "Narrative: characters, setting, events",
+          "focus": "literal comprehension",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L06-07",
+          "title": "Narrative: sequence and cause",
+          "focus": "sequencing",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L06-08",
+          "title": "Information text: features",
+          "focus": "headings, captions",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L06-09",
+          "title": "Information text: main idea",
+          "focus": "main idea and details",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L06-10",
+          "title": "Inference",
+          "focus": "reading between the lines",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L06-11",
+          "title": "Summarising",
+          "focus": "retelling the main points",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L06-12",
+          "title": "Stage 06 consolidation and exit assessment",
+          "focus": "review; exit",
+          "status": "PLANNED_NOT_AUTHORED"
+        }
+      ]
+    },
+    {
+      "stage_id": "S07",
+      "planned_prerequisites": [
+        "S06"
+      ],
+      "outcomes": [
+        "Write complete, expanded sentences with correct capitalisation and punctuation.",
+        "Organise a paragraph: topic sentence, supporting details, closing sentence.",
+        "Plan, draft, revise and edit a short piece (narrative, information or opinion).",
+        "Check and correct spelling, punctuation and grammar in own writing."
+      ],
+      "prerequisite_knowledge": [
+        "Stage 06 outcomes; Stage 05 spelling."
+      ],
+      "skills": [
+        "sentence composition",
+        "planning",
+        "organisation",
+        "revising",
+        "editing"
+      ],
+      "teaching_sequence": "Sentences -> expansion -> paragraph -> planning and drafting -> revising -> editing -> independent piece.",
+      "knowledge_introduced": [
+        "paragraph structure",
+        "writing process",
+        "editing checklist"
+      ],
+      "knowledge_mastered_before": [
+        "S01-S06"
+      ],
+      "assessment_criteria": [
+        "Rubric per text type: organisation, sentence quality, conventions"
+      ],
+      "exit_criteria": [
+        "Can write and edit a short independent piece scored with the Stage 07 rubric [threshold: PO decision]."
+      ],
+      "relation_to_next": "End of the MVP pathway.",
+      "lessons": [
+        {
+          "lesson_id": "L07-01",
+          "title": "Writing a complete sentence",
+          "focus": "capital, subject, verb, end mark",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L07-02",
+          "title": "Expanding sentences",
+          "focus": "adding detail",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L07-03",
+          "title": "Joining sentences",
+          "focus": "and, but, because",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L07-04",
+          "title": "The paragraph",
+          "focus": "topic sentence, details, closing",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L07-05",
+          "title": "Planning",
+          "focus": "plan before writing",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L07-06",
+          "title": "Writing a narrative",
+          "focus": "beginning, middle, end",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L07-07",
+          "title": "Writing information",
+          "focus": "facts and organisation",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L07-08",
+          "title": "Writing an opinion",
+          "focus": "opinion and reasons",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L07-09",
+          "title": "Revising",
+          "focus": "improving ideas and order",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L07-10",
+          "title": "Editing",
+          "focus": "conventions checklist",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L07-11",
+          "title": "Handwriting/typing fluency",
+          "focus": "legible, efficient writing (input mode is a PO decision)",
+          "status": "PLANNED_NOT_AUTHORED"
+        },
+        {
+          "lesson_id": "L07-12",
+          "title": "Independent writing capstone",
+          "focus": "plan-draft-revise-edit a full piece",
+          "status": "PLANNED_NOT_AUTHORED"
+        }
+      ]
+    }
+  ]
+}

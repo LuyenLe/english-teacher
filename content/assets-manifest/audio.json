@@ -1,0 +1,3255 @@
+{
+  "status": "all MISSING - no audio exists",
+  "assets": [
+    {
+      "asset_id": "AUD-LN-a",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "a",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "letter_name",
+      "x_script_or_description": "Say the NAME of the letter 'a' (not its sound), once.",
+      "x_notes": null,
+      "x_used_by": [
+        "L00-03"
+      ]
+    },
+    {
+      "asset_id": "AUD-LN-b",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "b",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "letter_name",
+      "x_script_or_description": "Say the NAME of the letter 'b' (not its sound), once.",
+      "x_notes": null,
+      "x_used_by": [
+        "L00-03"
+      ]
+    },
+    {
+      "asset_id": "AUD-LN-c",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "c",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "letter_name",
+      "x_script_or_description": "Say the NAME of the letter 'c' (not its sound), once.",
+      "x_notes": null,
+      "x_used_by": [
+        "L00-03"
+      ]
+    },
+    {
+      "asset_id": "AUD-LN-d",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "d",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "letter_name",
+      "x_script_or_description": "Say the NAME of the letter 'd' (not its sound), once.",
+      "x_notes": null,
+      "x_used_by": [
+        "L00-03"
+      ]
+    },
+    {
+      "asset_id": "AUD-LN-e",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "e",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "letter_name",
+      "x_script_or_description": "Say the NAME of the letter 'e' (not its sound), once.",
+      "x_notes": null,
+      "x_used_by": [
+        "L00-03"
+      ]
+    },
+    {
+      "asset_id": "AUD-LN-f",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "f",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "letter_name",
+      "x_script_or_description": "Say the NAME of the letter 'f' (not its sound), once.",
+      "x_notes": null,
+      "x_used_by": [
+        "L00-03"
+      ]
+    },
+    {
+      "asset_id": "AUD-LN-g",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "g",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "letter_name",
+      "x_script_or_description": "Say the NAME of the letter 'g' (not its sound), once.",
+      "x_notes": null,
+      "x_used_by": [
+        "L00-03"
+      ]
+    },
+    {
+      "asset_id": "AUD-LN-h",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "h",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "letter_name",
+      "x_script_or_description": "Say the NAME of the letter 'h' (not its sound), once.",
+      "x_notes": null,
+      "x_used_by": [
+        "L00-03"
+      ]
+    },
+    {
+      "asset_id": "AUD-LN-i",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "i",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "letter_name",
+      "x_script_or_description": "Say the NAME of the letter 'i' (not its sound), once.",
+      "x_notes": null,
+      "x_used_by": [
+        "L00-03"
+      ]
+    },
+    {
+      "asset_id": "AUD-LN-j",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "j",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "letter_name",
+      "x_script_or_description": "Say the NAME of the letter 'j' (not its sound), once.",
+      "x_notes": null,
+      "x_used_by": [
+        "L00-03"
+      ]
+    },
+    {
+      "asset_id": "AUD-LN-k",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "k",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "letter_name",
+      "x_script_or_description": "Say the NAME of the letter 'k' (not its sound), once.",
+      "x_notes": null,
+      "x_used_by": [
+        "L00-03"
+      ]
+    },
+    {
+      "asset_id": "AUD-LN-l",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "l",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "letter_name",
+      "x_script_or_description": "Say the NAME of the letter 'l' (not its sound), once.",
+      "x_notes": null,
+      "x_used_by": [
+        "L00-03"
+      ]
+    },
+    {
+      "asset_id": "AUD-LN-m",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "m",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "letter_name",
+      "x_script_or_description": "Say the NAME of the letter 'm' (not its sound), once.",
+      "x_notes": null,
+      "x_used_by": [
+        "L00-03"
+      ]
+    },
+    {
+      "asset_id": "AUD-LN-n",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "n",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "letter_name",
+      "x_script_or_description": "Say the NAME of the letter 'n' (not its sound), once.",
+      "x_notes": null,
+      "x_used_by": [
+        "L00-04"
+      ]
+    },
+    {
+      "asset_id": "AUD-LN-o",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "o",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "letter_name",
+      "x_script_or_description": "Say the NAME of the letter 'o' (not its sound), once.",
+      "x_notes": null,
+      "x_used_by": [
+        "L00-04"
+      ]
+    },
+    {
+      "asset_id": "AUD-LN-p",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "p",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "letter_name",
+      "x_script_or_description": "Say the NAME of the letter 'p' (not its sound), once.",
+      "x_notes": null,
+      "x_used_by": [
+        "L00-04"
+      ]
+    },
+    {
+      "asset_id": "AUD-LN-q",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "q",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "letter_name",
+      "x_script_or_description": "Say the NAME of the letter 'q' (not its sound), once.",
+      "x_notes": null,
+      "x_used_by": [
+        "L00-04"
+      ]
+    },
+    {
+      "asset_id": "AUD-LN-r",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "r",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "letter_name",
+      "x_script_or_description": "Say the NAME of the letter 'r' (not its sound), once.",
+      "x_notes": null,
+      "x_used_by": [
+        "L00-04"
+      ]
+    },
+    {
+      "asset_id": "AUD-LN-s",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "s",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "letter_name",
+      "x_script_or_description": "Say the NAME of the letter 's' (not its sound), once.",
+      "x_notes": null,
+      "x_used_by": [
+        "L00-04"
+      ]
+    },
+    {
+      "asset_id": "AUD-LN-t",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "t",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "letter_name",
+      "x_script_or_description": "Say the NAME of the letter 't' (not its sound), once.",
+      "x_notes": null,
+      "x_used_by": [
+        "L00-04"
+      ]
+    },
+    {
+      "asset_id": "AUD-LN-u",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "u",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "letter_name",
+      "x_script_or_description": "Say the NAME of the letter 'u' (not its sound), once.",
+      "x_notes": null,
+      "x_used_by": [
+        "L00-04"
+      ]
+    },
+    {
+      "asset_id": "AUD-LN-v",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "v",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "letter_name",
+      "x_script_or_description": "Say the NAME of the letter 'v' (not its sound), once.",
+      "x_notes": null,
+      "x_used_by": [
+        "L00-04"
+      ]
+    },
+    {
+      "asset_id": "AUD-LN-w",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "w",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "letter_name",
+      "x_script_or_description": "Say the NAME of the letter 'w' (not its sound), once.",
+      "x_notes": null,
+      "x_used_by": [
+        "L00-04"
+      ]
+    },
+    {
+      "asset_id": "AUD-LN-x",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "x",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "letter_name",
+      "x_script_or_description": "Say the NAME of the letter 'x' (not its sound), once.",
+      "x_notes": null,
+      "x_used_by": [
+        "L00-04"
+      ]
+    },
+    {
+      "asset_id": "AUD-LN-y",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "y",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "letter_name",
+      "x_script_or_description": "Say the NAME of the letter 'y' (not its sound), once.",
+      "x_notes": null,
+      "x_used_by": [
+        "L00-04"
+      ]
+    },
+    {
+      "asset_id": "AUD-LN-z",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "z",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "letter_name",
+      "x_script_or_description": "Say the NAME of the letter 'z' (not its sound), once.",
+      "x_notes": null,
+      "x_used_by": [
+        "L00-04"
+      ]
+    },
+    {
+      "asset_id": "AUD-PH-a",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "a /æ/",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "phoneme",
+      "x_script_or_description": "Say ONLY the sound /æ/ (grapheme 'a'), once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
+      "x_notes": "Pure phoneme, en-US, one speaker.",
+      "x_used_by": [
+        "L01-01"
+      ]
+    },
+    {
+      "asset_id": "AUD-PH-b",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "b /b/",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "phoneme",
+      "x_script_or_description": "Say ONLY the sound /b/ (grapheme 'b'), once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
+      "x_notes": "Pure phoneme, en-US, one speaker.",
+      "x_used_by": [
+        "L01-05"
+      ]
+    },
+    {
+      "asset_id": "AUD-PH-c",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "c /k/",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "phoneme",
+      "x_script_or_description": "Say ONLY the sound /k/ (grapheme 'c'), once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
+      "x_notes": "Pure phoneme, en-US, one speaker.",
+      "x_used_by": [
+        "L01-03"
+      ]
+    },
+    {
+      "asset_id": "AUD-PH-ch",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "ch /tʃ/",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "phoneme",
+      "x_script_or_description": "Say ONLY the sound /tʃ/ (grapheme 'ch'), once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
+      "x_notes": "Pure phoneme, en-US, one speaker.",
+      "x_used_by": [
+        "L02-01"
+      ]
+    },
+    {
+      "asset_id": "AUD-PH-ck",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "ck /k/",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "phoneme",
+      "x_script_or_description": "Say ONLY the sound /k/ (grapheme 'ck'), once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
+      "x_notes": "Pure phoneme, en-US, one speaker.",
+      "x_used_by": [
+        "L02-02"
+      ]
+    },
+    {
+      "asset_id": "AUD-PH-d",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "d /d/",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "phoneme",
+      "x_script_or_description": "Say ONLY the sound /d/ (grapheme 'd'), once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
+      "x_notes": "Pure phoneme, en-US, one speaker.",
+      "x_used_by": [
+        "L01-02"
+      ]
+    },
+    {
+      "asset_id": "AUD-PH-e",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "e /ɛ/",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "phoneme",
+      "x_script_or_description": "Say ONLY the sound /ɛ/ (grapheme 'e'), once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
+      "x_notes": "Pure phoneme, en-US, one speaker.",
+      "x_used_by": [
+        "L01-04"
+      ]
+    },
+    {
+      "asset_id": "AUD-PH-f",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "f /f/",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "phoneme",
+      "x_script_or_description": "Say ONLY the sound /f/ (grapheme 'f'), once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
+      "x_notes": "Pure phoneme, en-US, one speaker.",
+      "x_used_by": [
+        "L01-05"
+      ]
+    },
+    {
+      "asset_id": "AUD-PH-ff",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "ff /f/",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "phoneme",
+      "x_script_or_description": "Say ONLY the sound /f/ (grapheme 'ff'), once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
+      "x_notes": "Pure phoneme, en-US, one speaker.",
+      "x_used_by": [
+        "L02-02"
+      ]
+    },
+    {
+      "asset_id": "AUD-PH-g",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "g /ɡ/",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "phoneme",
+      "x_script_or_description": "Say ONLY the sound /ɡ/ (grapheme 'g'), once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
+      "x_notes": "Pure phoneme, en-US, one speaker.",
+      "x_used_by": [
+        "L01-03"
+      ]
+    },
+    {
+      "asset_id": "AUD-PH-h",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "h /h/",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "phoneme",
+      "x_script_or_description": "Say ONLY the sound /h/ (grapheme 'h'), once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
+      "x_notes": "Pure phoneme, en-US, one speaker.",
+      "x_used_by": [
+        "L01-04"
+      ]
+    },
+    {
+      "asset_id": "AUD-PH-i",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "i /ɪ/",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "phoneme",
+      "x_script_or_description": "Say ONLY the sound /ɪ/ (grapheme 'i'), once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
+      "x_notes": "Pure phoneme, en-US, one speaker.",
+      "x_used_by": [
+        "L01-02"
+      ]
+    },
+    {
+      "asset_id": "AUD-PH-j",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "j /dʒ/",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "phoneme",
+      "x_script_or_description": "Say ONLY the sound /dʒ/ (grapheme 'j'), once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
+      "x_notes": "Pure phoneme, en-US, one speaker.",
+      "x_used_by": [
+        "L01-05"
+      ]
+    },
+    {
+      "asset_id": "AUD-PH-k",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "k /k/",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "phoneme",
+      "x_script_or_description": "Say ONLY the sound /k/ (grapheme 'k'), once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
+      "x_notes": "Pure phoneme, en-US, one speaker.",
+      "x_used_by": [
+        "L01-03"
+      ]
+    },
+    {
+      "asset_id": "AUD-PH-l",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "l /l/",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "phoneme",
+      "x_script_or_description": "Say ONLY the sound /l/ (grapheme 'l'), once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
+      "x_notes": "Pure phoneme, en-US, one speaker.",
+      "x_used_by": [
+        "L01-05",
+        "L01-06"
+      ]
+    },
+    {
+      "asset_id": "AUD-PH-ll",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "ll /l/",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "phoneme",
+      "x_script_or_description": "Say ONLY the sound /l/ (grapheme 'll'), once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
+      "x_notes": "Pure phoneme, en-US, one speaker.",
+      "x_used_by": [
+        "L02-02"
+      ]
+    },
+    {
+      "asset_id": "AUD-PH-m",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "m /m/",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "phoneme",
+      "x_script_or_description": "Say ONLY the sound /m/ (grapheme 'm'), once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
+      "x_notes": "Pure phoneme, en-US, one speaker.",
+      "x_used_by": [
+        "L01-02"
+      ]
+    },
+    {
+      "asset_id": "AUD-PH-n",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "n /n/",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "phoneme",
+      "x_script_or_description": "Say ONLY the sound /n/ (grapheme 'n'), once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
+      "x_notes": "Pure phoneme, en-US, one speaker.",
+      "x_used_by": [
+        "L01-02",
+        "L01-03"
+      ]
+    },
+    {
+      "asset_id": "AUD-PH-o",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "o /ɑ/",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "phoneme",
+      "x_script_or_description": "Say ONLY the sound /ɑ/ (grapheme 'o'), once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
+      "x_notes": "Pure phoneme, en-US, one speaker.",
+      "x_used_by": [
+        "L01-03"
+      ]
+    },
+    {
+      "asset_id": "AUD-PH-p",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "p /p/",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "phoneme",
+      "x_script_or_description": "Say ONLY the sound /p/ (grapheme 'p'), once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
+      "x_notes": "Pure phoneme, en-US, one speaker.",
+      "x_used_by": [
+        "L01-01"
+      ]
+    },
+    {
+      "asset_id": "AUD-PH-r",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "r /r/",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "phoneme",
+      "x_script_or_description": "Say ONLY the sound /r/ (grapheme 'r'), once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
+      "x_notes": "Pure phoneme, en-US, one speaker.",
+      "x_used_by": [
+        "L01-04"
+      ]
+    },
+    {
+      "asset_id": "AUD-PH-s",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "s /s/",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "phoneme",
+      "x_script_or_description": "Say ONLY the sound /s/ (grapheme 's'), once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
+      "x_notes": "Pure phoneme, en-US, one speaker.",
+      "x_used_by": [
+        "L01-01"
+      ]
+    },
+    {
+      "asset_id": "AUD-PH-s-z",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "s /z/",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "phoneme",
+      "x_script_or_description": "Say ONLY the sound /z/ (grapheme 's'), once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
+      "x_notes": "Pure phoneme, en-US, one speaker.",
+      "x_used_by": [
+        "L01-07"
+      ]
+    },
+    {
+      "asset_id": "AUD-PH-sh",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "sh /ʃ/",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "phoneme",
+      "x_script_or_description": "Say ONLY the sound /ʃ/ (grapheme 'sh'), once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
+      "x_notes": "Pure phoneme, en-US, one speaker.",
+      "x_used_by": [
+        "L02-01"
+      ]
+    },
+    {
+      "asset_id": "AUD-PH-ss",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "ss /s/",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "phoneme",
+      "x_script_or_description": "Say ONLY the sound /s/ (grapheme 'ss'), once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
+      "x_notes": "Pure phoneme, en-US, one speaker.",
+      "x_used_by": [
+        "L02-02"
+      ]
+    },
+    {
+      "asset_id": "AUD-PH-t",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "t /t/",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "phoneme",
+      "x_script_or_description": "Say ONLY the sound /t/ (grapheme 't'), once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
+      "x_notes": "Pure phoneme, en-US, one speaker.",
+      "x_used_by": [
+        "L01-01",
+        "L01-02"
+      ]
+    },
+    {
+      "asset_id": "AUD-PH-u",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "u /ʌ/",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "phoneme",
+      "x_script_or_description": "Say ONLY the sound /ʌ/ (grapheme 'u'), once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
+      "x_notes": "Pure phoneme, en-US, one speaker.",
+      "x_used_by": [
+        "L01-04",
+        "L01-05"
+      ]
+    },
+    {
+      "asset_id": "AUD-PH-v",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "v /v/",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "phoneme",
+      "x_script_or_description": "Say ONLY the sound /v/ (grapheme 'v'), once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
+      "x_notes": "Pure phoneme, en-US, one speaker.",
+      "x_used_by": [
+        "L01-06"
+      ]
+    },
+    {
+      "asset_id": "AUD-PH-w",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "w /w/",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "phoneme",
+      "x_script_or_description": "Say ONLY the sound /w/ (grapheme 'w'), once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
+      "x_notes": "Pure phoneme, en-US, one speaker.",
+      "x_used_by": [
+        "L01-06"
+      ]
+    },
+    {
+      "asset_id": "AUD-PH-x",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "x /ks/",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "phoneme",
+      "x_script_or_description": "Say ONLY the sound /ks/ (grapheme 'x'), once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
+      "x_notes": "Pure phoneme, en-US, one speaker.",
+      "x_used_by": [
+        "L01-06"
+      ]
+    },
+    {
+      "asset_id": "AUD-PH-y",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "y /j/",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "phoneme",
+      "x_script_or_description": "Say ONLY the sound /j/ (grapheme 'y'), once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
+      "x_notes": "Pure phoneme, en-US, one speaker.",
+      "x_used_by": [
+        "L01-06"
+      ]
+    },
+    {
+      "asset_id": "AUD-PH-z",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "z /z/",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "phoneme",
+      "x_script_or_description": "Say ONLY the sound /z/ (grapheme 'z'), once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
+      "x_notes": "Pure phoneme, en-US, one speaker.",
+      "x_used_by": [
+        "L01-06"
+      ]
+    },
+    {
+      "asset_id": "AUD-PH-zz",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "zz /z/",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "phoneme",
+      "x_script_or_description": "Say ONLY the sound /z/ (grapheme 'zz'), once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
+      "x_notes": "Pure phoneme, en-US, one speaker.",
+      "x_used_by": [
+        "L02-02"
+      ]
+    },
+    {
+      "asset_id": "AUD-PS-L01-01",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "Pat sat....",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "passage_narration",
+      "x_script_or_description": "Narrate the whole passage at a slow, clear pace: \"Pat sat.\"",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-01"
+      ]
+    },
+    {
+      "asset_id": "AUD-PS-L01-02",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "Tim sat in a tin. Pam sat in a pan. Dad sat in a pit. Dan di...",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "passage_narration",
+      "x_script_or_description": "Narrate the whole passage at a slow, clear pace: \"Tim sat in a tin. Pam sat in a pan. Dad sat in a pit. Dan did nap.\"",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-02"
+      ]
+    },
+    {
+      "asset_id": "AUD-PS-L01-03",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "Tom got a cat and a dog. The cat sat on a mat. The dog can d...",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "passage_narration",
+      "x_script_or_description": "Narrate the whole passage at a slow, clear pace: \"Tom got a cat and a dog. The cat sat on a mat. The dog can dig. Tom can nap on a cot.\"",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-03"
+      ]
+    },
+    {
+      "asset_id": "AUD-PS-L01-04",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "Ted got a pet hen. The hen can run. Ted ran to the hen. Ted ...",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "passage_narration",
+      "x_script_or_description": "Narrate the whole passage at a slow, clear pace: \"Ted got a pet hen. The hen can run. Ted ran to the hen. Ted and the hen sat on a rug.\"",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-04"
+      ]
+    },
+    {
+      "asset_id": "AUD-PS-L01-05",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "Jen and Jim go to a log. Jim got a big bag. Jen got a bun, a...",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "passage_narration",
+      "x_script_or_description": "Narrate the whole passage at a slow, clear pace: \"Jen and Jim go to a log. Jim got a big bag. Jen got a bun, a jug, and the jam. Jen and Jim sat on the log. A bug sat on the jam!\"",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-05"
+      ]
+    },
+    {
+      "asset_id": "AUD-PS-L01-06",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "Wes got a pet fox. The fox ran to a box. The fox got in the ...",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "passage_narration",
+      "x_script_or_description": "Narrate the whole passage at a slow, clear pace: \"Wes got a pet fox. The fox ran to a box. The fox got in the box. Wes, Zed, and the fox sat in the van. Yes! We can go.\"",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-06"
+      ]
+    },
+    {
+      "asset_id": "AUD-PS-L01-07",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "Tom has a pet dog. The dog is Rex. Rex can dig in the mud. R...",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "passage_narration",
+      "x_script_or_description": "Narrate the whole passage at a slow, clear pace: \"Tom has a pet dog. The dog is Rex. Rex can dig in the mud. Rex dug and dug. The mud is on Rex. Tom is mad. No, no, no! Tom got Rex in the tub. Rex is wet. Tom is not mad. Tom and Rex sat on the rug.\"",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-07"
+      ]
+    },
+    {
+      "asset_id": "AUD-PS-L02-01",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "Chad and Mom go to the shop. Chad got a pet fish. Mom got a ...",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "passage_narration",
+      "x_script_or_description": "Narrate the whole passage at a slow, clear pace: \"Chad and Mom go to the shop. Chad got a pet fish. Mom got a big dish. She got the fish in the dish. Mom and Chad got in the van. Chad did chat and chat.\"",
+      "x_notes": null,
+      "x_used_by": [
+        "L02-01"
+      ]
+    },
+    {
+      "asset_id": "AUD-PS-L02-02",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "Jack has a pet duck. The duck sat on a rock. Jack got a bell...",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "passage_narration",
+      "x_script_or_description": "Narrate the whole passage at a slow, clear pace: \"Jack has a pet duck. The duck sat on a rock. Jack got a bell. The bell is on the duck! The duck can hop on the dock. Tick, tock, tick, tock. Jack and the duck did hop, hop, hop.\"",
+      "x_notes": null,
+      "x_used_by": [
+        "L02-02"
+      ]
+    },
+    {
+      "asset_id": "AUD-SN-L00-01-01",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "The dog sat on a log.",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "sentence",
+      "x_script_or_description": "Read aloud: \"The dog sat on a log.\"  (en-US, natural phrasing, not word-by-word)",
+      "x_notes": null,
+      "x_used_by": [
+        "L00-01"
+      ]
+    },
+    {
+      "asset_id": "AUD-SN-L01-03-01",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "Tom got a dog.",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "sentence",
+      "x_script_or_description": "Read aloud: \"Tom got a dog.\"  (en-US, natural phrasing, not word-by-word)",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-03"
+      ]
+    },
+    {
+      "asset_id": "AUD-SN-L01-04-01",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "Ted ran to the hen.",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "sentence",
+      "x_script_or_description": "Read aloud: \"Ted ran to the hen.\"  (en-US, natural phrasing, not word-by-word)",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-04"
+      ]
+    },
+    {
+      "asset_id": "AUD-SN-L01-05-01",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "Jim got the jam.",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "sentence",
+      "x_script_or_description": "Read aloud: \"Jim got the jam.\"  (en-US, natural phrasing, not word-by-word)",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-05"
+      ]
+    },
+    {
+      "asset_id": "AUD-SN-L01-06-01",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "We can go.",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "sentence",
+      "x_script_or_description": "Read aloud: \"We can go.\"  (en-US, natural phrasing, not word-by-word)",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-06"
+      ]
+    },
+    {
+      "asset_id": "AUD-SN-L01-07-01",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "Rex has a bed.",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "sentence",
+      "x_script_or_description": "Read aloud: \"Rex has a bed.\"  (en-US, natural phrasing, not word-by-word)",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-07"
+      ]
+    },
+    {
+      "asset_id": "AUD-SN-L01-07-02",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "Tom was mad.",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "sentence",
+      "x_script_or_description": "Read aloud: \"Tom was mad.\"  (en-US, natural phrasing, not word-by-word)",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-07"
+      ]
+    },
+    {
+      "asset_id": "AUD-SN-L02-01-01",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "She got a fish.",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "sentence",
+      "x_script_or_description": "Read aloud: \"She got a fish.\"  (en-US, natural phrasing, not word-by-word)",
+      "x_notes": null,
+      "x_used_by": [
+        "L02-01"
+      ]
+    },
+    {
+      "asset_id": "AUD-SN-L02-02-01",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "Jack has a red sock.",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "sentence",
+      "x_script_or_description": "Read aloud: \"Jack has a red sock.\"  (en-US, natural phrasing, not word-by-word)",
+      "x_notes": null,
+      "x_used_by": [
+        "L02-02"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-a",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "a",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'a' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-02"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-as",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "as",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'as' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-07"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-at",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "at",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'at' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-01"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-back",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "back",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'back' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L02-02"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-bag",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "bag",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'bag' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-05"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-bat",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "bat",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'bat' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-05"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-be",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "be",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'be' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-06"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-bell",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "bell",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'bell' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L02-02"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-big",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "big",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'big' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-05"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-bin",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "bin",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'bin' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-05"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-box",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "box",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'box' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-06"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-bus",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "bus",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'bus' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-07"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-buzz",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "buzz",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'buzz' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L02-02"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-can",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "can",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'can' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-03"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-cap",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "cap",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'cap' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-03"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-cat",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "cat",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'cat' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-03"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-chin",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "chin",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'chin' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L02-01"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-chip",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "chip",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'chip' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L02-01"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-chop",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "chop",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'chop' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L02-01"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-cot",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "cot",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'cot' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-03"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-dad",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "dad",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'dad' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-02"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-dip",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "dip",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'dip' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-02"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-dish",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "dish",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'dish' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L02-01"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-dog",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "dog",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'dog' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-03"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-duck",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "duck",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'duck' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L02-02"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-fan",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "fan",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'fan' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-05"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-fish",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "fish",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'fish' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L02-01"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-fix",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "fix",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'fix' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-07"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-fox",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "fox",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'fox' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-06"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-go",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "go",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'go' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-05",
+        "L01-06"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-got",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "got",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'got' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-03"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-has",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "has",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'has' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-07"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-hat",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "hat",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'hat' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-04"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-he",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "he",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'he' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-06"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-hen",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "hen",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'hen' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-04"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-hill",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "hill",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'hill' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L02-02"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-his",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "his",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'his' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-07"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-hug",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "hug",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'hug' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-04"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-i",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "I",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'I' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-03"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-is",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "is",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'is' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-07"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-jam",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "jam",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'jam' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-05"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-jet",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "jet",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'jet' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-05"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-jug",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "jug",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'jug' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-05"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-kid",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "kid",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'kid' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-03"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-kiss",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "kiss",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'kiss' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L02-02"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-lap",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "lap",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'lap' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-05"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-mad",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "mad",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'mad' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-02"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-man",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "man",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'man' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-02"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-me",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "me",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'me' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-06"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-miss",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "miss",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'miss' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L02-02"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-nap",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "nap",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'nap' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-02"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-no",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "no",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'no' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-05"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-off",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "off",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'off' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L02-02"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-pat",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "pat",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'pat' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-01"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-pen",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "pen",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'pen' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-04"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-pig",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "pig",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'pig' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-03"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-pin",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "pin",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'pin' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-02"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-puff",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "puff",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'puff' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L02-02"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-pup",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "pup",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'pup' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-07"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-red",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "red",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'red' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-04"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-rug",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "rug",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'rug' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-04"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-run",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "run",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'run' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-04"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-rush",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "rush",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'rush' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L02-01"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-sap",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "sap",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'sap' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-01"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-sat",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "sat",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'sat' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-01"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-she",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "she",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'she' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L02-01",
+        "L02-02"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-ship",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "ship",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'ship' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L02-01"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-shop",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "shop",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'shop' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L02-01"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-sit",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "sit",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'sit' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-02"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-six",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "six",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'six' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-06"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-sock",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "sock",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'sock' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L02-02"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-sun",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "sun",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'sun' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-04"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-tap",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "tap",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'tap' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-01"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-the",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "the",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'the' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-03",
+        "L01-04"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-tin",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "tin",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'tin' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-02"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-tip",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "tip",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'tip' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-02"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-to",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "to",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'to' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-04"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-van",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "van",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'van' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-06"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-vet",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "vet",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'vet' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-07"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-was",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "was",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'was' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-07",
+        "L02-01"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-we",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "we",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'we' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-06",
+        "L01-07"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-wet",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "wet",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'wet' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-06"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-yes",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "yes",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'yes' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-06",
+        "L01-07"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-zap",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "zap",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'zap' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-06"
+      ]
+    },
+    {
+      "asset_id": "AUD-WD-zip",
+      "asset_type": "audio",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "zip",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "word",
+      "x_script_or_description": "Say the word 'zip' once, clearly, en-US, neutral intonation.",
+      "x_notes": null,
+      "x_used_by": [
+        "L01-06"
+      ]
+    }
+  ]
+}

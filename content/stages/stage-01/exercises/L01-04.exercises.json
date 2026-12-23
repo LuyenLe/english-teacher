@@ -1,0 +1,2011 @@
+{
+  "lesson_id": "L01-04",
+  "content_version": "0.1.0-draft",
+  "exercises": [
+    {
+      "exercise_id": "EX-L01-04-01",
+      "type": "listen_and_select",
+      "prompt": "Which word do you hear?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "tap"
+        },
+        {
+          "id": "o2",
+          "text": "the"
+        },
+        {
+          "id": "o3",
+          "text": "tin"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o2",
+      "feedback": {
+        "correct": "Yes! 'the' is a tricky word: learn it by heart.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "'the' is a tricky word: learn it by heart."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "decoding.tricky_words"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-04",
+      "x_phase": "review",
+      "x_objective_ids": [
+        "L01-04.O2"
+      ],
+      "x_instructions": "Listen. Tap the word you hear.",
+      "x_decodable_check": {
+        "lesson_id": "L01-04",
+        "texts": [
+          "tap",
+          "the",
+          "tin"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-WD-the"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L01-03",
+        "block_id": "BL-L01-03-08",
+        "note": "Review of L01-03"
+      }
+    },
+    {
+      "exercise_id": "EX-L01-04-02",
+      "type": "single_choice",
+      "prompt": "Which word starts with the sound /ɡ/?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "dog"
+        },
+        {
+          "id": "o2",
+          "text": "cot"
+        },
+        {
+          "id": "o3",
+          "text": "got"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o3",
+      "feedback": {
+        "correct": "Yes! 'got' begins with g, which says /ɡ/.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "'got' begins with g, which says /ɡ/.",
+        "hint": "Sound out each word."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.gpc",
+        "decoding.word_reading"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-04",
+      "x_phase": "review",
+      "x_objective_ids": [
+        "L01-04.O3"
+      ],
+      "x_instructions": "Read each word. Tap the right word.",
+      "x_decodable_check": {
+        "lesson_id": "L01-04",
+        "texts": [
+          "dog",
+          "got",
+          "cot"
+        ]
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L01-03",
+        "block_id": "BL-L01-03-10",
+        "note": "Decoding practice"
+      },
+      "x_logic": {
+        "kind": "initial",
+        "target": "/ɡ/",
+        "expected": [
+          "got"
+        ]
+      }
+    },
+    {
+      "exercise_id": "EX-L01-04-03",
+      "type": "listen_and_select",
+      "prompt": "Which letter makes this sound?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "i"
+        },
+        {
+          "id": "o2",
+          "text": "a"
+        },
+        {
+          "id": "o3",
+          "text": "e"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o3",
+      "feedback": {
+        "correct": "Yes! The letter e makes the sound /ɛ/, as in 'pen'.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The letter e makes the sound /ɛ/, as in 'pen'.",
+        "hint": "Say the sound yourself, then look at each letter."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.gpc"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-04",
+      "x_phase": "guided",
+      "x_objective_ids": [
+        "L01-04.O2"
+      ],
+      "x_instructions": "Listen. Tap the letter that makes this sound.",
+      "x_decodable_check": {
+        "lesson_id": "L01-04",
+        "texts": [],
+        "graphemes": [
+          "i",
+          "a",
+          "e"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-PH-e"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L01-04",
+        "block_id": "BL-L01-04-03",
+        "note": "Teaches e->/ɛ/"
+      }
+    },
+    {
+      "exercise_id": "EX-L01-04-04",
+      "type": "listen_and_select",
+      "prompt": "Which letter makes this sound?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "u"
+        },
+        {
+          "id": "o2",
+          "text": "o"
+        },
+        {
+          "id": "o3",
+          "text": "a"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o1",
+      "feedback": {
+        "correct": "Yes! The letter u makes the sound /ʌ/, as in 'sun'.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The letter u makes the sound /ʌ/, as in 'sun'.",
+        "hint": "Say the sound yourself, then look at each letter."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.gpc"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-04",
+      "x_phase": "guided",
+      "x_objective_ids": [
+        "L01-04.O2"
+      ],
+      "x_instructions": "Listen. Tap the letter that makes this sound.",
+      "x_decodable_check": {
+        "lesson_id": "L01-04",
+        "texts": [],
+        "graphemes": [
+          "u",
+          "o",
+          "a"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-PH-u"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L01-04",
+        "block_id": "BL-L01-04-04",
+        "note": "Teaches u->/ʌ/"
+      }
+    },
+    {
+      "exercise_id": "EX-L01-04-05",
+      "type": "listen_and_select",
+      "prompt": "Which letter makes this sound?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "n"
+        },
+        {
+          "id": "o2",
+          "text": "r"
+        },
+        {
+          "id": "o3",
+          "text": "h"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o2",
+      "feedback": {
+        "correct": "Yes! The letter r makes the sound /r/, as in 'run'.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The letter r makes the sound /r/, as in 'run'.",
+        "hint": "Say the sound yourself, then look at each letter."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.gpc"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-04",
+      "x_phase": "guided",
+      "x_objective_ids": [
+        "L01-04.O2"
+      ],
+      "x_instructions": "Listen. Tap the letter that makes this sound.",
+      "x_decodable_check": {
+        "lesson_id": "L01-04",
+        "texts": [],
+        "graphemes": [
+          "n",
+          "r",
+          "h"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-PH-r"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L01-04",
+        "block_id": "BL-L01-04-05",
+        "note": "Teaches r->/r/"
+      }
+    },
+    {
+      "exercise_id": "EX-L01-04-06",
+      "type": "listen_and_select",
+      "prompt": "Which letter makes this sound?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "r"
+        },
+        {
+          "id": "o2",
+          "text": "p"
+        },
+        {
+          "id": "o3",
+          "text": "h"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o3",
+      "feedback": {
+        "correct": "Yes! The letter h makes the sound /h/, as in 'hat'.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The letter h makes the sound /h/, as in 'hat'.",
+        "hint": "Say the sound yourself, then look at each letter."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.gpc"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-04",
+      "x_phase": "guided",
+      "x_objective_ids": [
+        "L01-04.O2"
+      ],
+      "x_instructions": "Listen. Tap the letter that makes this sound.",
+      "x_decodable_check": {
+        "lesson_id": "L01-04",
+        "texts": [],
+        "graphemes": [
+          "r",
+          "p",
+          "h"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-PH-h"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L01-04",
+        "block_id": "BL-L01-04-06",
+        "note": "Teaches h->/h/"
+      }
+    },
+    {
+      "exercise_id": "EX-L01-04-07",
+      "type": "matching",
+      "prompt": "Match the letter and the word.",
+      "options": null,
+      "items": {
+        "left": [
+          {
+            "id": "l1",
+            "text": "e"
+          },
+          {
+            "id": "l2",
+            "text": "u"
+          },
+          {
+            "id": "l3",
+            "text": "r"
+          },
+          {
+            "id": "l4",
+            "text": "h"
+          }
+        ],
+        "right": [
+          {
+            "id": "r1",
+            "text": "hat"
+          },
+          {
+            "id": "r2",
+            "text": "run"
+          },
+          {
+            "id": "r3",
+            "text": "sun"
+          },
+          {
+            "id": "r4",
+            "text": "pen"
+          }
+        ]
+      },
+      "accepted_answers": null,
+      "answer_key": [
+        [
+          "l1",
+          "r4"
+        ],
+        [
+          "l2",
+          "r3"
+        ],
+        [
+          "l3",
+          "r2"
+        ],
+        [
+          "l4",
+          "r1"
+        ]
+      ],
+      "feedback": {
+        "correct": "Yes! Each letter is matched with a word that starts with (or contains) its sound.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "Each letter is matched with a word that starts with (or contains) its sound."
+      },
+      "scoring": {
+        "method": "proportional_per_pair",
+        "max_points": 4
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.gpc"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-04",
+      "x_phase": "guided",
+      "x_objective_ids": [
+        "L01-04.O1",
+        "L01-04.O2"
+      ],
+      "x_instructions": "Match each letter to a word that has its sound.",
+      "x_decodable_check": {
+        "lesson_id": "L01-04",
+        "texts": [
+          "pen",
+          "sun",
+          "run",
+          "hat"
+        ],
+        "graphemes": [
+          "e",
+          "u",
+          "r",
+          "h"
+        ]
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L01-04",
+        "block_id": "BL-L01-04-03",
+        "note": "Letter-sound keywords"
+      }
+    },
+    {
+      "exercise_id": "EX-L01-04-08",
+      "type": "ordering",
+      "prompt": "Build the word: hen",
+      "options": null,
+      "items": [
+        {
+          "id": "i1",
+          "text": "n"
+        },
+        {
+          "id": "i2",
+          "text": "e"
+        },
+        {
+          "id": "i3",
+          "text": "h"
+        }
+      ],
+      "accepted_answers": null,
+      "answer_key": [
+        "i3",
+        "i2",
+        "i1"
+      ],
+      "feedback": {
+        "correct": "Yes! The word 'hen' has 3 sounds: h - e - n.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The word 'hen' has 3 sounds: h - e - n.",
+        "hint": "Say the word slowly. Which sound do you hear first?"
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.segmenting",
+        "phonics.encoding"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-04",
+      "x_phase": "guided",
+      "x_objective_ids": [
+        "L01-04.O4"
+      ],
+      "x_instructions": "Put the letters in order to build the word.",
+      "x_decodable_check": {
+        "lesson_id": "L01-04",
+        "texts": [
+          "hen"
+        ],
+        "graphemes": [
+          "h",
+          "e",
+          "n"
+        ]
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L01-04",
+        "block_id": "BL-L01-04-10",
+        "note": "Segmenting and spelling"
+      }
+    },
+    {
+      "exercise_id": "EX-L01-04-09",
+      "type": "ordering",
+      "prompt": "Build the word: run",
+      "options": null,
+      "items": [
+        {
+          "id": "i1",
+          "text": "n"
+        },
+        {
+          "id": "i2",
+          "text": "u"
+        },
+        {
+          "id": "i3",
+          "text": "r"
+        }
+      ],
+      "accepted_answers": null,
+      "answer_key": [
+        "i3",
+        "i2",
+        "i1"
+      ],
+      "feedback": {
+        "correct": "Yes! The word 'run' has 3 sounds: r - u - n.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The word 'run' has 3 sounds: r - u - n.",
+        "hint": "Say the word slowly. Which sound do you hear first?"
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.segmenting",
+        "phonics.encoding"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-04",
+      "x_phase": "guided",
+      "x_objective_ids": [
+        "L01-04.O4"
+      ],
+      "x_instructions": "Put the letters in order to build the word.",
+      "x_decodable_check": {
+        "lesson_id": "L01-04",
+        "texts": [
+          "run"
+        ],
+        "graphemes": [
+          "r",
+          "u",
+          "n"
+        ]
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L01-04",
+        "block_id": "BL-L01-04-10",
+        "note": "Segmenting and spelling"
+      }
+    },
+    {
+      "exercise_id": "EX-L01-04-10",
+      "type": "ordering",
+      "prompt": "Build the sentence.",
+      "options": null,
+      "items": [
+        {
+          "id": "i1",
+          "text": "hen."
+        },
+        {
+          "id": "i2",
+          "text": "the"
+        },
+        {
+          "id": "i3",
+          "text": "to"
+        },
+        {
+          "id": "i4",
+          "text": "ran"
+        },
+        {
+          "id": "i5",
+          "text": "Ted"
+        }
+      ],
+      "accepted_answers": null,
+      "answer_key": [
+        "i5",
+        "i4",
+        "i3",
+        "i2",
+        "i1"
+      ],
+      "feedback": {
+        "correct": "Yes! The sentence is: Ted ran to the hen.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The sentence is: Ted ran to the hen.",
+        "hint": "A sentence starts with a capital letter and ends with a mark."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "writing.sentence",
+        "reading.sentence"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-04",
+      "x_phase": "guided",
+      "x_objective_ids": [
+        "L01-04.O5"
+      ],
+      "x_instructions": "Tap the words in order to make a sentence.",
+      "x_decodable_check": {
+        "lesson_id": "L01-04",
+        "texts": [
+          "Ted ran to the hen."
+        ]
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L01-04",
+        "block_id": "BL-L01-04-08",
+        "note": "Sentence construction"
+      }
+    },
+    {
+      "exercise_id": "EX-L01-04-11",
+      "type": "single_choice",
+      "prompt": "Which word starts with the sound /h/?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "hat"
+        },
+        {
+          "id": "o2",
+          "text": "cat"
+        },
+        {
+          "id": "o3",
+          "text": "rat"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o1",
+      "feedback": {
+        "correct": "Yes! 'hat' begins with h, which says /h/.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "'hat' begins with h, which says /h/.",
+        "hint": "Sound out each word."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.gpc",
+        "decoding.word_reading"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-04",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L01-04.O3"
+      ],
+      "x_instructions": "Read each word. Tap the right word.",
+      "x_decodable_check": {
+        "lesson_id": "L01-04",
+        "texts": [
+          "hat",
+          "cat",
+          "rat"
+        ]
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L01-04",
+        "block_id": "BL-L01-04-10",
+        "note": "Decoding practice"
+      },
+      "x_logic": {
+        "kind": "initial",
+        "target": "/h/",
+        "expected": [
+          "hat"
+        ]
+      }
+    },
+    {
+      "exercise_id": "EX-L01-04-12",
+      "type": "single_choice",
+      "prompt": "Which word ends with the sound /n/?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "mud"
+        },
+        {
+          "id": "o2",
+          "text": "cup"
+        },
+        {
+          "id": "o3",
+          "text": "sun"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o3",
+      "feedback": {
+        "correct": "Yes! 'sun' ends with n, which says /n/.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "'sun' ends with n, which says /n/.",
+        "hint": "Sound out each word."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.gpc",
+        "decoding.word_reading"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-04",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L01-04.O3"
+      ],
+      "x_instructions": "Read each word. Tap the right word.",
+      "x_decodable_check": {
+        "lesson_id": "L01-04",
+        "texts": [
+          "sun",
+          "mud",
+          "cup"
+        ]
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L01-04",
+        "block_id": "BL-L01-04-10",
+        "note": "Decoding practice"
+      },
+      "x_logic": {
+        "kind": "final",
+        "target": "/n/",
+        "expected": [
+          "sun"
+        ]
+      }
+    },
+    {
+      "exercise_id": "EX-L01-04-13",
+      "type": "single_choice",
+      "prompt": "Which word rhymes with pen?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "pin"
+        },
+        {
+          "id": "o2",
+          "text": "ten"
+        },
+        {
+          "id": "o3",
+          "text": "pan"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o2",
+      "feedback": {
+        "correct": "Yes! 'ten' and 'pen' end with the same sounds (e-n).",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "'ten' and 'pen' end with the same sounds (e-n).",
+        "hint": "Sound out each word."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.gpc",
+        "decoding.word_reading"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-04",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L01-04.O3"
+      ],
+      "x_instructions": "Read each word. Tap the right word.",
+      "x_decodable_check": {
+        "lesson_id": "L01-04",
+        "texts": [
+          "ten",
+          "pin",
+          "pan",
+          "pen"
+        ]
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L01-04",
+        "block_id": "BL-L01-04-10",
+        "note": "Decoding practice"
+      },
+      "x_logic": {
+        "kind": "rhyme",
+        "target": "pen",
+        "expected": [
+          "ten"
+        ]
+      }
+    },
+    {
+      "exercise_id": "EX-L01-04-14",
+      "type": "multiple_select",
+      "prompt": "Tap ALL the words that have the sound /ʌ/ in the middle.",
+      "options": [
+        {
+          "id": "o1",
+          "text": "sun"
+        },
+        {
+          "id": "o2",
+          "text": "sat"
+        },
+        {
+          "id": "o3",
+          "text": "cup"
+        },
+        {
+          "id": "o4",
+          "text": "dog"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": [
+        "o1",
+        "o3"
+      ],
+      "feedback": {
+        "correct": "Yes! 'sun' has u in the middle, which says /ʌ/; 'cup' has u in the middle, which says /ʌ/.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "'sun' has u in the middle, which says /ʌ/; 'cup' has u in the middle, which says /ʌ/.",
+        "hint": "Sound out each word."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.gpc",
+        "decoding.word_reading"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-04",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L01-04.O3"
+      ],
+      "x_instructions": "Read each word. Tap ALL the right words.",
+      "x_decodable_check": {
+        "lesson_id": "L01-04",
+        "texts": [
+          "sun",
+          "sat",
+          "cup",
+          "dog"
+        ]
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L01-04",
+        "block_id": "BL-L01-04-10",
+        "note": "Decoding practice"
+      },
+      "x_logic": {
+        "kind": "medial",
+        "target": "/ʌ/",
+        "expected": [
+          "cup",
+          "sun"
+        ]
+      }
+    },
+    {
+      "exercise_id": "EX-L01-04-15",
+      "type": "single_choice",
+      "prompt": "A ___ can run.",
+      "options": [
+        {
+          "id": "o1",
+          "text": "hen"
+        },
+        {
+          "id": "o2",
+          "text": "hum"
+        },
+        {
+          "id": "o3",
+          "text": "hut"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o1",
+      "feedback": {
+        "correct": "Yes! A hen can run. A hum or a hut cannot run.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "A hen can run. A hum or a hut cannot run.",
+        "hint": "Read the sentence with each word. Which one makes sense?"
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "reading.sentence",
+        "comprehension.vocabulary"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-04",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L01-04.O3",
+        "L01-04.O4"
+      ],
+      "x_instructions": "Read the sentence. Tap the word that fits.",
+      "x_decodable_check": {
+        "lesson_id": "L01-04",
+        "texts": [
+          "A hen can run.",
+          "A hum can run.",
+          "A hut can run."
+        ]
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L01-04",
+        "block_id": "BL-L01-04-10",
+        "note": "Reading sentences"
+      }
+    },
+    {
+      "exercise_id": "EX-L01-04-16",
+      "type": "single_choice",
+      "prompt": "A pup can ___.",
+      "options": [
+        {
+          "id": "o1",
+          "text": "rug"
+        },
+        {
+          "id": "o2",
+          "text": "red"
+        },
+        {
+          "id": "o3",
+          "text": "run"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o3",
+      "feedback": {
+        "correct": "Yes! A pup can run. 'A pup can rug' does not make sense.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "A pup can run. 'A pup can rug' does not make sense.",
+        "hint": "Read the sentence with each word. Which one makes sense?"
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "reading.sentence",
+        "comprehension.vocabulary"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-04",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L01-04.O3",
+        "L01-04.O4"
+      ],
+      "x_instructions": "Read the sentence. Tap the word that fits.",
+      "x_decodable_check": {
+        "lesson_id": "L01-04",
+        "texts": [
+          "A pup can rug.",
+          "A pup can red.",
+          "A pup can run."
+        ]
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L01-04",
+        "block_id": "BL-L01-04-10",
+        "note": "Reading sentences"
+      }
+    },
+    {
+      "exercise_id": "EX-L01-04-17",
+      "type": "listen_and_select",
+      "prompt": "Which word do you hear?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "rug"
+        },
+        {
+          "id": "o2",
+          "text": "run"
+        },
+        {
+          "id": "o3",
+          "text": "rag"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o1",
+      "feedback": {
+        "correct": "Yes! You heard 'rug'. Say each sound in your head and check each letter.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "You heard 'rug'. Say each sound in your head and check each letter.",
+        "hint": "Sound out each word and compare."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "decoding.word_reading",
+        "phonemic.awareness"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-04",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L01-04.O3"
+      ],
+      "x_instructions": "Listen. Tap the word you hear.",
+      "x_decodable_check": {
+        "lesson_id": "L01-04",
+        "texts": [
+          "rug",
+          "run",
+          "rag"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-WD-rug"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L01-04",
+        "block_id": "BL-L01-04-10",
+        "note": "Blending practice"
+      }
+    },
+    {
+      "exercise_id": "EX-L01-04-18",
+      "type": "fill_in",
+      "prompt": "Type the word.",
+      "options": null,
+      "items": null,
+      "accepted_answers": [
+        "hen"
+      ],
+      "answer_key": "hen",
+      "feedback": {
+        "correct": "Yes! The word is 'hen': h - e - n. One code for each sound.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The word is 'hen': h - e - n. One code for each sound.",
+        "hint": "Say the word, say each sound, then write a letter for each sound."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.encoding",
+        "writing.spelling"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-04",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L01-04.O4"
+      ],
+      "x_instructions": "Listen. Type the word you hear.",
+      "x_decodable_check": {
+        "lesson_id": "L01-04",
+        "texts": [
+          "hen"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-WD-hen"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L01-04",
+        "block_id": "BL-L01-04-10",
+        "note": "Encoding practice"
+      },
+      "x_case_sensitive": true,
+      "x_trim_whitespace": true
+    },
+    {
+      "exercise_id": "EX-L01-04-19",
+      "type": "fill_in",
+      "prompt": "Type the sentence.",
+      "options": null,
+      "items": null,
+      "accepted_answers": [
+        "Ted ran to the hen."
+      ],
+      "answer_key": "Ted ran to the hen.",
+      "feedback": {
+        "correct": "Yes! The sentence is: Ted ran to the hen.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The sentence is: Ted ran to the hen.",
+        "hint": "Say the sentence again. Count the words."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "writing.dictation",
+        "writing.sentence"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-04",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L01-04.O5"
+      ],
+      "x_instructions": "Listen. Type the sentence you hear. Start with a capital letter and end with a mark.",
+      "x_decodable_check": {
+        "lesson_id": "L01-04",
+        "texts": [
+          "Ted ran to the hen."
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-SN-L01-04-01"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L01-04",
+        "block_id": "BL-L01-04-08",
+        "note": "Sentence dictation"
+      },
+      "x_case_sensitive": true,
+      "x_trim_whitespace": true
+    },
+    {
+      "exercise_id": "EX-L01-04-20",
+      "type": "read_passage_answer",
+      "prompt": "Read the passage. Then answer the questions.",
+      "options": null,
+      "items": [
+        {
+          "question_id": "q1",
+          "prompt": "What did Ted get?",
+          "options": [
+            {
+              "id": "o1",
+              "text": "a pet hen"
+            },
+            {
+              "id": "o2",
+              "text": "a pet dog"
+            },
+            {
+              "id": "o3",
+              "text": "a red hat"
+            }
+          ],
+          "feedback": "The passage says Ted got a pet hen."
+        },
+        {
+          "question_id": "q2",
+          "prompt": "What can the hen do?",
+          "options": [
+            {
+              "id": "o1",
+              "text": "run"
+            },
+            {
+              "id": "o2",
+              "text": "dig"
+            },
+            {
+              "id": "o3",
+              "text": "hum"
+            }
+          ],
+          "feedback": "The passage says the hen can run."
+        },
+        {
+          "question_id": "q3",
+          "prompt": "Who ran to the hen?",
+          "options": [
+            {
+              "id": "o1",
+              "text": "Ted"
+            },
+            {
+              "id": "o2",
+              "text": "Tom"
+            },
+            {
+              "id": "o3",
+              "text": "Tim"
+            }
+          ],
+          "feedback": "The passage says Ted ran to the hen."
+        },
+        {
+          "question_id": "q4",
+          "prompt": "Where did Ted and the hen sit?",
+          "options": [
+            {
+              "id": "o1",
+              "text": "on a rug"
+            },
+            {
+              "id": "o2",
+              "text": "on a mat"
+            },
+            {
+              "id": "o3",
+              "text": "in a tin"
+            }
+          ],
+          "feedback": "The passage says they sat on a rug."
+        }
+      ],
+      "accepted_answers": null,
+      "answer_key": {
+        "q1": "o1",
+        "q2": "o1",
+        "q3": "o1",
+        "q4": "o1"
+      },
+      "feedback": {
+        "correct": "Yes! Read each sentence slowly and find the answer.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "Read each sentence slowly and find the answer."
+      },
+      "scoring": {
+        "method": "proportional_per_question",
+        "max_points": 4
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "reading.sentence",
+        "comprehension.literal"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-04",
+      "x_phase": "reading",
+      "x_objective_ids": [
+        "L01-04.O4"
+      ],
+      "x_instructions": "Read the passage. Tap the answers.",
+      "x_decodable_check": {
+        "lesson_id": "L01-04",
+        "texts": []
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L01-04",
+        "block_id": "BL-L01-04-10",
+        "note": "Blending"
+      },
+      "x_passage_block_id": "BL-L01-04-13"
+    },
+    {
+      "exercise_id": "EX-L01-04-21",
+      "type": "short_written_response",
+      "prompt": "Write each letter three times on the line, saying the cue as you write: e, u, r, h.",
+      "options": null,
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": {
+        "type": "rubric",
+        "rubric_id": "RUB-S01-LETTER"
+      },
+      "feedback": {
+        "correct": "Compare your writing with the checklist. Your letters have the right shape and size.",
+        "incorrect": "Check each line of the checklist. Look at the cue again and trace the letter before you write it."
+      },
+      "scoring": {
+        "method": "rubric",
+        "max_points": 7,
+        "rubric_id": "RUB-S01-LETTER",
+        "scored_by": "adult reviewer or learner self-check; AI may not assign the official score"
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "writing.letter_formation"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-04",
+      "x_phase": "writing",
+      "x_objective_ids": [
+        "L01-04.O6"
+      ],
+      "x_instructions": "Do this on paper. Check with the list.",
+      "x_decodable_check": {
+        "lesson_id": "L01-04",
+        "texts": []
+      },
+      "x_asset_refs": [
+        "IMG-FORM-e",
+        "IMG-FORM-u",
+        "IMG-FORM-r",
+        "IMG-FORM-h"
+      ],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L01-04",
+        "block_id": "BL-L01-04-07",
+        "note": ""
+      },
+      "x_model_responses": [
+        "eee uuu rrr hhh"
+      ],
+      "x_common_errors": [
+        "Wrong start point or direction",
+        "Reversed letters",
+        "Letters floating above the line"
+      ],
+      "x_correction_guidance": "Trace the model three times while saying the cue, then copy once from memory.",
+      "x_response_mode": "on_paper_then_self_check",
+      "x_engine_note": "short_written_response is NOT implemented by the app under default B1"
+    },
+    {
+      "exercise_id": "EX-L01-04-22",
+      "type": "short_written_response",
+      "prompt": "Write these words: hen, run, hug.",
+      "options": null,
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": {
+        "type": "rubric",
+        "rubric_id": "RUB-S01-WORD"
+      },
+      "feedback": {
+        "correct": "Compare your writing with the checklist. You wrote a letter for every sound.",
+        "incorrect": "Check each line of the checklist. Say the word slowly again. Tap each sound. Is there a letter for each tap?"
+      },
+      "scoring": {
+        "method": "rubric",
+        "max_points": 8,
+        "rubric_id": "RUB-S01-WORD",
+        "scored_by": "adult reviewer or learner self-check; AI may not assign the official score"
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "writing.spelling",
+        "phonics.encoding"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-04",
+      "x_phase": "writing",
+      "x_objective_ids": [
+        "L01-04.O4"
+      ],
+      "x_instructions": "Do this on paper. Listen to each word, then write it. Check with the list.",
+      "x_decodable_check": {
+        "lesson_id": "L01-04",
+        "texts": [
+          "hen",
+          "run",
+          "hug"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-WD-hen",
+        "AUD-WD-run",
+        "AUD-WD-hug"
+      ],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L01-04",
+        "block_id": "BL-L01-04-10",
+        "note": ""
+      },
+      "x_model_responses": [
+        "hen, run, hug"
+      ],
+      "x_common_errors": [
+        "A sound has no letter (missing letter)",
+        "Letters in the wrong order",
+        "A letter reversed"
+      ],
+      "x_correction_guidance": "Say the word slowly, tap one finger per sound, then write one letter (or digraph) for each tap.",
+      "x_response_mode": "on_paper_then_self_check",
+      "x_engine_note": "short_written_response is NOT implemented by the app under default B1"
+    },
+    {
+      "exercise_id": "EX-L01-04-23",
+      "type": "short_written_response",
+      "prompt": "Write this sentence: Ted ran to the hen.",
+      "options": null,
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": {
+        "type": "rubric",
+        "rubric_id": "RUB-S01-SENT"
+      },
+      "feedback": {
+        "correct": "Compare your writing with the checklist. You wrote the sentence with a capital, spaces and an end mark.",
+        "incorrect": "Check each line of the checklist. Read your sentence back, touching each word. Check the capital, the spaces and the end mark."
+      },
+      "scoring": {
+        "method": "rubric",
+        "max_points": 8,
+        "rubric_id": "RUB-S01-SENT",
+        "scored_by": "adult reviewer or learner self-check; AI may not assign the official score"
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "writing.dictation",
+        "writing.sentence"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-04",
+      "x_phase": "writing",
+      "x_objective_ids": [
+        "L01-04.O5"
+      ],
+      "x_instructions": "Do this on paper. Listen to the sentence, then write it. Check with the list.",
+      "x_decodable_check": {
+        "lesson_id": "L01-04",
+        "texts": [
+          "Ted ran to the hen."
+        ]
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L01-04",
+        "block_id": "BL-L01-04-08",
+        "note": ""
+      },
+      "x_model_responses": [
+        "Ted ran to the hen."
+      ],
+      "x_common_errors": [
+        "No capital letter at the start",
+        "No mark at the end",
+        "No spaces between words"
+      ],
+      "x_correction_guidance": "Say the sentence, count the words on your fingers, then write one word at a time with a finger space between words.",
+      "x_response_mode": "on_paper_then_self_check",
+      "x_engine_note": "short_written_response is NOT implemented by the app under default B1"
+    },
+    {
+      "exercise_id": "EX-L01-04-24",
+      "type": "listen_and_select",
+      "prompt": "Which letter makes this sound?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "h"
+        },
+        {
+          "id": "o2",
+          "text": "r"
+        },
+        {
+          "id": "o3",
+          "text": "n"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o1",
+      "feedback": {
+        "correct": "Yes! The letter h makes the sound /h/, as in 'hat'.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The letter h makes the sound /h/, as in 'hat'.",
+        "hint": "Say the sound yourself, then look at each letter."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.gpc"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-04",
+      "x_phase": "assessment",
+      "x_objective_ids": [
+        "L01-04.O2"
+      ],
+      "x_instructions": "Listen. Tap the letter that makes this sound.",
+      "x_decodable_check": {
+        "lesson_id": "L01-04",
+        "texts": [],
+        "graphemes": [
+          "h",
+          "r",
+          "n"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-PH-h"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L01-04",
+        "block_id": "BL-L01-04-06",
+        "note": "Teaches h->/h/"
+      }
+    },
+    {
+      "exercise_id": "EX-L01-04-25",
+      "type": "listen_and_select",
+      "prompt": "Which word do you hear?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "pen"
+        },
+        {
+          "id": "o2",
+          "text": "pin"
+        },
+        {
+          "id": "o3",
+          "text": "pan"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o1",
+      "feedback": {
+        "correct": "Yes! You heard 'pen'. Say each sound in your head and check each letter.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "You heard 'pen'. Say each sound in your head and check each letter.",
+        "hint": "Sound out each word and compare."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "decoding.word_reading",
+        "phonemic.awareness"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-04",
+      "x_phase": "assessment",
+      "x_objective_ids": [
+        "L01-04.O3"
+      ],
+      "x_instructions": "Listen. Tap the word you hear.",
+      "x_decodable_check": {
+        "lesson_id": "L01-04",
+        "texts": [
+          "pen",
+          "pin",
+          "pan"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-WD-pen"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L01-04",
+        "block_id": "BL-L01-04-10",
+        "note": "Blending practice"
+      }
+    },
+    {
+      "exercise_id": "EX-L01-04-26",
+      "type": "single_choice",
+      "prompt": "Which word starts with the sound /r/?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "rug"
+        },
+        {
+          "id": "o2",
+          "text": "hug"
+        },
+        {
+          "id": "o3",
+          "text": "mug"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o1",
+      "feedback": {
+        "correct": "Yes! 'rug' begins with r, which says /r/.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "'rug' begins with r, which says /r/.",
+        "hint": "Sound out each word."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.gpc",
+        "decoding.word_reading"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-04",
+      "x_phase": "assessment",
+      "x_objective_ids": [
+        "L01-04.O3"
+      ],
+      "x_instructions": "Read each word. Tap the right word.",
+      "x_decodable_check": {
+        "lesson_id": "L01-04",
+        "texts": [
+          "rug",
+          "hug",
+          "mug"
+        ]
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L01-04",
+        "block_id": "BL-L01-04-10",
+        "note": "Decoding practice"
+      },
+      "x_logic": {
+        "kind": "initial",
+        "target": "/r/",
+        "expected": [
+          "rug"
+        ]
+      }
+    },
+    {
+      "exercise_id": "EX-L01-04-27",
+      "type": "fill_in",
+      "prompt": "Type the word.",
+      "options": null,
+      "items": null,
+      "accepted_answers": [
+        "sun"
+      ],
+      "answer_key": "sun",
+      "feedback": {
+        "correct": "Yes! The word is 'sun': s - u - n. One code for each sound.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The word is 'sun': s - u - n. One code for each sound.",
+        "hint": "Say the word, say each sound, then write a letter for each sound."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.encoding",
+        "writing.spelling"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-04",
+      "x_phase": "assessment",
+      "x_objective_ids": [
+        "L01-04.O4"
+      ],
+      "x_instructions": "Listen. Type the word you hear.",
+      "x_decodable_check": {
+        "lesson_id": "L01-04",
+        "texts": [
+          "sun"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-WD-sun"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L01-04",
+        "block_id": "BL-L01-04-10",
+        "note": "Encoding practice"
+      },
+      "x_case_sensitive": true,
+      "x_trim_whitespace": true
+    },
+    {
+      "exercise_id": "EX-L01-04-28",
+      "type": "single_choice",
+      "prompt": "A hen can ___.",
+      "options": [
+        {
+          "id": "o1",
+          "text": "rug"
+        },
+        {
+          "id": "o2",
+          "text": "run"
+        },
+        {
+          "id": "o3",
+          "text": "red"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o2",
+      "feedback": {
+        "correct": "Yes! A hen can run. 'A hen can rug' does not make sense.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "A hen can run. 'A hen can rug' does not make sense.",
+        "hint": "Read the sentence with each word. Which one makes sense?"
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "reading.sentence",
+        "comprehension.vocabulary"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L01-04",
+      "x_phase": "assessment",
+      "x_objective_ids": [
+        "L01-04.O3",
+        "L01-04.O4"
+      ],
+      "x_instructions": "Read the sentence. Tap the word that fits.",
+      "x_decodable_check": {
+        "lesson_id": "L01-04",
+        "texts": [
+          "A hen can rug.",
+          "A hen can run.",
+          "A hen can red."
+        ]
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L01-04",
+        "block_id": "BL-L01-04-10",
+        "note": "Reading sentences"
+      }
+    }
+  ]
+}

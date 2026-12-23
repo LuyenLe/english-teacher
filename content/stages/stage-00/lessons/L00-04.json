@@ -1,0 +1,245 @@
+{
+  "lesson_id": "L00-04",
+  "stage_id": "S00",
+  "title": "Letter names and shapes: N to Z, and the alphabet in order",
+  "order": 4,
+  "objectives": [
+    {
+      "objective_id": "L00-04.O1",
+      "text": "Say or choose the name of each letter from N to Z when you hear it."
+    },
+    {
+      "objective_id": "L00-04.O2",
+      "text": "Match the capital and lower-case form of each letter from N to Z."
+    },
+    {
+      "objective_id": "L00-04.O3",
+      "text": "Put letters in alphabet order and say which letter comes before, after or between others."
+    },
+    {
+      "objective_id": "L00-04.O4",
+      "text": "Copy the lower-case letters s, t, p and n with the right start and direction."
+    }
+  ],
+  "status": "draft",
+  "content_version": "0.1.0-draft",
+  "prerequisites": [
+    "L00-03"
+  ],
+  "blocks": [
+    {
+      "block_id": "BL-L00-04-01",
+      "type": "intro",
+      "order": 1,
+      "body": "Today: letters N to Z, and the whole alphabet in order from A to Z.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "What you will learn",
+        "x_phase": "intro"
+      }
+    },
+    {
+      "block_id": "BL-L00-04-02",
+      "type": "explanation",
+      "order": 2,
+      "body": "Listen to each name. Look at both forms. The letters p and q look alike, so look carefully.",
+      "examples": [
+        "Nn /ɛn/ | Oo /oʊ/ | Pp /piː/ | Qq /kjuː/ | Rr /ɑr/ | Ss /ɛs/ | Tt /tiː/ | Uu /juː/ | Vv /viː/ | Ww /ˈdʌbəljuː/ | Xx /ɛks/ | Yy /waɪ/ | Zz /ziː/"
+      ],
+      "asset_refs": [
+        "AUD-LN-n",
+        "AUD-LN-o",
+        "AUD-LN-p",
+        "AUD-LN-q",
+        "AUD-LN-r",
+        "AUD-LN-s",
+        "AUD-LN-t",
+        "AUD-LN-u",
+        "AUD-LN-v",
+        "AUD-LN-w",
+        "AUD-LN-x",
+        "AUD-LN-y",
+        "AUD-LN-z"
+      ],
+      "metadata": {
+        "title": "Letter names N to Z",
+        "x_phase": "teach"
+      }
+    },
+    {
+      "block_id": "BL-L00-04-03",
+      "type": "example",
+      "order": 3,
+      "body": "The alphabet has 26 letters. Say them in order: A B C D E F G H I J K L M N O P Q R S T U V W X Y Z. To find what comes after M, say the letters up to M: the next one is N.",
+      "examples": [
+        "A B C D E F G H I J K L M",
+        "N O P Q R S T U V W X Y Z"
+      ],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Worked example: the alphabet in order",
+        "x_phase": "worked_example"
+      }
+    },
+    {
+      "block_id": "BL-L00-04-04",
+      "type": "image",
+      "order": 4,
+      "body": "Follow the numbered arrows. Cues: s: Start on the right near the top. Curve to the left, slant down through the middle, curve to the right at the bottom, and finish by curling back to the left. / t: Start at the top. Draw a straight line down. Lift your pencil. Draw a short line across. / p: Start just below the top. Draw a straight line down past the line. Go back up to the top of the line, make a round bump to the right and back to the line. / n: Start just below the top. Draw a line down. Go back up, make one hump to the right and go down.",
+      "examples": [],
+      "asset_refs": [
+        "IMG-FORM-s",
+        "IMG-FORM-t",
+        "IMG-FORM-p",
+        "IMG-FORM-n"
+      ],
+      "metadata": {
+        "title": "How to write s, t, p, n",
+        "x_phase": "teach"
+      }
+    },
+    {
+      "block_id": "BL-L00-04-05",
+      "type": "exercise",
+      "order": 5,
+      "body": "Remember what you learned before.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Warm-up",
+        "x_phase": "review",
+        "exercise_ids": [
+          "EX-L00-04-01"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L00-04-06",
+      "type": "exercise",
+      "order": 6,
+      "body": "Try these with help. Read the hint if you are unsure.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Guided practice",
+        "x_phase": "guided",
+        "exercise_ids": [
+          "EX-L00-04-02",
+          "EX-L00-04-03",
+          "EX-L00-04-04"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L00-04-07",
+      "type": "exercise",
+      "order": 7,
+      "body": "Now try these by yourself.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Independent practice",
+        "x_phase": "independent",
+        "exercise_ids": [
+          "EX-L00-04-05",
+          "EX-L00-04-06",
+          "EX-L00-04-07",
+          "EX-L00-04-08",
+          "EX-L00-04-09",
+          "EX-L00-04-10"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L00-04-08",
+      "type": "exercise",
+      "order": 8,
+      "body": "Copy the letters on paper.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Write the letters",
+        "x_phase": "writing",
+        "exercise_ids": [
+          "EX-L00-04-11"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L00-04-09",
+      "type": "exercise",
+      "order": 9,
+      "body": "Four questions. Try to get at least 3 right (PROPOSAL, not decided).",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Check what you learned",
+        "x_phase": "assessment",
+        "exercise_ids": [
+          "EX-L00-04-12",
+          "EX-L00-04-13",
+          "EX-L00-04-14",
+          "EX-L00-04-15"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L00-04-10",
+      "type": "summary",
+      "order": 10,
+      "body": "You know all 26 letters in both forms and their order. Next, in Stage 01: the sounds the letters make, and reading your first words.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Summary and next step",
+        "x_phase": "summary"
+      }
+    }
+  ],
+  "x_prerequisite_knowledge": "Names and forms of A-M; alphabet order A-M; formation of a, b, c, d.",
+  "x_new_knowledge": "Names of letters N-Z; capital/lower-case forms; the whole alphabet order; formation of s, t, p, n.",
+  "x_review_knowledge": "L00-03: A-M names and case matching; look-alike letters.",
+  "x_approval": {
+    "state": "DRAFT",
+    "approved_by": null,
+    "origin": "AUTHORED_BY_CLAUDE_UNDER_PO_AUTHORIZATION (DR-001); not reviewed by a literacy expert"
+  },
+  "x_assessment_threshold_proposal": {
+    "exercise_ids": [
+      "EX-L00-04-12",
+      "EX-L00-04-13",
+      "EX-L00-04-14",
+      "EX-L00-04-15"
+    ],
+    "pass": "3 of 4",
+    "status": "PROPOSAL - mastery thresholds are an open PO decision"
+  },
+  "x_remediation_recommendation": "If 2 or fewer are correct: replay letter-name audio for N-Z; practise alphabet order with a physical alphabet strip.",
+  "x_known_gaps": [
+    "Letter-name audio for N-Z MISSING; 4 'listen' exercises cannot run until then."
+  ],
+  "x_gpc_scope": {
+    "taught_before": [],
+    "new_in_this_lesson": [],
+    "tricky_words_taught_before": [],
+    "tricky_words_new": []
+  },
+  "x_exercise_ids": [
+    "EX-L00-04-01",
+    "EX-L00-04-02",
+    "EX-L00-04-03",
+    "EX-L00-04-04",
+    "EX-L00-04-05",
+    "EX-L00-04-06",
+    "EX-L00-04-07",
+    "EX-L00-04-08",
+    "EX-L00-04-09",
+    "EX-L00-04-10",
+    "EX-L00-04-11",
+    "EX-L00-04-12",
+    "EX-L00-04-13",
+    "EX-L00-04-14",
+    "EX-L00-04-15"
+  ]
+}

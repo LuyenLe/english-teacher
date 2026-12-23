@@ -1,0 +1,930 @@
+{
+  "lesson_id": "L00-02",
+  "content_version": "0.1.0-draft",
+  "exercises": [
+    {
+      "exercise_id": "EX-L00-02-01",
+      "type": "single_choice",
+      "prompt": "Where do you start reading a line?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "At the left"
+        },
+        {
+          "id": "o2",
+          "text": "At the right"
+        },
+        {
+          "id": "o3",
+          "text": "In the middle"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o1",
+      "feedback": {
+        "correct": "Yes! You start at the left end of the line.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "You start at the left end of the line."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "print.concepts"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L00-02",
+      "x_phase": "review",
+      "x_objective_ids": [
+        "L00-02.O2"
+      ],
+      "x_instructions": "Tap one answer.",
+      "x_decodable_check": {
+        "lesson_id": "L00-02",
+        "texts": []
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L00-02",
+        "block_id": "BL-L00-02-02",
+        "note": "Review of L00-01"
+      }
+    },
+    {
+      "exercise_id": "EX-L00-02-02",
+      "type": "single_choice",
+      "prompt": "Which one is ONE letter?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "m"
+        },
+        {
+          "id": "o2",
+          "text": "mat"
+        },
+        {
+          "id": "o3",
+          "text": "The mat"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o1",
+      "feedback": {
+        "correct": "Yes! A letter is a single symbol.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "A letter is a single symbol."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "print.word_sentence"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L00-02",
+      "x_phase": "guided",
+      "x_objective_ids": [
+        "L00-02.O1"
+      ],
+      "x_instructions": "Tap one answer.",
+      "x_decodable_check": {
+        "lesson_id": "L00-02",
+        "texts": []
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L00-02",
+        "block_id": "BL-L00-02-02",
+        "note": ""
+      }
+    },
+    {
+      "exercise_id": "EX-L00-02-03",
+      "type": "single_choice",
+      "prompt": "Which one is ONE word?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "s"
+        },
+        {
+          "id": "o2",
+          "text": "sat"
+        },
+        {
+          "id": "o3",
+          "text": "sat on"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o2",
+      "feedback": {
+        "correct": "Yes! A word is letters together with a space on each side. Sat is one word.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "A word is letters together with a space on each side. Sat is one word."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "print.word_sentence"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L00-02",
+      "x_phase": "guided",
+      "x_objective_ids": [
+        "L00-02.O1"
+      ],
+      "x_instructions": "Tap one answer.",
+      "x_decodable_check": {
+        "lesson_id": "L00-02",
+        "texts": []
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L00-02",
+        "block_id": "BL-L00-02-02",
+        "note": ""
+      }
+    },
+    {
+      "exercise_id": "EX-L00-02-04",
+      "type": "single_choice",
+      "prompt": "Which one is a sentence?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "dog"
+        },
+        {
+          "id": "o2",
+          "text": "The dog ran."
+        },
+        {
+          "id": "o3",
+          "text": "ran"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o2",
+      "feedback": {
+        "correct": "Yes! A sentence says a whole idea, starts with a capital letter and ends with a mark.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "A sentence says a whole idea, starts with a capital letter and ends with a mark."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "print.word_sentence"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L00-02",
+      "x_phase": "guided",
+      "x_objective_ids": [
+        "L00-02.O2"
+      ],
+      "x_instructions": "Tap one answer.",
+      "x_decodable_check": {
+        "lesson_id": "L00-02",
+        "texts": []
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L00-02",
+        "block_id": "BL-L00-02-02",
+        "note": ""
+      }
+    },
+    {
+      "exercise_id": "EX-L00-02-05",
+      "type": "multiple_select",
+      "prompt": "Which marks can end a sentence?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "."
+        },
+        {
+          "id": "o2",
+          "text": "?"
+        },
+        {
+          "id": "o3",
+          "text": "!"
+        },
+        {
+          "id": "o4",
+          "text": ","
+        },
+        {
+          "id": "o5",
+          "text": "m"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": [
+        "o1",
+        "o2",
+        "o3"
+      ],
+      "feedback": {
+        "correct": "Yes! A period, a question mark and an exclamation mark end sentences. A comma and a letter do not.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "A period, a question mark and an exclamation mark end sentences. A comma and a letter do not."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "print.word_sentence"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L00-02",
+      "x_phase": "guided",
+      "x_objective_ids": [
+        "L00-02.O3"
+      ],
+      "x_instructions": "Tap ALL the right answers.",
+      "x_decodable_check": {
+        "lesson_id": "L00-02",
+        "texts": []
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L00-02",
+        "block_id": "BL-L00-02-03",
+        "note": ""
+      }
+    },
+    {
+      "exercise_id": "EX-L00-02-06",
+      "type": "single_choice",
+      "prompt": "How many words are in: The dog sat.",
+      "options": [
+        {
+          "id": "o1",
+          "text": "2"
+        },
+        {
+          "id": "o2",
+          "text": "3"
+        },
+        {
+          "id": "o3",
+          "text": "4"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o2",
+      "feedback": {
+        "correct": "Yes! The, dog, sat: three words.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The, dog, sat: three words."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "print.word_sentence"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L00-02",
+      "x_phase": "guided",
+      "x_objective_ids": [
+        "L00-02.O4"
+      ],
+      "x_instructions": "Tap one answer.",
+      "x_decodable_check": {
+        "lesson_id": "L00-02",
+        "texts": []
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L00-02",
+        "block_id": "BL-L00-02-04",
+        "note": ""
+      }
+    },
+    {
+      "exercise_id": "EX-L00-02-07",
+      "type": "single_choice",
+      "prompt": "How many words are in: A big dog ran.",
+      "options": [
+        {
+          "id": "o1",
+          "text": "3"
+        },
+        {
+          "id": "o2",
+          "text": "4"
+        },
+        {
+          "id": "o3",
+          "text": "5"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o2",
+      "feedback": {
+        "correct": "Yes! A, big, dog, ran: four words.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "A, big, dog, ran: four words."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "print.word_sentence"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L00-02",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L00-02.O4"
+      ],
+      "x_instructions": "Tap one answer.",
+      "x_decodable_check": {
+        "lesson_id": "L00-02",
+        "texts": []
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L00-02",
+        "block_id": "BL-L00-02-04",
+        "note": ""
+      }
+    },
+    {
+      "exercise_id": "EX-L00-02-08",
+      "type": "single_choice",
+      "prompt": "Which sentence starts with a capital letter?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "the cat sat."
+        },
+        {
+          "id": "o2",
+          "text": "The cat sat."
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o2",
+      "feedback": {
+        "correct": "Yes! A sentence starts with a capital letter.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "A sentence starts with a capital letter."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "print.word_sentence"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L00-02",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L00-02.O2"
+      ],
+      "x_instructions": "Tap one answer.",
+      "x_decodable_check": {
+        "lesson_id": "L00-02",
+        "texts": []
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L00-02",
+        "block_id": "BL-L00-02-02",
+        "note": ""
+      }
+    },
+    {
+      "exercise_id": "EX-L00-02-09",
+      "type": "matching",
+      "prompt": "Match.",
+      "options": null,
+      "items": {
+        "left": [
+          {
+            "id": "l1",
+            "text": "m"
+          },
+          {
+            "id": "l2",
+            "text": "mat"
+          },
+          {
+            "id": "l3",
+            "text": "The mat sat."
+          }
+        ],
+        "right": [
+          {
+            "id": "r1",
+            "text": "a sentence"
+          },
+          {
+            "id": "r2",
+            "text": "a word"
+          },
+          {
+            "id": "r3",
+            "text": "a letter"
+          }
+        ]
+      },
+      "accepted_answers": null,
+      "answer_key": [
+        [
+          "l1",
+          "r3"
+        ],
+        [
+          "l2",
+          "r2"
+        ],
+        [
+          "l3",
+          "r1"
+        ]
+      ],
+      "feedback": {
+        "correct": "Yes! One shape is a letter. Letters with spaces around are a word. Words that say an idea are a sentence.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "One shape is a letter. Letters with spaces around are a word. Words that say an idea are a sentence."
+      },
+      "scoring": {
+        "method": "proportional_per_pair",
+        "max_points": 3
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "print.word_sentence"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L00-02",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L00-02.O1",
+        "L00-02.O2"
+      ],
+      "x_instructions": "Match each one to its name.",
+      "x_decodable_check": {
+        "lesson_id": "L00-02",
+        "texts": []
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L00-02",
+        "block_id": "BL-L00-02-02",
+        "note": ""
+      }
+    },
+    {
+      "exercise_id": "EX-L00-02-10",
+      "type": "single_choice",
+      "prompt": "Look at: Can it run  Which mark goes at the end?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "."
+        },
+        {
+          "id": "o2",
+          "text": "?"
+        },
+        {
+          "id": "o3",
+          "text": "!"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o2",
+      "feedback": {
+        "correct": "Yes! A question ends with a question mark.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "A question ends with a question mark."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "print.word_sentence"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L00-02",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L00-02.O3"
+      ],
+      "x_instructions": "Tap one answer.",
+      "x_decodable_check": {
+        "lesson_id": "L00-02",
+        "texts": []
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L00-02",
+        "block_id": "BL-L00-02-03",
+        "note": ""
+      }
+    },
+    {
+      "exercise_id": "EX-L00-02-11",
+      "type": "short_written_response",
+      "prompt": "Draw each stroke five times on a lined page: a line down, a line across, a circle, a slanted line.",
+      "options": null,
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": {
+        "type": "rubric",
+        "rubric_id": "RUB-S00-PREWRITE"
+      },
+      "feedback": {
+        "correct": "Compare your writing with the checklist. Your strokes are ready for writing letters.",
+        "incorrect": "Check each line of the checklist. Try the stroke again, starting at the dot and following the arrow."
+      },
+      "scoring": {
+        "method": "rubric",
+        "max_points": 8,
+        "rubric_id": "RUB-S00-PREWRITE",
+        "scored_by": "adult reviewer or learner self-check; AI may not assign the official score"
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "writing.prewriting"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L00-02",
+      "x_phase": "writing",
+      "x_objective_ids": [
+        "L00-02.O5"
+      ],
+      "x_instructions": "Do this on paper. Check with the list.",
+      "x_decodable_check": {
+        "lesson_id": "L00-02",
+        "texts": []
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L00-02",
+        "block_id": "BL-L00-02-05",
+        "note": ""
+      },
+      "x_model_responses": [
+        "Five clear lines down, five lines across, five closed circles, five slants"
+      ],
+      "x_common_errors": [
+        "Drawing lines upward",
+        "Circles not closed"
+      ],
+      "x_correction_guidance": "Show each stroke with the pencil first; then trace dotted models.",
+      "x_response_mode": "on_paper_then_self_check",
+      "x_engine_note": "short_written_response is NOT implemented by the app under default B1"
+    },
+    {
+      "exercise_id": "EX-L00-02-12",
+      "type": "single_choice",
+      "prompt": "Which one is ONE letter?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "t"
+        },
+        {
+          "id": "o2",
+          "text": "tap"
+        },
+        {
+          "id": "o3",
+          "text": "The tap"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o1",
+      "feedback": {
+        "correct": "Yes! A letter is a single symbol.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "A letter is a single symbol."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "print.word_sentence"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L00-02",
+      "x_phase": "assessment",
+      "x_objective_ids": [
+        "L00-02.O1"
+      ],
+      "x_instructions": "Tap one answer.",
+      "x_decodable_check": {
+        "lesson_id": "L00-02",
+        "texts": []
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L00-02",
+        "block_id": "BL-L00-02-02",
+        "note": ""
+      }
+    },
+    {
+      "exercise_id": "EX-L00-02-13",
+      "type": "single_choice",
+      "prompt": "How many words are in: My dog can run.",
+      "options": [
+        {
+          "id": "o1",
+          "text": "3"
+        },
+        {
+          "id": "o2",
+          "text": "4"
+        },
+        {
+          "id": "o3",
+          "text": "5"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o2",
+      "feedback": {
+        "correct": "Yes! My, dog, can, run: four words.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "My, dog, can, run: four words."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "print.word_sentence"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L00-02",
+      "x_phase": "assessment",
+      "x_objective_ids": [
+        "L00-02.O4"
+      ],
+      "x_instructions": "Tap one answer.",
+      "x_decodable_check": {
+        "lesson_id": "L00-02",
+        "texts": []
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L00-02",
+        "block_id": "BL-L00-02-04",
+        "note": ""
+      }
+    },
+    {
+      "exercise_id": "EX-L00-02-14",
+      "type": "single_choice",
+      "prompt": "Which one is a sentence?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "cat"
+        },
+        {
+          "id": "o2",
+          "text": "A cat sat."
+        },
+        {
+          "id": "o3",
+          "text": "sat"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o2",
+      "feedback": {
+        "correct": "Yes! A sentence starts with a capital and ends with a mark.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "A sentence starts with a capital and ends with a mark."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "print.word_sentence"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L00-02",
+      "x_phase": "assessment",
+      "x_objective_ids": [
+        "L00-02.O2"
+      ],
+      "x_instructions": "Tap one answer.",
+      "x_decodable_check": {
+        "lesson_id": "L00-02",
+        "texts": []
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L00-02",
+        "block_id": "BL-L00-02-02",
+        "note": ""
+      }
+    },
+    {
+      "exercise_id": "EX-L00-02-15",
+      "type": "single_choice",
+      "prompt": "Look at: Can it hop  Which mark goes at the end?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "."
+        },
+        {
+          "id": "o2",
+          "text": "?"
+        },
+        {
+          "id": "o3",
+          "text": "!"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o2",
+      "feedback": {
+        "correct": "Yes! A question ends with a question mark.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "A question ends with a question mark."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "print.word_sentence"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L00-02",
+      "x_phase": "assessment",
+      "x_objective_ids": [
+        "L00-02.O3"
+      ],
+      "x_instructions": "Tap one answer.",
+      "x_decodable_check": {
+        "lesson_id": "L00-02",
+        "texts": []
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L00-02",
+        "block_id": "BL-L00-02-03",
+        "note": ""
+      }
+    }
+  ]
+}

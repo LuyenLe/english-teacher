@@ -1,0 +1,248 @@
+{
+  "lesson_id": "L00-03",
+  "stage_id": "S00",
+  "title": "Letter names and shapes: A to M",
+  "order": 3,
+  "objectives": [
+    {
+      "objective_id": "L00-03.O1",
+      "text": "Say or choose the name of each letter from A to M when you hear it."
+    },
+    {
+      "objective_id": "L00-03.O2",
+      "text": "Match the capital and lower-case form of each letter from A to M."
+    },
+    {
+      "objective_id": "L00-03.O3",
+      "text": "Tell look-alike letters apart (b and d, and others)."
+    },
+    {
+      "objective_id": "L00-03.O4",
+      "text": "Copy the lower-case letters a, b, c and d with the right start and direction."
+    }
+  ],
+  "status": "draft",
+  "content_version": "0.1.0-draft",
+  "prerequisites": [
+    "L00-02"
+  ],
+  "blocks": [
+    {
+      "block_id": "BL-L00-03-01",
+      "type": "intro",
+      "order": 1,
+      "body": "Every letter has a name and two forms: a capital and a lower-case letter. Today: A to M.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "What you will learn",
+        "x_phase": "intro"
+      }
+    },
+    {
+      "block_id": "BL-L00-03-02",
+      "type": "explanation",
+      "order": 2,
+      "body": "Listen to each name. Look at both forms. The names are not the sounds the letters make in words: sounds come in Stage 01.",
+      "examples": [
+        "Aa /eɪ/ | Bb /biː/ | Cc /siː/ | Dd /diː/ | Ee /iː/ | Ff /ɛf/ | Gg /dʒiː/ | Hh /eɪtʃ/ | Ii /aɪ/ | Jj /dʒeɪ/ | Kk /keɪ/ | Ll /ɛl/ | Mm /ɛm/"
+      ],
+      "asset_refs": [
+        "AUD-LN-a",
+        "AUD-LN-b",
+        "AUD-LN-c",
+        "AUD-LN-d",
+        "AUD-LN-e",
+        "AUD-LN-f",
+        "AUD-LN-g",
+        "AUD-LN-h",
+        "AUD-LN-i",
+        "AUD-LN-j",
+        "AUD-LN-k",
+        "AUD-LN-l",
+        "AUD-LN-m"
+      ],
+      "metadata": {
+        "title": "Letter names A to M",
+        "x_phase": "teach"
+      }
+    },
+    {
+      "block_id": "BL-L00-03-03",
+      "type": "example",
+      "order": 3,
+      "body": "b and d look alike. For b: draw the line first, then the bump on the right. For d: draw the round part first, then the line on the right. Say it while you write it.",
+      "examples": [
+        "b: line, then bump",
+        "d: circle, then line"
+      ],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Worked example: b and d",
+        "x_phase": "worked_example"
+      }
+    },
+    {
+      "block_id": "BL-L00-03-04",
+      "type": "image",
+      "order": 4,
+      "body": "Follow the numbered arrows. Cues: a: Start just below the top on the right. Go round to the left and down in a circle (anticlockwise) until it closes. Then draw a straight line down the right side. / b: Start at the top. Draw a straight line down. Go back up the line to the middle, then draw a round bump to the right and back to the line. / c: Start on the right, a little below the top. Curve up and over to the left, down and round, and stop at the bottom right. Do not close it. / d: Start on the right. Go round to the left and down in a circle (anticlockwise) until it closes. Then go up to the top and draw a straight line down the right side.",
+      "examples": [],
+      "asset_refs": [
+        "IMG-FORM-a",
+        "IMG-FORM-b",
+        "IMG-FORM-c",
+        "IMG-FORM-d"
+      ],
+      "metadata": {
+        "title": "How to write a, b, c, d",
+        "x_phase": "teach"
+      }
+    },
+    {
+      "block_id": "BL-L00-03-05",
+      "type": "exercise",
+      "order": 5,
+      "body": "Remember what you learned before.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Warm-up",
+        "x_phase": "review",
+        "exercise_ids": [
+          "EX-L00-03-01"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L00-03-06",
+      "type": "exercise",
+      "order": 6,
+      "body": "Try these with help. Read the hint if you are unsure.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Guided practice",
+        "x_phase": "guided",
+        "exercise_ids": [
+          "EX-L00-03-02",
+          "EX-L00-03-03",
+          "EX-L00-03-04",
+          "EX-L00-03-05"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L00-03-07",
+      "type": "exercise",
+      "order": 7,
+      "body": "Now try these by yourself.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Independent practice",
+        "x_phase": "independent",
+        "exercise_ids": [
+          "EX-L00-03-06",
+          "EX-L00-03-07",
+          "EX-L00-03-08",
+          "EX-L00-03-09",
+          "EX-L00-03-10",
+          "EX-L00-03-11"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L00-03-08",
+      "type": "exercise",
+      "order": 8,
+      "body": "Copy the letters on paper.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Write the letters",
+        "x_phase": "writing",
+        "exercise_ids": [
+          "EX-L00-03-12"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L00-03-09",
+      "type": "exercise",
+      "order": 9,
+      "body": "Four questions. Try to get at least 3 right (PROPOSAL, not decided).",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Check what you learned",
+        "x_phase": "assessment",
+        "exercise_ids": [
+          "EX-L00-03-13",
+          "EX-L00-03-14",
+          "EX-L00-03-15",
+          "EX-L00-03-16"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L00-03-10",
+      "type": "summary",
+      "order": 10,
+      "body": "You know the names of A to M in both forms and you can write a, b, c, d. Next: N to Z and the whole alphabet order.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Summary and next step",
+        "x_phase": "summary"
+      }
+    }
+  ],
+  "x_prerequisite_knowledge": "Letters, words, sentences; pre-writing strokes (circle, vertical line).",
+  "x_new_knowledge": "Names of letters A-M; capital and lower-case forms; alphabet order A-M; formation of a, b, c, d.",
+  "x_review_knowledge": "L00-02: letter vs word vs sentence; strokes.",
+  "x_approval": {
+    "state": "DRAFT",
+    "approved_by": null,
+    "origin": "AUTHORED_BY_CLAUDE_UNDER_PO_AUTHORIZATION (DR-001); not reviewed by a literacy expert"
+  },
+  "x_assessment_threshold_proposal": {
+    "exercise_ids": [
+      "EX-L00-03-13",
+      "EX-L00-03-14",
+      "EX-L00-03-15",
+      "EX-L00-03-16"
+    ],
+    "pass": "3 of 4",
+    "status": "PROPOSAL - mastery thresholds are an open PO decision"
+  },
+  "x_remediation_recommendation": "If 2 or fewer are correct: replay letter-name audio for A-M and repeat the matching exercises with letter cards.",
+  "x_known_gaps": [
+    "Letter-name audio (13 files, AUD-LN-a..m) MISSING; 2 'listen' exercises cannot run until then.",
+    "Capital-letter formation is not authored (style undecided)."
+  ],
+  "x_gpc_scope": {
+    "taught_before": [],
+    "new_in_this_lesson": [],
+    "tricky_words_taught_before": [],
+    "tricky_words_new": []
+  },
+  "x_exercise_ids": [
+    "EX-L00-03-01",
+    "EX-L00-03-02",
+    "EX-L00-03-03",
+    "EX-L00-03-04",
+    "EX-L00-03-05",
+    "EX-L00-03-06",
+    "EX-L00-03-07",
+    "EX-L00-03-08",
+    "EX-L00-03-09",
+    "EX-L00-03-10",
+    "EX-L00-03-11",
+    "EX-L00-03-12",
+    "EX-L00-03-13",
+    "EX-L00-03-14",
+    "EX-L00-03-15",
+    "EX-L00-03-16"
+  ]
+}

@@ -1,0 +1,407 @@
+{
+  "lesson_id": "L01-07",
+  "stage_id": "S01",
+  "title": "s can say /z/; reading sentences and a story (Stage 01 checkpoint)",
+  "order": 11,
+  "objectives": [
+    {
+      "objective_id": "L01-07.O1",
+      "text": "Know that at the end of a word the letter s can say /z/ (is, his, has, as) and read these words."
+    },
+    {
+      "objective_id": "L01-07.O2",
+      "text": "Read the tricky word 'was'."
+    },
+    {
+      "objective_id": "L01-07.O3",
+      "text": "Read a ten-sentence story and answer questions about what happened, why, and in what order."
+    },
+    {
+      "objective_id": "L01-07.O4",
+      "text": "Build and write sentences with a capital letter, spaces and an end mark."
+    },
+    {
+      "objective_id": "L01-07.O5",
+      "text": "Show Stage 01 skills in a mixed checkpoint (CVC reading, spelling, tricky words)."
+    }
+  ],
+  "status": "draft",
+  "content_version": "0.1.0-draft",
+  "prerequisites": [
+    "L01-06"
+  ],
+  "blocks": [
+    {
+      "block_id": "BL-L01-07-01",
+      "type": "intro",
+      "order": 1,
+      "body": "Today you learn that the letter s can say /z/ at the end of some words, like is and has. Then you read a whole story about Tom and his dog Rex.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "What you will learn",
+        "x_phase": "intro"
+      }
+    },
+    {
+      "block_id": "BL-L01-07-02",
+      "type": "exercise",
+      "order": 2,
+      "body": "Remember what you learned before.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Warm-up",
+        "x_phase": "review",
+        "exercise_ids": [
+          "EX-L01-07-01",
+          "EX-L01-07-02"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L01-07-03",
+      "type": "explanation",
+      "order": 3,
+      "body": "The letter s makes the sound /z/, as in the word 'is'. How to say it: Second sound for the letter s: /z/ (voice on). Used at the end of a word here.",
+      "examples": [
+        "is"
+      ],
+      "asset_refs": [
+        "AUD-PH-s-z",
+        "IMG-MOUTH-s-z"
+      ],
+      "metadata": {
+        "title": "New code: s says /z/",
+        "x_phase": "teach",
+        "x_gpc": "s->/z/"
+      }
+    },
+    {
+      "block_id": "BL-L01-07-04",
+      "type": "explanation",
+      "order": 4,
+      "body": "Some words have a part that does not follow the codes you know yet. We mark that part and learn the whole word by heart. Learn: was.",
+      "examples": [
+        "was  /wʌz/  - a says /ʌ/ and s says /z/ here; learn the whole word."
+      ],
+      "asset_refs": [
+        "AUD-WD-was"
+      ],
+      "metadata": {
+        "title": "Tricky words",
+        "x_phase": "teach",
+        "x_tricky_words": [
+          "was"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L01-07-05",
+      "type": "audio",
+      "order": 5,
+      "body": "Listen to each word said sound by sound, then blended: is, his, has, as, bus, yes.",
+      "examples": [
+        "is",
+        "his",
+        "has",
+        "as",
+        "bus",
+        "yes"
+      ],
+      "asset_refs": [
+        "AUD-WD-is",
+        "AUD-WD-his",
+        "AUD-WD-has",
+        "AUD-WD-as",
+        "AUD-WD-bus",
+        "AUD-WD-yes"
+      ],
+      "metadata": {
+        "title": "Listen: sounds, then the word",
+        "x_phase": "worked_example"
+      }
+    },
+    {
+      "block_id": "BL-L01-07-06",
+      "type": "example",
+      "order": 6,
+      "body": "Say each sound in order, with a short touch under each letter (or letters, for a digraph). Then slide the sounds together to say the word. To spell, do the same in reverse: say the word, say each sound, and write one letter (or digraph) for each sound.",
+      "examples": [
+        "i - s  ->  is",
+        "h - i - s  ->  his",
+        "h - a - s  ->  has",
+        "b - u - s  ->  bus"
+      ],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Worked example: blend and segment",
+        "x_phase": "worked_example"
+      }
+    },
+    {
+      "block_id": "BL-L01-07-07",
+      "type": "exercise",
+      "order": 7,
+      "body": "Try these with help. Listen, look and say the sounds.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Guided practice",
+        "x_phase": "guided",
+        "exercise_ids": [
+          "EX-L01-07-03",
+          "EX-L01-07-04",
+          "EX-L01-07-05",
+          "EX-L01-07-06",
+          "EX-L01-07-07"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L01-07-08",
+      "type": "exercise",
+      "order": 8,
+      "body": "Now try these by yourself.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Independent practice",
+        "x_phase": "independent",
+        "exercise_ids": [
+          "EX-L01-07-08",
+          "EX-L01-07-09",
+          "EX-L01-07-10",
+          "EX-L01-07-11",
+          "EX-L01-07-12",
+          "EX-L01-07-13",
+          "EX-L01-07-14"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L01-07-09",
+      "type": "example",
+      "order": 9,
+      "body": "Read the passage aloud, then check the words you found hard.",
+      "examples": [
+        "Tom has a pet dog. The dog is Rex. Rex can dig in the mud. Rex dug and dug. The mud is on Rex. Tom is mad. No, no, no! Tom got Rex in the tub. Rex is wet. Tom is not mad. Tom and Rex sat on the rug."
+      ],
+      "asset_refs": [
+        "AUD-PS-L01-07",
+        "IMG-ILL-L01-07-01"
+      ],
+      "metadata": {
+        "title": "Read: Rex and the mud",
+        "x_phase": "reading",
+        "kind": "decodable_passage",
+        "passage": {
+          "title": "Rex and the mud",
+          "text": "Tom has a pet dog. The dog is Rex. Rex can dig in the mud. Rex dug and dug. The mud is on Rex. Tom is mad. No, no, no! Tom got Rex in the tub. Rex is wet. Tom is not mad. Tom and Rex sat on the rug.",
+          "locale": "en-US",
+          "grapheme_scope": [
+            "a->/æ/",
+            "b->/b/",
+            "c->/k/",
+            "d->/d/",
+            "e->/ɛ/",
+            "g->/ɡ/",
+            "h->/h/",
+            "i->/ɪ/",
+            "m->/m/",
+            "n->/n/",
+            "o->/ɑ/",
+            "p->/p/",
+            "r->/r/",
+            "s->/s/",
+            "s->/z/",
+            "t->/t/",
+            "u->/ʌ/",
+            "w->/w/",
+            "x->/ks/"
+          ],
+          "new_in_this_lesson": [
+            "s->/z/"
+          ],
+          "exception_words": [
+            "a",
+            "no",
+            "the"
+          ],
+          "stats": {
+            "word_count": 50,
+            "unique_words": 23,
+            "sentence_count": 11,
+            "avg_words_per_sentence": 4.5,
+            "max_phonemes_in_word": 3,
+            "tricky_ratio": 0.18
+          },
+          "x_naturalness_self_assessment": "Natural and coherent: a clear problem (mud), a reaction, a solution (the tub) and a calm ending. Eleven sentences; needs human judgement.",
+          "x_naturalness_review": "PENDING_HUMAN_REVIEW"
+        }
+      }
+    },
+    {
+      "block_id": "BL-L01-07-10",
+      "type": "exercise",
+      "order": 10,
+      "body": "Read, then answer.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Read the story",
+        "x_phase": "reading",
+        "exercise_ids": [
+          "EX-L01-07-15",
+          "EX-L01-07-16"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L01-07-11",
+      "type": "exercise",
+      "order": 11,
+      "body": "Write on paper.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Write",
+        "x_phase": "writing",
+        "exercise_ids": [
+          "EX-L01-07-17",
+          "EX-L01-07-18"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L01-07-12",
+      "type": "exercise",
+      "order": 12,
+      "body": "Six questions. Try to get at least 5 right (PROPOSAL, not decided).",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Check what you learned: Stage 01 checkpoint",
+        "x_phase": "assessment",
+        "exercise_ids": [
+          "EX-L01-07-19",
+          "EX-L01-07-20",
+          "EX-L01-07-21",
+          "EX-L01-07-22",
+          "EX-L01-07-23",
+          "EX-L01-07-24"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L01-07-13",
+      "type": "summary",
+      "order": 13,
+      "body": "You can read and spell CVC words with all single-letter codes, read tricky words, read a story and write sentences. Next, Stage 02: two letters that make one sound (sh, ch, ck, ff, ll, ss, zz).",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Summary and next step",
+        "x_phase": "summary"
+      }
+    }
+  ],
+  "x_prerequisite_knowledge": "All single-letter codes (one sound each); tricky words a, I, the, to, no, go, he, we, me, be; comma; sentence dictation.",
+  "x_new_knowledge": "Code: s->/z/ (word end). Tricky word: was. Skills: sequencing a story; building sentences.",
+  "x_review_knowledge": "L01-06: v w y z x; tricky words he/we/me/be; all of L01-01..06.",
+  "x_approval": {
+    "state": "DRAFT",
+    "approved_by": null,
+    "origin": "AUTHORED_BY_CLAUDE_UNDER_PO_AUTHORIZATION (DR-001); not reviewed by a literacy expert"
+  },
+  "x_assessment_threshold_proposal": {
+    "exercise_ids": [
+      "EX-L01-07-19",
+      "EX-L01-07-20",
+      "EX-L01-07-21",
+      "EX-L01-07-22",
+      "EX-L01-07-23",
+      "EX-L01-07-24"
+    ],
+    "pass": "5 of 6",
+    "status": "PROPOSAL - mastery thresholds are an open PO decision"
+  },
+  "x_remediation_recommendation": "Wrong on /z/ words: replay the new-code block; contrast is/his/has with us/bus/yes. Wrong on spelling: go back to the L01-xx lesson where the code was taught (see x_remediation per exercise).",
+  "x_known_gaps": [
+    "Stage 01 exit criteria are only partly covered: no whole-stage assessment across L01-01..L01-07 beyond this checkpoint; word-reading fluency (speed) is not assessed.",
+    "Audio and images MISSING."
+  ],
+  "x_gpc_scope": {
+    "taught_before": [
+      "s->/s/",
+      "a->/æ/",
+      "t->/t/",
+      "p->/p/",
+      "i->/ɪ/",
+      "n->/n/",
+      "m->/m/",
+      "d->/d/",
+      "g->/ɡ/",
+      "o->/ɑ/",
+      "c->/k/",
+      "k->/k/",
+      "e->/ɛ/",
+      "u->/ʌ/",
+      "r->/r/",
+      "h->/h/",
+      "b->/b/",
+      "f->/f/",
+      "l->/l/",
+      "j->/dʒ/",
+      "v->/v/",
+      "w->/w/",
+      "y->/j/",
+      "z->/z/",
+      "x->/ks/"
+    ],
+    "new_in_this_lesson": [
+      "s->/z/"
+    ],
+    "tricky_words_taught_before": [
+      "I",
+      "a",
+      "be",
+      "go",
+      "he",
+      "me",
+      "no",
+      "the",
+      "to",
+      "we"
+    ],
+    "tricky_words_new": [
+      "was"
+    ]
+  },
+  "x_exercise_ids": [
+    "EX-L01-07-01",
+    "EX-L01-07-02",
+    "EX-L01-07-03",
+    "EX-L01-07-04",
+    "EX-L01-07-05",
+    "EX-L01-07-06",
+    "EX-L01-07-07",
+    "EX-L01-07-08",
+    "EX-L01-07-09",
+    "EX-L01-07-10",
+    "EX-L01-07-11",
+    "EX-L01-07-12",
+    "EX-L01-07-13",
+    "EX-L01-07-14",
+    "EX-L01-07-15",
+    "EX-L01-07-16",
+    "EX-L01-07-17",
+    "EX-L01-07-18",
+    "EX-L01-07-19",
+    "EX-L01-07-20",
+    "EX-L01-07-21",
+    "EX-L01-07-22",
+    "EX-L01-07-23",
+    "EX-L01-07-24"
+  ]
+}

@@ -1,0 +1,444 @@
+{
+  "lesson_id": "L01-02",
+  "stage_id": "S01",
+  "title": "More sounds: i, n, m, d",
+  "order": 6,
+  "objectives": [
+    {
+      "objective_id": "L01-02.O1",
+      "text": "Learn the sound each new letter makes (/ɪ/, /n/, /m/, /d/): hear it, say it, and link it to a keyword word."
+    },
+    {
+      "objective_id": "L01-02.O2",
+      "text": "Choose the letter that makes a sound you hear (i, n, m, d)."
+    },
+    {
+      "objective_id": "L01-02.O3",
+      "text": "Blend to read CVC words made from s a t p i n m d."
+    },
+    {
+      "objective_id": "L01-02.O4",
+      "text": "Segment and spell CVC words made from s a t p i n m d."
+    },
+    {
+      "objective_id": "L01-02.O5",
+      "text": "Read the tricky word 'a' and a short illustrated passage."
+    },
+    {
+      "objective_id": "L01-02.O6",
+      "text": "Form the letters i, n, m and d."
+    }
+  ],
+  "status": "draft",
+  "content_version": "0.1.0-draft",
+  "prerequisites": [
+    "L01-01"
+  ],
+  "blocks": [
+    {
+      "block_id": "BL-L01-02-01",
+      "type": "intro",
+      "order": 1,
+      "body": "Today you learn four more letter-sounds: i, n, m, d. You will read and spell more words and read your first story.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "What you will learn",
+        "x_phase": "intro"
+      }
+    },
+    {
+      "block_id": "BL-L01-02-02",
+      "type": "exercise",
+      "order": 2,
+      "body": "Remember what you learned before.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Warm-up",
+        "x_phase": "review",
+        "exercise_ids": [
+          "EX-L01-02-01",
+          "EX-L01-02-02"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L01-02-03",
+      "type": "explanation",
+      "order": 3,
+      "body": "The letter i makes the sound /ɪ/, as in the word 'sit'. How to say it: Mouth slightly open, tongue high and forward, relaxed. Short vowel.",
+      "examples": [
+        "sit"
+      ],
+      "asset_refs": [
+        "AUD-PH-i",
+        "IMG-MOUTH-i"
+      ],
+      "metadata": {
+        "title": "New code: i says /ɪ/",
+        "x_phase": "teach",
+        "x_gpc": "i->/ɪ/"
+      }
+    },
+    {
+      "block_id": "BL-L01-02-04",
+      "type": "explanation",
+      "order": 4,
+      "body": "The letter n makes the sound /n/, as in the word 'nap'. How to say it: Tongue tip behind the top teeth, voice comes out through the nose. Can be held.",
+      "examples": [
+        "nap"
+      ],
+      "asset_refs": [
+        "AUD-PH-n",
+        "IMG-MOUTH-n"
+      ],
+      "metadata": {
+        "title": "New code: n says /n/",
+        "x_phase": "teach",
+        "x_gpc": "n->/n/"
+      }
+    },
+    {
+      "block_id": "BL-L01-02-05",
+      "type": "explanation",
+      "order": 5,
+      "body": "The letter m makes the sound /m/, as in the word 'map'. How to say it: Lips closed, hum through the nose. Can be held.",
+      "examples": [
+        "map"
+      ],
+      "asset_refs": [
+        "AUD-PH-m",
+        "IMG-MOUTH-m"
+      ],
+      "metadata": {
+        "title": "New code: m says /m/",
+        "x_phase": "teach",
+        "x_gpc": "m->/m/"
+      }
+    },
+    {
+      "block_id": "BL-L01-02-06",
+      "type": "explanation",
+      "order": 6,
+      "body": "The letter d makes the sound /d/, as in the word 'dad'. How to say it: Tongue tip behind the top teeth, voiced tap. Clip it: no 'duh'.",
+      "examples": [
+        "dad"
+      ],
+      "asset_refs": [
+        "AUD-PH-d",
+        "IMG-MOUTH-d"
+      ],
+      "metadata": {
+        "title": "New code: d says /d/",
+        "x_phase": "teach",
+        "x_gpc": "d->/d/"
+      }
+    },
+    {
+      "block_id": "BL-L01-02-07",
+      "type": "image",
+      "order": 7,
+      "body": "Say the cue while you write. Cues: i: Start just below the top. Draw a short straight line down. Lift your pencil. Add a dot above. / n: Start just below the top. Draw a line down. Go back up, make one hump to the right and go down. / m: Start just below the top. Draw a line down. Go back up, make a hump to the right and go down. Go back up, make another hump and go down. / d: Start on the right. Go round to the left and down in a circle (anticlockwise) until it closes. Then go up to the top and draw a straight line down the right side.",
+      "examples": [],
+      "asset_refs": [
+        "IMG-FORM-i",
+        "IMG-FORM-n",
+        "IMG-FORM-m",
+        "IMG-FORM-d"
+      ],
+      "metadata": {
+        "title": "How to write the letters",
+        "x_phase": "teach"
+      }
+    },
+    {
+      "block_id": "BL-L01-02-08",
+      "type": "explanation",
+      "order": 8,
+      "body": "Some words have a part that does not follow the codes you know yet. We mark that part and learn the whole word by heart. Learn: a.",
+      "examples": [
+        "a  /ə/  - The letter a says /ə/ (a weak 'uh') when it is a word by itself."
+      ],
+      "asset_refs": [
+        "AUD-WD-a"
+      ],
+      "metadata": {
+        "title": "Tricky words",
+        "x_phase": "teach",
+        "x_tricky_words": [
+          "a"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L01-02-09",
+      "type": "audio",
+      "order": 9,
+      "body": "Listen to each word said sound by sound, then blended: sit, pin, man, mad, dad, nap.",
+      "examples": [
+        "sit",
+        "pin",
+        "man",
+        "mad",
+        "dad",
+        "nap"
+      ],
+      "asset_refs": [
+        "AUD-WD-sit",
+        "AUD-WD-pin",
+        "AUD-WD-man",
+        "AUD-WD-mad",
+        "AUD-WD-dad",
+        "AUD-WD-nap"
+      ],
+      "metadata": {
+        "title": "Listen: sounds, then the word",
+        "x_phase": "worked_example"
+      }
+    },
+    {
+      "block_id": "BL-L01-02-10",
+      "type": "example",
+      "order": 10,
+      "body": "Say each sound in order, with a short touch under each letter (or letters, for a digraph). Then slide the sounds together to say the word. To spell, do the same in reverse: say the word, say each sound, and write one letter (or digraph) for each sound.",
+      "examples": [
+        "s - i - t  ->  sit",
+        "p - i - n  ->  pin",
+        "m - a - n  ->  man",
+        "d - a - d  ->  dad"
+      ],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Worked example: blend and segment",
+        "x_phase": "worked_example"
+      }
+    },
+    {
+      "block_id": "BL-L01-02-11",
+      "type": "exercise",
+      "order": 11,
+      "body": "Try these with help. Listen, look and say the sounds.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Guided practice",
+        "x_phase": "guided",
+        "exercise_ids": [
+          "EX-L01-02-03",
+          "EX-L01-02-04",
+          "EX-L01-02-05",
+          "EX-L01-02-06",
+          "EX-L01-02-07",
+          "EX-L01-02-08",
+          "EX-L01-02-09"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L01-02-12",
+      "type": "exercise",
+      "order": 12,
+      "body": "Now try these by yourself.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Independent practice",
+        "x_phase": "independent",
+        "exercise_ids": [
+          "EX-L01-02-10",
+          "EX-L01-02-11",
+          "EX-L01-02-12",
+          "EX-L01-02-13",
+          "EX-L01-02-14",
+          "EX-L01-02-15",
+          "EX-L01-02-16",
+          "EX-L01-02-17"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L01-02-13",
+      "type": "example",
+      "order": 13,
+      "body": "Read the passage aloud, then check the words you found hard.",
+      "examples": [
+        "Tim sat in a tin. Pam sat in a pan. Dad sat in a pit. Dan did nap."
+      ],
+      "asset_refs": [
+        "AUD-PS-L01-02",
+        "IMG-ILL-L01-02-01"
+      ],
+      "metadata": {
+        "title": "Read: Tim and Pam",
+        "x_phase": "reading",
+        "kind": "decodable_passage",
+        "passage": {
+          "title": "Tim and Pam",
+          "text": "Tim sat in a tin. Pam sat in a pan. Dad sat in a pit. Dan did nap.",
+          "locale": "en-US",
+          "grapheme_scope": [
+            "a->/æ/",
+            "d->/d/",
+            "i->/ɪ/",
+            "m->/m/",
+            "n->/n/",
+            "p->/p/",
+            "s->/s/",
+            "t->/t/"
+          ],
+          "new_in_this_lesson": [
+            "d->/d/",
+            "i->/ɪ/",
+            "m->/m/",
+            "n->/n/"
+          ],
+          "exception_words": [
+            "a"
+          ],
+          "stats": {
+            "word_count": 18,
+            "unique_words": 12,
+            "sentence_count": 4,
+            "avg_words_per_sentence": 4.5,
+            "max_phonemes_in_word": 3,
+            "tricky_ratio": 0.17
+          },
+          "x_naturalness_self_assessment": "Whimsical but coherent: each sentence states one clear event that a picture can show. Limited by an 8-letter code set; passage kept to 4 short sentences. Needs human judgement.",
+          "x_naturalness_review": "PENDING_HUMAN_REVIEW"
+        }
+      }
+    },
+    {
+      "block_id": "BL-L01-02-14",
+      "type": "exercise",
+      "order": 14,
+      "body": "Read, then answer.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Read the passage",
+        "x_phase": "reading",
+        "exercise_ids": [
+          "EX-L01-02-18"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L01-02-15",
+      "type": "exercise",
+      "order": 15,
+      "body": "Write on paper.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Write",
+        "x_phase": "writing",
+        "exercise_ids": [
+          "EX-L01-02-19",
+          "EX-L01-02-20"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L01-02-16",
+      "type": "exercise",
+      "order": 16,
+      "body": "Five questions. Try to get at least 4 right (PROPOSAL, not decided).",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Check what you learned",
+        "x_phase": "assessment",
+        "exercise_ids": [
+          "EX-L01-02-21",
+          "EX-L01-02-22",
+          "EX-L01-02-23",
+          "EX-L01-02-24",
+          "EX-L01-02-25"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L01-02-17",
+      "type": "summary",
+      "order": 17,
+      "body": "You know s a t p i n m d and the tricky word 'a'. You read your first passage. Next: g, o, c, k.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Summary and next step",
+        "x_phase": "summary"
+      }
+    }
+  ],
+  "x_prerequisite_knowledge": "Codes s a t p; blending and segmenting CVC; formation of s a t p.",
+  "x_new_knowledge": "Codes: i->/ɪ/, n->/n/, m->/m/, d->/d/. Tricky word: a. Skills: reading a 4-sentence passage.",
+  "x_review_knowledge": "L01-01: s a t p; blending words with /æ/.",
+  "x_approval": {
+    "state": "DRAFT",
+    "approved_by": null,
+    "origin": "AUTHORED_BY_CLAUDE_UNDER_PO_AUTHORIZATION (DR-001); not reviewed by a literacy expert"
+  },
+  "x_assessment_threshold_proposal": {
+    "exercise_ids": [
+      "EX-L01-02-21",
+      "EX-L01-02-22",
+      "EX-L01-02-23",
+      "EX-L01-02-24",
+      "EX-L01-02-25"
+    ],
+    "pass": "4 of 5",
+    "status": "PROPOSAL - mastery thresholds are an open PO decision"
+  },
+  "x_remediation_recommendation": "Wrong on sound-letter items: repeat the new-code blocks. Wrong on reading words: replay the blending audio and repeat the worked example.",
+  "x_known_gaps": [
+    "Audio and images MISSING.",
+    "Passage naturalness limited by the code set (needs human judgement)."
+  ],
+  "x_gpc_scope": {
+    "taught_before": [
+      "s->/s/",
+      "a->/æ/",
+      "t->/t/",
+      "p->/p/"
+    ],
+    "new_in_this_lesson": [
+      "i->/ɪ/",
+      "n->/n/",
+      "m->/m/",
+      "d->/d/"
+    ],
+    "tricky_words_taught_before": [],
+    "tricky_words_new": [
+      "a"
+    ]
+  },
+  "x_exercise_ids": [
+    "EX-L01-02-01",
+    "EX-L01-02-02",
+    "EX-L01-02-03",
+    "EX-L01-02-04",
+    "EX-L01-02-05",
+    "EX-L01-02-06",
+    "EX-L01-02-07",
+    "EX-L01-02-08",
+    "EX-L01-02-09",
+    "EX-L01-02-10",
+    "EX-L01-02-11",
+    "EX-L01-02-12",
+    "EX-L01-02-13",
+    "EX-L01-02-14",
+    "EX-L01-02-15",
+    "EX-L01-02-16",
+    "EX-L01-02-17",
+    "EX-L01-02-18",
+    "EX-L01-02-19",
+    "EX-L01-02-20",
+    "EX-L01-02-21",
+    "EX-L01-02-22",
+    "EX-L01-02-23",
+    "EX-L01-02-24",
+    "EX-L01-02-25"
+  ]
+}

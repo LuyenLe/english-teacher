@@ -1,0 +1,1989 @@
+{
+  "lesson_id": "L02-01",
+  "content_version": "0.1.0-draft",
+  "exercises": [
+    {
+      "exercise_id": "EX-L02-01-01",
+      "type": "listen_and_select",
+      "prompt": "Which word do you hear?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "wax"
+        },
+        {
+          "id": "o2",
+          "text": "was"
+        },
+        {
+          "id": "o3",
+          "text": "wag"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o2",
+      "feedback": {
+        "correct": "Yes! 'was' is a tricky word: learn it by heart.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "'was' is a tricky word: learn it by heart."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "decoding.tricky_words"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L02-01",
+      "x_phase": "review",
+      "x_objective_ids": [
+        "L02-01.O4"
+      ],
+      "x_instructions": "Listen. Tap the word you hear.",
+      "x_decodable_check": {
+        "lesson_id": "L02-01",
+        "texts": [
+          "wax",
+          "was",
+          "wag"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-WD-was"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L01-07",
+        "block_id": "BL-L01-07-04",
+        "note": "Review of L01-07"
+      }
+    },
+    {
+      "exercise_id": "EX-L02-01-02",
+      "type": "single_choice",
+      "prompt": "Which word ends with the sound /ks/?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "fox"
+        },
+        {
+          "id": "o2",
+          "text": "fog"
+        },
+        {
+          "id": "o3",
+          "text": "fin"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o1",
+      "feedback": {
+        "correct": "Yes! 'fox' ends with x, which says /ks/.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "'fox' ends with x, which says /ks/.",
+        "hint": "Sound out each word."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.gpc",
+        "decoding.word_reading"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L02-01",
+      "x_phase": "review",
+      "x_objective_ids": [
+        "L02-01.O3"
+      ],
+      "x_instructions": "Read each word. Tap the right word.",
+      "x_decodable_check": {
+        "lesson_id": "L02-01",
+        "texts": [
+          "fox",
+          "fog",
+          "fin"
+        ]
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L01-07",
+        "block_id": "BL-L01-07-06",
+        "note": "Decoding practice"
+      },
+      "x_logic": {
+        "kind": "final",
+        "target": "/ks/",
+        "expected": [
+          "fox"
+        ]
+      }
+    },
+    {
+      "exercise_id": "EX-L02-01-03",
+      "type": "listen_and_select",
+      "prompt": "Which letter makes this sound?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "sh"
+        },
+        {
+          "id": "o2",
+          "text": "ch"
+        },
+        {
+          "id": "o3",
+          "text": "s"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o1",
+      "feedback": {
+        "correct": "Yes! The letter sh makes the sound /ʃ/, as in 'ship'.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The letter sh makes the sound /ʃ/, as in 'ship'.",
+        "hint": "Say the sound yourself, then look at each letter."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.gpc"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L02-01",
+      "x_phase": "guided",
+      "x_objective_ids": [
+        "L02-01.O2"
+      ],
+      "x_instructions": "Listen. Tap the letter that makes this sound.",
+      "x_decodable_check": {
+        "lesson_id": "L02-01",
+        "texts": [],
+        "graphemes": [
+          "sh",
+          "ch",
+          "s"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-PH-sh"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L02-01",
+        "block_id": "BL-L02-01-04",
+        "note": "Teaches sh->/ʃ/"
+      }
+    },
+    {
+      "exercise_id": "EX-L02-01-04",
+      "type": "listen_and_select",
+      "prompt": "Which letter makes this sound?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "sh"
+        },
+        {
+          "id": "o2",
+          "text": "ch"
+        },
+        {
+          "id": "o3",
+          "text": "c"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o2",
+      "feedback": {
+        "correct": "Yes! The letter ch makes the sound /tʃ/, as in 'chip'.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The letter ch makes the sound /tʃ/, as in 'chip'.",
+        "hint": "Say the sound yourself, then look at each letter."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.gpc"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L02-01",
+      "x_phase": "guided",
+      "x_objective_ids": [
+        "L02-01.O2"
+      ],
+      "x_instructions": "Listen. Tap the letter that makes this sound.",
+      "x_decodable_check": {
+        "lesson_id": "L02-01",
+        "texts": [],
+        "graphemes": [
+          "sh",
+          "ch",
+          "c"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-PH-ch"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L02-01",
+        "block_id": "BL-L02-01-05",
+        "note": "Teaches ch->/tʃ/"
+      }
+    },
+    {
+      "exercise_id": "EX-L02-01-05",
+      "type": "matching",
+      "prompt": "Match the letter and the word.",
+      "options": null,
+      "items": {
+        "left": [
+          {
+            "id": "l1",
+            "text": "sh"
+          },
+          {
+            "id": "l2",
+            "text": "ch"
+          }
+        ],
+        "right": [
+          {
+            "id": "r1",
+            "text": "chip"
+          },
+          {
+            "id": "r2",
+            "text": "ship"
+          }
+        ]
+      },
+      "accepted_answers": null,
+      "answer_key": [
+        [
+          "l1",
+          "r2"
+        ],
+        [
+          "l2",
+          "r1"
+        ]
+      ],
+      "feedback": {
+        "correct": "Yes! Each letter is matched with a word that starts with (or contains) its sound.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "Each letter is matched with a word that starts with (or contains) its sound."
+      },
+      "scoring": {
+        "method": "proportional_per_pair",
+        "max_points": 2
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.gpc"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L02-01",
+      "x_phase": "guided",
+      "x_objective_ids": [
+        "L02-01.O1",
+        "L02-01.O2"
+      ],
+      "x_instructions": "Match each letter to a word that has its sound.",
+      "x_decodable_check": {
+        "lesson_id": "L02-01",
+        "texts": [
+          "ship",
+          "chip"
+        ],
+        "graphemes": [
+          "sh",
+          "ch"
+        ]
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L02-01",
+        "block_id": "BL-L02-01-04",
+        "note": "Letter-sound keywords"
+      }
+    },
+    {
+      "exercise_id": "EX-L02-01-06",
+      "type": "single_choice",
+      "prompt": "How many sounds are in the word: ship",
+      "options": [
+        {
+          "id": "o1",
+          "text": "2"
+        },
+        {
+          "id": "o2",
+          "text": "3"
+        },
+        {
+          "id": "o3",
+          "text": "4"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o2",
+      "feedback": {
+        "correct": "Yes! 'ship' has 3 sounds: sh - i - p. A digraph is ONE sound.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "'ship' has 3 sounds: sh - i - p. A digraph is ONE sound.",
+        "hint": "Tap one finger for each sound. Two letters that make one sound are ONE tap."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.segmenting"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L02-01",
+      "x_phase": "guided",
+      "x_objective_ids": [
+        "L02-01.O4"
+      ],
+      "x_instructions": "Tap one answer.",
+      "x_decodable_check": {
+        "lesson_id": "L02-01",
+        "texts": [
+          "ship"
+        ]
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L02-01",
+        "block_id": "BL-L02-01-03",
+        "note": "Segmenting"
+      },
+      "x_logic": {
+        "kind": "sound_count",
+        "target": "3",
+        "word": "ship",
+        "expected": [
+          "3"
+        ]
+      }
+    },
+    {
+      "exercise_id": "EX-L02-01-07",
+      "type": "ordering",
+      "prompt": "Build the word: shop",
+      "options": null,
+      "items": [
+        {
+          "id": "i1",
+          "text": "p"
+        },
+        {
+          "id": "i2",
+          "text": "o"
+        },
+        {
+          "id": "i3",
+          "text": "sh"
+        }
+      ],
+      "accepted_answers": null,
+      "answer_key": [
+        "i3",
+        "i2",
+        "i1"
+      ],
+      "feedback": {
+        "correct": "Yes! The word 'shop' has 3 sounds: sh - o - p.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The word 'shop' has 3 sounds: sh - o - p.",
+        "hint": "Say the word slowly. Which sound do you hear first?"
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.segmenting",
+        "phonics.encoding"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L02-01",
+      "x_phase": "guided",
+      "x_objective_ids": [
+        "L02-01.O4"
+      ],
+      "x_instructions": "Put the letters in order to build the word.",
+      "x_decodable_check": {
+        "lesson_id": "L02-01",
+        "texts": [
+          "shop"
+        ],
+        "graphemes": [
+          "sh",
+          "o",
+          "p"
+        ]
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L02-01",
+        "block_id": "BL-L02-01-08",
+        "note": "Segmenting and spelling"
+      }
+    },
+    {
+      "exercise_id": "EX-L02-01-08",
+      "type": "ordering",
+      "prompt": "Build the word: chin",
+      "options": null,
+      "items": [
+        {
+          "id": "i1",
+          "text": "n"
+        },
+        {
+          "id": "i2",
+          "text": "i"
+        },
+        {
+          "id": "i3",
+          "text": "ch"
+        }
+      ],
+      "accepted_answers": null,
+      "answer_key": [
+        "i3",
+        "i2",
+        "i1"
+      ],
+      "feedback": {
+        "correct": "Yes! The word 'chin' has 3 sounds: ch - i - n.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The word 'chin' has 3 sounds: ch - i - n.",
+        "hint": "Say the word slowly. Which sound do you hear first?"
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.segmenting",
+        "phonics.encoding"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L02-01",
+      "x_phase": "guided",
+      "x_objective_ids": [
+        "L02-01.O4"
+      ],
+      "x_instructions": "Put the letters in order to build the word.",
+      "x_decodable_check": {
+        "lesson_id": "L02-01",
+        "texts": [
+          "chin"
+        ],
+        "graphemes": [
+          "ch",
+          "i",
+          "n"
+        ]
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L02-01",
+        "block_id": "BL-L02-01-08",
+        "note": "Segmenting and spelling"
+      }
+    },
+    {
+      "exercise_id": "EX-L02-01-09",
+      "type": "ordering",
+      "prompt": "Build the word: dish",
+      "options": null,
+      "items": [
+        {
+          "id": "i1",
+          "text": "sh"
+        },
+        {
+          "id": "i2",
+          "text": "i"
+        },
+        {
+          "id": "i3",
+          "text": "d"
+        }
+      ],
+      "accepted_answers": null,
+      "answer_key": [
+        "i3",
+        "i2",
+        "i1"
+      ],
+      "feedback": {
+        "correct": "Yes! The word 'dish' has 3 sounds: d - i - sh.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The word 'dish' has 3 sounds: d - i - sh.",
+        "hint": "Say the word slowly. Which sound do you hear first?"
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.segmenting",
+        "phonics.encoding"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L02-01",
+      "x_phase": "guided",
+      "x_objective_ids": [
+        "L02-01.O4"
+      ],
+      "x_instructions": "Put the letters in order to build the word.",
+      "x_decodable_check": {
+        "lesson_id": "L02-01",
+        "texts": [
+          "dish"
+        ],
+        "graphemes": [
+          "d",
+          "i",
+          "sh"
+        ]
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L02-01",
+        "block_id": "BL-L02-01-08",
+        "note": "Segmenting and spelling"
+      }
+    },
+    {
+      "exercise_id": "EX-L02-01-10",
+      "type": "ordering",
+      "prompt": "Build the sentence.",
+      "options": null,
+      "items": [
+        {
+          "id": "i1",
+          "text": "fish."
+        },
+        {
+          "id": "i2",
+          "text": "a"
+        },
+        {
+          "id": "i3",
+          "text": "got"
+        },
+        {
+          "id": "i4",
+          "text": "She"
+        }
+      ],
+      "accepted_answers": null,
+      "answer_key": [
+        "i4",
+        "i3",
+        "i2",
+        "i1"
+      ],
+      "feedback": {
+        "correct": "Yes! The sentence is: She got a fish.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The sentence is: She got a fish.",
+        "hint": "A sentence starts with a capital letter and ends with a mark."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "writing.sentence",
+        "reading.sentence"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L02-01",
+      "x_phase": "guided",
+      "x_objective_ids": [
+        "L02-01.O6"
+      ],
+      "x_instructions": "Tap the words in order to make a sentence.",
+      "x_decodable_check": {
+        "lesson_id": "L02-01",
+        "texts": [
+          "She got a fish."
+        ]
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L02-01",
+        "block_id": "BL-L02-01-06",
+        "note": "Sentence construction"
+      }
+    },
+    {
+      "exercise_id": "EX-L02-01-11",
+      "type": "single_choice",
+      "prompt": "Which word starts with the sound /ʃ/?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "shed"
+        },
+        {
+          "id": "o2",
+          "text": "bed"
+        },
+        {
+          "id": "o3",
+          "text": "red"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o1",
+      "feedback": {
+        "correct": "Yes! 'shed' begins with sh, which says /ʃ/.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "'shed' begins with sh, which says /ʃ/.",
+        "hint": "Sound out each word."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.gpc",
+        "decoding.word_reading"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L02-01",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L02-01.O3"
+      ],
+      "x_instructions": "Read each word. Tap the right word.",
+      "x_decodable_check": {
+        "lesson_id": "L02-01",
+        "texts": [
+          "shed",
+          "bed",
+          "red"
+        ]
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L02-01",
+        "block_id": "BL-L02-01-08",
+        "note": "Decoding practice"
+      },
+      "x_logic": {
+        "kind": "initial",
+        "target": "/ʃ/",
+        "expected": [
+          "shed"
+        ]
+      }
+    },
+    {
+      "exercise_id": "EX-L02-01-12",
+      "type": "single_choice",
+      "prompt": "Which word ends with the sound /ʃ/?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "dig"
+        },
+        {
+          "id": "o2",
+          "text": "dish"
+        },
+        {
+          "id": "o3",
+          "text": "did"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o2",
+      "feedback": {
+        "correct": "Yes! 'dish' ends with sh, which says /ʃ/.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "'dish' ends with sh, which says /ʃ/.",
+        "hint": "Sound out each word."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.gpc",
+        "decoding.word_reading"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L02-01",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L02-01.O3"
+      ],
+      "x_instructions": "Read each word. Tap the right word.",
+      "x_decodable_check": {
+        "lesson_id": "L02-01",
+        "texts": [
+          "dish",
+          "dig",
+          "did"
+        ]
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L02-01",
+        "block_id": "BL-L02-01-08",
+        "note": "Decoding practice"
+      },
+      "x_logic": {
+        "kind": "final",
+        "target": "/ʃ/",
+        "expected": [
+          "dish"
+        ]
+      }
+    },
+    {
+      "exercise_id": "EX-L02-01-13",
+      "type": "single_choice",
+      "prompt": "Which word rhymes with chip?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "chop"
+        },
+        {
+          "id": "o2",
+          "text": "chin"
+        },
+        {
+          "id": "o3",
+          "text": "ship"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o3",
+      "feedback": {
+        "correct": "Yes! 'ship' and 'chip' end with the same sounds (i-p).",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "'ship' and 'chip' end with the same sounds (i-p).",
+        "hint": "Sound out each word."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.gpc",
+        "decoding.word_reading"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L02-01",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L02-01.O3"
+      ],
+      "x_instructions": "Read each word. Tap the right word.",
+      "x_decodable_check": {
+        "lesson_id": "L02-01",
+        "texts": [
+          "ship",
+          "chop",
+          "chin",
+          "chip"
+        ]
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L02-01",
+        "block_id": "BL-L02-01-08",
+        "note": "Decoding practice"
+      },
+      "x_logic": {
+        "kind": "rhyme",
+        "target": "chip",
+        "expected": [
+          "ship"
+        ]
+      }
+    },
+    {
+      "exercise_id": "EX-L02-01-14",
+      "type": "multiple_select",
+      "prompt": "Tap ALL the words that have the letters sh.",
+      "options": [
+        {
+          "id": "o1",
+          "text": "fish"
+        },
+        {
+          "id": "o2",
+          "text": "chip"
+        },
+        {
+          "id": "o3",
+          "text": "shop"
+        },
+        {
+          "id": "o4",
+          "text": "chat"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": [
+        "o1",
+        "o3"
+      ],
+      "feedback": {
+        "correct": "Yes! 'fish' has the letters sh; 'shop' has the letters sh.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "'fish' has the letters sh; 'shop' has the letters sh.",
+        "hint": "Sound out each word."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.gpc",
+        "decoding.word_reading"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L02-01",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L02-01.O3"
+      ],
+      "x_instructions": "Read each word. Tap ALL the right words.",
+      "x_decodable_check": {
+        "lesson_id": "L02-01",
+        "texts": [
+          "fish",
+          "chip",
+          "shop",
+          "chat"
+        ]
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L02-01",
+        "block_id": "BL-L02-01-08",
+        "note": "Decoding practice"
+      },
+      "x_logic": {
+        "kind": "has_grapheme",
+        "target": "sh",
+        "expected": [
+          "fish",
+          "shop"
+        ]
+      }
+    },
+    {
+      "exercise_id": "EX-L02-01-15",
+      "type": "single_choice",
+      "prompt": "Chad and Mom go to the ___.",
+      "options": [
+        {
+          "id": "o1",
+          "text": "shop"
+        },
+        {
+          "id": "o2",
+          "text": "chop"
+        },
+        {
+          "id": "o3",
+          "text": "shut"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o1",
+      "feedback": {
+        "correct": "Yes! You can go to a shop. You cannot go to a chop or a shut.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "You can go to a shop. You cannot go to a chop or a shut.",
+        "hint": "Read the sentence with each word. Which one makes sense?"
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "reading.sentence",
+        "comprehension.vocabulary"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L02-01",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L02-01.O3",
+        "L02-01.O5"
+      ],
+      "x_instructions": "Read the sentence. Tap the word that fits.",
+      "x_decodable_check": {
+        "lesson_id": "L02-01",
+        "texts": [
+          "Chad and Mom go to the shop.",
+          "Chad and Mom go to the chop.",
+          "Chad and Mom go to the shut."
+        ]
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L02-01",
+        "block_id": "BL-L02-01-08",
+        "note": "Reading sentences"
+      }
+    },
+    {
+      "exercise_id": "EX-L02-01-16",
+      "type": "single_choice",
+      "prompt": "The fish is in the ___.",
+      "options": [
+        {
+          "id": "o1",
+          "text": "dash"
+        },
+        {
+          "id": "o2",
+          "text": "dish"
+        },
+        {
+          "id": "o3",
+          "text": "dip"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o2",
+      "feedback": {
+        "correct": "Yes! A fish can be in a dish. It cannot be in a dash or a dip.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "A fish can be in a dish. It cannot be in a dash or a dip.",
+        "hint": "Read the sentence with each word. Which one makes sense?"
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "reading.sentence",
+        "comprehension.vocabulary"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L02-01",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L02-01.O3",
+        "L02-01.O5"
+      ],
+      "x_instructions": "Read the sentence. Tap the word that fits.",
+      "x_decodable_check": {
+        "lesson_id": "L02-01",
+        "texts": [
+          "The fish is in the dash.",
+          "The fish is in the dish.",
+          "The fish is in the dip."
+        ]
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L02-01",
+        "block_id": "BL-L02-01-08",
+        "note": "Reading sentences"
+      }
+    },
+    {
+      "exercise_id": "EX-L02-01-17",
+      "type": "listen_and_select",
+      "prompt": "Which word do you hear?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "chop"
+        },
+        {
+          "id": "o2",
+          "text": "shop"
+        },
+        {
+          "id": "o3",
+          "text": "chip"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o1",
+      "feedback": {
+        "correct": "Yes! You heard 'chop'. Say each sound in your head and check each letter.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "You heard 'chop'. Say each sound in your head and check each letter.",
+        "hint": "Sound out each word and compare."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "decoding.word_reading",
+        "phonemic.awareness"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L02-01",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L02-01.O3"
+      ],
+      "x_instructions": "Listen. Tap the word you hear.",
+      "x_decodable_check": {
+        "lesson_id": "L02-01",
+        "texts": [
+          "chop",
+          "shop",
+          "chip"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-WD-chop"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L02-01",
+        "block_id": "BL-L02-01-08",
+        "note": "Blending practice"
+      }
+    },
+    {
+      "exercise_id": "EX-L02-01-18",
+      "type": "listen_and_select",
+      "prompt": "Which word do you hear?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "shed"
+        },
+        {
+          "id": "o2",
+          "text": "shin"
+        },
+        {
+          "id": "o3",
+          "text": "she"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o3",
+      "feedback": {
+        "correct": "Yes! 'she' is a tricky word: learn it by heart.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "'she' is a tricky word: learn it by heart."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "decoding.tricky_words"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L02-01",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L02-01.O5"
+      ],
+      "x_instructions": "Listen. Tap the word you hear.",
+      "x_decodable_check": {
+        "lesson_id": "L02-01",
+        "texts": [
+          "shed",
+          "shin",
+          "she"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-WD-she"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L02-01",
+        "block_id": "BL-L02-01-06",
+        "note": "Tricky word 'she'"
+      }
+    },
+    {
+      "exercise_id": "EX-L02-01-19",
+      "type": "fill_in",
+      "prompt": "Type the word.",
+      "options": null,
+      "items": null,
+      "accepted_answers": [
+        "fish"
+      ],
+      "answer_key": "fish",
+      "feedback": {
+        "correct": "Yes! The word is 'fish': f - i - sh. One code for each sound.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The word is 'fish': f - i - sh. One code for each sound.",
+        "hint": "Say the word, say each sound, then write a letter for each sound."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.encoding",
+        "writing.spelling"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L02-01",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L02-01.O4"
+      ],
+      "x_instructions": "Listen. Type the word you hear.",
+      "x_decodable_check": {
+        "lesson_id": "L02-01",
+        "texts": [
+          "fish"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-WD-fish"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L02-01",
+        "block_id": "BL-L02-01-08",
+        "note": "Encoding practice"
+      },
+      "x_case_sensitive": true,
+      "x_trim_whitespace": true
+    },
+    {
+      "exercise_id": "EX-L02-01-20",
+      "type": "fill_in",
+      "prompt": "Type the sentence.",
+      "options": null,
+      "items": null,
+      "accepted_answers": [
+        "She got a fish."
+      ],
+      "answer_key": "She got a fish.",
+      "feedback": {
+        "correct": "Yes! The sentence is: She got a fish.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The sentence is: She got a fish.",
+        "hint": "Say the sentence again. Count the words."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "writing.dictation",
+        "writing.sentence"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L02-01",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L02-01.O6"
+      ],
+      "x_instructions": "Listen. Type the sentence you hear. Start with a capital letter and end with a mark.",
+      "x_decodable_check": {
+        "lesson_id": "L02-01",
+        "texts": [
+          "She got a fish."
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-SN-L02-01-01"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L02-01",
+        "block_id": "BL-L02-01-06",
+        "note": "Sentence dictation"
+      },
+      "x_case_sensitive": true,
+      "x_trim_whitespace": true
+    },
+    {
+      "exercise_id": "EX-L02-01-21",
+      "type": "read_passage_answer",
+      "prompt": "Read the passage. Then answer the questions.",
+      "options": null,
+      "items": [
+        {
+          "question_id": "q1",
+          "prompt": "Who got a pet fish?",
+          "options": [
+            {
+              "id": "o1",
+              "text": "Chad"
+            },
+            {
+              "id": "o2",
+              "text": "Mom"
+            },
+            {
+              "id": "o3",
+              "text": "Dad"
+            }
+          ],
+          "feedback": "The story says Chad got a pet fish."
+        },
+        {
+          "question_id": "q2",
+          "prompt": "What did Mom get?",
+          "options": [
+            {
+              "id": "o1",
+              "text": "a big dish"
+            },
+            {
+              "id": "o2",
+              "text": "a big ship"
+            },
+            {
+              "id": "o3",
+              "text": "a big fish"
+            }
+          ],
+          "feedback": "The story says Mom got a big dish."
+        },
+        {
+          "question_id": "q3",
+          "prompt": "Where is the fish at the end?",
+          "options": [
+            {
+              "id": "o1",
+              "text": "in the dish"
+            },
+            {
+              "id": "o2",
+              "text": "in the van"
+            },
+            {
+              "id": "o3",
+              "text": "in the shed"
+            }
+          ],
+          "feedback": "The story says she got the fish in the dish."
+        },
+        {
+          "question_id": "q4",
+          "prompt": "Who did chat and chat?",
+          "options": [
+            {
+              "id": "o1",
+              "text": "Chad"
+            },
+            {
+              "id": "o2",
+              "text": "Mom"
+            },
+            {
+              "id": "o3",
+              "text": "the fish"
+            }
+          ],
+          "feedback": "The last sentence says Chad did chat and chat."
+        }
+      ],
+      "accepted_answers": null,
+      "answer_key": {
+        "q1": "o1",
+        "q2": "o1",
+        "q3": "o1",
+        "q4": "o1"
+      },
+      "feedback": {
+        "correct": "Yes! Read each sentence slowly and find the answer.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "Read each sentence slowly and find the answer."
+      },
+      "scoring": {
+        "method": "proportional_per_question",
+        "max_points": 4
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "reading.fluency.accuracy",
+        "comprehension.literal"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L02-01",
+      "x_phase": "reading",
+      "x_objective_ids": [
+        "L02-01.O5"
+      ],
+      "x_instructions": "Read the story. Tap the answers.",
+      "x_decodable_check": {
+        "lesson_id": "L02-01",
+        "texts": []
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L02-01",
+        "block_id": "BL-L02-01-08",
+        "note": "Blending"
+      },
+      "x_passage_block_id": "BL-L02-01-11"
+    },
+    {
+      "exercise_id": "EX-L02-01-22",
+      "type": "short_written_response",
+      "prompt": "Write these words: ship, chip, dish.",
+      "options": null,
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": {
+        "type": "rubric",
+        "rubric_id": "RUB-S02-WORD"
+      },
+      "feedback": {
+        "correct": "Compare your writing with the checklist. You used the right digraph and a code for every sound.",
+        "incorrect": "Check each line of the checklist. Tap the sounds again. Which two letters make ONE sound in this word?"
+      },
+      "scoring": {
+        "method": "rubric",
+        "max_points": 8,
+        "rubric_id": "RUB-S02-WORD",
+        "scored_by": "adult reviewer or learner self-check; AI may not assign the official score"
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "writing.spelling",
+        "phonics.encoding"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L02-01",
+      "x_phase": "writing",
+      "x_objective_ids": [
+        "L02-01.O6"
+      ],
+      "x_instructions": "Do this on paper. Listen to each word, then write it. Check with the list.",
+      "x_decodable_check": {
+        "lesson_id": "L02-01",
+        "texts": [
+          "ship",
+          "chip",
+          "dish"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-WD-ship",
+        "AUD-WD-chip",
+        "AUD-WD-dish"
+      ],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L02-01",
+        "block_id": "BL-L02-01-08",
+        "note": ""
+      },
+      "x_model_responses": [
+        "ship, chip, dish"
+      ],
+      "x_common_errors": [
+        "A sound has no letter (missing letter)",
+        "Letters in the wrong order",
+        "A letter reversed"
+      ],
+      "x_correction_guidance": "Say the word slowly, tap one finger per sound, then write one letter (or digraph) for each tap.",
+      "x_response_mode": "on_paper_then_self_check",
+      "x_engine_note": "short_written_response is NOT implemented by the app under default B1"
+    },
+    {
+      "exercise_id": "EX-L02-01-23",
+      "type": "short_written_response",
+      "prompt": "Write this sentence: She got a fish.",
+      "options": null,
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": {
+        "type": "rubric",
+        "rubric_id": "RUB-S02-SENT"
+      },
+      "feedback": {
+        "correct": "Compare your writing with the checklist. Your sentence has a capital, spaces, an end mark and the right digraphs.",
+        "incorrect": "Check each line of the checklist. Read it back, touching each word. Check the names, the digraph words and the tricky words."
+      },
+      "scoring": {
+        "method": "rubric",
+        "max_points": 11,
+        "rubric_id": "RUB-S02-SENT",
+        "scored_by": "adult reviewer or learner self-check; AI may not assign the official score"
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "writing.dictation",
+        "writing.sentence"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L02-01",
+      "x_phase": "writing",
+      "x_objective_ids": [
+        "L02-01.O6"
+      ],
+      "x_instructions": "Do this on paper. Listen to the sentence, then write it. Check with the list.",
+      "x_decodable_check": {
+        "lesson_id": "L02-01",
+        "texts": [
+          "She got a fish."
+        ]
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L02-01",
+        "block_id": "BL-L02-01-06",
+        "note": ""
+      },
+      "x_model_responses": [
+        "She got a fish."
+      ],
+      "x_common_errors": [
+        "No capital letter at the start",
+        "No mark at the end",
+        "No spaces between words"
+      ],
+      "x_correction_guidance": "Say the sentence, count the words on your fingers, then write one word at a time with a finger space between words.",
+      "x_response_mode": "on_paper_then_self_check",
+      "x_engine_note": "short_written_response is NOT implemented by the app under default B1"
+    },
+    {
+      "exercise_id": "EX-L02-01-24",
+      "type": "listen_and_select",
+      "prompt": "Which letter makes this sound?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "sh"
+        },
+        {
+          "id": "o2",
+          "text": "c"
+        },
+        {
+          "id": "o3",
+          "text": "ch"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o3",
+      "feedback": {
+        "correct": "Yes! The letter ch makes the sound /tʃ/, as in 'chip'.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The letter ch makes the sound /tʃ/, as in 'chip'.",
+        "hint": "Say the sound yourself, then look at each letter."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.gpc"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L02-01",
+      "x_phase": "assessment",
+      "x_objective_ids": [
+        "L02-01.O2"
+      ],
+      "x_instructions": "Listen. Tap the letter that makes this sound.",
+      "x_decodable_check": {
+        "lesson_id": "L02-01",
+        "texts": [],
+        "graphemes": [
+          "sh",
+          "c",
+          "ch"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-PH-ch"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L02-01",
+        "block_id": "BL-L02-01-05",
+        "note": "Teaches ch->/tʃ/"
+      }
+    },
+    {
+      "exercise_id": "EX-L02-01-25",
+      "type": "listen_and_select",
+      "prompt": "Which word do you hear?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "chin"
+        },
+        {
+          "id": "o2",
+          "text": "shin"
+        },
+        {
+          "id": "o3",
+          "text": "chip"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o1",
+      "feedback": {
+        "correct": "Yes! You heard 'chin'. Say each sound in your head and check each letter.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "You heard 'chin'. Say each sound in your head and check each letter.",
+        "hint": "Sound out each word and compare."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "decoding.word_reading",
+        "phonemic.awareness"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L02-01",
+      "x_phase": "assessment",
+      "x_objective_ids": [
+        "L02-01.O3"
+      ],
+      "x_instructions": "Listen. Tap the word you hear.",
+      "x_decodable_check": {
+        "lesson_id": "L02-01",
+        "texts": [
+          "chin",
+          "shin",
+          "chip"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-WD-chin"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L02-01",
+        "block_id": "BL-L02-01-08",
+        "note": "Blending practice"
+      }
+    },
+    {
+      "exercise_id": "EX-L02-01-26",
+      "type": "single_choice",
+      "prompt": "Which word starts with the sound /tʃ/?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "chop"
+        },
+        {
+          "id": "o2",
+          "text": "shop"
+        },
+        {
+          "id": "o3",
+          "text": "top"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o1",
+      "feedback": {
+        "correct": "Yes! 'chop' begins with ch, which says /tʃ/.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "'chop' begins with ch, which says /tʃ/.",
+        "hint": "Sound out each word."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.gpc",
+        "decoding.word_reading"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L02-01",
+      "x_phase": "assessment",
+      "x_objective_ids": [
+        "L02-01.O3"
+      ],
+      "x_instructions": "Read each word. Tap the right word.",
+      "x_decodable_check": {
+        "lesson_id": "L02-01",
+        "texts": [
+          "chop",
+          "shop",
+          "top"
+        ]
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L02-01",
+        "block_id": "BL-L02-01-08",
+        "note": "Decoding practice"
+      },
+      "x_logic": {
+        "kind": "initial",
+        "target": "/tʃ/",
+        "expected": [
+          "chop"
+        ]
+      }
+    },
+    {
+      "exercise_id": "EX-L02-01-27",
+      "type": "fill_in",
+      "prompt": "Type the word.",
+      "options": null,
+      "items": null,
+      "accepted_answers": [
+        "rush"
+      ],
+      "answer_key": "rush",
+      "feedback": {
+        "correct": "Yes! The word is 'rush': r - u - sh. One code for each sound.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The word is 'rush': r - u - sh. One code for each sound.",
+        "hint": "Say the word, say each sound, then write a letter for each sound."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.encoding",
+        "writing.spelling"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L02-01",
+      "x_phase": "assessment",
+      "x_objective_ids": [
+        "L02-01.O4"
+      ],
+      "x_instructions": "Listen. Type the word you hear.",
+      "x_decodable_check": {
+        "lesson_id": "L02-01",
+        "texts": [
+          "rush"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-WD-rush"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L02-01",
+        "block_id": "BL-L02-01-08",
+        "note": "Encoding practice"
+      },
+      "x_case_sensitive": true,
+      "x_trim_whitespace": true
+    },
+    {
+      "exercise_id": "EX-L02-01-28",
+      "type": "single_choice",
+      "prompt": "How many sounds are in the word: chop",
+      "options": [
+        {
+          "id": "o1",
+          "text": "2"
+        },
+        {
+          "id": "o2",
+          "text": "3"
+        },
+        {
+          "id": "o3",
+          "text": "4"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o2",
+      "feedback": {
+        "correct": "Yes! 'chop' has 3 sounds: ch - o - p. A digraph is ONE sound.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "'chop' has 3 sounds: ch - o - p. A digraph is ONE sound.",
+        "hint": "Tap one finger for each sound. Two letters that make one sound are ONE tap."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.segmenting"
+      ],
+      "status": "draft",
+      "content_version": "0.1.0-draft",
+      "x_lesson_id": "L02-01",
+      "x_phase": "assessment",
+      "x_objective_ids": [
+        "L02-01.O4"
+      ],
+      "x_instructions": "Tap one answer.",
+      "x_decodable_check": {
+        "lesson_id": "L02-01",
+        "texts": [
+          "chop"
+        ]
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L02-01",
+        "block_id": "BL-L02-01-03",
+        "note": "Segmenting"
+      },
+      "x_logic": {
+        "kind": "sound_count",
+        "target": "3",
+        "word": "chop",
+        "expected": [
+          "3"
+        ]
+      }
+    }
+  ]
+}

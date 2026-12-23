@@ -1,0 +1,524 @@
+{
+  "lesson_id": "L01-06",
+  "stage_id": "S01",
+  "title": "More sounds: v, w, y, z, x",
+  "order": 10,
+  "objectives": [
+    {
+      "objective_id": "L01-06.O1",
+      "text": "Learn the sound each new letter makes (/v/, /w/, /j/, /z/, /ks/): hear it, say it, and link it to a keyword word."
+    },
+    {
+      "objective_id": "L01-06.O2",
+      "text": "Choose the letter that makes a sound you hear (v, w, y, z, x)."
+    },
+    {
+      "objective_id": "L01-06.O3",
+      "text": "Read and spell CVC words with all the single letters taught so far."
+    },
+    {
+      "objective_id": "L01-06.O4",
+      "text": "Read the tricky words he, we, me, be and a six-sentence passage."
+    },
+    {
+      "objective_id": "L01-06.O5",
+      "text": "Write a short dictated sentence."
+    },
+    {
+      "objective_id": "L01-06.O6",
+      "text": "Form the letters v, w, y, z and x."
+    }
+  ],
+  "status": "draft",
+  "content_version": "0.1.0-draft",
+  "prerequisites": [
+    "L01-05"
+  ],
+  "blocks": [
+    {
+      "block_id": "BL-L01-06-01",
+      "type": "intro",
+      "order": 1,
+      "body": "Today: v, w, y, z, x and four tricky words: he, we, me, be. You will read about Wes and his pet fox.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "What you will learn",
+        "x_phase": "intro"
+      }
+    },
+    {
+      "block_id": "BL-L01-06-02",
+      "type": "exercise",
+      "order": 2,
+      "body": "Remember what you learned before.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Warm-up",
+        "x_phase": "review",
+        "exercise_ids": [
+          "EX-L01-06-01",
+          "EX-L01-06-02"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L01-06-03",
+      "type": "explanation",
+      "order": 3,
+      "body": "The letter v makes the sound /v/, as in the word 'van'. How to say it: Top teeth on the bottom lip, voice on (feel the buzz). Can be held.",
+      "examples": [
+        "van"
+      ],
+      "asset_refs": [
+        "AUD-PH-v",
+        "IMG-MOUTH-v"
+      ],
+      "metadata": {
+        "title": "New code: v says /v/",
+        "x_phase": "teach",
+        "x_gpc": "v->/v/"
+      }
+    },
+    {
+      "block_id": "BL-L01-06-04",
+      "type": "explanation",
+      "order": 4,
+      "body": "The letter w makes the sound /w/, as in the word 'wet'. How to say it: Lips rounded, then open quickly. Voiced.",
+      "examples": [
+        "wet"
+      ],
+      "asset_refs": [
+        "AUD-PH-w",
+        "IMG-MOUTH-w"
+      ],
+      "metadata": {
+        "title": "New code: w says /w/",
+        "x_phase": "teach",
+        "x_gpc": "w->/w/"
+      }
+    },
+    {
+      "block_id": "BL-L01-06-05",
+      "type": "explanation",
+      "order": 5,
+      "body": "The letter y makes the sound /j/, as in the word 'yes'. How to say it: Tongue high and close to the roof, voiced, glides into the vowel. Used at the start of a word here.",
+      "examples": [
+        "yes"
+      ],
+      "asset_refs": [
+        "AUD-PH-y",
+        "IMG-MOUTH-y"
+      ],
+      "metadata": {
+        "title": "New code: y says /j/",
+        "x_phase": "teach",
+        "x_gpc": "y->/j/"
+      }
+    },
+    {
+      "block_id": "BL-L01-06-06",
+      "type": "explanation",
+      "order": 6,
+      "body": "The letter z makes the sound /z/, as in the word 'zip'. How to say it: Like /s/ but with the voice on: teeth together, buzz. Can be held.",
+      "examples": [
+        "zip"
+      ],
+      "asset_refs": [
+        "AUD-PH-z",
+        "IMG-MOUTH-z"
+      ],
+      "metadata": {
+        "title": "New code: z says /z/",
+        "x_phase": "teach",
+        "x_gpc": "z->/z/"
+      }
+    },
+    {
+      "block_id": "BL-L01-06-07",
+      "type": "explanation",
+      "order": 7,
+      "body": "The letter x makes the sound /ks/, as in the word 'six'. How to say it: One letter, two sounds: /k/ then /s/ together. Used at the end of a word here.",
+      "examples": [
+        "six"
+      ],
+      "asset_refs": [
+        "AUD-PH-x",
+        "IMG-MOUTH-x"
+      ],
+      "metadata": {
+        "title": "New code: x says /ks/",
+        "x_phase": "teach",
+        "x_gpc": "x->/ks/"
+      }
+    },
+    {
+      "block_id": "BL-L01-06-08",
+      "type": "image",
+      "order": 8,
+      "body": "Say the cue while you write. Cues: v: Start at the top left. Slant down to the point on the line. Then slant up to the top right. / w: Start at the top left. Slant down, up, down, up: two points on the line. / y: Slant down from the top left to the line. Lift your pencil. Start at the top right and slant down through the first line, past the line, and curve to the left. / z: Draw a line across the top to the right. Slant down to the left. Draw a line across the bottom to the right. / x: Slant down from the top left to the bottom right. Lift your pencil. Slant down from the top right to the bottom left, crossing the first line.",
+      "examples": [],
+      "asset_refs": [
+        "IMG-FORM-v",
+        "IMG-FORM-w",
+        "IMG-FORM-y",
+        "IMG-FORM-z",
+        "IMG-FORM-x"
+      ],
+      "metadata": {
+        "title": "How to write the letters",
+        "x_phase": "teach"
+      }
+    },
+    {
+      "block_id": "BL-L01-06-09",
+      "type": "explanation",
+      "order": 9,
+      "body": "Some words have a part that does not follow the codes you know yet. We mark that part and learn the whole word by heart. Learn: he, we, me, be.",
+      "examples": [
+        "he  /hiː/  - e says its name /iː/; learn the whole word.",
+        "we  /wiː/  - e says its name /iː/; learn the whole word.",
+        "me  /miː/  - e says its name /iː/; learn the whole word.",
+        "be  /biː/  - e says its name /iː/; learn the whole word."
+      ],
+      "asset_refs": [
+        "AUD-WD-he",
+        "AUD-WD-we",
+        "AUD-WD-me",
+        "AUD-WD-be"
+      ],
+      "metadata": {
+        "title": "Tricky words",
+        "x_phase": "teach",
+        "x_tricky_words": [
+          "he",
+          "we",
+          "me",
+          "be"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L01-06-10",
+      "type": "audio",
+      "order": 10,
+      "body": "Listen to each word said sound by sound, then blended: van, wet, yes, zip, six, fox.",
+      "examples": [
+        "van",
+        "wet",
+        "yes",
+        "zip",
+        "six",
+        "fox"
+      ],
+      "asset_refs": [
+        "AUD-WD-van",
+        "AUD-WD-wet",
+        "AUD-WD-yes",
+        "AUD-WD-zip",
+        "AUD-WD-six",
+        "AUD-WD-fox"
+      ],
+      "metadata": {
+        "title": "Listen: sounds, then the word",
+        "x_phase": "worked_example"
+      }
+    },
+    {
+      "block_id": "BL-L01-06-11",
+      "type": "example",
+      "order": 11,
+      "body": "Say each sound in order, with a short touch under each letter (or letters, for a digraph). Then slide the sounds together to say the word. To spell, do the same in reverse: say the word, say each sound, and write one letter (or digraph) for each sound.",
+      "examples": [
+        "v - a - n  ->  van",
+        "w - e - t  ->  wet",
+        "y - e - s  ->  yes",
+        "s - i - x  ->  six",
+        "f - o - x  ->  fox"
+      ],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Worked example: blend and segment",
+        "x_phase": "worked_example"
+      }
+    },
+    {
+      "block_id": "BL-L01-06-12",
+      "type": "exercise",
+      "order": 12,
+      "body": "Try these with help. Listen, look and say the sounds.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Guided practice",
+        "x_phase": "guided",
+        "exercise_ids": [
+          "EX-L01-06-03",
+          "EX-L01-06-04",
+          "EX-L01-06-05",
+          "EX-L01-06-06",
+          "EX-L01-06-07",
+          "EX-L01-06-08",
+          "EX-L01-06-09",
+          "EX-L01-06-10"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L01-06-13",
+      "type": "exercise",
+      "order": 13,
+      "body": "Now try these by yourself.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Independent practice",
+        "x_phase": "independent",
+        "exercise_ids": [
+          "EX-L01-06-11",
+          "EX-L01-06-12",
+          "EX-L01-06-13",
+          "EX-L01-06-14",
+          "EX-L01-06-15",
+          "EX-L01-06-16",
+          "EX-L01-06-17",
+          "EX-L01-06-18",
+          "EX-L01-06-19",
+          "EX-L01-06-20"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L01-06-14",
+      "type": "example",
+      "order": 14,
+      "body": "Read the passage aloud, then check the words you found hard.",
+      "examples": [
+        "Wes got a pet fox. The fox ran to a box. The fox got in the box. Wes, Zed, and the fox sat in the van. Yes! We can go."
+      ],
+      "asset_refs": [
+        "AUD-PS-L01-06",
+        "IMG-ILL-L01-06-01"
+      ],
+      "metadata": {
+        "title": "Read: Wes and the fox",
+        "x_phase": "reading",
+        "kind": "decodable_passage",
+        "passage": {
+          "title": "Wes and the fox",
+          "text": "Wes got a pet fox. The fox ran to a box. The fox got in the box. Wes, Zed, and the fox sat in the van. Yes! We can go.",
+          "locale": "en-US",
+          "grapheme_scope": [
+            "a->/æ/",
+            "b->/b/",
+            "c->/k/",
+            "d->/d/",
+            "e->/ɛ/",
+            "f->/f/",
+            "g->/ɡ/",
+            "i->/ɪ/",
+            "n->/n/",
+            "o->/ɑ/",
+            "p->/p/",
+            "r->/r/",
+            "s->/s/",
+            "t->/t/",
+            "v->/v/",
+            "w->/w/",
+            "x->/ks/",
+            "y->/j/",
+            "z->/z/"
+          ],
+          "new_in_this_lesson": [
+            "v->/v/",
+            "w->/w/",
+            "x->/ks/",
+            "y->/j/",
+            "z->/z/"
+          ],
+          "exception_words": [
+            "a",
+            "go",
+            "the",
+            "to",
+            "we"
+          ],
+          "stats": {
+            "word_count": 30,
+            "unique_words": 18,
+            "sentence_count": 6,
+            "avg_words_per_sentence": 5.0,
+            "max_phonemes_in_word": 3,
+            "tricky_ratio": 0.33
+          },
+          "x_naturalness_self_assessment": "Natural and coherent for a picture-book tone: a boy, a fox, a box and a van; Needs human judgement (a pet fox is whimsical).",
+          "x_naturalness_review": "PENDING_HUMAN_REVIEW"
+        }
+      }
+    },
+    {
+      "block_id": "BL-L01-06-15",
+      "type": "exercise",
+      "order": 15,
+      "body": "Read, then answer.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Read the passage",
+        "x_phase": "reading",
+        "exercise_ids": [
+          "EX-L01-06-21"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L01-06-16",
+      "type": "exercise",
+      "order": 16,
+      "body": "Write on paper.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Write",
+        "x_phase": "writing",
+        "exercise_ids": [
+          "EX-L01-06-22",
+          "EX-L01-06-23",
+          "EX-L01-06-24"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L01-06-17",
+      "type": "exercise",
+      "order": 17,
+      "body": "Five questions. Try to get at least 4 right (PROPOSAL, not decided).",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Check what you learned",
+        "x_phase": "assessment",
+        "exercise_ids": [
+          "EX-L01-06-25",
+          "EX-L01-06-26",
+          "EX-L01-06-27",
+          "EX-L01-06-28",
+          "EX-L01-06-29"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L01-06-18",
+      "type": "summary",
+      "order": 18,
+      "body": "You now know one sound for every letter of the alphabet except q. Next: the letter s can also say /z/.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Summary and next step",
+        "x_phase": "summary"
+      }
+    }
+  ],
+  "x_prerequisite_knowledge": "Codes through b f l j; tricky words a, I, the, to, no, go; comma; sentence dictation.",
+  "x_new_knowledge": "Codes: v->/v/, w->/w/, y->/j/ (word start), z->/z/, x->/ks/ (word end). Tricky words: he, we, me, be.",
+  "x_review_knowledge": "L01-05: b f l j; tricky words no, go; the comma.",
+  "x_approval": {
+    "state": "DRAFT",
+    "approved_by": null,
+    "origin": "AUTHORED_BY_CLAUDE_UNDER_PO_AUTHORIZATION (DR-001); not reviewed by a literacy expert"
+  },
+  "x_assessment_threshold_proposal": {
+    "exercise_ids": [
+      "EX-L01-06-25",
+      "EX-L01-06-26",
+      "EX-L01-06-27",
+      "EX-L01-06-28",
+      "EX-L01-06-29"
+    ],
+    "pass": "4 of 5",
+    "status": "PROPOSAL - mastery thresholds are an open PO decision"
+  },
+  "x_remediation_recommendation": "Wrong on x: replay the new-code block for x (/k/ then /s/). Wrong on y: remind that y says /j/ at the start of a word here. Wrong on tricky words: repeat the tricky-word block.",
+  "x_known_gaps": [
+    "Letter q is deliberately not taught here ('qu' is a later digraph).",
+    "Audio and images MISSING."
+  ],
+  "x_gpc_scope": {
+    "taught_before": [
+      "s->/s/",
+      "a->/æ/",
+      "t->/t/",
+      "p->/p/",
+      "i->/ɪ/",
+      "n->/n/",
+      "m->/m/",
+      "d->/d/",
+      "g->/ɡ/",
+      "o->/ɑ/",
+      "c->/k/",
+      "k->/k/",
+      "e->/ɛ/",
+      "u->/ʌ/",
+      "r->/r/",
+      "h->/h/",
+      "b->/b/",
+      "f->/f/",
+      "l->/l/",
+      "j->/dʒ/"
+    ],
+    "new_in_this_lesson": [
+      "v->/v/",
+      "w->/w/",
+      "y->/j/",
+      "z->/z/",
+      "x->/ks/"
+    ],
+    "tricky_words_taught_before": [
+      "I",
+      "a",
+      "go",
+      "no",
+      "the",
+      "to"
+    ],
+    "tricky_words_new": [
+      "be",
+      "he",
+      "me",
+      "we"
+    ]
+  },
+  "x_exercise_ids": [
+    "EX-L01-06-01",
+    "EX-L01-06-02",
+    "EX-L01-06-03",
+    "EX-L01-06-04",
+    "EX-L01-06-05",
+    "EX-L01-06-06",
+    "EX-L01-06-07",
+    "EX-L01-06-08",
+    "EX-L01-06-09",
+    "EX-L01-06-10",
+    "EX-L01-06-11",
+    "EX-L01-06-12",
+    "EX-L01-06-13",
+    "EX-L01-06-14",
+    "EX-L01-06-15",
+    "EX-L01-06-16",
+    "EX-L01-06-17",
+    "EX-L01-06-18",
+    "EX-L01-06-19",
+    "EX-L01-06-20",
+    "EX-L01-06-21",
+    "EX-L01-06-22",
+    "EX-L01-06-23",
+    "EX-L01-06-24",
+    "EX-L01-06-25",
+    "EX-L01-06-26",
+    "EX-L01-06-27",
+    "EX-L01-06-28",
+    "EX-L01-06-29"
+  ]
+}

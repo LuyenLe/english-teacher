@@ -1,0 +1,187 @@
+{
+  "curriculum_version": "0.1.0-draft",
+  "stages": [
+    {
+      "stage_id": "S00",
+      "title": "Stage 00",
+      "order": 0,
+      "description": "Print awareness and alphabet foundations",
+      "status": "draft",
+      "curriculum_version": "0.1.0-draft",
+      "prerequisites": [],
+      "x_spec_description": "print awareness và nền tảng bảng chữ cái.",
+      "x_origin": "Stage identity and description from Spec v1.0 section 2; English description is a PROPOSAL (translation).",
+      "x_prerequisite_enforcement": "recommended only; Spec section 14 defaults to open stages, no hard locking",
+      "x_authored_lesson_ids": [
+        "L00-01",
+        "L00-02",
+        "L00-03",
+        "L00-04"
+      ],
+      "x_planned_lesson_count": 10,
+      "x_approval": {
+        "state": "DRAFT",
+        "approved_by": null,
+        "origin": "AUTHORED_BY_CLAUDE_UNDER_PO_AUTHORIZATION (DR-001); not reviewed by a literacy expert"
+      }
+    },
+    {
+      "stage_id": "S01",
+      "title": "Stage 01",
+      "order": 1,
+      "description": "Basic phonics and CVC decoding",
+      "status": "draft",
+      "curriculum_version": "0.1.0-draft",
+      "prerequisites": [
+        "S00"
+      ],
+      "x_spec_description": "phonics cơ bản và giải mã CVC.",
+      "x_origin": "Stage identity and description from Spec v1.0 section 2; English description is a PROPOSAL (translation).",
+      "x_prerequisite_enforcement": "recommended only; Spec section 14 defaults to open stages, no hard locking",
+      "x_authored_lesson_ids": [
+        "L01-01",
+        "L01-02",
+        "L01-03",
+        "L01-04",
+        "L01-05",
+        "L01-06",
+        "L01-07"
+      ],
+      "x_planned_lesson_count": 8,
+      "x_approval": {
+        "state": "DRAFT",
+        "approved_by": null,
+        "origin": "AUTHORED_BY_CLAUDE_UNDER_PO_AUTHORIZATION (DR-001); not reviewed by a literacy expert"
+      }
+    },
+    {
+      "stage_id": "S02",
+      "title": "Stage 02",
+      "order": 2,
+      "description": "Digraphs and consonant blends",
+      "status": "draft",
+      "curriculum_version": "0.1.0-draft",
+      "prerequisites": [
+        "S01"
+      ],
+      "x_spec_description": "digraphs và consonant blends.",
+      "x_origin": "Stage identity and description from Spec v1.0 section 2; English description is a PROPOSAL (translation).",
+      "x_prerequisite_enforcement": "recommended only; Spec section 14 defaults to open stages, no hard locking",
+      "x_authored_lesson_ids": [
+        "L02-01",
+        "L02-02"
+      ],
+      "x_planned_lesson_count": 11,
+      "x_approval": {
+        "state": "DRAFT",
+        "approved_by": null,
+        "origin": "AUTHORED_BY_CLAUDE_UNDER_PO_AUTHORIZATION (DR-001); not reviewed by a literacy expert"
+      }
+    },
+    {
+      "stage_id": "S03",
+      "title": "Stage 03",
+      "order": 3,
+      "description": "Long vowels, silent-e and vowel teams",
+      "status": "draft",
+      "curriculum_version": "0.1.0-draft",
+      "prerequisites": [
+        "S02"
+      ],
+      "x_spec_description": "long vowels, silent-e và vowel teams.",
+      "x_origin": "Stage identity and description from Spec v1.0 section 2; English description is a PROPOSAL (translation).",
+      "x_prerequisite_enforcement": "recommended only; Spec section 14 defaults to open stages, no hard locking",
+      "x_authored_lesson_ids": [],
+      "x_planned_lesson_count": 12,
+      "x_approval": {
+        "state": "DRAFT",
+        "approved_by": null,
+        "origin": "AUTHORED_BY_CLAUDE_UNDER_PO_AUTHORIZATION (DR-001); not reviewed by a literacy expert"
+      }
+    },
+    {
+      "stage_id": "S04",
+      "title": "Stage 04",
+      "order": 4,
+      "description": "R-controlled vowels, diphthongs and syllables",
+      "status": "draft",
+      "curriculum_version": "0.1.0-draft",
+      "prerequisites": [
+        "S03"
+      ],
+      "x_spec_description": "r-controlled vowels, diphthongs và syllables.",
+      "x_origin": "Stage identity and description from Spec v1.0 section 2; English description is a PROPOSAL (translation).",
+      "x_prerequisite_enforcement": "recommended only; Spec section 14 defaults to open stages, no hard locking",
+      "x_authored_lesson_ids": [],
+      "x_planned_lesson_count": 12,
+      "x_approval": {
+        "state": "DRAFT",
+        "approved_by": null,
+        "origin": "AUTHORED_BY_CLAUDE_UNDER_PO_AUTHORIZATION (DR-001); not reviewed by a literacy expert"
+      }
+    },
+    {
+      "stage_id": "S05",
+      "title": "Stage 05",
+      "order": 5,
+      "description": "Spelling patterns, irregular words and morphology",
+      "status": "draft",
+      "curriculum_version": "0.1.0-draft",
+      "prerequisites": [
+        "S04"
+      ],
+      "x_spec_description": "spelling patterns, irregular words và morphology.",
+      "x_origin": "Stage identity and description from Spec v1.0 section 2; English description is a PROPOSAL (translation).",
+      "x_prerequisite_enforcement": "recommended only; Spec section 14 defaults to open stages, no hard locking",
+      "x_authored_lesson_ids": [],
+      "x_planned_lesson_count": 14,
+      "x_approval": {
+        "state": "DRAFT",
+        "approved_by": null,
+        "origin": "AUTHORED_BY_CLAUDE_UNDER_PO_AUTHORIZATION (DR-001); not reviewed by a literacy expert"
+      }
+    },
+    {
+      "stage_id": "S06",
+      "title": "Stage 06",
+      "order": 6,
+      "description": "Reading fluency, vocabulary and comprehension",
+      "status": "draft",
+      "curriculum_version": "0.1.0-draft",
+      "prerequisites": [
+        "S05"
+      ],
+      "x_spec_description": "reading fluency, vocabulary và comprehension.",
+      "x_origin": "Stage identity and description from Spec v1.0 section 2; English description is a PROPOSAL (translation).",
+      "x_prerequisite_enforcement": "recommended only; Spec section 14 defaults to open stages, no hard locking",
+      "x_authored_lesson_ids": [],
+      "x_planned_lesson_count": 12,
+      "x_approval": {
+        "state": "DRAFT",
+        "approved_by": null,
+        "origin": "AUTHORED_BY_CLAUDE_UNDER_PO_AUTHORIZATION (DR-001); not reviewed by a literacy expert"
+      }
+    },
+    {
+      "stage_id": "S07",
+      "title": "Stage 07",
+      "order": 7,
+      "description": "Independent writing, organization and editing",
+      "status": "draft",
+      "curriculum_version": "0.1.0-draft",
+      "prerequisites": [
+        "S06"
+      ],
+      "x_spec_description": "independent writing, organization và editing.",
+      "x_origin": "Stage identity and description from Spec v1.0 section 2; English description is a PROPOSAL (translation).",
+      "x_prerequisite_enforcement": "recommended only; Spec section 14 defaults to open stages, no hard locking",
+      "x_authored_lesson_ids": [],
+      "x_planned_lesson_count": 12,
+      "x_approval": {
+        "state": "DRAFT",
+        "approved_by": null,
+        "origin": "AUTHORED_BY_CLAUDE_UNDER_PO_AUTHORIZATION (DR-001); not reviewed by a literacy expert"
+      }
+    }
+  ]
+}

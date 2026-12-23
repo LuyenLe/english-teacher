@@ -1,0 +1,5386 @@
+{
+  "status": "draft",
+  "note": "Decodable word bank with grapheme-phoneme segmentation; decodable_from = first lesson in which every code is taught.",
+  "words": [
+    {
+      "word": "an",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "n",
+          "phoneme": "/n/"
+        }
+      ],
+      "decodable_from": "L01-02",
+      "problems": []
+    },
+    {
+      "word": "and",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "n",
+          "phoneme": "/n/"
+        },
+        {
+          "grapheme": "d",
+          "phoneme": "/d/"
+        }
+      ],
+      "decodable_from": "L01-02",
+      "problems": []
+    },
+    {
+      "word": "as",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "s",
+          "phoneme": "/z/"
+        }
+      ],
+      "decodable_from": "L01-07",
+      "problems": []
+    },
+    {
+      "word": "at",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "t",
+          "phoneme": "/t/"
+        }
+      ],
+      "decodable_from": "L01-01",
+      "problems": []
+    },
+    {
+      "word": "back",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "b",
+          "phoneme": "/b/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "ck",
+          "phoneme": "/k/"
+        }
+      ],
+      "decodable_from": "L02-02",
+      "problems": []
+    },
+    {
+      "word": "bad",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "b",
+          "phoneme": "/b/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "d",
+          "phoneme": "/d/"
+        }
+      ],
+      "decodable_from": "L01-05",
+      "problems": []
+    },
+    {
+      "word": "bag",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "b",
+          "phoneme": "/b/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "g",
+          "phoneme": "/ɡ/"
+        }
+      ],
+      "decodable_from": "L01-05",
+      "problems": []
+    },
+    {
+      "word": "bash",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "b",
+          "phoneme": "/b/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "sh",
+          "phoneme": "/ʃ/"
+        }
+      ],
+      "decodable_from": "L02-01",
+      "problems": []
+    },
+    {
+      "word": "bat",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "b",
+          "phoneme": "/b/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "t",
+          "phoneme": "/t/"
+        }
+      ],
+      "decodable_from": "L01-05",
+      "problems": []
+    },
+    {
+      "word": "bed",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "b",
+          "phoneme": "/b/"
+        },
+        {
+          "grapheme": "e",
+          "phoneme": "/ɛ/"
+        },
+        {
+          "grapheme": "d",
+          "phoneme": "/d/"
+        }
+      ],
+      "decodable_from": "L01-05",
+      "problems": []
+    },
+    {
+      "word": "beg",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "b",
+          "phoneme": "/b/"
+        },
+        {
+          "grapheme": "e",
+          "phoneme": "/ɛ/"
+        },
+        {
+          "grapheme": "g",
+          "phoneme": "/ɡ/"
+        }
+      ],
+      "decodable_from": "L01-05",
+      "problems": []
+    },
+    {
+      "word": "bell",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "b",
+          "phoneme": "/b/"
+        },
+        {
+          "grapheme": "e",
+          "phoneme": "/ɛ/"
+        },
+        {
+          "grapheme": "ll",
+          "phoneme": "/l/"
+        }
+      ],
+      "decodable_from": "L02-02",
+      "problems": []
+    },
+    {
+      "word": "ben",
+      "name": true,
+      "segmentation": [
+        {
+          "grapheme": "b",
+          "phoneme": "/b/"
+        },
+        {
+          "grapheme": "e",
+          "phoneme": "/ɛ/"
+        },
+        {
+          "grapheme": "n",
+          "phoneme": "/n/"
+        }
+      ],
+      "decodable_from": "L01-05",
+      "problems": []
+    },
+    {
+      "word": "bib",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "b",
+          "phoneme": "/b/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "b",
+          "phoneme": "/b/"
+        }
+      ],
+      "decodable_from": "L01-05",
+      "problems": []
+    },
+    {
+      "word": "big",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "b",
+          "phoneme": "/b/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "g",
+          "phoneme": "/ɡ/"
+        }
+      ],
+      "decodable_from": "L01-05",
+      "problems": []
+    },
+    {
+      "word": "bin",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "b",
+          "phoneme": "/b/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "n",
+          "phoneme": "/n/"
+        }
+      ],
+      "decodable_from": "L01-05",
+      "problems": []
+    },
+    {
+      "word": "bit",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "b",
+          "phoneme": "/b/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "t",
+          "phoneme": "/t/"
+        }
+      ],
+      "decodable_from": "L01-05",
+      "problems": []
+    },
+    {
+      "word": "bog",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "b",
+          "phoneme": "/b/"
+        },
+        {
+          "grapheme": "o",
+          "phoneme": "/ɑ/"
+        },
+        {
+          "grapheme": "g",
+          "phoneme": "/ɡ/"
+        }
+      ],
+      "decodable_from": "L01-05",
+      "problems": []
+    },
+    {
+      "word": "boss",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "b",
+          "phoneme": "/b/"
+        },
+        {
+          "grapheme": "o",
+          "phoneme": "/ɑ/"
+        },
+        {
+          "grapheme": "ss",
+          "phoneme": "/s/"
+        }
+      ],
+      "decodable_from": "L02-02",
+      "problems": []
+    },
+    {
+      "word": "box",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "b",
+          "phoneme": "/b/"
+        },
+        {
+          "grapheme": "o",
+          "phoneme": "/ɑ/"
+        },
+        {
+          "grapheme": "x",
+          "phoneme": "/ks/"
+        }
+      ],
+      "decodable_from": "L01-06",
+      "problems": []
+    },
+    {
+      "word": "bud",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "b",
+          "phoneme": "/b/"
+        },
+        {
+          "grapheme": "u",
+          "phoneme": "/ʌ/"
+        },
+        {
+          "grapheme": "d",
+          "phoneme": "/d/"
+        }
+      ],
+      "decodable_from": "L01-05",
+      "problems": []
+    },
+    {
+      "word": "bug",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "b",
+          "phoneme": "/b/"
+        },
+        {
+          "grapheme": "u",
+          "phoneme": "/ʌ/"
+        },
+        {
+          "grapheme": "g",
+          "phoneme": "/ɡ/"
+        }
+      ],
+      "decodable_from": "L01-05",
+      "problems": []
+    },
+    {
+      "word": "bun",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "b",
+          "phoneme": "/b/"
+        },
+        {
+          "grapheme": "u",
+          "phoneme": "/ʌ/"
+        },
+        {
+          "grapheme": "n",
+          "phoneme": "/n/"
+        }
+      ],
+      "decodable_from": "L01-05",
+      "problems": []
+    },
+    {
+      "word": "bus",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "b",
+          "phoneme": "/b/"
+        },
+        {
+          "grapheme": "u",
+          "phoneme": "/ʌ/"
+        },
+        {
+          "grapheme": "s",
+          "phoneme": "/s/"
+        }
+      ],
+      "decodable_from": "L01-05",
+      "problems": []
+    },
+    {
+      "word": "but",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "b",
+          "phoneme": "/b/"
+        },
+        {
+          "grapheme": "u",
+          "phoneme": "/ʌ/"
+        },
+        {
+          "grapheme": "t",
+          "phoneme": "/t/"
+        }
+      ],
+      "decodable_from": "L01-05",
+      "problems": []
+    },
+    {
+      "word": "buzz",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "b",
+          "phoneme": "/b/"
+        },
+        {
+          "grapheme": "u",
+          "phoneme": "/ʌ/"
+        },
+        {
+          "grapheme": "zz",
+          "phoneme": "/z/"
+        }
+      ],
+      "decodable_from": "L02-02",
+      "problems": []
+    },
+    {
+      "word": "cab",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "c",
+          "phoneme": "/k/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "b",
+          "phoneme": "/b/"
+        }
+      ],
+      "decodable_from": "L01-05",
+      "problems": []
+    },
+    {
+      "word": "can",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "c",
+          "phoneme": "/k/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "n",
+          "phoneme": "/n/"
+        }
+      ],
+      "decodable_from": "L01-03",
+      "problems": []
+    },
+    {
+      "word": "cap",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "c",
+          "phoneme": "/k/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "p",
+          "phoneme": "/p/"
+        }
+      ],
+      "decodable_from": "L01-03",
+      "problems": []
+    },
+    {
+      "word": "cash",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "c",
+          "phoneme": "/k/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "sh",
+          "phoneme": "/ʃ/"
+        }
+      ],
+      "decodable_from": "L02-01",
+      "problems": []
+    },
+    {
+      "word": "cat",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "c",
+          "phoneme": "/k/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "t",
+          "phoneme": "/t/"
+        }
+      ],
+      "decodable_from": "L01-03",
+      "problems": []
+    },
+    {
+      "word": "chad",
+      "name": true,
+      "segmentation": [
+        {
+          "grapheme": "ch",
+          "phoneme": "/tʃ/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "d",
+          "phoneme": "/d/"
+        }
+      ],
+      "decodable_from": "L02-01",
+      "problems": []
+    },
+    {
+      "word": "chap",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "ch",
+          "phoneme": "/tʃ/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "p",
+          "phoneme": "/p/"
+        }
+      ],
+      "decodable_from": "L02-01",
+      "problems": []
+    },
+    {
+      "word": "chat",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "ch",
+          "phoneme": "/tʃ/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "t",
+          "phoneme": "/t/"
+        }
+      ],
+      "decodable_from": "L02-01",
+      "problems": []
+    },
+    {
+      "word": "chin",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "ch",
+          "phoneme": "/tʃ/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "n",
+          "phoneme": "/n/"
+        }
+      ],
+      "decodable_from": "L02-01",
+      "problems": []
+    },
+    {
+      "word": "chip",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "ch",
+          "phoneme": "/tʃ/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "p",
+          "phoneme": "/p/"
+        }
+      ],
+      "decodable_from": "L02-01",
+      "problems": []
+    },
+    {
+      "word": "chop",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "ch",
+          "phoneme": "/tʃ/"
+        },
+        {
+          "grapheme": "o",
+          "phoneme": "/ɑ/"
+        },
+        {
+          "grapheme": "p",
+          "phoneme": "/p/"
+        }
+      ],
+      "decodable_from": "L02-01",
+      "problems": []
+    },
+    {
+      "word": "chum",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "ch",
+          "phoneme": "/tʃ/"
+        },
+        {
+          "grapheme": "u",
+          "phoneme": "/ʌ/"
+        },
+        {
+          "grapheme": "m",
+          "phoneme": "/m/"
+        }
+      ],
+      "decodable_from": "L02-01",
+      "problems": []
+    },
+    {
+      "word": "cob",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "c",
+          "phoneme": "/k/"
+        },
+        {
+          "grapheme": "o",
+          "phoneme": "/ɑ/"
+        },
+        {
+          "grapheme": "b",
+          "phoneme": "/b/"
+        }
+      ],
+      "decodable_from": "L01-05",
+      "problems": []
+    },
+    {
+      "word": "cod",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "c",
+          "phoneme": "/k/"
+        },
+        {
+          "grapheme": "o",
+          "phoneme": "/ɑ/"
+        },
+        {
+          "grapheme": "d",
+          "phoneme": "/d/"
+        }
+      ],
+      "decodable_from": "L01-03",
+      "problems": []
+    },
+    {
+      "word": "cog",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "c",
+          "phoneme": "/k/"
+        },
+        {
+          "grapheme": "o",
+          "phoneme": "/ɑ/"
+        },
+        {
+          "grapheme": "g",
+          "phoneme": "/ɡ/"
+        }
+      ],
+      "decodable_from": "L01-03",
+      "problems": []
+    },
+    {
+      "word": "cop",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "c",
+          "phoneme": "/k/"
+        },
+        {
+          "grapheme": "o",
+          "phoneme": "/ɑ/"
+        },
+        {
+          "grapheme": "p",
+          "phoneme": "/p/"
+        }
+      ],
+      "decodable_from": "L01-03",
+      "problems": []
+    },
+    {
+      "word": "cot",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "c",
+          "phoneme": "/k/"
+        },
+        {
+          "grapheme": "o",
+          "phoneme": "/ɑ/"
+        },
+        {
+          "grapheme": "t",
+          "phoneme": "/t/"
+        }
+      ],
+      "decodable_from": "L01-03",
+      "problems": []
+    },
+    {
+      "word": "cub",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "c",
+          "phoneme": "/k/"
+        },
+        {
+          "grapheme": "u",
+          "phoneme": "/ʌ/"
+        },
+        {
+          "grapheme": "b",
+          "phoneme": "/b/"
+        }
+      ],
+      "decodable_from": "L01-05",
+      "problems": []
+    },
+    {
+      "word": "cuff",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "c",
+          "phoneme": "/k/"
+        },
+        {
+          "grapheme": "u",
+          "phoneme": "/ʌ/"
+        },
+        {
+          "grapheme": "ff",
+          "phoneme": "/f/"
+        }
+      ],
+      "decodable_from": "L02-02",
+      "problems": []
+    },
+    {
+      "word": "cup",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "c",
+          "phoneme": "/k/"
+        },
+        {
+          "grapheme": "u",
+          "phoneme": "/ʌ/"
+        },
+        {
+          "grapheme": "p",
+          "phoneme": "/p/"
+        }
+      ],
+      "decodable_from": "L01-04",
+      "problems": []
+    },
+    {
+      "word": "cut",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "c",
+          "phoneme": "/k/"
+        },
+        {
+          "grapheme": "u",
+          "phoneme": "/ʌ/"
+        },
+        {
+          "grapheme": "t",
+          "phoneme": "/t/"
+        }
+      ],
+      "decodable_from": "L01-04",
+      "problems": []
+    },
+    {
+      "word": "dad",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "d",
+          "phoneme": "/d/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "d",
+          "phoneme": "/d/"
+        }
+      ],
+      "decodable_from": "L01-02",
+      "problems": []
+    },
+    {
+      "word": "dan",
+      "name": true,
+      "segmentation": [
+        {
+          "grapheme": "d",
+          "phoneme": "/d/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "n",
+          "phoneme": "/n/"
+        }
+      ],
+      "decodable_from": "L01-02",
+      "problems": []
+    },
+    {
+      "word": "dash",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "d",
+          "phoneme": "/d/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "sh",
+          "phoneme": "/ʃ/"
+        }
+      ],
+      "decodable_from": "L02-01",
+      "problems": []
+    },
+    {
+      "word": "deck",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "d",
+          "phoneme": "/d/"
+        },
+        {
+          "grapheme": "e",
+          "phoneme": "/ɛ/"
+        },
+        {
+          "grapheme": "ck",
+          "phoneme": "/k/"
+        }
+      ],
+      "decodable_from": "L02-02",
+      "problems": []
+    },
+    {
+      "word": "den",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "d",
+          "phoneme": "/d/"
+        },
+        {
+          "grapheme": "e",
+          "phoneme": "/ɛ/"
+        },
+        {
+          "grapheme": "n",
+          "phoneme": "/n/"
+        }
+      ],
+      "decodable_from": "L01-04",
+      "problems": []
+    },
+    {
+      "word": "did",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "d",
+          "phoneme": "/d/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "d",
+          "phoneme": "/d/"
+        }
+      ],
+      "decodable_from": "L01-02",
+      "problems": []
+    },
+    {
+      "word": "dig",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "d",
+          "phoneme": "/d/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "g",
+          "phoneme": "/ɡ/"
+        }
+      ],
+      "decodable_from": "L01-03",
+      "problems": []
+    },
+    {
+      "word": "dim",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "d",
+          "phoneme": "/d/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "m",
+          "phoneme": "/m/"
+        }
+      ],
+      "decodable_from": "L01-02",
+      "problems": []
+    },
+    {
+      "word": "din",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "d",
+          "phoneme": "/d/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "n",
+          "phoneme": "/n/"
+        }
+      ],
+      "decodable_from": "L01-02",
+      "problems": []
+    },
+    {
+      "word": "dip",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "d",
+          "phoneme": "/d/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "p",
+          "phoneme": "/p/"
+        }
+      ],
+      "decodable_from": "L01-02",
+      "problems": []
+    },
+    {
+      "word": "dish",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "d",
+          "phoneme": "/d/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "sh",
+          "phoneme": "/ʃ/"
+        }
+      ],
+      "decodable_from": "L02-01",
+      "problems": []
+    },
+    {
+      "word": "dock",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "d",
+          "phoneme": "/d/"
+        },
+        {
+          "grapheme": "o",
+          "phoneme": "/ɑ/"
+        },
+        {
+          "grapheme": "ck",
+          "phoneme": "/k/"
+        }
+      ],
+      "decodable_from": "L02-02",
+      "problems": []
+    },
+    {
+      "word": "dog",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "d",
+          "phoneme": "/d/"
+        },
+        {
+          "grapheme": "o",
+          "phoneme": "/ɑ/"
+        },
+        {
+          "grapheme": "g",
+          "phoneme": "/ɡ/"
+        }
+      ],
+      "decodable_from": "L01-03",
+      "problems": []
+    },
+    {
+      "word": "doll",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "d",
+          "phoneme": "/d/"
+        },
+        {
+          "grapheme": "o",
+          "phoneme": "/ɑ/"
+        },
+        {
+          "grapheme": "ll",
+          "phoneme": "/l/"
+        }
+      ],
+      "decodable_from": "L02-02",
+      "problems": []
+    },
+    {
+      "word": "dot",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "d",
+          "phoneme": "/d/"
+        },
+        {
+          "grapheme": "o",
+          "phoneme": "/ɑ/"
+        },
+        {
+          "grapheme": "t",
+          "phoneme": "/t/"
+        }
+      ],
+      "decodable_from": "L01-03",
+      "problems": []
+    },
+    {
+      "word": "duck",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "d",
+          "phoneme": "/d/"
+        },
+        {
+          "grapheme": "u",
+          "phoneme": "/ʌ/"
+        },
+        {
+          "grapheme": "ck",
+          "phoneme": "/k/"
+        }
+      ],
+      "decodable_from": "L02-02",
+      "problems": []
+    },
+    {
+      "word": "dug",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "d",
+          "phoneme": "/d/"
+        },
+        {
+          "grapheme": "u",
+          "phoneme": "/ʌ/"
+        },
+        {
+          "grapheme": "g",
+          "phoneme": "/ɡ/"
+        }
+      ],
+      "decodable_from": "L01-04",
+      "problems": []
+    },
+    {
+      "word": "dull",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "d",
+          "phoneme": "/d/"
+        },
+        {
+          "grapheme": "u",
+          "phoneme": "/ʌ/"
+        },
+        {
+          "grapheme": "ll",
+          "phoneme": "/l/"
+        }
+      ],
+      "decodable_from": "L02-02",
+      "problems": []
+    },
+    {
+      "word": "fan",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "f",
+          "phoneme": "/f/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "n",
+          "phoneme": "/n/"
+        }
+      ],
+      "decodable_from": "L01-05",
+      "problems": []
+    },
+    {
+      "word": "fat",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "f",
+          "phoneme": "/f/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "t",
+          "phoneme": "/t/"
+        }
+      ],
+      "decodable_from": "L01-05",
+      "problems": []
+    },
+    {
+      "word": "fax",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "f",
+          "phoneme": "/f/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "x",
+          "phoneme": "/ks/"
+        }
+      ],
+      "decodable_from": "L01-06",
+      "problems": []
+    },
+    {
+      "word": "fed",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "f",
+          "phoneme": "/f/"
+        },
+        {
+          "grapheme": "e",
+          "phoneme": "/ɛ/"
+        },
+        {
+          "grapheme": "d",
+          "phoneme": "/d/"
+        }
+      ],
+      "decodable_from": "L01-05",
+      "problems": []
+    },
+    {
+      "word": "fell",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "f",
+          "phoneme": "/f/"
+        },
+        {
+          "grapheme": "e",
+          "phoneme": "/ɛ/"
+        },
+        {
+          "grapheme": "ll",
+          "phoneme": "/l/"
+        }
+      ],
+      "decodable_from": "L02-02",
+      "problems": []
+    },
+    {
+      "word": "fig",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "f",
+          "phoneme": "/f/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "g",
+          "phoneme": "/ɡ/"
+        }
+      ],
+      "decodable_from": "L01-05",
+      "problems": []
+    },
+    {
+      "word": "fill",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "f",
+          "phoneme": "/f/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "ll",
+          "phoneme": "/l/"
+        }
+      ],
+      "decodable_from": "L02-02",
+      "problems": []
+    },
+    {
+      "word": "fin",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "f",
+          "phoneme": "/f/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "n",
+          "phoneme": "/n/"
+        }
+      ],
+      "decodable_from": "L01-05",
+      "problems": []
+    },
+    {
+      "word": "fish",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "f",
+          "phoneme": "/f/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "sh",
+          "phoneme": "/ʃ/"
+        }
+      ],
+      "decodable_from": "L02-01",
+      "problems": []
+    },
+    {
+      "word": "fit",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "f",
+          "phoneme": "/f/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "t",
+          "phoneme": "/t/"
+        }
+      ],
+      "decodable_from": "L01-05",
+      "problems": []
+    },
+    {
+      "word": "fix",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "f",
+          "phoneme": "/f/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "x",
+          "phoneme": "/ks/"
+        }
+      ],
+      "decodable_from": "L01-06",
+      "problems": []
+    },
+    {
+      "word": "fizz",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "f",
+          "phoneme": "/f/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "zz",
+          "phoneme": "/z/"
+        }
+      ],
+      "decodable_from": "L02-02",
+      "problems": []
+    },
+    {
+      "word": "fog",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "f",
+          "phoneme": "/f/"
+        },
+        {
+          "grapheme": "o",
+          "phoneme": "/ɑ/"
+        },
+        {
+          "grapheme": "g",
+          "phoneme": "/ɡ/"
+        }
+      ],
+      "decodable_from": "L01-05",
+      "problems": []
+    },
+    {
+      "word": "fox",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "f",
+          "phoneme": "/f/"
+        },
+        {
+          "grapheme": "o",
+          "phoneme": "/ɑ/"
+        },
+        {
+          "grapheme": "x",
+          "phoneme": "/ks/"
+        }
+      ],
+      "decodable_from": "L01-06",
+      "problems": []
+    },
+    {
+      "word": "fun",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "f",
+          "phoneme": "/f/"
+        },
+        {
+          "grapheme": "u",
+          "phoneme": "/ʌ/"
+        },
+        {
+          "grapheme": "n",
+          "phoneme": "/n/"
+        }
+      ],
+      "decodable_from": "L01-05",
+      "problems": []
+    },
+    {
+      "word": "fuss",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "f",
+          "phoneme": "/f/"
+        },
+        {
+          "grapheme": "u",
+          "phoneme": "/ʌ/"
+        },
+        {
+          "grapheme": "ss",
+          "phoneme": "/s/"
+        }
+      ],
+      "decodable_from": "L02-02",
+      "problems": []
+    },
+    {
+      "word": "gap",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "g",
+          "phoneme": "/ɡ/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "p",
+          "phoneme": "/p/"
+        }
+      ],
+      "decodable_from": "L01-03",
+      "problems": []
+    },
+    {
+      "word": "gas",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "g",
+          "phoneme": "/ɡ/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "s",
+          "phoneme": "/s/"
+        }
+      ],
+      "decodable_from": "L01-03",
+      "problems": []
+    },
+    {
+      "word": "get",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "g",
+          "phoneme": "/ɡ/"
+        },
+        {
+          "grapheme": "e",
+          "phoneme": "/ɛ/"
+        },
+        {
+          "grapheme": "t",
+          "phoneme": "/t/"
+        }
+      ],
+      "decodable_from": "L01-04",
+      "problems": []
+    },
+    {
+      "word": "got",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "g",
+          "phoneme": "/ɡ/"
+        },
+        {
+          "grapheme": "o",
+          "phoneme": "/ɑ/"
+        },
+        {
+          "grapheme": "t",
+          "phoneme": "/t/"
+        }
+      ],
+      "decodable_from": "L01-03",
+      "problems": []
+    },
+    {
+      "word": "gull",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "g",
+          "phoneme": "/ɡ/"
+        },
+        {
+          "grapheme": "u",
+          "phoneme": "/ʌ/"
+        },
+        {
+          "grapheme": "ll",
+          "phoneme": "/l/"
+        }
+      ],
+      "decodable_from": "L02-02",
+      "problems": []
+    },
+    {
+      "word": "gum",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "g",
+          "phoneme": "/ɡ/"
+        },
+        {
+          "grapheme": "u",
+          "phoneme": "/ʌ/"
+        },
+        {
+          "grapheme": "m",
+          "phoneme": "/m/"
+        }
+      ],
+      "decodable_from": "L01-04",
+      "problems": []
+    },
+    {
+      "word": "gun",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "g",
+          "phoneme": "/ɡ/"
+        },
+        {
+          "grapheme": "u",
+          "phoneme": "/ʌ/"
+        },
+        {
+          "grapheme": "n",
+          "phoneme": "/n/"
+        }
+      ],
+      "decodable_from": "L01-04",
+      "problems": []
+    },
+    {
+      "word": "had",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "h",
+          "phoneme": "/h/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "d",
+          "phoneme": "/d/"
+        }
+      ],
+      "decodable_from": "L01-04",
+      "problems": []
+    },
+    {
+      "word": "ham",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "h",
+          "phoneme": "/h/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "m",
+          "phoneme": "/m/"
+        }
+      ],
+      "decodable_from": "L01-04",
+      "problems": []
+    },
+    {
+      "word": "has",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "h",
+          "phoneme": "/h/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "s",
+          "phoneme": "/z/"
+        }
+      ],
+      "decodable_from": "L01-07",
+      "problems": []
+    },
+    {
+      "word": "hat",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "h",
+          "phoneme": "/h/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "t",
+          "phoneme": "/t/"
+        }
+      ],
+      "decodable_from": "L01-04",
+      "problems": []
+    },
+    {
+      "word": "hen",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "h",
+          "phoneme": "/h/"
+        },
+        {
+          "grapheme": "e",
+          "phoneme": "/ɛ/"
+        },
+        {
+          "grapheme": "n",
+          "phoneme": "/n/"
+        }
+      ],
+      "decodable_from": "L01-04",
+      "problems": []
+    },
+    {
+      "word": "hid",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "h",
+          "phoneme": "/h/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "d",
+          "phoneme": "/d/"
+        }
+      ],
+      "decodable_from": "L01-04",
+      "problems": []
+    },
+    {
+      "word": "hill",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "h",
+          "phoneme": "/h/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "ll",
+          "phoneme": "/l/"
+        }
+      ],
+      "decodable_from": "L02-02",
+      "problems": []
+    },
+    {
+      "word": "him",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "h",
+          "phoneme": "/h/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "m",
+          "phoneme": "/m/"
+        }
+      ],
+      "decodable_from": "L01-04",
+      "problems": []
+    },
+    {
+      "word": "hip",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "h",
+          "phoneme": "/h/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "p",
+          "phoneme": "/p/"
+        }
+      ],
+      "decodable_from": "L01-04",
+      "problems": []
+    },
+    {
+      "word": "his",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "h",
+          "phoneme": "/h/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "s",
+          "phoneme": "/z/"
+        }
+      ],
+      "decodable_from": "L01-07",
+      "problems": []
+    },
+    {
+      "word": "hiss",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "h",
+          "phoneme": "/h/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "ss",
+          "phoneme": "/s/"
+        }
+      ],
+      "decodable_from": "L02-02",
+      "problems": []
+    },
+    {
+      "word": "hit",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "h",
+          "phoneme": "/h/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "t",
+          "phoneme": "/t/"
+        }
+      ],
+      "decodable_from": "L01-04",
+      "problems": []
+    },
+    {
+      "word": "hop",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "h",
+          "phoneme": "/h/"
+        },
+        {
+          "grapheme": "o",
+          "phoneme": "/ɑ/"
+        },
+        {
+          "grapheme": "p",
+          "phoneme": "/p/"
+        }
+      ],
+      "decodable_from": "L01-04",
+      "problems": []
+    },
+    {
+      "word": "hot",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "h",
+          "phoneme": "/h/"
+        },
+        {
+          "grapheme": "o",
+          "phoneme": "/ɑ/"
+        },
+        {
+          "grapheme": "t",
+          "phoneme": "/t/"
+        }
+      ],
+      "decodable_from": "L01-04",
+      "problems": []
+    },
+    {
+      "word": "huff",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "h",
+          "phoneme": "/h/"
+        },
+        {
+          "grapheme": "u",
+          "phoneme": "/ʌ/"
+        },
+        {
+          "grapheme": "ff",
+          "phoneme": "/f/"
+        }
+      ],
+      "decodable_from": "L02-02",
+      "problems": []
+    },
+    {
+      "word": "hug",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "h",
+          "phoneme": "/h/"
+        },
+        {
+          "grapheme": "u",
+          "phoneme": "/ʌ/"
+        },
+        {
+          "grapheme": "g",
+          "phoneme": "/ɡ/"
+        }
+      ],
+      "decodable_from": "L01-04",
+      "problems": []
+    },
+    {
+      "word": "hull",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "h",
+          "phoneme": "/h/"
+        },
+        {
+          "grapheme": "u",
+          "phoneme": "/ʌ/"
+        },
+        {
+          "grapheme": "ll",
+          "phoneme": "/l/"
+        }
+      ],
+      "decodable_from": "L02-02",
+      "problems": []
+    },
+    {
+      "word": "hum",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "h",
+          "phoneme": "/h/"
+        },
+        {
+          "grapheme": "u",
+          "phoneme": "/ʌ/"
+        },
+        {
+          "grapheme": "m",
+          "phoneme": "/m/"
+        }
+      ],
+      "decodable_from": "L01-04",
+      "problems": []
+    },
+    {
+      "word": "hush",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "h",
+          "phoneme": "/h/"
+        },
+        {
+          "grapheme": "u",
+          "phoneme": "/ʌ/"
+        },
+        {
+          "grapheme": "sh",
+          "phoneme": "/ʃ/"
+        }
+      ],
+      "decodable_from": "L02-01",
+      "problems": []
+    },
+    {
+      "word": "hut",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "h",
+          "phoneme": "/h/"
+        },
+        {
+          "grapheme": "u",
+          "phoneme": "/ʌ/"
+        },
+        {
+          "grapheme": "t",
+          "phoneme": "/t/"
+        }
+      ],
+      "decodable_from": "L01-04",
+      "problems": []
+    },
+    {
+      "word": "in",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "n",
+          "phoneme": "/n/"
+        }
+      ],
+      "decodable_from": "L01-02",
+      "problems": []
+    },
+    {
+      "word": "is",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "s",
+          "phoneme": "/z/"
+        }
+      ],
+      "decodable_from": "L01-07",
+      "problems": []
+    },
+    {
+      "word": "it",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "t",
+          "phoneme": "/t/"
+        }
+      ],
+      "decodable_from": "L01-02",
+      "problems": []
+    },
+    {
+      "word": "jab",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "j",
+          "phoneme": "/dʒ/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "b",
+          "phoneme": "/b/"
+        }
+      ],
+      "decodable_from": "L01-05",
+      "problems": []
+    },
+    {
+      "word": "jack",
+      "name": true,
+      "segmentation": [
+        {
+          "grapheme": "j",
+          "phoneme": "/dʒ/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "ck",
+          "phoneme": "/k/"
+        }
+      ],
+      "decodable_from": "L02-02",
+      "problems": []
+    },
+    {
+      "word": "jam",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "j",
+          "phoneme": "/dʒ/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "m",
+          "phoneme": "/m/"
+        }
+      ],
+      "decodable_from": "L01-05",
+      "problems": []
+    },
+    {
+      "word": "jazz",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "j",
+          "phoneme": "/dʒ/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "zz",
+          "phoneme": "/z/"
+        }
+      ],
+      "decodable_from": "L02-02",
+      "problems": []
+    },
+    {
+      "word": "jen",
+      "name": true,
+      "segmentation": [
+        {
+          "grapheme": "j",
+          "phoneme": "/dʒ/"
+        },
+        {
+          "grapheme": "e",
+          "phoneme": "/ɛ/"
+        },
+        {
+          "grapheme": "n",
+          "phoneme": "/n/"
+        }
+      ],
+      "decodable_from": "L01-05",
+      "problems": []
+    },
+    {
+      "word": "jess",
+      "name": true,
+      "segmentation": [
+        {
+          "grapheme": "j",
+          "phoneme": "/dʒ/"
+        },
+        {
+          "grapheme": "e",
+          "phoneme": "/ɛ/"
+        },
+        {
+          "grapheme": "ss",
+          "phoneme": "/s/"
+        }
+      ],
+      "decodable_from": "L02-02",
+      "problems": []
+    },
+    {
+      "word": "jet",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "j",
+          "phoneme": "/dʒ/"
+        },
+        {
+          "grapheme": "e",
+          "phoneme": "/ɛ/"
+        },
+        {
+          "grapheme": "t",
+          "phoneme": "/t/"
+        }
+      ],
+      "decodable_from": "L01-05",
+      "problems": []
+    },
+    {
+      "word": "jig",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "j",
+          "phoneme": "/dʒ/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "g",
+          "phoneme": "/ɡ/"
+        }
+      ],
+      "decodable_from": "L01-05",
+      "problems": []
+    },
+    {
+      "word": "jim",
+      "name": true,
+      "segmentation": [
+        {
+          "grapheme": "j",
+          "phoneme": "/dʒ/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "m",
+          "phoneme": "/m/"
+        }
+      ],
+      "decodable_from": "L01-05",
+      "problems": []
+    },
+    {
+      "word": "job",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "j",
+          "phoneme": "/dʒ/"
+        },
+        {
+          "grapheme": "o",
+          "phoneme": "/ɑ/"
+        },
+        {
+          "grapheme": "b",
+          "phoneme": "/b/"
+        }
+      ],
+      "decodable_from": "L01-05",
+      "problems": []
+    },
+    {
+      "word": "jog",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "j",
+          "phoneme": "/dʒ/"
+        },
+        {
+          "grapheme": "o",
+          "phoneme": "/ɑ/"
+        },
+        {
+          "grapheme": "g",
+          "phoneme": "/ɡ/"
+        }
+      ],
+      "decodable_from": "L01-05",
+      "problems": []
+    },
+    {
+      "word": "jot",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "j",
+          "phoneme": "/dʒ/"
+        },
+        {
+          "grapheme": "o",
+          "phoneme": "/ɑ/"
+        },
+        {
+          "grapheme": "t",
+          "phoneme": "/t/"
+        }
+      ],
+      "decodable_from": "L01-05",
+      "problems": []
+    },
+    {
+      "word": "jug",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "j",
+          "phoneme": "/dʒ/"
+        },
+        {
+          "grapheme": "u",
+          "phoneme": "/ʌ/"
+        },
+        {
+          "grapheme": "g",
+          "phoneme": "/ɡ/"
+        }
+      ],
+      "decodable_from": "L01-05",
+      "problems": []
+    },
+    {
+      "word": "keg",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "k",
+          "phoneme": "/k/"
+        },
+        {
+          "grapheme": "e",
+          "phoneme": "/ɛ/"
+        },
+        {
+          "grapheme": "g",
+          "phoneme": "/ɡ/"
+        }
+      ],
+      "decodable_from": "L01-04",
+      "problems": []
+    },
+    {
+      "word": "kick",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "k",
+          "phoneme": "/k/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "ck",
+          "phoneme": "/k/"
+        }
+      ],
+      "decodable_from": "L02-02",
+      "problems": []
+    },
+    {
+      "word": "kid",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "k",
+          "phoneme": "/k/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "d",
+          "phoneme": "/d/"
+        }
+      ],
+      "decodable_from": "L01-03",
+      "problems": []
+    },
+    {
+      "word": "kin",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "k",
+          "phoneme": "/k/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "n",
+          "phoneme": "/n/"
+        }
+      ],
+      "decodable_from": "L01-03",
+      "problems": []
+    },
+    {
+      "word": "kiss",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "k",
+          "phoneme": "/k/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "ss",
+          "phoneme": "/s/"
+        }
+      ],
+      "decodable_from": "L02-02",
+      "problems": []
+    },
+    {
+      "word": "kit",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "k",
+          "phoneme": "/k/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "t",
+          "phoneme": "/t/"
+        }
+      ],
+      "decodable_from": "L01-03",
+      "problems": []
+    },
+    {
+      "word": "lab",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "l",
+          "phoneme": "/l/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "b",
+          "phoneme": "/b/"
+        }
+      ],
+      "decodable_from": "L01-05",
+      "problems": []
+    },
+    {
+      "word": "lad",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "l",
+          "phoneme": "/l/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "d",
+          "phoneme": "/d/"
+        }
+      ],
+      "decodable_from": "L01-05",
+      "problems": []
+    },
+    {
+      "word": "lag",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "l",
+          "phoneme": "/l/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "g",
+          "phoneme": "/ɡ/"
+        }
+      ],
+      "decodable_from": "L01-05",
+      "problems": []
+    },
+    {
+      "word": "lap",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "l",
+          "phoneme": "/l/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "p",
+          "phoneme": "/p/"
+        }
+      ],
+      "decodable_from": "L01-05",
+      "problems": []
+    },
+    {
+      "word": "leg",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "l",
+          "phoneme": "/l/"
+        },
+        {
+          "grapheme": "e",
+          "phoneme": "/ɛ/"
+        },
+        {
+          "grapheme": "g",
+          "phoneme": "/ɡ/"
+        }
+      ],
+      "decodable_from": "L01-05",
+      "problems": []
+    },
+    {
+      "word": "less",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "l",
+          "phoneme": "/l/"
+        },
+        {
+          "grapheme": "e",
+          "phoneme": "/ɛ/"
+        },
+        {
+          "grapheme": "ss",
+          "phoneme": "/s/"
+        }
+      ],
+      "decodable_from": "L02-02",
+      "problems": []
+    },
+    {
+      "word": "let",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "l",
+          "phoneme": "/l/"
+        },
+        {
+          "grapheme": "e",
+          "phoneme": "/ɛ/"
+        },
+        {
+          "grapheme": "t",
+          "phoneme": "/t/"
+        }
+      ],
+      "decodable_from": "L01-05",
+      "problems": []
+    },
+    {
+      "word": "lid",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "l",
+          "phoneme": "/l/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "d",
+          "phoneme": "/d/"
+        }
+      ],
+      "decodable_from": "L01-05",
+      "problems": []
+    },
+    {
+      "word": "lip",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "l",
+          "phoneme": "/l/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "p",
+          "phoneme": "/p/"
+        }
+      ],
+      "decodable_from": "L01-05",
+      "problems": []
+    },
+    {
+      "word": "lit",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "l",
+          "phoneme": "/l/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "t",
+          "phoneme": "/t/"
+        }
+      ],
+      "decodable_from": "L01-05",
+      "problems": []
+    },
+    {
+      "word": "lock",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "l",
+          "phoneme": "/l/"
+        },
+        {
+          "grapheme": "o",
+          "phoneme": "/ɑ/"
+        },
+        {
+          "grapheme": "ck",
+          "phoneme": "/k/"
+        }
+      ],
+      "decodable_from": "L02-02",
+      "problems": []
+    },
+    {
+      "word": "log",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "l",
+          "phoneme": "/l/"
+        },
+        {
+          "grapheme": "o",
+          "phoneme": "/ɑ/"
+        },
+        {
+          "grapheme": "g",
+          "phoneme": "/ɡ/"
+        }
+      ],
+      "decodable_from": "L01-05",
+      "problems": []
+    },
+    {
+      "word": "loss",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "l",
+          "phoneme": "/l/"
+        },
+        {
+          "grapheme": "o",
+          "phoneme": "/ɑ/"
+        },
+        {
+          "grapheme": "ss",
+          "phoneme": "/s/"
+        }
+      ],
+      "decodable_from": "L02-02",
+      "problems": []
+    },
+    {
+      "word": "lot",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "l",
+          "phoneme": "/l/"
+        },
+        {
+          "grapheme": "o",
+          "phoneme": "/ɑ/"
+        },
+        {
+          "grapheme": "t",
+          "phoneme": "/t/"
+        }
+      ],
+      "decodable_from": "L01-05",
+      "problems": []
+    },
+    {
+      "word": "luck",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "l",
+          "phoneme": "/l/"
+        },
+        {
+          "grapheme": "u",
+          "phoneme": "/ʌ/"
+        },
+        {
+          "grapheme": "ck",
+          "phoneme": "/k/"
+        }
+      ],
+      "decodable_from": "L02-02",
+      "problems": []
+    },
+    {
+      "word": "mad",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "m",
+          "phoneme": "/m/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "d",
+          "phoneme": "/d/"
+        }
+      ],
+      "decodable_from": "L01-02",
+      "problems": []
+    },
+    {
+      "word": "man",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "m",
+          "phoneme": "/m/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "n",
+          "phoneme": "/n/"
+        }
+      ],
+      "decodable_from": "L01-02",
+      "problems": []
+    },
+    {
+      "word": "map",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "m",
+          "phoneme": "/m/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "p",
+          "phoneme": "/p/"
+        }
+      ],
+      "decodable_from": "L01-02",
+      "problems": []
+    },
+    {
+      "word": "mash",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "m",
+          "phoneme": "/m/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "sh",
+          "phoneme": "/ʃ/"
+        }
+      ],
+      "decodable_from": "L02-01",
+      "problems": []
+    },
+    {
+      "word": "mass",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "m",
+          "phoneme": "/m/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "ss",
+          "phoneme": "/s/"
+        }
+      ],
+      "decodable_from": "L02-02",
+      "problems": []
+    },
+    {
+      "word": "mat",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "m",
+          "phoneme": "/m/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "t",
+          "phoneme": "/t/"
+        }
+      ],
+      "decodable_from": "L01-02",
+      "problems": []
+    },
+    {
+      "word": "men",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "m",
+          "phoneme": "/m/"
+        },
+        {
+          "grapheme": "e",
+          "phoneme": "/ɛ/"
+        },
+        {
+          "grapheme": "n",
+          "phoneme": "/n/"
+        }
+      ],
+      "decodable_from": "L01-04",
+      "problems": []
+    },
+    {
+      "word": "mess",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "m",
+          "phoneme": "/m/"
+        },
+        {
+          "grapheme": "e",
+          "phoneme": "/ɛ/"
+        },
+        {
+          "grapheme": "ss",
+          "phoneme": "/s/"
+        }
+      ],
+      "decodable_from": "L02-02",
+      "problems": []
+    },
+    {
+      "word": "mill",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "m",
+          "phoneme": "/m/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "ll",
+          "phoneme": "/l/"
+        }
+      ],
+      "decodable_from": "L02-02",
+      "problems": []
+    },
+    {
+      "word": "miss",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "m",
+          "phoneme": "/m/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "ss",
+          "phoneme": "/s/"
+        }
+      ],
+      "decodable_from": "L02-02",
+      "problems": []
+    },
+    {
+      "word": "mix",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "m",
+          "phoneme": "/m/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "x",
+          "phoneme": "/ks/"
+        }
+      ],
+      "decodable_from": "L01-06",
+      "problems": []
+    },
+    {
+      "word": "mom",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "m",
+          "phoneme": "/m/"
+        },
+        {
+          "grapheme": "o",
+          "phoneme": "/ɑ/"
+        },
+        {
+          "grapheme": "m",
+          "phoneme": "/m/"
+        }
+      ],
+      "decodable_from": "L01-03",
+      "problems": []
+    },
+    {
+      "word": "mop",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "m",
+          "phoneme": "/m/"
+        },
+        {
+          "grapheme": "o",
+          "phoneme": "/ɑ/"
+        },
+        {
+          "grapheme": "p",
+          "phoneme": "/p/"
+        }
+      ],
+      "decodable_from": "L01-03",
+      "problems": []
+    },
+    {
+      "word": "moss",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "m",
+          "phoneme": "/m/"
+        },
+        {
+          "grapheme": "o",
+          "phoneme": "/ɑ/"
+        },
+        {
+          "grapheme": "ss",
+          "phoneme": "/s/"
+        }
+      ],
+      "decodable_from": "L02-02",
+      "problems": []
+    },
+    {
+      "word": "much",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "m",
+          "phoneme": "/m/"
+        },
+        {
+          "grapheme": "u",
+          "phoneme": "/ʌ/"
+        },
+        {
+          "grapheme": "ch",
+          "phoneme": "/tʃ/"
+        }
+      ],
+      "decodable_from": "L02-01",
+      "problems": []
+    },
+    {
+      "word": "mud",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "m",
+          "phoneme": "/m/"
+        },
+        {
+          "grapheme": "u",
+          "phoneme": "/ʌ/"
+        },
+        {
+          "grapheme": "d",
+          "phoneme": "/d/"
+        }
+      ],
+      "decodable_from": "L01-04",
+      "problems": []
+    },
+    {
+      "word": "mug",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "m",
+          "phoneme": "/m/"
+        },
+        {
+          "grapheme": "u",
+          "phoneme": "/ʌ/"
+        },
+        {
+          "grapheme": "g",
+          "phoneme": "/ɡ/"
+        }
+      ],
+      "decodable_from": "L01-04",
+      "problems": []
+    },
+    {
+      "word": "nap",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "n",
+          "phoneme": "/n/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "p",
+          "phoneme": "/p/"
+        }
+      ],
+      "decodable_from": "L01-02",
+      "problems": []
+    },
+    {
+      "word": "nat",
+      "name": true,
+      "segmentation": [
+        {
+          "grapheme": "n",
+          "phoneme": "/n/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "t",
+          "phoneme": "/t/"
+        }
+      ],
+      "decodable_from": "L01-02",
+      "problems": []
+    },
+    {
+      "word": "neck",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "n",
+          "phoneme": "/n/"
+        },
+        {
+          "grapheme": "e",
+          "phoneme": "/ɛ/"
+        },
+        {
+          "grapheme": "ck",
+          "phoneme": "/k/"
+        }
+      ],
+      "decodable_from": "L02-02",
+      "problems": []
+    },
+    {
+      "word": "net",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "n",
+          "phoneme": "/n/"
+        },
+        {
+          "grapheme": "e",
+          "phoneme": "/ɛ/"
+        },
+        {
+          "grapheme": "t",
+          "phoneme": "/t/"
+        }
+      ],
+      "decodable_from": "L01-04",
+      "problems": []
+    },
+    {
+      "word": "nip",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "n",
+          "phoneme": "/n/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "p",
+          "phoneme": "/p/"
+        }
+      ],
+      "decodable_from": "L01-02",
+      "problems": []
+    },
+    {
+      "word": "nod",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "n",
+          "phoneme": "/n/"
+        },
+        {
+          "grapheme": "o",
+          "phoneme": "/ɑ/"
+        },
+        {
+          "grapheme": "d",
+          "phoneme": "/d/"
+        }
+      ],
+      "decodable_from": "L01-03",
+      "problems": []
+    },
+    {
+      "word": "not",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "n",
+          "phoneme": "/n/"
+        },
+        {
+          "grapheme": "o",
+          "phoneme": "/ɑ/"
+        },
+        {
+          "grapheme": "t",
+          "phoneme": "/t/"
+        }
+      ],
+      "decodable_from": "L01-03",
+      "problems": []
+    },
+    {
+      "word": "nut",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "n",
+          "phoneme": "/n/"
+        },
+        {
+          "grapheme": "u",
+          "phoneme": "/ʌ/"
+        },
+        {
+          "grapheme": "t",
+          "phoneme": "/t/"
+        }
+      ],
+      "decodable_from": "L01-04",
+      "problems": []
+    },
+    {
+      "word": "off",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "o",
+          "phoneme": "/ɑ/"
+        },
+        {
+          "grapheme": "ff",
+          "phoneme": "/f/"
+        }
+      ],
+      "decodable_from": "L02-02",
+      "problems": []
+    },
+    {
+      "word": "on",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "o",
+          "phoneme": "/ɑ/"
+        },
+        {
+          "grapheme": "n",
+          "phoneme": "/n/"
+        }
+      ],
+      "decodable_from": "L01-03",
+      "problems": []
+    },
+    {
+      "word": "pack",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "p",
+          "phoneme": "/p/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "ck",
+          "phoneme": "/k/"
+        }
+      ],
+      "decodable_from": "L02-02",
+      "problems": []
+    },
+    {
+      "word": "pad",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "p",
+          "phoneme": "/p/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "d",
+          "phoneme": "/d/"
+        }
+      ],
+      "decodable_from": "L01-02",
+      "problems": []
+    },
+    {
+      "word": "pam",
+      "name": true,
+      "segmentation": [
+        {
+          "grapheme": "p",
+          "phoneme": "/p/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "m",
+          "phoneme": "/m/"
+        }
+      ],
+      "decodable_from": "L01-02",
+      "problems": []
+    },
+    {
+      "word": "pan",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "p",
+          "phoneme": "/p/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "n",
+          "phoneme": "/n/"
+        }
+      ],
+      "decodable_from": "L01-02",
+      "problems": []
+    },
+    {
+      "word": "pass",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "p",
+          "phoneme": "/p/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "ss",
+          "phoneme": "/s/"
+        }
+      ],
+      "decodable_from": "L02-02",
+      "problems": []
+    },
+    {
+      "word": "pat",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "p",
+          "phoneme": "/p/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "t",
+          "phoneme": "/t/"
+        }
+      ],
+      "decodable_from": "L01-01",
+      "problems": []
+    },
+    {
+      "word": "peg",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "p",
+          "phoneme": "/p/"
+        },
+        {
+          "grapheme": "e",
+          "phoneme": "/ɛ/"
+        },
+        {
+          "grapheme": "g",
+          "phoneme": "/ɡ/"
+        }
+      ],
+      "decodable_from": "L01-04",
+      "problems": []
+    },
+    {
+      "word": "pen",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "p",
+          "phoneme": "/p/"
+        },
+        {
+          "grapheme": "e",
+          "phoneme": "/ɛ/"
+        },
+        {
+          "grapheme": "n",
+          "phoneme": "/n/"
+        }
+      ],
+      "decodable_from": "L01-04",
+      "problems": []
+    },
+    {
+      "word": "pet",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "p",
+          "phoneme": "/p/"
+        },
+        {
+          "grapheme": "e",
+          "phoneme": "/ɛ/"
+        },
+        {
+          "grapheme": "t",
+          "phoneme": "/t/"
+        }
+      ],
+      "decodable_from": "L01-04",
+      "problems": []
+    },
+    {
+      "word": "pick",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "p",
+          "phoneme": "/p/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "ck",
+          "phoneme": "/k/"
+        }
+      ],
+      "decodable_from": "L02-02",
+      "problems": []
+    },
+    {
+      "word": "pig",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "p",
+          "phoneme": "/p/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "g",
+          "phoneme": "/ɡ/"
+        }
+      ],
+      "decodable_from": "L01-03",
+      "problems": []
+    },
+    {
+      "word": "pill",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "p",
+          "phoneme": "/p/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "ll",
+          "phoneme": "/l/"
+        }
+      ],
+      "decodable_from": "L02-02",
+      "problems": []
+    },
+    {
+      "word": "pin",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "p",
+          "phoneme": "/p/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "n",
+          "phoneme": "/n/"
+        }
+      ],
+      "decodable_from": "L01-02",
+      "problems": []
+    },
+    {
+      "word": "pit",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "p",
+          "phoneme": "/p/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "t",
+          "phoneme": "/t/"
+        }
+      ],
+      "decodable_from": "L01-02",
+      "problems": []
+    },
+    {
+      "word": "pod",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "p",
+          "phoneme": "/p/"
+        },
+        {
+          "grapheme": "o",
+          "phoneme": "/ɑ/"
+        },
+        {
+          "grapheme": "d",
+          "phoneme": "/d/"
+        }
+      ],
+      "decodable_from": "L01-03",
+      "problems": []
+    },
+    {
+      "word": "pop",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "p",
+          "phoneme": "/p/"
+        },
+        {
+          "grapheme": "o",
+          "phoneme": "/ɑ/"
+        },
+        {
+          "grapheme": "p",
+          "phoneme": "/p/"
+        }
+      ],
+      "decodable_from": "L01-03",
+      "problems": []
+    },
+    {
+      "word": "pot",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "p",
+          "phoneme": "/p/"
+        },
+        {
+          "grapheme": "o",
+          "phoneme": "/ɑ/"
+        },
+        {
+          "grapheme": "t",
+          "phoneme": "/t/"
+        }
+      ],
+      "decodable_from": "L01-03",
+      "problems": []
+    },
+    {
+      "word": "puff",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "p",
+          "phoneme": "/p/"
+        },
+        {
+          "grapheme": "u",
+          "phoneme": "/ʌ/"
+        },
+        {
+          "grapheme": "ff",
+          "phoneme": "/f/"
+        }
+      ],
+      "decodable_from": "L02-02",
+      "problems": []
+    },
+    {
+      "word": "pup",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "p",
+          "phoneme": "/p/"
+        },
+        {
+          "grapheme": "u",
+          "phoneme": "/ʌ/"
+        },
+        {
+          "grapheme": "p",
+          "phoneme": "/p/"
+        }
+      ],
+      "decodable_from": "L01-04",
+      "problems": []
+    },
+    {
+      "word": "rag",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "r",
+          "phoneme": "/r/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "g",
+          "phoneme": "/ɡ/"
+        }
+      ],
+      "decodable_from": "L01-04",
+      "problems": []
+    },
+    {
+      "word": "ran",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "r",
+          "phoneme": "/r/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "n",
+          "phoneme": "/n/"
+        }
+      ],
+      "decodable_from": "L01-04",
+      "problems": []
+    },
+    {
+      "word": "rap",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "r",
+          "phoneme": "/r/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "p",
+          "phoneme": "/p/"
+        }
+      ],
+      "decodable_from": "L01-04",
+      "problems": []
+    },
+    {
+      "word": "rat",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "r",
+          "phoneme": "/r/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "t",
+          "phoneme": "/t/"
+        }
+      ],
+      "decodable_from": "L01-04",
+      "problems": []
+    },
+    {
+      "word": "red",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "r",
+          "phoneme": "/r/"
+        },
+        {
+          "grapheme": "e",
+          "phoneme": "/ɛ/"
+        },
+        {
+          "grapheme": "d",
+          "phoneme": "/d/"
+        }
+      ],
+      "decodable_from": "L01-04",
+      "problems": []
+    },
+    {
+      "word": "rex",
+      "name": true,
+      "segmentation": [
+        {
+          "grapheme": "r",
+          "phoneme": "/r/"
+        },
+        {
+          "grapheme": "e",
+          "phoneme": "/ɛ/"
+        },
+        {
+          "grapheme": "x",
+          "phoneme": "/ks/"
+        }
+      ],
+      "decodable_from": "L01-06",
+      "problems": []
+    },
+    {
+      "word": "rib",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "r",
+          "phoneme": "/r/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "b",
+          "phoneme": "/b/"
+        }
+      ],
+      "decodable_from": "L01-05",
+      "problems": []
+    },
+    {
+      "word": "rich",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "r",
+          "phoneme": "/r/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "ch",
+          "phoneme": "/tʃ/"
+        }
+      ],
+      "decodable_from": "L02-01",
+      "problems": []
+    },
+    {
+      "word": "rid",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "r",
+          "phoneme": "/r/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "d",
+          "phoneme": "/d/"
+        }
+      ],
+      "decodable_from": "L01-04",
+      "problems": []
+    },
+    {
+      "word": "rim",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "r",
+          "phoneme": "/r/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "m",
+          "phoneme": "/m/"
+        }
+      ],
+      "decodable_from": "L01-04",
+      "problems": []
+    },
+    {
+      "word": "rip",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "r",
+          "phoneme": "/r/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "p",
+          "phoneme": "/p/"
+        }
+      ],
+      "decodable_from": "L01-04",
+      "problems": []
+    },
+    {
+      "word": "rob",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "r",
+          "phoneme": "/r/"
+        },
+        {
+          "grapheme": "o",
+          "phoneme": "/ɑ/"
+        },
+        {
+          "grapheme": "b",
+          "phoneme": "/b/"
+        }
+      ],
+      "decodable_from": "L01-05",
+      "problems": []
+    },
+    {
+      "word": "rock",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "r",
+          "phoneme": "/r/"
+        },
+        {
+          "grapheme": "o",
+          "phoneme": "/ɑ/"
+        },
+        {
+          "grapheme": "ck",
+          "phoneme": "/k/"
+        }
+      ],
+      "decodable_from": "L02-02",
+      "problems": []
+    },
+    {
+      "word": "rod",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "r",
+          "phoneme": "/r/"
+        },
+        {
+          "grapheme": "o",
+          "phoneme": "/ɑ/"
+        },
+        {
+          "grapheme": "d",
+          "phoneme": "/d/"
+        }
+      ],
+      "decodable_from": "L01-04",
+      "problems": []
+    },
+    {
+      "word": "rot",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "r",
+          "phoneme": "/r/"
+        },
+        {
+          "grapheme": "o",
+          "phoneme": "/ɑ/"
+        },
+        {
+          "grapheme": "t",
+          "phoneme": "/t/"
+        }
+      ],
+      "decodable_from": "L01-04",
+      "problems": []
+    },
+    {
+      "word": "rub",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "r",
+          "phoneme": "/r/"
+        },
+        {
+          "grapheme": "u",
+          "phoneme": "/ʌ/"
+        },
+        {
+          "grapheme": "b",
+          "phoneme": "/b/"
+        }
+      ],
+      "decodable_from": "L01-05",
+      "problems": []
+    },
+    {
+      "word": "rug",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "r",
+          "phoneme": "/r/"
+        },
+        {
+          "grapheme": "u",
+          "phoneme": "/ʌ/"
+        },
+        {
+          "grapheme": "g",
+          "phoneme": "/ɡ/"
+        }
+      ],
+      "decodable_from": "L01-04",
+      "problems": []
+    },
+    {
+      "word": "run",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "r",
+          "phoneme": "/r/"
+        },
+        {
+          "grapheme": "u",
+          "phoneme": "/ʌ/"
+        },
+        {
+          "grapheme": "n",
+          "phoneme": "/n/"
+        }
+      ],
+      "decodable_from": "L01-04",
+      "problems": []
+    },
+    {
+      "word": "rush",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "r",
+          "phoneme": "/r/"
+        },
+        {
+          "grapheme": "u",
+          "phoneme": "/ʌ/"
+        },
+        {
+          "grapheme": "sh",
+          "phoneme": "/ʃ/"
+        }
+      ],
+      "decodable_from": "L02-01",
+      "problems": []
+    },
+    {
+      "word": "sad",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "s",
+          "phoneme": "/s/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "d",
+          "phoneme": "/d/"
+        }
+      ],
+      "decodable_from": "L01-02",
+      "problems": []
+    },
+    {
+      "word": "sam",
+      "name": true,
+      "segmentation": [
+        {
+          "grapheme": "s",
+          "phoneme": "/s/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "m",
+          "phoneme": "/m/"
+        }
+      ],
+      "decodable_from": "L01-02",
+      "problems": []
+    },
+    {
+      "word": "sap",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "s",
+          "phoneme": "/s/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "p",
+          "phoneme": "/p/"
+        }
+      ],
+      "decodable_from": "L01-01",
+      "problems": []
+    },
+    {
+      "word": "sat",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "s",
+          "phoneme": "/s/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "t",
+          "phoneme": "/t/"
+        }
+      ],
+      "decodable_from": "L01-01",
+      "problems": []
+    },
+    {
+      "word": "sell",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "s",
+          "phoneme": "/s/"
+        },
+        {
+          "grapheme": "e",
+          "phoneme": "/ɛ/"
+        },
+        {
+          "grapheme": "ll",
+          "phoneme": "/l/"
+        }
+      ],
+      "decodable_from": "L02-02",
+      "problems": []
+    },
+    {
+      "word": "set",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "s",
+          "phoneme": "/s/"
+        },
+        {
+          "grapheme": "e",
+          "phoneme": "/ɛ/"
+        },
+        {
+          "grapheme": "t",
+          "phoneme": "/t/"
+        }
+      ],
+      "decodable_from": "L01-04",
+      "problems": []
+    },
+    {
+      "word": "shed",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "sh",
+          "phoneme": "/ʃ/"
+        },
+        {
+          "grapheme": "e",
+          "phoneme": "/ɛ/"
+        },
+        {
+          "grapheme": "d",
+          "phoneme": "/d/"
+        }
+      ],
+      "decodable_from": "L02-01",
+      "problems": []
+    },
+    {
+      "word": "shin",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "sh",
+          "phoneme": "/ʃ/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "n",
+          "phoneme": "/n/"
+        }
+      ],
+      "decodable_from": "L02-01",
+      "problems": []
+    },
+    {
+      "word": "ship",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "sh",
+          "phoneme": "/ʃ/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "p",
+          "phoneme": "/p/"
+        }
+      ],
+      "decodable_from": "L02-01",
+      "problems": []
+    },
+    {
+      "word": "shop",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "sh",
+          "phoneme": "/ʃ/"
+        },
+        {
+          "grapheme": "o",
+          "phoneme": "/ɑ/"
+        },
+        {
+          "grapheme": "p",
+          "phoneme": "/p/"
+        }
+      ],
+      "decodable_from": "L02-01",
+      "problems": []
+    },
+    {
+      "word": "shot",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "sh",
+          "phoneme": "/ʃ/"
+        },
+        {
+          "grapheme": "o",
+          "phoneme": "/ɑ/"
+        },
+        {
+          "grapheme": "t",
+          "phoneme": "/t/"
+        }
+      ],
+      "decodable_from": "L02-01",
+      "problems": []
+    },
+    {
+      "word": "shut",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "sh",
+          "phoneme": "/ʃ/"
+        },
+        {
+          "grapheme": "u",
+          "phoneme": "/ʌ/"
+        },
+        {
+          "grapheme": "t",
+          "phoneme": "/t/"
+        }
+      ],
+      "decodable_from": "L02-01",
+      "problems": []
+    },
+    {
+      "word": "sick",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "s",
+          "phoneme": "/s/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "ck",
+          "phoneme": "/k/"
+        }
+      ],
+      "decodable_from": "L02-02",
+      "problems": []
+    },
+    {
+      "word": "sip",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "s",
+          "phoneme": "/s/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "p",
+          "phoneme": "/p/"
+        }
+      ],
+      "decodable_from": "L01-02",
+      "problems": []
+    },
+    {
+      "word": "sit",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "s",
+          "phoneme": "/s/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "t",
+          "phoneme": "/t/"
+        }
+      ],
+      "decodable_from": "L01-02",
+      "problems": []
+    },
+    {
+      "word": "six",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "s",
+          "phoneme": "/s/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "x",
+          "phoneme": "/ks/"
+        }
+      ],
+      "decodable_from": "L01-06",
+      "problems": []
+    },
+    {
+      "word": "sob",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "s",
+          "phoneme": "/s/"
+        },
+        {
+          "grapheme": "o",
+          "phoneme": "/ɑ/"
+        },
+        {
+          "grapheme": "b",
+          "phoneme": "/b/"
+        }
+      ],
+      "decodable_from": "L01-05",
+      "problems": []
+    },
+    {
+      "word": "sock",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "s",
+          "phoneme": "/s/"
+        },
+        {
+          "grapheme": "o",
+          "phoneme": "/ɑ/"
+        },
+        {
+          "grapheme": "ck",
+          "phoneme": "/k/"
+        }
+      ],
+      "decodable_from": "L02-02",
+      "problems": []
+    },
+    {
+      "word": "sub",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "s",
+          "phoneme": "/s/"
+        },
+        {
+          "grapheme": "u",
+          "phoneme": "/ʌ/"
+        },
+        {
+          "grapheme": "b",
+          "phoneme": "/b/"
+        }
+      ],
+      "decodable_from": "L01-05",
+      "problems": []
+    },
+    {
+      "word": "such",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "s",
+          "phoneme": "/s/"
+        },
+        {
+          "grapheme": "u",
+          "phoneme": "/ʌ/"
+        },
+        {
+          "grapheme": "ch",
+          "phoneme": "/tʃ/"
+        }
+      ],
+      "decodable_from": "L02-01",
+      "problems": []
+    },
+    {
+      "word": "sum",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "s",
+          "phoneme": "/s/"
+        },
+        {
+          "grapheme": "u",
+          "phoneme": "/ʌ/"
+        },
+        {
+          "grapheme": "m",
+          "phoneme": "/m/"
+        }
+      ],
+      "decodable_from": "L01-04",
+      "problems": []
+    },
+    {
+      "word": "sun",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "s",
+          "phoneme": "/s/"
+        },
+        {
+          "grapheme": "u",
+          "phoneme": "/ʌ/"
+        },
+        {
+          "grapheme": "n",
+          "phoneme": "/n/"
+        }
+      ],
+      "decodable_from": "L01-04",
+      "problems": []
+    },
+    {
+      "word": "tag",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "t",
+          "phoneme": "/t/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "g",
+          "phoneme": "/ɡ/"
+        }
+      ],
+      "decodable_from": "L01-03",
+      "problems": []
+    },
+    {
+      "word": "tan",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "t",
+          "phoneme": "/t/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "n",
+          "phoneme": "/n/"
+        }
+      ],
+      "decodable_from": "L01-02",
+      "problems": []
+    },
+    {
+      "word": "tap",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "t",
+          "phoneme": "/t/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "p",
+          "phoneme": "/p/"
+        }
+      ],
+      "decodable_from": "L01-01",
+      "problems": []
+    },
+    {
+      "word": "tax",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "t",
+          "phoneme": "/t/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "x",
+          "phoneme": "/ks/"
+        }
+      ],
+      "decodable_from": "L01-06",
+      "problems": []
+    },
+    {
+      "word": "ted",
+      "name": true,
+      "segmentation": [
+        {
+          "grapheme": "t",
+          "phoneme": "/t/"
+        },
+        {
+          "grapheme": "e",
+          "phoneme": "/ɛ/"
+        },
+        {
+          "grapheme": "d",
+          "phoneme": "/d/"
+        }
+      ],
+      "decodable_from": "L01-04",
+      "problems": []
+    },
+    {
+      "word": "tell",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "t",
+          "phoneme": "/t/"
+        },
+        {
+          "grapheme": "e",
+          "phoneme": "/ɛ/"
+        },
+        {
+          "grapheme": "ll",
+          "phoneme": "/l/"
+        }
+      ],
+      "decodable_from": "L02-02",
+      "problems": []
+    },
+    {
+      "word": "ten",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "t",
+          "phoneme": "/t/"
+        },
+        {
+          "grapheme": "e",
+          "phoneme": "/ɛ/"
+        },
+        {
+          "grapheme": "n",
+          "phoneme": "/n/"
+        }
+      ],
+      "decodable_from": "L01-04",
+      "problems": []
+    },
+    {
+      "word": "tick",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "t",
+          "phoneme": "/t/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "ck",
+          "phoneme": "/k/"
+        }
+      ],
+      "decodable_from": "L02-02",
+      "problems": []
+    },
+    {
+      "word": "tim",
+      "name": true,
+      "segmentation": [
+        {
+          "grapheme": "t",
+          "phoneme": "/t/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "m",
+          "phoneme": "/m/"
+        }
+      ],
+      "decodable_from": "L01-02",
+      "problems": []
+    },
+    {
+      "word": "tin",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "t",
+          "phoneme": "/t/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "n",
+          "phoneme": "/n/"
+        }
+      ],
+      "decodable_from": "L01-02",
+      "problems": []
+    },
+    {
+      "word": "tip",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "t",
+          "phoneme": "/t/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "p",
+          "phoneme": "/p/"
+        }
+      ],
+      "decodable_from": "L01-02",
+      "problems": []
+    },
+    {
+      "word": "tock",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "t",
+          "phoneme": "/t/"
+        },
+        {
+          "grapheme": "o",
+          "phoneme": "/ɑ/"
+        },
+        {
+          "grapheme": "ck",
+          "phoneme": "/k/"
+        }
+      ],
+      "decodable_from": "L02-02",
+      "problems": []
+    },
+    {
+      "word": "tom",
+      "name": true,
+      "segmentation": [
+        {
+          "grapheme": "t",
+          "phoneme": "/t/"
+        },
+        {
+          "grapheme": "o",
+          "phoneme": "/ɑ/"
+        },
+        {
+          "grapheme": "m",
+          "phoneme": "/m/"
+        }
+      ],
+      "decodable_from": "L01-03",
+      "problems": []
+    },
+    {
+      "word": "top",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "t",
+          "phoneme": "/t/"
+        },
+        {
+          "grapheme": "o",
+          "phoneme": "/ɑ/"
+        },
+        {
+          "grapheme": "p",
+          "phoneme": "/p/"
+        }
+      ],
+      "decodable_from": "L01-03",
+      "problems": []
+    },
+    {
+      "word": "toss",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "t",
+          "phoneme": "/t/"
+        },
+        {
+          "grapheme": "o",
+          "phoneme": "/ɑ/"
+        },
+        {
+          "grapheme": "ss",
+          "phoneme": "/s/"
+        }
+      ],
+      "decodable_from": "L02-02",
+      "problems": []
+    },
+    {
+      "word": "tub",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "t",
+          "phoneme": "/t/"
+        },
+        {
+          "grapheme": "u",
+          "phoneme": "/ʌ/"
+        },
+        {
+          "grapheme": "b",
+          "phoneme": "/b/"
+        }
+      ],
+      "decodable_from": "L01-05",
+      "problems": []
+    },
+    {
+      "word": "tug",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "t",
+          "phoneme": "/t/"
+        },
+        {
+          "grapheme": "u",
+          "phoneme": "/ʌ/"
+        },
+        {
+          "grapheme": "g",
+          "phoneme": "/ɡ/"
+        }
+      ],
+      "decodable_from": "L01-04",
+      "problems": []
+    },
+    {
+      "word": "up",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "u",
+          "phoneme": "/ʌ/"
+        },
+        {
+          "grapheme": "p",
+          "phoneme": "/p/"
+        }
+      ],
+      "decodable_from": "L01-04",
+      "problems": []
+    },
+    {
+      "word": "us",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "u",
+          "phoneme": "/ʌ/"
+        },
+        {
+          "grapheme": "s",
+          "phoneme": "/s/"
+        }
+      ],
+      "decodable_from": "L01-04",
+      "problems": []
+    },
+    {
+      "word": "van",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "v",
+          "phoneme": "/v/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "n",
+          "phoneme": "/n/"
+        }
+      ],
+      "decodable_from": "L01-06",
+      "problems": []
+    },
+    {
+      "word": "vet",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "v",
+          "phoneme": "/v/"
+        },
+        {
+          "grapheme": "e",
+          "phoneme": "/ɛ/"
+        },
+        {
+          "grapheme": "t",
+          "phoneme": "/t/"
+        }
+      ],
+      "decodable_from": "L01-06",
+      "problems": []
+    },
+    {
+      "word": "wag",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "w",
+          "phoneme": "/w/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "g",
+          "phoneme": "/ɡ/"
+        }
+      ],
+      "decodable_from": "L01-06",
+      "problems": []
+    },
+    {
+      "word": "wax",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "w",
+          "phoneme": "/w/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "x",
+          "phoneme": "/ks/"
+        }
+      ],
+      "decodable_from": "L01-06",
+      "problems": []
+    },
+    {
+      "word": "web",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "w",
+          "phoneme": "/w/"
+        },
+        {
+          "grapheme": "e",
+          "phoneme": "/ɛ/"
+        },
+        {
+          "grapheme": "b",
+          "phoneme": "/b/"
+        }
+      ],
+      "decodable_from": "L01-06",
+      "problems": []
+    },
+    {
+      "word": "well",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "w",
+          "phoneme": "/w/"
+        },
+        {
+          "grapheme": "e",
+          "phoneme": "/ɛ/"
+        },
+        {
+          "grapheme": "ll",
+          "phoneme": "/l/"
+        }
+      ],
+      "decodable_from": "L02-02",
+      "problems": []
+    },
+    {
+      "word": "wes",
+      "name": true,
+      "segmentation": [
+        {
+          "grapheme": "w",
+          "phoneme": "/w/"
+        },
+        {
+          "grapheme": "e",
+          "phoneme": "/ɛ/"
+        },
+        {
+          "grapheme": "s",
+          "phoneme": "/s/"
+        }
+      ],
+      "decodable_from": "L01-06",
+      "problems": []
+    },
+    {
+      "word": "wet",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "w",
+          "phoneme": "/w/"
+        },
+        {
+          "grapheme": "e",
+          "phoneme": "/ɛ/"
+        },
+        {
+          "grapheme": "t",
+          "phoneme": "/t/"
+        }
+      ],
+      "decodable_from": "L01-06",
+      "problems": []
+    },
+    {
+      "word": "wig",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "w",
+          "phoneme": "/w/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "g",
+          "phoneme": "/ɡ/"
+        }
+      ],
+      "decodable_from": "L01-06",
+      "problems": []
+    },
+    {
+      "word": "will",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "w",
+          "phoneme": "/w/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "ll",
+          "phoneme": "/l/"
+        }
+      ],
+      "decodable_from": "L02-02",
+      "problems": []
+    },
+    {
+      "word": "win",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "w",
+          "phoneme": "/w/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "n",
+          "phoneme": "/n/"
+        }
+      ],
+      "decodable_from": "L01-06",
+      "problems": []
+    },
+    {
+      "word": "wish",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "w",
+          "phoneme": "/w/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "sh",
+          "phoneme": "/ʃ/"
+        }
+      ],
+      "decodable_from": "L02-01",
+      "problems": []
+    },
+    {
+      "word": "yam",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "y",
+          "phoneme": "/j/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "m",
+          "phoneme": "/m/"
+        }
+      ],
+      "decodable_from": "L01-06",
+      "problems": []
+    },
+    {
+      "word": "yap",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "y",
+          "phoneme": "/j/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "p",
+          "phoneme": "/p/"
+        }
+      ],
+      "decodable_from": "L01-06",
+      "problems": []
+    },
+    {
+      "word": "yell",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "y",
+          "phoneme": "/j/"
+        },
+        {
+          "grapheme": "e",
+          "phoneme": "/ɛ/"
+        },
+        {
+          "grapheme": "ll",
+          "phoneme": "/l/"
+        }
+      ],
+      "decodable_from": "L02-02",
+      "problems": []
+    },
+    {
+      "word": "yes",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "y",
+          "phoneme": "/j/"
+        },
+        {
+          "grapheme": "e",
+          "phoneme": "/ɛ/"
+        },
+        {
+          "grapheme": "s",
+          "phoneme": "/s/"
+        }
+      ],
+      "decodable_from": "L01-06",
+      "problems": []
+    },
+    {
+      "word": "yet",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "y",
+          "phoneme": "/j/"
+        },
+        {
+          "grapheme": "e",
+          "phoneme": "/ɛ/"
+        },
+        {
+          "grapheme": "t",
+          "phoneme": "/t/"
+        }
+      ],
+      "decodable_from": "L01-06",
+      "problems": []
+    },
+    {
+      "word": "zap",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "z",
+          "phoneme": "/z/"
+        },
+        {
+          "grapheme": "a",
+          "phoneme": "/æ/"
+        },
+        {
+          "grapheme": "p",
+          "phoneme": "/p/"
+        }
+      ],
+      "decodable_from": "L01-06",
+      "problems": []
+    },
+    {
+      "word": "zed",
+      "name": true,
+      "segmentation": [
+        {
+          "grapheme": "z",
+          "phoneme": "/z/"
+        },
+        {
+          "grapheme": "e",
+          "phoneme": "/ɛ/"
+        },
+        {
+          "grapheme": "d",
+          "phoneme": "/d/"
+        }
+      ],
+      "decodable_from": "L01-06",
+      "problems": []
+    },
+    {
+      "word": "zip",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "z",
+          "phoneme": "/z/"
+        },
+        {
+          "grapheme": "i",
+          "phoneme": "/ɪ/"
+        },
+        {
+          "grapheme": "p",
+          "phoneme": "/p/"
+        }
+      ],
+      "decodable_from": "L01-06",
+      "problems": []
+    }
+  ]
+}

@@ -1,0 +1,464 @@
+{
+  "lesson_id": "L01-03",
+  "stage_id": "S01",
+  "title": "More sounds: g, o, c, k",
+  "order": 7,
+  "objectives": [
+    {
+      "objective_id": "L01-03.O1",
+      "text": "Learn the sound each new letter makes (/ɡ/, /ɑ/, /k/): hear it, say it, link it to a keyword word; know that c and k both make /k/."
+    },
+    {
+      "objective_id": "L01-03.O2",
+      "text": "Choose the letter(s) that make a sound you hear (g, o, c, k)."
+    },
+    {
+      "objective_id": "L01-03.O3",
+      "text": "Read and spell CVC words with the letters taught so far."
+    },
+    {
+      "objective_id": "L01-03.O4",
+      "text": "Read the tricky words 'I' and 'the', and a four-sentence passage."
+    },
+    {
+      "objective_id": "L01-03.O5",
+      "text": "Write a short dictated sentence with a capital letter and an end mark."
+    },
+    {
+      "objective_id": "L01-03.O6",
+      "text": "Form the letters g, o, c and k."
+    }
+  ],
+  "status": "draft",
+  "content_version": "0.1.0-draft",
+  "prerequisites": [
+    "L01-02"
+  ],
+  "blocks": [
+    {
+      "block_id": "BL-L01-03-01",
+      "type": "intro",
+      "order": 1,
+      "body": "Today: g, o, c, k. Two letters (c and k) make the same sound. You will also learn two tricky words and write a sentence.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "What you will learn",
+        "x_phase": "intro"
+      }
+    },
+    {
+      "block_id": "BL-L01-03-02",
+      "type": "exercise",
+      "order": 2,
+      "body": "Remember what you learned before.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Warm-up",
+        "x_phase": "review",
+        "exercise_ids": [
+          "EX-L01-03-01",
+          "EX-L01-03-02"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L01-03-03",
+      "type": "explanation",
+      "order": 3,
+      "body": "The letter g makes the sound /ɡ/, as in the word 'got'. How to say it: Back of the tongue lifts to the roof of the mouth, voiced pop. Clip it.",
+      "examples": [
+        "got"
+      ],
+      "asset_refs": [
+        "AUD-PH-g",
+        "IMG-MOUTH-g"
+      ],
+      "metadata": {
+        "title": "New code: g says /ɡ/",
+        "x_phase": "teach",
+        "x_gpc": "g->/ɡ/"
+      }
+    },
+    {
+      "block_id": "BL-L01-03-04",
+      "type": "explanation",
+      "order": 4,
+      "body": "The letter o makes the sound /ɑ/, as in the word 'on'. How to say it: Mouth open, tongue low and back, lips relaxed (not rounded). Short vowel; accent variants such as [ɔ] in dog/log/fog are accepted.",
+      "examples": [
+        "on"
+      ],
+      "asset_refs": [
+        "AUD-PH-o",
+        "IMG-MOUTH-o"
+      ],
+      "metadata": {
+        "title": "New code: o says /ɑ/",
+        "x_phase": "teach",
+        "x_gpc": "o->/ɑ/"
+      }
+    },
+    {
+      "block_id": "BL-L01-03-05",
+      "type": "explanation",
+      "order": 5,
+      "body": "The letter c makes the sound /k/, as in the word 'cat'. How to say it: Back of the tongue lifts to the roof of the mouth, no voice, puff of air. Clip it.",
+      "examples": [
+        "cat"
+      ],
+      "asset_refs": [
+        "AUD-PH-c",
+        "IMG-MOUTH-c"
+      ],
+      "metadata": {
+        "title": "New code: c says /k/",
+        "x_phase": "teach",
+        "x_gpc": "c->/k/"
+      }
+    },
+    {
+      "block_id": "BL-L01-03-06",
+      "type": "explanation",
+      "order": 6,
+      "body": "The letter k makes the sound /k/, as in the word 'kid'. How to say it: Same sound as c. Clip it.",
+      "examples": [
+        "kid"
+      ],
+      "asset_refs": [
+        "AUD-PH-k",
+        "IMG-MOUTH-k"
+      ],
+      "metadata": {
+        "title": "New code: k says /k/",
+        "x_phase": "teach",
+        "x_gpc": "k->/k/"
+      }
+    },
+    {
+      "block_id": "BL-L01-03-07",
+      "type": "image",
+      "order": 7,
+      "body": "Say the cue while you write. Cues: g: Start on the right. Go round to the left and down in a circle (anticlockwise) until it closes. Then draw a straight line down past the line and hook to the left. / o: Start on the right, a little below the top. Go round to the left and down in a circle (anticlockwise) until it closes. / c: Start on the right, a little below the top. Curve up and over to the left, down and round, and stop at the bottom right. Do not close it. / k: Start at the top. Draw a straight line down. Lift your pencil. Start at the right, slant in to the line, then slant out to the bottom right.",
+      "examples": [],
+      "asset_refs": [
+        "IMG-FORM-g",
+        "IMG-FORM-o",
+        "IMG-FORM-c",
+        "IMG-FORM-k"
+      ],
+      "metadata": {
+        "title": "How to write the letters",
+        "x_phase": "teach"
+      }
+    },
+    {
+      "block_id": "BL-L01-03-08",
+      "type": "explanation",
+      "order": 8,
+      "body": "Some words have a part that does not follow the codes you know yet. We mark that part and learn the whole word by heart. Learn: I, the.",
+      "examples": [
+        "I  /aɪ/  - The letter i says its name /aɪ/ when it is a word by itself.",
+        "the  /ðə/  - th and e are not taught yet as a code; learn the whole word."
+      ],
+      "asset_refs": [
+        "AUD-WD-i",
+        "AUD-WD-the"
+      ],
+      "metadata": {
+        "title": "Tricky words",
+        "x_phase": "teach",
+        "x_tricky_words": [
+          "I",
+          "the"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L01-03-09",
+      "type": "audio",
+      "order": 9,
+      "body": "Listen to each word said sound by sound, then blended: got, dog, cat, cot, kid, can.",
+      "examples": [
+        "got",
+        "dog",
+        "cat",
+        "cot",
+        "kid",
+        "can"
+      ],
+      "asset_refs": [
+        "AUD-WD-got",
+        "AUD-WD-dog",
+        "AUD-WD-cat",
+        "AUD-WD-cot",
+        "AUD-WD-kid",
+        "AUD-WD-can"
+      ],
+      "metadata": {
+        "title": "Listen: sounds, then the word",
+        "x_phase": "worked_example"
+      }
+    },
+    {
+      "block_id": "BL-L01-03-10",
+      "type": "example",
+      "order": 10,
+      "body": "Say each sound in order, with a short touch under each letter (or letters, for a digraph). Then slide the sounds together to say the word. To spell, do the same in reverse: say the word, say each sound, and write one letter (or digraph) for each sound.",
+      "examples": [
+        "d - o - g  ->  dog",
+        "c - a - t  ->  cat",
+        "k - i - d  ->  kid",
+        "g - o - t  ->  got"
+      ],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Worked example: blend and segment",
+        "x_phase": "worked_example"
+      }
+    },
+    {
+      "block_id": "BL-L01-03-11",
+      "type": "exercise",
+      "order": 11,
+      "body": "Try these with help. Listen, look and say the sounds.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Guided practice",
+        "x_phase": "guided",
+        "exercise_ids": [
+          "EX-L01-03-03",
+          "EX-L01-03-04",
+          "EX-L01-03-05",
+          "EX-L01-03-06",
+          "EX-L01-03-07",
+          "EX-L01-03-08",
+          "EX-L01-03-09"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L01-03-12",
+      "type": "exercise",
+      "order": 12,
+      "body": "Now try these by yourself.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Independent practice",
+        "x_phase": "independent",
+        "exercise_ids": [
+          "EX-L01-03-10",
+          "EX-L01-03-11",
+          "EX-L01-03-12",
+          "EX-L01-03-13",
+          "EX-L01-03-14",
+          "EX-L01-03-15",
+          "EX-L01-03-16",
+          "EX-L01-03-17",
+          "EX-L01-03-18",
+          "EX-L01-03-19"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L01-03-13",
+      "type": "example",
+      "order": 13,
+      "body": "Read the passage aloud, then check the words you found hard.",
+      "examples": [
+        "Tom got a cat and a dog. The cat sat on a mat. The dog can dig. Tom can nap on a cot."
+      ],
+      "asset_refs": [
+        "AUD-PS-L01-03",
+        "IMG-ILL-L01-03-01"
+      ],
+      "metadata": {
+        "title": "Read: Tom's pets",
+        "x_phase": "reading",
+        "kind": "decodable_passage",
+        "passage": {
+          "title": "Tom's pets",
+          "text": "Tom got a cat and a dog. The cat sat on a mat. The dog can dig. Tom can nap on a cot.",
+          "locale": "en-US",
+          "grapheme_scope": [
+            "a->/æ/",
+            "c->/k/",
+            "d->/d/",
+            "g->/ɡ/",
+            "i->/ɪ/",
+            "m->/m/",
+            "n->/n/",
+            "o->/ɑ/",
+            "p->/p/",
+            "s->/s/",
+            "t->/t/"
+          ],
+          "new_in_this_lesson": [
+            "c->/k/",
+            "g->/ɡ/",
+            "o->/ɑ/"
+          ],
+          "exception_words": [
+            "a",
+            "the"
+          ],
+          "stats": {
+            "word_count": 23,
+            "unique_words": 14,
+            "sentence_count": 4,
+            "avg_words_per_sentence": 5.8,
+            "max_phonemes_in_word": 3,
+            "tricky_ratio": 0.26
+          },
+          "x_naturalness_self_assessment": "Natural and coherent: a child and two pets, each sentence shows one action. Needs human judgement.",
+          "x_naturalness_review": "PENDING_HUMAN_REVIEW"
+        }
+      }
+    },
+    {
+      "block_id": "BL-L01-03-14",
+      "type": "exercise",
+      "order": 14,
+      "body": "Read, then answer.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Read the passage",
+        "x_phase": "reading",
+        "exercise_ids": [
+          "EX-L01-03-20"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L01-03-15",
+      "type": "exercise",
+      "order": 15,
+      "body": "Write on paper.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Write",
+        "x_phase": "writing",
+        "exercise_ids": [
+          "EX-L01-03-21",
+          "EX-L01-03-22",
+          "EX-L01-03-23"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L01-03-16",
+      "type": "exercise",
+      "order": 16,
+      "body": "Five questions. Try to get at least 4 right (PROPOSAL, not decided).",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Check what you learned",
+        "x_phase": "assessment",
+        "exercise_ids": [
+          "EX-L01-03-24",
+          "EX-L01-03-25",
+          "EX-L01-03-26",
+          "EX-L01-03-27",
+          "EX-L01-03-28"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L01-03-17",
+      "type": "summary",
+      "order": 17,
+      "body": "You know g, o, c, k, and the tricky words I and the. You wrote a sentence. Next: e, u, r, h.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Summary and next step",
+        "x_phase": "summary"
+      }
+    }
+  ],
+  "x_prerequisite_knowledge": "Codes s a t p i n m d; tricky word a; reading a passage; letter formation.",
+  "x_new_knowledge": "Codes: g->/ɡ/, o->/ɑ/, c->/k/, k->/k/. Tricky words: I, the. Skills: sentence dictation.",
+  "x_review_knowledge": "L01-02: i n m d; words with /ɪ/; the tricky word 'a'.",
+  "x_approval": {
+    "state": "DRAFT",
+    "approved_by": null,
+    "origin": "AUTHORED_BY_CLAUDE_UNDER_PO_AUTHORIZATION (DR-001); not reviewed by a literacy expert"
+  },
+  "x_assessment_threshold_proposal": {
+    "exercise_ids": [
+      "EX-L01-03-24",
+      "EX-L01-03-25",
+      "EX-L01-03-26",
+      "EX-L01-03-27",
+      "EX-L01-03-28"
+    ],
+    "pass": "4 of 5",
+    "status": "PROPOSAL - mastery thresholds are an open PO decision"
+  },
+  "x_remediation_recommendation": "Wrong on c/k choice: replay the new-code blocks for c and k and show words side by side (cat, can / kid, kit). Wrong on blending: repeat the worked example.",
+  "x_known_gaps": [
+    "Which letter (c or k) spells /k/ in a word is not taught as a rule yet; dictation accepts only the standard spelling. Proposal: teach 'c before a/o/u, k before i/e' in a later lesson.",
+    "Audio and images MISSING.",
+    "Accent: o may be [ɔ] in dog (accepted variant)."
+  ],
+  "x_gpc_scope": {
+    "taught_before": [
+      "s->/s/",
+      "a->/æ/",
+      "t->/t/",
+      "p->/p/",
+      "i->/ɪ/",
+      "n->/n/",
+      "m->/m/",
+      "d->/d/"
+    ],
+    "new_in_this_lesson": [
+      "g->/ɡ/",
+      "o->/ɑ/",
+      "c->/k/",
+      "k->/k/"
+    ],
+    "tricky_words_taught_before": [
+      "a"
+    ],
+    "tricky_words_new": [
+      "I",
+      "the"
+    ]
+  },
+  "x_exercise_ids": [
+    "EX-L01-03-01",
+    "EX-L01-03-02",
+    "EX-L01-03-03",
+    "EX-L01-03-04",
+    "EX-L01-03-05",
+    "EX-L01-03-06",
+    "EX-L01-03-07",
+    "EX-L01-03-08",
+    "EX-L01-03-09",
+    "EX-L01-03-10",
+    "EX-L01-03-11",
+    "EX-L01-03-12",
+    "EX-L01-03-13",
+    "EX-L01-03-14",
+    "EX-L01-03-15",
+    "EX-L01-03-16",
+    "EX-L01-03-17",
+    "EX-L01-03-18",
+    "EX-L01-03-19",
+    "EX-L01-03-20",
+    "EX-L01-03-21",
+    "EX-L01-03-22",
+    "EX-L01-03-23",
+    "EX-L01-03-24",
+    "EX-L01-03-25",
+    "EX-L01-03-26",
+    "EX-L01-03-27",
+    "EX-L01-03-28"
+  ]
+}

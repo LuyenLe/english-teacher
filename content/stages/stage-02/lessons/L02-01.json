@@ -1,0 +1,453 @@
+{
+  "lesson_id": "L02-01",
+  "stage_id": "S02",
+  "title": "Two letters, one sound: sh and ch",
+  "order": 12,
+  "objectives": [
+    {
+      "objective_id": "L02-01.O1",
+      "text": "Know that sh and ch are two letters that make ONE sound: /ʃ/ and /tʃ/."
+    },
+    {
+      "objective_id": "L02-01.O2",
+      "text": "Choose the digraph that makes a sound you hear."
+    },
+    {
+      "objective_id": "L02-01.O3",
+      "text": "Read CVC words that contain sh or ch."
+    },
+    {
+      "objective_id": "L02-01.O4",
+      "text": "Count the sounds in words with a digraph and spell them."
+    },
+    {
+      "objective_id": "L02-01.O5",
+      "text": "Read the tricky word 'she' and a six-sentence story."
+    },
+    {
+      "objective_id": "L02-01.O6",
+      "text": "Write words with sh and ch and a dictated sentence."
+    }
+  ],
+  "status": "draft",
+  "content_version": "0.1.0-draft",
+  "prerequisites": [
+    "L01-07"
+  ],
+  "blocks": [
+    {
+      "block_id": "BL-L02-01-01",
+      "type": "intro",
+      "order": 1,
+      "body": "Sometimes two letters work together to make ONE sound. Today: sh and ch.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "What you will learn",
+        "x_phase": "intro"
+      }
+    },
+    {
+      "block_id": "BL-L02-01-02",
+      "type": "exercise",
+      "order": 2,
+      "body": "Remember what you learned before.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Warm-up",
+        "x_phase": "review",
+        "exercise_ids": [
+          "EX-L02-01-01",
+          "EX-L02-01-02"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L02-01-03",
+      "type": "explanation",
+      "order": 3,
+      "body": "A digraph is two letters that make one sound. We draw a line under the two letters, a 'sound button'. In the word 'ship' there are four letters but only THREE sounds: sh - i - p.",
+      "examples": [
+        "ship = sh - i - p (3 sounds)",
+        "chip = ch - i - p (3 sounds)"
+      ],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Digraphs: two letters, one sound",
+        "x_phase": "teach"
+      }
+    },
+    {
+      "block_id": "BL-L02-01-04",
+      "type": "explanation",
+      "order": 4,
+      "body": "The letters sh make the sound /ʃ/, as in the word 'ship'. How to say it: Lips pushed forward, teeth close, air flows. No voice. Can be held: shhh.",
+      "examples": [
+        "ship"
+      ],
+      "asset_refs": [
+        "AUD-PH-sh",
+        "IMG-MOUTH-sh"
+      ],
+      "metadata": {
+        "title": "New code: sh says /ʃ/",
+        "x_phase": "teach",
+        "x_gpc": "sh->/ʃ/"
+      }
+    },
+    {
+      "block_id": "BL-L02-01-05",
+      "type": "explanation",
+      "order": 5,
+      "body": "The letters ch make the sound /tʃ/, as in the word 'chip'. How to say it: Tongue touches the roof then releases with a hiss: /t/ + /ʃ/ said as one quick sound. No voice. Clip it.",
+      "examples": [
+        "chip"
+      ],
+      "asset_refs": [
+        "AUD-PH-ch",
+        "IMG-MOUTH-ch"
+      ],
+      "metadata": {
+        "title": "New code: ch says /tʃ/",
+        "x_phase": "teach",
+        "x_gpc": "ch->/tʃ/"
+      }
+    },
+    {
+      "block_id": "BL-L02-01-06",
+      "type": "explanation",
+      "order": 6,
+      "body": "Some words have a part that does not follow the codes you know yet. We mark that part and learn the whole word by heart. Learn: she.",
+      "examples": [
+        "she  /ʃiː/  - sh is taught, but e says its name /iː/; learn the whole word."
+      ],
+      "asset_refs": [
+        "AUD-WD-she"
+      ],
+      "metadata": {
+        "title": "Tricky words",
+        "x_phase": "teach",
+        "x_tricky_words": [
+          "she"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L02-01-07",
+      "type": "audio",
+      "order": 7,
+      "body": "Listen to each word said sound by sound, then blended: ship, shop, dish, fish, chip, chin.",
+      "examples": [
+        "ship",
+        "shop",
+        "dish",
+        "fish",
+        "chip",
+        "chin"
+      ],
+      "asset_refs": [
+        "AUD-WD-ship",
+        "AUD-WD-shop",
+        "AUD-WD-dish",
+        "AUD-WD-fish",
+        "AUD-WD-chip",
+        "AUD-WD-chin"
+      ],
+      "metadata": {
+        "title": "Listen: sounds, then the word",
+        "x_phase": "worked_example"
+      }
+    },
+    {
+      "block_id": "BL-L02-01-08",
+      "type": "example",
+      "order": 8,
+      "body": "Say each sound in order, with a short touch under each letter (or letters, for a digraph). Then slide the sounds together to say the word. To spell, do the same in reverse: say the word, say each sound, and write one letter (or digraph) for each sound.",
+      "examples": [
+        "sh - i - p  ->  ship",
+        "d - i - sh  ->  dish",
+        "ch - o - p  ->  chop",
+        "m - u - ch  ->  much"
+      ],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Worked example: blend and segment",
+        "x_phase": "worked_example"
+      }
+    },
+    {
+      "block_id": "BL-L02-01-09",
+      "type": "exercise",
+      "order": 9,
+      "body": "Try these with help. Listen, look and say the sounds.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Guided practice",
+        "x_phase": "guided",
+        "exercise_ids": [
+          "EX-L02-01-03",
+          "EX-L02-01-04",
+          "EX-L02-01-05",
+          "EX-L02-01-06",
+          "EX-L02-01-07",
+          "EX-L02-01-08",
+          "EX-L02-01-09",
+          "EX-L02-01-10"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L02-01-10",
+      "type": "exercise",
+      "order": 10,
+      "body": "Now try these by yourself.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Independent practice",
+        "x_phase": "independent",
+        "exercise_ids": [
+          "EX-L02-01-11",
+          "EX-L02-01-12",
+          "EX-L02-01-13",
+          "EX-L02-01-14",
+          "EX-L02-01-15",
+          "EX-L02-01-16",
+          "EX-L02-01-17",
+          "EX-L02-01-18",
+          "EX-L02-01-19",
+          "EX-L02-01-20"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L02-01-11",
+      "type": "example",
+      "order": 11,
+      "body": "Read the passage aloud, then check the words you found hard.",
+      "examples": [
+        "Chad and Mom go to the shop. Chad got a pet fish. Mom got a big dish. She got the fish in the dish. Mom and Chad got in the van. Chad did chat and chat."
+      ],
+      "asset_refs": [
+        "AUD-PS-L02-01",
+        "IMG-ILL-L02-01-01"
+      ],
+      "metadata": {
+        "title": "Read: Chad and the fish",
+        "x_phase": "reading",
+        "kind": "decodable_passage",
+        "passage": {
+          "title": "Chad and the fish",
+          "text": "Chad and Mom go to the shop. Chad got a pet fish. Mom got a big dish. She got the fish in the dish. Mom and Chad got in the van. Chad did chat and chat.",
+          "locale": "en-US",
+          "grapheme_scope": [
+            "a->/æ/",
+            "b->/b/",
+            "ch->/tʃ/",
+            "d->/d/",
+            "e->/ɛ/",
+            "f->/f/",
+            "g->/ɡ/",
+            "i->/ɪ/",
+            "m->/m/",
+            "n->/n/",
+            "o->/ɑ/",
+            "p->/p/",
+            "sh->/ʃ/",
+            "t->/t/",
+            "v->/v/"
+          ],
+          "new_in_this_lesson": [
+            "ch->/tʃ/",
+            "sh->/ʃ/"
+          ],
+          "exception_words": [
+            "a",
+            "go",
+            "she",
+            "the",
+            "to"
+          ],
+          "stats": {
+            "word_count": 36,
+            "unique_words": 18,
+            "sentence_count": 6,
+            "avg_words_per_sentence": 6.0,
+            "max_phonemes_in_word": 3,
+            "tricky_ratio": 0.25
+          },
+          "x_naturalness_self_assessment": "Natural and coherent: a short trip to a shop with a clear sequence. 'She got the fish in the dish' uses 'got' to mean 'put' - consider whether this idiom is clear enough for beginners. Needs human judgement.",
+          "x_naturalness_review": "PENDING_HUMAN_REVIEW"
+        }
+      }
+    },
+    {
+      "block_id": "BL-L02-01-12",
+      "type": "exercise",
+      "order": 12,
+      "body": "Read, then answer.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Read the story",
+        "x_phase": "reading",
+        "exercise_ids": [
+          "EX-L02-01-21"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L02-01-13",
+      "type": "exercise",
+      "order": 13,
+      "body": "Write on paper.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Write",
+        "x_phase": "writing",
+        "exercise_ids": [
+          "EX-L02-01-22",
+          "EX-L02-01-23"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L02-01-14",
+      "type": "exercise",
+      "order": 14,
+      "body": "Five questions. Try to get at least 4 right (PROPOSAL, not decided).",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Check what you learned",
+        "x_phase": "assessment",
+        "exercise_ids": [
+          "EX-L02-01-24",
+          "EX-L02-01-25",
+          "EX-L02-01-26",
+          "EX-L02-01-27",
+          "EX-L02-01-28"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L02-01-15",
+      "type": "summary",
+      "order": 15,
+      "body": "sh and ch are digraphs: two letters, one sound. You read a story and wrote a sentence. Next: ck, ff, ll, ss, zz.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Summary and next step",
+        "x_phase": "summary"
+      }
+    }
+  ],
+  "x_prerequisite_knowledge": "All single-letter codes (one sound each); s as /z/; tricky words a, I, the, to, no, go, he, we, me, be, was; sentence writing.",
+  "x_new_knowledge": "Codes: sh->/ʃ/, ch->/tʃ/ (digraphs). Tricky word: she. Skill: sound counting with digraphs.",
+  "x_review_knowledge": "L01-07: s as /z/; reading a story; Stage 01 codes.",
+  "x_approval": {
+    "state": "DRAFT",
+    "approved_by": null,
+    "origin": "AUTHORED_BY_CLAUDE_UNDER_PO_AUTHORIZATION (DR-001); not reviewed by a literacy expert"
+  },
+  "x_assessment_threshold_proposal": {
+    "exercise_ids": [
+      "EX-L02-01-24",
+      "EX-L02-01-25",
+      "EX-L02-01-26",
+      "EX-L02-01-27",
+      "EX-L02-01-28"
+    ],
+    "pass": "4 of 5",
+    "status": "PROPOSAL - mastery thresholds are an open PO decision"
+  },
+  "x_remediation_recommendation": "Wrong on sh vs ch: replay both new-code blocks and mouth images (sh: lips forward, air flows; ch: starts with a stop). Wrong on counting sounds: repeat the digraph explanation with tiles.",
+  "x_known_gaps": [
+    "Audio and images MISSING.",
+    "Only sh and ch of the Stage 02 digraphs are taught here; th, qu, ng, nk and consonant blends are not authored."
+  ],
+  "x_gpc_scope": {
+    "taught_before": [
+      "s->/s/",
+      "a->/æ/",
+      "t->/t/",
+      "p->/p/",
+      "i->/ɪ/",
+      "n->/n/",
+      "m->/m/",
+      "d->/d/",
+      "g->/ɡ/",
+      "o->/ɑ/",
+      "c->/k/",
+      "k->/k/",
+      "e->/ɛ/",
+      "u->/ʌ/",
+      "r->/r/",
+      "h->/h/",
+      "b->/b/",
+      "f->/f/",
+      "l->/l/",
+      "j->/dʒ/",
+      "v->/v/",
+      "w->/w/",
+      "y->/j/",
+      "z->/z/",
+      "x->/ks/",
+      "s->/z/"
+    ],
+    "new_in_this_lesson": [
+      "sh->/ʃ/",
+      "ch->/tʃ/"
+    ],
+    "tricky_words_taught_before": [
+      "I",
+      "a",
+      "be",
+      "go",
+      "he",
+      "me",
+      "no",
+      "the",
+      "to",
+      "was",
+      "we"
+    ],
+    "tricky_words_new": [
+      "she"
+    ]
+  },
+  "x_exercise_ids": [
+    "EX-L02-01-01",
+    "EX-L02-01-02",
+    "EX-L02-01-03",
+    "EX-L02-01-04",
+    "EX-L02-01-05",
+    "EX-L02-01-06",
+    "EX-L02-01-07",
+    "EX-L02-01-08",
+    "EX-L02-01-09",
+    "EX-L02-01-10",
+    "EX-L02-01-11",
+    "EX-L02-01-12",
+    "EX-L02-01-13",
+    "EX-L02-01-14",
+    "EX-L02-01-15",
+    "EX-L02-01-16",
+    "EX-L02-01-17",
+    "EX-L02-01-18",
+    "EX-L02-01-19",
+    "EX-L02-01-20",
+    "EX-L02-01-21",
+    "EX-L02-01-22",
+    "EX-L02-01-23",
+    "EX-L02-01-24",
+    "EX-L02-01-25",
+    "EX-L02-01-26",
+    "EX-L02-01-27",
+    "EX-L02-01-28"
+  ]
+}

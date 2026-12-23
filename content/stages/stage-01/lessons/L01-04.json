@@ -1,0 +1,468 @@
+{
+  "lesson_id": "L01-04",
+  "stage_id": "S01",
+  "title": "More sounds: e, u, r, h",
+  "order": 8,
+  "objectives": [
+    {
+      "objective_id": "L01-04.O1",
+      "text": "Learn the sound each new letter makes (/ɛ/, /ʌ/, /r/, /h/): hear it, say it, and link it to a keyword word."
+    },
+    {
+      "objective_id": "L01-04.O2",
+      "text": "Choose the letter that makes a sound you hear (e, u, r, h)."
+    },
+    {
+      "objective_id": "L01-04.O3",
+      "text": "Read and spell CVC words with the letters taught so far."
+    },
+    {
+      "objective_id": "L01-04.O4",
+      "text": "Read the tricky word 'to' and a four-sentence passage."
+    },
+    {
+      "objective_id": "L01-04.O5",
+      "text": "Write a short dictated sentence."
+    },
+    {
+      "objective_id": "L01-04.O6",
+      "text": "Form the letters e, u, r and h."
+    }
+  ],
+  "status": "draft",
+  "content_version": "0.1.0-draft",
+  "prerequisites": [
+    "L01-03"
+  ],
+  "blocks": [
+    {
+      "block_id": "BL-L01-04-01",
+      "type": "intro",
+      "order": 1,
+      "body": "Today: e, u, r, h, and the tricky word 'to'. You will read about Ted and his hen.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "What you will learn",
+        "x_phase": "intro"
+      }
+    },
+    {
+      "block_id": "BL-L01-04-02",
+      "type": "exercise",
+      "order": 2,
+      "body": "Remember what you learned before.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Warm-up",
+        "x_phase": "review",
+        "exercise_ids": [
+          "EX-L01-04-01",
+          "EX-L01-04-02"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L01-04-03",
+      "type": "explanation",
+      "order": 3,
+      "body": "The letter e makes the sound /ɛ/, as in the word 'pen'. How to say it: Mouth half open, tongue mid-front. Short vowel.",
+      "examples": [
+        "pen"
+      ],
+      "asset_refs": [
+        "AUD-PH-e",
+        "IMG-MOUTH-e"
+      ],
+      "metadata": {
+        "title": "New code: e says /ɛ/",
+        "x_phase": "teach",
+        "x_gpc": "e->/ɛ/"
+      }
+    },
+    {
+      "block_id": "BL-L01-04-04",
+      "type": "explanation",
+      "order": 4,
+      "body": "The letter u makes the sound /ʌ/, as in the word 'sun'. How to say it: Mouth relaxed and half open, tongue central. Short vowel.",
+      "examples": [
+        "sun"
+      ],
+      "asset_refs": [
+        "AUD-PH-u",
+        "IMG-MOUTH-u"
+      ],
+      "metadata": {
+        "title": "New code: u says /ʌ/",
+        "x_phase": "teach",
+        "x_gpc": "u->/ʌ/"
+      }
+    },
+    {
+      "block_id": "BL-L01-04-05",
+      "type": "explanation",
+      "order": 5,
+      "body": "The letter r makes the sound /r/, as in the word 'run'. How to say it: Tongue pulled back and bunched, lips slightly rounded, voiced. Can be held.",
+      "examples": [
+        "run"
+      ],
+      "asset_refs": [
+        "AUD-PH-r",
+        "IMG-MOUTH-r"
+      ],
+      "metadata": {
+        "title": "New code: r says /r/",
+        "x_phase": "teach",
+        "x_gpc": "r->/r/"
+      }
+    },
+    {
+      "block_id": "BL-L01-04-06",
+      "type": "explanation",
+      "order": 6,
+      "body": "The letter h makes the sound /h/, as in the word 'hat'. How to say it: Mouth open, breathe out softly like fogging a mirror. No voice.",
+      "examples": [
+        "hat"
+      ],
+      "asset_refs": [
+        "AUD-PH-h",
+        "IMG-MOUTH-h"
+      ],
+      "metadata": {
+        "title": "New code: h says /h/",
+        "x_phase": "teach",
+        "x_gpc": "h->/h/"
+      }
+    },
+    {
+      "block_id": "BL-L01-04-07",
+      "type": "image",
+      "order": 7,
+      "body": "Say the cue while you write. Cues: e: Start in the middle. Draw a line to the right. Then curve up, round to the left and down, and finish with a little curve at the bottom right. / u: Start just below the top on the left. Go down, curve round at the bottom and up to the right. Then draw a straight line down the right side. / r: Start just below the top. Draw a line down. Go back up and make a small curve over to the right. / h: Start at the top. Draw a straight line down. Go back up to the middle, make a hump to the right, then go straight down.",
+      "examples": [],
+      "asset_refs": [
+        "IMG-FORM-e",
+        "IMG-FORM-u",
+        "IMG-FORM-r",
+        "IMG-FORM-h"
+      ],
+      "metadata": {
+        "title": "How to write the letters",
+        "x_phase": "teach"
+      }
+    },
+    {
+      "block_id": "BL-L01-04-08",
+      "type": "explanation",
+      "order": 8,
+      "body": "Some words have a part that does not follow the codes you know yet. We mark that part and learn the whole word by heart. Learn: to.",
+      "examples": [
+        "to  /tuː/  - o says /uː/ here; learn the whole word."
+      ],
+      "asset_refs": [
+        "AUD-WD-to"
+      ],
+      "metadata": {
+        "title": "Tricky words",
+        "x_phase": "teach",
+        "x_tricky_words": [
+          "to"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L01-04-09",
+      "type": "audio",
+      "order": 9,
+      "body": "Listen to each word said sound by sound, then blended: pen, hen, sun, run, hat, red.",
+      "examples": [
+        "pen",
+        "hen",
+        "sun",
+        "run",
+        "hat",
+        "red"
+      ],
+      "asset_refs": [
+        "AUD-WD-pen",
+        "AUD-WD-hen",
+        "AUD-WD-sun",
+        "AUD-WD-run",
+        "AUD-WD-hat",
+        "AUD-WD-red"
+      ],
+      "metadata": {
+        "title": "Listen: sounds, then the word",
+        "x_phase": "worked_example"
+      }
+    },
+    {
+      "block_id": "BL-L01-04-10",
+      "type": "example",
+      "order": 10,
+      "body": "Say each sound in order, with a short touch under each letter (or letters, for a digraph). Then slide the sounds together to say the word. To spell, do the same in reverse: say the word, say each sound, and write one letter (or digraph) for each sound.",
+      "examples": [
+        "h - e - n  ->  hen",
+        "r - u - n  ->  run",
+        "r - e - d  ->  red",
+        "h - u - t  ->  hut"
+      ],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Worked example: blend and segment",
+        "x_phase": "worked_example"
+      }
+    },
+    {
+      "block_id": "BL-L01-04-11",
+      "type": "exercise",
+      "order": 11,
+      "body": "Try these with help. Listen, look and say the sounds.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Guided practice",
+        "x_phase": "guided",
+        "exercise_ids": [
+          "EX-L01-04-03",
+          "EX-L01-04-04",
+          "EX-L01-04-05",
+          "EX-L01-04-06",
+          "EX-L01-04-07",
+          "EX-L01-04-08",
+          "EX-L01-04-09",
+          "EX-L01-04-10"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L01-04-12",
+      "type": "exercise",
+      "order": 12,
+      "body": "Now try these by yourself.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Independent practice",
+        "x_phase": "independent",
+        "exercise_ids": [
+          "EX-L01-04-11",
+          "EX-L01-04-12",
+          "EX-L01-04-13",
+          "EX-L01-04-14",
+          "EX-L01-04-15",
+          "EX-L01-04-16",
+          "EX-L01-04-17",
+          "EX-L01-04-18",
+          "EX-L01-04-19"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L01-04-13",
+      "type": "example",
+      "order": 13,
+      "body": "Read the passage aloud, then check the words you found hard.",
+      "examples": [
+        "Ted got a pet hen. The hen can run. Ted ran to the hen. Ted and the hen sat on a rug."
+      ],
+      "asset_refs": [
+        "AUD-PS-L01-04",
+        "IMG-ILL-L01-04-01"
+      ],
+      "metadata": {
+        "title": "Read: Ted and the hen",
+        "x_phase": "reading",
+        "kind": "decodable_passage",
+        "passage": {
+          "title": "Ted and the hen",
+          "text": "Ted got a pet hen. The hen can run. Ted ran to the hen. Ted and the hen sat on a rug.",
+          "locale": "en-US",
+          "grapheme_scope": [
+            "a->/æ/",
+            "c->/k/",
+            "d->/d/",
+            "e->/ɛ/",
+            "g->/ɡ/",
+            "h->/h/",
+            "n->/n/",
+            "o->/ɑ/",
+            "p->/p/",
+            "r->/r/",
+            "s->/s/",
+            "t->/t/",
+            "u->/ʌ/"
+          ],
+          "new_in_this_lesson": [
+            "e->/ɛ/",
+            "h->/h/",
+            "r->/r/",
+            "u->/ʌ/"
+          ],
+          "exception_words": [
+            "a",
+            "the",
+            "to"
+          ],
+          "stats": {
+            "word_count": 22,
+            "unique_words": 14,
+            "sentence_count": 4,
+            "avg_words_per_sentence": 5.5,
+            "max_phonemes_in_word": 3,
+            "tricky_ratio": 0.27
+          },
+          "x_naturalness_self_assessment": "Natural and coherent: a short story with a beginning, action and ending. Needs human judgement.",
+          "x_naturalness_review": "PENDING_HUMAN_REVIEW"
+        }
+      }
+    },
+    {
+      "block_id": "BL-L01-04-14",
+      "type": "exercise",
+      "order": 14,
+      "body": "Read, then answer.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Read the passage",
+        "x_phase": "reading",
+        "exercise_ids": [
+          "EX-L01-04-20"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L01-04-15",
+      "type": "exercise",
+      "order": 15,
+      "body": "Write on paper.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Write",
+        "x_phase": "writing",
+        "exercise_ids": [
+          "EX-L01-04-21",
+          "EX-L01-04-22",
+          "EX-L01-04-23"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L01-04-16",
+      "type": "exercise",
+      "order": 16,
+      "body": "Five questions. Try to get at least 4 right (PROPOSAL, not decided).",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Check what you learned",
+        "x_phase": "assessment",
+        "exercise_ids": [
+          "EX-L01-04-24",
+          "EX-L01-04-25",
+          "EX-L01-04-26",
+          "EX-L01-04-27",
+          "EX-L01-04-28"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L01-04-17",
+      "type": "summary",
+      "order": 17,
+      "body": "You know e, u, r, h and the tricky word 'to'. Next: b, f, l, j and the tricky words 'no' and 'go'.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Summary and next step",
+        "x_phase": "summary"
+      }
+    }
+  ],
+  "x_prerequisite_knowledge": "Codes s a t p i n m d g o c k; tricky words a, I, the; sentence dictation.",
+  "x_new_knowledge": "Codes: e->/ɛ/, u->/ʌ/, r->/r/, h->/h/. Tricky word: to.",
+  "x_review_knowledge": "L01-03: g o c k; tricky words I, the; c and k.",
+  "x_approval": {
+    "state": "DRAFT",
+    "approved_by": null,
+    "origin": "AUTHORED_BY_CLAUDE_UNDER_PO_AUTHORIZATION (DR-001); not reviewed by a literacy expert"
+  },
+  "x_assessment_threshold_proposal": {
+    "exercise_ids": [
+      "EX-L01-04-24",
+      "EX-L01-04-25",
+      "EX-L01-04-26",
+      "EX-L01-04-27",
+      "EX-L01-04-28"
+    ],
+    "pass": "4 of 5",
+    "status": "PROPOSAL - mastery thresholds are an open PO decision"
+  },
+  "x_remediation_recommendation": "Wrong on vowel items (e, u): replay the new-code blocks and contrast with i/a/o using word pairs (pin/pen, pan/pun). Wrong on 'to': repeat the tricky-word block.",
+  "x_known_gaps": [
+    "Audio and images MISSING."
+  ],
+  "x_gpc_scope": {
+    "taught_before": [
+      "s->/s/",
+      "a->/æ/",
+      "t->/t/",
+      "p->/p/",
+      "i->/ɪ/",
+      "n->/n/",
+      "m->/m/",
+      "d->/d/",
+      "g->/ɡ/",
+      "o->/ɑ/",
+      "c->/k/",
+      "k->/k/"
+    ],
+    "new_in_this_lesson": [
+      "e->/ɛ/",
+      "u->/ʌ/",
+      "r->/r/",
+      "h->/h/"
+    ],
+    "tricky_words_taught_before": [
+      "I",
+      "a",
+      "the"
+    ],
+    "tricky_words_new": [
+      "to"
+    ]
+  },
+  "x_exercise_ids": [
+    "EX-L01-04-01",
+    "EX-L01-04-02",
+    "EX-L01-04-03",
+    "EX-L01-04-04",
+    "EX-L01-04-05",
+    "EX-L01-04-06",
+    "EX-L01-04-07",
+    "EX-L01-04-08",
+    "EX-L01-04-09",
+    "EX-L01-04-10",
+    "EX-L01-04-11",
+    "EX-L01-04-12",
+    "EX-L01-04-13",
+    "EX-L01-04-14",
+    "EX-L01-04-15",
+    "EX-L01-04-16",
+    "EX-L01-04-17",
+    "EX-L01-04-18",
+    "EX-L01-04-19",
+    "EX-L01-04-20",
+    "EX-L01-04-21",
+    "EX-L01-04-22",
+    "EX-L01-04-23",
+    "EX-L01-04-24",
+    "EX-L01-04-25",
+    "EX-L01-04-26",
+    "EX-L01-04-27",
+    "EX-L01-04-28"
+  ]
+}
