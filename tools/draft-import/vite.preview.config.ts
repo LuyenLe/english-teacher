@@ -57,6 +57,7 @@ function draftPreview(): Plugin {
 
 export default defineConfig({
   root: join(repo, "apps/web"),
+  base: "./", // works on localhost and under a GitHub Pages sub-path
   plugins: [draftPreview(), react()],
   build: { outDir: join(repo, "dist/draft-preview"), emptyOutDir: true },
   preview: { host: "127.0.0.1", port: 4188, strictPort: true },

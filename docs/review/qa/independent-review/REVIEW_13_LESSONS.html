@@ -1,0 +1,479 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>English Teacher – bản cho CEO xem xét</title><style>body{font-family:system-ui,sans-serif;max-width:52rem;margin:0 auto;padding:0 16px 48px;line-height:1.55;color:#1d2430}
+.note{background:#7a1f1f;color:#fff;font-weight:700;padding:8px 16px;margin:0 -16px 16px;text-align:center}
+table{border-collapse:collapse;display:block;overflow-x:auto}td,th{border:1px solid #c5ccd6;padding:4px 8px;vertical-align:top}
+code,pre{background:#f1f3f6}pre{padding:8px;overflow-x:auto}a{color:#1a56b0}li{margin:4px 0}</style></head><body><div class="note">NHÁP – CHƯA DUYỆT · không dùng cho trẻ học</div><p><a href="../../../index.html">← Trang chính</a></p><h1>Rà soát độc lập 13 bài nháp (Stage 00-02)</h1>
+<p>Ngày: 2026-12-23. Người rà soát: Claude (tác nhân rà soát độc lập, không phải tác giả bài). Không dùng kết quả của <code>gpc_check.py</code>, <code>validate.py</code> hay báo cáo QA của tác giả. Không sửa nội dung và không đổi trạng thái bài nào: tất cả vẫn là <strong>NHÁP</strong>.</p>
+<blockquote>
+<p><strong>Cập nhật sau rà soát (23/12):</strong> C4 (đáp án đọc hiểu ở vị trí đầu) và c2 (mục sắp xếp theo thứ tự ngược) đã sửa trong bộ sinh <code>tools/content-authoring/lib.py</code>: vị trí đáp án đúng nay là 12/11/7 trên 30 câu; 28 bài sắp xếp không còn trùng hay đảo ngược đáp án. Các lỗi khác <strong>chưa sửa</strong>. Bảng đếm bên dưới là kết quả lúc rà soát.</p>
+</blockquote>
+<h2>Kết luận ngắn</h2>
+<ul>
+<li><strong>Chưa bài nào nên cho trẻ học.</strong> Mọi bài đều dính ít nhất một lỗi chung mức nghiêm trọng (mục 2), và chưa có âm thanh, hình ảnh.</li>
+<li>Tổng cộng: <strong>10 lỗi nghiêm trọng</strong> (4 lỗi chung, 6 lỗi riêng) và <strong>24 lỗi nhỏ</strong> (7 chung, 17 riêng).</li>
+<li>GPC: trong đoạn đọc, câu chính tả và lựa chọn bài tập của Stage 01-02, tôi chỉ tìm thấy một vi phạm rõ ở chữ trẻ phải đọc trong bài đọc (tiêu đề "Tom's pets", bài L01-03). Câu hỏi và hướng dẫn thì dùng nhiều mã chưa dạy (xem C1).</li>
+<li>Đáp án: không thấy đáp án nào sai hẳn. Có một bài nối nhiều đáp án đúng (L01-01) và một câu hỏi đọc hiểu mơ hồ (L02-01).</li>
+<li>Cấu trúc: mã bài tập và mã khối không trùng; tham chiếu bài tập, khối ôn lại, học liệu, rubric đều trỏ đúng; mục tiêu nào cũng có bài tập; tên và trọng tâm bài khớp bản đồ chương trình.</li>
+</ul>
+<h2>1. Bảng tổng hợp (chỉ đếm lỗi riêng của từng bài)</h2>
+<table>
+<thead>
+<tr>
+<th>Bài</th>
+<th>Đánh giá</th>
+<th>Nghiêm trọng (riêng)</th>
+<th>Nhỏ (riêng)</th>
+<th>Lỗi chung áp dụng</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>L00-01</td>
+<td>Cần sửa</td>
+<td>1</td>
+<td>3</td>
+<td>C1</td>
+</tr>
+<tr>
+<td>L00-02</td>
+<td>Cần sửa</td>
+<td>1</td>
+<td>2</td>
+<td>C1</td>
+</tr>
+<tr>
+<td>L00-03</td>
+<td>Sửa nhỏ</td>
+<td>0</td>
+<td>1</td>
+<td>C1, c1, c2</td>
+</tr>
+<tr>
+<td>L00-04</td>
+<td>Chỉ có lỗi chung</td>
+<td>0</td>
+<td>0</td>
+<td>C1, c1, c2</td>
+</tr>
+<tr>
+<td>L01-01</td>
+<td>Cần sửa</td>
+<td>1</td>
+<td>1</td>
+<td>C1-C4, c1-c5</td>
+</tr>
+<tr>
+<td>L01-02</td>
+<td>Sửa nhỏ</td>
+<td>0</td>
+<td>2</td>
+<td>C1-C4, c1-c5, c7</td>
+</tr>
+<tr>
+<td>L01-03</td>
+<td>Cần sửa</td>
+<td>1</td>
+<td>0</td>
+<td>C1-C4, c1-c7</td>
+</tr>
+<tr>
+<td>L01-04</td>
+<td>Chỉ có lỗi chung</td>
+<td>0</td>
+<td>0</td>
+<td>C1-C4, c1-c7</td>
+</tr>
+<tr>
+<td>L01-05</td>
+<td>Sửa nhỏ</td>
+<td>0</td>
+<td>1</td>
+<td>C1-C4, c1-c7</td>
+</tr>
+<tr>
+<td>L01-06</td>
+<td>Sửa nhỏ</td>
+<td>0</td>
+<td>1</td>
+<td>C1-C4, c1-c7</td>
+</tr>
+<tr>
+<td>L01-07</td>
+<td>Cần sửa</td>
+<td>1</td>
+<td>3</td>
+<td>C1-C4, c1-c7</td>
+</tr>
+<tr>
+<td>L02-01</td>
+<td>Cần sửa</td>
+<td>1</td>
+<td>2</td>
+<td>C1-C4, c1-c7</td>
+</tr>
+<tr>
+<td>L02-02</td>
+<td>Sửa nhỏ</td>
+<td>0</td>
+<td>1</td>
+<td>C1-C4, c1-c7</td>
+</tr>
+</tbody>
+</table>
+<p>"C" là lỗi chung nghiêm trọng, "c" là lỗi chung nhỏ.</p>
+<h2>2. Lỗi chung nghiêm trọng</h2>
+<p><strong>C1. Trẻ chưa biết đọc không làm theo được hướng dẫn.</strong> Cả 13 bài. Mức: Nghiêm trọng.
+- Sai gì: đề bài, hướng dẫn, gợi ý, câu hỏi đọc hiểu đều là chữ. Danh mục âm thanh chỉ có tên chữ, âm, từ, câu, đoạn; <strong>không có mục nào đọc hướng dẫn</strong>. Ví dụ <code>EX-L00-01-02</code> bắt trẻ đọc "At the left / At the right / In the middle"; <code>EX-L01-01-01</code> "From left to right" ở bài dạy 4 chữ đầu tiên. Câu hỏi "What / Where / Who / Why" (ví dụ <code>EX-L01-07-15</code>) dùng mã chưa dạy.
+- Đề xuất: thêm âm thanh đọc mọi đề, lựa chọn bằng chữ và câu hỏi (kèm nút nghe lại), hoặc ghi rõ trong bài là người lớn đọc cho trẻ.</p>
+<p><strong>C2. Ký hiệu phiên âm IPA hiện cho trẻ.</strong> L01-01 đến L02-02. Mức: Nghiêm trọng.
+- Sai gì: đề và phản hồi có "/s/", "/ɪ/", "/ʌ/", "/ʃ/", "/tʃ/", "/ks/" (ví dụ <code>EX-L01-01-10</code>, <code>EX-L01-06-12</code>, <code>EX-L02-01-26</code>); tiêu đề khối dạy cũng vậy ("New code: a says /æ/"). Trái với <code>LITERACY_TEACHING_STANDARD.md</code> mục 2: IPA chỉ dành cho người rà soát.
+- Đề xuất: thay bằng âm thanh và từ khóa ("âm đầu của <em>sat</em>").</p>
+<p><strong>C3. Bài viết chính tả in sẵn đáp án.</strong> L01-01 đến L02-02. Mức: Nghiêm trọng.
+- Sai gì: đề ghi "Write these words: at, sat, pat" hoặc "Write this sentence: Tom got a dog", trong khi hướng dẫn lại nói "Listen... then write". Trẻ chỉ chép, không kiểm tra được đánh vần.
+- Bài tập: <code>EX-L01-01-19</code>, <code>01-02-20</code>, <code>01-03-22/23</code>, <code>01-04-22/23</code>, <code>01-05-22/23</code>, <code>01-06-23/24</code>, <code>01-07-17</code>, <code>02-01-22/23</code>, <code>02-02-18/19</code>.
+- Đề xuất: đề chỉ ghi "Nghe và viết"; từ và câu chỉ nằm trong âm thanh và đáp án cho người lớn. Câu nào chưa có mã âm thanh (các bài viết câu) thì thêm vào.</p>
+<p><strong>C4. Đáp án đọc hiểu gần như luôn ở vị trí đầu.</strong> L01-01 đến L02-02. Mức: Nghiêm trọng nếu ứng dụng không trộn thứ tự (tôi không kiểm tra ứng dụng).
+- Sai gì: 29/30 câu hỏi <code>read_passage_answer</code> có đáp án <code>o1</code> (ngoại lệ: <code>EX-L01-02-18</code> câu q3). Trẻ luôn bấm lựa chọn đầu là đạt.
+- Đề xuất: đảo vị trí đáp án ngay trong dữ liệu và xác nhận ứng dụng có trộn.</p>
+<h2>3. Lỗi chung nhỏ</h2>
+<table>
+<thead>
+<tr>
+<th>Mã</th>
+<th>Sai gì</th>
+<th>Đề xuất</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>c1</td>
+<td>Mẫu số của ngưỡng đạt trong rubric không khớp điểm tối đa: LETTER-COPY "7 of 9" (tối đa 7), S01-LETTER "6 of 8" (tối đa 7), S01-SENT "8 of 10" (tối đa 8), S02-SENT "10 of 13" (tối đa 11). Với hai rubric LETTER-COPY và S01-SENT, trẻ phải đạt điểm tuyệt đối. (Riêng S01-OWN không thể đạt, xem L01-07.)</td>
+<td>Đặt lại ngưỡng theo đúng điểm tối đa.</td>
+</tr>
+<tr>
+<td>c2</td>
+<td>28 bài sắp xếp (mọi bài <code>ordering</code> trừ ba bài của L00-01) lưu mục theo đúng thứ tự ngược của đáp án: bấm từ phải sang trái là đúng, nếu ứng dụng không trộn.</td>
+<td>Xáo thứ tự mục trong dữ liệu.</td>
+</tr>
+<tr>
+<td>c3</td>
+<td>"Build the word: sat" in sẵn từ cần ghép, không kèm âm thanh (các bài <code>ordering</code> ghép từ, L01-01 đến L02-02). Trẻ chỉ so chữ.</td>
+<td>Đọc từ bằng âm thanh, không in chữ (ít nhất ở phần luyện tự lập).</td>
+</tr>
+<tr>
+<td>c4</td>
+<td>Khối "Listen: sounds, then the word" nói sẽ đọc từng âm rồi ghép, nhưng kịch bản thu <code>AUD-WD-*</code> chỉ yêu cầu đọc cả từ một lần.</td>
+<td>Bổ sung kịch bản đọc tách âm.</td>
+</tr>
+<tr>
+<td>c5</td>
+<td>Bài gõ từ (<code>fill_in</code>) phân biệt hoa thường: máy tính bảng tự viết hoa "Sat" sẽ bị chấm sai.</td>
+<td>Với từ đơn, không phân biệt hoa thường.</td>
+</tr>
+<tr>
+<td>c6</td>
+<td>Từ L01-03 trẻ phải viết câu có chữ hoa (T, J, W, S, R...) nhưng chưa bài nào dạy viết chữ hoa (L00-07 chưa soạn).</td>
+<td>Soạn L00-07 trước, hoặc cho mẫu chữ hoa để tô.</td>
+</tr>
+<tr>
+<td>c7</td>
+<td>"and" (cụm phụ âm cuối <em>nd</em>) dùng từ tiêu đề L01-02 và nhiều đoạn đọc, trong khi cụm phụ âm cuối được lên kế hoạch ở L02-05. Từng chữ đều đã dạy nên không phải lỗi mã, nhưng trẻ chưa được tập ghép cụm.</td>
+<td>Dạy riêng "and" hoặc ghi chú cho người dạy.</td>
+</tr>
+</tbody>
+</table>
+<h2>4. Lỗi riêng từng bài</h2>
+<h3>L00-01</h3>
+<table>
+<thead>
+<tr>
+<th>Vị trí</th>
+<th>Mức</th>
+<th>Sai gì</th>
+<th>Đề xuất</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>EX-L00-01-01</code>, <code>EX-L00-01-09</code></td>
+<td>Nghiêm trọng</td>
+<td>"Which one is print?" có lựa chọn "a picture of a dog / cat" viết bằng <strong>chữ</strong>. Cả hai lựa chọn đều là chữ in, nên câu hỏi mâu thuẫn.</td>
+<td>Lựa chọn 1 là hình thật, lựa chọn 2 là từ.</td>
+</tr>
+<tr>
+<td><code>EX-L00-01-04</code>, <code>-07</code>, <code>-12</code></td>
+<td>Nhỏ</td>
+<td>Lựa chọn xếp đúng thứ tự trong câu (đáp án luôn là đầu hoặc cuối), lại có chữ hoa hoặc dấu chấm lộ đáp án.</td>
+<td>Cho trẻ chạm thẳng vào từ trên dòng in, hoặc trộn lựa chọn.</td>
+</tr>
+<tr>
+<td><code>EX-L00-01-11</code></td>
+<td>Nhỏ</td>
+<td>"Stop reading" cũng đúng nếu đó là dòng cuối cùng.</td>
+<td>Ghi "Còn một dòng nữa bên dưới" trong đề.</td>
+</tr>
+<tr>
+<td><code>EX-L00-01-08</code></td>
+<td>Nhỏ</td>
+<td>"On a printed page" nhưng không có trang in hay học liệu nào đi kèm.</td>
+<td>Thêm phiếu in.</td>
+</tr>
+</tbody>
+</table>
+<h3>L00-02</h3>
+<table>
+<thead>
+<tr>
+<th>Vị trí</th>
+<th>Mức</th>
+<th>Sai gì</th>
+<th>Đề xuất</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>BL-L00-02-02</code></td>
+<td>Nghiêm trọng</td>
+<td>Dạy rằng một chữ cái là "one shape", còn từ là "letters together" (nhiều chữ). Theo đó "a", "I" không phải từ, nhưng <code>EX-L00-02-07</code> và <code>-14</code> lại tính "A" là một từ. Trẻ đang học phân biệt chữ và từ sẽ rối.</td>
+<td>Nói thêm: "Có từ chỉ gồm một chữ, như <em>a</em> và <em>I</em>."</td>
+</tr>
+<tr>
+<td><code>BL-L00-02-04</code></td>
+<td>Nhỏ</td>
+<td>"Move to the next space and say two": phải chỉ vào từ tiếp theo, không phải khoảng trắng.</td>
+<td>"Move to the next word".</td>
+</tr>
+<tr>
+<td><code>EX-L00-02-09</code></td>
+<td>Nhỏ</td>
+<td>Câu mẫu "The mat sat." vô nghĩa, trái với định nghĩa câu nói một ý trọn vẹn.</td>
+<td>Đổi thành "The cat sat."</td>
+</tr>
+</tbody>
+</table>
+<h3>L00-03</h3>
+<table>
+<thead>
+<tr>
+<th>Vị trí</th>
+<th>Mức</th>
+<th>Sai gì</th>
+<th>Đề xuất</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>x_known_gaps</code></td>
+<td>Nhỏ</td>
+<td>Ghi 2 bài nghe không chạy được; thực tế 4 (<code>EX-L00-03-05</code>, <code>-06</code>, <code>-07</code>, <code>-14</code>).</td>
+<td>Sửa số.</td>
+</tr>
+</tbody>
+</table>
+<h3>L00-04</h3>
+<p>Không thấy lỗi riêng.</p>
+<h3>L01-01</h3>
+<table>
+<thead>
+<tr>
+<th>Vị trí</th>
+<th>Mức</th>
+<th>Sai gì</th>
+<th>Đề xuất</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>EX-L01-01-07</code></td>
+<td>Nghiêm trọng</td>
+<td>Nối s, a, t, p với pat, tap, at, sat theo yêu cầu "từ có âm của chữ". Có <strong>4 cách nối đúng</strong> (a, t, p nằm trong nhiều từ), nhưng chỉ chấp nhận 1.</td>
+<td>Đổi yêu cầu thành "nối với từ bắt đầu bằng âm đó" và chọn bộ từ có một nghiệm (ví dụ sat, at, tap, pat).</td>
+</tr>
+<tr>
+<td><code>EX-L01-01-17</code></td>
+<td>Nhỏ</td>
+<td>"Who sat?" với "Pat / at / tap": chỉ một lựa chọn là tên riêng viết hoa.</td>
+<td>Chấp nhận là bài làm quen, hoặc chuyển sang chọn hình.</td>
+</tr>
+</tbody>
+</table>
+<h3>L01-02</h3>
+<table>
+<thead>
+<tr>
+<th>Vị trí</th>
+<th>Mức</th>
+<th>Sai gì</th>
+<th>Đề xuất</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>BL-L01-02-13</code></td>
+<td>Nhỏ</td>
+<td>"Dan did nap." là tiếng Anh gượng.</td>
+<td>"Dan had a nap" chưa đọc được ở bài này; có thể dùng "Dan sat and sat." hoặc bỏ câu và câu hỏi q3.</td>
+</tr>
+<tr>
+<td><code>AUD-WD-a</code></td>
+<td>Nhỏ</td>
+<td>Kịch bản chỉ ghi "Say the word 'a'"; người thu có thể đọc /eɪ/ (tên chữ) trong khi bài dạy /ə/.</td>
+<td>Ghi rõ /ə/ trong kịch bản.</td>
+</tr>
+</tbody>
+</table>
+<h3>L01-03</h3>
+<table>
+<thead>
+<tr>
+<th>Vị trí</th>
+<th>Mức</th>
+<th>Sai gì</th>
+<th>Đề xuất</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>BL-L01-03-13</code> (tiêu đề "Tom's pets")</td>
+<td>Nghiêm trọng</td>
+<td>Dấu lược chưa dạy (dự kiến L05-09), "s" trong <em>Tom's</em> đọc /z/ (L01-07 mới dạy), và <em>pets</em> có "e" (L01-04 mới dạy).</td>
+<td>Đổi thành "Tom and a dog".</td>
+</tr>
+</tbody>
+</table>
+<h3>L01-04</h3>
+<p>Không thấy lỗi riêng.</p>
+<h3>L01-05</h3>
+<table>
+<thead>
+<tr>
+<th>Vị trí</th>
+<th>Mức</th>
+<th>Sai gì</th>
+<th>Đề xuất</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>EX-L01-05-14</code></td>
+<td>Nhỏ</td>
+<td>Đáp án "Jim and Jen go to the <strong>bus</strong>", ngay sau đó đoạn đọc nói "Jen and Jim go to a <strong>log</strong>".</td>
+<td>Đổi câu luyện để không đụng nội dung đoạn đọc.</td>
+</tr>
+</tbody>
+</table>
+<h3>L01-06</h3>
+<table>
+<thead>
+<tr>
+<th>Vị trí</th>
+<th>Mức</th>
+<th>Sai gì</th>
+<th>Đề xuất</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>BL-L01-06-14</code></td>
+<td>Nhỏ</td>
+<td>"Zed" xuất hiện đột ngột, "We can go" không rõ ai nói.</td>
+<td>Giới thiệu Zed trước, ghi ai nói.</td>
+</tr>
+</tbody>
+</table>
+<h3>L01-07</h3>
+<table>
+<thead>
+<tr>
+<th>Vị trí</th>
+<th>Mức</th>
+<th>Sai gì</th>
+<th>Đề xuất</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>EX-L01-07-18</code>, rubric <code>RUB-S01-OWN</code></td>
+<td>Nghiêm trọng</td>
+<td>Ngưỡng đạt "9 of 12" nhưng rubric tối đa <strong>8 điểm</strong>: không trẻ nào đạt được.</td>
+<td>Ví dụ "6 of 8".</td>
+</tr>
+<tr>
+<td><code>EX-L01-07-18</code></td>
+<td>Nhỏ</td>
+<td>"Viết câu của riêng em" nhưng bốn từ cho sẵn chỉ ghép được một câu hợp lý, vừa gõ ở <code>EX-L01-07-14</code>.</td>
+<td>Cho ngân hàng từ rộng hơn.</td>
+</tr>
+<tr>
+<td>Mục tiêu 3</td>
+<td>Nhỏ</td>
+<td>Ghi "ten-sentence story", đoạn "Rex and the mud" có 11 câu.</td>
+<td>Sửa số.</td>
+</tr>
+<tr>
+<td><code>EX-L01-07-09</code></td>
+<td>Nhỏ</td>
+<td>Phản hồi ghi <em>is</em> và <em>his</em> cùng kết thúc bằng "(i-s)", không nhắc "s" đọc /z/ đúng ở bài đang dạy điều đó.</td>
+<td>"Hai từ cùng kết thúc bằng âm i-z (viết là is)", kèm âm thanh.</td>
+</tr>
+</tbody>
+</table>
+<h3>L02-01</h3>
+<table>
+<thead>
+<tr>
+<th>Vị trí</th>
+<th>Mức</th>
+<th>Sai gì</th>
+<th>Đề xuất</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>EX-L02-01-21</code> câu q3</td>
+<td>Nghiêm trọng</td>
+<td>"Where is the fish at the end?" Đoạn đọc kết thúc bằng Mom và Chad lên <strong>van</strong>, nên "in the van" (có trong lựa chọn) cũng hợp lý như "in the dish".</td>
+<td>Đổi câu hỏi: "Where did she get the fish?" hoặc "What is the fish in?" và bỏ lựa chọn "van".</td>
+</tr>
+<tr>
+<td><code>EX-L02-01-03</code>, <code>-04</code>, <code>-24</code>, <code>-05</code></td>
+<td>Nhỏ</td>
+<td>Gọi "sh", "ch" là "letter" ("Which letter...", "The letter sh"), trái với bài dạy hai chữ một âm.</td>
+<td>"Which letters...", "The letters sh".</td>
+</tr>
+<tr>
+<td><code>BL-L02-01-11</code></td>
+<td>Nhỏ</td>
+<td>"Chad did chat and chat." gượng.</td>
+<td>"Chad had a chat with Mom." (kiểm tra lại mã nếu dùng "with": chưa dạy "th"; nên viết "Chad and Mom had a chat.").</td>
+</tr>
+</tbody>
+</table>
+<h3>L02-02</h3>
+<table>
+<thead>
+<tr>
+<th>Vị trí</th>
+<th>Mức</th>
+<th>Sai gì</th>
+<th>Đề xuất</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>EX-L02-02-03</code></td>
+<td>Nhỏ</td>
+<td>"Match the letter and the word" cho ck, ff, ll, ss, zz (mỗi mã hai chữ).</td>
+<td>"Match the letters and the word".</td>
+</tr>
+</tbody>
+</table>
+<h2>5. Cách kiểm tra GPC</h2>
+<p>Tôi viết script riêng: tách từ thành mã chữ, đối chiếu với thứ tự dạy trong <code>gpc_progression.json</code> và danh sách từ đặc biệt, gắn cờ mã chưa dạy, cụm phụ âm, "s" đọc /z/, dấu lược; rồi đọc lại từng cờ bằng mắt. Phạm vi: đoạn đọc, tiêu đề đoạn, ví dụ, lựa chọn, mục sắp xếp, câu hỏi và đáp án gõ của L01-01 đến L02-02. Đề bài và phản hồi được coi là lời giáo viên theo quy tắc hiện có. Stage 00 không yêu cầu giải mã nên không chạy kiểm tra này.</p>
+<h2>6. Những gì tôi không kiểm tra được</h2>
+<ul>
+<li><strong>Không có âm thanh</strong> (chỉ có kịch bản): không kiểm tra được phát âm, và mọi bài nghe chưa chạy được.</li>
+<li><strong>Không có hình ảnh</strong> (chỉ có mô tả): không kiểm tra được hình có khớp nội dung.</li>
+<li><strong>Không có chuyên gia</strong> đọc viết, ngữ âm hay trẻ học thử. Nhận xét về sư phạm và độ tự nhiên của câu là đánh giá của AI.</li>
+<li>Không đánh giá tương thích với ứng dụng (người khác làm), nên C4, c2, c5 cần đối chiếu với cách ứng dụng hiển thị và chấm.</li>
+<li>Không đối chiếu nguồn tham khảo bên ngoài.</li>
+</ul></body></html>

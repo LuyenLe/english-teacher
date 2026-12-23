@@ -1,0 +1,12 @@
+{
+ "title": "English Teacher – bản cho CEO xem xét",
+ "notice": "NHÁP – CHƯA DUYỆT · không dùng cho trẻ học",
+ "intro": "13 bài nháp (chặng 00–02). Chưa import vào ứng dụng chính. Chưa có âm thanh và hình.",
+ "sections": [
+  {"heading": "1. Xem thử bài học", "links": [
+    {"label": "Mở bản chạy thử", "href": "review/app/", "note": "13 bài, dùng được trên điện thoại; bài nghe chưa làm được vì chưa có âm thanh"}]},
+  {"heading": "2. Nhận xét và kế hoạch", "links": [
+    {"label": "Rà soát độc lập 13 bài", "src": "qa/independent-review/REVIEW_13_LESSONS.md", "note": "lỗi nội dung và cách sửa đề xuất"},
+    {"label": "Phương án import, backup, rollback", "src": "qa/DRAFT_IMPORT_PLAN.md"}]}
+ ]
+}

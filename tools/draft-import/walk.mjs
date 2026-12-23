@@ -3,7 +3,7 @@
 import { readFileSync } from "node:fs";
 import { chromium } from "@playwright/test";
 
-const base = "http://127.0.0.1:4188";
+const base = process.env.BASE_URL ?? "http://127.0.0.1:4188";
 const bundle = JSON.parse(readFileSync(new URL("../../dist/draft-import/bundle.json", import.meta.url), "utf8"));
 const shots = process.argv[2];
 const browser = await chromium.launch({ executablePath: process.env.CHROME_PATH ?? "/usr/bin/google-chrome", args: ["--no-sandbox"] });
@@ -12,7 +12,7 @@ const problems = [];
 let external = 0;
 page.on("pageerror", (e) => problems.push(`pageerror ${page.url()} ${e.message}`));
 page.on("console", (m) => m.type() === "error" && !m.location().url.endsWith("favicon.ico") && problems.push(`console ${page.url()} ${m.text()}`));
-page.on("request", (r) => !r.url().startsWith(base) && !r.url().startsWith("data:") && external++);
+page.on("request", (r) => !r.url().startsWith(new URL(base).origin) && !r.url().startsWith("data:") && external++);
 // No screen may claim the content is approved or published, or call it a fixture.
 const FALSE_CLAIM = /đã được duyệt|đã duyệt|đã xuất bản|\(approved\)|published|fixture/i;
 const banner = async () => {
