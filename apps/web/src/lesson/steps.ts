@@ -58,6 +58,13 @@ export function shuffled<T>(items: readonly T[], seed: string): T[] {
   return out;
 }
 
+/** The right-hand column of a matching task. Never row by row in line with the answers: that would show the solution before the learner starts. */
+export function matchColumn(ex: Exercise, round: number): NonNullable<Exercise["options"]> {
+  const col = shuffled(ex.options!, `${ex.exercise_id}/${round}`);
+  const solved = ex.items!.every((_, i) => ex.answer_key!.includes(`${i}:${col[i]?.id}`));
+  return solved ? [...col.slice(1), col[0]] : col;
+}
+
 const plain = (w: string) => w.toLowerCase().replace(/[^a-z']/g, "");
 
 export type SpellingNote = { kind: "too_few" | "too_many" } | { kind: "sound"; index: number; count: number };

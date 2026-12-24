@@ -2,6 +2,17 @@
 
 Hiệu lực: đến 07:00 ngày 25/12/2026 (giờ Việt Nam). Cập nhật mỗi giờ. Mục mới nhất nằm trên cùng.
 
+## Mốc 14 – 06:31, 25/12/2026 (giờ Việt Nam)
+
+- **Commit trước mốc này:** `c5b9d4e`; mốc này được ghi trong commit kế tiếp.
+- **Việc vừa xong:** đi thử bốn bài với giao diện tiếng Anh (chưa làm lần nào) và sửa hai lỗi thật:
+  - Bài nối có lúc bày hai cột thẳng hàng với đáp án (thấy ở L02-01, L00-02 cũng bị ở lượt sau). Giờ ứng dụng không bao giờ bày sẵn đáp án.
+  - Ở bước viết, nếu máy không lưu được thì người học không có nút để đi tiếp. Giờ có nút "Bỏ qua" cạnh nút lưu lại.
+- **Kết quả kiểm tra:** 210 test đạt (2 test mới, đã thử bỏ từng phần sửa thì test báo lỗi); 27 test trình duyệt đạt; đi lại L02-01, L00-02, L00-10 ở 390×844, sai hai lần: 0 lỗi. Giao diện tiếng Anh: không sót chữ tiếng Việt ngoài dải báo nháp ở L00-01, L00-08, L01-05, L02-01 và sáu trang ngoài bài học.
+- **Việc tiếp theo:** báo cáo cuối lúc 07:00.
+- **Vướng mắc:** như mốc 11.
+- **Chờ CEO quyết định:** xem mục cuối tệp.
+
 ## Mốc 13 – 05:55, 25/12/2026 (giờ Việt Nam)
 
 - **Commit trước mốc này:** `17bae41`; mốc này được ghi trong commit kế tiếp.

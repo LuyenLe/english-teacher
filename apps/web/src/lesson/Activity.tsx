@@ -9,7 +9,7 @@ import { useBundle, useL, useWords } from "./context";
 import { Print, ReadingText, SoundBoxes, Speaker, WordPicture } from "./Print";
 import { AdultReads, Gloss, SayBar } from "./Say";
 import { PathLines, type ViewMeta } from "./Views";
-import { missesCapital, sentenceNote, shuffled, spellingNote } from "./steps";
+import { matchColumn, missesCapital, sentenceNote, shuffled, spellingNote } from "./steps";
 import type { LKey } from "./strings";
 import { WriteTask } from "./WriteTask";
 
@@ -185,7 +185,7 @@ function Match(face: Face) {
   const t = useL();
   const ans = face.ans as Record<string, string>;
   const [cur, setCur] = useState<number | null>(0);
-  const right = useMemo(() => shuffled(ex.options!, `${ex.exercise_id}/${round}`), [ex, round]);
+  const right = useMemo(() => matchColumn(ex, round), [ex, round]);
   const choose = (id: string) => {
     if (cur === null) return;
     const next = Object.fromEntries(Object.entries(ans).filter(([, v]) => v !== id));

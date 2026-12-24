@@ -14,7 +14,7 @@ import { LessonFlow } from "../../apps/web/src/lesson/LessonFlow";
 import { knownInteractions } from "../../apps/web/src/lesson/Activity";
 import { knownViews } from "../../apps/web/src/lesson/Views";
 import { lessonStrings } from "../../apps/web/src/lesson/strings";
-import { isTeachingLesson, lessonSteps, missesCapital, phaseRuns, sentenceNote, shuffled, spellingNote } from "../../apps/web/src/lesson/steps";
+import { isTeachingLesson, lessonSteps, matchColumn, missesCapital, phaseRuns, sentenceNote, shuffled, spellingNote } from "../../apps/web/src/lesson/steps";
 import { nextLesson, skillOf, stageState, type Facts } from "../../apps/web/src/home/progress";
 import { loadDefaultBundle } from "../../apps/web/src/content/load";
 import { source } from "../../apps/web/src/content/source";
@@ -278,6 +278,30 @@ describe("the page for the adult", () => {
     const text = document.querySelector(".guide")!.textContent!;
     for (const k of ["complete", "showLine", "adult"] as const) expect(text).toContain(`“${lessonStrings.vi[k]}”`);
     window.location.hash = "";
+  });
+});
+
+describe("no dead ends and no solution on show", () => {
+  it("never lays out a matching task already solved, in any round", () => {
+    const all = b.exercises.filter((e) => e.interaction === "match");
+    expect(all.length).toBeGreaterThan(5);
+    for (const e of all) for (let round = 0; round < 20; round++) {
+      const col = matchColumn(e, round);
+      expect(col.map((o) => o.id).sort()).toEqual(e.options!.map((o) => o.id).sort());
+      expect(e.items!.every((_, i) => e.answer_key!.includes(`${i}:${col[i].id}`)), `${e.exercise_id} round ${round}`).toBe(false);
+    }
+  });
+  it("lets the learner go on when writing cannot be saved", async () => {
+    vi.spyOn(store.attempts, "add").mockRejectedValue(new Error("full"));
+    const { l, at } = find((e) => e.write_mode === "own_sentence");
+    await open(l, at);
+    await press(lessonStrings.vi.done);
+    expect(screen.queryByRole("button", { name: lessonStrings.vi.skip })).toBeNull();
+    await press(lessonStrings.vi.finishWriting);
+    expect(screen.getByRole("alert").textContent).toBe(lessonStrings.vi.saveError);
+    const title = document.querySelector(".say h1")!.textContent;
+    await press(lessonStrings.vi.skip);
+    expect(document.querySelector(".say h1")?.textContent).not.toBe(title);
   });
 });
 
