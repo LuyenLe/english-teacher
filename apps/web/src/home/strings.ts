@@ -1,7 +1,7 @@
 import type { Locale } from "../i18n/strings";
 const en = {
   here: "You are here", begin: "Start learning", go: "Continue learning", allDone: "Every lesson that is ready has been finished.", none: "No lesson is ready yet.", lesson: "Lesson",
-  "state.done": "Finished", "state.current": "Learning now", "state.open": "Ready", "state.closed": "Not open yet", "lesson.done": "Finished", "lesson.doing": "Started", "lesson.new": "Not started",
+  "state.done": "Finished", "state.current": "Learning now", "state.begin": "Start here", "state.open": "Ready", "state.closed": "Not open yet", "lesson.done": "Finished", "lesson.doing": "Started", "lesson.new": "Not started",
   lessons: "lessons finished", notWritten: "lessons still being written", skills: "What has been practised", reading: "Reading", spelling: "Spelling", writing: "Writing", comprehension: "Understanding",
   reading_d: "sounds, words, sentences", spelling_d: "from sound to letters", writing_d: "letters, words, sentences", comprehension_d: "what the text says",
   exercises: "exercises done", counts: "These are counts of exercises, not a grade.", mastery: "Mastery state: not evaluated",
@@ -11,7 +11,7 @@ const en = {
 export type HKey = keyof typeof en;
 const vi: Record<HKey, string> = {
   here: "Con đang ở đây", begin: "Bắt đầu học", go: "Học tiếp", allDone: "Con đã học xong mọi bài đang có.", none: "Chưa có bài nào sẵn sàng.", lesson: "Bài",
-  "state.done": "Đã học xong", "state.current": "Đang học", "state.open": "Sẵn sàng", "state.closed": "Chưa mở", "lesson.done": "Đã xong", "lesson.doing": "Đang học dở", "lesson.new": "Chưa học",
+  "state.done": "Đã học xong", "state.current": "Đang học", "state.begin": "Bắt đầu ở đây", "state.open": "Sẵn sàng", "state.closed": "Chưa mở", "lesson.done": "Đã xong", "lesson.doing": "Đang học dở", "lesson.new": "Chưa học",
   lessons: "bài đã xong", notWritten: "bài đang chờ soạn", skills: "Con đã luyện được gì", reading: "Đọc", spelling: "Đánh vần", writing: "Viết", comprehension: "Hiểu bài",
   reading_d: "âm, từ, câu", spelling_d: "từ âm ra chữ", writing_d: "chữ, từ, câu", comprehension_d: "bài đọc nói gì",
   exercises: "bài tập đã làm được", counts: "Đây là số bài tập, không phải điểm.", mastery: "Mức thành thạo: chưa đánh giá",

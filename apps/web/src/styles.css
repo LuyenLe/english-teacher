@@ -56,9 +56,10 @@ main { max-width: 64rem; margin: 0 auto; padding: var(--gap); }
 /* home: the pathway */
 .home > *, .stagepage > *, .stop > *, .lesson > *, .continue > * { min-width: 0; max-width: 100%; }
 .home, .stagepage { display: grid; grid-template-columns: minmax(0, 1fr); gap: calc(var(--gap) * 1.4); }
-.continue { display: grid; gap: 10px; justify-items: start; padding: var(--gap) 0 calc(var(--gap) + 8px); border-bottom: 3px solid var(--base); background: linear-gradient(var(--line), var(--line)) top/100% 2px no-repeat, repeating-linear-gradient(90deg, #8db4ee 0 10px, transparent 10px 20px) 0 46%/100% 2px no-repeat; }
-.continue > * { background: #fff; padding-right: 14px; }
-.continue .primary { background: var(--go); padding: 10px 30px; margin-top: 6px; }
+.continue { display: grid; gap: 8px; justify-items: start; padding: clamp(18px, 3vw, 28px); border-radius: 24px; background: var(--sky); container-type: inline-size; }
+.continue .primary { padding: 12px 34px; margin-top: 10px; font-size: 1.2rem; }
+/* sky line, dashed middle and base line sit where the letters of ET Print need them */
+.ruledline { width: 100%; font-size: clamp(2.4rem, 14cqw, 4rem); line-height: 1.5; white-space: pre; overflow: hidden; background: linear-gradient(#b9c8e6, #b9c8e6) 0 .28em/100% 2px no-repeat, repeating-linear-gradient(90deg, #7fa9e8 0 8px, transparent 8px 16px) 0 .61em/100% 2px no-repeat, linear-gradient(var(--base), var(--base)) 0 1.06em/100% 2px no-repeat, #fff; border-radius: 12px; padding: 0 16px; margin: 6px 0; }
 .continue h2 { font-size: 1rem; color: var(--soft); }
 .bigtitle { font-size: clamp(1.25rem, 3.6vw, 1.7rem); font-weight: 700; line-height: 1.25; text-wrap: balance; }
 .newthings { display: flex; flex-wrap: wrap; gap: 8px; }
@@ -86,7 +87,7 @@ main { max-width: 64rem; margin: 0 auto; padding: var(--gap); }
 .stop.done .state strong, .lesson.done .state strong { color: var(--ok); }
 .skillsec { display: grid; gap: 14px; }
 .skills { display: grid; gap: 18px 32px; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); }
-.skills div { display: grid; gap: 4px; }
+.skills div { display: grid; gap: 4px; align-content: start; }
 .skills dt { font-weight: 800; }
 .skills .bar2 { margin: 4px 0 6px; }
 .skills .spelling b { background: var(--consonant); } .skills .writing b { background: var(--vowel); } .skills .comprehension b { background: var(--heart); }

@@ -24,13 +24,7 @@
     "en /#/exercise/ex-synth-listen": [],
     "en /#/exercise/ex-synth-passage": [],
     "en /#/exercise/ex-synth-1": [],
-    "en /#/exercise/does-not-exist": [
-      {
-        "id": "page-has-heading-one",
-        "impact": "moderate",
-        "nodes": 1
-      }
-    ],
+    "en /#/exercise/does-not-exist": [],
     "en /#/nope": [],
     "en /#/lesson/%E0%A4%A": [],
     "vi /": [],
@@ -51,13 +45,7 @@
     "vi /#/exercise/ex-synth-listen": [],
     "vi /#/exercise/ex-synth-passage": [],
     "vi /#/exercise/ex-synth-1": [],
-    "vi /#/exercise/does-not-exist": [
-      {
-        "id": "page-has-heading-one",
-        "impact": "moderate",
-        "nodes": 1
-      }
-    ],
+    "vi /#/exercise/does-not-exist": [],
     "vi /#/nope": [],
     "vi /#/lesson/%E0%A4%A": []
   },

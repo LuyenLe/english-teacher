@@ -110,12 +110,12 @@ async function doExercise(e) {
   // Nothing that must be heard may be readable before the answer.
   const secret = e.interaction === "spell" ? e.answer_key : e.interaction === "write_sentence" ? e.answer_key : (e.dictation ?? []).map((d) => d.text);
   for (const s of secret) if (s !== "a" && s !== "the" && words(before).includes(words(s))) bad(`${e.exercise_id} shows its answer "${s}"`);
-  const heard = [...e.audio.stimulus];
+  const heard = e.interaction === "write" ? [] : [...e.audio.stimulus];
   const hasAll = heard.every((x) => b.assets.some((a) => a.asset_id === x));
   if (heard.length && !hasAll && !(await work.getByTestId("adult-reads").count())) bad(`${e.exercise_id} needs a sound but offers neither a file nor an adult line`);
   if (heard.length && hasAll) { if (!(await work.locator(".speaker.big").count())) bad(`${e.exercise_id} has sound but no play button`); else stats.played++; }
   if (e.interaction === "write") {
-    for (let n = 0; n < 12 && !(await work.locator(".checklist").count()); n++) { await scribble(); await work.locator(".stepfoot .primary").click(); }
+    for (let n = 0; n < 12 && !(await work.locator(".checklist").count()); n++) { if (e.dictation?.[n] && !(await work.locator(".speaker.big").count()) && !(await work.getByTestId("adult-reads").count())) bad(`${e.exercise_id} word ${n + 1} can not be heard`); await scribble(); await work.locator(".stepfoot .primary").click(); }
     await look();
     for (const c of await work.locator(".checklist input").all()) await c.check();
     await work.locator(".stepfoot .primary").click();

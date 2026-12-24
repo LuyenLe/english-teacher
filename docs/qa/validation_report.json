@@ -11,8 +11,8 @@
     "writing_activities": 26,
     "requires_audio": 198,
     "text_only_testable": 85,
-    "assets_missing": 95,
-    "assets_draft": 620
+    "assets_missing": 61,
+    "assets_draft": 654
   },
   "gates": {
     "L00-01": {

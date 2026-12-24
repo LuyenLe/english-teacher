@@ -20,6 +20,17 @@ export const NewThings = ({ l }: { l: Lesson }) => {
   if (!g.length && !w.length) return null;
   return <span className="newthings">{g.map((x) => <span key={x} className="print chip" lang={CONTENT_LANG}>{x}</span>)}{w.map((x) => <span key={x} className="print chip hearted" lang={CONTENT_LANG}>{x}</span>)}</span>;
 };
+/** What the learner will meet in the lesson, set on writing lines: the new letters, else the words to know by heart, else a line of its print. */
+export function sampleOf(l: Lesson): string {
+  const own = l.new_graphemes?.length ? [...new Set(l.new_graphemes)] : (l.new_tricky_words ?? []);
+  if (own.length) return own.join("  ");
+  for (const k of [...l.blocks].sort((a, b) => a.order - b.order)) {
+    const { letters, layout } = k.metadata as { letters?: string[]; layout?: string[][] };
+    if (letters) return letters.slice(0, 4).map((x) => x.toUpperCase() + x).join("  ");
+    if (layout) return layout[0].join(" ");
+  }
+  return "";
+}
 const Bar = ({ done, all }: { done: number; all: number }) => <span className="bar2" aria-hidden="true"><b style={{ width: `${all ? (done / all) * 100 : 0}%` }} /></span>;
 
 export function Home({ b }: { b: ContentBundle }) {
@@ -44,7 +55,7 @@ export function Home({ b }: { b: ContentBundle }) {
           <>
             <p className="kicker"><span lang={CONTENT_LANG}>{stage.title}</span> · {h("lesson")} {lessonsOfStage(b, stage.stage_id).indexOf(next) + 1}</p>
             <p className="bigtitle" lang={title.lang}>{title.text}</p>
-            <NewThings l={next} />
+            {sampleOf(next) && <p className="ruledline print" lang={CONTENT_LANG} aria-hidden="true">{sampleOf(next)}</p>}
             {at > 0 && <Bar done={at + 1} all={steps} />}
             <a className="primary" href={href.lesson(next.lesson_id)} aria-label={`${h(started ? "go" : "begin")}: ${title.text}`}>{h(started ? "go" : "begin")}</a>
           </>
@@ -68,7 +79,7 @@ export function Home({ b }: { b: ContentBundle }) {
                   <h2><a href={href.stage(s.stage_id)} lang={CONTENT_LANG}>{s.title}</a></h2>
                   <p lang={d.lang}>{d.text}</p>
                   <p className="state">
-                    <strong>{h(`state.${st}`)}</strong>
+                    <strong>{h(st === "current" && !lessons.some((l) => lessonState(f, l.lesson_id) !== "new") ? "state.begin" : `state.${st}`)}</strong>
                     {lessons.length > 0 && <> · {done}/{lessons.length} {h("lessons")}</>}
                     {!!s.planned_lessons?.length && lessons.length > 0 && <> · {s.planned_lessons.length} {h("notWritten")}</>}
                   </p>

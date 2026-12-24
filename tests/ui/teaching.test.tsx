@@ -2,6 +2,7 @@
 // The teaching screens, driven with the real draft lessons. What is checked is the teaching contract, not the looks.
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { act, cleanup, fireEvent, render, screen, within } from "@testing-library/react";
+import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { ContentBundle } from "../../packages/content-schema/src";
 import type { Exercise, Lesson } from "../../packages/content-schema/src/schemas";
@@ -189,6 +190,11 @@ describe("the map of the pathway", () => {
 });
 
 describe("the official app cannot teach from drafts", () => {
+  it("has no path from the app source to draft content", () => {
+    const walk = (d: string): string[] => readdirSync(d, { withFileTypes: true }).flatMap((f) => (f.isDirectory() ? walk(join(d, f.name)) : [join(d, f.name)]));
+    for (const f of walk(join(import.meta.dirname, "../../apps/web/src")).filter((x) => /\.tsx?$/.test(x)))
+      expect(readFileSync(f, "utf8"), f).not.toMatch(/from\s+["'][^"']*(content-drafts|draft-import|dist\/)/);
+  });
   it("shows no draft lesson as open, even if it is handed the draft bundle", async () => {
     window.location.hash = "";
     render(<I18nProvider initial="vi"><App load={{ ...loadDefaultBundle(), ok: true, bundle: b } as never} /></I18nProvider>);

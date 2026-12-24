@@ -14,7 +14,7 @@
 | Writing activities (rubric) | 26 |
 | Exercises needing audio | 198 |
 | Text-only exercises usable for loop testing now | 85 |
-| Asset slots without a file | 95 of 715 |
+| Asset slots without a file | 61 of 715 |
 | Validator errors / warnings | 0 / 0 |
 
 ## Gates per lesson

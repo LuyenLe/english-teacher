@@ -274,6 +274,7 @@ function Checked({ ex, round, onDone, onNext }: { ex: Exercise; round: number; o
     } else {
       setState("wrong");
       if (typeof ans === "string" && ex.options) setAns("");
+      if (ex.interaction === "tap_order") setAns([]); // start again at the first word
       if (hintAllowed && ex.audio?.hint) audio.play([ex.audio.hint, ...(ex.audio.stimulus.every(audio.has) ? ex.audio.stimulus : [])]);
     }
   };

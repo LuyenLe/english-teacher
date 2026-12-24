@@ -647,8 +647,8 @@
   },
   "x_remediation_recommendation": "Wrong on vowel items (e, u): replay the new-code blocks and contrast with i/a/o using word pairs (pin/pen, pan/pun). Wrong on 'to': repeat the tricky-word block.",
   "x_known_gaps": [
-    "Missing files: 5 audio, 5 image.",
-    "8 of 21 listening exercises need an adult to read aloud because the sound file is missing.",
+    "Missing files: 4 audio, 5 image.",
+    "7 of 21 listening exercises need an adult to read aloud because the sound file is missing.",
     "Every sound file that exists is a DRAFT machine voice; no person has listened to and approved it."
   ],
   "x_gpc_scope": {

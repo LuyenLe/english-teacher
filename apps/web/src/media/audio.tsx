@@ -49,11 +49,17 @@ export function AudioProvider({ b, children }: { b: ContentBundle; children: Rea
         if (mine !== run.current) return;
         if (i >= list.length) return setPlaying(null);
         setPlaying(list[i]);
-        a.src = urls.get(list[i])!;
         a.onended = () => window.setTimeout(() => next(i + 1), gapMs);
         a.onerror = () => next(i + 1);
-        // Browsers refuse sound before the first tap: stay silent, the play button remains.
-        a.play().catch(() => mine === run.current && setPlaying(null));
+        const start = (url: string) => {
+          if (mine !== run.current) return;
+          a.src = url;
+          // Browsers refuse sound before the first tap: stay silent, the play button remains.
+          a.play().catch(() => mine === run.current && setPlaying(null));
+        };
+        const url = urls.get(list[i])!;
+        if (source.openMedia) source.openMedia(url).then(start, () => next(i + 1));
+        else start(url);
       };
       next(0);
     },

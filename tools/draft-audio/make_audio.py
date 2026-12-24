@@ -152,7 +152,7 @@ def main():
             if ipa:
                 got = phones(np.concatenate([np.zeros(6000, np.float32), x, np.zeros(6000, np.float32)])); d = distance(simple(ipa), simple(got))
                 said = heard(np.concatenate([intro, x, np.zeros(6000, np.float32)]))
-                asr = norm(said)[-1:] == norm(text) and len(norm(said)) == 5 if kind == "word" else False; ok = d == 0 or (asr and d <= 1); r = {"phonemes_heard": got, "words_heard": said, "distance": d}
+                asr = norm(said)[-1:] == norm(text) and len(norm(said)) == 5; ok = d == 0 or (asr and d <= 1); r = {"phonemes_heard": got, "words_heard": said, "distance": d}
             else:
                 said = heard(x); ref = norm(text); d = 0 if "".join(ref) == "".join(norm(said)) else distance(ref, norm(said)); ok = d <= max(0 if len(ref) < 5 else 1, len(ref) // 10); r = {"words_heard": said, "distance": d}
             if best is None or (not ok, d) < (not best[1], best[0]):

@@ -15,6 +15,7 @@
     "test:e2e": "playwright test",
     "draft:content": "python3 tools/content-authoring/build.py && python3 tools/content-authoring/validate.py",
     "draft:build": "tsx tools/draft-import/build-bundle.ts && vite build --config tools/draft-import/vite.preview.config.ts",
+    "draft:share": "DRAFT_SHARE=1 vite build --config tools/draft-import/vite.preview.config.ts",
     "draft:preview": "vite preview --config tools/draft-import/vite.preview.config.ts"
   },
   "dependencies": {

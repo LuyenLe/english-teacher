@@ -15,6 +15,8 @@ export interface ContentSource {
   media: readonly string[];
   /** Folder the media files are served from, relative to the page. */
   mediaBase: string;
+  /** Only for the shareable preview, where sounds travel in one pack per lesson: turns a media path into something playable. */
+  openMedia?: (path: string) => Promise<string>;
   /** Own browser database, so preview progress never mixes with real progress. */
   dbName: string | undefined;
 }

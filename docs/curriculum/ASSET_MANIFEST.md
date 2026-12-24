@@ -6,12 +6,12 @@
 
 | Type | Kind | Count | Status | Brief (first example) |
 |---|---|---|---|---|
-| audio | instruction | 428 | 411 DRAFT, 17 MISSING | Read aloud to the learner, warm and slow, en-US: "Earlier letters come first: C, F, M, R, W." |
-| audio | letter_name | 26 | 22 DRAFT, 4 MISSING | Say the NAME of the letter 'a' (not its sound), once. |
+| audio | instruction | 428 | 423 DRAFT, 5 MISSING | Read aloud to the learner, warm and slow, en-US: "Earlier letters come first: C, F, M, R, W." |
+| audio | letter_name | 26 | 24 DRAFT, 2 MISSING | Say the NAME of the letter 'a' (not its sound), once. |
 | audio | passage_narration | 9 | 9 DRAFT, 0 MISSING | Narrate the whole passage at a slow, clear pace: "Pat sat." |
-| audio | phoneme | 26 | 0 DRAFT, 26 MISSING | Say ONLY the sound /æ/, once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous. |
-| audio | sentence | 15 | 14 DRAFT, 1 MISSING | Read aloud: "Can it hop?"  (en-US, natural phrasing, not word-by-word) |
-| audio | word | 90 | 85 DRAFT, 5 MISSING | Say the word 'a' once, clearly, en-US, neutral intonation. Say the weak form /ə/, NOT the letter name. |
+| audio | phoneme | 26 | 18 DRAFT, 8 MISSING | Say ONLY the sound /æ/, once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous. |
+| audio | sentence | 15 | 15 DRAFT, 0 MISSING | Read aloud: "Can it hop?"  (en-US, natural phrasing, not word-by-word) |
+| audio | word | 90 | 86 DRAFT, 4 MISSING | Say the word 'a' once, clearly, en-US, neutral intonation. Say the weak form /ə/, NOT the letter name. |
 | image | illustration | 9 | 0 DRAFT, 9 MISSING | A child called Pat sitting on a mat |
 | image | letter_formation | 25 | 25 DRAFT, 0 MISSING | Static stroke-order diagram for lower-case 'a' with numbered arrows and start dot. |
 | image | mouth_position | 33 | 0 DRAFT, 33 MISSING | Static side-view mouth/tongue position for the sound of 'a'. |

@@ -1,5 +1,19 @@
 # english-teacher
 English Teacher – A structured literacy learning platform for children, from alphabet and phonics to reading comprehension and independent writing.
 
-## Literacy content (DRAFT)
-Authored draft Stage 00–02 reading/writing content lives in `content/`; docs in `docs/curriculum/`, `docs/qa/`, `docs/handover/PROJECT_HANDOFF.md`. Authoring tools: `tools/content-authoring/`. Nothing is approved or published.
+## Two builds
+| | Official app | Internal draft preview |
+|---|---|---|
+| Run | `npm run build`, `npm run preview` | `npm run draft:build`, `npm run draft:preview` |
+| Content | synthetic test fixtures only | 13 AI-written draft lessons (Stage 00–02), **not approved, not for children** |
+| Sound and pictures | approved files only (none yet) | draft machine voice and own drawings |
+
+The two differ in one file: `apps/web/src/content/source.ts`.
+
+## Where things are
+- Product: `docs/product/` (audit, experience architecture), latest checkpoint in `docs/checkpoints/`.
+- Draft lessons: written in `tools/content-authoring/`, generated into `content-drafts/` (`npm run draft:content`), never edited by hand there. Review sheets: `docs/curriculum/`.
+- Draft sound: `docs/qa/DRAFT_AUDIO_REPORT.md`; put in a person's recordings with `tools/draft-audio/import_sounds.py`.
+- Tests: `npm test`, `npm run test:e2e`, and `node tools/draft-import/walk.mjs`, which does every draft lesson the way a learner would. Results: `docs/qa/TEACHING_FLOW_TEST_EVIDENCE.md`.
+
+Nothing in this repository is approved or published lesson content.
