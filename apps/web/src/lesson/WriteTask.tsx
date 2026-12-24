@@ -64,7 +64,7 @@ export function WriteTask({ ex, onDone, onNext }: { ex: Exercise; onDone: () => 
   };
 
   return (
-    <div className={`activity write ${mode}`}>
+    <div className={`activity do-${mode}`}>
       <SayBar say={ex.say!} then={dictation[0] ? [dictation[0].audio] : []} />
       {!compare ? (
         <div className="work">

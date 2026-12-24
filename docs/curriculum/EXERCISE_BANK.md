@@ -8,8 +8,8 @@ Full items, answer keys, feedback and remediation mapping are in the lesson revi
 |---|---|---|---|---|---|---|---|---|---|
 | L00-01 | 8 | 0 | 0 | 3 | 0 | 0 | 0 | 1 | 12 |
 | L00-02 | 12 | 1 | 1 | 0 | 0 | 0 | 0 | 1 | 15 |
-| L00-03 | 4 | 0 | 3 | 1 | 3 | 4 | 0 | 1 | 16 |
-| L00-04 | 5 | 0 | 2 | 2 | 1 | 4 | 0 | 1 | 15 |
+| L00-03 | 7 | 0 | 3 | 1 | 0 | 4 | 0 | 1 | 16 |
+| L00-04 | 6 | 0 | 2 | 2 | 0 | 4 | 0 | 1 | 15 |
 | L01-01 | 6 | 1 | 1 | 2 | 3 | 8 | 1 | 2 | 24 |
 | L01-02 | 6 | 1 | 1 | 2 | 3 | 9 | 1 | 2 | 25 |
 | L01-03 | 8 | 2 | 1 | 3 | 3 | 7 | 1 | 3 | 28 |
@@ -19,13 +19,13 @@ Full items, answer keys, feedback and remediation mapping are in the lesson revi
 | L01-07 | 5 | 3 | 0 | 4 | 5 | 4 | 1 | 2 | 24 |
 | L02-01 | 9 | 1 | 1 | 4 | 3 | 7 | 1 | 2 | 28 |
 | L02-02 | 6 | 3 | 1 | 3 | 4 | 4 | 1 | 2 | 24 |
-| **All** | **90** | **15** | **14** | **31** | **34** | **77** | **9** | **26** | **296** |
+| **All** | **94** | **15** | **14** | **31** | **30** | **77** | **9** | **26** | **296** |
 
 ## By phase
 assessment: 62, guided: 80, independent: 97, reading: 10, review: 21, writing: 26
 
 ## Testability without assets
-- Exercises that need audio (cannot run until audio exists and passes QA): **109**
-- Text-only auto-checkable exercises (can be used to test the loop now): **159**
+- Exercises that need audio (cannot run until audio exists and passes QA): **198**
+- Text-only auto-checkable exercises (can be used to test the loop now): **85**
 - Writing activities (rubric, not auto-checked): **26**
 

@@ -87,7 +87,7 @@ function TapSpot(face: Face) {
     const s = ex.spots!.find((x) => x.line === l && x.at === at);
     if (!s) return null;
     const right = face.solved && ex.answer_key!.includes(s.option);
-    return <button type="button" key={at} role="radio" aria-checked={face.ans === s.option} aria-label={`${t("spot")} ${ex.spots!.indexOf(s) + 1}`} disabled={face.locked || face.tried.includes(s.option)} className={`spot ${at}${face.ans === s.option ? " on" : ""}${right ? " right" : ""}`} onClick={() => face.set(s.option)} />;
+    return <button type="button" key={at} role="radio" data-option={s.option} aria-checked={face.ans === s.option} aria-label={`${t("spot")} ${ex.spots!.indexOf(s) + 1}`} disabled={face.locked || face.tried.includes(s.option)} className={`spot ${at}${face.ans === s.option ? " on" : ""}${right ? " right" : ""}`} onClick={() => face.set(s.option)} />;
   };
   return (
     <div className="spots" role="radiogroup" aria-label={ex.say!.text}>
@@ -110,7 +110,7 @@ function TapOrder(face: Face) {
         {(w, _l, _i, f) => {
           const i = at[f];
           const n = order.indexOf(i);
-          return <button type="button" disabled={face.locked} aria-pressed={n >= 0} aria-label={`${w}${n >= 0 ? ` ${n + 1}` : ""}`} className={`wordbtn counted${n >= 0 ? " done" : ""}`} onClick={() => face.set(n >= 0 ? order.filter((x) => x !== i) : [...order, i])}><Print>{w}</Print><span className="num">{n >= 0 ? n + 1 : ""}</span></button>;
+          return <button type="button" disabled={face.locked} aria-pressed={n >= 0} data-n={n >= 0 ? n + 1 : ""} aria-label={`${w}${n >= 0 ? ` ${n + 1}` : ""}`} className={`wordbtn counted${n >= 0 ? " done" : ""}`} onClick={() => face.set(n >= 0 ? order.filter((x) => x !== i) : [...order, i])}><Print>{w}</Print></button>;
         }}
       </PathLines>
       <p className="gloss">{t("tapInOrder")}</p>
@@ -174,7 +174,7 @@ function Match(face: Face) {
       <div className="col" role="group">
         {ex.items!.map((x, i) => {
           const o = ex.options!.find((p) => p.id === ans[i]);
-          return <button type="button" key={i} disabled={face.locked} aria-pressed={cur === i} className={`pair c${i % 6}${cur === i ? " now" : ""}${o ? " linked" : ""}`} aria-label={o ? `${x}, ${t("pair")} ${o.text}` : x} onClick={() => setCur(i)}><Print>{x}</Print>{o && <Print className="partner">{o.text}</Print>}</button>;
+          return <button type="button" key={i} disabled={face.locked} aria-pressed={cur === i} className={`pair c${i % 6}${cur === i ? " now" : ""}${o ? " linked" : ""}`} onClick={() => setCur(i)}><Print>{x}</Print>{o && <><span className="sr-only"> {t("pair")} </span><Print className="partner">{o.text}</Print></>}</button>;
         })}
       </div>
       <div className="col" role="group">
@@ -281,7 +281,7 @@ function Checked({ ex, round, onDone, onNext }: { ex: Exercise; round: number; o
   const Shown = FACES[ex.interaction ?? "pick"] ?? FACES.pick;
 
   return (
-    <div className={`activity ${ex.interaction}`}>
+    <div className={`activity do-${ex.interaction}`}>
       <SayBar say={ex.say!} then={ex.audio!.stimulus} />
       <div className={text ? "withtext" : undefined}>
         {text && <section className="passage" aria-label={text.title}>{text.title !== text.text && <Print className="ptitle">{text.title}</Print>}<ReadingText text={text.text} /></section>}
@@ -329,7 +329,7 @@ function Help({ ex, last, hint }: { ex: Exercise; last: Ans | null; hint: boolea
   } else if (typeof last === "string" && ex.options) {
     const text = ex.options.find((o) => o.id === last)?.text ?? "";
     mine = [`aud-wd-${text.toLowerCase()}`, ...(ex.audio!.stimulus[0]?.startsWith("aud-ln-") ? [`aud-ln-${text}`] : [`aud-ph-${text}`])].filter(audio.has).slice(0, 1);
-    lines.push(<>{t("yourChoice")}: <Print>{text}</Print></>);
+    if (ex.interaction !== "tap_spot") lines.push(<>{t("yourChoice")}: <Print>{text}</Print></>);
   }
   return (
     <div className="no">

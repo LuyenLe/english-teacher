@@ -45,7 +45,7 @@ describe("pathway from fixture", () => {
     changed.stages = changed.stages.slice(0, 3);
     changed.qa_approved_lessons = changed.qa_approved_lessons.filter((x) => x !== "none");
     mount(loadBundle(changed));
-    expect(screen.getByText("CHANGED TITLE XYZ")).toBeTruthy();
+    expect(screen.getByRole("link", { name: "CHANGED TITLE XYZ" })).toBeTruthy();
     expect(within(screen.getByRole("list", { name: /pathway/i })).getAllByRole("listitem")).toHaveLength(3);
   });
 
@@ -69,7 +69,8 @@ describe("pathway from fixture", () => {
     e.lessons = [];
     e.qa_approved_lessons = [];
     mount(loadBundle(e));
-    expect(screen.getByRole("status").textContent).toMatch(/No stages/);
+    expect(screen.getByText(/No stages/).getAttribute("role")).toBe("status");
+    expect(screen.getByText("No lesson is ready yet.")).toBeTruthy();
   });
 });
 

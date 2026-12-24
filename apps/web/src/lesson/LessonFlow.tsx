@@ -107,7 +107,7 @@ function Flow({ b, lesson, completed, onComplete, next }: { b: ContentBundle; le
   return (
     <div className={`flow ph-${s.phase}`} ref={box}>
       <div className="flowbar">
-        <button type="button" className="ghostbtn close" onClick={() => { audio.stop(); setOpen(false); window.location.hash = href.stage(lesson.stage_id).slice(1); }}><span aria-hidden="true">✕</span><span className="wide"> {t("close")}</span></button>
+        <button type="button" className="ghostbtn close" aria-label={t("close")} onClick={() => { audio.stop(); setOpen(false); window.location.hash = href.stage(lesson.stage_id).slice(1); }}><span aria-hidden="true">✕</span><span className="wide"> {t("close")}</span></button>
         <ol className="tracker" aria-label={t("phases")}>
           {runs.map((r, i) => {
             const share = at > r.to ? 1 : at < r.from ? 0 : (at - r.from + 1) / (r.to - r.from + 1);
@@ -120,7 +120,7 @@ function Flow({ b, lesson, completed, onComplete, next }: { b: ContentBundle; le
             );
           })}
         </ol>
-        <button type="button" className="ghostbtn sound" aria-pressed={audio.auto} onClick={() => { if (audio.auto) audio.stop(); audio.setAuto(!audio.auto); }}><span aria-hidden="true">{audio.auto ? "🔊" : "🔇"}</span><span className="wide"> {t(audio.auto ? "autoOn" : "autoOff")}</span></button>
+        <button type="button" className="ghostbtn sound" aria-label={t(audio.auto ? "autoOn" : "autoOff")} onClick={() => { if (audio.auto) audio.stop(); audio.setAuto(!audio.auto); }}><span aria-hidden="true">{audio.auto ? "🔊" : "🔇"}</span><span className="wide"> {t(audio.auto ? "autoOn" : "autoOff")}</span></button>
       </div>
       <p className="sr-only" aria-live="polite" data-testid="step-count">{t(`phase.${s.phase}` as LKey)}. {t("step")} {at + 1} {t("of")} {steps.length}</p>
       <div className="step" data-step={s.id} key={`${s.id}/${round[s.id] ?? 0}`}>

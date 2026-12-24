@@ -7,13 +7,13 @@ Every passage below was checked **by script** against the GPC progression (`tool
 | Lesson | Title | Kind | Words | Sentences | Avg words/sentence | Max sounds in a word | Tricky % | New codes used | Tricky words | Script check |
 |---|---|---|---|---|---|---|---|---|---|---|
 | L01-01 | Pat sat. | decodable_caption | 2 | 1 | 2.0 | 3 | 0% | a->/æ/, p->/p/, s->/s/, t->/t/ | - | PASS |
-| L01-02 | Tim and Pam | decodable_passage | 18 | 4 | 4.5 | 3 | 17% | d->/d/, i->/ɪ/, m->/m/, n->/n/ | a | PASS |
-| L01-03 | Tom's pets | decodable_passage | 23 | 4 | 5.8 | 3 | 26% | c->/k/, g->/ɡ/, o->/ɑ/ | a, the | PASS |
+| L01-02 | Tim and Pam | decodable_passage | 19 | 4 | 4.8 | 3 | 16% | d->/d/, i->/ɪ/, m->/m/, n->/n/ | a | PASS |
+| L01-03 | Tom and a dog | decodable_passage | 23 | 4 | 5.8 | 3 | 26% | c->/k/, g->/ɡ/, o->/ɑ/ | a, the | PASS |
 | L01-04 | Ted and the hen | decodable_passage | 22 | 4 | 5.5 | 3 | 27% | e->/ɛ/, h->/h/, r->/r/, u->/ʌ/ | a, the, to | PASS |
 | L01-05 | A bug on the jam | decodable_passage | 34 | 5 | 6.8 | 3 | 28% | b->/b/, j->/dʒ/, l->/l/ | a, go, the, to | PASS |
-| L01-06 | Wes and the fox | decodable_passage | 30 | 6 | 5.0 | 3 | 33% | v->/v/, w->/w/, x->/ks/, y->/j/, z->/z/ | a, go, the, to, we | PASS |
+| L01-06 | Wes and the fox | decodable_passage | 31 | 6 | 5.2 | 3 | 32% | v->/v/, w->/w/, x->/ks/, y->/j/, z->/z/ | a, go, he, the, to | PASS |
 | L01-07 | Rex and the mud | decodable_passage | 50 | 11 | 4.5 | 3 | 18% | s->/z/ | a, no, the | PASS |
-| L02-01 | Chad and the fish | decodable_passage | 36 | 6 | 6.0 | 3 | 25% | ch->/tʃ/, sh->/ʃ/ | a, go, she, the, to | PASS |
+| L02-01 | Chad and the fish | decodable_passage | 37 | 6 | 6.2 | 3 | 27% | ch->/tʃ/, sh->/ʃ/ | a, go, she, the, to | PASS |
 | L02-02 | Jack and the duck | decodable_passage | 40 | 7 | 5.7 | 3 | 23% | ck->/k/, ll->/l/ | a, the | PASS |
 
 ## Details
@@ -28,13 +28,13 @@ Every passage below was checked **by script** against the GPC progression (`tool
 - Vocabulary check: all words are in the decodable lexicon (`content-drafts/curriculum-map/lexicon.json`) or are taught tricky words.
 - Author's naturalness self-assessment: CAPTION ONLY: four letters give too few words for a natural passage; use an illustrated caption. Proposal: do not force a longer text at this stage.
 - Human naturalness review: **PENDING_HUMAN_REVIEW**
-- Audio narration: `AUD-PS-L01-01` (MISSING)
+- Audio narration: `AUD-PS-L01-01`
 
 - Word segmentation audit: pat = p-a-t; sat = s-a-t
 
 ### L01-02 - Tim and Pam (decodable_passage)
 
-> Tim sat in a tin. Pam sat in a pan. Dad sat in a pit. Dan did nap.
+> Tim sat in a tin. Pam sat in a pan. Dad sat in a pit. Dan sat and sat.
 
 - Codes used: a->/æ/, d->/d/, i->/ɪ/, m->/m/, n->/n/, p->/p/, s->/s/, t->/t/
 - New in this lesson: d->/d/, i->/ɪ/, m->/m/, n->/n/ (allowed because they are taught at the start of L01-02)
@@ -42,11 +42,11 @@ Every passage below was checked **by script** against the GPC progression (`tool
 - Vocabulary check: all words are in the decodable lexicon (`content-drafts/curriculum-map/lexicon.json`) or are taught tricky words.
 - Author's naturalness self-assessment: Whimsical but coherent: each sentence states one clear event that a picture can show. Limited by an 8-letter code set; passage kept to 4 short sentences. Needs human judgement.
 - Human naturalness review: **PENDING_HUMAN_REVIEW**
-- Audio narration: `AUD-PS-L01-02` (MISSING)
+- Audio narration: `AUD-PS-L01-02`
 
-- Word segmentation audit: dad = d-a-d; dan = d-a-n; did = d-i-d; in = i-n; nap = n-a-p; pam = p-a-m; pan = p-a-n; pit = p-i-t; sat = s-a-t; tim = t-i-m; tin = t-i-n
+- Word segmentation audit: and = a-n-d; dad = d-a-d; dan = d-a-n; in = i-n; pam = p-a-m; pan = p-a-n; pit = p-i-t; sat = s-a-t; tim = t-i-m; tin = t-i-n
 
-### L01-03 - Tom's pets (decodable_passage)
+### L01-03 - Tom and a dog (decodable_passage)
 
 > Tom got a cat and a dog. The cat sat on a mat. The dog can dig. Tom can nap on a cot.
 
@@ -56,7 +56,7 @@ Every passage below was checked **by script** against the GPC progression (`tool
 - Vocabulary check: all words are in the decodable lexicon (`content-drafts/curriculum-map/lexicon.json`) or are taught tricky words.
 - Author's naturalness self-assessment: Natural and coherent: a child and two pets, each sentence shows one action. Needs human judgement.
 - Human naturalness review: **PENDING_HUMAN_REVIEW**
-- Audio narration: `AUD-PS-L01-03` (MISSING)
+- Audio narration: `AUD-PS-L01-03`
 
 - Word segmentation audit: and = a-n-d; can = c-a-n; cat = c-a-t; cot = c-o-t; dig = d-i-g; dog = d-o-g; got = g-o-t; mat = m-a-t; nap = n-a-p; on = o-n; sat = s-a-t; tom = t-o-m
 
@@ -70,7 +70,7 @@ Every passage below was checked **by script** against the GPC progression (`tool
 - Vocabulary check: all words are in the decodable lexicon (`content-drafts/curriculum-map/lexicon.json`) or are taught tricky words.
 - Author's naturalness self-assessment: Natural and coherent: a short story with a beginning, action and ending. Needs human judgement.
 - Human naturalness review: **PENDING_HUMAN_REVIEW**
-- Audio narration: `AUD-PS-L01-04` (MISSING)
+- Audio narration: `AUD-PS-L01-04`
 
 - Word segmentation audit: and = a-n-d; can = c-a-n; got = g-o-t; hen = h-e-n; on = o-n; pet = p-e-t; ran = r-a-n; rug = r-u-g; run = r-u-n; sat = s-a-t; ted = t-e-d
 
@@ -84,23 +84,23 @@ Every passage below was checked **by script** against the GPC progression (`tool
 - Vocabulary check: all words are in the decodable lexicon (`content-drafts/curriculum-map/lexicon.json`) or are taught tricky words.
 - Author's naturalness self-assessment: Natural and coherent: a small picnic with a funny ending. Needs human judgement.
 - Human naturalness review: **PENDING_HUMAN_REVIEW**
-- Audio narration: `AUD-PS-L01-05` (MISSING)
+- Audio narration: `AUD-PS-L01-05`
 
 - Word segmentation audit: and = a-n-d; bag = b-a-g; big = b-i-g; bug = b-u-g; bun = b-u-n; got = g-o-t; jam = j-a-m; jen = j-e-n; jim = j-i-m; jug = j-u-g; log = l-o-g; on = o-n; sat = s-a-t
 
 ### L01-06 - Wes and the fox (decodable_passage)
 
-> Wes got a pet fox. The fox ran to a box. The fox got in the box. Wes, Zed, and the fox sat in the van. Yes! We can go.
+> Wes and Zed got a pet fox. The fox ran to a box. He got in the box. Wes, Zed, and the fox got in the van. Yes! Go, van, go!
 
-- Codes used: a->/æ/, b->/b/, c->/k/, d->/d/, e->/ɛ/, f->/f/, g->/ɡ/, i->/ɪ/, n->/n/, o->/ɑ/, p->/p/, r->/r/, s->/s/, t->/t/, v->/v/, w->/w/, x->/ks/, y->/j/, z->/z/
+- Codes used: a->/æ/, b->/b/, d->/d/, e->/ɛ/, f->/f/, g->/ɡ/, i->/ɪ/, n->/n/, o->/ɑ/, p->/p/, r->/r/, s->/s/, t->/t/, v->/v/, w->/w/, x->/ks/, y->/j/, z->/z/
 - New in this lesson: v->/v/, w->/w/, x->/ks/, y->/j/, z->/z/ (allowed because they are taught at the start of L01-06)
-- Exception (tricky) words: a, go, the, to, we
+- Exception (tricky) words: a, go, he, the, to
 - Vocabulary check: all words are in the decodable lexicon (`content-drafts/curriculum-map/lexicon.json`) or are taught tricky words.
 - Author's naturalness self-assessment: Natural and coherent for a picture-book tone: a boy, a fox, a box and a van; Needs human judgement (a pet fox is whimsical).
 - Human naturalness review: **PENDING_HUMAN_REVIEW**
-- Audio narration: `AUD-PS-L01-06` (MISSING)
+- Audio narration: `AUD-PS-L01-06`
 
-- Word segmentation audit: and = a-n-d; box = b-o-x; can = c-a-n; fox = f-o-x; got = g-o-t; in = i-n; pet = p-e-t; ran = r-a-n; sat = s-a-t; van = v-a-n; wes = w-e-s; yes = y-e-s; zed = z-e-d
+- Word segmentation audit: and = a-n-d; box = b-o-x; fox = f-o-x; got = g-o-t; in = i-n; pet = p-e-t; ran = r-a-n; van = v-a-n; wes = w-e-s; yes = y-e-s; zed = z-e-d
 
 ### L01-07 - Rex and the mud (decodable_passage)
 
@@ -112,23 +112,23 @@ Every passage below was checked **by script** against the GPC progression (`tool
 - Vocabulary check: all words are in the decodable lexicon (`content-drafts/curriculum-map/lexicon.json`) or are taught tricky words.
 - Author's naturalness self-assessment: Natural and coherent: a clear problem (mud), a reaction, a solution (the tub) and a calm ending. Eleven sentences; needs human judgement.
 - Human naturalness review: **PENDING_HUMAN_REVIEW**
-- Audio narration: `AUD-PS-L01-07` (MISSING)
+- Audio narration: `AUD-PS-L01-07`
 
 - Word segmentation audit: and = a-n-d; can = c-a-n; dig = d-i-g; dog = d-o-g; dug = d-u-g; got = g-o-t; has = h-a-s; in = i-n; is = i-s; mad = m-a-d; mud = m-u-d; not = n-o-t; on = o-n; pet = p-e-t; rex = r-e-x; rug = r-u-g; sat = s-a-t; tom = t-o-m; tub = t-u-b; wet = w-e-t
 
 ### L02-01 - Chad and the fish (decodable_passage)
 
-> Chad and Mom go to the shop. Chad got a pet fish. Mom got a big dish. She got the fish in the dish. Mom and Chad got in the van. Chad did chat and chat.
+> Chad and Mom go to the shop. Chad got a pet fish. Mom got a big dish. She got the fish in the dish. Mom and Chad got in the van. Chad and Mom had a chat.
 
-- Codes used: a->/æ/, b->/b/, ch->/tʃ/, d->/d/, e->/ɛ/, f->/f/, g->/ɡ/, i->/ɪ/, m->/m/, n->/n/, o->/ɑ/, p->/p/, sh->/ʃ/, t->/t/, v->/v/
+- Codes used: a->/æ/, b->/b/, ch->/tʃ/, d->/d/, e->/ɛ/, f->/f/, g->/ɡ/, h->/h/, i->/ɪ/, m->/m/, n->/n/, o->/ɑ/, p->/p/, sh->/ʃ/, t->/t/, v->/v/
 - New in this lesson: ch->/tʃ/, sh->/ʃ/ (allowed because they are taught at the start of L02-01)
 - Exception (tricky) words: a, go, she, the, to
 - Vocabulary check: all words are in the decodable lexicon (`content-drafts/curriculum-map/lexicon.json`) or are taught tricky words.
 - Author's naturalness self-assessment: Natural and coherent: a short trip to a shop with a clear sequence. 'She got the fish in the dish' uses 'got' to mean 'put' - consider whether this idiom is clear enough for beginners. Needs human judgement.
 - Human naturalness review: **PENDING_HUMAN_REVIEW**
-- Audio narration: `AUD-PS-L02-01` (MISSING)
+- Audio narration: `AUD-PS-L02-01`
 
-- Word segmentation audit: and = a-n-d; big = b-i-g; chad = ch-a-d; chat = ch-a-t; did = d-i-d; dish = d-i-sh; fish = f-i-sh; got = g-o-t; in = i-n; mom = m-o-m; pet = p-e-t; shop = sh-o-p; van = v-a-n
+- Word segmentation audit: and = a-n-d; big = b-i-g; chad = ch-a-d; chat = ch-a-t; dish = d-i-sh; fish = f-i-sh; got = g-o-t; had = h-a-d; in = i-n; mom = m-o-m; pet = p-e-t; shop = sh-o-p; van = v-a-n
 
 ### L02-02 - Jack and the duck (decodable_passage)
 
@@ -140,7 +140,7 @@ Every passage below was checked **by script** against the GPC progression (`tool
 - Vocabulary check: all words are in the decodable lexicon (`content-drafts/curriculum-map/lexicon.json`) or are taught tricky words.
 - Author's naturalness self-assessment: Natural and coherent for a picture-book tone; ends with a rhythmic line. Needs human judgement.
 - Human naturalness review: **PENDING_HUMAN_REVIEW**
-- Audio narration: `AUD-PS-L02-02` (MISSING)
+- Audio narration: `AUD-PS-L02-02`
 
 - Word segmentation audit: and = a-n-d; bell = b-e-ll; can = c-a-n; did = d-i-d; dock = d-o-ck; duck = d-u-ck; got = g-o-t; has = h-a-s; hop = h-o-p; is = i-s; jack = j-a-ck; on = o-n; pet = p-e-t; rock = r-o-ck; sat = s-a-t; tick = t-i-ck; tock = t-o-ck
 

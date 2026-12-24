@@ -332,8 +332,8 @@
   "x_remediation_recommendation": "If 2 or fewer are correct: redo the worked example of counting words with real sentences; use physical word cards.",
   "x_known_gaps": [
     "The app cannot judge handwriting: an adult or the learner checks it with the list.",
-    "Missing files: 4 audio, 0 image.",
-    "2 of 2 listening exercises need an adult to read aloud because the sound file is missing.",
+    "Missing files: 0 audio, 0 image.",
+    "0 of 2 listening exercises need an adult to read aloud because the sound file is missing.",
     "Every sound file that exists is a DRAFT machine voice; no person has listened to and approved it."
   ],
   "x_gpc_scope": {

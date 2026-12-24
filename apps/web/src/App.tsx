@@ -193,12 +193,13 @@ function Shell({ children, label, draft }: { children: ReactNode; label: string 
       <a className="skip" href="#main">
         {t("nav.skip")}
       </a>
+      <header>
       {label && (
         <div className={draft ? "draftbar" : "fixture"} role="note" data-testid={draft ? "draft-banner" : undefined}>
           {draft ? t("draft.banner") : `${t("fixture.banner")}: ${label}`}
         </div>
       )}
-      <header className="top">
+      <div className="top">
         <a className="brand" href={href.home()}>{t("app.title")}</a>
         <nav aria-label={t("nav.label")}>
           <a href={href.home()}>{t("nav.pathway")}</a> <a href={href.review()}>{pgStrings[locale].navReview}</a> <a href={href.search()}>{t("nav.search")}</a>
@@ -210,6 +211,7 @@ function Shell({ children, label, draft }: { children: ReactNode; label: string 
             <option value="vi">vi</option>
           </select>
         </label>
+      </div>
       </header>
       {children}
     </>

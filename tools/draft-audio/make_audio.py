@@ -37,8 +37,8 @@ def spoken(text):
     """Letters are read by name: 'the letter a' must not become 'the letter uh'."""
     t = re.sub(r"\b(sh|ch|ck|ff|ll|ss|zz)\b", lambda m: " ".join(m[1].upper()), text)
     t = re.sub(r"\b([b-hj-z])\b(?!')", lambda m: m[1].upper(), t)
-    t = re.sub(r"\b(letters?|starts with|ends with|like) a\b", r"\1 A", t)
-    t = re.sub(r"\bhas a in the middle", "has A in the middle", t)
+    t = re.sub(r"\b(letters?|starts with|ends with|like) a\b", r"\1 ay", t)
+    t = re.sub(r"\bhas a in the middle", "has ay in the middle", t)
     t = re.sub(r"\bhas i in the middle", "has I in the middle", t)
     t = re.sub(r"\b(letters?|starts with|ends with) i\b", r"\1 I", t)
     return t.replace("ONE", "one").replace("ALL", "all").replace("LAST", "last")
@@ -48,7 +48,9 @@ def norm(t):
     t = t.lower().replace("'s", "s")
     for a, b in (("1", "one"), ("2", "two"), ("3", "three"), ("4", "four")):
         t = re.sub(rf"\b{a}\b", b, t)
-    return re.sub(r"[^a-z ]+", " ", t).split()
+    # Same sound, other spelling: the listener model cannot know which one was meant.
+    same = {"tea": "t", "you": "u", "son": "sun", "doug": "dug", "soc": "sock", "be": "b", "see": "c", "pee": "p", "are": "r"}
+    return [same.get(w, w) for w in re.sub(r"[^a-z ]+", " ", t).split()]
 
 
 def distance(a, b):
@@ -116,8 +118,8 @@ def main():
     from faster_whisper import WhisperModel
     from kokoro_onnx import Kokoro
     from scipy.signal import resample_poly
-    k = Kokoro(f"{o.models}/km/kokoro-v1.0.onnx", f"{o.models}/km/voices-v1.0.bin")
-    so = ort.SessionOptions(); so.intra_op_num_threads = 1
+    so = ort.SessionOptions(); so.intra_op_num_threads = 1   # one thread per process: run several parts side by side instead
+    k = Kokoro.from_session(ort.InferenceSession(f"{o.models}/km/kokoro-v1.0.onnx", so), f"{o.models}/km/voices-v1.0.bin")
     w2v = ort.InferenceSession(f"{o.models}/w2v/m.onnx", so); vocab = {v: q for q, v in json.load(open(f"{o.models}/w2v/vocab.json")).items()}
     wm = WhisperModel(f"{o.models}/wh", device="cpu", compute_type="int8", cpu_threads=1)
 
@@ -131,7 +133,7 @@ def main():
         return "".join(out)
 
     def heard(a, prompt=None):
-        seg, _ = wm.transcribe(resample_poly(a, 2, 3).astype(np.float32), language="en", beam_size=3, initial_prompt=prompt, condition_on_previous_text=False)
+        seg, _ = wm.transcribe(resample_poly(a, 2, 3).astype(np.float32), language="en", beam_size=2, initial_prompt=prompt, condition_on_previous_text=False)
         return " ".join(s.text.strip() for s in seg)
 
     intro, _ = k.create("Now you hear this:", voice=VOICE, speed=0.9, lang="en-us"); intro = shape(np.asarray(intro, dtype=np.float32), tail=0.3)
@@ -143,7 +145,7 @@ def main():
         text = re.search(r'"(.+)"', script, re.S)[1] if kind in ("sentence", "passage_narration", "instruction") else a["target"]
         ipa = word_ipa(text) if kind == "word" else NAMES[text] if kind == "letter_name" else None
         best = None
-        tries = [(c, sp) for sp in (0.8, 0.7, 0.9, 1.0) for c in ("{}.", "lˈɪsən. {}.", "wˈʌn wˈɜːd, {}.")] if ipa else [("{}", sp) for sp in ((0.85, 0.8, 0.92) if kind != "passage_narration" else (0.75, 0.8))]
+        tries = [(c, sp) for sp in (0.8, 0.7, 0.9, 1.0) for c in ("{}.", "lˈɪsən. {}.", "wˈʌn wˈɜːd, {}.")] if ipa else [("{}", sp) for sp in ((0.85, 0.8, 0.92, 0.75, 1.0, 0.7) if kind != "passage_narration" else (0.75, 0.8))]
         for carrier, sp in tries:
             x, _ = k.create(carrier.format(ipa or spoken(text)), voice=VOICE, speed=sp, lang="en-us", is_phonemes=bool(ipa)); x = np.asarray(x, dtype=np.float32)
             x = shape(last_word(x) if len(carrier) > 4 else x)
@@ -152,7 +154,7 @@ def main():
                 said = heard(np.concatenate([intro, x, np.zeros(6000, np.float32)]))
                 asr = norm(said)[-1:] == norm(text) and len(norm(said)) == 5 if kind == "word" else False; ok = d == 0 or (asr and d <= 1); r = {"phonemes_heard": got, "words_heard": said, "distance": d}
             else:
-                said = heard(x); ref = norm(text); d = distance(ref, norm(said)); ok = d <= max(0 if len(ref) < 5 else 1, len(ref) // 10); r = {"words_heard": said, "distance": d}
+                said = heard(x); ref = norm(text); d = 0 if "".join(ref) == "".join(norm(said)) else distance(ref, norm(said)); ok = d <= max(0 if len(ref) < 5 else 1, len(ref) // 10); r = {"words_heard": said, "distance": d}
             if best is None or (not ok, d) < (not best[1], best[0]):
                 best = (d, ok, x, sp, {**r, "carrier": carrier})
             if ok and d == 0:

@@ -66,7 +66,8 @@ export function Pad({ guides = [], units, height = 150, label, onInk, padRef }: 
     window.addEventListener("resize", fit);
     return () => window.removeEventListener("resize", fit);
   }, []);
-  useEffect(() => padRef?.(() => (wrote.current ? canvas.current!.toDataURL() : null)), [padRef]);
+  // The braces matter: whatever an effect returns is run as its clean-up.
+  useEffect(() => { padRef?.(() => (wrote.current ? (canvas.current?.toDataURL() ?? null) : null)); }, [padRef]);
   const at = (e: React.PointerEvent) => {
     const c = canvas.current!;
     const r = c.getBoundingClientRect();

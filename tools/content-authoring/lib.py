@@ -161,6 +161,8 @@ def stable_shuffle(seq, seed):
     return [x for _, x in sorted(enumerate(seq), key=lambda p: hashlib.sha256(f"{seed}|{p[0]}".encode()).hexdigest())]
 
 
+AND_NOTE = "The word and ends with two sounds close together: n, d. If it is hard, say a, n, d slowly, then the whole word."
+
 class Lesson:
     def __init__(self, lid, stage_id, order, title, objectives, prereq_lessons,
                  prereq_knowledge, new_knowledge, review_knowledge):
@@ -427,7 +429,9 @@ class Lesson:
         }}
         return self.block("example", f"Read: {title}", "Read the passage aloud, then check the words you found hard.",
                           "reading", examples=[text], assets=asset_ids, meta=meta, view="passage",
-                          say="Read the text by yourself first. Then listen to check.", play=[asset_ids[0]])
+                          say="Read the text by yourself first. Then listen to check.", play=[asset_ids[0]],
+                          # Final blends are taught in Stage 02 (REVIEW_13 c7); until then the adult helps with this one word.
+                          adult=AND_NOTE if self.lid.startswith("L01") and " and " in text else None)
 
     def asset_gaps(self):
         """Counted from the data, never typed by hand (L00-03 once claimed 2 listening exercises when there were 4)."""

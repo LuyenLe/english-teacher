@@ -1,65 +1,204 @@
-// Browser walk of the draft preview. Usage: start `vite preview --config tools/draft-import/vite.preview.config.ts`, then
-// node tools/draft-import/walk.mjs [screenshot-dir]
-import { readFileSync } from "node:fs";
+// Does every lesson of the draft preview the way a learner would: opens it, answers every exercise on screen, writes on every pad, finishes it.
+// Usage: npm run draft:build && npm run draft:preview   then   node tools/draft-import/walk.mjs [--size 390x844] [--lessons l00-01,l01-01] [--shots DIR] [--wrong]
+// --wrong answers wrongly twice first and expects help, then the revealed answer.
+import { mkdirSync, readFileSync } from "node:fs";
+import { createRequire } from "node:module";
 import { chromium } from "@playwright/test";
 
+const arg = (n, d) => (process.argv.includes(n) ? process.argv[process.argv.indexOf(n) + 1] : d);
 const base = process.env.BASE_URL ?? "http://127.0.0.1:4188";
-const bundle = JSON.parse(readFileSync(new URL("../../dist/draft-import/bundle.json", import.meta.url), "utf8"));
-const shots = process.argv[2];
-const browser = await chromium.launch({ executablePath: process.env.CHROME_PATH ?? "/usr/bin/google-chrome", args: ["--no-sandbox"] });
-const page = await browser.newPage({ viewport: { width: 390, height: 844 } });
-const problems = [];
+const [width, height] = arg("--size", "1280x860").split("x").map(Number);
+const only = arg("--lessons", "")?.split(",").filter(Boolean);
+const shots = arg("--shots", null);
+const wrongFirst = process.argv.includes("--wrong");
+if (shots) mkdirSync(shots, { recursive: true });
+const axe = readFileSync(createRequire(import.meta.url).resolve("axe-core/axe.min.js"), "utf8");
+const b = JSON.parse(readFileSync(new URL("../../dist/draft-import/bundle.json", import.meta.url), "utf8"));
+const exOf = new Map(b.exercises.map((e) => [e.exercise_id, e]));
+const browser = await chromium.launch(process.env.CHROME_PATH ? { executablePath: process.env.CHROME_PATH, args: ["--no-sandbox"] } : {});
+const ctx = await browser.newContext({ viewport: { width, height }, hasTouch: width < 600, reducedMotion: "reduce" });
+const page = await ctx.newPage();
+page.setDefaultTimeout(5000);
+const problems = new Set();
 let external = 0;
-page.on("pageerror", (e) => problems.push(`pageerror ${page.url()} ${e.message}`));
-page.on("console", (m) => m.type() === "error" && !m.location().url.endsWith("favicon.ico") && problems.push(`console ${page.url()} ${m.text()}`));
-page.on("request", (r) => !r.url().startsWith(new URL(base).origin) && !r.url().startsWith("data:") && external++);
-// No screen may claim the content is approved or published, or call it a fixture.
-const FALSE_CLAIM = /đã được duyệt|đã duyệt|đã xuất bản|\(approved\)|published|fixture/i;
-const banner = async () => {
-  if (!(await page.getByTestId("draft-banner").isVisible())) problems.push(`no banner ${page.url()}`);
-  const text = await page.locator("body").innerText();
-  const hit = text.replace(/chưa (được )?duyệt/gi, "").match(FALSE_CLAIM);
-  if (hit) problems.push(`claim "${hit[0]}" at ${page.url()}`);
-};
-const overflow = async () => (await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1)) && problems.push(`horizontal overflow ${page.url()}`);
+const stats = { lessons: 0, steps: 0, answered: 0, written: 0, played: 0, axePages: 0 };
+let where = "";
+process.on("uncaughtException", async (e) => { console.log(`STOPPED at ${where}: ${String(e.message).split("\n")[0]}`); for (const p of problems) console.log(p); if (shots) await page.screenshot({ path: `${shots}/stopped.png` }).catch(() => {}); process.exit(2); });
+const bad = (m) => problems.add(`${where}: ${m}`);
+page.on("pageerror", (e) => bad(`pageerror ${e.message}`));
+page.on("console", (m) => m.type() === "error" && bad(`console ${m.text().slice(0, 160)}`));
+page.on("request", (r) => !r.url().startsWith(new URL(base).origin) && !/^(data|blob):/.test(r.url()) && external++);
+page.on("response", (r) => r.status() >= 400 && bad(`HTTP ${r.status()} ${r.url()}`));
 
-await page.goto(`${base}/`);
-await banner();
-if (shots) await page.screenshot({ path: `${shots}/home.png` });
-for (const s of bundle.stages) {
-  await page.goto(`${base}/#/stage/${s.stage_id}`);
-  await banner();
+const words = (t) => ` ${t.toLowerCase().replace(/[.,!?“”":]/g, " ").split(/\s+/).join(" ")} `;
+const FALSE_CLAIM = /đã được duyệt|đã duyệt|đã xuất bản|\(approved\)|published|fixture|PROPOSAL/i;
+async function look() {
+  const s = await page.evaluate(() => ({ text: document.body.innerText, wide: document.documentElement.scrollWidth > window.innerWidth + 1, small: [...document.querySelectorAll("main button, main a")].filter((x) => { const r = x.getBoundingClientRect(); return r.width && (r.height < 40 || r.width < 24) && !x.closest(".reading, .keys, .crumbs, p, h2, h3"); }).map((x) => x.className + "|" + x.innerText.slice(0, 20)) }));
+  if (s.wide) bad("horizontal overflow");
+  if (s.small.length) bad(`small touch target ${s.small[0]}`);
+  if (!s.text.includes("NHÁP – CHƯA DUYỆT")) bad("draft banner missing");
+  const ipa = s.text.match(/.{0,15}[\u0250-\u02af\u00e6\u00f0\u03b8\u014b\u02c8\u02d0].{0,15}/);
+  if (ipa) bad(`phonetic symbols on screen: ${ipa[0]}`);
+  const claim = s.text.replace(/chưa (được )?duyệt/gi, "").match(FALSE_CLAIM);
+  if (claim) bad(`false claim "${claim[0]}"`);
+  return s.text;
 }
-let blocks = 0;
-for (const l of bundle.lessons) {
-  await page.goto(`${base}/#/lesson/${l.lesson_id}`);
-  await page.getByRole("heading", { level: 1 }).filter({ hasText: "[NHÁP]" }).waitFor({ timeout: 5000 });
-  for (let i = 0; i < l.blocks.length; i++) {
-    await page.locator("ol.steps button").nth(i).click();
-    await banner();
-    await overflow();
-    blocks++;
+async function runAxe() {
+  await page.addScriptTag({ content: axe });
+  const v = await page.evaluate(async () => (await window.axe.run()).violations.map((x) => `${x.id} ${x.nodes[0].target} ${(x.nodes[0].failureSummary ?? "").split("\n")[1] ?? ""}`));
+  stats.axePages++;
+  v.forEach((x) => bad(`axe ${x}`));
+}
+const work = page.locator(".activity");
+const print = (t) => new RegExp(`^${t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}$`);
+
+/** Puts an answer on the screen. `key` is in answer_key form. */
+async function answer(e, key) {
+  const i = e.interaction;
+  if (i === "spell" || i === "write_sentence") {
+    if (i === "spell" && key[0].length < 5) {
+      const old = await work.locator("input").inputValue();
+      for (let n = 0; n < old.length; n++) await work.locator(".erase").click();
+      for (const c of key[0]) await work.locator(".keys button").filter({ hasText: print(c) }).click();
+    } else await work.locator("input").fill(key[0]);
+  } else if (i === "match") {
+    for (const k of key) {
+      const [l, r] = k.split(":");
+      await work.locator(".match .col").nth(0).locator("button").nth(Number(l)).click();
+      await work.locator(".match .col").nth(1).locator("button").filter({ hasText: print(e.options.find((o) => o.id === r).text) }).click();
+    }
+  } else if (i === "tap_order") {
+    for (const w of key) await work.locator(`.wordbtn[aria-pressed=false]`).filter({ hasText: print(w) }).first().click();
+  } else if (e.type === "ordering") {
+    while (await work.locator(".slots .tile").count()) await work.locator(".slots .tile").first().click();
+    for (const w of key) await work.locator(".bank .tile:enabled").filter({ hasText: print(w) }).first().click();
+  } else if (i === "tap_spot") {
+    await work.locator(`.spot[data-option="${key[0]}"]`).click();
+  } else {
+    if (e.type === "multiple_select") for (const c of await work.locator(".choice[aria-checked=true]").all()) await c.click();
+    for (const k of key) {
+      const img = e.option_images?.find((x) => x.option === k);
+      const o = e.options.find((x) => x.id === k);
+      await (img ? work.getByAltText(img.alt) : work.locator(".choice").filter({ hasText: print(o.text) }).first()).click();
+    }
   }
-  if (shots && l.lesson_id === "l01-01") await page.screenshot({ path: `${shots}/lesson.png` });
 }
-let exercises = 0;
-for (const e of bundle.exercises) {
-  await page.goto(`${base}/#/exercise/${e.exercise_id}`);
-  await page.locator("form").first().waitFor({ timeout: 5000 });
-  await banner();
-  await overflow();
-  exercises++;
+function wrongKey(e, n) {
+  const k = e.answer_key;
+  if (e.interaction === "spell") return [n ? k[0] + "x" : (k[0][0] === "z" ? "b" : "z") + k[0].slice(1)];
+  if (e.interaction === "write_sentence") return [n ? k[0].split(" ").slice(1).join(" ") : k[0].slice(0, -1)];
+  if (e.interaction === "match") return k.map((x, i) => `${x.split(":")[0]}:${k[(i + 1) % k.length].split(":")[1]}`);
+  if (e.type === "ordering") { const r = [...k.slice(1), k[0]]; return r.join() === k.join() ? null : r; }
+  if (e.type === "multiple_select") { const w = e.options.find((o) => !k.includes(o.id)); return w ? [w.id] : k.slice(1); }
+  const w = e.options.filter((o) => !k.includes(o.id))[n];
+  return w ? [w.id] : null;
 }
-if (shots) {
-  await page.goto(`${base}/#/exercise/ex-l00-01-01`);
-  await page.screenshot({ path: `${shots}/exercise.png` });
+async function scribble() {
+  const pads = await work.locator("canvas").all();
+  for (const c of pads) {
+    await c.scrollIntoViewIfNeeded();
+    const r = await c.boundingBox();
+    if (!r || r.width < 100) { bad("writing area too small"); continue; }
+    await page.mouse.move(r.x + r.width * 0.2, r.y + r.height * 0.4);
+    await page.mouse.down();
+    await page.mouse.move(r.x + r.width * 0.5, r.y + Math.min(r.height * 0.6, 60), { steps: 4 });
+    await page.mouse.up();
+  }
 }
-for (const route of ["review", "exercises", "search?q=a"]) {
-  await page.goto(`${base}/#/${route}`);
-  await banner();
+async function doExercise(e) {
+  const before = await look();
+  // Nothing that must be heard may be readable before the answer.
+  const secret = e.interaction === "spell" ? e.answer_key : e.interaction === "write_sentence" ? e.answer_key : (e.dictation ?? []).map((d) => d.text);
+  for (const s of secret) if (s !== "a" && s !== "the" && words(before).includes(words(s))) bad(`${e.exercise_id} shows its answer "${s}"`);
+  const heard = [...e.audio.stimulus];
+  const hasAll = heard.every((x) => b.assets.some((a) => a.asset_id === x));
+  if (heard.length && !hasAll && !(await work.getByTestId("adult-reads").count())) bad(`${e.exercise_id} needs a sound but offers neither a file nor an adult line`);
+  if (heard.length && hasAll) { if (!(await work.locator(".speaker.big").count())) bad(`${e.exercise_id} has sound but no play button`); else stats.played++; }
+  if (e.interaction === "write") {
+    for (let n = 0; n < 12 && !(await work.locator(".checklist").count()); n++) { await scribble(); await work.locator(".stepfoot .primary").click(); }
+    await look();
+    for (const c of await work.locator(".checklist input").all()) await c.check();
+    await work.locator(".stepfoot .primary").click();
+    await work.locator(".feedback .ok").waitFor();
+    stats.written++;
+    return;
+  }
+  const go = work.locator(".stepfoot .primary");
+  if (wrongFirst) {
+    for (const n of [0, 1]) {
+      const k = wrongKey(e, n);
+      if (!k) break;
+      await answer(e, k);
+      await go.click();
+      if (n === 0) { await work.locator(".feedback .no").waitFor({ timeout: 3000 }).catch(() => bad(`${e.exercise_id} gives no help after a wrong answer`)); await look(); }
+      else { await work.locator(".feedback .tell").first().waitFor({ timeout: 3000 }).catch(() => bad(`${e.exercise_id} does not show the answer after two tries`)); await look(); stats.answered++; return; }
+    }
+  }
+  await answer(e, e.answer_key);
+  await go.click();
+  await work.locator(".feedback .ok").waitFor({ timeout: 3000 }).catch(() => bad(`${e.exercise_id} rejects its own answer`));
+  await look();
+  stats.answered++;
 }
+
+where = "home";
+await page.goto(`${base}/`);
+await page.waitForTimeout(200);
+await look();
+await runAxe();
+if (shots) await page.screenshot({ path: `${shots}/home.png`, fullPage: true });
+for (const s of b.stages) {
+  where = s.stage_id;
+  await page.goto(`${base}/#/stage/${s.stage_id}`);
+  await page.waitForTimeout(80);
+  await look();
+  if (["s00", "s01", "s05"].includes(s.stage_id)) { await runAxe(); if (shots) await page.screenshot({ path: `${shots}/${s.stage_id}.png`, fullPage: true }); }
+}
+const seenKinds = new Set();
+for (const l of b.lessons.filter((x) => !only.length || only.includes(x.lesson_id))) {
+  where = l.lesson_id;
+  await page.goto(`${base}/#/lesson/${l.lesson_id}`);
+  await page.getByTestId("lesson-cover").waitFor();
+  await look();
+  if (!stats.lessons) { await runAxe(); if (shots) await page.screenshot({ path: `${shots}/${l.lesson_id}-cover.png` }); }
+  await page.locator(".cover .primary").click();
+  for (const [n, k] of [...l.blocks].sort((x, y) => x.order - y.order).entries()) {
+    where = `${l.lesson_id} step ${n + 1}`;
+    await page.locator(`[data-step="${k.block_id}"]`).waitFor({ timeout: 4000 });
+    stats.steps++;
+    const e = exOf.get(k.metadata.exercise_id);
+    const kind = e ? `${e.interaction}${e.write_mode ?? ""}${e.passage_block_id ? "p" : ""}` : k.metadata.view;
+    const fresh = !seenKinds.has(kind);
+    seenKinds.add(kind);
+    if (fresh) { await runAxe(); if (shots) await page.screenshot({ path: `${shots}/${l.lesson_id}-${String(n + 1).padStart(2, "0")}-${kind}.png` }); }
+    if (e) {
+      await doExercise(e);
+      if (fresh) { await runAxe(); if (shots) await page.screenshot({ path: `${shots}/${l.lesson_id}-${String(n + 1).padStart(2, "0")}-${kind}-after.png` }); }
+      await work.locator(".stepfoot .primary").click();
+    } else if (k.type === "summary_next") {
+      await page.locator(".finish .primary").first().click();
+      await page.getByTestId("lesson-completed").waitFor();
+      await look();
+    } else {
+      await look();
+      if (k.metadata.view === "blend") { await page.locator(".slider").focus(); for (let i = 0; i < 6; i++) await page.keyboard.press("ArrowRight"); await page.locator(".reveal.open").waitFor(); if (shots && fresh) await page.screenshot({ path: `${shots}/${l.lesson_id}-blend-after.png` }); }
+      if (k.metadata.view === "passage") { await page.locator(".passage .secondary").click(); await page.locator(".tapword").first().click(); await look(); }
+      if (["path_try", "count_words"].includes(k.metadata.view)) for (const w of await page.locator(".wordbtn").all()) await w.click();
+      if (["strokes", "formation"].includes(k.metadata.view)) await scribble();
+      await page.locator(".stepfoot .primary").click();
+    }
+  }
+  stats.lessons++;
+}
+where = "end";
+await page.goto(`${base}/#/`);
+await page.reload();
+await page.waitForTimeout(250);
+if (shots) await page.screenshot({ path: `${shots}/home-after.png`, fullPage: true });
 const dbs = await page.evaluate(async () => (await indexedDB.databases()).map((d) => d.name));
+if (dbs.join() !== "english-teacher-draft-preview") bad(`unexpected databases ${dbs}`);
+if (external) bad(`${external} external requests`);
 await browser.close();
-console.log(JSON.stringify({ lessons: bundle.lessons.length, blocks, exercises, externalRequests: external, databases: dbs, problems: problems.length }));
-for (const p of [...new Set(problems)].slice(0, 30)) console.log(p);
-process.exit(problems.length ? 1 : 0);
+console.log(JSON.stringify({ size: `${width}x${height}`, wrongFirst, ...stats, externalRequests: external, problems: problems.size }));
+for (const p of [...problems].slice(0, 40)) console.log(p);
+process.exit(problems.size ? 1 : 0);

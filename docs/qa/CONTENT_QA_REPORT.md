@@ -12,9 +12,9 @@
 | Exercises (all with answer key or rubric) | 296 (296 with key) |
 | Decodable passages checked by script | 8 passages + 1 caption = 9 OK of 9 |
 | Writing activities (rubric) | 26 |
-| Exercises needing audio | 109 |
-| Text-only exercises usable for loop testing now | 159 |
-| Asset slots, all MISSING | 233 |
+| Exercises needing audio | 198 |
+| Text-only exercises usable for loop testing now | 85 |
+| Asset slots without a file | 95 of 715 |
 | Validator errors / warnings | 0 / 0 |
 
 ## Gates per lesson

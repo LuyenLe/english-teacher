@@ -6,32 +6,32 @@ All writing activities are `short_written_response` exercises scored with a stag
 
 | Exercise | Lesson | Stage | Rubric | Task | Mode |
 |---|---|---|---|---|---|
-| EX-L00-01-08 | L00-01 | S00 | RUB-S00-DIRECTION | On a printed page, draw a line under each printed line. Start on the left, go to the right, then start the next line on the left. | on_paper_then_self_check |
+| EX-L00-01-08 | L00-01 | S00 | RUB-S00-DIRECTION | Draw a line under each line of print. Start on the left, go to the right, then start the next line on the left. | on_paper_then_self_check |
 | EX-L00-02-11 | L00-02 | S00 | RUB-S00-PREWRITE | Draw each stroke five times on a lined page: a line down, a line across, a circle, a slanted line. | on_paper_then_self_check |
 | EX-L00-03-12 | L00-03 | S00 | RUB-S00-LETTER-COPY | Copy each lower-case letter three times on the line: a, b, c, d. Say the cue as you write. | on_paper_then_self_check |
 | EX-L00-04-11 | L00-04 | S00 | RUB-S00-LETTER-COPY | Copy each lower-case letter three times on the line: s, t, p, n. Say the cue as you write. | on_paper_then_self_check |
 | EX-L01-01-18 | L01-01 | S01 | RUB-S01-LETTER | Write each letter three times on the line, saying the cue as you write: s, a, t, p. | on_paper_then_self_check |
-| EX-L01-01-19 | L01-01 | S01 | RUB-S01-WORD | Write these words: at, sat, pat. | on_paper_then_self_check |
+| EX-L01-01-19 | L01-01 | S01 | RUB-S01-WORD | Listen and write. There are 3 words. | on_paper_then_self_check |
 | EX-L01-02-19 | L01-02 | S01 | RUB-S01-LETTER | Write each letter three times on the line, saying the cue as you write: i, n, m, d. | on_paper_then_self_check |
-| EX-L01-02-20 | L01-02 | S01 | RUB-S01-WORD | Write these words: nap, tip, dad. | on_paper_then_self_check |
+| EX-L01-02-20 | L01-02 | S01 | RUB-S01-WORD | Listen and write. There are 3 words. | on_paper_then_self_check |
 | EX-L01-03-21 | L01-03 | S01 | RUB-S01-LETTER | Write each letter three times on the line, saying the cue as you write: g, o, c, k. | on_paper_then_self_check |
-| EX-L01-03-22 | L01-03 | S01 | RUB-S01-WORD | Write these words: dog, cat, kid. | on_paper_then_self_check |
-| EX-L01-03-23 | L01-03 | S01 | RUB-S01-SENT | Write this sentence: Tom got a dog. | on_paper_then_self_check |
+| EX-L01-03-22 | L01-03 | S01 | RUB-S01-WORD | Listen and write. There are 3 words. | on_paper_then_self_check |
+| EX-L01-03-23 | L01-03 | S01 | RUB-S01-SENT | Listen and write the sentence. It has 4 words. | on_paper_then_self_check |
 | EX-L01-04-21 | L01-04 | S01 | RUB-S01-LETTER | Write each letter three times on the line, saying the cue as you write: e, u, r, h. | on_paper_then_self_check |
-| EX-L01-04-22 | L01-04 | S01 | RUB-S01-WORD | Write these words: hen, run, hug. | on_paper_then_self_check |
-| EX-L01-04-23 | L01-04 | S01 | RUB-S01-SENT | Write this sentence: Ted ran to the hen. | on_paper_then_self_check |
+| EX-L01-04-22 | L01-04 | S01 | RUB-S01-WORD | Listen and write. There are 3 words. | on_paper_then_self_check |
+| EX-L01-04-23 | L01-04 | S01 | RUB-S01-SENT | Listen and write the sentence. It has 5 words. | on_paper_then_self_check |
 | EX-L01-05-21 | L01-05 | S01 | RUB-S01-LETTER | Write each letter three times on the line, saying the cue as you write: b, f, l, j. | on_paper_then_self_check |
-| EX-L01-05-22 | L01-05 | S01 | RUB-S01-WORD | Write these words: bag, fan, jug. | on_paper_then_self_check |
-| EX-L01-05-23 | L01-05 | S01 | RUB-S01-SENT | Write this sentence: Jim got the jam. | on_paper_then_self_check |
+| EX-L01-05-22 | L01-05 | S01 | RUB-S01-WORD | Listen and write. There are 3 words. | on_paper_then_self_check |
+| EX-L01-05-23 | L01-05 | S01 | RUB-S01-SENT | Listen and write the sentence. It has 4 words. | on_paper_then_self_check |
 | EX-L01-06-22 | L01-06 | S01 | RUB-S01-LETTER | Write each letter three times on the line, saying the cue as you write: v, w, y, z, x. | on_paper_then_self_check |
-| EX-L01-06-23 | L01-06 | S01 | RUB-S01-WORD | Write these words: van, wet, fox. | on_paper_then_self_check |
-| EX-L01-06-24 | L01-06 | S01 | RUB-S01-SENT | Write this sentence: We can go. | on_paper_then_self_check |
-| EX-L01-07-17 | L01-07 | S01 | RUB-S01-SENT | Write this sentence: Tom has a dog. | on_paper_then_self_check |
-| EX-L01-07-18 | L01-07 | S01 | RUB-S01-OWN | Write ONE sentence about Rex using these words: Rex, has, a, bed. You can use them in any order that makes sense. | on_paper_then_self_check |
-| EX-L02-01-22 | L02-01 | S02 | RUB-S02-WORD | Write these words: ship, chip, dish. | on_paper_then_self_check |
-| EX-L02-01-23 | L02-01 | S02 | RUB-S02-SENT | Write this sentence: She got a fish. | on_paper_then_self_check |
-| EX-L02-02-18 | L02-02 | S02 | RUB-S02-WORD | Write these words: duck, bell, miss. | on_paper_then_self_check |
-| EX-L02-02-19 | L02-02 | S02 | RUB-S02-SENT | Write this sentence: Jack has a pet duck. | on_paper_then_self_check |
+| EX-L01-06-23 | L01-06 | S01 | RUB-S01-WORD | Listen and write. There are 3 words. | on_paper_then_self_check |
+| EX-L01-06-24 | L01-06 | S01 | RUB-S01-SENT | Listen and write the sentence. It has 3 words. | on_paper_then_self_check |
+| EX-L01-07-17 | L01-07 | S01 | RUB-S01-SENT | Listen and write the sentence. It has 4 words. | on_paper_then_self_check |
+| EX-L01-07-18 | L01-07 | S01 | RUB-S01-OWN | Write ONE sentence of your own about Rex. The words in the box can help you. | on_paper_then_self_check |
+| EX-L02-01-22 | L02-01 | S02 | RUB-S02-WORD | Listen and write. There are 3 words. | on_paper_then_self_check |
+| EX-L02-01-23 | L02-01 | S02 | RUB-S02-SENT | Listen and write the sentence. It has 4 words. | on_paper_then_self_check |
+| EX-L02-02-18 | L02-02 | S02 | RUB-S02-WORD | Listen and write. There are 3 words. | on_paper_then_self_check |
+| EX-L02-02-19 | L02-02 | S02 | RUB-S02-SENT | Listen and write the sentence. It has 5 words. | on_paper_then_self_check |
 
 ## Progression of writing skill across the pilot
 - S00: pre-writing strokes, direction on paper, copying lower-case letters from a formation cue.

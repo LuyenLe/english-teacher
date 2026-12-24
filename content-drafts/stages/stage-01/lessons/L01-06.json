@@ -642,7 +642,11 @@
         "play": [
           "AUD-PS-L01-06"
         ],
-        "view": "passage"
+        "view": "passage",
+        "adult": {
+          "en": "The word and ends with two sounds close together: n, d. If it is hard, say a, n, d slowly, then the whole word.",
+          "vi": "Từ and kết thúc bằng hai âm liền nhau: n, d. Nếu con thấy khó, nói chậm a, n, d rồi nói cả từ."
+        }
       }
     },
     {
@@ -742,8 +746,8 @@
   "x_remediation_recommendation": "Wrong on x: replay the new-code block for x (/k/ then /s/). Wrong on y: remind that y says /j/ at the start of a word here. Wrong on tricky words: repeat the tricky-word block.",
   "x_known_gaps": [
     "Letter q is deliberately not taught here ('qu' is a later digraph).",
-    "Missing files: 30 audio, 6 image.",
-    "24 of 24 listening exercises need an adult to read aloud because the sound file is missing.",
+    "Missing files: 16 audio, 6 image.",
+    "11 of 24 listening exercises need an adult to read aloud because the sound file is missing.",
     "Every sound file that exists is a DRAFT machine voice; no person has listened to and approved it."
   ],
   "x_gpc_scope": {

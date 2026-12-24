@@ -534,7 +534,11 @@
         "play": [
           "AUD-PS-L01-02"
         ],
-        "view": "passage"
+        "view": "passage",
+        "adult": {
+          "en": "The word and ends with two sounds close together: n, d. If it is hard, say a, n, d slowly, then the whole word.",
+          "vi": "Từ and kết thúc bằng hai âm liền nhau: n, d. Nếu con thấy khó, nói chậm a, n, d rồi nói cả từ."
+        }
       }
     },
     {
@@ -633,8 +637,8 @@
   "x_remediation_recommendation": "Wrong on sound-letter items: repeat the new-code blocks. Wrong on reading words: replay the blending audio and repeat the worked example.",
   "x_known_gaps": [
     "Passage naturalness limited by the code set (needs human judgement).",
-    "Missing files: 20 audio, 5 image.",
-    "22 of 22 listening exercises need an adult to read aloud because the sound file is missing.",
+    "Missing files: 10 audio, 5 image.",
+    "14 of 22 listening exercises need an adult to read aloud because the sound file is missing.",
     "Every sound file that exists is a DRAFT machine voice; no person has listened to and approved it."
   ],
   "x_gpc_scope": {

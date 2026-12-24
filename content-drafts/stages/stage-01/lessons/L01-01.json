@@ -568,8 +568,8 @@
   "x_remediation_recommendation": "Wrong on sound-letter items: repeat the explanation blocks and the guided listening items. Wrong on blending: repeat the worked example with letter tiles.",
   "x_known_gaps": [
     "Only caption-level reading (five real words); a passage is not possible without breaking naturalness.",
-    "Missing files: 11 audio, 5 image.",
-    "20 of 20 listening exercises need an adult to read aloud because the sound file is missing.",
+    "Missing files: 4 audio, 5 image.",
+    "9 of 20 listening exercises need an adult to read aloud because the sound file is missing.",
     "Every sound file that exists is a DRAFT machine voice; no person has listened to and approved it."
   ],
   "x_gpc_scope": {

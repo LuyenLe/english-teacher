@@ -7,15 +7,15 @@ Draft lessons authored under PO authorization DR-001. **None is approved or publ
 | Lesson | Title | Stage | Blocks | Exercises | Passages | Writing | Audio-dependent exercises | Auto gates A-E |
 |---|---|---|---|---|---|---|---|---|
 | [L00-01](review/lessons/L00-01.md) | Print: pictures, words, and where to start | S00 | 10 | 12 | 0 | 1 | 0 | PASS (automated subset) |
-| [L00-02](review/lessons/L00-02.md) | Letters, words and sentences | S00 | 11 | 15 | 0 | 1 | 0 | PASS (automated subset) |
+| [L00-02](review/lessons/L00-02.md) | Letters, words and sentences | S00 | 11 | 15 | 0 | 1 | 2 | PASS (automated subset) |
 | [L00-03](review/lessons/L00-03.md) | Letter names and shapes: A to M | S00 | 10 | 16 | 0 | 1 | 4 | PASS (automated subset) |
 | [L00-04](review/lessons/L00-04.md) | Letter names and shapes: N to Z, and the alphabet in order | S00 | 10 | 15 | 0 | 1 | 4 | PASS (automated subset) |
-| [L01-01](review/lessons/L01-01.md) | First sounds: s, a, t, p | S01 | 16 | 24 | 1 | 2 | 11 | PASS (automated subset) |
-| [L01-02](review/lessons/L01-02.md) | More sounds: i, n, m, d | S01 | 17 | 25 | 1 | 2 | 12 | PASS (automated subset) |
-| [L01-03](review/lessons/L01-03.md) | More sounds: g, o, c, k | S01 | 17 | 28 | 1 | 3 | 11 | PASS (automated subset) |
-| [L01-04](review/lessons/L01-04.md) | More sounds: e, u, r, h | S01 | 17 | 28 | 1 | 3 | 11 | PASS (automated subset) |
-| [L01-05](review/lessons/L01-05.md) | More sounds: b, f, l, j | S01 | 18 | 28 | 1 | 3 | 13 | PASS (automated subset) |
-| [L01-06](review/lessons/L01-06.md) | More sounds: v, w, y, z, x | S01 | 18 | 29 | 1 | 3 | 15 | PASS (automated subset) |
-| [L01-07](review/lessons/L01-07.md) | s can say /z/; reading sentences and a story (Stage 01 checkpoint) | S01 | 13 | 24 | 1 | 2 | 10 | PASS (automated subset) |
-| [L02-01](review/lessons/L02-01.md) | Two letters, one sound: sh and ch | S02 | 15 | 28 | 1 | 2 | 10 | PASS (automated subset) |
-| [L02-02](review/lessons/L02-02.md) | Double letters at the end: ck, ff, ll, ss, zz | S02 | 17 | 24 | 1 | 2 | 8 | PASS (automated subset) |
+| [L01-01](review/lessons/L01-01.md) | First sounds: s, a, t, p | S01 | 16 | 24 | 1 | 2 | 20 | PASS (automated subset) |
+| [L01-02](review/lessons/L01-02.md) | More sounds: i, n, m, d | S01 | 17 | 25 | 1 | 2 | 22 | PASS (automated subset) |
+| [L01-03](review/lessons/L01-03.md) | More sounds: g, o, c, k | S01 | 17 | 28 | 1 | 3 | 21 | PASS (automated subset) |
+| [L01-04](review/lessons/L01-04.md) | More sounds: e, u, r, h | S01 | 17 | 28 | 1 | 3 | 21 | PASS (automated subset) |
+| [L01-05](review/lessons/L01-05.md) | More sounds: b, f, l, j | S01 | 18 | 28 | 1 | 3 | 23 | PASS (automated subset) |
+| [L01-06](review/lessons/L01-06.md) | More sounds: v, w, y, z, x | S01 | 18 | 29 | 1 | 3 | 24 | PASS (automated subset) |
+| [L01-07](review/lessons/L01-07.md) | The second sound of s; reading sentences and a story (Stage 01 checkpoint) | S01 | 13 | 24 | 1 | 2 | 16 | PASS (automated subset) |
+| [L02-01](review/lessons/L02-01.md) | Two letters, one sound: sh and ch | S02 | 15 | 28 | 1 | 2 | 22 | PASS (automated subset) |
+| [L02-02](review/lessons/L02-02.md) | Double letters at the end: ck, ff, ll, ss, zz | S02 | 17 | 24 | 1 | 2 | 19 | PASS (automated subset) |

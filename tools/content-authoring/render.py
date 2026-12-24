@@ -107,7 +107,7 @@ def render_lesson(L, E, rep):
                 p = m["passage"]
                 s.append(f"> **{p['title']}** ({m['kind']})\n>\n> {p['text']}\n>\n> Scope: {', '.join(p['grapheme_scope'])}. New: {', '.join(p['new_in_this_lesson']) or '-'}. Tricky: {', '.join(p['exception_words']) or '-'}. Words: {p['stats']['word_count']}, sentences: {p['stats']['sentence_count']}.\n")
             if b["asset_refs"]:
-                s.append("Assets (all MISSING): " + ", ".join(f"`{a}`" for a in b["asset_refs"]) + "\n")
+                s.append("Assets (files and status: docs/curriculum/ASSET_MANIFEST.md): " + ", ".join(f"`{a}`" for a in b["asset_refs"]) + "\n")
     wr = [e for e in E if e["type"] == "short_written_response"]
     if wr:
         s.append("## Writing activities: model responses and error guidance\n")
@@ -225,7 +225,7 @@ def main():
             a = analyze_text(p["text"], lid)
             st_ = p["stats"]
             d.append(f"| {lid} | {p['title']} | {b['metadata']['kind']} | {st_['word_count']} | {st_['sentence_count']} | {st_['avg_words_per_sentence']} | {st_['max_phonemes_in_word']} | {int(st_['tricky_ratio']*100)}% | {', '.join(p['new_in_this_lesson']) or '-'} | {', '.join(p['exception_words']) or '-'} | {'PASS' if a['ok'] else 'FAIL'} |")
-            det.append(f"### {lid} - {p['title']} ({b['metadata']['kind']})\n\n> {p['text']}\n\n- Codes used: {', '.join(p['grapheme_scope'])}\n- New in this lesson: {', '.join(p['new_in_this_lesson']) or '-'} (allowed because they are taught at the start of {lid})\n- Exception (tricky) words: {', '.join(p['exception_words']) or '-'}\n- Vocabulary check: all words are in the decodable lexicon (`content-drafts/curriculum-map/lexicon.json`) or are taught tricky words.\n- Author's naturalness self-assessment: {p['x_naturalness_self_assessment']}\n- Human naturalness review: **{p['x_naturalness_review']}**\n- Audio narration: `AUD-PS-{lid}` (MISSING)\n")
+            det.append(f"### {lid} - {p['title']} ({b['metadata']['kind']})\n\n> {p['text']}\n\n- Codes used: {', '.join(p['grapheme_scope'])}\n- New in this lesson: {', '.join(p['new_in_this_lesson']) or '-'} (allowed because they are taught at the start of {lid})\n- Exception (tricky) words: {', '.join(p['exception_words']) or '-'}\n- Vocabulary check: all words are in the decodable lexicon (`content-drafts/curriculum-map/lexicon.json`) or are taught tricky words.\n- Author's naturalness self-assessment: {p['x_naturalness_self_assessment']}\n- Human naturalness review: **{p['x_naturalness_review']}**\n- Audio narration: `AUD-PS-{lid}`\n")
             seg = []
             for w in sorted({x['word'].lower() for x in a['words'] if x['class'] in ('decodable', 'name')}):
                 seg.append(f"{w} = " + "-".join(f"{g}" for g, _ in LEX[w]['pairs']))
@@ -280,13 +280,13 @@ def main():
     write("docs/curriculum/ANSWER_KEYS_AND_RUBRICS.md", "\n".join(r) + "\n")
 
     # --- asset manifest
-    a_ = ["# Asset manifest\n", "**Every asset is MISSING.** No audio or image file exists, no license/source/creator is claimed, and nothing was scraped from any dictionary or website. Rows are *slots* with a recording/drawing brief. Only assets that pass QA with recorded license/source may become reference audio (Spec FR-06/FR-07). Machine source: `content-drafts/assets-manifest/audio.json`, `images.json`.\n"]
+    a_ = ["# Asset manifest\n", "**Nothing is approved.** DRAFT = a file made for this project exists (own drawing, or machine voice from an offline open-licence model) and no person has reviewed it. MISSING = no file: the app says so and an adult reads the line. Nothing was scraped from any dictionary or website. Only assets that pass QA with recorded license/source may become reference audio (Spec FR-06/FR-07). Machine source: `content-drafts/assets-manifest/audio.json`, `images.json`.\n"]
     kinds = {}
     for a in assets:
         kinds.setdefault((a["asset_type"], a["x_kind"]), []).append(a)
     a_.append("| Type | Kind | Count | Status | Brief (first example) |\n|---|---|---|---|---|")
     for (t, k), v in sorted(kinds.items()):
-        a_.append(f"| {t} | {k} | {len(v)} | MISSING | {esc(v[0]['x_script_or_description'][:140])} |")
+        a_.append(f"| {t} | {k} | {len(v)} | {sum(1 for a in v if a['qa_status'] == 'DRAFT')} DRAFT, {sum(1 for a in v if a['qa_status'] == 'MISSING')} MISSING | {esc(v[0]['x_script_or_description'][:140])} |")
     a_.append(f"\nTotal: **{len(assets)}** asset slots ({sum(1 for a in assets if a['asset_type']=='audio')} audio, {sum(1 for a in assets if a['asset_type']=='image')} image).\n")
     a_.append("## Production requirements (PROPOSAL)\n- Voice: one speaker, General American (en-US), clear and not exaggerated; neutral pace; no background noise. Accent variants are accepted for the learner, but the reference recording must be one consistent en-US voice.\n- Phoneme audio: pure sounds with no added 'uh'; stop sounds /p t k b d g/ clipped; continuous sounds /s f l m n r v z/ also provided held ~1.5 s. Needs review by a phonetician or reading specialist.\n- Word audio: one clean take per word, no list intonation. Sentence/passage audio: natural phrasing at a slow, clear pace.\n- Each file needs: asset_id, locale, target text/phoneme, voice, source/creator, license, version, QA status, transcript match (Spec FR-06). Licensing: self-recorded by an identified creator who grants a license, or a vetted open-license source; **no dictionary audio**.\n- Images: static PNG/JPG/SVG/WebP only (Spec FR-07). Illustrations must have no text inside the picture and must support meaning only (not replace decoding). Mouth images need specialist review. Formation images should match the handwriting style the PO chooses.\n")
     a_.append("## Slots by lesson\n\n| Lesson | Audio | Images |\n|---|---|---|")
@@ -305,7 +305,7 @@ def main():
          f"| Lessons authored (DRAFT) | {mt['lessons']} |", f"| Exercises (all with answer key or rubric) | {mt['exercises']} ({mt['exercises_with_key']} with key) |",
          f"| Decodable passages checked by script | {mt['passages']} passages + {mt['captions']} caption = {mt['passages_gpc_ok']} OK of {mt['passages']+mt['captions']} |",
          f"| Writing activities (rubric) | {mt['writing_activities']} |", f"| Exercises needing audio | {mt['requires_audio']} |",
-         f"| Text-only exercises usable for loop testing now | {mt['text_only_testable']} |", f"| Asset slots, all MISSING | {mt['assets_missing']} |",
+         f"| Text-only exercises usable for loop testing now | {mt['text_only_testable']} |", f"| Asset slots without a file | {mt['assets_missing']} of {len(assets)} |",
          f"| Validator errors / warnings | {len(rep['errors'])} / {len(rep['warnings'])} |\n",
          "## Gates per lesson\n\nGate definitions: A curriculum alignment, B literacy accuracy, C instructional quality, D exercise QA, E technical contract, F human review. `PASS_AUTOMATED` means the machine-checkable subset passed; the human parts of A-D are still **pending**. F is `PENDING_HUMAN_REVIEW` for every lesson.\n",
          "| Lesson | A | B | C | D | E | F |\n|---|---|---|---|---|---|---|"]

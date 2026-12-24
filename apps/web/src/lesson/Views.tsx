@@ -155,8 +155,8 @@ function CountWords({ m }: V) {
   return (
     <PathLines layout={m.layout!} path={false}>
       {(w, _l, _i, f) => (
-        <button type="button" className={`wordbtn counted${f < n ? " done" : ""}${f === n ? " now" : ""}`} aria-label={`${t("touch")}: ${w}`} onClick={() => f === n && setN(n + 1)}>
-          <Print>{w}</Print><span className="num" aria-live="polite">{f < n ? f + 1 : ""}</span>
+        <button type="button" className={`wordbtn counted${f < n ? " done" : ""}${f === n ? " now" : ""}`} data-n={f < n ? f + 1 : ""} aria-label={`${t("touch")}: ${w}${f < n ? ` ${f + 1}` : ""}`} onClick={() => f === n && setN(n + 1)}>
+          <Print>{w}</Print>
         </button>
       )}
     </PathLines>

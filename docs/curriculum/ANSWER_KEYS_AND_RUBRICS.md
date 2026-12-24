@@ -24,7 +24,7 @@
 
 **Applies to:** Copying lower-case letters from a formation model  
 **Max points:** 7  
-**Pass proposal:** 7 of 9 per letter group (PROPOSAL) (PROPOSAL - mastery thresholds are an open PO decision, Spec 14)
+**Pass proposal:** 5 of 7 per letter group (PROPOSAL - mastery thresholds are an open PO decision, Spec 14)
 
 | Criterion | Levels (score: descriptor) |
 |---|---|
@@ -58,7 +58,7 @@
 
 **Applies to:** Forming the lower-case letters taught in a Stage 01 lesson  
 **Max points:** 7  
-**Pass proposal:** per letter: 6 of 8 (PROPOSAL) (PROPOSAL - mastery thresholds are an open PO decision, Spec 14)
+**Pass proposal:** per letter: 5 of 7 (PROPOSAL - mastery thresholds are an open PO decision, Spec 14)
 
 | Criterion | Levels (score: descriptor) |
 |---|---|
@@ -75,7 +75,7 @@
 
 **Applies to:** Writing one sentence of your own from a word bank  
 **Max points:** 8  
-**Pass proposal:** 9 of 12 (PROPOSAL) (PROPOSAL - mastery thresholds are an open PO decision, Spec 14)
+**Pass proposal:** 6 of 8 (PROPOSAL - mastery thresholds are an open PO decision, Spec 14)
 
 | Criterion | Levels (score: descriptor) |
 |---|---|
@@ -93,7 +93,7 @@
 
 **Applies to:** Writing a dictated sentence of 3-6 words using taught codes and tricky words  
 **Max points:** 8  
-**Pass proposal:** 8 of 10 (PROPOSAL) (PROPOSAL - mastery thresholds are an open PO decision, Spec 14)
+**Pass proposal:** 6 of 8 (PROPOSAL - mastery thresholds are an open PO decision, Spec 14)
 
 | Criterion | Levels (score: descriptor) |
 |---|---|
@@ -111,7 +111,7 @@
 
 **Applies to:** Writing a dictated CVC word (adult checks; learner self-check allowed)  
 **Max points:** 8  
-**Pass proposal:** 7 of 8 per word (PROPOSAL) (PROPOSAL - mastery thresholds are an open PO decision, Spec 14)
+**Pass proposal:** 7 of 8 per word (PROPOSAL - mastery thresholds are an open PO decision, Spec 14)
 
 | Criterion | Levels (score: descriptor) |
 |---|---|
@@ -128,7 +128,7 @@
 
 **Applies to:** Writing a dictated sentence with digraph words, tricky words and names  
 **Max points:** 11  
-**Pass proposal:** 10 of 13 (PROPOSAL) (PROPOSAL - mastery thresholds are an open PO decision, Spec 14)
+**Pass proposal:** 8 of 11 (PROPOSAL - mastery thresholds are an open PO decision, Spec 14)
 
 | Criterion | Levels (score: descriptor) |
 |---|---|
@@ -147,7 +147,7 @@
 
 **Applies to:** Writing a dictated word that contains a digraph (sh, ch, ck, ff, ll, ss, zz)  
 **Max points:** 8  
-**Pass proposal:** 7 of 8 per word (PROPOSAL) (PROPOSAL - mastery thresholds are an open PO decision, Spec 14)
+**Pass proposal:** 7 of 8 per word (PROPOSAL - mastery thresholds are an open PO decision, Spec 14)
 
 | Criterion | Levels (score: descriptor) |
 |---|---|

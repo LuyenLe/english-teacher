@@ -2,20 +2,22 @@
 
 # Asset manifest
 
-**Every asset is MISSING.** No audio or image file exists, no license/source/creator is claimed, and nothing was scraped from any dictionary or website. Rows are *slots* with a recording/drawing brief. Only assets that pass QA with recorded license/source may become reference audio (Spec FR-06/FR-07). Machine source: `content-drafts/assets-manifest/audio.json`, `images.json`.
+**Nothing is approved.** DRAFT = a file made for this project exists (own drawing, or machine voice from an offline open-licence model) and no person has reviewed it. MISSING = no file: the app says so and an adult reads the line. Nothing was scraped from any dictionary or website. Only assets that pass QA with recorded license/source may become reference audio (Spec FR-06/FR-07). Machine source: `content-drafts/assets-manifest/audio.json`, `images.json`.
 
 | Type | Kind | Count | Status | Brief (first example) |
 |---|---|---|---|---|
-| audio | letter_name | 26 | MISSING | Say the NAME of the letter 'a' (not its sound), once. |
-| audio | passage_narration | 9 | MISSING | Narrate the whole passage at a slow, clear pace: "Pat sat." |
-| audio | phoneme | 33 | MISSING | Say ONLY the sound /æ/ (grapheme 'a'), once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous. |
-| audio | sentence | 9 | MISSING | Read aloud: "The dog sat on a log."  (en-US, natural phrasing, not word-by-word) |
-| audio | word | 85 | MISSING | Say the word 'a' once, clearly, en-US, neutral intonation. |
-| image | illustration | 13 | MISSING | Two printed lines with a green start dot at the left end of each line and arrows showing left-to-right, then down-and-back to the left of th |
-| image | letter_formation | 25 | MISSING | Static stroke-order diagram for lower-case 'a' with numbered arrows and start dot. |
-| image | mouth_position | 33 | MISSING | Static side-view mouth/tongue position for the sound of 'a'. |
+| audio | instruction | 428 | 411 DRAFT, 17 MISSING | Read aloud to the learner, warm and slow, en-US: "Earlier letters come first: C, F, M, R, W." |
+| audio | letter_name | 26 | 22 DRAFT, 4 MISSING | Say the NAME of the letter 'a' (not its sound), once. |
+| audio | passage_narration | 9 | 9 DRAFT, 0 MISSING | Narrate the whole passage at a slow, clear pace: "Pat sat." |
+| audio | phoneme | 26 | 0 DRAFT, 26 MISSING | Say ONLY the sound /æ/, once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous. |
+| audio | sentence | 15 | 14 DRAFT, 1 MISSING | Read aloud: "Can it hop?"  (en-US, natural phrasing, not word-by-word) |
+| audio | word | 90 | 85 DRAFT, 5 MISSING | Say the word 'a' once, clearly, en-US, neutral intonation. Say the weak form /ə/, NOT the letter name. |
+| image | illustration | 9 | 0 DRAFT, 9 MISSING | A child called Pat sitting on a mat |
+| image | letter_formation | 25 | 25 DRAFT, 0 MISSING | Static stroke-order diagram for lower-case 'a' with numbered arrows and start dot. |
+| image | mouth_position | 33 | 0 DRAFT, 33 MISSING | Static side-view mouth/tongue position for the sound of 'a'. |
+| image | object_picture | 54 | 54 DRAFT, 0 MISSING | Simple picture of: bag. No text. |
 
-Total: **233** asset slots (162 audio, 71 image).
+Total: **715** asset slots (594 audio, 121 image).
 
 ## Production requirements (PROPOSAL)
 - Voice: one speaker, General American (en-US), clear and not exaggerated; neutral pace; no background noise. Accent variants are accepted for the learner, but the reference recording must be one consistent en-US voice.
@@ -28,19 +30,19 @@ Total: **233** asset slots (162 audio, 71 image).
 
 | Lesson | Audio | Images |
 |---|---|---|
-| L00-01 | 1 | 3 |
-| L00-02 | 0 | 1 |
-| L00-03 | 13 | 4 |
-| L00-04 | 13 | 4 |
-| L01-01 | 10 | 9 |
-| L01-02 | 16 | 9 |
-| L01-03 | 17 | 9 |
-| L01-04 | 16 | 9 |
-| L01-05 | 18 | 9 |
-| L01-06 | 21 | 11 |
-| L01-07 | 15 | 2 |
-| L02-01 | 14 | 3 |
-| L02-02 | 18 | 6 |
+| L00-01 | 28 | 0 |
+| L00-02 | 34 | 0 |
+| L00-03 | 41 | 4 |
+| L00-04 | 54 | 4 |
+| L01-01 | 64 | 9 |
+| L01-02 | 79 | 9 |
+| L01-03 | 92 | 9 |
+| L01-04 | 92 | 9 |
+| L01-05 | 96 | 9 |
+| L01-06 | 97 | 11 |
+| L01-07 | 86 | 2 |
+| L02-01 | 92 | 3 |
+| L02-02 | 88 | 6 |
 
 (Shared assets, e.g. a phoneme used in several lessons, are counted in each lesson that uses them.)
 

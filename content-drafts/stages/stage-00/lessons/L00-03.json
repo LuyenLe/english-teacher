@@ -317,8 +317,8 @@
   "x_remediation_recommendation": "If 2 or fewer are correct: replay letter-name audio for A-M and repeat the matching exercises with letter cards.",
   "x_known_gaps": [
     "Capital-letter formation is not authored (style undecided).",
-    "Missing files: 13 audio, 0 image.",
-    "4 of 4 listening exercises need an adult to read aloud because the sound file is missing.",
+    "Missing files: 1 audio, 0 image.",
+    "0 of 4 listening exercises need an adult to read aloud because the sound file is missing.",
     "Every sound file that exists is a DRAFT machine voice; no person has listened to and approved it."
   ],
   "x_gpc_scope": {

@@ -86,8 +86,8 @@ test("journey A/B/C: shell -> lesson player -> exercise -> attempt in IndexedDB 
   await page.reload();
   const cont = page.getByRole("region", { name: "Continue learning" });
   await expect(cont).toContainText("PLACEHOLDER lesson A1");
-  await expect(cont).toContainText("Attempts: 3");
-  await expect(cont).toContainText("Mastery state: not evaluated");
+  // Raw attempts are on the review page; the home page only says that nothing is judged.
+  await expect(page.getByText(/Mastery state: not evaluated/)).toBeVisible();
   await cont.getByRole("link").click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("PLACEHOLDER lesson A1");
   expect(external).toEqual([]);
@@ -112,7 +112,8 @@ test("FR-04 stays not implemented and an exercise without link does not create p
   await expect.poll(async () => (await idbDump(page)).attempts.length).toBe(1);
   expect((await idbDump(page)).progress).toHaveLength(0);
   await page.goto("/#/");
-  await expect(page.getByText("No recent lesson yet.")).toBeVisible();
+  // Nothing was started: the home page offers the first lesson of the pathway as a beginning, not as "continue".
+  await expect(page.getByRole("region", { name: "Start learning" })).toContainText("PLACEHOLDER lesson A1");
 });
 
 test("IndexedDB unavailable: warning shown, exercise still works in memory", async ({ page }) => {
@@ -132,9 +133,6 @@ test("malformed URL escape shows not-found and <html lang> follows locale", asyn
   await page.locator("header select").selectOption("vi");
   await expect(page.locator("html")).toHaveAttribute("lang", "vi");
 });
-
-// Known, documented defect (not fixed in TU-07: outside the agreed hardening scope): the exercise-not-found page has no <h1>.
-const KNOWN_AXE = new Set(["/#/exercise/does-not-exist"]);
 
 const ROUTES = [
   "/", "/#/stage/stage-00", "/#/lesson/lesson-synth-a1", "/#/lesson/lesson-synth-a2", "/#/lesson/lesson-synth-a3", "/#/lesson/lesson-synth-b2",
@@ -162,7 +160,7 @@ test("axe (automated only; not a WCAG claim) on every route, en and vi, plus mob
       await page.addScriptTag({ content: axeSource });
       const v = await page.evaluate(async () => (await (window as any).axe.run()).violations.map((x: any) => ({ id: x.id, impact: x.impact, nodes: x.nodes.length })));
       results[`${locale} ${route}`] = v;
-      if (v.length && !(KNOWN_AXE.has(route) && v.every((x: { id: string }) => x.id === "page-has-heading-one"))) problems.push(`${locale} ${route}: ${JSON.stringify(v)}`);
+      if (v.length) problems.push(`${locale} ${route}: ${JSON.stringify(v)}`);
     }
   }
   await page.setViewportSize({ width: 360, height: 700 });

@@ -8,7 +8,7 @@ import { Speaker } from "./Print";
 
 export interface SayLine { text: string; vi: string; audio: string }
 
-export function SayBar({ say, then = [], as: H = "h2" }: { say: SayLine; then?: string[]; as?: "h1" | "h2" }) {
+export function SayBar({ say, then = [], as: H = "h1" }: { say: SayLine; then?: string[]; as?: "h1" | "h2" }) {
   const t = useL();
   const { locale } = useI18n();
   const audio = useAudio();

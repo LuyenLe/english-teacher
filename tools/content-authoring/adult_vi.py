@@ -414,6 +414,7 @@ organisation => sắp xếp ý
 revising => sửa ý
 editing => sửa lỗi
 Can write and edit a short independent piece scored with the Stage 07 rubric [threshold: PO decision]. => Tự viết và sửa một bài ngắn theo bảng tiêu chí của Stage 07.
+The word and ends with two sounds close together: n, d. If it is hard, say a, n, d slowly, then the whole word. => Từ and kết thúc bằng hai âm liền nhau: n, d. Nếu con thấy khó, nói chậm a, n, d rồi nói cả từ.
 """.strip().split("\n"):
     _en, _vi = _line.split(" => ")
     VI[_en] = _vi
