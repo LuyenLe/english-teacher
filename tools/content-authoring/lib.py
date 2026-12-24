@@ -87,8 +87,13 @@ def asset(aid, atype, kind, target, script, description=None, lesson=None):
     return aid
 
 
+def phoneme_id(g, p):
+    """One sound, one recording: c, k and ck share the same file."""
+    return "AUD-PH-" + {"/k/": "k", "/f/": "f", "/l/": "l", "/z/": "z"}.get(p, "s" if g == "ss" else g)
+
+
 def a_phoneme(g, p, lesson):
-    pid = "AUD-PH-" + {"/k/": "k", "/f/": "f", "/l/": "l", "/z/": "z"}.get(p, "s" if g == "ss" else g)
+    pid = phoneme_id(g, p)
     return asset(pid, "audio", "phoneme", f"{p}",
                  f"Say ONLY the sound {p}, once, pure: no added 'uh' vowel. "
                  f"Record a second take held ~1.5 s if the sound is continuous.",

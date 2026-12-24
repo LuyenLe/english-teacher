@@ -1,5 +1,5 @@
 import { validateBundle, ContentBundle } from "../../../../packages/content-schema/src";
-import fixture from "../../../../content/synthetic/pathway-fixture.json";
+import { source } from "./source";
 
 export type LoadResult =
   | { ok: true; bundle: ContentBundle }
@@ -23,4 +23,4 @@ export function loadBundle(input: unknown): LoadResult {
   }
 }
 
-export const loadDefaultBundle = (): LoadResult => loadBundle(fixture);
+export const loadDefaultBundle = (): LoadResult => loadBundle(source.pathway);

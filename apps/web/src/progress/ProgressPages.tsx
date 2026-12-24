@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import type { Attempt, LearnerProgress } from "../../../../packages/content-schema/src/schemas";
+import type { Attempt } from "../../../../packages/content-schema/src/schemas";
 import { exportFileName, exportProgress, toReviewRows } from "../../../../packages/progress/src";
 import { useI18n } from "../i18n/I18nContext";
 import { href } from "../router";
@@ -120,34 +120,5 @@ export function ReviewPage({ knownExercises }: { knownExercises: Set<string> }) 
       )}
       <ExportProgress />
     </>
-  );
-}
-
-/** Resume link on the home page: the lesson with the latest recorded activity. */
-export function ContinueLearning({ title }: { title: (lessonId: string) => string | null }) {
-  const { locale } = useI18n();
-  const s = pgStrings[locale];
-  const [last, setLast] = useState<LearnerProgress | null | undefined>(undefined);
-  useEffect(() => {
-    let live = true;
-    store.service.lastActiveLesson().then((r) => live && setLast(r), () => live && setLast(null));
-    return () => {
-      live = false;
-    };
-  }, []);
-  if (last === undefined) return null;
-  const name = last ? title(last.lesson_id) : null;
-  return (
-    <section aria-labelledby="cont">
-      <h2 id="cont">{s.continue}</h2>
-      {last && name ? (
-        <p>
-          <a href={href.lesson(last.lesson_id)}>{name}</a> ({s.attemptsCount}: {last.attempts}; {s.mastery})
-        </p>
-      ) : (
-        <p role="status">{s.continueNone}</p>
-      )}
-      <LocalOnlyNotice />
-    </section>
   );
 }

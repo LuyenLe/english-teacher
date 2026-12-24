@@ -1,11 +1,12 @@
 // Pure pathway model derived from a validated ContentBundle. No curriculum is hardcoded here:
-// everything shown comes from the bundle. Status rule (FR-01): only "published" can be learned.
+// everything shown comes from the bundle. Status rule (FR-01): only "published" can be learned (the draft preview build differs).
+import { source } from "../content/source";
 import type { ContentBundle } from "../../../../packages/content-schema/src/schemas";
 
 type Stage = ContentBundle["stages"][number];
 type Lesson = ContentBundle["lessons"][number];
 
-export const isLearnable = (s: { status: string }) => s.status === "published";
+export const isLearnable = (s: { status: string }) => source.learnable.includes(s.status);
 
 export function orderedStages(b: ContentBundle): Stage[] {
   return [...b.stages].sort((a, c) => a.order - c.order);

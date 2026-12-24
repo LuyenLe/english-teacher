@@ -10,11 +10,12 @@ sys.path.insert(0, os.path.dirname(__file__))
 import lib
 from lib import *
 from gpc_data import GPCS, TRICKY, PUNCT, LESSON_ORDER
-from gpc_check import lexicon_json
+from gpc_check import lexicon_json, LEX
 from letters import FORMATION
 from letterforms import STROKES
 import stage00, stage01, stage02
 import curriculum_map
+from adult_vi import MISSING
 
 STAGE_DIRS = {"S00": "stage-00", "S01": "stage-01", "S02": "stage-02"}
 
@@ -46,7 +47,8 @@ def main(check=False):
         "punctuation": [{"mark": m, "taught_in": l} for m, l in PUNCT.items()],
         "planned_not_authored": curriculum_map.PLANNED_GPC,
     })
-    put("content-drafts/curriculum-map/lexicon.json", {"status": "draft", "note": "Decodable word bank with grapheme-phoneme segmentation; decodable_from = first lesson in which every code is taught.", "words": lexicon_json()})
+    put("content-drafts/curriculum-map/lexicon.json", {"status": "draft", "note": "Decodable word bank with grapheme-phoneme segmentation; decodable_from = first lesson in which every code is taught.", "words": lexicon_json(),
+        "sound_slots": {w: [{"g": g, "audio": phoneme_id(g, p)} for g, p in x["pairs"]] for w, x in sorted(LEX.items())}})
     put("content-drafts/curriculum-map/letter_formation.json", {"status": "draft", "style": "PROPOSAL: plain vertical print; style is an open PO decision", "lowercase": FORMATION,
         "strokes": {k: {"width": w, "paths": d} for k, (w, d) in STROKES.items()}})
     put("content-drafts/curriculum-map/skill_tags.json", {"skill_tags": {k: v for k, v in sorted(SKILLS.items())}})
@@ -61,6 +63,10 @@ def main(check=False):
     put("content-drafts/assets-manifest/images.json", {"status": "MISSING = no file; DRAFT = own drawing, not approved", "assets": [a for a in assets if a["asset_type"] == "image"]})
     put("content-drafts/rubrics/rubrics.json", {"status": "draft", "rubrics": [RUBRICS[k] for k in sorted(RUBRICS)]})
 
+    for text in sorted(MISSING):
+        print("NO VIETNAMESE LINE:", text)
+    if MISSING:
+        sys.exit(1)
     changed = []
     for rel, text in out.items():
         full = os.path.join(ROOT, rel)

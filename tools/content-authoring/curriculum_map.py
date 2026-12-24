@@ -9,6 +9,7 @@ LABELS used throughout:
 Everything below the one-line Spec description of each stage is PROPOSAL.
 """
 from lib import CURRICULUM_VERSION, AUTHORING_NOTE
+from adult_vi import vi
 
 SPEC_DESC = {  # Spec v1.0 section 2, verbatim
     "S00": "print awareness và nền tảng bảng chữ cái.",
@@ -249,6 +250,9 @@ def stage_entities(lessons):
             "x_spec_description": SPEC_DESC[sid],
             "x_origin": "Stage identity and description from Spec v1.0 section 2; English description is a PROPOSAL (translation).",
             "x_prerequisite_enforcement": "recommended only; Spec section 14 defaults to open stages, no hard locking",
+            "x_description_vi": vi(TITLE_EN[sid]),
+            **{f"x_{k}": [{"en": t, "vi": vi(t)} for t in s[k]] for k in ("outcomes", "skills", "exit_criteria")},
+            "x_planned_lessons": [{"lesson_id": x["lesson_id"], "title": x["title"]} for x in s["lessons"] if x["status"] != "AUTHORED_DRAFT"],
             "x_authored_lesson_ids": authored,
             "x_planned_lesson_count": len(s["lessons"]),
             "x_approval": {"state": "DRAFT", "approved_by": None, "origin": AUTHORING_NOTE},

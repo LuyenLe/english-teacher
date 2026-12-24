@@ -210,6 +210,8 @@ export const ContentBundle = z.strictObject({
   attempts: z.array(Attempt),
   // word -> its letters-for-sounds, each with the audio slot of that sound (no phonetic symbols)
   lexicon: z.record(z.string(), z.array(z.strictObject({ g: NonEmpty, audio: Id }))).optional(),
+  // audio slot without a file -> what the adult has to say instead (the learner never sees this before answering)
+  read_aloud: z.record(Id, Bilingual).optional(),
   letterforms: z.record(z.string(), z.strictObject({ width: z.number(), paths: z.array(NonEmpty), cue: z.string() })).optional(),
 });
 

@@ -12,7 +12,10 @@
     "dev": "vite --config apps/web/vite.config.ts",
     "build": "vite build --config apps/web/vite.config.ts",
     "preview": "vite preview --config apps/web/vite.config.ts",
-    "test:e2e": "playwright test"
+    "test:e2e": "playwright test",
+    "draft:content": "python3 tools/content-authoring/build.py && python3 tools/content-authoring/validate.py",
+    "draft:build": "tsx tools/draft-import/build-bundle.ts && vite build --config tools/draft-import/vite.preview.config.ts",
+    "draft:preview": "vite preview --config tools/draft-import/vite.preview.config.ts"
   },
   "dependencies": {
     "idb": "^8.0.4",

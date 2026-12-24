@@ -326,3 +326,94 @@ def vi(text):
             return out.format(*m.groups())
     MISSING.setdefault(text, None)
     return None
+
+# Stage goals (curriculum map) for the stage pages.
+for _line in """
+Print awareness and alphabet foundations => Làm quen chữ in và bảng chữ cái
+Basic phonics and CVC decoding => Âm của chữ và đọc từ ngắn
+Digraphs and consonant blends => Hai chữ một âm và cụm phụ âm
+Long vowels, silent-e and vowel teams => Nguyên âm dài, e câm và cặp nguyên âm
+R-controlled vowels, diphthongs and syllables => Nguyên âm đi với r, nguyên âm đôi và âm tiết
+Spelling patterns, irregular words and morphology => Quy luật chính tả, từ bất quy tắc và cấu tạo từ
+Reading fluency, vocabulary and comprehension => Đọc trôi chảy, vốn từ và đọc hiểu
+Independent writing, organization and editing => Tự viết, sắp xếp ý và tự sửa bài
+Distinguish print from pictures and know the direction of reading (left to right, top to bottom, return sweep). => Phân biệt chữ in với hình và biết hướng đọc: trái sang phải, trên xuống dưới, hết dòng thì xuống dòng.
+Distinguish a letter, a word and a sentence; recognise . ? ! as sentence-end marks and the capital letter at the start. => Phân biệt chữ cái, từ và câu; nhận ra dấu . ? ! cuối câu và chữ hoa đầu câu.
+Name all 26 letters in capital and lower case and put them in alphabet order. => Gọi tên 26 chữ hoa và chữ thường, xếp đúng thứ tự bảng chữ cái.
+Hear and play with spoken words: rhyme, syllables, first sounds (audio-dependent). => Nghe và chơi với từ nói: vần, âm tiết, âm đầu (cần có âm thanh).
+Make the pre-writing strokes and form lower-case letters in groups with the same starting movement. => Vẽ nét cơ bản và viết chữ thường theo nhóm có cùng nét bắt đầu.
+visual tracking left to right => đưa mắt từ trái sang phải
+letter recognition => nhận ra chữ cái
+letter-name recall => nhớ tên chữ cái
+fine-motor control for strokes => điều khiển nét bút
+Can show where to start reading and which way to go (observed). => Chỉ được chỗ bắt đầu đọc và hướng đọc (người lớn quan sát).
+Can name the letters (capital and lower case) shown in random order [threshold: PO decision]. => Gọi được tên các chữ hoa, chữ thường xuất hiện ngẫu nhiên.
+Can write the lower-case letters needed in Stage 01 with the correct stroke start [threshold: PO decision]. => Viết được các chữ thường cần cho Stage 01, bắt đầu đúng điểm.
+Say the single sound for each of 25 letters (all except q) and the second sound /z/ for s at the end of a word. => Đọc được âm của 25 chữ cái (trừ q) và âm thứ hai của s ở cuối từ.
+Blend sounds left to right to read VC and CVC words accurately. => Ghép âm từ trái sang phải để đọc đúng từ hai, ba âm.
+Segment spoken VC/CVC words into sounds and spell them with the taught letters. => Tách từ nghe được thành từng âm và đánh vần bằng chữ đã học.
+Read the tricky words taught in this stage by sight: a, I, the, to, no, go, he, we, me, be, was. => Đọc được các từ đặc biệt: a, I, the, to, no, go, he, we, me, be, was.
+Read decodable sentences and short passages built only from taught codes and tricky words, and answer literal questions. => Đọc câu và đoạn ngắn chỉ gồm chữ đã học, trả lời câu hỏi về nội dung.
+Write dictated CVC words and short sentences with a capital letter, spaces and an end mark; form lower-case letters legibly. => Nghe viết từ ngắn và câu ngắn có chữ hoa, khoảng trắng, dấu cuối câu; viết chữ thường rõ ràng.
+blending => ghép âm
+segmenting => tách âm
+grapheme-phoneme recall => nhớ âm của chữ
+tricky-word recognition => nhận ra từ đặc biệt
+decoding accuracy => đọc giải mã chính xác
+dictation => nghe viết
+Can read a Stage 01 decodable passage of about 50-70 words with accuracy at a level set by the PO [threshold: PO decision]. => Đọc được một đoạn Stage 01 dài khoảng 50 đến 70 từ.
+Can spell dictated CVC words and a 4-word sentence [threshold: PO decision]. => Nghe và viết được từ ngắn cùng một câu bốn từ.
+Read and spell words with the digraphs sh, ch, th, ck, ff, ll, ss, zz, qu, ng, nk. => Đọc và đánh vần từ có sh, ch, th, ck, ff, ll, ss, zz, qu, ng, nk.
+Read and spell words with adjacent consonants (blends) at the start and end of words (CCVC, CVCC, CCVCC). => Đọc và đánh vần từ có cụm phụ âm ở đầu và cuối từ.
+Read decodable passages of about 80-120 words with accuracy and answer literal and sequencing questions. => Đọc đúng đoạn khoảng 80 đến 120 từ, trả lời câu hỏi nội dung và thứ tự sự việc.
+Write dictated words and sentences that use digraphs and blends, with correct end marks and capitals. => Nghe viết từ và câu có cặp chữ, cụm phụ âm, đúng dấu câu và chữ hoa.
+recognising two-letter codes as one sound => nhận ra hai chữ đọc một âm
+blending 4-5 sounds => ghép 4 đến 5 âm
+segmenting with digraphs/blends => tách âm trong từ có cặp chữ, cụm phụ âm
+reading sentences fluently => đọc câu trôi chảy
+Can read and spell Stage 02 decodable words [threshold: PO decision]. => Đọc và đánh vần được các từ của Stage 02.
+Read and spell long-vowel words with split digraphs (a_e, i_e, o_e, u_e, e_e). => Đọc và đánh vần từ có nguyên âm dài với e câm (a_e, i_e, o_e, u_e, e_e).
+Read and spell common vowel teams (ai, ay, ee, ea, igh, oa, ow, oo, ew, ue) and know that one sound can have several spellings. => Đọc và đánh vần các cặp nguyên âm thường gặp, biết một âm có thể viết nhiều cách.
+Read open syllables and y as a vowel (for example he, go, my). => Đọc âm tiết mở và y làm nguyên âm (ví dụ he, go, my).
+Read passages of about 120-200 words and answer literal and simple inferential questions. => Đọc đoạn khoảng 120 đến 200 từ, trả lời câu hỏi nội dung và suy luận đơn giản.
+recognising vowel-pattern choices => nhận ra các cách viết nguyên âm
+choosing between spellings with guidance => chọn cách viết khi có hướng dẫn
+reading longer connected text => đọc văn bản dài hơn
+Can read and spell Stage 03 decodable words [threshold: PO decision]. => Đọc và đánh vần được các từ của Stage 03.
+Read and spell words with r-controlled vowels (ar, or, er/ir/ur, air, ear) and diphthongs (oi/oy, ou/ow, au/aw). => Đọc và đánh vần từ có nguyên âm đi với r và nguyên âm đôi.
+Name and use syllable types (closed, open, silent-e, vowel team, r-controlled, consonant-le) to read two- and three-syllable words. => Dùng các loại âm tiết để đọc từ hai, ba âm tiết.
+Read passages of about 200-300 words with growing accuracy and ease. => Đọc đoạn khoảng 200 đến 300 từ ngày càng đúng và thoải mái.
+Write words with these patterns in dictated sentences. => Viết các từ này trong câu nghe viết.
+syllable division => chia âm tiết
+decoding multisyllabic words => đọc từ nhiều âm tiết
+choosing spelling by position in word => chọn cách viết theo vị trí trong từ
+Can read and spell Stage 04 words including two-syllable words [threshold: PO decision]. => Đọc và đánh vần được từ của Stage 04, gồm cả từ hai âm tiết.
+Spell using common patterns: doubling, soft c and g, tch/dge, kn/wr/gn, ph, wh. => Đánh vần theo các quy luật: gấp đôi phụ âm, c và g mềm, tch/dge, kn/wr/gn, ph, wh.
+Read and spell inflections and common prefixes/suffixes (-s, -es, -ed, -ing, -er, -est, -ful, -less, -ly, un-, re-). => Đọc và đánh vần các đuôi, tiền tố, hậu tố thường gặp.
+Read and spell high-frequency irregular words and contractions. => Đọc và đánh vần từ bất quy tắc hay gặp và dạng viết tắt.
+Use word parts to read and understand new words. => Dùng thành phần của từ để đọc và hiểu từ mới.
+applying spelling rules => áp dụng quy luật chính tả
+morphological analysis => phân tích cấu tạo từ
+remembering irregular spellings => nhớ cách viết bất quy tắc
+Can read and spell Stage 05 words and word parts [threshold: PO decision]. => Đọc và đánh vần được từ và thành phần từ của Stage 05.
+Read grade-appropriate passages accurately, at a comfortable pace and with phrasing that follows punctuation (prosody). => Đọc đúng, tốc độ thoải mái, ngắt nghỉ theo dấu câu.
+Work out the meaning of unknown words from context and word parts; use words in new contexts. => Đoán nghĩa từ mới qua ngữ cảnh và cấu tạo từ; dùng từ trong tình huống mới.
+Answer literal, sequencing, main-idea and inference questions about narrative and information texts. => Trả lời câu hỏi nội dung, thứ tự, ý chính và suy luận với truyện và bài thông tin.
+Summarise a text in a few sentences. => Tóm tắt bài đọc bằng vài câu.
+fluency (accuracy, rate, prosody) => đọc trôi chảy (đúng, đều, có ngữ điệu)
+vocabulary in context => vốn từ trong ngữ cảnh
+comprehension strategies => cách đọc hiểu
+Can read and understand a Stage 06 level text and summarise it [threshold: PO decision]. => Đọc hiểu và tóm tắt được bài ở mức Stage 06.
+Write complete, expanded sentences with correct capitalisation and punctuation. => Viết câu đầy đủ, mở rộng, đúng chữ hoa và dấu câu.
+Organise a paragraph: topic sentence, supporting details, closing sentence. => Viết đoạn văn: câu chủ đề, chi tiết, câu kết.
+Plan, draft, revise and edit a short piece (narrative, information or opinion). => Lập dàn ý, viết nháp, sửa ý và sửa lỗi một bài ngắn.
+Check and correct spelling, punctuation and grammar in own writing. => Tự soát và sửa chính tả, dấu câu, ngữ pháp.
+sentence composition => đặt câu
+planning => lập dàn ý
+organisation => sắp xếp ý
+revising => sửa ý
+editing => sửa lỗi
+Can write and edit a short independent piece scored with the Stage 07 rubric [threshold: PO decision]. => Tự viết và sửa một bài ngắn theo bảng tiêu chí của Stage 07.
+""".strip().split("\n"):
+    _en, _vi = _line.split(" => ")
+    VI[_en] = _vi

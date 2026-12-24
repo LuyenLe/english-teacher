@@ -5382,5 +5382,3761 @@
       "decodable_from": "L01-06",
       "problems": []
     }
-  ]
+  ],
+  "sound_slots": {
+    "an": [
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "n",
+        "audio": "AUD-PH-n"
+      }
+    ],
+    "and": [
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "n",
+        "audio": "AUD-PH-n"
+      },
+      {
+        "g": "d",
+        "audio": "AUD-PH-d"
+      }
+    ],
+    "as": [
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "s",
+        "audio": "AUD-PH-z"
+      }
+    ],
+    "at": [
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "t",
+        "audio": "AUD-PH-t"
+      }
+    ],
+    "back": [
+      {
+        "g": "b",
+        "audio": "AUD-PH-b"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "ck",
+        "audio": "AUD-PH-k"
+      }
+    ],
+    "bad": [
+      {
+        "g": "b",
+        "audio": "AUD-PH-b"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "d",
+        "audio": "AUD-PH-d"
+      }
+    ],
+    "bag": [
+      {
+        "g": "b",
+        "audio": "AUD-PH-b"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "g",
+        "audio": "AUD-PH-g"
+      }
+    ],
+    "bash": [
+      {
+        "g": "b",
+        "audio": "AUD-PH-b"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "sh",
+        "audio": "AUD-PH-sh"
+      }
+    ],
+    "bat": [
+      {
+        "g": "b",
+        "audio": "AUD-PH-b"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "t",
+        "audio": "AUD-PH-t"
+      }
+    ],
+    "bed": [
+      {
+        "g": "b",
+        "audio": "AUD-PH-b"
+      },
+      {
+        "g": "e",
+        "audio": "AUD-PH-e"
+      },
+      {
+        "g": "d",
+        "audio": "AUD-PH-d"
+      }
+    ],
+    "beg": [
+      {
+        "g": "b",
+        "audio": "AUD-PH-b"
+      },
+      {
+        "g": "e",
+        "audio": "AUD-PH-e"
+      },
+      {
+        "g": "g",
+        "audio": "AUD-PH-g"
+      }
+    ],
+    "bell": [
+      {
+        "g": "b",
+        "audio": "AUD-PH-b"
+      },
+      {
+        "g": "e",
+        "audio": "AUD-PH-e"
+      },
+      {
+        "g": "ll",
+        "audio": "AUD-PH-l"
+      }
+    ],
+    "ben": [
+      {
+        "g": "b",
+        "audio": "AUD-PH-b"
+      },
+      {
+        "g": "e",
+        "audio": "AUD-PH-e"
+      },
+      {
+        "g": "n",
+        "audio": "AUD-PH-n"
+      }
+    ],
+    "bib": [
+      {
+        "g": "b",
+        "audio": "AUD-PH-b"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "b",
+        "audio": "AUD-PH-b"
+      }
+    ],
+    "big": [
+      {
+        "g": "b",
+        "audio": "AUD-PH-b"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "g",
+        "audio": "AUD-PH-g"
+      }
+    ],
+    "bin": [
+      {
+        "g": "b",
+        "audio": "AUD-PH-b"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "n",
+        "audio": "AUD-PH-n"
+      }
+    ],
+    "bit": [
+      {
+        "g": "b",
+        "audio": "AUD-PH-b"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "t",
+        "audio": "AUD-PH-t"
+      }
+    ],
+    "bog": [
+      {
+        "g": "b",
+        "audio": "AUD-PH-b"
+      },
+      {
+        "g": "o",
+        "audio": "AUD-PH-o"
+      },
+      {
+        "g": "g",
+        "audio": "AUD-PH-g"
+      }
+    ],
+    "boss": [
+      {
+        "g": "b",
+        "audio": "AUD-PH-b"
+      },
+      {
+        "g": "o",
+        "audio": "AUD-PH-o"
+      },
+      {
+        "g": "ss",
+        "audio": "AUD-PH-s"
+      }
+    ],
+    "box": [
+      {
+        "g": "b",
+        "audio": "AUD-PH-b"
+      },
+      {
+        "g": "o",
+        "audio": "AUD-PH-o"
+      },
+      {
+        "g": "x",
+        "audio": "AUD-PH-x"
+      }
+    ],
+    "bud": [
+      {
+        "g": "b",
+        "audio": "AUD-PH-b"
+      },
+      {
+        "g": "u",
+        "audio": "AUD-PH-u"
+      },
+      {
+        "g": "d",
+        "audio": "AUD-PH-d"
+      }
+    ],
+    "bug": [
+      {
+        "g": "b",
+        "audio": "AUD-PH-b"
+      },
+      {
+        "g": "u",
+        "audio": "AUD-PH-u"
+      },
+      {
+        "g": "g",
+        "audio": "AUD-PH-g"
+      }
+    ],
+    "bun": [
+      {
+        "g": "b",
+        "audio": "AUD-PH-b"
+      },
+      {
+        "g": "u",
+        "audio": "AUD-PH-u"
+      },
+      {
+        "g": "n",
+        "audio": "AUD-PH-n"
+      }
+    ],
+    "bus": [
+      {
+        "g": "b",
+        "audio": "AUD-PH-b"
+      },
+      {
+        "g": "u",
+        "audio": "AUD-PH-u"
+      },
+      {
+        "g": "s",
+        "audio": "AUD-PH-s"
+      }
+    ],
+    "but": [
+      {
+        "g": "b",
+        "audio": "AUD-PH-b"
+      },
+      {
+        "g": "u",
+        "audio": "AUD-PH-u"
+      },
+      {
+        "g": "t",
+        "audio": "AUD-PH-t"
+      }
+    ],
+    "buzz": [
+      {
+        "g": "b",
+        "audio": "AUD-PH-b"
+      },
+      {
+        "g": "u",
+        "audio": "AUD-PH-u"
+      },
+      {
+        "g": "zz",
+        "audio": "AUD-PH-z"
+      }
+    ],
+    "cab": [
+      {
+        "g": "c",
+        "audio": "AUD-PH-k"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "b",
+        "audio": "AUD-PH-b"
+      }
+    ],
+    "can": [
+      {
+        "g": "c",
+        "audio": "AUD-PH-k"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "n",
+        "audio": "AUD-PH-n"
+      }
+    ],
+    "cap": [
+      {
+        "g": "c",
+        "audio": "AUD-PH-k"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "p",
+        "audio": "AUD-PH-p"
+      }
+    ],
+    "cash": [
+      {
+        "g": "c",
+        "audio": "AUD-PH-k"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "sh",
+        "audio": "AUD-PH-sh"
+      }
+    ],
+    "cat": [
+      {
+        "g": "c",
+        "audio": "AUD-PH-k"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "t",
+        "audio": "AUD-PH-t"
+      }
+    ],
+    "chad": [
+      {
+        "g": "ch",
+        "audio": "AUD-PH-ch"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "d",
+        "audio": "AUD-PH-d"
+      }
+    ],
+    "chap": [
+      {
+        "g": "ch",
+        "audio": "AUD-PH-ch"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "p",
+        "audio": "AUD-PH-p"
+      }
+    ],
+    "chat": [
+      {
+        "g": "ch",
+        "audio": "AUD-PH-ch"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "t",
+        "audio": "AUD-PH-t"
+      }
+    ],
+    "chin": [
+      {
+        "g": "ch",
+        "audio": "AUD-PH-ch"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "n",
+        "audio": "AUD-PH-n"
+      }
+    ],
+    "chip": [
+      {
+        "g": "ch",
+        "audio": "AUD-PH-ch"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "p",
+        "audio": "AUD-PH-p"
+      }
+    ],
+    "chop": [
+      {
+        "g": "ch",
+        "audio": "AUD-PH-ch"
+      },
+      {
+        "g": "o",
+        "audio": "AUD-PH-o"
+      },
+      {
+        "g": "p",
+        "audio": "AUD-PH-p"
+      }
+    ],
+    "chum": [
+      {
+        "g": "ch",
+        "audio": "AUD-PH-ch"
+      },
+      {
+        "g": "u",
+        "audio": "AUD-PH-u"
+      },
+      {
+        "g": "m",
+        "audio": "AUD-PH-m"
+      }
+    ],
+    "cob": [
+      {
+        "g": "c",
+        "audio": "AUD-PH-k"
+      },
+      {
+        "g": "o",
+        "audio": "AUD-PH-o"
+      },
+      {
+        "g": "b",
+        "audio": "AUD-PH-b"
+      }
+    ],
+    "cod": [
+      {
+        "g": "c",
+        "audio": "AUD-PH-k"
+      },
+      {
+        "g": "o",
+        "audio": "AUD-PH-o"
+      },
+      {
+        "g": "d",
+        "audio": "AUD-PH-d"
+      }
+    ],
+    "cog": [
+      {
+        "g": "c",
+        "audio": "AUD-PH-k"
+      },
+      {
+        "g": "o",
+        "audio": "AUD-PH-o"
+      },
+      {
+        "g": "g",
+        "audio": "AUD-PH-g"
+      }
+    ],
+    "cop": [
+      {
+        "g": "c",
+        "audio": "AUD-PH-k"
+      },
+      {
+        "g": "o",
+        "audio": "AUD-PH-o"
+      },
+      {
+        "g": "p",
+        "audio": "AUD-PH-p"
+      }
+    ],
+    "cot": [
+      {
+        "g": "c",
+        "audio": "AUD-PH-k"
+      },
+      {
+        "g": "o",
+        "audio": "AUD-PH-o"
+      },
+      {
+        "g": "t",
+        "audio": "AUD-PH-t"
+      }
+    ],
+    "cub": [
+      {
+        "g": "c",
+        "audio": "AUD-PH-k"
+      },
+      {
+        "g": "u",
+        "audio": "AUD-PH-u"
+      },
+      {
+        "g": "b",
+        "audio": "AUD-PH-b"
+      }
+    ],
+    "cuff": [
+      {
+        "g": "c",
+        "audio": "AUD-PH-k"
+      },
+      {
+        "g": "u",
+        "audio": "AUD-PH-u"
+      },
+      {
+        "g": "ff",
+        "audio": "AUD-PH-f"
+      }
+    ],
+    "cup": [
+      {
+        "g": "c",
+        "audio": "AUD-PH-k"
+      },
+      {
+        "g": "u",
+        "audio": "AUD-PH-u"
+      },
+      {
+        "g": "p",
+        "audio": "AUD-PH-p"
+      }
+    ],
+    "cut": [
+      {
+        "g": "c",
+        "audio": "AUD-PH-k"
+      },
+      {
+        "g": "u",
+        "audio": "AUD-PH-u"
+      },
+      {
+        "g": "t",
+        "audio": "AUD-PH-t"
+      }
+    ],
+    "dad": [
+      {
+        "g": "d",
+        "audio": "AUD-PH-d"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "d",
+        "audio": "AUD-PH-d"
+      }
+    ],
+    "dan": [
+      {
+        "g": "d",
+        "audio": "AUD-PH-d"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "n",
+        "audio": "AUD-PH-n"
+      }
+    ],
+    "dash": [
+      {
+        "g": "d",
+        "audio": "AUD-PH-d"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "sh",
+        "audio": "AUD-PH-sh"
+      }
+    ],
+    "deck": [
+      {
+        "g": "d",
+        "audio": "AUD-PH-d"
+      },
+      {
+        "g": "e",
+        "audio": "AUD-PH-e"
+      },
+      {
+        "g": "ck",
+        "audio": "AUD-PH-k"
+      }
+    ],
+    "den": [
+      {
+        "g": "d",
+        "audio": "AUD-PH-d"
+      },
+      {
+        "g": "e",
+        "audio": "AUD-PH-e"
+      },
+      {
+        "g": "n",
+        "audio": "AUD-PH-n"
+      }
+    ],
+    "did": [
+      {
+        "g": "d",
+        "audio": "AUD-PH-d"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "d",
+        "audio": "AUD-PH-d"
+      }
+    ],
+    "dig": [
+      {
+        "g": "d",
+        "audio": "AUD-PH-d"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "g",
+        "audio": "AUD-PH-g"
+      }
+    ],
+    "dim": [
+      {
+        "g": "d",
+        "audio": "AUD-PH-d"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "m",
+        "audio": "AUD-PH-m"
+      }
+    ],
+    "din": [
+      {
+        "g": "d",
+        "audio": "AUD-PH-d"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "n",
+        "audio": "AUD-PH-n"
+      }
+    ],
+    "dip": [
+      {
+        "g": "d",
+        "audio": "AUD-PH-d"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "p",
+        "audio": "AUD-PH-p"
+      }
+    ],
+    "dish": [
+      {
+        "g": "d",
+        "audio": "AUD-PH-d"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "sh",
+        "audio": "AUD-PH-sh"
+      }
+    ],
+    "dock": [
+      {
+        "g": "d",
+        "audio": "AUD-PH-d"
+      },
+      {
+        "g": "o",
+        "audio": "AUD-PH-o"
+      },
+      {
+        "g": "ck",
+        "audio": "AUD-PH-k"
+      }
+    ],
+    "dog": [
+      {
+        "g": "d",
+        "audio": "AUD-PH-d"
+      },
+      {
+        "g": "o",
+        "audio": "AUD-PH-o"
+      },
+      {
+        "g": "g",
+        "audio": "AUD-PH-g"
+      }
+    ],
+    "doll": [
+      {
+        "g": "d",
+        "audio": "AUD-PH-d"
+      },
+      {
+        "g": "o",
+        "audio": "AUD-PH-o"
+      },
+      {
+        "g": "ll",
+        "audio": "AUD-PH-l"
+      }
+    ],
+    "dot": [
+      {
+        "g": "d",
+        "audio": "AUD-PH-d"
+      },
+      {
+        "g": "o",
+        "audio": "AUD-PH-o"
+      },
+      {
+        "g": "t",
+        "audio": "AUD-PH-t"
+      }
+    ],
+    "duck": [
+      {
+        "g": "d",
+        "audio": "AUD-PH-d"
+      },
+      {
+        "g": "u",
+        "audio": "AUD-PH-u"
+      },
+      {
+        "g": "ck",
+        "audio": "AUD-PH-k"
+      }
+    ],
+    "dug": [
+      {
+        "g": "d",
+        "audio": "AUD-PH-d"
+      },
+      {
+        "g": "u",
+        "audio": "AUD-PH-u"
+      },
+      {
+        "g": "g",
+        "audio": "AUD-PH-g"
+      }
+    ],
+    "dull": [
+      {
+        "g": "d",
+        "audio": "AUD-PH-d"
+      },
+      {
+        "g": "u",
+        "audio": "AUD-PH-u"
+      },
+      {
+        "g": "ll",
+        "audio": "AUD-PH-l"
+      }
+    ],
+    "fan": [
+      {
+        "g": "f",
+        "audio": "AUD-PH-f"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "n",
+        "audio": "AUD-PH-n"
+      }
+    ],
+    "fat": [
+      {
+        "g": "f",
+        "audio": "AUD-PH-f"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "t",
+        "audio": "AUD-PH-t"
+      }
+    ],
+    "fax": [
+      {
+        "g": "f",
+        "audio": "AUD-PH-f"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "x",
+        "audio": "AUD-PH-x"
+      }
+    ],
+    "fed": [
+      {
+        "g": "f",
+        "audio": "AUD-PH-f"
+      },
+      {
+        "g": "e",
+        "audio": "AUD-PH-e"
+      },
+      {
+        "g": "d",
+        "audio": "AUD-PH-d"
+      }
+    ],
+    "fell": [
+      {
+        "g": "f",
+        "audio": "AUD-PH-f"
+      },
+      {
+        "g": "e",
+        "audio": "AUD-PH-e"
+      },
+      {
+        "g": "ll",
+        "audio": "AUD-PH-l"
+      }
+    ],
+    "fig": [
+      {
+        "g": "f",
+        "audio": "AUD-PH-f"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "g",
+        "audio": "AUD-PH-g"
+      }
+    ],
+    "fill": [
+      {
+        "g": "f",
+        "audio": "AUD-PH-f"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "ll",
+        "audio": "AUD-PH-l"
+      }
+    ],
+    "fin": [
+      {
+        "g": "f",
+        "audio": "AUD-PH-f"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "n",
+        "audio": "AUD-PH-n"
+      }
+    ],
+    "fish": [
+      {
+        "g": "f",
+        "audio": "AUD-PH-f"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "sh",
+        "audio": "AUD-PH-sh"
+      }
+    ],
+    "fit": [
+      {
+        "g": "f",
+        "audio": "AUD-PH-f"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "t",
+        "audio": "AUD-PH-t"
+      }
+    ],
+    "fix": [
+      {
+        "g": "f",
+        "audio": "AUD-PH-f"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "x",
+        "audio": "AUD-PH-x"
+      }
+    ],
+    "fizz": [
+      {
+        "g": "f",
+        "audio": "AUD-PH-f"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "zz",
+        "audio": "AUD-PH-z"
+      }
+    ],
+    "fog": [
+      {
+        "g": "f",
+        "audio": "AUD-PH-f"
+      },
+      {
+        "g": "o",
+        "audio": "AUD-PH-o"
+      },
+      {
+        "g": "g",
+        "audio": "AUD-PH-g"
+      }
+    ],
+    "fox": [
+      {
+        "g": "f",
+        "audio": "AUD-PH-f"
+      },
+      {
+        "g": "o",
+        "audio": "AUD-PH-o"
+      },
+      {
+        "g": "x",
+        "audio": "AUD-PH-x"
+      }
+    ],
+    "fun": [
+      {
+        "g": "f",
+        "audio": "AUD-PH-f"
+      },
+      {
+        "g": "u",
+        "audio": "AUD-PH-u"
+      },
+      {
+        "g": "n",
+        "audio": "AUD-PH-n"
+      }
+    ],
+    "fuss": [
+      {
+        "g": "f",
+        "audio": "AUD-PH-f"
+      },
+      {
+        "g": "u",
+        "audio": "AUD-PH-u"
+      },
+      {
+        "g": "ss",
+        "audio": "AUD-PH-s"
+      }
+    ],
+    "gap": [
+      {
+        "g": "g",
+        "audio": "AUD-PH-g"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "p",
+        "audio": "AUD-PH-p"
+      }
+    ],
+    "gas": [
+      {
+        "g": "g",
+        "audio": "AUD-PH-g"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "s",
+        "audio": "AUD-PH-s"
+      }
+    ],
+    "get": [
+      {
+        "g": "g",
+        "audio": "AUD-PH-g"
+      },
+      {
+        "g": "e",
+        "audio": "AUD-PH-e"
+      },
+      {
+        "g": "t",
+        "audio": "AUD-PH-t"
+      }
+    ],
+    "got": [
+      {
+        "g": "g",
+        "audio": "AUD-PH-g"
+      },
+      {
+        "g": "o",
+        "audio": "AUD-PH-o"
+      },
+      {
+        "g": "t",
+        "audio": "AUD-PH-t"
+      }
+    ],
+    "gull": [
+      {
+        "g": "g",
+        "audio": "AUD-PH-g"
+      },
+      {
+        "g": "u",
+        "audio": "AUD-PH-u"
+      },
+      {
+        "g": "ll",
+        "audio": "AUD-PH-l"
+      }
+    ],
+    "gum": [
+      {
+        "g": "g",
+        "audio": "AUD-PH-g"
+      },
+      {
+        "g": "u",
+        "audio": "AUD-PH-u"
+      },
+      {
+        "g": "m",
+        "audio": "AUD-PH-m"
+      }
+    ],
+    "gun": [
+      {
+        "g": "g",
+        "audio": "AUD-PH-g"
+      },
+      {
+        "g": "u",
+        "audio": "AUD-PH-u"
+      },
+      {
+        "g": "n",
+        "audio": "AUD-PH-n"
+      }
+    ],
+    "had": [
+      {
+        "g": "h",
+        "audio": "AUD-PH-h"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "d",
+        "audio": "AUD-PH-d"
+      }
+    ],
+    "ham": [
+      {
+        "g": "h",
+        "audio": "AUD-PH-h"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "m",
+        "audio": "AUD-PH-m"
+      }
+    ],
+    "has": [
+      {
+        "g": "h",
+        "audio": "AUD-PH-h"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "s",
+        "audio": "AUD-PH-z"
+      }
+    ],
+    "hat": [
+      {
+        "g": "h",
+        "audio": "AUD-PH-h"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "t",
+        "audio": "AUD-PH-t"
+      }
+    ],
+    "hen": [
+      {
+        "g": "h",
+        "audio": "AUD-PH-h"
+      },
+      {
+        "g": "e",
+        "audio": "AUD-PH-e"
+      },
+      {
+        "g": "n",
+        "audio": "AUD-PH-n"
+      }
+    ],
+    "hid": [
+      {
+        "g": "h",
+        "audio": "AUD-PH-h"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "d",
+        "audio": "AUD-PH-d"
+      }
+    ],
+    "hill": [
+      {
+        "g": "h",
+        "audio": "AUD-PH-h"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "ll",
+        "audio": "AUD-PH-l"
+      }
+    ],
+    "him": [
+      {
+        "g": "h",
+        "audio": "AUD-PH-h"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "m",
+        "audio": "AUD-PH-m"
+      }
+    ],
+    "hip": [
+      {
+        "g": "h",
+        "audio": "AUD-PH-h"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "p",
+        "audio": "AUD-PH-p"
+      }
+    ],
+    "his": [
+      {
+        "g": "h",
+        "audio": "AUD-PH-h"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "s",
+        "audio": "AUD-PH-z"
+      }
+    ],
+    "hiss": [
+      {
+        "g": "h",
+        "audio": "AUD-PH-h"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "ss",
+        "audio": "AUD-PH-s"
+      }
+    ],
+    "hit": [
+      {
+        "g": "h",
+        "audio": "AUD-PH-h"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "t",
+        "audio": "AUD-PH-t"
+      }
+    ],
+    "hop": [
+      {
+        "g": "h",
+        "audio": "AUD-PH-h"
+      },
+      {
+        "g": "o",
+        "audio": "AUD-PH-o"
+      },
+      {
+        "g": "p",
+        "audio": "AUD-PH-p"
+      }
+    ],
+    "hot": [
+      {
+        "g": "h",
+        "audio": "AUD-PH-h"
+      },
+      {
+        "g": "o",
+        "audio": "AUD-PH-o"
+      },
+      {
+        "g": "t",
+        "audio": "AUD-PH-t"
+      }
+    ],
+    "huff": [
+      {
+        "g": "h",
+        "audio": "AUD-PH-h"
+      },
+      {
+        "g": "u",
+        "audio": "AUD-PH-u"
+      },
+      {
+        "g": "ff",
+        "audio": "AUD-PH-f"
+      }
+    ],
+    "hug": [
+      {
+        "g": "h",
+        "audio": "AUD-PH-h"
+      },
+      {
+        "g": "u",
+        "audio": "AUD-PH-u"
+      },
+      {
+        "g": "g",
+        "audio": "AUD-PH-g"
+      }
+    ],
+    "hull": [
+      {
+        "g": "h",
+        "audio": "AUD-PH-h"
+      },
+      {
+        "g": "u",
+        "audio": "AUD-PH-u"
+      },
+      {
+        "g": "ll",
+        "audio": "AUD-PH-l"
+      }
+    ],
+    "hum": [
+      {
+        "g": "h",
+        "audio": "AUD-PH-h"
+      },
+      {
+        "g": "u",
+        "audio": "AUD-PH-u"
+      },
+      {
+        "g": "m",
+        "audio": "AUD-PH-m"
+      }
+    ],
+    "hush": [
+      {
+        "g": "h",
+        "audio": "AUD-PH-h"
+      },
+      {
+        "g": "u",
+        "audio": "AUD-PH-u"
+      },
+      {
+        "g": "sh",
+        "audio": "AUD-PH-sh"
+      }
+    ],
+    "hut": [
+      {
+        "g": "h",
+        "audio": "AUD-PH-h"
+      },
+      {
+        "g": "u",
+        "audio": "AUD-PH-u"
+      },
+      {
+        "g": "t",
+        "audio": "AUD-PH-t"
+      }
+    ],
+    "in": [
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "n",
+        "audio": "AUD-PH-n"
+      }
+    ],
+    "is": [
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "s",
+        "audio": "AUD-PH-z"
+      }
+    ],
+    "it": [
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "t",
+        "audio": "AUD-PH-t"
+      }
+    ],
+    "jab": [
+      {
+        "g": "j",
+        "audio": "AUD-PH-j"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "b",
+        "audio": "AUD-PH-b"
+      }
+    ],
+    "jack": [
+      {
+        "g": "j",
+        "audio": "AUD-PH-j"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "ck",
+        "audio": "AUD-PH-k"
+      }
+    ],
+    "jam": [
+      {
+        "g": "j",
+        "audio": "AUD-PH-j"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "m",
+        "audio": "AUD-PH-m"
+      }
+    ],
+    "jazz": [
+      {
+        "g": "j",
+        "audio": "AUD-PH-j"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "zz",
+        "audio": "AUD-PH-z"
+      }
+    ],
+    "jen": [
+      {
+        "g": "j",
+        "audio": "AUD-PH-j"
+      },
+      {
+        "g": "e",
+        "audio": "AUD-PH-e"
+      },
+      {
+        "g": "n",
+        "audio": "AUD-PH-n"
+      }
+    ],
+    "jess": [
+      {
+        "g": "j",
+        "audio": "AUD-PH-j"
+      },
+      {
+        "g": "e",
+        "audio": "AUD-PH-e"
+      },
+      {
+        "g": "ss",
+        "audio": "AUD-PH-s"
+      }
+    ],
+    "jet": [
+      {
+        "g": "j",
+        "audio": "AUD-PH-j"
+      },
+      {
+        "g": "e",
+        "audio": "AUD-PH-e"
+      },
+      {
+        "g": "t",
+        "audio": "AUD-PH-t"
+      }
+    ],
+    "jig": [
+      {
+        "g": "j",
+        "audio": "AUD-PH-j"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "g",
+        "audio": "AUD-PH-g"
+      }
+    ],
+    "jim": [
+      {
+        "g": "j",
+        "audio": "AUD-PH-j"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "m",
+        "audio": "AUD-PH-m"
+      }
+    ],
+    "job": [
+      {
+        "g": "j",
+        "audio": "AUD-PH-j"
+      },
+      {
+        "g": "o",
+        "audio": "AUD-PH-o"
+      },
+      {
+        "g": "b",
+        "audio": "AUD-PH-b"
+      }
+    ],
+    "jog": [
+      {
+        "g": "j",
+        "audio": "AUD-PH-j"
+      },
+      {
+        "g": "o",
+        "audio": "AUD-PH-o"
+      },
+      {
+        "g": "g",
+        "audio": "AUD-PH-g"
+      }
+    ],
+    "jot": [
+      {
+        "g": "j",
+        "audio": "AUD-PH-j"
+      },
+      {
+        "g": "o",
+        "audio": "AUD-PH-o"
+      },
+      {
+        "g": "t",
+        "audio": "AUD-PH-t"
+      }
+    ],
+    "jug": [
+      {
+        "g": "j",
+        "audio": "AUD-PH-j"
+      },
+      {
+        "g": "u",
+        "audio": "AUD-PH-u"
+      },
+      {
+        "g": "g",
+        "audio": "AUD-PH-g"
+      }
+    ],
+    "keg": [
+      {
+        "g": "k",
+        "audio": "AUD-PH-k"
+      },
+      {
+        "g": "e",
+        "audio": "AUD-PH-e"
+      },
+      {
+        "g": "g",
+        "audio": "AUD-PH-g"
+      }
+    ],
+    "kick": [
+      {
+        "g": "k",
+        "audio": "AUD-PH-k"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "ck",
+        "audio": "AUD-PH-k"
+      }
+    ],
+    "kid": [
+      {
+        "g": "k",
+        "audio": "AUD-PH-k"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "d",
+        "audio": "AUD-PH-d"
+      }
+    ],
+    "kin": [
+      {
+        "g": "k",
+        "audio": "AUD-PH-k"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "n",
+        "audio": "AUD-PH-n"
+      }
+    ],
+    "kiss": [
+      {
+        "g": "k",
+        "audio": "AUD-PH-k"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "ss",
+        "audio": "AUD-PH-s"
+      }
+    ],
+    "kit": [
+      {
+        "g": "k",
+        "audio": "AUD-PH-k"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "t",
+        "audio": "AUD-PH-t"
+      }
+    ],
+    "lab": [
+      {
+        "g": "l",
+        "audio": "AUD-PH-l"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "b",
+        "audio": "AUD-PH-b"
+      }
+    ],
+    "lad": [
+      {
+        "g": "l",
+        "audio": "AUD-PH-l"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "d",
+        "audio": "AUD-PH-d"
+      }
+    ],
+    "lag": [
+      {
+        "g": "l",
+        "audio": "AUD-PH-l"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "g",
+        "audio": "AUD-PH-g"
+      }
+    ],
+    "lap": [
+      {
+        "g": "l",
+        "audio": "AUD-PH-l"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "p",
+        "audio": "AUD-PH-p"
+      }
+    ],
+    "leg": [
+      {
+        "g": "l",
+        "audio": "AUD-PH-l"
+      },
+      {
+        "g": "e",
+        "audio": "AUD-PH-e"
+      },
+      {
+        "g": "g",
+        "audio": "AUD-PH-g"
+      }
+    ],
+    "less": [
+      {
+        "g": "l",
+        "audio": "AUD-PH-l"
+      },
+      {
+        "g": "e",
+        "audio": "AUD-PH-e"
+      },
+      {
+        "g": "ss",
+        "audio": "AUD-PH-s"
+      }
+    ],
+    "let": [
+      {
+        "g": "l",
+        "audio": "AUD-PH-l"
+      },
+      {
+        "g": "e",
+        "audio": "AUD-PH-e"
+      },
+      {
+        "g": "t",
+        "audio": "AUD-PH-t"
+      }
+    ],
+    "lid": [
+      {
+        "g": "l",
+        "audio": "AUD-PH-l"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "d",
+        "audio": "AUD-PH-d"
+      }
+    ],
+    "lip": [
+      {
+        "g": "l",
+        "audio": "AUD-PH-l"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "p",
+        "audio": "AUD-PH-p"
+      }
+    ],
+    "lit": [
+      {
+        "g": "l",
+        "audio": "AUD-PH-l"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "t",
+        "audio": "AUD-PH-t"
+      }
+    ],
+    "lock": [
+      {
+        "g": "l",
+        "audio": "AUD-PH-l"
+      },
+      {
+        "g": "o",
+        "audio": "AUD-PH-o"
+      },
+      {
+        "g": "ck",
+        "audio": "AUD-PH-k"
+      }
+    ],
+    "log": [
+      {
+        "g": "l",
+        "audio": "AUD-PH-l"
+      },
+      {
+        "g": "o",
+        "audio": "AUD-PH-o"
+      },
+      {
+        "g": "g",
+        "audio": "AUD-PH-g"
+      }
+    ],
+    "loss": [
+      {
+        "g": "l",
+        "audio": "AUD-PH-l"
+      },
+      {
+        "g": "o",
+        "audio": "AUD-PH-o"
+      },
+      {
+        "g": "ss",
+        "audio": "AUD-PH-s"
+      }
+    ],
+    "lot": [
+      {
+        "g": "l",
+        "audio": "AUD-PH-l"
+      },
+      {
+        "g": "o",
+        "audio": "AUD-PH-o"
+      },
+      {
+        "g": "t",
+        "audio": "AUD-PH-t"
+      }
+    ],
+    "luck": [
+      {
+        "g": "l",
+        "audio": "AUD-PH-l"
+      },
+      {
+        "g": "u",
+        "audio": "AUD-PH-u"
+      },
+      {
+        "g": "ck",
+        "audio": "AUD-PH-k"
+      }
+    ],
+    "mad": [
+      {
+        "g": "m",
+        "audio": "AUD-PH-m"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "d",
+        "audio": "AUD-PH-d"
+      }
+    ],
+    "man": [
+      {
+        "g": "m",
+        "audio": "AUD-PH-m"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "n",
+        "audio": "AUD-PH-n"
+      }
+    ],
+    "map": [
+      {
+        "g": "m",
+        "audio": "AUD-PH-m"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "p",
+        "audio": "AUD-PH-p"
+      }
+    ],
+    "mash": [
+      {
+        "g": "m",
+        "audio": "AUD-PH-m"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "sh",
+        "audio": "AUD-PH-sh"
+      }
+    ],
+    "mass": [
+      {
+        "g": "m",
+        "audio": "AUD-PH-m"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "ss",
+        "audio": "AUD-PH-s"
+      }
+    ],
+    "mat": [
+      {
+        "g": "m",
+        "audio": "AUD-PH-m"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "t",
+        "audio": "AUD-PH-t"
+      }
+    ],
+    "men": [
+      {
+        "g": "m",
+        "audio": "AUD-PH-m"
+      },
+      {
+        "g": "e",
+        "audio": "AUD-PH-e"
+      },
+      {
+        "g": "n",
+        "audio": "AUD-PH-n"
+      }
+    ],
+    "mess": [
+      {
+        "g": "m",
+        "audio": "AUD-PH-m"
+      },
+      {
+        "g": "e",
+        "audio": "AUD-PH-e"
+      },
+      {
+        "g": "ss",
+        "audio": "AUD-PH-s"
+      }
+    ],
+    "mill": [
+      {
+        "g": "m",
+        "audio": "AUD-PH-m"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "ll",
+        "audio": "AUD-PH-l"
+      }
+    ],
+    "miss": [
+      {
+        "g": "m",
+        "audio": "AUD-PH-m"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "ss",
+        "audio": "AUD-PH-s"
+      }
+    ],
+    "mix": [
+      {
+        "g": "m",
+        "audio": "AUD-PH-m"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "x",
+        "audio": "AUD-PH-x"
+      }
+    ],
+    "mom": [
+      {
+        "g": "m",
+        "audio": "AUD-PH-m"
+      },
+      {
+        "g": "o",
+        "audio": "AUD-PH-o"
+      },
+      {
+        "g": "m",
+        "audio": "AUD-PH-m"
+      }
+    ],
+    "mop": [
+      {
+        "g": "m",
+        "audio": "AUD-PH-m"
+      },
+      {
+        "g": "o",
+        "audio": "AUD-PH-o"
+      },
+      {
+        "g": "p",
+        "audio": "AUD-PH-p"
+      }
+    ],
+    "moss": [
+      {
+        "g": "m",
+        "audio": "AUD-PH-m"
+      },
+      {
+        "g": "o",
+        "audio": "AUD-PH-o"
+      },
+      {
+        "g": "ss",
+        "audio": "AUD-PH-s"
+      }
+    ],
+    "much": [
+      {
+        "g": "m",
+        "audio": "AUD-PH-m"
+      },
+      {
+        "g": "u",
+        "audio": "AUD-PH-u"
+      },
+      {
+        "g": "ch",
+        "audio": "AUD-PH-ch"
+      }
+    ],
+    "mud": [
+      {
+        "g": "m",
+        "audio": "AUD-PH-m"
+      },
+      {
+        "g": "u",
+        "audio": "AUD-PH-u"
+      },
+      {
+        "g": "d",
+        "audio": "AUD-PH-d"
+      }
+    ],
+    "mug": [
+      {
+        "g": "m",
+        "audio": "AUD-PH-m"
+      },
+      {
+        "g": "u",
+        "audio": "AUD-PH-u"
+      },
+      {
+        "g": "g",
+        "audio": "AUD-PH-g"
+      }
+    ],
+    "nap": [
+      {
+        "g": "n",
+        "audio": "AUD-PH-n"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "p",
+        "audio": "AUD-PH-p"
+      }
+    ],
+    "nat": [
+      {
+        "g": "n",
+        "audio": "AUD-PH-n"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "t",
+        "audio": "AUD-PH-t"
+      }
+    ],
+    "neck": [
+      {
+        "g": "n",
+        "audio": "AUD-PH-n"
+      },
+      {
+        "g": "e",
+        "audio": "AUD-PH-e"
+      },
+      {
+        "g": "ck",
+        "audio": "AUD-PH-k"
+      }
+    ],
+    "net": [
+      {
+        "g": "n",
+        "audio": "AUD-PH-n"
+      },
+      {
+        "g": "e",
+        "audio": "AUD-PH-e"
+      },
+      {
+        "g": "t",
+        "audio": "AUD-PH-t"
+      }
+    ],
+    "nip": [
+      {
+        "g": "n",
+        "audio": "AUD-PH-n"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "p",
+        "audio": "AUD-PH-p"
+      }
+    ],
+    "nod": [
+      {
+        "g": "n",
+        "audio": "AUD-PH-n"
+      },
+      {
+        "g": "o",
+        "audio": "AUD-PH-o"
+      },
+      {
+        "g": "d",
+        "audio": "AUD-PH-d"
+      }
+    ],
+    "not": [
+      {
+        "g": "n",
+        "audio": "AUD-PH-n"
+      },
+      {
+        "g": "o",
+        "audio": "AUD-PH-o"
+      },
+      {
+        "g": "t",
+        "audio": "AUD-PH-t"
+      }
+    ],
+    "nut": [
+      {
+        "g": "n",
+        "audio": "AUD-PH-n"
+      },
+      {
+        "g": "u",
+        "audio": "AUD-PH-u"
+      },
+      {
+        "g": "t",
+        "audio": "AUD-PH-t"
+      }
+    ],
+    "off": [
+      {
+        "g": "o",
+        "audio": "AUD-PH-o"
+      },
+      {
+        "g": "ff",
+        "audio": "AUD-PH-f"
+      }
+    ],
+    "on": [
+      {
+        "g": "o",
+        "audio": "AUD-PH-o"
+      },
+      {
+        "g": "n",
+        "audio": "AUD-PH-n"
+      }
+    ],
+    "pack": [
+      {
+        "g": "p",
+        "audio": "AUD-PH-p"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "ck",
+        "audio": "AUD-PH-k"
+      }
+    ],
+    "pad": [
+      {
+        "g": "p",
+        "audio": "AUD-PH-p"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "d",
+        "audio": "AUD-PH-d"
+      }
+    ],
+    "pam": [
+      {
+        "g": "p",
+        "audio": "AUD-PH-p"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "m",
+        "audio": "AUD-PH-m"
+      }
+    ],
+    "pan": [
+      {
+        "g": "p",
+        "audio": "AUD-PH-p"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "n",
+        "audio": "AUD-PH-n"
+      }
+    ],
+    "pass": [
+      {
+        "g": "p",
+        "audio": "AUD-PH-p"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "ss",
+        "audio": "AUD-PH-s"
+      }
+    ],
+    "pat": [
+      {
+        "g": "p",
+        "audio": "AUD-PH-p"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "t",
+        "audio": "AUD-PH-t"
+      }
+    ],
+    "peg": [
+      {
+        "g": "p",
+        "audio": "AUD-PH-p"
+      },
+      {
+        "g": "e",
+        "audio": "AUD-PH-e"
+      },
+      {
+        "g": "g",
+        "audio": "AUD-PH-g"
+      }
+    ],
+    "pen": [
+      {
+        "g": "p",
+        "audio": "AUD-PH-p"
+      },
+      {
+        "g": "e",
+        "audio": "AUD-PH-e"
+      },
+      {
+        "g": "n",
+        "audio": "AUD-PH-n"
+      }
+    ],
+    "pet": [
+      {
+        "g": "p",
+        "audio": "AUD-PH-p"
+      },
+      {
+        "g": "e",
+        "audio": "AUD-PH-e"
+      },
+      {
+        "g": "t",
+        "audio": "AUD-PH-t"
+      }
+    ],
+    "pick": [
+      {
+        "g": "p",
+        "audio": "AUD-PH-p"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "ck",
+        "audio": "AUD-PH-k"
+      }
+    ],
+    "pig": [
+      {
+        "g": "p",
+        "audio": "AUD-PH-p"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "g",
+        "audio": "AUD-PH-g"
+      }
+    ],
+    "pill": [
+      {
+        "g": "p",
+        "audio": "AUD-PH-p"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "ll",
+        "audio": "AUD-PH-l"
+      }
+    ],
+    "pin": [
+      {
+        "g": "p",
+        "audio": "AUD-PH-p"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "n",
+        "audio": "AUD-PH-n"
+      }
+    ],
+    "pit": [
+      {
+        "g": "p",
+        "audio": "AUD-PH-p"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "t",
+        "audio": "AUD-PH-t"
+      }
+    ],
+    "pod": [
+      {
+        "g": "p",
+        "audio": "AUD-PH-p"
+      },
+      {
+        "g": "o",
+        "audio": "AUD-PH-o"
+      },
+      {
+        "g": "d",
+        "audio": "AUD-PH-d"
+      }
+    ],
+    "pop": [
+      {
+        "g": "p",
+        "audio": "AUD-PH-p"
+      },
+      {
+        "g": "o",
+        "audio": "AUD-PH-o"
+      },
+      {
+        "g": "p",
+        "audio": "AUD-PH-p"
+      }
+    ],
+    "pot": [
+      {
+        "g": "p",
+        "audio": "AUD-PH-p"
+      },
+      {
+        "g": "o",
+        "audio": "AUD-PH-o"
+      },
+      {
+        "g": "t",
+        "audio": "AUD-PH-t"
+      }
+    ],
+    "puff": [
+      {
+        "g": "p",
+        "audio": "AUD-PH-p"
+      },
+      {
+        "g": "u",
+        "audio": "AUD-PH-u"
+      },
+      {
+        "g": "ff",
+        "audio": "AUD-PH-f"
+      }
+    ],
+    "pup": [
+      {
+        "g": "p",
+        "audio": "AUD-PH-p"
+      },
+      {
+        "g": "u",
+        "audio": "AUD-PH-u"
+      },
+      {
+        "g": "p",
+        "audio": "AUD-PH-p"
+      }
+    ],
+    "rag": [
+      {
+        "g": "r",
+        "audio": "AUD-PH-r"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "g",
+        "audio": "AUD-PH-g"
+      }
+    ],
+    "ran": [
+      {
+        "g": "r",
+        "audio": "AUD-PH-r"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "n",
+        "audio": "AUD-PH-n"
+      }
+    ],
+    "rap": [
+      {
+        "g": "r",
+        "audio": "AUD-PH-r"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "p",
+        "audio": "AUD-PH-p"
+      }
+    ],
+    "rat": [
+      {
+        "g": "r",
+        "audio": "AUD-PH-r"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "t",
+        "audio": "AUD-PH-t"
+      }
+    ],
+    "red": [
+      {
+        "g": "r",
+        "audio": "AUD-PH-r"
+      },
+      {
+        "g": "e",
+        "audio": "AUD-PH-e"
+      },
+      {
+        "g": "d",
+        "audio": "AUD-PH-d"
+      }
+    ],
+    "rex": [
+      {
+        "g": "r",
+        "audio": "AUD-PH-r"
+      },
+      {
+        "g": "e",
+        "audio": "AUD-PH-e"
+      },
+      {
+        "g": "x",
+        "audio": "AUD-PH-x"
+      }
+    ],
+    "rib": [
+      {
+        "g": "r",
+        "audio": "AUD-PH-r"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "b",
+        "audio": "AUD-PH-b"
+      }
+    ],
+    "rich": [
+      {
+        "g": "r",
+        "audio": "AUD-PH-r"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "ch",
+        "audio": "AUD-PH-ch"
+      }
+    ],
+    "rid": [
+      {
+        "g": "r",
+        "audio": "AUD-PH-r"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "d",
+        "audio": "AUD-PH-d"
+      }
+    ],
+    "rim": [
+      {
+        "g": "r",
+        "audio": "AUD-PH-r"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "m",
+        "audio": "AUD-PH-m"
+      }
+    ],
+    "rip": [
+      {
+        "g": "r",
+        "audio": "AUD-PH-r"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "p",
+        "audio": "AUD-PH-p"
+      }
+    ],
+    "rob": [
+      {
+        "g": "r",
+        "audio": "AUD-PH-r"
+      },
+      {
+        "g": "o",
+        "audio": "AUD-PH-o"
+      },
+      {
+        "g": "b",
+        "audio": "AUD-PH-b"
+      }
+    ],
+    "rock": [
+      {
+        "g": "r",
+        "audio": "AUD-PH-r"
+      },
+      {
+        "g": "o",
+        "audio": "AUD-PH-o"
+      },
+      {
+        "g": "ck",
+        "audio": "AUD-PH-k"
+      }
+    ],
+    "rod": [
+      {
+        "g": "r",
+        "audio": "AUD-PH-r"
+      },
+      {
+        "g": "o",
+        "audio": "AUD-PH-o"
+      },
+      {
+        "g": "d",
+        "audio": "AUD-PH-d"
+      }
+    ],
+    "rot": [
+      {
+        "g": "r",
+        "audio": "AUD-PH-r"
+      },
+      {
+        "g": "o",
+        "audio": "AUD-PH-o"
+      },
+      {
+        "g": "t",
+        "audio": "AUD-PH-t"
+      }
+    ],
+    "rub": [
+      {
+        "g": "r",
+        "audio": "AUD-PH-r"
+      },
+      {
+        "g": "u",
+        "audio": "AUD-PH-u"
+      },
+      {
+        "g": "b",
+        "audio": "AUD-PH-b"
+      }
+    ],
+    "rug": [
+      {
+        "g": "r",
+        "audio": "AUD-PH-r"
+      },
+      {
+        "g": "u",
+        "audio": "AUD-PH-u"
+      },
+      {
+        "g": "g",
+        "audio": "AUD-PH-g"
+      }
+    ],
+    "run": [
+      {
+        "g": "r",
+        "audio": "AUD-PH-r"
+      },
+      {
+        "g": "u",
+        "audio": "AUD-PH-u"
+      },
+      {
+        "g": "n",
+        "audio": "AUD-PH-n"
+      }
+    ],
+    "rush": [
+      {
+        "g": "r",
+        "audio": "AUD-PH-r"
+      },
+      {
+        "g": "u",
+        "audio": "AUD-PH-u"
+      },
+      {
+        "g": "sh",
+        "audio": "AUD-PH-sh"
+      }
+    ],
+    "sad": [
+      {
+        "g": "s",
+        "audio": "AUD-PH-s"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "d",
+        "audio": "AUD-PH-d"
+      }
+    ],
+    "sam": [
+      {
+        "g": "s",
+        "audio": "AUD-PH-s"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "m",
+        "audio": "AUD-PH-m"
+      }
+    ],
+    "sap": [
+      {
+        "g": "s",
+        "audio": "AUD-PH-s"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "p",
+        "audio": "AUD-PH-p"
+      }
+    ],
+    "sat": [
+      {
+        "g": "s",
+        "audio": "AUD-PH-s"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "t",
+        "audio": "AUD-PH-t"
+      }
+    ],
+    "sell": [
+      {
+        "g": "s",
+        "audio": "AUD-PH-s"
+      },
+      {
+        "g": "e",
+        "audio": "AUD-PH-e"
+      },
+      {
+        "g": "ll",
+        "audio": "AUD-PH-l"
+      }
+    ],
+    "set": [
+      {
+        "g": "s",
+        "audio": "AUD-PH-s"
+      },
+      {
+        "g": "e",
+        "audio": "AUD-PH-e"
+      },
+      {
+        "g": "t",
+        "audio": "AUD-PH-t"
+      }
+    ],
+    "shed": [
+      {
+        "g": "sh",
+        "audio": "AUD-PH-sh"
+      },
+      {
+        "g": "e",
+        "audio": "AUD-PH-e"
+      },
+      {
+        "g": "d",
+        "audio": "AUD-PH-d"
+      }
+    ],
+    "shin": [
+      {
+        "g": "sh",
+        "audio": "AUD-PH-sh"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "n",
+        "audio": "AUD-PH-n"
+      }
+    ],
+    "ship": [
+      {
+        "g": "sh",
+        "audio": "AUD-PH-sh"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "p",
+        "audio": "AUD-PH-p"
+      }
+    ],
+    "shop": [
+      {
+        "g": "sh",
+        "audio": "AUD-PH-sh"
+      },
+      {
+        "g": "o",
+        "audio": "AUD-PH-o"
+      },
+      {
+        "g": "p",
+        "audio": "AUD-PH-p"
+      }
+    ],
+    "shot": [
+      {
+        "g": "sh",
+        "audio": "AUD-PH-sh"
+      },
+      {
+        "g": "o",
+        "audio": "AUD-PH-o"
+      },
+      {
+        "g": "t",
+        "audio": "AUD-PH-t"
+      }
+    ],
+    "shut": [
+      {
+        "g": "sh",
+        "audio": "AUD-PH-sh"
+      },
+      {
+        "g": "u",
+        "audio": "AUD-PH-u"
+      },
+      {
+        "g": "t",
+        "audio": "AUD-PH-t"
+      }
+    ],
+    "sick": [
+      {
+        "g": "s",
+        "audio": "AUD-PH-s"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "ck",
+        "audio": "AUD-PH-k"
+      }
+    ],
+    "sip": [
+      {
+        "g": "s",
+        "audio": "AUD-PH-s"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "p",
+        "audio": "AUD-PH-p"
+      }
+    ],
+    "sit": [
+      {
+        "g": "s",
+        "audio": "AUD-PH-s"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "t",
+        "audio": "AUD-PH-t"
+      }
+    ],
+    "six": [
+      {
+        "g": "s",
+        "audio": "AUD-PH-s"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "x",
+        "audio": "AUD-PH-x"
+      }
+    ],
+    "sob": [
+      {
+        "g": "s",
+        "audio": "AUD-PH-s"
+      },
+      {
+        "g": "o",
+        "audio": "AUD-PH-o"
+      },
+      {
+        "g": "b",
+        "audio": "AUD-PH-b"
+      }
+    ],
+    "sock": [
+      {
+        "g": "s",
+        "audio": "AUD-PH-s"
+      },
+      {
+        "g": "o",
+        "audio": "AUD-PH-o"
+      },
+      {
+        "g": "ck",
+        "audio": "AUD-PH-k"
+      }
+    ],
+    "sub": [
+      {
+        "g": "s",
+        "audio": "AUD-PH-s"
+      },
+      {
+        "g": "u",
+        "audio": "AUD-PH-u"
+      },
+      {
+        "g": "b",
+        "audio": "AUD-PH-b"
+      }
+    ],
+    "such": [
+      {
+        "g": "s",
+        "audio": "AUD-PH-s"
+      },
+      {
+        "g": "u",
+        "audio": "AUD-PH-u"
+      },
+      {
+        "g": "ch",
+        "audio": "AUD-PH-ch"
+      }
+    ],
+    "sum": [
+      {
+        "g": "s",
+        "audio": "AUD-PH-s"
+      },
+      {
+        "g": "u",
+        "audio": "AUD-PH-u"
+      },
+      {
+        "g": "m",
+        "audio": "AUD-PH-m"
+      }
+    ],
+    "sun": [
+      {
+        "g": "s",
+        "audio": "AUD-PH-s"
+      },
+      {
+        "g": "u",
+        "audio": "AUD-PH-u"
+      },
+      {
+        "g": "n",
+        "audio": "AUD-PH-n"
+      }
+    ],
+    "tag": [
+      {
+        "g": "t",
+        "audio": "AUD-PH-t"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "g",
+        "audio": "AUD-PH-g"
+      }
+    ],
+    "tan": [
+      {
+        "g": "t",
+        "audio": "AUD-PH-t"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "n",
+        "audio": "AUD-PH-n"
+      }
+    ],
+    "tap": [
+      {
+        "g": "t",
+        "audio": "AUD-PH-t"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "p",
+        "audio": "AUD-PH-p"
+      }
+    ],
+    "tax": [
+      {
+        "g": "t",
+        "audio": "AUD-PH-t"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "x",
+        "audio": "AUD-PH-x"
+      }
+    ],
+    "ted": [
+      {
+        "g": "t",
+        "audio": "AUD-PH-t"
+      },
+      {
+        "g": "e",
+        "audio": "AUD-PH-e"
+      },
+      {
+        "g": "d",
+        "audio": "AUD-PH-d"
+      }
+    ],
+    "tell": [
+      {
+        "g": "t",
+        "audio": "AUD-PH-t"
+      },
+      {
+        "g": "e",
+        "audio": "AUD-PH-e"
+      },
+      {
+        "g": "ll",
+        "audio": "AUD-PH-l"
+      }
+    ],
+    "ten": [
+      {
+        "g": "t",
+        "audio": "AUD-PH-t"
+      },
+      {
+        "g": "e",
+        "audio": "AUD-PH-e"
+      },
+      {
+        "g": "n",
+        "audio": "AUD-PH-n"
+      }
+    ],
+    "tick": [
+      {
+        "g": "t",
+        "audio": "AUD-PH-t"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "ck",
+        "audio": "AUD-PH-k"
+      }
+    ],
+    "tim": [
+      {
+        "g": "t",
+        "audio": "AUD-PH-t"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "m",
+        "audio": "AUD-PH-m"
+      }
+    ],
+    "tin": [
+      {
+        "g": "t",
+        "audio": "AUD-PH-t"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "n",
+        "audio": "AUD-PH-n"
+      }
+    ],
+    "tip": [
+      {
+        "g": "t",
+        "audio": "AUD-PH-t"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "p",
+        "audio": "AUD-PH-p"
+      }
+    ],
+    "tock": [
+      {
+        "g": "t",
+        "audio": "AUD-PH-t"
+      },
+      {
+        "g": "o",
+        "audio": "AUD-PH-o"
+      },
+      {
+        "g": "ck",
+        "audio": "AUD-PH-k"
+      }
+    ],
+    "tom": [
+      {
+        "g": "t",
+        "audio": "AUD-PH-t"
+      },
+      {
+        "g": "o",
+        "audio": "AUD-PH-o"
+      },
+      {
+        "g": "m",
+        "audio": "AUD-PH-m"
+      }
+    ],
+    "top": [
+      {
+        "g": "t",
+        "audio": "AUD-PH-t"
+      },
+      {
+        "g": "o",
+        "audio": "AUD-PH-o"
+      },
+      {
+        "g": "p",
+        "audio": "AUD-PH-p"
+      }
+    ],
+    "toss": [
+      {
+        "g": "t",
+        "audio": "AUD-PH-t"
+      },
+      {
+        "g": "o",
+        "audio": "AUD-PH-o"
+      },
+      {
+        "g": "ss",
+        "audio": "AUD-PH-s"
+      }
+    ],
+    "tub": [
+      {
+        "g": "t",
+        "audio": "AUD-PH-t"
+      },
+      {
+        "g": "u",
+        "audio": "AUD-PH-u"
+      },
+      {
+        "g": "b",
+        "audio": "AUD-PH-b"
+      }
+    ],
+    "tug": [
+      {
+        "g": "t",
+        "audio": "AUD-PH-t"
+      },
+      {
+        "g": "u",
+        "audio": "AUD-PH-u"
+      },
+      {
+        "g": "g",
+        "audio": "AUD-PH-g"
+      }
+    ],
+    "up": [
+      {
+        "g": "u",
+        "audio": "AUD-PH-u"
+      },
+      {
+        "g": "p",
+        "audio": "AUD-PH-p"
+      }
+    ],
+    "us": [
+      {
+        "g": "u",
+        "audio": "AUD-PH-u"
+      },
+      {
+        "g": "s",
+        "audio": "AUD-PH-s"
+      }
+    ],
+    "van": [
+      {
+        "g": "v",
+        "audio": "AUD-PH-v"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "n",
+        "audio": "AUD-PH-n"
+      }
+    ],
+    "vet": [
+      {
+        "g": "v",
+        "audio": "AUD-PH-v"
+      },
+      {
+        "g": "e",
+        "audio": "AUD-PH-e"
+      },
+      {
+        "g": "t",
+        "audio": "AUD-PH-t"
+      }
+    ],
+    "wag": [
+      {
+        "g": "w",
+        "audio": "AUD-PH-w"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "g",
+        "audio": "AUD-PH-g"
+      }
+    ],
+    "wax": [
+      {
+        "g": "w",
+        "audio": "AUD-PH-w"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "x",
+        "audio": "AUD-PH-x"
+      }
+    ],
+    "web": [
+      {
+        "g": "w",
+        "audio": "AUD-PH-w"
+      },
+      {
+        "g": "e",
+        "audio": "AUD-PH-e"
+      },
+      {
+        "g": "b",
+        "audio": "AUD-PH-b"
+      }
+    ],
+    "well": [
+      {
+        "g": "w",
+        "audio": "AUD-PH-w"
+      },
+      {
+        "g": "e",
+        "audio": "AUD-PH-e"
+      },
+      {
+        "g": "ll",
+        "audio": "AUD-PH-l"
+      }
+    ],
+    "wes": [
+      {
+        "g": "w",
+        "audio": "AUD-PH-w"
+      },
+      {
+        "g": "e",
+        "audio": "AUD-PH-e"
+      },
+      {
+        "g": "s",
+        "audio": "AUD-PH-s"
+      }
+    ],
+    "wet": [
+      {
+        "g": "w",
+        "audio": "AUD-PH-w"
+      },
+      {
+        "g": "e",
+        "audio": "AUD-PH-e"
+      },
+      {
+        "g": "t",
+        "audio": "AUD-PH-t"
+      }
+    ],
+    "wig": [
+      {
+        "g": "w",
+        "audio": "AUD-PH-w"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "g",
+        "audio": "AUD-PH-g"
+      }
+    ],
+    "will": [
+      {
+        "g": "w",
+        "audio": "AUD-PH-w"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "ll",
+        "audio": "AUD-PH-l"
+      }
+    ],
+    "win": [
+      {
+        "g": "w",
+        "audio": "AUD-PH-w"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "n",
+        "audio": "AUD-PH-n"
+      }
+    ],
+    "wish": [
+      {
+        "g": "w",
+        "audio": "AUD-PH-w"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "sh",
+        "audio": "AUD-PH-sh"
+      }
+    ],
+    "yam": [
+      {
+        "g": "y",
+        "audio": "AUD-PH-y"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "m",
+        "audio": "AUD-PH-m"
+      }
+    ],
+    "yap": [
+      {
+        "g": "y",
+        "audio": "AUD-PH-y"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "p",
+        "audio": "AUD-PH-p"
+      }
+    ],
+    "yell": [
+      {
+        "g": "y",
+        "audio": "AUD-PH-y"
+      },
+      {
+        "g": "e",
+        "audio": "AUD-PH-e"
+      },
+      {
+        "g": "ll",
+        "audio": "AUD-PH-l"
+      }
+    ],
+    "yes": [
+      {
+        "g": "y",
+        "audio": "AUD-PH-y"
+      },
+      {
+        "g": "e",
+        "audio": "AUD-PH-e"
+      },
+      {
+        "g": "s",
+        "audio": "AUD-PH-s"
+      }
+    ],
+    "yet": [
+      {
+        "g": "y",
+        "audio": "AUD-PH-y"
+      },
+      {
+        "g": "e",
+        "audio": "AUD-PH-e"
+      },
+      {
+        "g": "t",
+        "audio": "AUD-PH-t"
+      }
+    ],
+    "zap": [
+      {
+        "g": "z",
+        "audio": "AUD-PH-z"
+      },
+      {
+        "g": "a",
+        "audio": "AUD-PH-a"
+      },
+      {
+        "g": "p",
+        "audio": "AUD-PH-p"
+      }
+    ],
+    "zed": [
+      {
+        "g": "z",
+        "audio": "AUD-PH-z"
+      },
+      {
+        "g": "e",
+        "audio": "AUD-PH-e"
+      },
+      {
+        "g": "d",
+        "audio": "AUD-PH-d"
+      }
+    ],
+    "zip": [
+      {
+        "g": "z",
+        "audio": "AUD-PH-z"
+      },
+      {
+        "g": "i",
+        "audio": "AUD-PH-i"
+      },
+      {
+        "g": "p",
+        "audio": "AUD-PH-p"
+      }
+    ]
+  }
 }

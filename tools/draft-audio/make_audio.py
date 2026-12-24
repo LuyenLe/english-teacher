@@ -75,6 +75,16 @@ def shape(a, lead=0.04, tail=0.12, rms=0.09):
     return np.concatenate([np.zeros(int(lead * SR)), a, np.zeros(int(tail * SR))]).astype(np.float32)
 
 
+def last_word(a):
+    """Cut the word that follows the last pause of a carrier phrase ("Listen. ship."): its start is cleaner than a word spoken alone."""
+    e = np.sqrt(np.convolve(a ** 2, np.ones(480) / 480, "same")); quiet = e < 0.02 * e.max(); end = np.where(~quiet)[0][-1]; run, best = 0, None
+    for i in range(end, -1, -1):
+        run = run + 1 if quiet[i] else 0
+        if run == int(0.11 * SR):
+            best = i + run; break
+    return a[max(0, (best or 0) - 360):]
+
+
 def mp3(a, path):
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", "-b:a", "40k", "-map_metadata", "-1", "-id3v2_version", "0", path],
                    input=a.astype("<f4").tobytes(), check=True)
@@ -124,6 +134,7 @@ def main():
         seg, _ = wm.transcribe(resample_poly(a, 2, 3).astype(np.float32), language="en", beam_size=3, initial_prompt=prompt, condition_on_previous_text=False)
         return " ".join(s.text.strip() for s in seg)
 
+    intro, _ = k.create("Now you hear this:", voice=VOICE, speed=0.9, lang="en-us"); intro = shape(np.asarray(intro, dtype=np.float32), tail=0.3)
     i, n = map(int, o.part.split("/")); only = set(filter(None, o.only.split(","))); files, failed = {}, {}
     todo = [a for a in rows() if a["x_kind"] != "phoneme" and (not only or a["x_kind"] in only)]
     todo = [a for a in todo if old.get(a["asset_id"], {}).get("script") != a["x_script_or_description"]][i - 1::n]
@@ -132,16 +143,18 @@ def main():
         text = re.search(r'"(.+)"', script, re.S)[1] if kind in ("sentence", "passage_narration", "instruction") else a["target"]
         ipa = word_ipa(text) if kind == "word" else NAMES[text] if kind == "letter_name" else None
         best = None
-        for sp in ((0.8, 0.7, 0.9, 1.0) if ipa else (0.85, 0.8, 0.92) if kind != "passage_narration" else (0.75, 0.8)):
-            x, _ = k.create(ipa or spoken(text), voice=VOICE, speed=sp, lang="en-us", is_phonemes=bool(ipa)); x = shape(np.asarray(x, dtype=np.float32))
+        tries = [(c, sp) for sp in (0.8, 0.7, 0.9, 1.0) for c in ("{}.", "lˈɪsən. {}.", "wˈʌn wˈɜːd, {}.")] if ipa else [("{}", sp) for sp in ((0.85, 0.8, 0.92) if kind != "passage_narration" else (0.75, 0.8))]
+        for carrier, sp in tries:
+            x, _ = k.create(carrier.format(ipa or spoken(text)), voice=VOICE, speed=sp, lang="en-us", is_phonemes=bool(ipa)); x = np.asarray(x, dtype=np.float32)
+            x = shape(last_word(x) if len(carrier) > 4 else x)
             if ipa:
                 got = phones(np.concatenate([np.zeros(6000, np.float32), x, np.zeros(6000, np.float32)])); d = distance(simple(ipa), simple(got))
-                said = heard(np.concatenate([np.zeros(6000, np.float32), x, np.zeros(6000, np.float32)]))
-                asr = norm(said) == norm(text); ok = d == 0 or (asr and d <= 1); r = {"phonemes_heard": got, "words_heard": said, "distance": d}
+                said = heard(np.concatenate([intro, x, np.zeros(6000, np.float32)]))
+                asr = norm(said)[-1:] == norm(text) and len(norm(said)) == 5 if kind == "word" else False; ok = d == 0 or (asr and d <= 1); r = {"phonemes_heard": got, "words_heard": said, "distance": d}
             else:
                 said = heard(x); ref = norm(text); d = distance(ref, norm(said)); ok = d <= max(0 if len(ref) < 5 else 1, len(ref) // 10); r = {"words_heard": said, "distance": d}
-            if best is None or d < best[0]:
-                best = (d, ok, x, sp, r)
+            if best is None or (not ok, d) < (not best[1], best[0]):
+                best = (d, ok, x, sp, {**r, "carrier": carrier})
             if ok and d == 0:
                 break
         d, ok, x, sp, r = best; aid = a["asset_id"]; r = {"passed": bool(ok), "speed": sp, **r}

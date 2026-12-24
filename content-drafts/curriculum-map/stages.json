@@ -12,6 +12,87 @@
       "x_spec_description": "print awareness và nền tảng bảng chữ cái.",
       "x_origin": "Stage identity and description from Spec v1.0 section 2; English description is a PROPOSAL (translation).",
       "x_prerequisite_enforcement": "recommended only; Spec section 14 defaults to open stages, no hard locking",
+      "x_description_vi": "Làm quen chữ in và bảng chữ cái",
+      "x_outcomes": [
+        {
+          "en": "Distinguish print from pictures and know the direction of reading (left to right, top to bottom, return sweep).",
+          "vi": "Phân biệt chữ in với hình và biết hướng đọc: trái sang phải, trên xuống dưới, hết dòng thì xuống dòng."
+        },
+        {
+          "en": "Distinguish a letter, a word and a sentence; recognise . ? ! as sentence-end marks and the capital letter at the start.",
+          "vi": "Phân biệt chữ cái, từ và câu; nhận ra dấu . ? ! cuối câu và chữ hoa đầu câu."
+        },
+        {
+          "en": "Name all 26 letters in capital and lower case and put them in alphabet order.",
+          "vi": "Gọi tên 26 chữ hoa và chữ thường, xếp đúng thứ tự bảng chữ cái."
+        },
+        {
+          "en": "Hear and play with spoken words: rhyme, syllables, first sounds (audio-dependent).",
+          "vi": "Nghe và chơi với từ nói: vần, âm tiết, âm đầu (cần có âm thanh)."
+        },
+        {
+          "en": "Make the pre-writing strokes and form lower-case letters in groups with the same starting movement.",
+          "vi": "Vẽ nét cơ bản và viết chữ thường theo nhóm có cùng nét bắt đầu."
+        }
+      ],
+      "x_skills": [
+        {
+          "en": "visual tracking left to right",
+          "vi": "đưa mắt từ trái sang phải"
+        },
+        {
+          "en": "letter recognition",
+          "vi": "nhận ra chữ cái"
+        },
+        {
+          "en": "letter-name recall",
+          "vi": "nhớ tên chữ cái"
+        },
+        {
+          "en": "fine-motor control for strokes",
+          "vi": "điều khiển nét bút"
+        }
+      ],
+      "x_exit_criteria": [
+        {
+          "en": "Can show where to start reading and which way to go (observed).",
+          "vi": "Chỉ được chỗ bắt đầu đọc và hướng đọc (người lớn quan sát)."
+        },
+        {
+          "en": "Can name the letters (capital and lower case) shown in random order [threshold: PO decision].",
+          "vi": "Gọi được tên các chữ hoa, chữ thường xuất hiện ngẫu nhiên."
+        },
+        {
+          "en": "Can write the lower-case letters needed in Stage 01 with the correct stroke start [threshold: PO decision].",
+          "vi": "Viết được các chữ thường cần cho Stage 01, bắt đầu đúng điểm."
+        }
+      ],
+      "x_planned_lessons": [
+        {
+          "lesson_id": "L00-05",
+          "title": "Lower-case formation: round letters"
+        },
+        {
+          "lesson_id": "L00-06",
+          "title": "Lower-case formation: line, hump and slant letters"
+        },
+        {
+          "lesson_id": "L00-07",
+          "title": "Capital-letter formation"
+        },
+        {
+          "lesson_id": "L00-08",
+          "title": "Sound play 1: rhyme and syllables (oral)"
+        },
+        {
+          "lesson_id": "L00-09",
+          "title": "Sound play 2: first sounds (oral)"
+        },
+        {
+          "lesson_id": "L00-10",
+          "title": "Stage 00 consolidation and checkpoint"
+        }
+      ],
       "x_authored_lesson_ids": [
         "L00-01",
         "L00-02",
@@ -38,6 +119,75 @@
       "x_spec_description": "phonics cơ bản và giải mã CVC.",
       "x_origin": "Stage identity and description from Spec v1.0 section 2; English description is a PROPOSAL (translation).",
       "x_prerequisite_enforcement": "recommended only; Spec section 14 defaults to open stages, no hard locking",
+      "x_description_vi": "Âm của chữ và đọc từ ngắn",
+      "x_outcomes": [
+        {
+          "en": "Say the single sound for each of 25 letters (all except q) and the second sound /z/ for s at the end of a word.",
+          "vi": "Đọc được âm của 25 chữ cái (trừ q) và âm thứ hai của s ở cuối từ."
+        },
+        {
+          "en": "Blend sounds left to right to read VC and CVC words accurately.",
+          "vi": "Ghép âm từ trái sang phải để đọc đúng từ hai, ba âm."
+        },
+        {
+          "en": "Segment spoken VC/CVC words into sounds and spell them with the taught letters.",
+          "vi": "Tách từ nghe được thành từng âm và đánh vần bằng chữ đã học."
+        },
+        {
+          "en": "Read the tricky words taught in this stage by sight: a, I, the, to, no, go, he, we, me, be, was.",
+          "vi": "Đọc được các từ đặc biệt: a, I, the, to, no, go, he, we, me, be, was."
+        },
+        {
+          "en": "Read decodable sentences and short passages built only from taught codes and tricky words, and answer literal questions.",
+          "vi": "Đọc câu và đoạn ngắn chỉ gồm chữ đã học, trả lời câu hỏi về nội dung."
+        },
+        {
+          "en": "Write dictated CVC words and short sentences with a capital letter, spaces and an end mark; form lower-case letters legibly.",
+          "vi": "Nghe viết từ ngắn và câu ngắn có chữ hoa, khoảng trắng, dấu cuối câu; viết chữ thường rõ ràng."
+        }
+      ],
+      "x_skills": [
+        {
+          "en": "blending",
+          "vi": "ghép âm"
+        },
+        {
+          "en": "segmenting",
+          "vi": "tách âm"
+        },
+        {
+          "en": "grapheme-phoneme recall",
+          "vi": "nhớ âm của chữ"
+        },
+        {
+          "en": "tricky-word recognition",
+          "vi": "nhận ra từ đặc biệt"
+        },
+        {
+          "en": "decoding accuracy",
+          "vi": "đọc giải mã chính xác"
+        },
+        {
+          "en": "dictation",
+          "vi": "nghe viết"
+        }
+      ],
+      "x_exit_criteria": [
+        {
+          "en": "Can read a Stage 01 decodable passage of about 50-70 words with accuracy at a level set by the PO [threshold: PO decision].",
+          "vi": "Đọc được một đoạn Stage 01 dài khoảng 50 đến 70 từ."
+        },
+        {
+          "en": "Can spell dictated CVC words and a 4-word sentence [threshold: PO decision].",
+          "vi": "Nghe và viết được từ ngắn cùng một câu bốn từ."
+        }
+      ],
+      "x_planned_lessons": [
+        {
+          "lesson_id": "L01-08",
+          "title": "Stage 01 consolidation and exit assessment"
+        }
+      ],
       "x_authored_lesson_ids": [
         "L01-01",
         "L01-02",
@@ -67,6 +217,87 @@
       "x_spec_description": "digraphs và consonant blends.",
       "x_origin": "Stage identity and description from Spec v1.0 section 2; English description is a PROPOSAL (translation).",
       "x_prerequisite_enforcement": "recommended only; Spec section 14 defaults to open stages, no hard locking",
+      "x_description_vi": "Hai chữ một âm và cụm phụ âm",
+      "x_outcomes": [
+        {
+          "en": "Read and spell words with the digraphs sh, ch, th, ck, ff, ll, ss, zz, qu, ng, nk.",
+          "vi": "Đọc và đánh vần từ có sh, ch, th, ck, ff, ll, ss, zz, qu, ng, nk."
+        },
+        {
+          "en": "Read and spell words with adjacent consonants (blends) at the start and end of words (CCVC, CVCC, CCVCC).",
+          "vi": "Đọc và đánh vần từ có cụm phụ âm ở đầu và cuối từ."
+        },
+        {
+          "en": "Read decodable passages of about 80-120 words with accuracy and answer literal and sequencing questions.",
+          "vi": "Đọc đúng đoạn khoảng 80 đến 120 từ, trả lời câu hỏi nội dung và thứ tự sự việc."
+        },
+        {
+          "en": "Write dictated words and sentences that use digraphs and blends, with correct end marks and capitals.",
+          "vi": "Nghe viết từ và câu có cặp chữ, cụm phụ âm, đúng dấu câu và chữ hoa."
+        }
+      ],
+      "x_skills": [
+        {
+          "en": "recognising two-letter codes as one sound",
+          "vi": "nhận ra hai chữ đọc một âm"
+        },
+        {
+          "en": "blending 4-5 sounds",
+          "vi": "ghép 4 đến 5 âm"
+        },
+        {
+          "en": "segmenting with digraphs/blends",
+          "vi": "tách âm trong từ có cặp chữ, cụm phụ âm"
+        },
+        {
+          "en": "reading sentences fluently",
+          "vi": "đọc câu trôi chảy"
+        }
+      ],
+      "x_exit_criteria": [
+        {
+          "en": "Can read and spell Stage 02 decodable words [threshold: PO decision].",
+          "vi": "Đọc và đánh vần được các từ của Stage 02."
+        }
+      ],
+      "x_planned_lessons": [
+        {
+          "lesson_id": "L02-03",
+          "title": "th (two sounds)"
+        },
+        {
+          "lesson_id": "L02-04",
+          "title": "qu, ng, nk"
+        },
+        {
+          "lesson_id": "L02-05",
+          "title": "Final blends"
+        },
+        {
+          "lesson_id": "L02-06",
+          "title": "Initial blends: l-blends"
+        },
+        {
+          "lesson_id": "L02-07",
+          "title": "Initial blends: r-blends"
+        },
+        {
+          "lesson_id": "L02-08",
+          "title": "Initial blends: s-blends"
+        },
+        {
+          "lesson_id": "L02-09",
+          "title": "Three-consonant blends"
+        },
+        {
+          "lesson_id": "L02-10",
+          "title": "Digraphs and blends in longer words and sentences"
+        },
+        {
+          "lesson_id": "L02-11",
+          "title": "Stage 02 consolidation and exit assessment"
+        }
+      ],
       "x_authored_lesson_ids": [
         "L02-01",
         "L02-02"
@@ -91,6 +322,95 @@
       "x_spec_description": "long vowels, silent-e và vowel teams.",
       "x_origin": "Stage identity and description from Spec v1.0 section 2; English description is a PROPOSAL (translation).",
       "x_prerequisite_enforcement": "recommended only; Spec section 14 defaults to open stages, no hard locking",
+      "x_description_vi": "Nguyên âm dài, e câm và cặp nguyên âm",
+      "x_outcomes": [
+        {
+          "en": "Read and spell long-vowel words with split digraphs (a_e, i_e, o_e, u_e, e_e).",
+          "vi": "Đọc và đánh vần từ có nguyên âm dài với e câm (a_e, i_e, o_e, u_e, e_e)."
+        },
+        {
+          "en": "Read and spell common vowel teams (ai, ay, ee, ea, igh, oa, ow, oo, ew, ue) and know that one sound can have several spellings.",
+          "vi": "Đọc và đánh vần các cặp nguyên âm thường gặp, biết một âm có thể viết nhiều cách."
+        },
+        {
+          "en": "Read open syllables and y as a vowel (for example he, go, my).",
+          "vi": "Đọc âm tiết mở và y làm nguyên âm (ví dụ he, go, my)."
+        },
+        {
+          "en": "Read passages of about 120-200 words and answer literal and simple inferential questions.",
+          "vi": "Đọc đoạn khoảng 120 đến 200 từ, trả lời câu hỏi nội dung và suy luận đơn giản."
+        }
+      ],
+      "x_skills": [
+        {
+          "en": "recognising vowel-pattern choices",
+          "vi": "nhận ra các cách viết nguyên âm"
+        },
+        {
+          "en": "choosing between spellings with guidance",
+          "vi": "chọn cách viết khi có hướng dẫn"
+        },
+        {
+          "en": "reading longer connected text",
+          "vi": "đọc văn bản dài hơn"
+        }
+      ],
+      "x_exit_criteria": [
+        {
+          "en": "Can read and spell Stage 03 decodable words [threshold: PO decision].",
+          "vi": "Đọc và đánh vần được các từ của Stage 03."
+        }
+      ],
+      "x_planned_lessons": [
+        {
+          "lesson_id": "L03-01",
+          "title": "Split digraph a_e"
+        },
+        {
+          "lesson_id": "L03-02",
+          "title": "Split digraphs i_e and o_e"
+        },
+        {
+          "lesson_id": "L03-03",
+          "title": "Split digraphs u_e and e_e"
+        },
+        {
+          "lesson_id": "L03-04",
+          "title": "ai and ay"
+        },
+        {
+          "lesson_id": "L03-05",
+          "title": "ee and ea"
+        },
+        {
+          "lesson_id": "L03-06",
+          "title": "igh, ie, y as /aɪ/"
+        },
+        {
+          "lesson_id": "L03-07",
+          "title": "oa, ow, oe"
+        },
+        {
+          "lesson_id": "L03-08",
+          "title": "oo (two sounds), ew, ue"
+        },
+        {
+          "lesson_id": "L03-09",
+          "title": "Open syllables and y as a vowel"
+        },
+        {
+          "lesson_id": "L03-10",
+          "title": "Choosing between spellings"
+        },
+        {
+          "lesson_id": "L03-11",
+          "title": "Tricky words for Stage 03"
+        },
+        {
+          "lesson_id": "L03-12",
+          "title": "Stage 03 consolidation and exit assessment"
+        }
+      ],
       "x_authored_lesson_ids": [],
       "x_planned_lesson_count": 12,
       "x_approval": {
@@ -112,6 +432,95 @@
       "x_spec_description": "r-controlled vowels, diphthongs và syllables.",
       "x_origin": "Stage identity and description from Spec v1.0 section 2; English description is a PROPOSAL (translation).",
       "x_prerequisite_enforcement": "recommended only; Spec section 14 defaults to open stages, no hard locking",
+      "x_description_vi": "Nguyên âm đi với r, nguyên âm đôi và âm tiết",
+      "x_outcomes": [
+        {
+          "en": "Read and spell words with r-controlled vowels (ar, or, er/ir/ur, air, ear) and diphthongs (oi/oy, ou/ow, au/aw).",
+          "vi": "Đọc và đánh vần từ có nguyên âm đi với r và nguyên âm đôi."
+        },
+        {
+          "en": "Name and use syllable types (closed, open, silent-e, vowel team, r-controlled, consonant-le) to read two- and three-syllable words.",
+          "vi": "Dùng các loại âm tiết để đọc từ hai, ba âm tiết."
+        },
+        {
+          "en": "Read passages of about 200-300 words with growing accuracy and ease.",
+          "vi": "Đọc đoạn khoảng 200 đến 300 từ ngày càng đúng và thoải mái."
+        },
+        {
+          "en": "Write words with these patterns in dictated sentences.",
+          "vi": "Viết các từ này trong câu nghe viết."
+        }
+      ],
+      "x_skills": [
+        {
+          "en": "syllable division",
+          "vi": "chia âm tiết"
+        },
+        {
+          "en": "decoding multisyllabic words",
+          "vi": "đọc từ nhiều âm tiết"
+        },
+        {
+          "en": "choosing spelling by position in word",
+          "vi": "chọn cách viết theo vị trí trong từ"
+        }
+      ],
+      "x_exit_criteria": [
+        {
+          "en": "Can read and spell Stage 04 words including two-syllable words [threshold: PO decision].",
+          "vi": "Đọc và đánh vần được từ của Stage 04, gồm cả từ hai âm tiết."
+        }
+      ],
+      "x_planned_lessons": [
+        {
+          "lesson_id": "L04-01",
+          "title": "ar and or"
+        },
+        {
+          "lesson_id": "L04-02",
+          "title": "er, ir, ur"
+        },
+        {
+          "lesson_id": "L04-03",
+          "title": "air, are, ear"
+        },
+        {
+          "lesson_id": "L04-04",
+          "title": "oi and oy"
+        },
+        {
+          "lesson_id": "L04-05",
+          "title": "ou and ow"
+        },
+        {
+          "lesson_id": "L04-06",
+          "title": "au and aw"
+        },
+        {
+          "lesson_id": "L04-07",
+          "title": "Syllables: closed and open"
+        },
+        {
+          "lesson_id": "L04-08",
+          "title": "Syllables: silent-e, vowel team"
+        },
+        {
+          "lesson_id": "L04-09",
+          "title": "Syllables: r-controlled and consonant-le"
+        },
+        {
+          "lesson_id": "L04-10",
+          "title": "Reading two-syllable words"
+        },
+        {
+          "lesson_id": "L04-11",
+          "title": "Spelling two-syllable words"
+        },
+        {
+          "lesson_id": "L04-12",
+          "title": "Stage 04 consolidation and exit assessment"
+        }
+      ],
       "x_authored_lesson_ids": [],
       "x_planned_lesson_count": 12,
       "x_approval": {
@@ -133,6 +542,103 @@
       "x_spec_description": "spelling patterns, irregular words và morphology.",
       "x_origin": "Stage identity and description from Spec v1.0 section 2; English description is a PROPOSAL (translation).",
       "x_prerequisite_enforcement": "recommended only; Spec section 14 defaults to open stages, no hard locking",
+      "x_description_vi": "Quy luật chính tả, từ bất quy tắc và cấu tạo từ",
+      "x_outcomes": [
+        {
+          "en": "Spell using common patterns: doubling, soft c and g, tch/dge, kn/wr/gn, ph, wh.",
+          "vi": "Đánh vần theo các quy luật: gấp đôi phụ âm, c và g mềm, tch/dge, kn/wr/gn, ph, wh."
+        },
+        {
+          "en": "Read and spell inflections and common prefixes/suffixes (-s, -es, -ed, -ing, -er, -est, -ful, -less, -ly, un-, re-).",
+          "vi": "Đọc và đánh vần các đuôi, tiền tố, hậu tố thường gặp."
+        },
+        {
+          "en": "Read and spell high-frequency irregular words and contractions.",
+          "vi": "Đọc và đánh vần từ bất quy tắc hay gặp và dạng viết tắt."
+        },
+        {
+          "en": "Use word parts to read and understand new words.",
+          "vi": "Dùng thành phần của từ để đọc và hiểu từ mới."
+        }
+      ],
+      "x_skills": [
+        {
+          "en": "applying spelling rules",
+          "vi": "áp dụng quy luật chính tả"
+        },
+        {
+          "en": "morphological analysis",
+          "vi": "phân tích cấu tạo từ"
+        },
+        {
+          "en": "remembering irregular spellings",
+          "vi": "nhớ cách viết bất quy tắc"
+        }
+      ],
+      "x_exit_criteria": [
+        {
+          "en": "Can read and spell Stage 05 words and word parts [threshold: PO decision].",
+          "vi": "Đọc và đánh vần được từ và thành phần từ của Stage 05."
+        }
+      ],
+      "x_planned_lessons": [
+        {
+          "lesson_id": "L05-01",
+          "title": "Doubling rule"
+        },
+        {
+          "lesson_id": "L05-02",
+          "title": "Plurals -s and -es"
+        },
+        {
+          "lesson_id": "L05-03",
+          "title": "Endings -ed and -ing"
+        },
+        {
+          "lesson_id": "L05-04",
+          "title": "Soft c and soft g"
+        },
+        {
+          "lesson_id": "L05-05",
+          "title": "tch and dge"
+        },
+        {
+          "lesson_id": "L05-06",
+          "title": "kn, wr, gn"
+        },
+        {
+          "lesson_id": "L05-07",
+          "title": "ph and wh"
+        },
+        {
+          "lesson_id": "L05-08",
+          "title": "Homophones"
+        },
+        {
+          "lesson_id": "L05-09",
+          "title": "Contractions"
+        },
+        {
+          "lesson_id": "L05-10",
+          "title": "Prefixes"
+        },
+        {
+          "lesson_id": "L05-11",
+          "title": "Suffixes 1"
+        },
+        {
+          "lesson_id": "L05-12",
+          "title": "Suffixes 2"
+        },
+        {
+          "lesson_id": "L05-13",
+          "title": "Irregular high-frequency words"
+        },
+        {
+          "lesson_id": "L05-14",
+          "title": "Stage 05 consolidation and exit assessment"
+        }
+      ],
       "x_authored_lesson_ids": [],
       "x_planned_lesson_count": 14,
       "x_approval": {
@@ -154,6 +660,95 @@
       "x_spec_description": "reading fluency, vocabulary và comprehension.",
       "x_origin": "Stage identity and description from Spec v1.0 section 2; English description is a PROPOSAL (translation).",
       "x_prerequisite_enforcement": "recommended only; Spec section 14 defaults to open stages, no hard locking",
+      "x_description_vi": "Đọc trôi chảy, vốn từ và đọc hiểu",
+      "x_outcomes": [
+        {
+          "en": "Read grade-appropriate passages accurately, at a comfortable pace and with phrasing that follows punctuation (prosody).",
+          "vi": "Đọc đúng, tốc độ thoải mái, ngắt nghỉ theo dấu câu."
+        },
+        {
+          "en": "Work out the meaning of unknown words from context and word parts; use words in new contexts.",
+          "vi": "Đoán nghĩa từ mới qua ngữ cảnh và cấu tạo từ; dùng từ trong tình huống mới."
+        },
+        {
+          "en": "Answer literal, sequencing, main-idea and inference questions about narrative and information texts.",
+          "vi": "Trả lời câu hỏi nội dung, thứ tự, ý chính và suy luận với truyện và bài thông tin."
+        },
+        {
+          "en": "Summarise a text in a few sentences.",
+          "vi": "Tóm tắt bài đọc bằng vài câu."
+        }
+      ],
+      "x_skills": [
+        {
+          "en": "fluency (accuracy, rate, prosody)",
+          "vi": "đọc trôi chảy (đúng, đều, có ngữ điệu)"
+        },
+        {
+          "en": "vocabulary in context",
+          "vi": "vốn từ trong ngữ cảnh"
+        },
+        {
+          "en": "comprehension strategies",
+          "vi": "cách đọc hiểu"
+        }
+      ],
+      "x_exit_criteria": [
+        {
+          "en": "Can read and understand a Stage 06 level text and summarise it [threshold: PO decision].",
+          "vi": "Đọc hiểu và tóm tắt được bài ở mức Stage 06."
+        }
+      ],
+      "x_planned_lessons": [
+        {
+          "lesson_id": "L06-01",
+          "title": "Reading with phrasing"
+        },
+        {
+          "lesson_id": "L06-02",
+          "title": "Reading with expression"
+        },
+        {
+          "lesson_id": "L06-03",
+          "title": "Words in context 1"
+        },
+        {
+          "lesson_id": "L06-04",
+          "title": "Words in context 2"
+        },
+        {
+          "lesson_id": "L06-05",
+          "title": "Words in context 3"
+        },
+        {
+          "lesson_id": "L06-06",
+          "title": "Narrative: characters, setting, events"
+        },
+        {
+          "lesson_id": "L06-07",
+          "title": "Narrative: sequence and cause"
+        },
+        {
+          "lesson_id": "L06-08",
+          "title": "Information text: features"
+        },
+        {
+          "lesson_id": "L06-09",
+          "title": "Information text: main idea"
+        },
+        {
+          "lesson_id": "L06-10",
+          "title": "Inference"
+        },
+        {
+          "lesson_id": "L06-11",
+          "title": "Summarising"
+        },
+        {
+          "lesson_id": "L06-12",
+          "title": "Stage 06 consolidation and exit assessment"
+        }
+      ],
       "x_authored_lesson_ids": [],
       "x_planned_lesson_count": 12,
       "x_approval": {
@@ -175,6 +770,103 @@
       "x_spec_description": "independent writing, organization và editing.",
       "x_origin": "Stage identity and description from Spec v1.0 section 2; English description is a PROPOSAL (translation).",
       "x_prerequisite_enforcement": "recommended only; Spec section 14 defaults to open stages, no hard locking",
+      "x_description_vi": "Tự viết, sắp xếp ý và tự sửa bài",
+      "x_outcomes": [
+        {
+          "en": "Write complete, expanded sentences with correct capitalisation and punctuation.",
+          "vi": "Viết câu đầy đủ, mở rộng, đúng chữ hoa và dấu câu."
+        },
+        {
+          "en": "Organise a paragraph: topic sentence, supporting details, closing sentence.",
+          "vi": "Viết đoạn văn: câu chủ đề, chi tiết, câu kết."
+        },
+        {
+          "en": "Plan, draft, revise and edit a short piece (narrative, information or opinion).",
+          "vi": "Lập dàn ý, viết nháp, sửa ý và sửa lỗi một bài ngắn."
+        },
+        {
+          "en": "Check and correct spelling, punctuation and grammar in own writing.",
+          "vi": "Tự soát và sửa chính tả, dấu câu, ngữ pháp."
+        }
+      ],
+      "x_skills": [
+        {
+          "en": "sentence composition",
+          "vi": "đặt câu"
+        },
+        {
+          "en": "planning",
+          "vi": "lập dàn ý"
+        },
+        {
+          "en": "organisation",
+          "vi": "sắp xếp ý"
+        },
+        {
+          "en": "revising",
+          "vi": "sửa ý"
+        },
+        {
+          "en": "editing",
+          "vi": "sửa lỗi"
+        }
+      ],
+      "x_exit_criteria": [
+        {
+          "en": "Can write and edit a short independent piece scored with the Stage 07 rubric [threshold: PO decision].",
+          "vi": "Tự viết và sửa một bài ngắn theo bảng tiêu chí của Stage 07."
+        }
+      ],
+      "x_planned_lessons": [
+        {
+          "lesson_id": "L07-01",
+          "title": "Writing a complete sentence"
+        },
+        {
+          "lesson_id": "L07-02",
+          "title": "Expanding sentences"
+        },
+        {
+          "lesson_id": "L07-03",
+          "title": "Joining sentences"
+        },
+        {
+          "lesson_id": "L07-04",
+          "title": "The paragraph"
+        },
+        {
+          "lesson_id": "L07-05",
+          "title": "Planning"
+        },
+        {
+          "lesson_id": "L07-06",
+          "title": "Writing a narrative"
+        },
+        {
+          "lesson_id": "L07-07",
+          "title": "Writing information"
+        },
+        {
+          "lesson_id": "L07-08",
+          "title": "Writing an opinion"
+        },
+        {
+          "lesson_id": "L07-09",
+          "title": "Revising"
+        },
+        {
+          "lesson_id": "L07-10",
+          "title": "Editing"
+        },
+        {
+          "lesson_id": "L07-11",
+          "title": "Handwriting/typing fluency"
+        },
+        {
+          "lesson_id": "L07-12",
+          "title": "Independent writing capstone"
+        }
+      ],
       "x_authored_lesson_ids": [],
       "x_planned_lesson_count": 12,
       "x_approval": {

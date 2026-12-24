@@ -8,7 +8,6 @@ export const STRING_STATUS = "placeholder" as const;
 
 const en = {
   "app.title": "English Teacher",
-  "app.placeholderNotice": "UI language is Vietnamese and learning content is English (approved). Label wording is a working draft, not editorially reviewed.",
   "nav.label": "Main navigation",
   "nav.pathway": "Pathway",
   "nav.search": "Search",
@@ -17,7 +16,6 @@ const en = {
   "pathway.heading": "Learning pathway",
   "pathway.stage": "Stage",
   "pathway.empty": "No stages are available.",
-  "pathway.progress": "Progress: not available yet (not implemented).",
   "stage.heading": "Lessons",
   "stage.empty": "This stage has no lessons.",
   "stage.notFound": "Stage not found.",
@@ -48,6 +46,7 @@ const en = {
   "state.error": "Content could not be loaded.",
   "state.invalid": "Content failed validation and was not shown.",
   "fixture.banner": "Synthetic fixture data",
+  "draft.banner": "DRAFT – NOT APPROVED · internal preview, not for children · machine voice",
   "notfound.heading": "Page not found",
   "block.intro_objectives": "Introduction and objectives",
   "block.explanation": "Explanation",
@@ -81,7 +80,6 @@ export type StringKey = keyof typeof en;
 
 const vi: Record<StringKey, string> = {
   "app.title": "English Teacher",
-  "app.placeholderNotice": "Giao diện bằng tiếng Việt, nội dung học bằng tiếng Anh (đã được duyệt). Câu chữ nhãn là bản làm việc, chưa được biên tập duyệt.",
   "nav.label": "Điều hướng chính",
   "nav.pathway": "Lộ trình",
   "nav.search": "Tìm kiếm",
@@ -90,7 +88,6 @@ const vi: Record<StringKey, string> = {
   "pathway.heading": "Lộ trình học",
   "pathway.stage": "Giai đoạn",
   "pathway.empty": "Chưa có giai đoạn nào.",
-  "pathway.progress": "Tiến độ: chưa có (chưa triển khai).",
   "stage.heading": "Bài học",
   "stage.empty": "Giai đoạn này chưa có bài học.",
   "stage.notFound": "Không tìm thấy giai đoạn.",
@@ -121,6 +118,7 @@ const vi: Record<StringKey, string> = {
   "state.error": "Không tải được nội dung.",
   "state.invalid": "Nội dung không hợp lệ nên không được hiển thị.",
   "fixture.banner": "Dữ liệu fixture tổng hợp",
+  "draft.banner": "NHÁP – CHƯA DUYỆT · bản thử nội bộ, chưa dùng cho trẻ · giọng đọc do máy tạo",
   "notfound.heading": "Không tìm thấy trang",
   "block.intro_objectives": "Giới thiệu và mục tiêu",
   "block.explanation": "Giải thích",
