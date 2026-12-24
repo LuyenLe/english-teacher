@@ -1766,24 +1766,24 @@
       "options": [
         {
           "id": "o1",
-          "text": "hull"
+          "text": "lock"
         },
         {
           "id": "o2",
-          "text": "hill"
+          "text": "rock"
         },
         {
           "id": "o3",
-          "text": "hiss"
+          "text": "sock"
         }
       ],
       "items": null,
       "accepted_answers": null,
       "answer_key": "o2",
       "feedback": {
-        "correct": "Yes! You heard hill. Look at the letters and say each sound.",
+        "correct": "Yes! You heard rock. Look at the letters and say each sound.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "You heard hill. Look at the letters and say each sound.",
+        "explanation": "You heard rock. Look at the letters and say each sound.",
         "hint": "Sound out each word and compare."
       },
       "scoring": {
@@ -1811,28 +1811,28 @@
       "x_say": "Listen. Tap the word you hear.",
       "x_say_vi": "Nghe rồi chạm vào từ con nghe được.",
       "x_hint_vi": "Đọc từng âm của mỗi từ rồi so sánh.",
-      "x_explanation_vi": "Con vừa nghe từ hill. Nhìn các chữ và nói từng âm.",
+      "x_explanation_vi": "Con vừa nghe từ rock. Nhìn các chữ và nói từng âm.",
       "x_interaction": "pick",
       "x_target": null,
-      "x_answer_word": "hill",
+      "x_answer_word": "rock",
       "x_audio": {
         "say": "AUD-SY-3848342fc9",
         "stimulus": [
-          "AUD-WD-hill"
+          "AUD-WD-rock"
         ],
-        "explanation": "AUD-SY-87a784b2f9",
+        "explanation": "AUD-SY-3af0242e25",
         "hint": "AUD-SY-860e3598a2"
       },
       "x_decodable_check": {
         "lesson_id": "L02-02",
         "texts": [
-          "hull",
-          "hill",
-          "hiss"
+          "lock",
+          "rock",
+          "sock"
         ]
       },
       "x_asset_refs": [
-        "AUD-WD-hill"
+        "AUD-WD-rock"
       ],
       "x_requires_audio": true,
       "x_remediation": {

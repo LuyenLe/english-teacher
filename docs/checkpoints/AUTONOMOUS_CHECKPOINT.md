@@ -2,6 +2,19 @@
 
 Hiệu lực: đến 07:00 ngày 25/12/2026 (giờ Việt Nam). Cập nhật mỗi giờ. Mục mới nhất nằm trên cùng.
 
+## Mốc 10 – 02:57, 25/12/2026 (giờ Việt Nam)
+
+- **Commit trước mốc này:** `f780926`; mốc này được ghi trong commit kế tiếp.
+- **Việc vừa xong:**
+  - Ba câu ở phần kiểm tra cuối bài (L01-01, L02-01, L02-02) trùng hoàn toàn với câu đã luyện trong cùng bài, nên chỉ đo trí nhớ. Đã đổi. Bộ kiểm tra nội dung trước đây bỏ sót vì chỉ so khi thứ tự lựa chọn giống nhau; giờ so cả khi khác thứ tự.
+  - Đọc lại toàn bộ cặp câu Anh – Việt của phần bài tập: không thấy câu sai nghĩa cần sửa. Đây là tự rà, chưa thay được người duyệt.
+  - Đo vị trí đáp án đúng trên màn hình của các câu chọn một: 77, 101 và 80 câu ở ô thứ nhất, hai, ba. Không đoán được bằng cách chạm mãi một ô, không cần sửa.
+  - Đối chiếu mục tiêu với bài tập: mục tiêu nào của 19 bài cũng có ít nhất một bài tập.
+- **Kết quả kiểm tra:** 204 test đạt; nội dung 0 lỗi, 0 cảnh báo; đi lại 3 bài đã sửa trên cỡ điện thoại, trả lời sai trước: 0 lỗi.
+- **Việc tiếp theo:** chỉ sửa lỗi thật nếu tìm thấy; báo cáo cuối lúc 07:00.
+- **Vướng mắc:** 27 trong 778 câu đọc chưa có tệp đạt kiểm tra, người lớn đọc thay.
+- **Chờ CEO quyết định:** xem mục cuối tệp.
+
 ## Mốc 9 – 01:59, 25/12/2026 (giờ Việt Nam)
 
 - **Commit trước mốc này:** `9a76d74`; mốc này được ghi trong commit kế tiếp.

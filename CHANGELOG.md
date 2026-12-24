@@ -14,7 +14,7 @@
 - Search finds Vietnamese lesson names, with or without the marks.
 - A page for the adult who helps (`#/guide`).
 - A sound that fails to load stops the word and says so; the adult can read it or try again. Before, the word went on without that sound.
-- Draft machine voice (750 of 777 sounds), 87 own drawings, own print font; every sound without a file is read by an adult.
+- Draft machine voice (751 of 778 sounds), 87 own drawings, own print font; every sound without a file is read by an adult.
 - `tools/draft-import/walk.mjs` does every draft lesson like a learner; new content rules in `validate.py`.
 ### Fixed
 - A resting hand on a touch screen no longer draws across the handwriting; a tile let go outside the exercise no longer sticks to the screen.
@@ -22,6 +22,7 @@
 - The home page no longer shows the first lesson for a moment to a learner who has already started.
 - Stage 02 no longer tells the learner to say one sound for each letter: sh, ch, ck, ll are two letters for one sound. The content check now fails on it. "Fox" is no longer said to have three sounds.
 - Two cloze items had a wrong choice that also made sense.
+- Three final-check items were the same as a practice item of the lesson. The content check now finds this when the choices are in another order.
 ### Changed
 - The review sheet of a lesson shows the lesson as the learner meets it, with the draft Vietnamese line under each English line.
 - Draft lessons moved from `content/` to `content-drafts/`; the review findings are fixed (`docs/qa/REVIEW_13_STATUS.md`).

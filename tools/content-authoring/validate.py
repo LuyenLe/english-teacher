@@ -270,7 +270,7 @@ def main():
                 same = [i for i, (a, b) in enumerate(zip(e["items"]["left"], e["items"]["right"])) if [a["id"], b["id"]] in e["answer_key"]]
                 if len(same) == len(e["items"]["left"]):
                     r.err(lid, "D", f"{eid} pairs are printed in answer order")
-            key = (e["prompt"], json.dumps(e["x_target"]), json.dumps(e["options"]), json.dumps(e["items"], sort_keys=True) if e["items"] else "", json.dumps(e["accepted_answers"]), json.dumps(e["x_asset_refs"]))
+            key = (e["prompt"], json.dumps(e["x_target"]), json.dumps(sorted(o["text"] for o in e["options"] or [])), json.dumps(e["items"], sort_keys=True) if e["items"] else "", json.dumps(e["accepted_answers"]), json.dumps(e["x_asset_refs"]))
             if key in prompts:
                 r.err(lid, "D", f"{eid} duplicates another exercise in the lesson")
             prompts.add(key)

@@ -28,7 +28,6 @@ aud-ln-x,letter_name,x,"Say the NAME of the letter 'x' (not its sound), once.",L
 aud-wd-bun,word,bun,"Say the word 'bun' once, clearly, en-US, neutral intonation.",L00-08
 aud-wd-pencil,word,pencil,"Say the word 'pencil' once, clearly, en-US, neutral intonation.",L00-08
 aud-wd-robot,word,robot,"Say the word 'robot' once, clearly, en-US, neutral intonation.",L00-08
-aud-wd-rock,word,rock,"Say the word 'rock' once, clearly, en-US, neutral intonation.",L00-08
 aud-wd-rocket,word,rocket,"Say the word 'rocket' once, clearly, en-US, neutral intonation.",L00-08
 aud-wd-tomato,word,tomato,"Say the word 'tomato' once, clearly, en-US, neutral intonation.",L00-08
 aud-wd-umbrella,word,umbrella,"Say the word 'umbrella' once, clearly, en-US, neutral intonation.",L00-08
@@ -59,6 +58,7 @@ aud-wd-banana,word,banana,"Say the word 'banana' once, clearly, en-US, neutral i
 aud-wd-man,word,man,"Say the word 'man' once, clearly, en-US, neutral intonation.",L00-08 L00-10 L01-02
 aud-wd-pen,word,pen,"Say the word 'pen' once, clearly, en-US, neutral intonation.",L00-08 L00-10 L01-04 L01-05 L01-08
 aud-wd-box,word,box,"Say the word 'box' once, clearly, en-US, neutral intonation.",L00-08 L01-06
+aud-wd-rock,word,rock,"Say the word 'rock' once, clearly, en-US, neutral intonation.",L00-08 L02-02
 aud-wd-dig,word,dig,"Say the word 'dig' once, clearly, en-US, neutral intonation.",L00-09
 aud-wd-net,word,net,"Say the word 'net' once, clearly, en-US, neutral intonation.",L00-09
 aud-wd-tub,word,tub,"Say the word 'tub' once, clearly, en-US, neutral intonation.",L00-09
@@ -723,6 +723,7 @@ aud-sy-2547447947,instruction,The sentence is: Jack has a red sock.,,L02-02
 aud-sy-25ae19b7a3,instruction,The letters ff make the same sound as f. Listen.,,L02-02
 aud-sy-316b65ee6c,instruction,Where can the duck hop?,,L02-02
 aud-sy-398eaf8809,instruction,Miss has the letters ss. Moss has the letters ss.,,L02-02
+aud-sy-3af0242e25,instruction,You heard rock. Look at the letters and say each sound.,,L02-02
 aud-sy-50e2804966,instruction,The word is miss. It has 3 sounds.,,L02-02
 aud-sy-516f1afc4a,instruction,"At the end of a short word, one sound is often written with two letters. The two letters make one sound.",,L02-02
 aud-sy-5412346c4d,instruction,The story says the duck can hop on the dock.,,L02-02

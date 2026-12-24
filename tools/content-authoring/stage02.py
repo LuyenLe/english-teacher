@@ -109,7 +109,7 @@ def l02_01():
     write_sentence(L, 5, "She got a fish.", tb["she"], rubric="RUB-S02-SENT"); w.append(L.exercises[-1]["exercise_id"])
     L.exblock("writing", w, "Write", "Listen, then write.")
     a = []
-    ex_listen_letter(L, "assessment", 1, "ch", "/tʃ/", ["sh", "c"], tb["ch"], k=2); a.append(L.exercises[-1]["exercise_id"])
+    ex_listen_letter(L, "assessment", 1, "ch", "/tʃ/", ["sh", "t"], tb["ch"], k=2); a.append(L.exercises[-1]["exercise_id"])
     ex_listen_word(L, "assessment", 2, "chin", ["chin", "shin", "chip"], bl, k=0); a.append(L.exercises[-1]["exercise_id"])
     ex_phon(L, "assessment", 2, "initial", ph("ch"), ["chop", "shop", "top"], bl, k=0); a.append(L.exercises[-1]["exercise_id"])
     ex_dict_word(L, "assessment", 3, "rush", bl); a.append(L.exercises[-1]["exercise_id"])
@@ -186,7 +186,7 @@ def l02_02():
     write_sentence(L, 4, "Jack has a pet duck.", pat, rubric="RUB-S02-SENT"); w.append(L.exercises[-1]["exercise_id"])
     L.exblock("writing", w, "Write", "Listen, then write.")
     a = []
-    ex_listen_word(L, "assessment", 1, "hill", ["hill", "hull", "hiss"], bl, k=1); a.append(L.exercises[-1]["exercise_id"])
+    ex_listen_word(L, "assessment", 1, "rock", ["rock", "lock", "sock"], bl, k=1); a.append(L.exercises[-1]["exercise_id"])
     ex_dict_word(L, "assessment", 2, "kiss", bl); a.append(L.exercises[-1]["exercise_id"])
     ex_phon(L, "assessment", 1, "rhyme", "duck", ["luck", "lock", "sock"], bl, k=0); a.append(L.exercises[-1]["exercise_id"])
     ex_sound_count(L, "assessment", 2, "sock", pat); a.append(L.exercises[-1]["exercise_id"])

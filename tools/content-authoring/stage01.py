@@ -113,7 +113,7 @@ def l01_01():
     write_words(L, 3, ["at", "sat", "pat"], bl); w.append(L.exercises[-1]["exercise_id"])
     L.exblock("writing", w, "Write", "Listen, then write.")
     a = []
-    ex_listen_letter(L, "assessment", 1, "p", "/p/", ["t", "s"], tb["p"], k=2); a.append(L.exercises[-1]["exercise_id"])
+    ex_listen_letter(L, "assessment", 1, "p", "/p/", ["t", "a"], tb["p"], k=2); a.append(L.exercises[-1]["exercise_id"])
     ex_listen_word(L, "assessment", 2, "sat", ["sat", "sap", "pat"], bl, k=0); a.append(L.exercises[-1]["exercise_id"])
     ex_phon(L, "assessment", 2, "initial", "/t/", ["sat", "tap", "pat"], bl, k=1); a.append(L.exercises[-1]["exercise_id"])
     ex_dict_word(L, "assessment", 3, "sap", bl); a.append(L.exercises[-1]["exercise_id"])
