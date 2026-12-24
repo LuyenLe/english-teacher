@@ -139,6 +139,7 @@ def main():
     intro, _ = k.create("Now you hear this:", voice=VOICE, speed=0.9, lang="en-us"); intro = shape(np.asarray(intro, dtype=np.float32), tail=0.3)
     i, n = map(int, o.part.split("/")); only = set(filter(None, o.only.split(","))); files, failed = {}, {}
     todo = [a for a in rows() if a["x_kind"] != "phoneme" and (not only or a["x_kind"] in only)]
+    todo = [a for a in todo if old.get(a["asset_id"], {}).get("provenance", {}).get("voice") != "human"]   # never replace a person by the machine
     todo = [a for a in todo if old.get(a["asset_id"], {}).get("script") != a["x_script_or_description"]][i - 1::n]
     for c, a in enumerate(todo):
         kind, script = a["x_kind"], a["x_script_or_description"]

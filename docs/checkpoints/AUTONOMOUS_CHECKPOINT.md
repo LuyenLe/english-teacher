@@ -2,6 +2,15 @@
 
 Hiệu lực: đến 07:00 ngày 25/12/2026 (giờ Việt Nam). Cập nhật mỗi giờ. Mục mới nhất nằm trên cùng.
 
+## Mốc 5 – 22:23, 24/12/2026 (giờ Việt Nam)
+
+- **Commit trước mốc này:** `ef0254e`; mốc này được ghi trong commit kế tiếp.
+- **Việc vừa xong:** thực hiện quyết định CEO về âm thanh (DR-002): kịch bản thu 26 âm, phiếu thu, phiếu duyệt của chuyên gia, điều khoản quyền sử dụng (nháp, chờ luật sư), công cụ kiểm tra và nhập bản thu, chốt chặn để giọng máy không thể thành âm thanh chính thức.
+- **Kết quả kiểm tra:** 190 test đạt; 6 test của công cụ thu âm đạt; 27 test trình duyệt đạt; đi lại 4 bài (L00-03, L01-01, L01-04, L02-01): 0 lỗi. Nội dung và màn hình bài học không đổi.
+- **Việc tiếp theo:** tốc độ tải trang trên mạng chậm; hướng dẫn ngắn cho người lớn đi kèm; rà tài liệu bàn giao.
+- **Vướng mắc:** chưa có người thu, chuyên gia, luật sư; repo đang công khai nên không được chứa hợp đồng, tên người hay bản thu gốc.
+- **Chờ CEO quyết định:** xem mục cuối tệp.
+
 ## Mốc 4 – 22:02, 24/12/2026 (giờ Việt Nam)
 
 - **Commit trước mốc này:** `bc49071`; mốc này được ghi trong commit kế tiếp.
@@ -45,7 +54,7 @@ Hiệu lực: đến 07:00 ngày 25/12/2026 (giờ Việt Nam). Cập nhật m�
 
 ## Quyết định chờ CEO
 
-1. Nguồn giọng đọc chính thức. Đề xuất: người bản ngữ thu 26 âm đơn trước, vì đây là phần máy làm kém nhất; giọng máy cho lời dẫn sau khi có người nghe duyệt.
+1. ~~Nguồn giọng đọc chính thức.~~ **Đã quyết định 24/12:** người bản ngữ Mỹ có kinh nghiệm dạy phonics thu, chuyên gia độc lập duyệt (DR-002). Còn chờ CEO: người thu, chuyên gia, luật sư, ngân sách; và repo có tiếp tục công khai khi chứa bản ghi không.
 2. Lời hướng dẫn nói bằng tiếng Anh (đang làm) hay tiếng Việt.
 3. Người duyệt chuyên môn cho 13 bài nháp.
 4. Cho phép bài tự viết (FR-04) trong ứng dụng chính thức, và mức đạt của các bảng tiêu chí.

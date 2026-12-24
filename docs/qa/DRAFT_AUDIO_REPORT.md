@@ -38,10 +38,6 @@ Chỗ nào thiếu, ứng dụng không hiện nút nghe mà hiện lời để 
 - Âm đơn là phần yếu nhất. Máy tạo giọng không được làm để nói âm rời; các âm s, r, l, v ngắn hơn cách giáo viên thường kéo dài. Tám âm không đạt kiểm tra nên bỏ, không dùng tạm.
 - Mô hình nghe có thể nhầm cả hai chiều. Kết quả "đạt" không thay cho người nghe.
 
-## Cách thay bằng giọng người
+## Thay bằng giọng người
 
-1. Thu 26 âm, tên tệp theo mẫu `aud-ph-s.wav`, `aud-ph-sh.wav`. Nội dung cần nói nằm ở `content-drafts/assets-manifest/audio.json`.
-2. Chạy `python3 tools/draft-audio/import_sounds.py THƯ_MỤC --creator ... --source ... --license ...`
-3. Chạy `npm run draft:content && npm run draft:build`.
-
-Tệp thu vẫn là nháp cho đến khi có người duyệt.
+CEO đã quyết định ngày 24/12/2026: âm thanh chính thức do người bản ngữ Mỹ thu, giọng máy chỉ dùng cho bản xem thử (`docs/decisions/DR-002-official-letter-sound-audio.md`). Bộ thu âm và các bước nằm ở `docs/audio/README.md`.

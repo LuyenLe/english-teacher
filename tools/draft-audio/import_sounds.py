@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Put recorded sound files into the draft lessons. Use it for a person's recordings of the 26 letter sounds.
+"""Put MACHINE-made sound files into the draft lessons, for the preview only. A person's recordings go through tools/recording/takes.py.
 
 Put WAV/MP3/M4A files in one folder, named after the slot in lower case: aud-ph-s.wav, aud-ph-sh.wav, aud-wd-ship.wav ...
 (slots and what to say: content-drafts/assets-manifest/audio.json). Then:
-  python3 tools/draft-audio/import_sounds.py DIR --creator "Name, date" --source "Studio recording" --license "Owned by the project"
+  python3 tools/draft-audio/import_sounds.py DIR --creator "Tool and model" --source "Machine voice ..." --license "Licence of the model"
   npm run draft:content && npm run draft:build
-An optional DIR/evidence.json {slot: {...}} is stored with the file. The files stay DRAFT until a person approves them.
+An optional DIR/evidence.json {slot: {...}} is stored with the file. The files stay DRAFT and can never become official sound (DR-002).
 Needs ffmpeg.
 """
 import argparse, glob, hashlib, json, os, subprocess, sys
@@ -25,6 +25,8 @@ for f in sorted(glob.glob(f"{o.dir}/*.*")):
         continue
     if slot not in slots:
         sys.exit(f"{f}: no slot named {slot}")
+    if index["files"].get(slots[slot]["asset_id"], {}).get("provenance", {}).get("voice") == "human":
+        sys.exit(f"{slot}: a person's recording is there already; not replaced")
     a = slots[slot]; uri = f"audio/{slot}.mp3"; out = f"{ROOT}/content-drafts/{uri}"
     # Cut silence at both ends, even out loudness, leave a short tail so that the end of a stop is not swallowed.
     trim = "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse"

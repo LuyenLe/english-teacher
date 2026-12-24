@@ -44,6 +44,22 @@ export function validateBundle(input: unknown): Issue[] {
     add("LABEL", "placeholder", "po_supplied content must not be marked placeholder");
   }
 
+  // Official sound (CEO DR-002): a person's voice, rights confirmed; letter sounds also passed by an independent expert.
+  b.assets.forEach((a) => {
+    if (a.asset_type !== "audio" || a.qa_status !== "approved") return;
+    const p = a.provenance;
+    const at = `assets.${a.asset_id}`;
+    if (!p) {
+      if (b.data_class !== "synthetic") add("AUDIO_NOT_CLEARED", at, "approved audio does not say whose voice it is and who may use it");
+      return;
+    }
+    if (!a.audio_kind && b.data_class !== "synthetic") add("AUDIO_NOT_CLEARED", at, "approved audio does not say what kind of sound it is");
+    if (p.voice === "machine") add("AUDIO_NOT_CLEARED", at, "a machine voice can not be approved as official audio");
+    if (!p.rights || !(p.rights.commercial_use && p.rights.editing && p.rights.distribution)) add("AUDIO_NOT_CLEARED", at, "rights for commercial use, editing and distribution are not confirmed");
+    if (a.audio_kind === "phoneme" && !p.expert_review?.passed) add("AUDIO_NOT_CLEARED", at, "a letter sound needs a passed review by a phonics expert");
+    if (p.expert_review && p.expert_review.reviewer === p.speaker) add("AUDIO_NOT_CLEARED", at, "the speaker can not review their own recording");
+  });
+
   // Unique IDs per entity, and block IDs globally
   const check = (kind: string, ids: string[]) =>
     dups(ids).forEach((d) => add("DUPLICATE_ID", kind, `duplicate ${kind} id: ${d}`));

@@ -79,6 +79,7 @@ def asset(aid, atype, kind, target, script, description=None, lesson=None):
         a.update(uri=rec["uri"], mime_type="audio/mpeg", source=rec["source"], creator=rec["creator"], license=rec["license"],
                  version=rec["version"], qa_status="DRAFT")
         a["x_auto_check"] = rec["auto_check"]
+        a["x_provenance"] = rec.get("provenance", {"voice": "machine", "speaker": None, "rights": None, "expert_review": None})
     if aid in DRAWN:
         a.update(uri=f"images/{aid.lower()}.svg", mime_type="image/svg+xml", source="Own drawing for this project (tools/content-authoring/pictures.py, letterforms.py)",
                  creator="Drawn as code by Claude; not reviewed", license="Project-owned, no third-party material", version="0.1.0-draft", qa_status="DRAFT")

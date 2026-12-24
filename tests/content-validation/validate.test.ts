@@ -89,3 +89,32 @@ describe("content integrity + CLI", () => {
     expect(bad.stdout).toContain("MISSING_ASSET");
   });
 });
+
+describe("official sound (CEO DR-002)", () => {
+  const cleared = {
+    voice: "human", speaker: "US-VOICE-01",
+    rights: { ref: "RIGHTS-001", commercial_use: true, editing: true, distribution: true },
+    expert_review: { reviewer: "PHONICS-01", date: "2027-01-31", passed: true },
+  };
+  const issues = (p: object | undefined, kind = "phoneme") =>
+    codes(mut((b) => {
+      Object.assign(b.assets[0], { asset_type: "audio", mime_type: "audio/mpeg", qa_status: "approved", audio_kind: kind, ...(p ? { provenance: p } : {}) });
+    })).filter((c) => c === "AUDIO_NOT_CLEARED");
+  it("accepts a person's reviewed recording with confirmed rights", () => expect(issues(cleared)).toEqual([]));
+  it("never accepts a machine voice, for any kind of sound", () => {
+    expect(issues({ ...cleared, voice: "machine" })).toHaveLength(1);
+    expect(issues({ ...cleared, voice: "machine" }, "instruction")).toHaveLength(1);
+  });
+  it("needs all three rights", () => {
+    for (const k of ["commercial_use", "editing", "distribution"]) expect(issues({ ...cleared, rights: { ...cleared.rights, [k]: false } }), k).toHaveLength(1);
+    expect(issues({ ...cleared, rights: null })).toHaveLength(1);
+  });
+  it("needs an expert for a letter sound, and not the speaker", () => {
+    expect(issues({ ...cleared, expert_review: null })).toHaveLength(1);
+    expect(issues({ ...cleared, expert_review: { ...cleared.expert_review, passed: false } })).toHaveLength(1);
+    expect(issues({ ...cleared, expert_review: { ...cleared.expert_review, reviewer: "US-VOICE-01" } })).toHaveLength(1);
+    expect(issues({ ...cleared, expert_review: null }, "word")).toEqual([]);
+  });
+  it("real content must say where every approved sound comes from", () =>
+    expect(codes(mut((b) => { b.data_class = "po_supplied"; b.placeholder = false; Object.assign(b.assets[0], { asset_type: "audio", qa_status: "approved" }); }))).toContain("AUDIO_NOT_CLEARED"));
+});

@@ -228,6 +228,7 @@ export function convert(src: ReturnType<typeof readSource>) {
     asset_id: lc(a.asset_id), asset_type: a.asset_type, uri: a.uri, mime_type: a.mime_type, locale: a.locale ?? "en-US",
     target: a.x_kind === "phoneme" ? null : a.target, source: a.source, creator: a.creator, license: a.license, version: a.version,
     qa_status: "pending", transcript_match: null, // no person has checked it
+    ...(a.asset_type === "audio" ? { audio_kind: a.x_kind, provenance: a.x_provenance } : {}),
   }));
   const strokes = src.formation.strokes as Record<string, { width: number; paths: string[] }>;
   const bundle = {

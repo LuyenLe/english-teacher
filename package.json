@@ -13,6 +13,8 @@
     "build": "vite build --config apps/web/vite.config.ts",
     "preview": "vite preview --config apps/web/vite.config.ts",
     "test:e2e": "playwright test",
+    "recording:kit": "python3 tools/recording/kit.py",
+    "test:recording": "python3 tools/recording/test_takes.py && python3 tools/recording/kit.py --check",
     "draft:content": "python3 tools/content-authoring/build.py && python3 tools/content-authoring/validate.py",
     "draft:build": "tsx tools/draft-import/build-bundle.ts && vite build --config tools/draft-import/vite.preview.config.ts",
     "draft:share": "DRAFT_SHARE=1 vite build --config tools/draft-import/vite.preview.config.ts",

@@ -151,6 +151,13 @@ export const Exercise = z.strictObject({
 
 // 5. Asset
 export const QaStatus = z.enum(["pending", "approved", "rejected"]);
+/** Where a sound comes from and who may use it. Names stay out: speaker, reviewer and contract are codes (CEO DR-002). */
+export const Provenance = z.strictObject({
+  voice: z.enum(["human", "machine"]),
+  speaker: NonEmpty.nullable(),
+  rights: z.strictObject({ ref: NonEmpty, commercial_use: z.boolean(), editing: z.boolean(), distribution: z.boolean() }).nullable(),
+  expert_review: z.strictObject({ reviewer: NonEmpty, date: z.iso.date(), passed: z.boolean() }).nullable(),
+});
 export const Asset = z.strictObject({
   asset_id: Id,
   asset_type: z.enum(["audio", "image"]),
@@ -164,6 +171,8 @@ export const Asset = z.strictObject({
   version: Version,
   qa_status: QaStatus,
   transcript_match: z.boolean().nullable(),
+  audio_kind: z.enum(["phoneme", "letter_name", "word", "sentence", "passage_narration", "instruction"]).optional(), // 1.1
+  provenance: Provenance.optional(), // 1.1
 });
 
 // 6. LearnerProgress (CEO: no mastery rules; mastery_state fixed to not_evaluated)

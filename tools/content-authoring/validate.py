@@ -330,6 +330,12 @@ def main():
                 for f in ("x_model_responses", "x_common_errors", "x_correction_guidance"):
                     if not e.get(f):
                         r.err(lid, "D", f"{eid} missing {f}")
+            # a letter has a name and a sound: what the learner is asked for is what is played
+            heard = (e.get("x_audio") or {}).get("stimulus") or []
+            if "letter you hear" in e["x_say"] and any(not h.startswith("AUD-LN-") for h in heard):
+                r.err(lid, "E", f"{eid} asks for a letter name but plays {heard}")
+            if re.search(r"this sound", e["x_say"]) and any(not h.startswith("AUD-PH-") for h in heard):
+                r.err(lid, "E", f"{eid} asks for a sound but plays {heard}")
             # the lessons teach that a sentence starts with a capital letter, so what they say must do it too
             for x in filter(None, (fb.get("explanation"), fb.get("hint"), e["x_say"])):
                 if re.search(r"(^|[.!?] )[a-z]\w* \w", x):

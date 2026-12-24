@@ -28,3 +28,6 @@ Exercise: `x_lesson_id`, `x_phase`, `x_objective_ids`, `x_instructions`, `x_deco
 6. Status enum: draft / in_review / approved / published / blocked — authors use only draft/in_review.
 
 Validate with `python3 tools/content-authoring/validate.py`.
+
+## Asset fields added in 1.1.0-draft (DR-002)
+Optional: `audio_kind` (phoneme, letter_name, word, sentence, passage_narration, instruction) and `provenance` (`voice` human or machine, `speaker` code, `rights`, `expert_review`). In content that is not a test fixture, an `approved` sound needs both. A machine voice can not be approved. A letter sound also needs a passed review by an expert who is not the speaker.
