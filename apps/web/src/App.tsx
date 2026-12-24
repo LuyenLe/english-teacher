@@ -12,7 +12,7 @@ import { isTeachingLesson } from "./lesson/steps";
 import { AudioProvider } from "./media/audio";
 import { ReviewPage } from "./progress/ProgressPages";
 import { pgStrings } from "./progress/strings";
-import { store } from "./progress/singleton";
+import { keepSaved, store } from "./progress/singleton";
 
 import { LessonBlocks } from "./player/LessonPlayer";
 import { findLesson, findStage, isLearnable, neighbours, nextOnPathway, searchLessons } from "./pathway/model";
@@ -77,7 +77,10 @@ function LessonPage({ b, id, only }: { b: ContentBundle; id: string; only?: stri
   useEffect(() => {
     // Resume record: only for lessons the learner can actually open (never draft/unavailable).
     // Doing one old exercise again does not move the learner's place on the pathway.
-    if (learnable && !only) void store.service.recordLessonVisit(id).catch(() => {});
+    if (learnable && !only) {
+      void store.service.recordLessonVisit(id).catch(() => {});
+      keepSaved();
+    }
   }, [id, learnable, only]);
   if (!lesson)
     return (

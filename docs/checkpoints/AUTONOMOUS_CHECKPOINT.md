@@ -2,6 +2,17 @@
 
 Hiệu lực: đến 07:00 ngày 25/12/2026 (giờ Việt Nam). Cập nhật mỗi giờ. Mục mới nhất nằm trên cùng.
 
+## Mốc 11 – 03:56, 25/12/2026 (giờ Việt Nam)
+
+- **Commit trước mốc này:** `bd38f35`; mốc này được ghi trong commit kế tiếp.
+- **Việc vừa xong:**
+  - Thử ứng dụng khi trình duyệt không cho lưu (không có bộ nhớ, bị từ chối, đầy bộ nhớ): bài học vẫn chạy, nhưng lời báo tiến độ sẽ mất chỉ nằm ở cuối trang chủ và trang Ôn lại. Giờ có lời báo rõ ở đầu trang chủ và ngay trước nút bắt đầu bài.
+  - Khi mở bài, ứng dụng xin trình duyệt giữ lâu dài phần tiến độ đã lưu. Trình duyệt có quyền từ chối; không có gì được gửi ra ngoài.
+- **Kết quả kiểm tra:** 207 test đạt; 27 test trình duyệt của ứng dụng chính thức đạt.
+- **Việc tiếp theo:** chỉ sửa lỗi thật nếu tìm thấy; báo cáo cuối lúc 07:00.
+- **Vướng mắc:** Safari có thể tự xóa dữ liệu của trang lâu không mở (theo tài liệu của Safari là khoảng 7 ngày sử dụng trình duyệt); chưa thử được trên máy Apple thật. Cách giữ an toàn hiện có là nút xuất tiến độ; ứng dụng chưa có nhập lại (đã khóa "để sau"). 27 trong 778 câu đọc chưa có tệp đạt kiểm tra.
+- **Chờ CEO quyết định:** xem mục cuối tệp.
+
 ## Mốc 10 – 02:57, 25/12/2026 (giờ Việt Nam)
 
 - **Commit trước mốc này:** `f780926`; mốc này được ghi trong commit kế tiếp.

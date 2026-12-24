@@ -16,6 +16,7 @@
 - A sound that fails to load stops the word and says so; the adult can read it or try again. Before, the word went on without that sound.
 - Draft machine voice (751 of 778 sounds), 87 own drawings, own print font; every sound without a file is read by an adult.
 - `tools/draft-import/walk.mjs` does every draft lesson like a learner; new content rules in `validate.py`.
+- When the browser saves nothing (a private window, for example), the home page and the lesson cover say so before the learner starts. Opening a lesson asks the browser to keep the saved progress.
 ### Fixed
 - A resting hand on a touch screen no longer draws across the handwriting; a tile let go outside the exercise no longer sticks to the screen.
 - After redoing a skipped step from the last screen, the learner returns to the last screen.

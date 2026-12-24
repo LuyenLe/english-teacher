@@ -8,9 +8,7 @@ import { practised, ReviewLessons } from "./ReviewLessons";
 import { pgStrings } from "./strings";
 import { store } from "./singleton";
 
-export function LocalOnlyNotice() {
-  const { locale } = useI18n();
-  const s = pgStrings[locale];
+function usePersistent() {
   // `persistent` can flip to false after the IndexedDB open attempt fails (TU-06 minor 1), so re-read once it settles.
   const [persistent, setPersistent] = useState(store.persistent);
   useEffect(() => {
@@ -20,12 +18,19 @@ export function LocalOnlyNotice() {
       live = false;
     };
   }, []);
-  return (
-    <p className="muted">
-      {s.localOnly}
-      {!persistent && <> {s.notPersistent}</>}
-    </p>
-  );
+  return persistent;
+}
+
+/** `warned`: the page already carries the warning at its top. */
+export function LocalOnlyNotice({ warned }: { warned?: boolean }) {
+  const { locale } = useI18n();
+  return usePersistent() ? <p className="muted">{pgStrings[locale].localOnly}</p> : warned ? null : <NotSaved />;
+}
+
+/** Said where a lesson starts, not only on the review page: nobody should finish a lesson and then learn that it was not kept. */
+export function NotSaved() {
+  const { locale } = useI18n();
+  return usePersistent() ? null : <p className="notsaved" role="status">{pgStrings[locale].notPersistent}</p>;
 }
 
 /** Learner-initiated JSON export (CEO decision 5). Runs only on button press; builds a Blob and downloads it locally. */

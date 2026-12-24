@@ -4,7 +4,7 @@ import { CONTENT_LANG } from "../i18n/strings";
 import { lessonPlace } from "../lesson/LessonFlow";
 import { isTeachingLesson } from "../lesson/steps";
 import { findStage, isLearnable, lessonsOfStage, orderedStages } from "../pathway/model";
-import { LocalOnlyNotice } from "../progress/ProgressPages";
+import { LocalOnlyNotice, NotSaved } from "../progress/ProgressPages";
 import { href } from "../router";
 import { homeStrings, type HKey } from "./strings";
 import { lessonState, nextLesson, openLessons, skillCounts, stageState, useFacts, type Skill } from "./progress";
@@ -49,6 +49,7 @@ export function Home({ b }: { b: ContentBundle }) {
   return (
     <div className="home">
       <h1>{t("pathway.heading")}</h1>
+      <NotSaved />
       <section className="continue" aria-labelledby="cont" aria-busy={!f}>
         <h2 id="cont">{h(next && f && f.progress.size === 0 ? "begin" : "go")}</h2>
         {/* Until the saved progress is read, no lesson is offered: the first one would be wrong for a returning learner. */}
@@ -100,7 +101,7 @@ export function Home({ b }: { b: ContentBundle }) {
           </dl>
         )}
         <p className="muted">{h("counts")} {h("mastery")}</p>
-        <LocalOnlyNotice />
+        <LocalOnlyNotice warned />
       </section>
     </div>
   );

@@ -2,7 +2,7 @@
 import type { Locale } from "../i18n/strings";
 const en = {
   localOnly: "Progress is stored only in this browser on this device. It is not synchronised to other devices.",
-  notPersistent: "This browser does not provide local storage (IndexedDB): progress will be lost when the page is reloaded.",
+  notPersistent: "This browser does not let the app save. Progress will be lost when the page is reloaded or closed. If this is a private window, open the app in a normal one.",
   readFail: "Saved progress could not be read.",
   navReview: "Review",
   reviewHeading: "Review: recorded attempts",
@@ -31,7 +31,7 @@ const en = {
 export type PgKey = keyof typeof en;
 const vi: Record<PgKey, string> = {
   localOnly: "Tiến độ chỉ được lưu trong trình duyệt này, trên thiết bị này. Không đồng bộ sang thiết bị khác.",
-  notPersistent: "Trình duyệt này không có lưu trữ cục bộ (IndexedDB): tiến độ sẽ mất khi tải lại trang.",
+  notPersistent: "Trình duyệt này không cho ứng dụng lưu lại. Tiến độ sẽ mất khi tải lại hoặc đóng trang. Nếu đây là cửa sổ ẩn danh, hãy mở ứng dụng bằng cửa sổ thường.",
   readFail: "Không đọc được tiến độ đã lưu.",
   navReview: "Ôn lại",
   reviewHeading: "Ôn lại: các lần làm đã ghi",

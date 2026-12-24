@@ -18,6 +18,7 @@ import { isTeachingLesson, lessonSteps, missesCapital, phaseRuns, sentenceNote, 
 import { nextLesson, skillOf, stageState, type Facts } from "../../apps/web/src/home/progress";
 import { loadDefaultBundle } from "../../apps/web/src/content/load";
 import { source } from "../../apps/web/src/content/source";
+import { keepSaved, store } from "../../apps/web/src/progress/singleton";
 import { practised } from "../../apps/web/src/progress/ReviewLessons";
 import { nextOnPathway, searchLessons } from "../../apps/web/src/pathway/model";
 
@@ -402,5 +403,37 @@ describe("the end of a lesson", () => {
     await act(async () => fireEvent.click(screen.getAllByRole("radio").find((r) => r.textContent !== right)!));
     await press("Kiểm tra");
     expect(document.querySelector(".feedback .no")!.textContent).toBe("Chưa đúng. Con thử lại nhé.");
+  });
+});
+
+describe("keeping the progress", () => {
+  afterEach(() => { store.persistent = true; vi.unstubAllGlobals(); });
+
+  it("says before a lesson starts, and on the home page, that this browser saves nothing", async () => {
+    store.persistent = false;
+    render(<I18nProvider initial="vi"><AudioProvider b={b}><LessonFlow b={b} lesson={lesson("l00-01")} completed={false} onComplete={async () => {}} /></AudioProvider></I18nProvider>);
+    expect(screen.getByTestId("lesson-cover").querySelector(".notsaved")!.textContent).toMatch(/Tiến độ sẽ mất/);
+    cleanup();
+    window.location.hash = "#/";
+    render(<App load={{ ok: true, bundle: b }} />);
+    expect(await screen.findAllByText(/Tiến độ sẽ mất/)).toHaveLength(1);
+  });
+
+  it("says nothing of the kind when the progress is saved", () => {
+    render(<I18nProvider initial="vi"><AudioProvider b={b}><LessonFlow b={b} lesson={lesson("l00-01")} completed={false} onComplete={async () => {}} /></AudioProvider></I18nProvider>);
+    expect(document.querySelector(".notsaved")).toBeNull();
+  });
+
+  it("asks the browser once to keep the data, and lives with a refusal", async () => {
+    const persist = vi.fn(async () => false);
+    vi.stubGlobal("navigator", { storage: { persisted: async () => false, persist } });
+    keepSaved();
+    await vi.waitFor(() => expect(persist).toHaveBeenCalledTimes(1));
+    vi.stubGlobal("navigator", { storage: { persisted: async () => true, persist } });
+    keepSaved();
+    await Promise.resolve();
+    expect(persist).toHaveBeenCalledTimes(1);
+    vi.stubGlobal("navigator", {});
+    expect(keepSaved).not.toThrow();
   });
 });

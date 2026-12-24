@@ -3,6 +3,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import type { ContentBundle, Lesson } from "../../../../packages/content-schema/src/schemas";
 import { useI18n } from "../i18n/I18nContext";
 import { CONTENT_LANG } from "../i18n/strings";
+import { NotSaved } from "../progress/ProgressPages";
 import { useAudio } from "../media/audio";
 import { source } from "../content/source";
 import { href } from "../router";
@@ -96,6 +97,7 @@ function Flow({ b, lesson, completed, onComplete, next, only }: FlowProps) {
         {(lesson.new_graphemes?.length || lesson.new_tricky_words?.length) ? <p className="newthings" aria-label={t("learned")}>{[...new Set(lesson.new_graphemes)].map((g) => <Print key={g} className="chip">{g}</Print>)}{lesson.new_tricky_words?.map((w) => <Print key={w} className="chip hearted">{w}</Print>)}</p> : null}
         <ol className="phaselist">{runs.map((r, i) => <li key={i} className={r.phase}><PhaseIcon p={r.phase} />{t(`phase.${r.phase}` as LKey)}</li>)}</ol>
         {completed && <p role="status" data-testid="lesson-completed" className="ok">{t("completed")}</p>}
+        <NotSaved />
         <div className="row">
           {saved.at > 0 && saved.at < steps.length - 1 ? (
             <><button type="button" className="primary" onClick={() => begin(saved.at)}>{t("resume")} {saved.at + 1}</button><button type="button" className="ghostbtn" onClick={() => begin(0)}>{t("restart")}</button></>
