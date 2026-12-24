@@ -1,8 +1,10 @@
 import { useEffect, useState } from "react";
-import type { Attempt } from "../../../../packages/content-schema/src/schemas";
+import type { Attempt, ContentBundle } from "../../../../packages/content-schema/src/schemas";
 import { exportFileName, exportProgress, toReviewRows } from "../../../../packages/progress/src";
 import { useI18n } from "../i18n/I18nContext";
 import { href } from "../router";
+import { isTeachingLesson } from "../lesson/steps";
+import { practised, ReviewLessons } from "./ReviewLessons";
 import { pgStrings } from "./strings";
 import { store } from "./singleton";
 
@@ -65,7 +67,7 @@ export function ExportProgress() {
   );
 }
 
-export function ReviewPage({ knownExercises }: { knownExercises: Set<string> }) {
+export function ReviewPage({ b, knownExercises }: { b: ContentBundle; knownExercises: Set<string> }) {
   const { locale } = useI18n();
   const s = pgStrings[locale];
   const [rows, setRows] = useState<Attempt[] | null>(null);
@@ -85,16 +87,20 @@ export function ReviewPage({ knownExercises }: { knownExercises: Set<string> }) 
       live = false;
     };
   }, []);
-  const list = rows ? toReviewRows(rows) : [];
+  const teaching = b.lessons.some(isTeachingLesson);
+  const lessons = rows ? practised(b, rows) : [];
+  const shown = new Set(b.exercises.filter((e) => b.lessons.some((l) => l.lesson_id === e.lesson_id && isTeachingLesson(l))).map((e) => e.exercise_id));
+  const list = rows ? toReviewRows(rows.filter((r) => !shown.has(r.exercise_id))) : [];
   return (
     <>
-      <h1>{s.reviewHeading}</h1>
-      <p>{s.reviewIntro}</p>
-      <LocalOnlyNotice />
+      <h1>{teaching ? s.reviewTitle : s.reviewHeading}</h1>
+      <p>{teaching ? s.reviewLead : s.reviewIntro}</p>
+      {!teaching && <LocalOnlyNotice />}
       {failed && <p role="alert">{s.readFail}</p>}
       {skipped > 0 && <p role="status">{s.skipped} {skipped}</p>}
       {!failed && rows === null && <p role="status">{s.loading}</p>}
-      {rows !== null && list.length === 0 && <p role="status">{s.reviewEmpty}</p>}
+      {rows !== null && list.length === 0 && lessons.length === 0 && (teaching ? <p role="status">{s.reviewNone} <a href={href.home()}>{s.toLessons}</a></p> : <p role="status">{s.reviewEmpty}</p>)}
+      <ReviewLessons b={b} list={lessons} />
       {list.length > 0 && (
         <table>
           <caption className="sr-only">{s.reviewHeading}</caption>
@@ -118,6 +124,7 @@ export function ReviewPage({ knownExercises }: { knownExercises: Set<string> }) 
           </tbody>
         </table>
       )}
+      {teaching && <LocalOnlyNotice />}
       <ExportProgress />
     </>
   );

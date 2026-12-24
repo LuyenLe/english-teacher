@@ -627,7 +627,7 @@ def l01_08():
     ex_phon(L, "independent", 1, "rhyme", "wet", ["win", "web", "jet"], bl, k=2); i.append(ids())
     ex_phon(L, "independent", 1, "initial", ph("y"), ["wet", "yes", "jet"], bl, k=1); i.append(ids())
     cloze(L, "independent", [1, 3], "We go to the ___.", ["bus", "bun", "bug"], "bus", "We can go to a bus.", bl, k=1); i.append(ids())
-    cloze(L, "independent", [1, 3], "The kid has a red ___.", ["cop", "cap", "zip"], "cap", "A kid can have a red cap.", bl, k=2); i.append(ids())
+    cloze(L, "independent", [1, 3], "The kid has a red ___.", ["cop", "cap", "hop"], "cap", "A kid can have a red cap.", bl, k=2); i.append(ids())
     tricky("independent", "to", ["top", "tap"], 0, "L01-04"); i.append(ids())
     tricky("independent", "go", ["got", "gap"], 2, "L01-05"); i.append(ids())
     ex_dict_word(L, "independent", 2, "web", bl); i.append(ids())

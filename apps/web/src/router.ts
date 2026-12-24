@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 export type Route =
   | { name: "home" }
   | { name: "stage"; id: string }
-  | { name: "lesson"; id: string }
+  | { name: "lesson"; id: string; only?: string }
   | { name: "search"; q: string }
   | { name: "review" }
   | { name: "guide" }
@@ -31,8 +31,9 @@ export function parseHash(hash: string): Route {
     return id === null ? { name: "notfound" } : { name: "stage", id };
   }
   if (seg[0] === "lesson" && seg[1] && seg.length === 2) {
+    const only = new URLSearchParams(query).get("do");
     const id = decode(seg[1]);
-    return id === null ? { name: "notfound" } : { name: "lesson", id };
+    return id === null ? { name: "notfound" } : { name: "lesson", id, ...(only ? { only } : {}) };
   }
   if (seg[0] === "search" && seg.length === 1) return { name: "search", q: new URLSearchParams(query).get("q") ?? "" };
   if (seg[0] === "review" && seg.length === 1) return { name: "review" };
@@ -49,6 +50,8 @@ export const href = {
   home: () => "#/",
   stage: (id: string) => `#/stage/${encodeURIComponent(id)}`,
   lesson: (id: string) => `#/lesson/${encodeURIComponent(id)}`,
+  /** One exercise of a lesson, on its own. */
+  redo: (id: string, exercise: string) => `#/lesson/${encodeURIComponent(id)}?do=${encodeURIComponent(exercise)}`,
   review: () => "#/review",
   guide: () => "#/guide",
   exercises: () => "#/exercises",

@@ -40,19 +40,21 @@ const ICON: Record<string, string> = {
   independent: "M12 11a3.500 3.500 0 1 0 0-7 3.500 3.500 0 0 0 0 7zM5 21c0-4 3-7 7-7s7 3 7 7", reading: "M4 6h16M4 11h16M4 16h10", writing: "M4 20l1-5L16 4l4 4L9 19z", check: "M4 12l5 6L20 5",
 };
 
-export function LessonFlow({ b, lesson, completed, onComplete, next }: { b: ContentBundle; lesson: Lesson; completed: boolean; onComplete: () => Promise<void>; next?: Lesson }) {
-  return <BundleCtx.Provider value={b}><Flow b={b} lesson={lesson} completed={completed} onComplete={onComplete} next={next} /></BundleCtx.Provider>;
+interface FlowProps { b: ContentBundle; lesson: Lesson; completed: boolean; onComplete: () => Promise<void>; next?: Lesson; /** Opens this one exercise and returns to the review page after it. */ only?: string }
+export function LessonFlow(p: FlowProps) {
+  return <BundleCtx.Provider value={p.b}><Flow {...p} /></BundleCtx.Provider>;
 }
 
-function Flow({ b, lesson, completed, onComplete, next }: { b: ContentBundle; lesson: Lesson; completed: boolean; onComplete: () => Promise<void>; next?: Lesson }) {
+function Flow({ b, lesson, completed, onComplete, next, only }: FlowProps) {
   const t = useL();
   const { locale } = useI18n();
   const audio = useAudio();
   const steps = useMemo(() => lessonSteps(b, lesson), [b, lesson]);
   const runs = useMemo(() => phaseRuns(steps), [steps]);
   const [saved] = useState(() => { const p = place.read(lesson); return { at: Math.min(p.at, steps.length - 1), max: Math.min(p.max, steps.length - 1) }; });
-  const [open, setOpen] = useState(false);
-  const [at, setAt] = useState(0);
+  const alone = only ? steps.findIndex((s) => s.exercise?.exercise_id === only) : -1;
+  const [open, setOpen] = useState(alone >= 0);
+  const [at, setAt] = useState(Math.max(alone, 0));
   const [max, setMax] = useState(saved.max);
   const [round, setRound] = useState<Record<string, number>>({});
   const [missed, setMissed] = useState<string[]>([]);
@@ -63,10 +65,10 @@ function Flow({ b, lesson, completed, onComplete, next }: { b: ContentBundle; le
 
   useEffect(() => {
     if (!open) return;
-    place.write(lesson, { at, max: Math.max(max, at) });
+    if (alone < 0) place.write(lesson, { at, max: Math.max(max, at) });
     if (moved.current) box.current?.querySelector<HTMLElement>("[data-step-heading]")?.focus({ preventScroll: true });
     window.scrollTo?.(0, 0);
-  }, [at, open, lesson, max]);
+  }, [at, open, lesson, max, alone]);
 
   const { warm } = audio;
   const firstSound = (steps[at]?.block.metadata as unknown as ViewMeta | undefined)?.say?.audio ?? steps[at]?.exercise?.say?.audio;
@@ -115,14 +117,15 @@ function Flow({ b, lesson, completed, onComplete, next }: { b: ContentBundle; le
   };
   const leave = (id: string) => {
     if (!answered.current.has(id)) again(id); // skipped: offered once more on the last screen
-    go(at + 1);
+    if (alone >= 0) window.location.hash = href.review().slice(1);
+    else go(at + 1);
   };
 
   return (
     <div className={`flow ph-${s.phase}`} ref={box}>
       <div className="flowbar">
-        <button type="button" className="ghostbtn close" aria-label={t("close")} onClick={() => { audio.stop(); setOpen(false); window.location.hash = href.stage(lesson.stage_id).slice(1); }}><span aria-hidden="true">✕</span><span className="wide"> {t("close")}</span></button>
-        <ol className="tracker" aria-label={t("phases")}>
+        <button type="button" className="ghostbtn close" aria-label={t("close")} onClick={() => { audio.stop(); setOpen(false); window.location.hash = (alone >= 0 ? href.review() : href.stage(lesson.stage_id)).slice(1); }}><span aria-hidden="true">✕</span><span className="wide"> {t("close")}</span></button>
+        {alone >= 0 ? <strong className="alone">{title}</strong> : <ol className="tracker" aria-label={t("phases")}>
           {runs.map((r, i) => {
             const share = at > r.to ? 1 : at < r.from ? 0 : (at - r.from + 1) / (r.to - r.from + 1);
             return (
@@ -133,7 +136,7 @@ function Flow({ b, lesson, completed, onComplete, next }: { b: ContentBundle; le
               </li>
             );
           })}
-        </ol>
+        </ol>}
         <button type="button" className="ghostbtn sound" aria-label={t(audio.auto ? "autoOn" : "autoOff")} onClick={() => { if (audio.auto) audio.stop(); audio.setAuto(!audio.auto); }}><span aria-hidden="true">{audio.auto ? "🔊" : "🔇"}</span><span className="wide"> {t(audio.auto ? "autoOn" : "autoOff")}</span></button>
       </div>
       <p className="sr-only" aria-live="polite" data-testid="step-count">{t(`phase.${s.phase}` as LKey)}. {t("step")} {at + 1} {t("of")} {steps.length}</p>

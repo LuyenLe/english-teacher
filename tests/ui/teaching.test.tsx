@@ -18,6 +18,8 @@ import { isTeachingLesson, lessonSteps, missesCapital, phaseRuns, sentenceNote, 
 import { nextLesson, skillOf, stageState, type Facts } from "../../apps/web/src/home/progress";
 import { loadDefaultBundle } from "../../apps/web/src/content/load";
 import { source } from "../../apps/web/src/content/source";
+import { practised } from "../../apps/web/src/progress/ReviewLessons";
+import { searchLessons } from "../../apps/web/src/pathway/model";
 
 const b = ContentBundle.parse(convert(readSource(join(import.meta.dirname, "../.."))).bundle);
 const lesson = (id: string) => b.lessons.find((l) => l.lesson_id === id)!;
@@ -196,6 +198,35 @@ describe("sound play, for learners who cannot read yet", () => {
       expect(p.filter((x) => x === "review"), l.lesson_id).toHaveLength(1);
       expect(p.indexOf("review"), l.lesson_id).toBeLessThan(p.indexOf("guided"));
     }
+  });
+});
+
+describe("doing old exercises again", () => {
+  const open2 = { ...b, stages: b.stages.map((x) => ({ ...x, status: "published" as const })), lessons: b.lessons.map((l) => ({ ...l, status: "published" as const })) };
+  const try_ = (exercise_id: string, created_at: string, is_correct: boolean | null) => ({ attempt_id: `${exercise_id}${created_at}`, exercise_id, created_at, is_correct }) as unknown as Parameters<typeof practised>[1][number];
+  it("lists facts by lesson: newest lesson first, exercises in lesson order, the last try and how many", () => {
+    const list = practised(open2, [try_("ex-l00-01-02", "2026-12-24T10:00:00Z", false), try_("ex-l00-01-02", "2026-12-24T10:01:00Z", true), try_("ex-l00-01-01", "2026-12-24T10:02:00Z", false), try_("ex-l00-02-01", "2026-12-24T11:00:00Z", true)]);
+    expect(list.map((x) => x.lesson.lesson_id)).toEqual(["l00-02", "l00-01"]);
+    expect(list[1].items.map((x) => [x.ex.exercise_id, x.times, x.last.is_correct])).toEqual([["ex-l00-01-01", 1, false], ["ex-l00-01-02", 2, true]]);
+  });
+  it("never lists a lesson that is not open to learners", () => expect(practised(b, [try_("ex-l00-01-01", "2026-12-24T10:00:00Z", true)])).toEqual([]));
+  it("opens one exercise on its own and leaves the learner's place in the lesson alone", async () => {
+    const { l, at, e } = find((x) => x.interaction === "pick" && x.phase === "guided");
+    const key = `${LS}${l.lesson_id}:${l.content_version}`;
+    localStorage.setItem(key, JSON.stringify({ at: 2, max: 3 }));
+    await act(async () => void render(<I18nProvider initial="vi"><AudioProvider b={b}><LessonFlow b={b} lesson={l} only={e.exercise_id} completed={false} onComplete={async () => {}} /></AudioProvider></I18nProvider>));
+    expect(document.querySelector("[data-step]")!.getAttribute("data-step")).toBe(lessonSteps(b, l)[at].id);
+    expect(document.querySelector(".tracker")).toBeNull();
+    expect(JSON.parse(localStorage.getItem(key)!)).toEqual({ at: 2, max: 3 });
+    await press("Bỏ qua");
+    expect(window.location.hash).toBe("#/review");
+    window.location.hash = "";
+  });
+  it("finds a lesson by its Vietnamese name, with or without the marks", () => {
+    const l = open2.lessons.find((x) => x.lesson_id === "l00-05")!;
+    expect(searchLessons(open2, l.title_vi!)).toContain(l);
+    expect(searchLessons(open2, "viet chu tron")).toContain(l);
+    expect(searchLessons(b, "viet chu tron")).toEqual([]);
   });
 });
 

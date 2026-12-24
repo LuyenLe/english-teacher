@@ -60,7 +60,7 @@ function StagePage({ b, id }: { b: ContentBundle; id: string }) {
   );
 }
 
-function LessonPage({ b, id }: { b: ContentBundle; id: string }) {
+function LessonPage({ b, id, only }: { b: ContentBundle; id: string; only?: string }) {
   const { t } = useI18n();
   const lesson = findLesson(b, id);
   const stage = lesson ? findStage(b, lesson.stage_id) : undefined;
@@ -76,8 +76,9 @@ function LessonPage({ b, id }: { b: ContentBundle; id: string }) {
   }, [id, learnable]);
   useEffect(() => {
     // Resume record: only for lessons the learner can actually open (never draft/unavailable).
-    if (learnable) void store.service.recordLessonVisit(id).catch(() => {});
-  }, [id, learnable]);
+    // Doing one old exercise again does not move the learner's place on the pathway.
+    if (learnable && !only) void store.service.recordLessonVisit(id).catch(() => {});
+  }, [id, learnable, only]);
   if (!lesson)
     return (
       <>
@@ -102,9 +103,10 @@ function LessonPage({ b, id }: { b: ContentBundle; id: string }) {
   if (isTeachingLesson(lesson))
     return (
       <LessonFlow
-        key={lesson.lesson_id}
+        key={`${lesson.lesson_id}/${only ?? ""}`}
         b={b}
         lesson={lesson}
+        only={only}
         completed={completed}
         next={next}
         onComplete={async () => {
@@ -151,7 +153,7 @@ function LessonPage({ b, id }: { b: ContentBundle; id: string }) {
 }
 
 function SearchPage({ b, q }: { b: ContentBundle; q: string }) {
-  const { t } = useI18n();
+  const { t, locale } = useI18n();
   const [value, setValue] = useState(q);
   useEffect(() => setValue(q), [q]);
   const results = searchLessons(b, q);
@@ -176,7 +178,8 @@ function SearchPage({ b, q }: { b: ContentBundle; q: string }) {
             <ul>
               {results.map((l) => (
                 <li key={l.lesson_id}>
-                  <a href={href.lesson(l.lesson_id)}>{l.title}</a>
+                  <a href={href.lesson(l.lesson_id)} lang={locale === "vi" && l.title_vi ? "vi" : CONTENT_LANG}>{(locale === "vi" && l.title_vi) || l.title}</a>{" "}
+                  <span className="muted" lang={CONTENT_LANG}>{findStage(b, l.stage_id)?.title}{locale === "vi" && l.title_vi ? ` · ${l.title}` : ""}</span>
                 </li>
               ))}
             </ul>
@@ -219,6 +222,12 @@ function Shell({ children, label, draft }: { children: ReactNode; label: string 
   );
 }
 
+/** Exercises of a teaching lesson are only ever shown on the teaching screen. */
+const teacherOf = (b: ContentBundle, exercise: string) => {
+  const id = b.exercises.find((e) => e.exercise_id === exercise)?.lesson_id;
+  return b.lessons.find((l) => l.lesson_id === id && isTeachingLesson(l))?.lesson_id;
+};
+
 export function App({ load }: { load: LoadResult }) {
   const { t } = useI18n();
   const route = useRoute();
@@ -238,11 +247,12 @@ export function App({ load }: { load: LoadResult }) {
   if (!bundle) body = <p role="alert">{load.ok ? "" : load.reason === "invalid" ? t("state.invalid") : t("state.error")}</p>;
   else if (route.name === "home") body = <Home b={bundle} />;
   else if (route.name === "stage") body = <StagePage b={bundle} id={route.id} />;
-  else if (route.name === "lesson") body = <LessonPage b={bundle} id={route.id} />;
+  else if (route.name === "lesson") body = <LessonPage b={bundle} id={route.id} only={route.only} />;
   else if (route.name === "search") body = <SearchPage b={bundle} q={route.q} />;
-  else if (route.name === "review") body = <ReviewPage knownExercises={knownExerciseIds} />;
+  else if (route.name === "review") body = <ReviewPage b={bundle} knownExercises={knownExerciseIds} />;
   else if (route.name === "guide") body = <Guide />;
-  else if (route.name === "exercises") body = <ExerciseListPage />;
+  else if (route.name === "exercise" && teacherOf(bundle, route.id)) body = <LessonPage b={bundle} id={teacherOf(bundle, route.id)!} only={route.id} />;
+  else if (route.name === "exercises" && !bundle.lessons.some(isTeachingLesson)) body = <ExerciseListPage />;
   else if (route.name === "exercise") body = <ExercisePage id={route.id} />;
   else body = <h1>{t("notfound.heading")}</h1>;
 

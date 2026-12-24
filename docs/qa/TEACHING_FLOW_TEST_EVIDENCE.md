@@ -7,7 +7,7 @@ Ngày 24/12/2026. Môi trường: Chromium không giao diện, máy chủ nội 
 | Kiểm tra | Kết quả |
 |---|---|
 | Kiểm tra kiểu (`tsc`) | 0 lỗi |
-| Test đơn vị và giao diện (`npm test`) | 195 đạt |
+| Test đơn vị và giao diện (`npm test`) | 199 đạt |
 | Test trình duyệt của ứng dụng chính thức (`npm run test:e2e`) | 27 đạt |
 | Bộ kiểm tra nội dung (`validate.py`) | 0 lỗi, 0 cảnh báo trên 19 bài, 414 bài tập |
 | Nhập bản nháp | 0 lỗi, 19 bài, 37 hoạt động viết |
@@ -51,4 +51,4 @@ Rà mã sau đó sửa thêm: bài bị bỏ qua nay được mời làm lại �
 
 ## Ảnh màn hình
 
-`docs/evidence/teaching-flow/`: trang chủ, Stage 00, Stage 01, bìa bài, học âm, ghép âm, làm cùng, đánh vần, đọc, viết; mỗi màn có bản máy tính và điện thoại.
+`docs/evidence/teaching-flow/`: trang chủ, Stage 00, Stage 01, bìa bài, học âm, ghép âm, làm cùng, đánh vần, đọc, viết; mỗi màn có bản máy tính và điện thoại. Chỉ có bản điện thoại: từ cùng vần, nhịp, trang người lớn, trang ôn lại, mất mạng.

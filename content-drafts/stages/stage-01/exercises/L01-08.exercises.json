@@ -949,7 +949,7 @@
         },
         {
           "id": "o2",
-          "text": "zip"
+          "text": "hop"
         },
         {
           "id": "o3",
@@ -1006,7 +1006,7 @@
         "lesson_id": "L01-08",
         "texts": [
           "The kid has a red cop.",
-          "The kid has a red zip.",
+          "The kid has a red hop.",
           "The kid has a red cap."
         ]
       },

@@ -29,13 +29,16 @@ export function neighbours(b: ContentBundle, lessonId: string): { prev?: Lesson;
   return { prev: list[i - 1], next: list[i + 1] };
 }
 
+/** "Viết chữ" is found by "viet chu": learners and adults often type without the marks. */
+const fold = (s: string) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/gi, "d").toLowerCase();
+
 /** Search index: published lesson titles only. Draft/in_review/blocked titles, objectives, blocks,
  * metadata and QA data are never indexed (FR-10). Vocabulary is not indexed (gap G-05). */
 export function searchLessons(b: ContentBundle, query: string): Lesson[] {
-  const q = query.trim().toLowerCase();
+  const q = fold(query.trim());
   if (!q) return [];
   return b.lessons
     .filter(isLearnable)
-    .filter((l) => l.title.toLowerCase().includes(q))
+    .filter((l) => fold(l.title).includes(q) || fold(l.title_vi ?? "").includes(q))
     .sort((a, c) => a.stage_id.localeCompare(c.stage_id) || a.order - c.order);
 }
