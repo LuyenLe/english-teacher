@@ -695,9 +695,9 @@
       "accepted_answers": null,
       "answer_key": "o2",
       "feedback": {
-        "correct": "Yes! You heard duck. Look at each letter and say its sound.",
+        "correct": "Yes! You heard duck. Look at the letters and say each sound.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "You heard duck. Look at each letter and say its sound.",
+        "explanation": "You heard duck. Look at the letters and say each sound.",
         "hint": "Sound out each word and compare."
       },
       "scoring": {
@@ -725,7 +725,7 @@
       "x_say": "Listen. Tap the word you hear.",
       "x_say_vi": "Nghe rồi chạm vào từ con nghe được.",
       "x_hint_vi": "Đọc từng âm của mỗi từ rồi so sánh.",
-      "x_explanation_vi": "Con vừa nghe từ duck. Nhìn từng chữ và nói âm của nó.",
+      "x_explanation_vi": "Con vừa nghe từ duck. Nhìn các chữ và nói từng âm.",
       "x_interaction": "pick",
       "x_target": null,
       "x_answer_word": "duck",
@@ -734,7 +734,7 @@
         "stimulus": [
           "AUD-WD-duck"
         ],
-        "explanation": "AUD-SY-e052bd1a1e",
+        "explanation": "AUD-SY-f7d9debd7b",
         "hint": "AUD-SY-860e3598a2"
       },
       "x_decodable_check": {
@@ -1152,9 +1152,9 @@
       "accepted_answers": null,
       "answer_key": "o1",
       "feedback": {
-        "correct": "Yes! You heard hill. Look at each letter and say its sound.",
+        "correct": "Yes! You heard hill. Look at the letters and say each sound.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "You heard hill. Look at each letter and say its sound.",
+        "explanation": "You heard hill. Look at the letters and say each sound.",
         "hint": "Sound out each word and compare."
       },
       "scoring": {
@@ -1182,7 +1182,7 @@
       "x_say": "Listen. Tap the word you hear.",
       "x_say_vi": "Nghe rồi chạm vào từ con nghe được.",
       "x_hint_vi": "Đọc từng âm của mỗi từ rồi so sánh.",
-      "x_explanation_vi": "Con vừa nghe từ hill. Nhìn từng chữ và nói âm của nó.",
+      "x_explanation_vi": "Con vừa nghe từ hill. Nhìn các chữ và nói từng âm.",
       "x_interaction": "pick",
       "x_target": null,
       "x_answer_word": "hill",
@@ -1191,7 +1191,7 @@
         "stimulus": [
           "AUD-WD-hill"
         ],
-        "explanation": "AUD-SY-03066cab47",
+        "explanation": "AUD-SY-87a784b2f9",
         "hint": "AUD-SY-860e3598a2"
       },
       "x_decodable_check": {
@@ -1226,7 +1226,7 @@
         "correct": "Yes! The word is sock.",
         "incorrect": "Not quite. Look again and try once more.",
         "explanation": "The word is sock.",
-        "hint": "Say the word. Say each sound. Then choose a letter for each sound."
+        "hint": "Say the word. Say each sound. Then choose the letters for each sound."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -1252,7 +1252,7 @@
       "x_instructions": "Listen. Spell the word you hear.",
       "x_say": "Listen. Spell the word you hear.",
       "x_say_vi": "Nghe rồi đánh vần từ con nghe được.",
-      "x_hint_vi": "Nói từ đó. Nói từng âm. Rồi chọn một chữ cho mỗi âm.",
+      "x_hint_vi": "Nói từ đó. Nói từng âm. Rồi chọn chữ cho từng âm.",
       "x_explanation_vi": "Từ đó là sock.",
       "x_interaction": "spell",
       "x_target": null,
@@ -1263,7 +1263,7 @@
           "AUD-WD-sock"
         ],
         "explanation": "AUD-SY-68c0629e4e",
-        "hint": "AUD-SY-ebec8d3284"
+        "hint": "AUD-SY-aaf7fe7a2e"
       },
       "x_decodable_check": {
         "lesson_id": "L02-02",
@@ -1297,7 +1297,7 @@
         "correct": "Yes! The word is puff.",
         "incorrect": "Not quite. Look again and try once more.",
         "explanation": "The word is puff.",
-        "hint": "Say the word. Say each sound. Then choose a letter for each sound."
+        "hint": "Say the word. Say each sound. Then choose the letters for each sound."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -1323,7 +1323,7 @@
       "x_instructions": "Listen. Spell the word you hear.",
       "x_say": "Listen. Spell the word you hear.",
       "x_say_vi": "Nghe rồi đánh vần từ con nghe được.",
-      "x_hint_vi": "Nói từ đó. Nói từng âm. Rồi chọn một chữ cho mỗi âm.",
+      "x_hint_vi": "Nói từ đó. Nói từng âm. Rồi chọn chữ cho từng âm.",
       "x_explanation_vi": "Từ đó là puff.",
       "x_interaction": "spell",
       "x_target": null,
@@ -1334,7 +1334,7 @@
           "AUD-WD-puff"
         ],
         "explanation": "AUD-SY-6ff7b3e31a",
-        "hint": "AUD-SY-ebec8d3284"
+        "hint": "AUD-SY-aaf7fe7a2e"
       },
       "x_decodable_check": {
         "lesson_id": "L02-02",
@@ -1781,9 +1781,9 @@
       "accepted_answers": null,
       "answer_key": "o2",
       "feedback": {
-        "correct": "Yes! You heard hill. Look at each letter and say its sound.",
+        "correct": "Yes! You heard hill. Look at the letters and say each sound.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "You heard hill. Look at each letter and say its sound.",
+        "explanation": "You heard hill. Look at the letters and say each sound.",
         "hint": "Sound out each word and compare."
       },
       "scoring": {
@@ -1811,7 +1811,7 @@
       "x_say": "Listen. Tap the word you hear.",
       "x_say_vi": "Nghe rồi chạm vào từ con nghe được.",
       "x_hint_vi": "Đọc từng âm của mỗi từ rồi so sánh.",
-      "x_explanation_vi": "Con vừa nghe từ hill. Nhìn từng chữ và nói âm của nó.",
+      "x_explanation_vi": "Con vừa nghe từ hill. Nhìn các chữ và nói từng âm.",
       "x_interaction": "pick",
       "x_target": null,
       "x_answer_word": "hill",
@@ -1820,7 +1820,7 @@
         "stimulus": [
           "AUD-WD-hill"
         ],
-        "explanation": "AUD-SY-03066cab47",
+        "explanation": "AUD-SY-87a784b2f9",
         "hint": "AUD-SY-860e3598a2"
       },
       "x_decodable_check": {
@@ -1855,7 +1855,7 @@
         "correct": "Yes! The word is kiss.",
         "incorrect": "Not quite. Look again and try once more.",
         "explanation": "The word is kiss.",
-        "hint": "Say the word. Say each sound. Then choose a letter for each sound."
+        "hint": "Say the word. Say each sound. Then choose the letters for each sound."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -1881,7 +1881,7 @@
       "x_instructions": "Listen. Spell the word you hear.",
       "x_say": "Listen. Spell the word you hear.",
       "x_say_vi": "Nghe rồi đánh vần từ con nghe được.",
-      "x_hint_vi": "Nói từ đó. Nói từng âm. Rồi chọn một chữ cho mỗi âm.",
+      "x_hint_vi": "Nói từ đó. Nói từng âm. Rồi chọn chữ cho từng âm.",
       "x_explanation_vi": "Từ đó là kiss.",
       "x_interaction": "spell",
       "x_target": null,
@@ -1892,7 +1892,7 @@
           "AUD-WD-kiss"
         ],
         "explanation": "AUD-SY-5dc1ee9d5d",
-        "hint": "AUD-SY-ebec8d3284"
+        "hint": "AUD-SY-aaf7fe7a2e"
       },
       "x_decodable_check": {
         "lesson_id": "L02-02",

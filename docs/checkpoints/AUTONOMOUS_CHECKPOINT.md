@@ -2,6 +2,21 @@
 
 Hiệu lực: đến 07:00 ngày 25/12/2026 (giờ Việt Nam). Cập nhật mỗi giờ. Mục mới nhất nằm trên cùng.
 
+## Mốc 9 – 02:05, 25/12/2026 (giờ Việt Nam)
+
+- **Commit trước mốc này:** `9a76d74`; mốc này được ghi trong commit kế tiếp.
+- **Việc vừa xong:**
+  - Phiếu duyệt từng bài (`docs/curriculum/review/lessons/`) giờ trình bày đúng những gì trẻ gặp: câu nghe được, thứ hiện trên màn hình, âm được phát, các lựa chọn, đáp án, gợi ý, giải thích. Dưới mỗi câu tiếng Anh có dòng tiếng Việt nháp, để người duyệt kiểm cả bản dịch. Trước đó phiếu không có dòng tiếng Việt nào.
+  - Đọc lại 414 bài tập trên phiếu mới và sửa lỗi tìm thấy:
+    - Stage 02 dặn trẻ "nói âm của từng chữ" trong khi sh, ch, ck, ll là hai chữ một âm. Đã đổi thành "nhìn các chữ và nói từng âm"; bộ kiểm tra nội dung báo lỗi nếu viết sai như vậy lần nữa.
+    - "The word is fox. It has 3 sounds." sai, vì chữ x là hai âm liền nhau. Đã sửa.
+    - Hai câu điền từ có phương án sai mà vẫn hợp nghĩa ("The hen sat in the pan", "The fish is in the dip"). Đã thay phương án.
+  - Tám câu đọc mới có tệp giọng máy nháp.
+- **Kết quả kiểm tra:** 204 test đạt; nội dung 0 lỗi, 0 cảnh báo; đi lại 4 bài đã sửa trên cỡ điện thoại, cả trả lời đúng và trả lời sai: 0 lỗi. Test trình duyệt của ứng dụng chính thức không chạy lại vì mã ứng dụng không đổi.
+- **Việc tiếp theo:** chỉ sửa lỗi thật nếu tìm thấy; báo cáo cuối lúc 07:00.
+- **Vướng mắc:** 27 trong 777 câu đọc chưa có tệp đạt kiểm tra, người lớn đọc thay. Còn lại như mốc 6.
+- **Chờ CEO quyết định:** xem mục cuối tệp.
+
 ## Mốc 8 – 01:12, 25/12/2026 (giờ Việt Nam)
 
 - **Commit trước mốc này:** `4586e35`; mốc này được ghi trong commit kế tiếp.

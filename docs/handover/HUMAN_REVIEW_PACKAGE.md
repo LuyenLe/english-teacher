@@ -11,7 +11,7 @@ Everything is DRAFT. Claude-authored content is not expert approval. Gate F is P
 6. **Accessibility/UX** — instruction language for pre-readers, audio-first design.
 
 ## What to review
-- Per-lesson sheets: `docs/curriculum/review/lessons/<LID>.md` (19, each with checklist).
+- Per-lesson sheets: `docs/curriculum/review/lessons/<LID>.md` (19, each with checklist). Each sheet shows the lesson as the learner meets it: what is heard, what is on the screen, which sounds play, the choices, the right answer, the hint and the explanation. Under each English line stands the draft Vietnamese line for the adult, so a Vietnamese reader can check the translations on the same sheet.
 - `docs/curriculum/GPC_PROGRESSION.md`, `LITERACY_CURRICULUM_MAP.md`, `DECODABLE_PASSAGES.md`, `ANSWER_KEYS_AND_RUBRICS.md`, `ASSET_MANIFEST.md`, `docs/qa/CONTENT_QA_REPORT.md`.
 
 ## Checklist (per lesson)

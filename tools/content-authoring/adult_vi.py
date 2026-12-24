@@ -156,6 +156,7 @@ Listen to the sounds one by one. Then listen to the whole word. => Nghe từng �
 Say the sounds one at a time without adding 'uh', then say the whole word. The learner only listens here. => Nói từng âm, không thêm 'ơ', rồi nói cả từ. Ở bước này con chỉ nghe.
 Blend the sounds => Ghép âm thành từ
 Touch each letter and say its sound. Then slide the sounds together and say the word. => Chạm từng chữ và nói âm của nó. Rồi trượt các âm lại với nhau và nói cả từ.
+Point to the letters and say each sound. Then slide the sounds together and say the word. => Chỉ vào các chữ và nói từng âm. Rồi trượt các âm lại với nhau và nói cả từ.
 To spell, go the other way: say the word, say each sound, then write one letter (or one pair of letters) for each sound. => Khi đánh vần thì làm ngược lại: nói từ, nói từng âm, rồi viết một chữ (hoặc một cặp chữ) cho mỗi âm.
 Listen. Tap the letter that makes this sound. => Nghe âm rồi chạm vào chữ đọc ra âm đó.
 Match each letter to the word that starts with that sound. => Ghép mỗi chữ với từ bắt đầu bằng âm của chữ đó.

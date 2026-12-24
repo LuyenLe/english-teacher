@@ -197,7 +197,7 @@
         "correct": "Yes! The letters sh make this sound, as in ship.",
         "incorrect": "Not quite. Look again and try once more.",
         "explanation": "The letters sh make this sound, as in ship.",
-        "hint": "Say the sound yourself, then look at each letter."
+        "hint": "Say the sound yourself, then look at the letters."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -222,7 +222,7 @@
       "x_instructions": "Listen. Tap the letters that make this sound.",
       "x_say": "Listen. Tap the letters that make this sound.",
       "x_say_vi": "Nghe âm rồi chạm vào chữ (hoặc cặp chữ) đọc ra âm đó.",
-      "x_hint_vi": "Con tự nói âm đó, rồi nhìn từng chữ.",
+      "x_hint_vi": "Con tự nói âm đó, rồi nhìn các chữ.",
       "x_explanation_vi": "Hai chữ sh đọc là âm này, như trong từ ship.",
       "x_interaction": "pick",
       "x_target": null,
@@ -233,7 +233,7 @@
           "AUD-PH-sh"
         ],
         "explanation": "AUD-SY-b4300b4f56",
-        "hint": "AUD-SY-ffacdfeac6"
+        "hint": "AUD-SY-42a8a5d852"
       },
       "x_decodable_check": {
         "lesson_id": "L02-01",
@@ -279,7 +279,7 @@
         "correct": "Yes! The letters ch make this sound, as in chip.",
         "incorrect": "Not quite. Look again and try once more.",
         "explanation": "The letters ch make this sound, as in chip.",
-        "hint": "Say the sound yourself, then look at each letter."
+        "hint": "Say the sound yourself, then look at the letters."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -304,7 +304,7 @@
       "x_instructions": "Listen. Tap the letters that make this sound.",
       "x_say": "Listen. Tap the letters that make this sound.",
       "x_say_vi": "Nghe âm rồi chạm vào chữ (hoặc cặp chữ) đọc ra âm đó.",
-      "x_hint_vi": "Con tự nói âm đó, rồi nhìn từng chữ.",
+      "x_hint_vi": "Con tự nói âm đó, rồi nhìn các chữ.",
       "x_explanation_vi": "Hai chữ ch đọc là âm này, như trong từ chip.",
       "x_interaction": "pick",
       "x_target": null,
@@ -315,7 +315,7 @@
           "AUD-PH-ch"
         ],
         "explanation": "AUD-SY-4632a05b8e",
-        "hint": "AUD-SY-ffacdfeac6"
+        "hint": "AUD-SY-42a8a5d852"
       },
       "x_decodable_check": {
         "lesson_id": "L02-01",
@@ -1349,7 +1349,7 @@
         },
         {
           "id": "o3",
-          "text": "dip"
+          "text": "did"
         }
       ],
       "items": null,
@@ -1405,7 +1405,7 @@
         "texts": [
           "The fish is in the dash.",
           "The fish is in the dish.",
-          "The fish is in the dip."
+          "The fish is in the did."
         ]
       },
       "x_asset_refs": [],
@@ -1438,9 +1438,9 @@
       "accepted_answers": null,
       "answer_key": "o1",
       "feedback": {
-        "correct": "Yes! You heard chop. Look at each letter and say its sound.",
+        "correct": "Yes! You heard chop. Look at the letters and say each sound.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "You heard chop. Look at each letter and say its sound.",
+        "explanation": "You heard chop. Look at the letters and say each sound.",
         "hint": "Sound out each word and compare."
       },
       "scoring": {
@@ -1468,7 +1468,7 @@
       "x_say": "Listen. Tap the word you hear.",
       "x_say_vi": "Nghe rồi chạm vào từ con nghe được.",
       "x_hint_vi": "Đọc từng âm của mỗi từ rồi so sánh.",
-      "x_explanation_vi": "Con vừa nghe từ chop. Nhìn từng chữ và nói âm của nó.",
+      "x_explanation_vi": "Con vừa nghe từ chop. Nhìn các chữ và nói từng âm.",
       "x_interaction": "pick",
       "x_target": null,
       "x_answer_word": "chop",
@@ -1477,7 +1477,7 @@
         "stimulus": [
           "AUD-WD-chop"
         ],
-        "explanation": "AUD-SY-43c6b35529",
+        "explanation": "AUD-SY-69b9567400",
         "hint": "AUD-SY-860e3598a2"
       },
       "x_decodable_check": {
@@ -1592,7 +1592,7 @@
         "correct": "Yes! The word is fish.",
         "incorrect": "Not quite. Look again and try once more.",
         "explanation": "The word is fish.",
-        "hint": "Say the word. Say each sound. Then choose a letter for each sound."
+        "hint": "Say the word. Say each sound. Then choose the letters for each sound."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -1618,7 +1618,7 @@
       "x_instructions": "Listen. Spell the word you hear.",
       "x_say": "Listen. Spell the word you hear.",
       "x_say_vi": "Nghe rồi đánh vần từ con nghe được.",
-      "x_hint_vi": "Nói từ đó. Nói từng âm. Rồi chọn một chữ cho mỗi âm.",
+      "x_hint_vi": "Nói từ đó. Nói từng âm. Rồi chọn chữ cho từng âm.",
       "x_explanation_vi": "Từ đó là fish.",
       "x_interaction": "spell",
       "x_target": null,
@@ -1629,7 +1629,7 @@
           "AUD-WD-fish"
         ],
         "explanation": "AUD-SY-6512b20a7b",
-        "hint": "AUD-SY-ebec8d3284"
+        "hint": "AUD-SY-aaf7fe7a2e"
       },
       "x_decodable_check": {
         "lesson_id": "L02-01",
@@ -2105,7 +2105,7 @@
         "correct": "Yes! The letters ch make this sound, as in chip.",
         "incorrect": "Not quite. Look again and try once more.",
         "explanation": "The letters ch make this sound, as in chip.",
-        "hint": "Say the sound yourself, then look at each letter."
+        "hint": "Say the sound yourself, then look at the letters."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -2130,7 +2130,7 @@
       "x_instructions": "Listen. Tap the letters that make this sound.",
       "x_say": "Listen. Tap the letters that make this sound.",
       "x_say_vi": "Nghe âm rồi chạm vào chữ (hoặc cặp chữ) đọc ra âm đó.",
-      "x_hint_vi": "Con tự nói âm đó, rồi nhìn từng chữ.",
+      "x_hint_vi": "Con tự nói âm đó, rồi nhìn các chữ.",
       "x_explanation_vi": "Hai chữ ch đọc là âm này, như trong từ chip.",
       "x_interaction": "pick",
       "x_target": null,
@@ -2141,7 +2141,7 @@
           "AUD-PH-ch"
         ],
         "explanation": "AUD-SY-4632a05b8e",
-        "hint": "AUD-SY-ffacdfeac6"
+        "hint": "AUD-SY-42a8a5d852"
       },
       "x_decodable_check": {
         "lesson_id": "L02-01",
@@ -2184,9 +2184,9 @@
       "accepted_answers": null,
       "answer_key": "o1",
       "feedback": {
-        "correct": "Yes! You heard chin. Look at each letter and say its sound.",
+        "correct": "Yes! You heard chin. Look at the letters and say each sound.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "You heard chin. Look at each letter and say its sound.",
+        "explanation": "You heard chin. Look at the letters and say each sound.",
         "hint": "Sound out each word and compare."
       },
       "scoring": {
@@ -2214,7 +2214,7 @@
       "x_say": "Listen. Tap the word you hear.",
       "x_say_vi": "Nghe rồi chạm vào từ con nghe được.",
       "x_hint_vi": "Đọc từng âm của mỗi từ rồi so sánh.",
-      "x_explanation_vi": "Con vừa nghe từ chin. Nhìn từng chữ và nói âm của nó.",
+      "x_explanation_vi": "Con vừa nghe từ chin. Nhìn các chữ và nói từng âm.",
       "x_interaction": "pick",
       "x_target": null,
       "x_answer_word": "chin",
@@ -2223,7 +2223,7 @@
         "stimulus": [
           "AUD-WD-chin"
         ],
-        "explanation": "AUD-SY-ac179c36b1",
+        "explanation": "AUD-SY-0cff0e80c4",
         "hint": "AUD-SY-860e3598a2"
       },
       "x_decodable_check": {
@@ -2348,7 +2348,7 @@
         "correct": "Yes! The word is rush.",
         "incorrect": "Not quite. Look again and try once more.",
         "explanation": "The word is rush.",
-        "hint": "Say the word. Say each sound. Then choose a letter for each sound."
+        "hint": "Say the word. Say each sound. Then choose the letters for each sound."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -2374,7 +2374,7 @@
       "x_instructions": "Listen. Spell the word you hear.",
       "x_say": "Listen. Spell the word you hear.",
       "x_say_vi": "Nghe rồi đánh vần từ con nghe được.",
-      "x_hint_vi": "Nói từ đó. Nói từng âm. Rồi chọn một chữ cho mỗi âm.",
+      "x_hint_vi": "Nói từ đó. Nói từng âm. Rồi chọn chữ cho từng âm.",
       "x_explanation_vi": "Từ đó là rush.",
       "x_interaction": "spell",
       "x_target": null,
@@ -2385,7 +2385,7 @@
           "AUD-WD-rush"
         ],
         "explanation": "AUD-SY-42ddeb0ba2",
-        "hint": "AUD-SY-ebec8d3284"
+        "hint": "AUD-SY-aaf7fe7a2e"
       },
       "x_decodable_check": {
         "lesson_id": "L02-01",

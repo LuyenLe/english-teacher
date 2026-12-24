@@ -833,9 +833,9 @@
         "i2"
       ],
       "feedback": {
-        "correct": "Yes! The word is fox. It has 3 sounds.",
+        "correct": "Yes! The word is fox. The letter x says two sounds together.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "The word is fox. It has 3 sounds.",
+        "explanation": "The word is fox. The letter x says two sounds together.",
         "hint": "Say the word slowly. Which sound do you hear first?"
       },
       "scoring": {
@@ -863,7 +863,7 @@
       "x_say": "Listen. Build the word you hear.",
       "x_say_vi": "Nghe từ rồi ghép các chữ thành từ đó.",
       "x_hint_vi": "Nói từ thật chậm. Con nghe âm nào đầu tiên?",
-      "x_explanation_vi": "Từ đó là fox. Từ này có 3 âm.",
+      "x_explanation_vi": "Từ đó là fox. Chữ x đọc thành hai âm đi liền nhau.",
       "x_interaction": "build",
       "x_target": null,
       "x_answer_word": "fox",
@@ -872,7 +872,7 @@
         "stimulus": [
           "AUD-WD-fox"
         ],
-        "explanation": "AUD-SY-8762238808",
+        "explanation": "AUD-SY-fca5edd6f5",
         "hint": "AUD-SY-6382cc37f7"
       },
       "x_decodable_check": {

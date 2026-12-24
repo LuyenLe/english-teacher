@@ -1180,7 +1180,7 @@
         },
         {
           "id": "o2",
-          "text": "pan"
+          "text": "pet"
         },
         {
           "id": "o3",
@@ -1239,7 +1239,7 @@
         "lesson_id": "L01-05",
         "texts": [
           "The hen sat in the pen.",
-          "The hen sat in the pan.",
+          "The hen sat in the pet.",
           "The hen sat in the pin."
         ]
       },
@@ -1685,7 +1685,7 @@
             }
           ],
           "feedback": "The passage says Jen got a bun, a jug, and the jam.",
-          "x_feedback_vi": "Trong bài, Jen lấy một cái bánh, một cái bình và lọ mứt.",
+          "x_feedback_vi": "Trong bài, Jen có một cái bánh, một cái bình và hũ mứt.",
           "x_audio": {
             "say": "AUD-SY-928a144a83",
             "explanation": "AUD-SY-f412ec3295"

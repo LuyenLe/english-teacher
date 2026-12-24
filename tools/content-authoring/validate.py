@@ -238,6 +238,9 @@ def main():
             if not e["x_instructions"] or not e["prompt"]:
                 r.err(lid, "D", f"{eid} missing instructions or prompt")
             fb = e["feedback"]
+            w = (e.get("x_answer_word") or "").lower()
+            if w in LEX and any(len(g) > 1 for g, _ in LEX[w]["pairs"]) and re.search(r"each letter and say its sound|a letter for each sound", f"{fb.get('explanation')} {fb.get('hint')}"):
+                r.err(lid, "C", f"{eid} '{w}' has two letters for one sound, but the feedback speaks of one sound for each letter")
             for en, vi_ in [(fb.get("hint"), e.get("x_hint_vi")), (fb.get("explanation"), e.get("x_explanation_vi"))] + [(q["feedback"], q.get("x_feedback_vi")) for q in (e["items"] or []) if isinstance(q, dict) and "question_id" in q]:
                 if en and not vi_:
                     r.err(lid, "D", f"{eid} hint or explanation without a Vietnamese line: {en}")

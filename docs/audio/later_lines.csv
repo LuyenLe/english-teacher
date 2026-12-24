@@ -411,7 +411,9 @@ aud-sy-f1e24bd3b3,instruction,You heard sat. Look at each letter and say its sou
 aud-sy-2e66975d19,instruction,Sat starts with s.,,L01-01 L01-02
 aud-sy-3a4ac88fd1,instruction,"The letter t makes this sound, as in tap.",,L01-01 L01-02
 aud-sy-cfb16cade0,instruction,Listen. Tap the letter that makes this sound.,,L01-01 L01-02 L01-03 L01-04 L01-05 L01-06
-aud-sy-0cf58216d7,instruction,Touch each letter and say its sound. Then slide the sounds together and say the word.,,L01-01 L01-02 L01-03 L01-04 L01-05 L01-06 L01-07 L01-08 L02-01 L02-02
+aud-sy-ffacdfeac6,instruction,"Say the sound yourself, then look at each letter.",,L01-01 L01-02 L01-03 L01-04 L01-05 L01-06
+aud-sy-0cf58216d7,instruction,Touch each letter and say its sound. Then slide the sounds together and say the word.,,L01-01 L01-02 L01-03 L01-04 L01-05 L01-06 L01-07 L01-08
+aud-sy-ebec8d3284,instruction,Say the word. Say each sound. Then choose a letter for each sound.,,L01-01 L01-02 L01-03 L01-04 L01-05 L01-06 L01-07 L01-08
 aud-sy-1a46b00516,instruction,Listen. Spell the word you hear.,,L01-01 L01-02 L01-03 L01-04 L01-05 L01-06 L01-07 L01-08 L02-01 L02-02
 aud-sy-3848342fc9,instruction,Listen. Tap the word you hear.,,L01-01 L01-02 L01-03 L01-04 L01-05 L01-06 L01-07 L01-08 L02-01 L02-02
 aud-sy-3e6d5c3647,instruction,Read the text by yourself first. Then listen to check.,,L01-01 L01-02 L01-03 L01-04 L01-05 L01-06 L01-07 L01-08 L02-01 L02-02
@@ -422,11 +424,9 @@ aud-sy-872f730f70,instruction,Read each word. Listen to the end of the word.,,L0
 aud-sy-9982e9eb78,instruction,Read the text first. Then listen to each question.,,L01-01 L01-02 L01-03 L01-04 L01-05 L01-06 L01-07 L01-08 L02-01 L02-02
 aud-sy-b168c97547,instruction,Which word rhymes with this word?,,L01-01 L01-02 L01-03 L01-04 L01-05 L01-06 L01-07 L01-08 L02-01 L02-02
 aud-sy-e15f08ba4a,instruction,Sound out each word.,,L01-01 L01-02 L01-03 L01-04 L01-05 L01-06 L01-07 L01-08 L02-01 L02-02
-aud-sy-ebec8d3284,instruction,Say the word. Say each sound. Then choose a letter for each sound.,,L01-01 L01-02 L01-03 L01-04 L01-05 L01-06 L01-07 L01-08 L02-01 L02-02
 aud-sy-d835955127,instruction,Listen to the sounds one by one. Then listen to the whole word.,,L01-01 L01-02 L01-03 L01-04 L01-05 L01-06 L01-07 L02-01 L02-02
 aud-sy-1f72038d73,instruction,Which word starts with this sound?,,L01-01 L01-02 L01-03 L01-04 L01-05 L01-06 L01-08 L02-01
 aud-sy-22239fbfd7,instruction,Listen to each word. Then write it.,,L01-01 L01-02 L01-03 L01-04 L01-05 L01-06 L01-08 L02-01 L02-02
-aud-sy-ffacdfeac6,instruction,"Say the sound yourself, then look at each letter.",,L01-01 L01-02 L01-03 L01-04 L01-05 L01-06 L02-01
 aud-sy-6f5a087b31,instruction,Read each word. Listen for the sound.,,L01-01 L01-02 L01-03 L01-04 L01-05 L01-06 L02-01 L02-02
 aud-sy-b914c57a9a,instruction,Which word ends with this sound?,,L01-01 L01-02 L01-03 L01-04 L01-06 L01-07 L01-08 L02-01 L02-02
 aud-sy-9764fd4974,instruction,Match each letter to the word that starts with that sound.,,L01-01 L01-05
@@ -589,7 +589,6 @@ aud-sy-4a4d2d4c7f,instruction,The word is van. It has 3 sounds.,,L01-06
 aud-sy-4d54460800,instruction,The letter x makes this sound. Listen.,,L01-06
 aud-sy-6c0394c3f1,instruction,You heard zip. Look at each letter and say its sound.,,L01-06
 aud-sy-77d3932e2d,instruction,"The letter y makes this sound, as in yes.",,L01-06
-aud-sy-8762238808,instruction,The word is fox. It has 3 sounds.,,L01-06
 aud-sy-87f6d1160e,instruction,Six and mix end with the same sounds.,,L01-06
 aud-sy-91864da0f0,instruction,You heard me. It is a tricky word: learn it by heart.,,L01-06
 aud-sy-94228a97ff,instruction,The passage says he ran to a box and got in. He is the fox.,,L01-06
@@ -605,6 +604,7 @@ aud-sy-c62f6ec0e6,instruction,You heard zap. Look at each letter and say its sou
 aud-sy-c9d633ed38,instruction,The letter v makes this sound. Listen.,,L01-06
 aud-sy-edf429e58e,instruction,What pet did Wes and Zed get?,,L01-06
 aud-sy-f64f8df5fd,instruction,"The letter z makes this sound, as in zip.",,L01-06
+aud-sy-fca5edd6f5,instruction,The word is fox. The letter x says two sounds together.,,L01-06
 aud-sy-25c00e26c8,instruction,You heard we. It is a tricky word: learn it by heart.,,L01-06 L01-07
 aud-sy-a48b4b22ff,instruction,Box ends with the letter x. Fix ends with the letter x.,,L01-06 L01-07
 aud-sy-c5f11552e2,instruction,Tap ALL the words that end with this letter.,,L01-06 L01-07
@@ -674,19 +674,21 @@ aud-sy-ea3ac6f3a8,instruction,Look at the letter in the middle of each word. It 
 aud-sy-f30b856d60,instruction,Who had a nap?,,L01-08
 aud-sy-fcf33e7ff5,instruction,"The pup got the bun, and then Jim was sad.",,L01-08
 aud-sy-ff21fb7459,instruction,We can go to a bus.,,L01-08
+aud-sy-0cff0e80c4,instruction,You heard chin. Look at the letters and say each sound.,,L02-01
 aud-sy-1b88894eaf,instruction,Dish ends with sh.,,L02-01
 aud-sy-1ca5933cfc,instruction,The word ship has three sounds. Two letters can make one sound.,,L02-01
 aud-sy-29f967ab9e,instruction,Where did Mom put the fish?,,L02-01
 aud-sy-2d1b97bba0,instruction,Chip and ship end with the same sounds.,,L02-01
 aud-sy-2facc7b03e,instruction,The story says Mom got a big dish.,,L02-01
+aud-sy-42a8a5d852,instruction,"Say the sound yourself, then look at the letters.",,L02-01
 aud-sy-42ddeb0ba2,instruction,The word is rush.,,L02-01
-aud-sy-43c6b35529,instruction,You heard chop. Look at each letter and say its sound.,,L02-01
 aud-sy-448690634b,instruction,You can go to a shop.,,L02-01
 aud-sy-4632a05b8e,instruction,"The letters ch make this sound, as in chip.",,L02-01
 aud-sy-598d64a615,instruction,Today you will learn two pairs of letters. Each pair makes one sound.,,L02-01
 aud-sy-5b020bbac6,instruction,Who got a pet fish?,,L02-01
 aud-sy-6512b20a7b,instruction,The word is fish.,,L02-01
 aud-sy-682cf4ee4d,instruction,Chop starts with ch.,,L02-01
+aud-sy-69b9567400,instruction,You heard chop. Look at the letters and say each sound.,,L02-01
 aud-sy-71302807ca,instruction,"Two letters, one sound. The letters ch make this sound. Listen.",,L02-01
 aud-sy-7f4c05c162,instruction,Match the letters to the word that starts with that sound.,,L02-01
 aud-sy-856fc68491,instruction,Listen. Tap the letters that make this sound.,,L02-01
@@ -695,7 +697,6 @@ aud-sy-97ca020d7d,instruction,The word is chin. It has 3 sounds.,,L02-01
 aud-sy-996731bc01,instruction,Fish has the letters sh. Shop has the letters sh.,,L02-01
 aud-sy-9d771552e9,instruction,Shed starts with sh.,,L02-01
 aud-sy-a9b1da2b82,instruction,A fish can be in a dish.,,L02-01
-aud-sy-ac179c36b1,instruction,You heard chin. Look at each letter and say its sound.,,L02-01
 aud-sy-b4300b4f56,instruction,"The letters sh make this sound, as in ship.",,L02-01
 aud-sy-bcc0c93f23,instruction,The last sentence says Chad and Mom had a chat.,,L02-01
 aud-sy-bdbfc56da7,instruction,What did Mom get?,,L02-01
@@ -707,12 +708,13 @@ aud-sy-dd16a3fbb8,instruction,The word is dish. It has 3 sounds.,,L02-01
 aud-sy-e116c7b5e7,instruction,The story says she got the fish in the dish. She put it there.,,L02-01
 aud-sy-ec5cf8fc09,instruction,The word is shop. It has 3 sounds.,,L02-01
 aud-sy-fe79203fa4,instruction,The story says Chad got a pet fish.,,L02-01
+aud-sy-2c582b8f40,instruction,Point to the letters and say each sound. Then slide the sounds together and say the word.,,L02-01 L02-02
 aud-sy-5b33ee16c1,instruction,Tap ALL the words that have these letters.,,L02-01 L02-02
 aud-sy-98962503ab,instruction,Tap one finger for each sound. Two letters that make one sound are one tap.,,L02-01 L02-02
 aud-sy-a455579e6f,instruction,Look for the letters in each word.,,L02-01 L02-02
+aud-sy-aaf7fe7a2e,instruction,Say the word. Say each sound. Then choose the letters for each sound.,,L02-01 L02-02
 aud-sy-b03e997aaf,instruction,You heard she. It is a tricky word: learn it by heart.,,L02-01 L02-02
 aud-sy-e37d0f45e7,instruction,How many sounds are in this word?,,L02-01 L02-02
-aud-sy-03066cab47,instruction,You heard hill. Look at each letter and say its sound.,,L02-02
 aud-sy-0a1c7f2806,instruction,The word chin has three sounds. Two letters can make one sound.,,L02-02
 aud-sy-0eb8241e6a,instruction,The word is duck. It has 3 sounds.,,L02-02
 aud-sy-19f2d8a26d,instruction,The word sock has three sounds. Two letters can make one sound.,,L02-02
@@ -739,11 +741,12 @@ aud-sy-6ff7b3e31a,instruction,The word is puff.,,L02-02
 aud-sy-7b12fa492d,instruction,Miss and puff end with the same letter twice.,,L02-02
 aud-sy-7c9686df67,instruction,Look at the last two letters.,,L02-02
 aud-sy-80d10598a8,instruction,Match the letters to the word that ends with that sound.,,L02-02
+aud-sy-87a784b2f9,instruction,You heard hill. Look at the letters and say each sound.,,L02-02
 aud-sy-90f7438f68,instruction,The letters ll make the same sound as l. Listen.,,L02-02
 aud-sy-a16da912c0,instruction,Bell and tell end with the same sounds.,,L02-02
 aud-sy-bc3d9097be,instruction,Where did the duck sit?,,L02-02
 aud-sy-c4e5f04df0,instruction,Today you will learn five more pairs of letters. They come at the end of short words.,,L02-02
 aud-sy-c93f4eb48e,instruction,The word duck has three sounds. Two letters can make one sound.,,L02-02
 aud-sy-c95f231ee4,instruction,The word is bell. It has 3 sounds.,,L02-02
-aud-sy-e052bd1a1e,instruction,You heard duck. Look at each letter and say its sound.,,L02-02
+aud-sy-f7d9debd7b,instruction,You heard duck. Look at the letters and say each sound.,,L02-02
 aud-sy-fcf14b992e,instruction,Bell has the letters ll. Hill has the letters ll.,,L02-02

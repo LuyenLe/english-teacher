@@ -3,7 +3,7 @@
 Usage: python3 render.py   (run validate.py --json docs/qa/validation_report.json first)
 Generated files start with a GENERATED banner; edit the JSON/authoring modules, not the .md.
 """
-import glob, json, os, sys
+import glob, json, os, re, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from gpc_data import LESSON_ORDER, ORD
 from gpc_check import LEX
@@ -51,17 +51,70 @@ def key_text(e):
     return str(k)
 
 
-def shown(e):
+SOUND = {"AUD-PH-": "sound of", "AUD-LN-": "name of the letter", "AUD-WD-": "word"}
+SCRIPTS = {}
+
+
+def heard(ids):
+    """What the recordings say, in words a reviewer can check."""
+    out = []
+    for i in ids:
+        kind = next((v for k, v in SOUND.items() if i.startswith(k)), None)
+        text = f"{kind} **{i[7:]}**" if kind else (re.search(r'"(.*)"', SCRIPTS[i], re.S) or [None, SCRIPTS[i]])[1]
+        if i.startswith("AUD-PH-"):
+            m = re.search(r"/[^/]+/", SCRIPTS[i])
+            text += f" {m[0]}" if m else ""
+        out.append(text)
+    return ", ".join(out)
+
+
+def two(en, vi_):
+    """The English line the learner hears and the Vietnamese line the adult reads under it."""
+    return esc(en) + (f"<br>*{esc(vi_)}*" if vi_ else "") if en else "-"
+
+
+def on_screen(e):
+    """Everything the learner sees before answering, except the choices."""
+    out = []
+    if e.get("x_target"):
+        out.append(f"picture of **{e['x_target']['text']}**" if e["x_target"]["kind"] == "picture" else f"print: **{e['x_target']['text']}**")
+    if e.get("x_layout"):
+        out.append("lines: " + " // ".join(" ".join(x) for x in e["x_layout"]))
+    if e.get("x_letters"):
+        out.append("letters to write: " + ", ".join(e["x_letters"]))
+    if e.get("x_word_bank"):
+        out.append("word bank: " + ", ".join(e["x_word_bank"]))
+    stim = e["x_audio"].get("stimulus") or []
+    if stim:
+        out.append("plays: " + heard(stim))
+    return "; ".join(out) or "-"
+
+
+def choices(e):
     t = e["type"]
     if t in ("single_choice", "listen_and_select", "multiple_select"):
-        return e["prompt"] + " [" + " / ".join(o["text"] for o in e["options"]) + "]"
+        media = e.get("x_option_media") or {}
+        return " / ".join(o["text"] + (" (picture)" if o["id"] in media else "") for o in e["options"])
     if t == "matching":
-        return e["prompt"] + " [" + ", ".join(x["text"] for x in e["items"]["left"]) + " <-> " + ", ".join(x["text"] for x in e["items"]["right"]) + "]"
+        return ", ".join(x["text"] for x in e["items"]["left"]) + " <-> " + ", ".join(x["text"] for x in e["items"]["right"])
     if t == "ordering":
-        return e["prompt"] + " [" + " / ".join(x["text"] for x in e["items"]) + "]" + (" (fixed layout)" if e.get("x_layout") else "")
-    if t == "read_passage_answer":
-        return e["prompt"] + " " + " ".join(f"({q['question_id']}) {q['prompt']} [" + " / ".join(o["text"] for o in q["options"]) + "]" for q in e["items"])
-    return e["prompt"]
+        return " / ".join(x["text"] for x in e["items"])
+    return "typed" if t == "fill_in" else "written by hand"
+
+
+def rows(e):
+    """One table row for each thing the learner is asked. Passage exercises have one for each question."""
+    f = e["feedback"]
+    obj = ",".join(o.split(".")[-1] for o in e["x_objective_ids"])
+    rm = f"; review {e['x_remediation']['block_id']}" if e["x_remediation"] else ""
+    if e["type"] == "read_passage_answer":
+        for q in e["items"]:
+            ans = next(o["text"] for o in q["options"] if o["id"] == e["answer_key"][q["question_id"]])
+            yield [f"{e['exercise_id']} {q['question_id']}<br>({obj}{rm})", two(q["prompt"], q["x_prompt_vi"]), "the passage above", esc(" / ".join(o["text"] for o in q["options"])), f"**{esc(ans)}**", "-", two(q["feedback"], q["x_feedback_vi"])]
+        return
+    written = e["type"] == "short_written_response"
+    key = f"**{esc(key_text(e))}**" + (f"<br>model: {esc('; '.join(e['x_model_responses']))}" if written else "")
+    yield [f"{e['exercise_id']}<br>({obj}{rm})", two(e["x_say"], e["x_say_vi"]), esc(on_screen(e)), esc(choices(e)), key, "none: final check" if e["x_phase"] == "assessment" else two(f.get("hint"), e.get("x_hint_vi")), two(f.get("explanation"), e.get("x_explanation_vi"))]
 
 
 def lessons():
@@ -75,10 +128,10 @@ def lessons():
 
 def render_lesson(L, E, rep):
     g = rep["gates"][L["lesson_id"]]
-    s = [f"# {L['lesson_id']} - {L['title']}\n",
+    s = [f"# {L['lesson_id']} - {L['title']}\n\n*{L['x_title_vi']}*\n",
          f"**Status:** DRAFT (authored by Claude under PO authorization DR-001; NOT reviewed, NOT approved, NOT published) | **Stage:** {L['stage_id']} | **content_version:** {L['content_version']}\n",
          "**Automated gates:** " + ", ".join(f"{k}={v}" for k, v in g.items()) + "\n"]
-    s.append("## Objectives\n" + "\n".join(f"- `{o['objective_id']}` {o['text']}" for o in L["objectives"]) + "\n")
+    s.append("## Objectives\n" + "\n".join(f"- `{o['objective_id']}` {o['text']}" + (f"  \n  *{o['x_text_vi']}*" if o.get("x_text_vi") else "") for o in L["objectives"]) + "\n")
     s.append(f"## Prerequisites\n- Lessons: {', '.join(L['prerequisites']) or 'none'}\n- Knowledge: {L['x_prerequisite_knowledge']}\n")
     s.append(f"## Knowledge map\n- **New:** {L['x_new_knowledge']}\n- **Reviewed from earlier:** {L['x_review_knowledge']}\n")
     sc = L["x_gpc_scope"]
@@ -86,21 +139,25 @@ def render_lesson(L, E, rep):
              f"- Taught before ({len(sc['taught_before'])}): {', '.join(sc['taught_before']) or '-'}\n"
              f"- **New in this lesson:** {', '.join(sc['new_in_this_lesson']) or '-'}\n"
              f"- Tricky words taught before: {', '.join(sc['tricky_words_taught_before']) or '-'}; **new:** {', '.join(sc['tricky_words_new']) or '-'}\n")
-    s.append("## Lesson flow\n")
+    s.append("## Lesson flow\n\nThis is what the learner meets, step by step. Lines in *italics* are the Vietnamese lines for the adult: draft translations, to be checked by a Vietnamese reader.\n")
     exm = {e["exercise_id"]: e for e in E}
     for b in L["blocks"]:
         m = b["metadata"]
         s.append(f"### {b['order']}. [{b['type']}] {m['title']}  _(phase: {m['x_phase']}; {b['block_id']})_\n")
         if b["type"] == "exercise":
-            s.append(b["body"] + "\n")
-            s.append("| ID | Type | Obj | Prompt / options | Answer key | Feedback: correct / wrong-attempt nudge / revealed explanation | Remediation | Audio? |\n|---|---|---|---|---|---|---|---|")
+            s.append("| Exercise | Learner hears / *adult reads* | On screen, and sounds played | Choices | Right answer | Hint after the first wrong try | Explanation with the answer |\n|---|---|---|---|---|---|---|")
             for eid in m["exercise_ids"]:
-                e = exm[eid]
-                rm = e["x_remediation"]
-                s.append(f"| {eid} | {e['type']} | {','.join(o.split('.')[-1] for o in e['x_objective_ids'])} | {esc(shown(e))} | **{esc(key_text(e))}** | {esc(e['feedback']['correct'])} / {esc(e['feedback']['incorrect'])}{(' / ' + esc(e['feedback']['explanation'])) if e['feedback'].get('explanation') else ''}{(' (hint: ' + esc(e['feedback']['hint']) + ')') if e['feedback'].get('hint') else ''} | {rm['block_id'] if rm else '-'} | {'yes' if e['x_requires_audio'] else 'no'} |")
+                s += ["| " + " | ".join(r) + " |" for r in rows(exm[eid])]
             s.append("")
         else:
-            s.append(b["body"] + "\n")
+            say = m["say"]
+            s.append(f"Learner hears: {say['text']}  \n*{say['vi']}*\n")
+            if m.get("play"):
+                s.append("Then plays: " + heard(m["play"]) + "\n")
+            if m.get("adult"):
+                s.append(f"Note for the adult: {m['adult']['en']}  \n*{m['adult']['vi']}*\n")
+            if b["body"].strip() != say["text"].strip():
+                s.append("Author's note, not shown in the app: " + b["body"] + "\n")
             if b["examples"]:
                 s.append("Examples: " + " ; ".join(f"`{x}`" for x in b["examples"]) + "\n")
             if "passage" in m:
@@ -120,6 +177,7 @@ def render_lesson(L, E, rep):
              "- [ ] A. Curriculum alignment: right stage, prerequisites, objectives, nothing taught beyond progression\n"
              "- [ ] B. Literacy accuracy: codes, sound descriptions, passage naturalness, spelling patterns, writing level\n"
              "- [ ] C. Instructional quality: explanations, worked examples, guided and independent practice, feedback wording\n"
+             "- [ ] C2. Vietnamese lines: right meaning, natural, polite, no answer given away in a hint\n"
              "- [ ] D. Exercise QA: keys, ambiguity, scoring, rubric fit\n"
              "- [ ] E. Technical: imports into the TU-02 schema; asset slots acceptable\n"
              "- [ ] F. Decision recorded (approve / revise / reject) by: ______ date: ______\n")
@@ -132,6 +190,7 @@ def main():
     cmap = load("content-drafts/curriculum-map/curriculum_map.json")
     gp = load("content-drafts/curriculum-map/gpc_progression.json")
     assets = load("content-drafts/assets-manifest/audio.json")["assets"] + load("content-drafts/assets-manifest/images.json")["assets"]
+    SCRIPTS.update({x["asset_id"]: x["x_script_or_description"] for x in assets})
     rubrics = load("content-drafts/rubrics/rubrics.json")["rubrics"]
 
     # --- lesson sheets + index

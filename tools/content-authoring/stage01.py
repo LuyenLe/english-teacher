@@ -395,7 +395,7 @@ def l01_05():
     ex_phon(L, "independent", 2, "initial", ph("b"), ["big", "dig", "pig"], bl, k=0); i.append(L.exercises[-1]["exercise_id"])
     ex_phon(L, "independent", 2, "rhyme", "jam", ["ham", "jug", "jet"], bl, k=1); i.append(L.exercises[-1]["exercise_id"])
     ex_phon(L, "independent", 2, "initial", ph("b"), ["bat", "cab", "bug", "cub"], bl, multi=True); i.append(L.exercises[-1]["exercise_id"])
-    cloze(L, "independent", [2, 3], "The hen sat in the ___.", ["pen", "pan", "pin"], "pen", "A hen can live in a pen.", bl, k=0); i.append(L.exercises[-1]["exercise_id"])
+    cloze(L, "independent", [2, 3], "The hen sat in the ___.", ["pen", "pet", "pin"], "pen", "A hen can live in a pen.", bl, k=0); i.append(L.exercises[-1]["exercise_id"])
     ex_listen_word(L, "independent", 2, "jug", ["jug", "jig", "jog"], bl, k=0); i.append(L.exercises[-1]["exercise_id"])
     for w_, k_ in [("no", 1), ("go", 2)]:
         L.sc("independent", 3, "Listen. Tap the word you hear.", "Which word do you hear?", place([w_, "on", "got"] if w_ == "go" else [w_, "on", "not"], w_, k_), w_,

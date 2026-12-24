@@ -86,7 +86,8 @@ def worked_blend(L, entries):
     """entries: list of (word, [graphemes])"""
     ex = [" - ".join(gs) + "  ->  " + w for w, gs in entries]
     ids = [a_word(w, L.lid) for w, _ in entries] + [x for w, _ in entries for x in sound_ids(L, w)]
-    bid = L.block("example", "Blend the sounds", "Touch each letter and say its sound. Then slide the sounds together and say the word.",
+    bid = L.block("example", "Blend the sounds", ("Point to the letters and say each sound." if any(has_pair(w) for w, _ in entries) else "Touch each letter and say its sound.")
+                  + " Then slide the sounds together and say the word.",
                   "worked_example", examples=ex, assets=list(dict.fromkeys(ids)), view="blend",
                   meta={"words": [{"word": w, "graphemes": gs} for w, gs in entries]},
                   adult="To spell, go the other way: say the word, say each sound, then write one letter (or one pair of letters) for each sound.")
@@ -113,6 +114,11 @@ def tricky_block(L, words):
 
 
 # exercises -------------------------------------------------------------
+def has_pair(word):
+    """True when two letters in the word stand for one sound (sh, ck, ll): then "each letter" would be wrong teaching."""
+    return any(len(g) > 1 for g, _ in LEX[word.lower()]["pairs"])
+
+
 def ex_listen_letter(L, phase, obj, g, p, dis, remed, k=0):
     opts = place([g] + dis, g, k)
     x = gpc(g, p)
@@ -120,7 +126,7 @@ def ex_listen_letter(L, phase, obj, g, p, dis, remed, k=0):
     instr = "Listen. Tap the letters that make this sound." if two else "Listen. Tap the letter that makes this sound."
     L.sc(phase, obj, instr, "Which letters make this sound?" if two else "Which letter makes this sound?", opts, g,
          f"The {letters_of(g)} make{'' if len(g) > 1 else 's'} this sound, as in {x['keyword']}.", skill("phonics.gpc"),
-         hint="Say the sound yourself, then look at each letter.", text=[], remed=remed, rem_note=f"Teaches {g}->{p}",
+         hint=f"Say the sound yourself, then look at {'the letters' if two else 'each letter'}.", text=[], remed=remed, rem_note=f"Teaches {g}->{p}",
          audio=a_phoneme(g, p, L.lid), listen=True, word=x["keyword"])
     L.gr(opts)
 
@@ -128,11 +134,12 @@ def ex_listen_letter(L, phase, obj, g, p, dis, remed, k=0):
 def ex_listen_word(L, phase, obj, word, options, remed, k=0, tags=None):
     opts = place(options, word, k)
     L.sc(phase, obj, "Listen. Tap the word you hear.", "Which word do you hear?", opts, word,
-         f"You heard {word}. Look at each letter and say its sound.", tags or skill("decoding.word_reading", "phonemic.awareness"),
+         f"You heard {word}. " + ("Look at the letters and say each sound." if has_pair(word) else "Look at each letter and say its sound."), tags or skill("decoding.word_reading", "phonemic.awareness"),
          hint="Sound out each word and compare.", remed=remed, rem_note="Blending practice", audio=a_word(word, L.lid), listen=True, word=word)
 
 
-def ex_dict_word(L, phase, obj, word, remed, hint="Say the word. Say each sound. Then choose a letter for each sound."):
+def ex_dict_word(L, phase, obj, word, remed, hint=None):
+    hint = hint or f"Say the word. Say each sound. Then choose {'the letters' if has_pair(word) else 'a letter'} for each sound."
     L.fill(phase, obj, "Listen. Spell the word you hear.", "Spell the word.", [word],
            f"The word is {word}.", skill("phonics.encoding", "writing.spelling"),
            hint=hint, audio=a_word(word, L.lid), remed=remed, rem_note="Encoding practice", word=word)
@@ -146,7 +153,7 @@ def ex_dict_sent(L, phase, obj, sentence, n, remed):
 
 def ex_build(L, phase, obj, word, graphemes, remed):
     L.order(phase, obj, "Listen. Build the word you hear.", "Build the word you hear.", graphemes,
-            f"The word is {word}. It has {len(graphemes)} sounds.", skill("phonics.segmenting", "phonics.encoding"),
+            f"The word is {word}. " + ("The letter x says two sounds together." if "x" in graphemes else f"It has {len(graphemes)} sounds."), skill("phonics.segmenting", "phonics.encoding"),
             hint="Say the word slowly. Which sound do you hear first?", text=[word], remed=remed, rem_note="Segmenting and spelling",
             audio=a_word(word, L.lid), word=word)
     L.gr(graphemes)

@@ -397,7 +397,7 @@
       "block_id": "BL-L02-02-10",
       "type": "example",
       "order": 10,
-      "body": "Touch each letter and say its sound. Then slide the sounds together and say the word.",
+      "body": "Point to the letters and say each sound. Then slide the sounds together and say the word.",
       "examples": [
         "d - u - ck  ->  duck",
         "b - e - ll  ->  bell",
@@ -470,9 +470,9 @@
           }
         ],
         "say": {
-          "text": "Touch each letter and say its sound. Then slide the sounds together and say the word.",
-          "vi": "Chạm từng chữ và nói âm của nó. Rồi trượt các âm lại với nhau và nói cả từ.",
-          "audio": "AUD-SY-0cf58216d7"
+          "text": "Point to the letters and say each sound. Then slide the sounds together and say the word.",
+          "vi": "Chỉ vào các chữ và nói từng âm. Rồi trượt các âm lại với nhau và nói cả từ.",
+          "audio": "AUD-SY-2c582b8f40"
         },
         "play": [],
         "view": "blend",

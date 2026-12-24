@@ -87,7 +87,7 @@ def l02_01():
     ex_phon(L, "independent", 2, "rhyme", "chip", ["ship", "chop", "chin"], bl, k=2); i.append(L.exercises[-1]["exercise_id"])
     ex_phon(L, "independent", 2, "has_grapheme", "sh", ["fish", "chip", "shop", "chat"], bl, multi=True); i.append(L.exercises[-1]["exercise_id"])
     cloze(L, "independent", [2, 4], "Chad and Mom go to the ___.", ["shop", "chop", "shut"], "shop", "You can go to a shop.", bl, k=0); i.append(L.exercises[-1]["exercise_id"])
-    cloze(L, "independent", [2, 4], "The fish is in the ___.", ["dish", "dash", "dip"], "dish", "A fish can be in a dish.", bl, k=1); i.append(L.exercises[-1]["exercise_id"])
+    cloze(L, "independent", [2, 4], "The fish is in the ___.", ["dish", "dash", "did"], "dish", "A fish can be in a dish.", bl, k=1); i.append(L.exercises[-1]["exercise_id"])
     ex_listen_word(L, "independent", 2, "chop", ["chop", "shop", "chip"], bl, k=0); i.append(L.exercises[-1]["exercise_id"])
     L.sc("independent", 4, "Listen. Tap the word you hear.", "Which word do you hear?", place(["she", "shed", "shin"], "she", 2), "she",
          "You heard she. It is a tricky word: learn it by heart.", skill("decoding.tricky_words"), remed=tb["she"], rem_note="Tricky word 'she'", audio=a_word("she", L.lid), listen=True, word="she"); i.append(L.exercises[-1]["exercise_id"])
