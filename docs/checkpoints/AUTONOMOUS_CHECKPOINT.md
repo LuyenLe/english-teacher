@@ -2,6 +2,15 @@
 
 Hiệu lực: đến 07:00 ngày 25/12/2026 (giờ Việt Nam). Cập nhật mỗi giờ. Mục mới nhất nằm trên cùng.
 
+## Mốc 15 – 06:54, 25/12/2026 (giờ Việt Nam)
+
+- **Commit trước mốc này:** `94673aa`; mốc này chỉ ghi tài liệu, mã và nội dung không đổi.
+- **Việc vừa xong:** lượt kiểm tra cuối trên đúng bản `94673aa`, không mở việc mới vì sắp hết thời hạn.
+- **Kết quả kiểm tra:** cả 19 bài ở 390×844, sai hai lần trước mỗi bài: 582 bước, 401 câu trả lời, 37 bài viết, 0 lỗi; 210 test đạt; kiểm tra kiểu đạt; nội dung 0 lỗi, 0 cảnh báo. 27 test trình duyệt đạt ở mốc 14, trên cùng mã này. Cả 19 bài vẫn ở trạng thái nháp.
+- **Việc tiếp theo:** báo cáo cuối lúc 07:00, rồi tắt lịch tự chạy.
+- **Vướng mắc:** 27 tệp âm chưa có (người lớn đọc thay); chưa thử trên máy thật, chưa có chuyên gia duyệt, chưa thử với trẻ.
+- **Chờ CEO quyết định:** xem mục cuối tệp.
+
 ## Mốc 14 – 06:31, 25/12/2026 (giờ Việt Nam)
 
 - **Commit trước mốc này:** `c5b9d4e`; mốc này được ghi trong commit kế tiếp.
