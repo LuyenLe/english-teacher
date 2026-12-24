@@ -66,16 +66,16 @@ def graphemes_taught(g, lesson_id):
 
 def main():
     r = R()
-    stages = load("content/curriculum-map/stages.json")["stages"]
-    rubrics = {x["rubric_id"]: x for x in load("content/rubrics/rubrics.json")["rubrics"]}
+    stages = load("content-drafts/curriculum-map/stages.json")["stages"]
+    rubrics = {x["rubric_id"]: x for x in load("content-drafts/rubrics/rubrics.json")["rubrics"]}
     assets = {}
     for f in ("audio", "images"):
-        for a in load(f"content/assets-manifest/{f}.json")["assets"]:
+        for a in load(f"content-drafts/assets-manifest/{f}.json")["assets"]:
             if a["asset_id"] in assets:
                 r.err("GLOBAL", "E", f"duplicate asset id {a['asset_id']}")
             assets[a["asset_id"]] = a
-    skills = load("content/curriculum-map/skill_tags.json")["skill_tags"]
-    gpc_prog = load("content/curriculum-map/gpc_progression.json")
+    skills = load("content-drafts/curriculum-map/skill_tags.json")["skill_tags"]
+    gpc_prog = load("content-drafts/curriculum-map/gpc_progression.json")
 
     for s in stages:
         need(r, s, REQ_FIELDS["stage"], s["stage_id"], "E", "stage")
@@ -94,7 +94,7 @@ def main():
             r.err("GLOBAL", "B", f"asset {aid} locale {a['locale']} != en-US")
 
     lessons, exmap = {}, {}
-    for p in sorted(glob.glob(os.path.join(ROOT, "content/stages/*/lessons/*.json"))):
+    for p in sorted(glob.glob(os.path.join(ROOT, "content-drafts/stages/*/lessons/*.json"))):
         L = json.load(open(p, encoding="utf-8"))
         lessons[L["lesson_id"]] = L
     metrics = {"lessons": 0, "exercises": 0, "exercises_with_key": 0, "passages": 0, "captions": 0, "passages_gpc_ok": 0,
@@ -161,7 +161,7 @@ def main():
         if "review" not in phases and ORD[lid] > 0:
             r.err(lid, "C", "no review/warm-up block (cumulative learning)")
         # exercises
-        EX = json.load(open(os.path.join(ROOT, f"content/stages/stage-0{lid[2]}/exercises/{lid}.exercises.json"), encoding="utf-8"))["exercises"]
+        EX = json.load(open(os.path.join(ROOT, f"content-drafts/stages/stage-0{lid[2]}/exercises/{lid}.exercises.json"), encoding="utf-8"))["exercises"]
         ids = [e["exercise_id"] for e in EX]
         if ids != L["x_exercise_ids"]:
             r.err(lid, "E", "x_exercise_ids does not match exercise file")
@@ -339,7 +339,7 @@ def main():
         gates[lid]["F"] = "PENDING_HUMAN_REVIEW" if "F" not in pl else "FAIL"
     report = {"errors": r.errors, "warnings": r.warnings, "metrics": metrics, "gates": gates,
               "unused_assets": sorted(set(assets) - {a for L in lessons.values() for b in L["blocks"] for a in b["asset_refs"]}
-                                      - {a for p in glob.glob(os.path.join(ROOT, "content/stages/*/exercises/*.json"))
+                                      - {a for p in glob.glob(os.path.join(ROOT, "content-drafts/stages/*/exercises/*.json"))
                                          for e in json.load(open(p, encoding="utf-8"))["exercises"] for a in e["x_asset_refs"]})}
     return report
 

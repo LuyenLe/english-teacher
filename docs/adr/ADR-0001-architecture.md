@@ -120,7 +120,7 @@ Phương án 0 đồng chi phí định kỳ (yêu cầu của TU-01): toàn b�
 
 ### 4.6 D5 — Asset qua manifest
 
-- Asset (audio, hình tĩnh PNG/JPG/SVG/WebP) là file tĩnh trong `apps/web/public/assets` (hoặc `content/assets-manifest` + thư mục asset), tham chiếu qua manifest JSON có metadata license/QA (spec FR-06/07, §7). Validator kiểm tham chiếu tồn tại hoặc optional.
+- Asset (audio, hình tĩnh PNG/JPG/SVG/WebP) là file tĩnh trong `apps/web/public/assets` (hoặc `content-drafts/assets-manifest` + thư mục asset), tham chiếu qua manifest JSON có metadata license/QA (spec FR-06/07, §7). Validator kiểm tham chiếu tồn tại hoặc optional.
 - Lý do: không cần storage dịch vụ; đúng spec §9 "asset qua manifest"; chi phí 0.
 - Phương án đã loại: object storage/CDN (ngoài Q-04); lưu asset trong IndexedDB (phức tạp, không cần); `data:` URI trong JSON (phình bundle).
 - Hệ quả: không có asset thật, không audio/hình giáo dục trong phạm vi hiện tại (Q-06); chỉ khe trống có nhãn/fixture synthetic. Thiếu asset optional không được làm crash (NFR).

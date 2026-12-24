@@ -4,11 +4,11 @@ The spec (§7) defines 7 entities but **no JSON content schema**. This maps auth
 
 | Spec entity | Authored in | Notes |
 |---|---|---|
-| Stage | `content/curriculum-map/stages.json` | Stage 00–07 ids/titles from spec |
-| Lesson | `content/stages/stage-0X/lessons/<LID>.json` | fields: lesson_id, stage_id, title, order, objectives, status, content_version, prerequisites, blocks |
+| Stage | `content-drafts/curriculum-map/stages.json` | Stage 00–07 ids/titles from spec |
+| Lesson | `content-drafts/stages/stage-0X/lessons/<LID>.json` | fields: lesson_id, stage_id, title, order, objectives, status, content_version, prerequisites, blocks |
 | ContentBlock | `blocks[]` inside lesson | `type` ∈ intro, explanation, example, audio, image, exercise, summary (the 7 FR-03 types; enum names are ASSUMPTION) |
-| Exercise | `content/stages/stage-0X/exercises/<LID>.exercises.json` | `type` ∈ the 8 FR-04 types in use: single_choice, multiple_select, listen_and_select, ordering, fill_in, read_passage_answer, short_written_response (+ remaining per spec) |
-| Asset | `content/assets-manifest/{audio,images}.json` | all `MISSING`; uri/license/source/creator null |
+| Exercise | `content-drafts/stages/stage-0X/exercises/<LID>.exercises.json` | `type` ∈ the 8 FR-04 types in use: single_choice, multiple_select, listen_and_select, ordering, fill_in, read_passage_answer, short_written_response (+ remaining per spec) |
+| Asset | `content-drafts/assets-manifest/{audio,images}.json` | all `MISSING`; uri/license/source/creator null |
 | LearnerProgress | not authored | runtime entity |
 | Attempt | not authored | runtime entity |
 
@@ -17,7 +17,7 @@ Lesson: `x_prerequisite_knowledge`, `x_new_knowledge`, `x_review_knowledge`, `x_
 Exercise: `x_lesson_id`, `x_phase`, `x_objective_ids`, `x_instructions`, `x_decodable_check`, `x_asset_refs`, `x_requires_audio`, `x_remediation`.
 
 ## Other content files
-`gpc_progression.json`, `lexicon.json`, `letter_formation.json`, `skill_tags.json`, `curriculum_map.json`, `content/rubrics/rubrics.json` (9 stage-specific rubrics).
+`gpc_progression.json`, `lexicon.json`, `letter_formation.json`, `skill_tags.json`, `curriculum_map.json`, `content-drafts/rubrics/rubrics.json` (9 stage-specific rubrics).
 
 ## Schema gaps (for PO / engineering)
 1. No field for exercise ↔ objective mapping, grapheme scope, exception words, or remediation target.

@@ -1,4 +1,4 @@
-// DRAFT literacy content (content/stages, content/curriculum-map) -> app ContentBundle, for internal preview only.
+// DRAFT literacy content (content-drafts/stages, content-drafts/curriculum-map) -> app ContentBundle, for internal preview only.
 // Pure and deterministic. Never changes a status: every stage, lesson and title stays marked draft.
 // Everything the app schema cannot hold is counted in `report` so a reviewer can see what was lost.
 import { readFileSync, readdirSync } from "node:fs";
@@ -27,14 +27,14 @@ export interface Report {
 }
 
 export function readSource(root: string) {
-  const stagesDir = join(root, "content/stages");
+  const stagesDir = join(root, "content-drafts/stages");
   const lessons: Raw[] = [];
   const exercises: Raw[] = [];
   for (const s of readdirSync(stagesDir).sort()) {
     for (const f of readdirSync(join(stagesDir, s, "lessons")).sort()) lessons.push(read(join(stagesDir, s, "lessons", f)));
     for (const f of readdirSync(join(stagesDir, s, "exercises")).sort()) exercises.push(...read(join(stagesDir, s, "exercises", f)).exercises);
   }
-  return { stages: read(join(root, "content/curriculum-map/stages.json")), lessons, exercises };
+  return { stages: read(join(root, "content-drafts/curriculum-map/stages.json")), lessons, exercises };
 }
 
 const BLOCK_TYPE: Record<string, string> = {

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate content/*.json from the authoring modules. Usage: python3 build.py [--check]
+"""Generate content-drafts/*.json from the authoring modules. Usage: python3 build.py [--check]
 
 --check : do not write; exit 1 if any generated file differs from what is on disk
           (guards against hand-editing generated JSON).
@@ -28,15 +28,15 @@ def main(check=False):
     for L in lessons:
         d = L.out()
         sd = STAGE_DIRS[L.stage_id]
-        put(f"content/stages/{sd}/lessons/{L.lid}.json", d)
-        put(f"content/stages/{sd}/exercises/{L.lid}.exercises.json",
+        put(f"content-drafts/stages/{sd}/lessons/{L.lid}.json", d)
+        put(f"content-drafts/stages/{sd}/exercises/{L.lid}.exercises.json",
             {"lesson_id": L.lid, "content_version": CONTENT_VERSION, "exercises": L.exercises})
 
     # stages (Spec section 7: Stage entity)
     stages = curriculum_map.stage_entities(lessons)
-    put("content/curriculum-map/stages.json", {"curriculum_version": CURRICULUM_VERSION, "stages": stages})
-    put("content/curriculum-map/curriculum_map.json", curriculum_map.MAP)
-    put("content/curriculum-map/gpc_progression.json", {
+    put("content-drafts/curriculum-map/stages.json", {"curriculum_version": CURRICULUM_VERSION, "stages": stages})
+    put("content-drafts/curriculum-map/curriculum_map.json", curriculum_map.MAP)
+    put("content-drafts/curriculum-map/gpc_progression.json", {
         "status": "draft", "origin": AUTHORING_NOTE, "locale": "en-US",
         "order_basis": "AUTHORING RECOMMENDATION modelled on common systematic synthetic phonics practice; not copied from one programme; not yet checked by a literacy expert.",
         "lesson_order": LESSON_ORDER,
@@ -45,14 +45,14 @@ def main(check=False):
         "punctuation": [{"mark": m, "taught_in": l} for m, l in PUNCT.items()],
         "planned_not_authored": curriculum_map.PLANNED_GPC,
     })
-    put("content/curriculum-map/lexicon.json", {"status": "draft", "note": "Decodable word bank with grapheme-phoneme segmentation; decodable_from = first lesson in which every code is taught.", "words": lexicon_json()})
-    put("content/curriculum-map/letter_formation.json", {"status": "draft", "style": "PROPOSAL: plain vertical print; style is an open PO decision", "lowercase": FORMATION})
-    put("content/curriculum-map/skill_tags.json", {"skill_tags": {k: v for k, v in sorted(SKILLS.items())}})
+    put("content-drafts/curriculum-map/lexicon.json", {"status": "draft", "note": "Decodable word bank with grapheme-phoneme segmentation; decodable_from = first lesson in which every code is taught.", "words": lexicon_json()})
+    put("content-drafts/curriculum-map/letter_formation.json", {"status": "draft", "style": "PROPOSAL: plain vertical print; style is an open PO decision", "lowercase": FORMATION})
+    put("content-drafts/curriculum-map/skill_tags.json", {"skill_tags": {k: v for k, v in sorted(SKILLS.items())}})
     # assets
     assets = sorted(ASSETS.values(), key=lambda a: a["asset_id"])
-    put("content/assets-manifest/audio.json", {"status": "all MISSING - no audio exists", "assets": [a for a in assets if a["asset_type"] == "audio"]})
-    put("content/assets-manifest/images.json", {"status": "all MISSING - no image exists", "assets": [a for a in assets if a["asset_type"] == "image"]})
-    put("content/rubrics/rubrics.json", {"status": "draft", "rubrics": [RUBRICS[k] for k in sorted(RUBRICS)]})
+    put("content-drafts/assets-manifest/audio.json", {"status": "all MISSING - no audio exists", "assets": [a for a in assets if a["asset_type"] == "audio"]})
+    put("content-drafts/assets-manifest/images.json", {"status": "all MISSING - no image exists", "assets": [a for a in assets if a["asset_type"] == "image"]})
+    put("content-drafts/rubrics/rubrics.json", {"status": "draft", "rubrics": [RUBRICS[k] for k in sorted(RUBRICS)]})
 
     changed = []
     for rel, text in out.items():
