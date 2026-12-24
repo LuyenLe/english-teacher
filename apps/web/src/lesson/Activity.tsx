@@ -1,5 +1,5 @@
 // One exercise on the teaching screen. The exercise engine checks and stores every answer; this file only decides how it is shown.
-import { useMemo, useState, type ReactNode } from "react";
+import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import type { Exercise } from "../../../../packages/content-schema/src/schemas";
 import { checkAnswer, submitAnswer } from "../../../../packages/exercise-engine/src";
 import { CONTENT_LANG } from "../i18n/strings";
@@ -132,18 +132,30 @@ function Build(face: Face) {
   const items = ex.items!;
   const placed = face.ans as number[];
   const bank = useMemo(() => { const x = shuffled(items.map((_, i) => i), `${ex.exercise_id}/${round}`); return x.map((i) => items[i]).join() === ex.answer_key!.join() ? [...x.slice(1), x[0]] : x; }, [ex, items, round]);
-  const [drag, setDrag] = useState<{ i: number; x: number; y: number; from: [number, number]; moved: boolean } | null>(null);
+  const [drag, setDrag] = useState<{ i: number; id: number; x: number; y: number; from: [number, number]; moved: boolean } | null>(null);
   const words = ex.interaction === "build_sentence" || items.some((x) => x.includes(" "));
   const tall = items.some((x) => x.split(" ").length > 2);
   const put = (i: number, before?: number) => { const rest = placed.filter((x) => x !== i); const n = before === undefined ? rest.length : before; face.set([...rest.slice(0, n), i, ...rest.slice(n)]); };
-  const drop = (e: React.PointerEvent) => {
-    if (!drag) return;
+  const drop = (e: PointerEvent) => {
+    if (!drag || e.pointerId !== drag.id) return;
     const under = document.elementFromPoint?.(e.clientX, e.clientY)?.closest("[data-slot],[data-line]") as HTMLElement | null;
     if (drag.moved && under) put(drag.i, under.dataset.slot ? Number(under.dataset.slot) : undefined);
     setDrag(null);
   };
+  // The finger may let go anywhere on the screen, so the end of a drag is heard by the window, not by this box.
+  const latest = useRef(drop);
+  latest.current = drop;
+  const dragging = drag !== null;
+  useEffect(() => {
+    if (!dragging) return;
+    const up = (e: PointerEvent) => latest.current(e);
+    const cancel = () => setDrag(null);
+    window.addEventListener("pointerup", up);
+    window.addEventListener("pointercancel", cancel);
+    return () => { window.removeEventListener("pointerup", up); window.removeEventListener("pointercancel", cancel); };
+  }, [dragging]);
   return (
-    <div className={`build${words ? " words" : ""}${tall ? " tall" : ""}`} onPointerMove={(e) => drag && setDrag({ ...drag, x: e.clientX, y: e.clientY, moved: drag.moved || Math.hypot(e.clientX - drag.from[0], e.clientY - drag.from[1]) > 8 })} onPointerUp={drop} onPointerCancel={() => setDrag(null)}>
+    <div className={`build${words ? " words" : ""}${tall ? " tall" : ""}`} onPointerMove={(e) => drag && e.pointerId === drag.id && setDrag({ ...drag, x: e.clientX, y: e.clientY, moved: drag.moved || Math.hypot(e.clientX - drag.from[0], e.clientY - drag.from[1]) > 8 })}>
       <ol className="slots" data-line aria-label={t("typed")}>
         {items.map((_, n) => (
           <li key={n} data-slot={n}>
@@ -154,7 +166,7 @@ function Build(face: Face) {
         ))}
       </ol>
       <div className="bank" role="group" aria-label={t("letters")}>
-        {bank.map((i) => <button type="button" key={i} className={`tile${drag?.i === i && drag.moved ? " lifted" : ""}`} disabled={face.locked || placed.includes(i)} onPointerDown={(e) => { e.currentTarget.releasePointerCapture?.(e.pointerId); setDrag({ i, x: e.clientX, y: e.clientY, from: [e.clientX, e.clientY], moved: false }); }} onClick={() => !placed.includes(i) && put(i)}><Print>{items[i]}</Print></button>)}
+        {bank.map((i) => <button type="button" key={i} className={`tile${drag?.i === i && drag.moved ? " lifted" : ""}`} disabled={face.locked || placed.includes(i)} onPointerDown={(e) => { e.currentTarget.releasePointerCapture?.(e.pointerId); setDrag({ i, id: e.pointerId, x: e.clientX, y: e.clientY, from: [e.clientX, e.clientY], moved: false }); }} onClick={() => !placed.includes(i) && put(i)}><Print>{items[i]}</Print></button>)}
       </div>
       {drag?.moved && <span className="tile ghosttile" style={{ left: `calc(${drag.x}px / var(--grow, 1))`, top: `calc(${drag.y}px / var(--grow, 1))` }}><Print>{items[drag.i]}</Print></span>}
     </div>

@@ -19,7 +19,7 @@ const en = {
   readFirst: "Read it by yourself first", iRead: "I have read it", listenCheck: "Listen to check", tapWord: "Stuck on a word? Tap it to see its sounds.", readText: "Show the text",
   startHere: "Start here", nextLine: "next line", print: "print", picture: "picture", letter: "one letter", word1: "one word", oneLetterWord: "a word with one letter", sentence: "one sentence",
   slide: "Slide to join the sounds", heart: "remember this part", slow: "Sound by sound", whole: "Whole word", image: "Picture of", touch: "Touch each word",
-  learned: "In this lesson", complete: "Finish the lesson", completed: "Lesson finished", saveFail: "Could not save. Please try again.", redo: "Skipped or worth another try", nextLesson: "Next lesson", toStage: "Back to the stage",
+  learned: "In this lesson", complete: "Finish the lesson", completed: "Lesson finished", saveFail: "Could not save. Please try again.", redo: "Skipped or worth another try", nextLesson: "Next lesson", nextStage: "Go on to", stageEnd: "Every lesson of this stage that is ready has been finished.", toStage: "Back to the stage",
   resume: "Continue from step", restart: "Start from the beginning", saveError: "Your answer was not saved on this device.", count: "Tap once for each sound", countBeats: "Tap once for each beat", firstSound: "First sound", soundThenWord: "Sound, then word", together: "Listen to all",
   "stroke.down": "down", "stroke.across": "across", "stroke.circle": "circle", "stroke.slant": "slant", "mark..": "telling", "mark.?": "asking", "mark.!": "strong feeling",
 };
@@ -43,7 +43,7 @@ const vi: Record<LKey, string> = {
   readFirst: "Con tự đọc trước", iRead: "Con đọc xong rồi", listenCheck: "Nghe để kiểm tra", tapWord: "Gặp từ khó thì chạm vào từ để xem từng âm.", readText: "Xem bài đọc",
   startHere: "Bắt đầu ở đây", nextLine: "xuống dòng", print: "chữ in", picture: "hình", letter: "một chữ cái", word1: "một từ", oneLetterWord: "từ chỉ có một chữ", sentence: "một câu",
   slide: "Kéo để nối các âm", heart: "phần phải nhớ", slow: "Từng âm", whole: "Cả từ", image: "Hình", touch: "Chạm từng từ",
-  learned: "Trong bài này", complete: "Hoàn thành bài", completed: "Đã học xong bài này", saveFail: "Chưa lưu được. Con thử lại nhé.", redo: "Bỏ qua hoặc nên làm lại", nextLesson: "Bài tiếp theo", toStage: "Về chặng học",
+  learned: "Trong bài này", complete: "Hoàn thành bài", completed: "Đã học xong bài này", saveFail: "Chưa lưu được. Con thử lại nhé.", redo: "Bỏ qua hoặc nên làm lại", nextLesson: "Bài tiếp theo", nextStage: "Sang", stageEnd: "Con đã đi hết các bài đang có của chặng này.", toStage: "Về chặng học",
   resume: "Học tiếp từ bước", restart: "Học lại từ đầu", saveError: "Câu trả lời chưa lưu được trên máy này.", count: "Chạm một lần cho mỗi âm", countBeats: "Chạm một lần cho mỗi nhịp", firstSound: "Âm đầu", soundThenWord: "Âm rồi cả từ", together: "Nghe cả nhóm",
   "stroke.down": "nét đứng", "stroke.across": "nét ngang", "stroke.circle": "vòng tròn", "stroke.slant": "nét xiên", "mark..": "để kể", "mark.?": "để hỏi", "mark.!": "để nói mạnh",
 };

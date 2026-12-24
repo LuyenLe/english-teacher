@@ -49,9 +49,10 @@ export function Home({ b }: { b: ContentBundle }) {
   return (
     <div className="home">
       <h1>{t("pathway.heading")}</h1>
-      <section className="continue" aria-labelledby="cont">
+      <section className="continue" aria-labelledby="cont" aria-busy={!f}>
         <h2 id="cont">{h(next && f && f.progress.size === 0 ? "begin" : "go")}</h2>
-        {next && stage && title ? (
+        {/* Until the saved progress is read, no lesson is offered: the first one would be wrong for a returning learner. */}
+        {!f ? <div className="hold" /> : next && stage && title ? (
           <>
             <p className="kicker"><span lang={CONTENT_LANG}>{stage.title}</span> · {h("lesson")} {lessonsOfStage(b, stage.stage_id).indexOf(next) + 1}</p>
             <p className="bigtitle" lang={title.lang}>{title.text}</p>
@@ -60,7 +61,7 @@ export function Home({ b }: { b: ContentBundle }) {
             <a className="primary" href={href.lesson(next.lesson_id)} aria-label={`${h(started ? "go" : "begin")}: ${title.text}`}>{h(started ? "go" : "begin")}</a>
           </>
         ) : (
-          <p role="status">{h(f && f.progress.size ? "allDone" : "none")}</p>
+          <><p role="status">{h(f.progress.size ? "allDone" : "none")}</p>{f.progress.size > 0 && <a className="secondary" href={href.review()}>{h("redoAll")}</a>}</>
         )}
       </section>
       {stages.length === 0 ? (

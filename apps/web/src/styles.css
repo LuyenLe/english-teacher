@@ -244,3 +244,5 @@ body:has(.flow) main { padding-top: 6px; max-width: 58rem; }
 /* Help covers the lower part of the screen: the page must scroll far enough to bring every answer above it. */
 .step:has(.feedback:not(:empty)) { padding-bottom: calc(42vh + 100px); }
 @media (max-height: 30rem) { .stepfoot { flex-wrap: nowrap; } .stepfoot .feedback { flex: 1 1 0; order: 1; max-height: 34vh; font-size: .95rem; } .stepfoot > button { flex: none; } .feedback > p, .feedback > div { padding: 5px 10px; margin-bottom: 0; } }
+.hold { min-height: 220px; }
+.stop.sofar .num { border-color: var(--ok); color: var(--ok); } .stop.sofar .state strong { color: var(--ok); }

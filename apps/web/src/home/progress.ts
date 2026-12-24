@@ -5,7 +5,8 @@ import { store } from "../progress/singleton";
 import { isLearnable, lessonsOfStage, orderedStages } from "../pathway/model";
 
 export type LessonState = "done" | "doing" | "new";
-export type StageState = "done" | "current" | "open" | "closed";
+/** "sofar": every lesson that is ready is finished, but the stage has more lessons to come. Never called finished. */
+export type StageState = "done" | "sofar" | "current" | "open" | "closed";
 export interface Facts { progress: Map<string, LearnerProgress>; tried: Set<string>; solved: Set<string>; last: LearnerProgress | null }
 
 export function useFacts(): Facts | null {
@@ -44,7 +45,8 @@ export function stageState(b: ContentBundle, f: Facts | null, s: Stage, next: Le
   const lessons = openLessons(b, s);
   if (!lessons.length) return "closed";
   if (next?.stage_id === s.stage_id) return "current";
-  return lessons.every((l) => lessonState(f, l.lesson_id) === "done") ? "done" : "open";
+  if (!lessons.every((l) => lessonState(f, l.lesson_id) === "done")) return "open";
+  return s.planned_lessons?.length || lessons.length < lessonsOfStage(b, s.stage_id).length ? "sofar" : "done";
 }
 
 export type Skill = "reading" | "spelling" | "writing" | "comprehension";

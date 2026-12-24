@@ -19,7 +19,7 @@ import { nextLesson, skillOf, stageState, type Facts } from "../../apps/web/src/
 import { loadDefaultBundle } from "../../apps/web/src/content/load";
 import { source } from "../../apps/web/src/content/source";
 import { practised } from "../../apps/web/src/progress/ReviewLessons";
-import { searchLessons } from "../../apps/web/src/pathway/model";
+import { nextOnPathway, searchLessons } from "../../apps/web/src/pathway/model";
 
 const b = ContentBundle.parse(convert(readSource(join(import.meta.dirname, "../.."))).bundle);
 const lesson = (id: string) => b.lessons.find((l) => l.lesson_id === id)!;
@@ -164,6 +164,22 @@ describe("one exercise", () => {
   });
 });
 
+describe("small things a real child does", () => {
+  it("returns to the last screen after a skipped step was done again", async () => {
+    const l = lesson("l01-01");
+    const steps = lessonSteps(b, l);
+    const at = steps.findIndex((s) => s.exercise);
+    await open(l, at);
+    await press("Bỏ qua");
+    await press("Kiểm tra lại"); // straight to the last part
+    while (document.querySelector("[data-step]")!.getAttribute("data-step") !== steps.at(-1)!.id) await act(async () => fireEvent.click(document.querySelector(".stepfoot .ghostbtn")!));
+    await press(`Bước ${at + 1}`);
+    expect(document.querySelector("[data-step]")!.getAttribute("data-step")).toBe(steps[at].id);
+    await press("Bỏ qua");
+    expect(document.querySelector("[data-step]")!.getAttribute("data-step")).toBe(steps.at(-1)!.id);
+  });
+});
+
 describe("sound play, for learners who cannot read yet", () => {
   // This build plays and shows approved media only, so the test says that these files are there and approved.
   const withSound = (ids: string[]) => {
@@ -286,7 +302,17 @@ describe("the map of the pathway", () => {
   it("shows each stage as finished, current, ready or not open", () => {
     const f = facts(b.lessons.filter((l) => l.stage_id === "s00").map((l) => l.lesson_id));
     const next = nextLesson(live, f);
-    expect(live.stages.map((s) => stageState(live, f, s, next))).toEqual(["done", "current", "open", "closed", "closed", "closed", "closed", "closed"]);
+    expect(live.stages.map((s) => stageState(live, f, s, next))).toEqual(["sofar", "current", "open", "closed", "closed", "closed", "closed", "closed"]);
+  });
+  it("calls a stage finished only when none of its lessons is still to be written", () => {
+    const f = facts(b.lessons.filter((l) => l.stage_id !== "s02").map((l) => l.lesson_id));
+    const next = nextLesson(live, f);
+    expect(live.stages.slice(0, 2).map((s) => stageState(live, f, s, next))).toEqual(["sofar", "done"]);
+  });
+  it("leads from the last lesson of a stage to the next stage, and stops at the last lesson that is ready", () => {
+    expect(nextOnPathway(live, "l00-10")?.lesson_id).toBe("l01-01");
+    expect(nextOnPathway(live, "l02-02")).toBeUndefined();
+    expect(nextOnPathway(b, "l00-10")).toBeUndefined();
   });
   it("counts every exercise for exactly one skill, and all four skills are practised", () => {
     const n: Record<string, number> = {};

@@ -29,6 +29,13 @@ export function neighbours(b: ContentBundle, lessonId: string): { prev?: Lesson;
   return { prev: list[i - 1], next: list[i + 1] };
 }
 
+/** The lesson after this one on the pathway: in the same stage, else the first open lesson of a later stage. */
+export function nextOnPathway(b: ContentBundle, lessonId: string): Lesson | undefined {
+  const all = orderedStages(b).filter(isLearnable).flatMap((s) => lessonsOfStage(b, s.stage_id).filter(isLearnable));
+  const i = all.findIndex((l) => l.lesson_id === lessonId);
+  return i < 0 ? undefined : all[i + 1];
+}
+
 /** "Viết chữ" is found by "viet chu": learners and adults often type without the marks. */
 const fold = (s: string) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/gi, "d").toLowerCase();
 

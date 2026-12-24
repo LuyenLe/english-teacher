@@ -39,7 +39,7 @@ export function WriteTask({ ex, onDone, onNext }: { ex: Exercise; onDone: () => 
   const [at, setAt] = useState(0); // which dictated word, letter or stroke is on screen
   const [compare, setCompare] = useState(false);
   const [checked, setChecked] = useState<string[]>([]);
-  const [saved, setSaved] = useState<"no" | "yes" | "fail">("no");
+  const [saved, setSaved] = useState<"no" | "saving" | "yes" | "fail">("no");
   const [pictures, setPictures] = useState<(string | null)[]>([]);
   const snap = useRef<Snap | null>(null);
   const parts: readonly string[] = mode === "strokes" ? Object.keys(BASIC) : mode === "letters" ? ex.letters! : dictation.length ? dictation.map((d) => d.text) : [""];
@@ -54,6 +54,7 @@ export function WriteTask({ ex, onDone, onNext }: { ex: Exercise; onDone: () => 
     if (dictation[at + 1]) audio.play([dictation[at + 1].audio]);
   };
   const save = async () => {
+    setSaved("saving");
     try {
       await submitAnswer(ex, { checked }, { repo: store.attempts });
       setSaved("yes");
@@ -102,7 +103,7 @@ export function WriteTask({ ex, onDone, onNext }: { ex: Exercise; onDone: () => 
       )}
       <Footer>
         <div className="feedback" aria-live="polite">{saved === "yes" && <p className="ok"><strong>{t("done")}</strong></p>}{saved === "fail" && <p role="alert">{t("saveError")}</p>}</div>
-        {!compare ? <button type="button" className="primary" onClick={nextPart}>{t(lastPart ? "done" : "next")}</button> : saved === "yes" ? <button type="button" className="primary" onClick={onNext}>{t("next")}</button> : <button type="button" className="primary" onClick={save}>{t("finishWriting")}</button>}
+        {!compare ? <button type="button" className="primary" onClick={nextPart}>{t(lastPart ? "done" : "next")}</button> : saved === "yes" ? <button type="button" className="primary" onClick={onNext}>{t("next")}</button> : <button type="button" className="primary" disabled={saved === "saving"} onClick={save}>{t("finishWriting")}</button>}
         {!compare && <button type="button" className="ghostbtn" onClick={onNext}>{t("skip")}</button>}
       </Footer>
     </div>

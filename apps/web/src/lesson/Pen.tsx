@@ -47,6 +47,7 @@ export function Pad({ guides = [], units, height = 150, label, onInk, padRef }: 
   const wrote = useRef(false);
   const [, redraw] = useState(0);
   const last = useRef<{ x: number; y: number } | null>(null);
+  const pointer = useRef<number | null>(null); // the finger or pen that is writing; a resting hand is another pointer and draws nothing
   useEffect(() => {
     const c = canvas.current!;
     const fit = () => {
@@ -85,6 +86,7 @@ export function Pad({ guides = [], units, height = 150, label, onInk, padRef }: 
     g.stroke();
     last.current = p;
   };
+  const lift = (e: React.PointerEvent) => { if (e.pointerId === pointer.current) pointer.current = last.current = null; };
   const slot = guides.length ? units / guides.length : units;
   return (
     <div className="pad" style={{ aspectRatio: `${units} / ${height + 20}` }}>
@@ -99,10 +101,10 @@ export function Pad({ guides = [], units, height = 150, label, onInk, padRef }: 
       </svg>
       <canvas
         ref={canvas} role="img" aria-label={`${label}. ${t("pad")}`}
-        onPointerDown={(e) => { e.currentTarget.setPointerCapture?.(e.pointerId); last.current = at(e); line({ ...last.current, x: last.current.x + 0.1 }); if (!wrote.current) { wrote.current = true; redraw((n) => n + 1); onInk?.(); } }}
-        onPointerMove={(e) => last.current && line(at(e))}
-        onPointerUp={() => (last.current = null)}
-        onPointerCancel={() => (last.current = null)}
+        onPointerDown={(e) => { if (pointer.current !== null && e.pointerType !== "pen") return; pointer.current = e.pointerId; e.currentTarget.setPointerCapture?.(e.pointerId); last.current = at(e); line({ ...last.current, x: last.current.x + 0.1 }); if (!wrote.current) { wrote.current = true; redraw((n) => n + 1); onInk?.(); } }}
+        onPointerMove={(e) => e.pointerId === pointer.current && line(at(e))}
+        onPointerUp={lift}
+        onPointerCancel={lift}
       />
       {wrote.current && (
         <button type="button" className="ghostbtn clear" onClick={() => { const c = canvas.current!; c.getContext("2d")?.clearRect(0, 0, c.width, c.height); wrote.current = false; redraw((n) => n + 1); }}>{t("clear")}</button>

@@ -62,6 +62,7 @@ function Flow({ b, lesson, completed, onComplete, next, only }: FlowProps) {
   const [fail, setFail] = useState(false);
   const box = useRef<HTMLDivElement>(null);
   const moved = useRef(false);
+  const retry = useRef(false); // opened from the last screen to try one step again: return there after it
 
   useEffect(() => {
     if (!open) return;
@@ -74,8 +75,9 @@ function Flow({ b, lesson, completed, onComplete, next, only }: FlowProps) {
   const firstSound = (steps[at]?.block.metadata as unknown as ViewMeta | undefined)?.say?.audio ?? steps[at]?.exercise?.say?.audio;
   useEffect(() => { if (!open && firstSound) warm(firstSound); }, [open, firstSound, warm]);
 
-  const go = (n: number) => {
+  const go = (n: number, fromEnd = false) => {
     if (n < 0 || n >= steps.length) return;
+    retry.current = fromEnd;
     audio.stop();
     moved.current = true;
     setRound((r) => ({ ...r, [steps[n].id]: (r[steps[n].id] ?? 0) + 1 }));
@@ -98,7 +100,7 @@ function Flow({ b, lesson, completed, onComplete, next, only }: FlowProps) {
           {saved.at > 0 && saved.at < steps.length - 1 ? (
             <><button type="button" className="primary" onClick={() => begin(saved.at)}>{t("resume")} {saved.at + 1}</button><button type="button" className="ghostbtn" onClick={() => begin(0)}>{t("restart")}</button></>
           ) : (
-            <button type="button" className="primary" onClick={() => begin(0)}>{t("start")}</button>
+            <button type="button" className="primary" onClick={() => begin(0)}>{t(completed ? "restart" : "start")}</button>
           )}
         </div>
         <details className="goals"><summary>{t("adult")}</summary><ul>{(locale === "vi" && lesson.objectives_vi ? lesson.objectives_vi : lesson.objectives).map((o) => <li key={o}>{o}</li>)}</ul></details>
@@ -118,7 +120,7 @@ function Flow({ b, lesson, completed, onComplete, next, only }: FlowProps) {
   const leave = (id: string) => {
     if (!answered.current.has(id)) again(id); // skipped: offered once more on the last screen
     if (alone >= 0) window.location.hash = href.review().slice(1);
-    else go(at + 1);
+    else go(retry.current ? steps.length - 1 : at + 1);
   };
 
   return (
@@ -149,14 +151,15 @@ function Flow({ b, lesson, completed, onComplete, next, only }: FlowProps) {
             <SayBar say={m.say} />
             <div className="finish">
               <p className="newthings">{[...new Set(lesson.new_graphemes ?? [])].map((g) => <Print key={g} className="chip">{g}</Print>)}{lesson.new_tricky_words?.map((w) => <Print key={w} className="chip hearted">{w}</Print>)}</p>
-              {missed.length > 0 && <div><p>{t("redo")}:</p><p className="row">{missed.map((id) => { const n = steps.findIndex((x) => x.exercise?.exercise_id === id); return <button type="button" key={id} className="secondary" onClick={() => go(n)}>{t("step")} {n + 1}</button>; })}</p></div>}
+              {missed.length > 0 && <div><p>{t("redo")}:</p><p className="row">{missed.map((id) => { const n = steps.findIndex((x) => x.exercise?.exercise_id === id); return <button type="button" key={id} className="secondary" onClick={() => go(n, true)}>{t("step")} {n + 1}</button>; })}</p></div>}
               {completed ? (
                 <p role="status" data-testid="lesson-completed" className="ok"><strong>{t("completed")}</strong></p>
               ) : (
                 <button type="button" className="primary" onClick={() => { setFail(false); onComplete().catch(() => setFail(true)); }}>{t("complete")}</button>
               )}
               {fail && <p role="alert">{t("saveFail")}</p>}
-              {completed && <p className="row">{next && <a className="primary" href={href.lesson(next.lesson_id)}>{t("nextLesson")}</a>}<a className="secondary" href={href.stage(lesson.stage_id)}>{t("toStage")}</a></p>}
+              {completed && next?.stage_id !== lesson.stage_id && <p>{t("stageEnd")}</p>}
+              {completed && <p className="row">{next && <a className="primary" href={href.lesson(next.lesson_id)}>{next.stage_id === lesson.stage_id ? t("nextLesson") : <>{t("nextStage")}&nbsp;<span lang={CONTENT_LANG}>{b.stages.find((s) => s.stage_id === next.stage_id)?.title}</span></>}</a>}<a className="secondary" href={href.stage(lesson.stage_id)}>{t("toStage")}</a></p>}
             </div>
             <Footer><span className="feedback" /><button type="button" className="ghostbtn" onClick={() => go(at - 1)}>{t("back")}</button></Footer>
           </>

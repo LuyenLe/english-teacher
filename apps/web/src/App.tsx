@@ -15,7 +15,7 @@ import { pgStrings } from "./progress/strings";
 import { store } from "./progress/singleton";
 
 import { LessonBlocks } from "./player/LessonPlayer";
-import { findLesson, findStage, isLearnable, neighbours, searchLessons } from "./pathway/model";
+import { findLesson, findStage, isLearnable, neighbours, nextOnPathway, searchLessons } from "./pathway/model";
 
 function Crumbs({ items }: { items: { label: string; to?: string }[] }) {
   const { t } = useI18n();
@@ -108,7 +108,7 @@ function LessonPage({ b, id, only }: { b: ContentBundle; id: string; only?: stri
         lesson={lesson}
         only={only}
         completed={completed}
-        next={next}
+        next={nextOnPathway(b, id)}
         onComplete={async () => {
           await store.service.markLessonCompleted(id);
           setCompleted(true);

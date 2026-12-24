@@ -63,14 +63,14 @@ describe("pathway from fixture", () => {
     expect(screen.queryByText(/PLACEHOLDER stage/)).toBeNull();
   });
 
-  it("empty bundle shows empty state", () => {
+  it("empty bundle shows empty state", async () => {
     const e = structuredClone(fixture) as typeof fixture;
     e.stages = [];
     e.lessons = [];
     e.qa_approved_lessons = [];
     mount(loadBundle(e));
     expect(screen.getByText(/No stages/).getAttribute("role")).toBe("status");
-    expect(screen.getByText("No lesson is ready yet.")).toBeTruthy();
+    expect(await screen.findByText("No lesson is ready yet.")).toBeTruthy();
   });
 });
 
