@@ -990,9 +990,9 @@
       "accepted_answers": null,
       "answer_key": "o2",
       "feedback": {
-        "correct": "Yes! pin and tin end with the same sounds.",
+        "correct": "Yes! Pin and tin end with the same sounds.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "pin and tin end with the same sounds.",
+        "explanation": "Pin and tin end with the same sounds.",
         "hint": "Read each word. Listen to the end of the word."
       },
       "scoring": {
@@ -1031,7 +1031,7 @@
         "stimulus": [
           "AUD-WD-pin"
         ],
-        "explanation": "AUD-SY-66dbf842a7",
+        "explanation": "AUD-SY-3b869243c7",
         "hint": "AUD-SY-872f730f70"
       },
       "x_decodable_check": {
@@ -1089,9 +1089,9 @@
         "o3"
       ],
       "feedback": {
-        "correct": "Yes! Sit has i in the middle. pin has i in the middle.",
+        "correct": "Yes! Sit has i in the middle. Pin has i in the middle.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "Sit has i in the middle. pin has i in the middle.",
+        "explanation": "Sit has i in the middle. Pin has i in the middle.",
         "hint": "Sound out each word."
       },
       "scoring": {
@@ -1127,7 +1127,7 @@
         "stimulus": [
           "AUD-PH-i"
         ],
-        "explanation": "AUD-SY-40e6b322a9",
+        "explanation": "AUD-SY-b7c022d78d",
         "hint": "AUD-SY-e15f08ba4a"
       },
       "x_decodable_check": {

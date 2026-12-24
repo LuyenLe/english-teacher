@@ -1077,9 +1077,9 @@
       "accepted_answers": null,
       "answer_key": "o2",
       "feedback": {
-        "correct": "Yes! pen and ten end with the same sounds.",
+        "correct": "Yes! Pen and ten end with the same sounds.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "pen and ten end with the same sounds.",
+        "explanation": "Pen and ten end with the same sounds.",
         "hint": "Read each word. Listen to the end of the word."
       },
       "scoring": {
@@ -1118,7 +1118,7 @@
         "stimulus": [
           "AUD-WD-pen"
         ],
-        "explanation": "AUD-SY-3e17ce3fd3",
+        "explanation": "AUD-SY-dec1075acf",
         "hint": "AUD-SY-872f730f70"
       },
       "x_decodable_check": {
@@ -1176,9 +1176,9 @@
         "o3"
       ],
       "feedback": {
-        "correct": "Yes! Sun has u in the middle. cup has u in the middle.",
+        "correct": "Yes! Sun has u in the middle. Cup has u in the middle.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "Sun has u in the middle. cup has u in the middle.",
+        "explanation": "Sun has u in the middle. Cup has u in the middle.",
         "hint": "Sound out each word."
       },
       "scoring": {
@@ -1214,7 +1214,7 @@
         "stimulus": [
           "AUD-PH-u"
         ],
-        "explanation": "AUD-SY-c9a8140329",
+        "explanation": "AUD-SY-b18a5ae2e1",
         "hint": "AUD-SY-e15f08ba4a"
       },
       "x_decodable_check": {

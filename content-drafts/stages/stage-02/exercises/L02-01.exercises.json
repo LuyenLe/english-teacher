@@ -1059,9 +1059,9 @@
       "accepted_answers": null,
       "answer_key": "o3",
       "feedback": {
-        "correct": "Yes! chip and ship end with the same sounds.",
+        "correct": "Yes! Chip and ship end with the same sounds.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "chip and ship end with the same sounds.",
+        "explanation": "Chip and ship end with the same sounds.",
         "hint": "Read each word. Listen to the end of the word."
       },
       "scoring": {
@@ -1100,7 +1100,7 @@
         "stimulus": [
           "AUD-WD-chip"
         ],
-        "explanation": "AUD-SY-f6fdbd6f7c",
+        "explanation": "AUD-SY-2d1b97bba0",
         "hint": "AUD-SY-872f730f70"
       },
       "x_decodable_check": {
@@ -1158,9 +1158,9 @@
         "o3"
       ],
       "feedback": {
-        "correct": "Yes! Fish has the letters sh. shop has the letters sh.",
+        "correct": "Yes! Fish has the letters sh. Shop has the letters sh.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "Fish has the letters sh. shop has the letters sh.",
+        "explanation": "Fish has the letters sh. Shop has the letters sh.",
         "hint": "Look for the letters in each word."
       },
       "scoring": {
@@ -1196,7 +1196,7 @@
       "x_audio": {
         "say": "AUD-SY-5b33ee16c1",
         "stimulus": [],
-        "explanation": "AUD-SY-d29e146321",
+        "explanation": "AUD-SY-996731bc01",
         "hint": "AUD-SY-a455579e6f"
       },
       "x_decodable_check": {
@@ -1736,26 +1736,26 @@
         },
         {
           "question_id": "q3",
-          "prompt": "Where did Mom get the fish?",
+          "prompt": "Where did Mom put the fish?",
           "x_prompt_vi": "Mẹ cho con cá vào đâu?",
           "options": [
             {
               "id": "o1",
-              "text": "in the shed"
-            },
-            {
-              "id": "o2",
               "text": "in the dish"
             },
             {
-              "id": "o3",
+              "id": "o2",
               "text": "in the mud"
+            },
+            {
+              "id": "o3",
+              "text": "in the shed"
             }
           ],
-          "feedback": "The story says she got the fish in the dish.",
+          "feedback": "The story says she got the fish in the dish. She put it there.",
           "x_audio": {
-            "say": "AUD-SY-9ec80bec61",
-            "explanation": "AUD-SY-78f56fe928"
+            "say": "AUD-SY-29f967ab9e",
+            "explanation": "AUD-SY-e116c7b5e7"
           }
         },
         {
@@ -1787,7 +1787,7 @@
       "answer_key": {
         "q1": "o3",
         "q2": "o2",
-        "q3": "o2",
+        "q3": "o1",
         "q4": "o2"
       },
       "feedback": {

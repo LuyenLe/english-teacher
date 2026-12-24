@@ -1074,9 +1074,9 @@
       "accepted_answers": null,
       "answer_key": "o3",
       "feedback": {
-        "correct": "Yes! six and mix end with the same sounds.",
+        "correct": "Yes! Six and mix end with the same sounds.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "six and mix end with the same sounds.",
+        "explanation": "Six and mix end with the same sounds.",
         "hint": "Read each word. Listen to the end of the word."
       },
       "scoring": {
@@ -1115,7 +1115,7 @@
         "stimulus": [
           "AUD-WD-six"
         ],
-        "explanation": "AUD-SY-9cc6b2668d",
+        "explanation": "AUD-SY-87f6d1160e",
         "hint": "AUD-SY-872f730f70"
       },
       "x_decodable_check": {
@@ -1173,9 +1173,9 @@
         "o2"
       ],
       "feedback": {
-        "correct": "Yes! Box ends with the letter x. fix ends with the letter x.",
+        "correct": "Yes! Box ends with the letter x. Fix ends with the letter x.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "Box ends with the letter x. fix ends with the letter x.",
+        "explanation": "Box ends with the letter x. Fix ends with the letter x.",
         "hint": "Sound out each word."
       },
       "scoring": {
@@ -1211,7 +1211,7 @@
       "x_audio": {
         "say": "AUD-SY-c5f11552e2",
         "stimulus": [],
-        "explanation": "AUD-SY-cd63ca6e56",
+        "explanation": "AUD-SY-a48b4b22ff",
         "hint": "AUD-SY-e15f08ba4a"
       },
       "x_decodable_check": {
@@ -1725,26 +1725,26 @@
         },
         {
           "question_id": "q2",
-          "prompt": "Where did the fox get in?",
-          "x_prompt_vi": "Con cáo chui vào đâu?",
+          "prompt": "Where did the fox go first?",
+          "x_prompt_vi": "Lúc đầu con cáo đi vào đâu?",
           "options": [
             {
               "id": "o1",
-              "text": "in a tin"
-            },
-            {
-              "id": "o2",
               "text": "in the box"
             },
             {
-              "id": "o3",
+              "id": "o2",
               "text": "in a pit"
+            },
+            {
+              "id": "o3",
+              "text": "in a tin"
             }
           ],
-          "feedback": "The passage says he got in the box. He is the fox.",
+          "feedback": "The passage says he ran to a box and got in. He is the fox.",
           "x_audio": {
-            "say": "AUD-SY-b4693209b9",
-            "explanation": "AUD-SY-2307cb996c"
+            "say": "AUD-SY-a504192ee1",
+            "explanation": "AUD-SY-94228a97ff"
           }
         },
         {
@@ -1775,7 +1775,7 @@
       "accepted_answers": null,
       "answer_key": {
         "q1": "o3",
-        "q2": "o2",
+        "q2": "o1",
         "q3": "o3"
       },
       "feedback": {
@@ -2444,9 +2444,9 @@
       "accepted_answers": null,
       "answer_key": "o1",
       "feedback": {
-        "correct": "Yes! fox and box end with the same sounds.",
+        "correct": "Yes! Fox and box end with the same sounds.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "fox and box end with the same sounds.",
+        "explanation": "Fox and box end with the same sounds.",
         "hint": "Read each word. Listen to the end of the word."
       },
       "scoring": {
@@ -2485,7 +2485,7 @@
         "stimulus": [
           "AUD-WD-fox"
         ],
-        "explanation": "AUD-SY-1cd27b69ba",
+        "explanation": "AUD-SY-bd1152b9b1",
         "hint": "AUD-SY-872f730f70"
       },
       "x_decodable_check": {

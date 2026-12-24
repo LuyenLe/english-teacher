@@ -69,12 +69,12 @@ def l00_01():
 
     def tap_word(phase, layout, ask, answer, why, remed):
         return L.sc(phase, 3, "Tap a word on the line.", ask, words_in(layout), answer, why, skill("print.concepts"), text=[], remed=remed,
-                    interaction="tap_word", extra={"x_layout": layout}, hint="Find the green dot. That is the left side.")
+                    interaction="tap_word", extra={"x_layout": layout}, hint="Reading starts on the left side and goes to the right.")
 
     def spots(phase, obj, ask, layout, places, answer, why, remed):
         """places: {option text: (line index, 'start'|'middle'|'end')}. The learner taps a place on the page, not a sentence."""
         e = L.sc(phase, obj, "Tap a place on the page.", ask, list(places), answer, why, skill("print.concepts"), text=[], remed=remed,
-                 interaction="tap_spot", hint="Which side is left? Look for the green dot in the first part of the lesson.",
+                 interaction="tap_spot", hint="Reading starts on the left side. Which side is left?",
                  extra={"x_layout": layout, "x_spots": [{"option": f"o{n+1}", "line": v[0], "at": v[1]} for n, v in enumerate(places.values())]})
         return e
 
@@ -167,7 +167,7 @@ def l00_02():
     ex.append(L.sc("review", 1, "Tap a place on the page.", "Where do you start reading this line? Tap the place.", ["At the right", "At the left", "In the middle"], "At the left",
                    "You start at the left and move to the right.", skill("print.concepts"), text=[],
                    remed=LESSONS["L00-01"].d["blocks"][2]["block_id"], rem_note="Review of L00-01", interaction="tap_spot",
-                   hint="Which side is left? Look for the green dot in the first part of the lesson.",
+                   hint="Reading starts on the left side. Which side is left?",
                    extra={"x_layout": [["A", "cat", "sat."]], "x_spots": [{"option": "o1", "line": 0, "at": "end"}, {"option": "o2", "line": 0, "at": "start"},
                                                                           {"option": "o3", "line": 0, "at": "middle"}]}))
     ex.append(L.sc("guided", 0, "Tap one answer.", "Which one is ONE letter?", ["m", "mat", "The mat"], "m", "A letter is a single symbol.",

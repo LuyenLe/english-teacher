@@ -330,6 +330,12 @@ def main():
                 for f in ("x_model_responses", "x_common_errors", "x_correction_guidance"):
                     if not e.get(f):
                         r.err(lid, "D", f"{eid} missing {f}")
+            # the lessons teach that a sentence starts with a capital letter, so what they say must do it too
+            for x in filter(None, (fb.get("explanation"), fb.get("hint"), e["x_say"])):
+                if re.search(r"(^|[.!?] )[a-z]\w* \w", x):
+                    r.err(lid, "D", f"{eid} says a sentence without a capital letter: {x}")
+                if "green dot" in x and e["x_interaction"] != "write":
+                    r.err(lid, "D", f"{eid} points at a green dot that this screen does not show")
             metrics["exercises_with_key"] += 1 if k not in (None, "", []) else 0
             # decodability
             dc = e["x_decodable_check"]

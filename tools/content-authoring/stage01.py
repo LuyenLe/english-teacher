@@ -484,7 +484,7 @@ def l01_06():
                    "Wes and Zed with a fox, the fox in a box, then all three in a van")
     q = L.passage_q("reading", 3, "Read the passage. Tap the answers.", pb,
                     [("What pet did Wes and Zed get?", ["a fox", "a hen", "a pig"], "a fox", "The passage says Wes and Zed got a pet fox."),
-                     ("Where did the fox get in?", ["in the box", "in a tin", "in a pit"], "in the box", "The passage says he got in the box. He is the fox."),
+                     ("Where did the fox go first?", ["in the box", "in a tin", "in a pit"], "in the box", "The passage says he ran to a box and got in. He is the fox."),
                      ("Who got in the van?", ["Wes, Zed, and the fox", "Wes and Dad", "Zed and Tom"], "Wes, Zed, and the fox", "The passage says Wes, Zed, and the fox got in the van.")],
                     "Read each sentence slowly and find the answer.", skill("reading.sentence", "comprehension.literal"), remed=bl, rem_note="Blending")
     L.exblock("reading", [q], "Read the passage", "Read, then answer.")
@@ -560,7 +560,7 @@ def l01_07():
                     [("What is the dog's name?", ["Rex", "Tom", "Ted"], "Rex", "The story says the dog is Rex."),
                      ("What did Rex do in the mud?", ["dug and dug", "sat and sat", "ran to the hen"], "dug and dug", "The story says Rex dug and dug."),
                      ("Why is Tom mad?", ["The mud is on Rex.", "Rex is wet.", "The rug is red."], "The mud is on Rex.", "The story says the mud is on Rex, and then Tom is mad."),
-                     ("Where did Tom get Rex?", ["in the tub", "in the van", "in a pit"], "in the tub", "The story says Tom got Rex in the tub.")],
+                     ("Where did Rex get wet?", ["in the tub", "in the van", "in a pit"], "in the tub", "The story says Tom got Rex in the tub. Then Rex is wet.")],
                     "Read each sentence slowly and find the answer.", skill("reading.fluency.accuracy", "comprehension.literal"), remed=bl, rem_note="Blending")
     seq = L.order("reading", 2, "Tap the sentences in the order they happened in the story.", "Put the story in order.",
                   ["Rex dug in the mud.", "Tom got Rex in the tub.", "Tom and Rex sat on the rug."],

@@ -103,9 +103,9 @@
       "accepted_answers": null,
       "answer_key": "o1",
       "feedback": {
-        "correct": "Yes! pen and ten end with the same sounds.",
+        "correct": "Yes! Pen and ten end with the same sounds.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "pen and ten end with the same sounds.",
+        "explanation": "Pen and ten end with the same sounds.",
         "hint": "Read each word. Listen to the end of the word."
       },
       "scoring": {
@@ -144,7 +144,7 @@
         "stimulus": [
           "AUD-WD-pen"
         ],
-        "explanation": "AUD-SY-3e17ce3fd3",
+        "explanation": "AUD-SY-dec1075acf",
         "hint": "AUD-SY-872f730f70"
       },
       "x_decodable_check": {
@@ -976,9 +976,9 @@
       "accepted_answers": null,
       "answer_key": "o2",
       "feedback": {
-        "correct": "Yes! jam and ham end with the same sounds.",
+        "correct": "Yes! Jam and ham end with the same sounds.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "jam and ham end with the same sounds.",
+        "explanation": "Jam and ham end with the same sounds.",
         "hint": "Read each word. Listen to the end of the word."
       },
       "scoring": {
@@ -1017,7 +1017,7 @@
         "stimulus": [
           "AUD-WD-jam"
         ],
-        "explanation": "AUD-SY-8d13992431",
+        "explanation": "AUD-SY-b0108fa7c4",
         "hint": "AUD-SY-872f730f70"
       },
       "x_decodable_check": {
@@ -1075,9 +1075,9 @@
         "o3"
       ],
       "feedback": {
-        "correct": "Yes! Bat starts with b. bug starts with b.",
+        "correct": "Yes! Bat starts with b. Bug starts with b.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "Bat starts with b. bug starts with b.",
+        "explanation": "Bat starts with b. Bug starts with b.",
         "hint": "Sound out each word."
       },
       "scoring": {
@@ -1113,7 +1113,7 @@
         "stimulus": [
           "AUD-PH-b"
         ],
-        "explanation": "AUD-SY-9704a390c4",
+        "explanation": "AUD-SY-94ade62c72",
         "hint": "AUD-SY-e15f08ba4a"
       },
       "x_decodable_check": {
@@ -2371,9 +2371,9 @@
       "accepted_answers": null,
       "answer_key": "o1",
       "feedback": {
-        "correct": "Yes! big and jig end with the same sounds.",
+        "correct": "Yes! Big and jig end with the same sounds.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "big and jig end with the same sounds.",
+        "explanation": "Big and jig end with the same sounds.",
         "hint": "Read each word. Listen to the end of the word."
       },
       "scoring": {
@@ -2412,7 +2412,7 @@
         "stimulus": [
           "AUD-WD-big"
         ],
-        "explanation": "AUD-SY-7577b19d05",
+        "explanation": "AUD-SY-6b893490f2",
         "hint": "AUD-SY-872f730f70"
       },
       "x_decodable_check": {

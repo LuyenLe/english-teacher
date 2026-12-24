@@ -980,9 +980,9 @@
       "accepted_answers": null,
       "answer_key": "o1",
       "feedback": {
-        "correct": "Yes! sat and pat end with the same sounds.",
+        "correct": "Yes! Sat and pat end with the same sounds.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "sat and pat end with the same sounds.",
+        "explanation": "Sat and pat end with the same sounds.",
         "hint": "Read each word. Listen to the end of the word."
       },
       "scoring": {
@@ -1021,7 +1021,7 @@
         "stimulus": [
           "AUD-WD-sat"
         ],
-        "explanation": "AUD-SY-14ce2d1978",
+        "explanation": "AUD-SY-b495e9e9d9",
         "hint": "AUD-SY-872f730f70"
       },
       "x_decodable_check": {
@@ -1079,9 +1079,9 @@
         "o2"
       ],
       "feedback": {
-        "correct": "Yes! Sat ends with t. pat ends with t.",
+        "correct": "Yes! Sat ends with t. Pat ends with t.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "Sat ends with t. pat ends with t.",
+        "explanation": "Sat ends with t. Pat ends with t.",
         "hint": "Sound out each word."
       },
       "scoring": {
@@ -1117,7 +1117,7 @@
         "stimulus": [
           "AUD-PH-t"
         ],
-        "explanation": "AUD-SY-2b51431362",
+        "explanation": "AUD-SY-1a968a01c7",
         "hint": "AUD-SY-e15f08ba4a"
       },
       "x_decodable_check": {
@@ -1978,9 +1978,9 @@
       "accepted_answers": null,
       "answer_key": "o1",
       "feedback": {
-        "correct": "Yes! tap and sap end with the same sounds.",
+        "correct": "Yes! Tap and sap end with the same sounds.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "tap and sap end with the same sounds.",
+        "explanation": "Tap and sap end with the same sounds.",
         "hint": "Read each word. Listen to the end of the word."
       },
       "scoring": {
@@ -2019,7 +2019,7 @@
         "stimulus": [
           "AUD-WD-tap"
         ],
-        "explanation": "AUD-SY-451d5d1461",
+        "explanation": "AUD-SY-b2c36a5a54",
         "hint": "AUD-SY-872f730f70"
       },
       "x_decodable_check": {

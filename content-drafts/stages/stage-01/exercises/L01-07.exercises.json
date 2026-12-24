@@ -109,9 +109,9 @@
         "o2"
       ],
       "feedback": {
-        "correct": "Yes! Box ends with the letter x. fix ends with the letter x.",
+        "correct": "Yes! Box ends with the letter x. Fix ends with the letter x.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "Box ends with the letter x. fix ends with the letter x.",
+        "explanation": "Box ends with the letter x. Fix ends with the letter x.",
         "hint": "Sound out each word."
       },
       "scoring": {
@@ -147,7 +147,7 @@
       "x_audio": {
         "say": "AUD-SY-c5f11552e2",
         "stimulus": [],
-        "explanation": "AUD-SY-cd63ca6e56",
+        "explanation": "AUD-SY-a48b4b22ff",
         "hint": "AUD-SY-e15f08ba4a"
       },
       "x_decodable_check": {
@@ -636,9 +636,9 @@
         "o3"
       ],
       "feedback": {
-        "correct": "Yes! Is ends with s, and here it says its buzzing sound. has ends with s, and here it says its buzzing sound. his ends with s, and here it says its buzzing sound.",
+        "correct": "Yes! Is ends with s, and here it says its buzzing sound. Has ends with s, and here it says its buzzing sound. His ends with s, and here it says its buzzing sound.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "Is ends with s, and here it says its buzzing sound. has ends with s, and here it says its buzzing sound. his ends with s, and here it says its buzzing sound.",
+        "explanation": "Is ends with s, and here it says its buzzing sound. Has ends with s, and here it says its buzzing sound. His ends with s, and here it says its buzzing sound.",
         "hint": "Sound out each word."
       },
       "scoring": {
@@ -674,7 +674,7 @@
         "stimulus": [
           "AUD-PH-z"
         ],
-        "explanation": "AUD-SY-bd32d23fb2",
+        "explanation": "AUD-SY-0c403ccedc",
         "hint": "AUD-SY-e15f08ba4a"
       },
       "x_decodable_check": {
@@ -729,9 +729,9 @@
       "accepted_answers": null,
       "answer_key": "o1",
       "feedback": {
-        "correct": "Yes! his and is end with the same sounds. The letter s says its buzzing sound in both.",
+        "correct": "Yes! His and is end with the same sounds. The letter s says its buzzing sound in both.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "his and is end with the same sounds. The letter s says its buzzing sound in both.",
+        "explanation": "His and is end with the same sounds. The letter s says its buzzing sound in both.",
         "hint": "Read each word. Listen to the end of the word."
       },
       "scoring": {
@@ -770,7 +770,7 @@
         "stimulus": [
           "AUD-WD-his"
         ],
-        "explanation": "AUD-SY-ceaf6aa1d7",
+        "explanation": "AUD-SY-298a34c33b",
         "hint": "AUD-SY-872f730f70"
       },
       "x_decodable_check": {
@@ -1255,8 +1255,8 @@
         },
         {
           "question_id": "q4",
-          "prompt": "Where did Tom get Rex?",
-          "x_prompt_vi": "Tom cho Rex vào đâu?",
+          "prompt": "Where did Rex get wet?",
+          "x_prompt_vi": "Rex bị ướt ở đâu?",
           "options": [
             {
               "id": "o1",
@@ -1271,10 +1271,10 @@
               "text": "in the van"
             }
           ],
-          "feedback": "The story says Tom got Rex in the tub.",
+          "feedback": "The story says Tom got Rex in the tub. Then Rex is wet.",
           "x_audio": {
-            "say": "AUD-SY-90d31fc5cf",
-            "explanation": "AUD-SY-80fde6febe"
+            "say": "AUD-SY-27f633ab2d",
+            "explanation": "AUD-SY-ee19d78866"
           }
         }
       ],

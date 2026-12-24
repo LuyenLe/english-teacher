@@ -2,6 +2,15 @@
 
 Hiệu lực: đến 07:00 ngày 25/12/2026 (giờ Việt Nam). Cập nhật mỗi giờ. Mục mới nhất nằm trên cùng.
 
+## Mốc 4 – 22:02, 24/12/2026 (giờ Việt Nam)
+
+- **Commit trước mốc này:** `bc49071`; mốc này được ghi trong commit kế tiếp.
+- **Việc vừa xong:** đọc lại từng câu của 13 bài và sửa: ba câu hỏi đọc hiểu dễ hiểu sai (L01-06, L01-07, L02-01); câu phản hồi không viết hoa đầu câu; gợi ý và bài viết nhắc "chấm xanh" ở màn không có chấm. Bộ kiểm tra nội dung nay tự bắt lỗi viết hoa và lỗi chấm xanh trong bài tập. Thứ tự âm và từ giải mã không đổi.
+- **Kết quả kiểm tra:** 185 test đạt; 13 bài đi hết trên máy tính và điện thoại: 0 lỗi; 27 test trình duyệt đạt (chạy trước khi thêm chấm xanh vào kiểu hiển thị).
+- **Việc tiếp theo:** hiệu năng tải trang trên mạng chậm; tập huấn ngắn cho người lớn đi kèm; rà tài liệu bàn giao.
+- **Vướng mắc:** 19 âm chưa có tệp đạt kiểm tra, trong đó 8 âm đơn. Chưa thử trên điện thoại thật, chưa thử với trẻ.
+- **Chờ CEO quyết định:** xem mục cuối tệp.
+
 ## Mốc 3 – 21:56, 24/12/2026 (giờ Việt Nam)
 
 - **Commit trước mốc này:** `4614732`; mốc này được ghi trong commit kế tiếp.

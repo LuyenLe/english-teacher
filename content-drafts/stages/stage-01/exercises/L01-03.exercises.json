@@ -987,9 +987,9 @@
       "accepted_answers": null,
       "answer_key": "o3",
       "feedback": {
-        "correct": "Yes! cot and pot end with the same sounds.",
+        "correct": "Yes! Cot and pot end with the same sounds.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "cot and pot end with the same sounds.",
+        "explanation": "Cot and pot end with the same sounds.",
         "hint": "Read each word. Listen to the end of the word."
       },
       "scoring": {
@@ -1028,7 +1028,7 @@
         "stimulus": [
           "AUD-WD-cot"
         ],
-        "explanation": "AUD-SY-90ee051f61",
+        "explanation": "AUD-SY-7a4ae00861",
         "hint": "AUD-SY-872f730f70"
       },
       "x_decodable_check": {
@@ -1086,9 +1086,9 @@
         "o3"
       ],
       "feedback": {
-        "correct": "Yes! Dog has o in the middle. pot has o in the middle.",
+        "correct": "Yes! Dog has o in the middle. Pot has o in the middle.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "Dog has o in the middle. pot has o in the middle.",
+        "explanation": "Dog has o in the middle. Pot has o in the middle.",
         "hint": "Sound out each word."
       },
       "scoring": {
@@ -1124,7 +1124,7 @@
         "stimulus": [
           "AUD-PH-o"
         ],
-        "explanation": "AUD-SY-2b15303155",
+        "explanation": "AUD-SY-d508179af9",
         "hint": "AUD-SY-e15f08ba4a"
       },
       "x_decodable_check": {

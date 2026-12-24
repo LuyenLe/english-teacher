@@ -277,8 +277,7 @@ def ex_phon(L, phase, obj, kind, target, options, remed, k=0, multi=False, hint=
             return f"{target} and {w} end with the same sounds.{z}".rstrip(".")
         if kind == "end_letter": return f"{w} ends with the letter {target}"
         return f"{w} has the {letters_of(target)}"
-    why = ". ".join(detail(w) for w in ans) + "."
-    why = why[0].upper() + why[1:] if kind != "rhyme" else why
+    why = " ".join(x[0].upper() + x[1:] + "." for x in map(detail, ans))   # each one is a sentence, so it starts with a capital
     tags = skill("phonics.gpc", "decoding.word_reading") + (skill("phonemic.awareness") if sound or kind == "rhyme" else [])
     text = list(options) + ([target] if kind == "rhyme" else [])
     if sound:

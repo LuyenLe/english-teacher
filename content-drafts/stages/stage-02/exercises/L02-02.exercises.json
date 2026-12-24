@@ -849,9 +849,9 @@
       "accepted_answers": null,
       "answer_key": "o2",
       "feedback": {
-        "correct": "Yes! bell and tell end with the same sounds.",
+        "correct": "Yes! Bell and tell end with the same sounds.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "bell and tell end with the same sounds.",
+        "explanation": "Bell and tell end with the same sounds.",
         "hint": "Read each word. Listen to the end of the word."
       },
       "scoring": {
@@ -890,7 +890,7 @@
         "stimulus": [
           "AUD-WD-bell"
         ],
-        "explanation": "AUD-SY-3cdc67c108",
+        "explanation": "AUD-SY-a16da912c0",
         "hint": "AUD-SY-872f730f70"
       },
       "x_decodable_check": {
@@ -1040,9 +1040,9 @@
         "o2"
       ],
       "feedback": {
-        "correct": "Yes! Miss has the letters ss. moss has the letters ss.",
+        "correct": "Yes! Miss has the letters ss. Moss has the letters ss.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "Miss has the letters ss. moss has the letters ss.",
+        "explanation": "Miss has the letters ss. Moss has the letters ss.",
         "hint": "Look for the letters in each word."
       },
       "scoring": {
@@ -1078,7 +1078,7 @@
       "x_audio": {
         "say": "AUD-SY-5b33ee16c1",
         "stimulus": [],
-        "explanation": "AUD-SY-160e11759b",
+        "explanation": "AUD-SY-398eaf8809",
         "hint": "AUD-SY-a455579e6f"
       },
       "x_decodable_check": {
@@ -1889,9 +1889,9 @@
       "accepted_answers": null,
       "answer_key": "o1",
       "feedback": {
-        "correct": "Yes! duck and luck end with the same sounds.",
+        "correct": "Yes! Duck and luck end with the same sounds.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "duck and luck end with the same sounds.",
+        "explanation": "Duck and luck end with the same sounds.",
         "hint": "Read each word. Listen to the end of the word."
       },
       "scoring": {
@@ -1930,7 +1930,7 @@
         "stimulus": [
           "AUD-WD-duck"
         ],
-        "explanation": "AUD-SY-c852150dc5",
+        "explanation": "AUD-SY-63a2dcec9f",
         "hint": "AUD-SY-872f730f70"
       },
       "x_decodable_check": {
@@ -2076,9 +2076,9 @@
         "o3"
       ],
       "feedback": {
-        "correct": "Yes! Bell has the letters ll. hill has the letters ll.",
+        "correct": "Yes! Bell has the letters ll. Hill has the letters ll.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "Bell has the letters ll. hill has the letters ll.",
+        "explanation": "Bell has the letters ll. Hill has the letters ll.",
         "hint": "Look for the letters in each word."
       },
       "scoring": {
@@ -2114,7 +2114,7 @@
       "x_audio": {
         "say": "AUD-SY-5b33ee16c1",
         "stimulus": [],
-        "explanation": "AUD-SY-83ef0c4853",
+        "explanation": "AUD-SY-fcf14b992e",
         "hint": "AUD-SY-a455579e6f"
       },
       "x_decodable_check": {

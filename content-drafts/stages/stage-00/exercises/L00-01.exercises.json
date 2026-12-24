@@ -102,7 +102,7 @@
         "correct": "Yes! You start at the left and move to the right.",
         "incorrect": "Not quite. Look again and try once more.",
         "explanation": "You start at the left and move to the right.",
-        "hint": "Which side is left? Look for the green dot in the first part of the lesson."
+        "hint": "Reading starts on the left side. Which side is left?"
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -134,7 +134,7 @@
         "say": "AUD-SY-1b7979d0a9",
         "stimulus": [],
         "explanation": "AUD-SY-3e7d9f3e0e",
-        "hint": "AUD-SY-c486e38a6a"
+        "hint": "AUD-SY-0507004a6e"
       },
       "x_decodable_check": {
         "lesson_id": "L00-01",
@@ -279,7 +279,7 @@
         "correct": "Yes! The first word is the one on the left.",
         "incorrect": "Not quite. Look again and try once more.",
         "explanation": "The first word is the one on the left.",
-        "hint": "Find the green dot. That is the left side."
+        "hint": "Reading starts on the left side and goes to the right."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -311,7 +311,7 @@
         "say": "AUD-SY-f4bde49e4b",
         "stimulus": [],
         "explanation": "AUD-SY-76e9aae81e",
-        "hint": "AUD-SY-e951b74885"
+        "hint": "AUD-SY-8f3483debd"
       },
       "x_decodable_check": {
         "lesson_id": "L00-01",
@@ -460,7 +460,7 @@
         "correct": "Yes! After the end of a line, go to the left of the next line.",
         "incorrect": "Not quite. Look again and try once more.",
         "explanation": "After the end of a line, go to the left of the next line.",
-        "hint": "Which side is left? Look for the green dot in the first part of the lesson."
+        "hint": "Reading starts on the left side. Which side is left?"
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -492,7 +492,7 @@
         "say": "AUD-SY-33838847d8",
         "stimulus": [],
         "explanation": "AUD-SY-24921b4531",
-        "hint": "AUD-SY-c486e38a6a"
+        "hint": "AUD-SY-0507004a6e"
       },
       "x_decodable_check": {
         "lesson_id": "L00-01",
@@ -572,7 +572,7 @@
         "correct": "Yes! The last word is at the right end of the line.",
         "incorrect": "Not quite. Look again and try once more.",
         "explanation": "The last word is at the right end of the line.",
-        "hint": "Find the green dot. That is the left side."
+        "hint": "Reading starts on the left side and goes to the right."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -604,7 +604,7 @@
         "say": "AUD-SY-186c952fed",
         "stimulus": [],
         "explanation": "AUD-SY-d6c91ed3de",
-        "hint": "AUD-SY-e951b74885"
+        "hint": "AUD-SY-8f3483debd"
       },
       "x_decodable_check": {
         "lesson_id": "L00-01",
@@ -917,7 +917,7 @@
         "correct": "Yes! After the end of a line, go to the left of the next line.",
         "incorrect": "Not quite. Look again and try once more.",
         "explanation": "After the end of a line, go to the left of the next line.",
-        "hint": "Which side is left? Look for the green dot in the first part of the lesson."
+        "hint": "Reading starts on the left side. Which side is left?"
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -949,7 +949,7 @@
         "say": "AUD-SY-a899110707",
         "stimulus": [],
         "explanation": "AUD-SY-24921b4531",
-        "hint": "AUD-SY-c486e38a6a"
+        "hint": "AUD-SY-0507004a6e"
       },
       "x_decodable_check": {
         "lesson_id": "L00-01",
@@ -1021,7 +1021,7 @@
         "correct": "Yes! The first word is the one on the left.",
         "incorrect": "Not quite. Look again and try once more.",
         "explanation": "The first word is the one on the left.",
-        "hint": "Find the green dot. That is the left side."
+        "hint": "Reading starts on the left side and goes to the right."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -1053,7 +1053,7 @@
         "say": "AUD-SY-f4bde49e4b",
         "stimulus": [],
         "explanation": "AUD-SY-76e9aae81e",
-        "hint": "AUD-SY-e951b74885"
+        "hint": "AUD-SY-8f3483debd"
       },
       "x_decodable_check": {
         "lesson_id": "L00-01",

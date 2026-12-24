@@ -27,7 +27,7 @@
         "correct": "Yes! You start at the left and move to the right.",
         "incorrect": "Not quite. Look again and try once more.",
         "explanation": "You start at the left and move to the right.",
-        "hint": "Which side is left? Look for the green dot in the first part of the lesson."
+        "hint": "Reading starts on the left side. Which side is left?"
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -59,7 +59,7 @@
         "say": "AUD-SY-1b7979d0a9",
         "stimulus": [],
         "explanation": "AUD-SY-3e7d9f3e0e",
-        "hint": "AUD-SY-c486e38a6a"
+        "hint": "AUD-SY-0507004a6e"
       },
       "x_decodable_check": {
         "lesson_id": "L00-02",

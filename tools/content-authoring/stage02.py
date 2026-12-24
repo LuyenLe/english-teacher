@@ -100,7 +100,7 @@ def l02_01():
     q = L.passage_q("reading", 4, "Read the story. Tap the answers.", pb,
                     [("Who got a pet fish?", ["Chad", "Mom", "Dad"], "Chad", "The story says Chad got a pet fish."),
                      ("What did Mom get?", ["a big dish", "a big ship", "a big fish"], "a big dish", "The story says Mom got a big dish."),
-                     ("Where did Mom get the fish?", ["in the dish", "in the shed", "in the mud"], "in the dish", "The story says she got the fish in the dish."),
+                     ("Where did Mom put the fish?", ["in the dish", "in the shed", "in the mud"], "in the dish", "The story says she got the fish in the dish. She put it there."),
                      ("Who had a chat?", ["Chad and Mom", "Mom and Dad", "Chad and the fish"], "Chad and Mom", "The last sentence says Chad and Mom had a chat.")],
                     "Read each sentence slowly and find the answer.", skill("reading.fluency.accuracy", "comprehension.literal"), remed=bl, rem_note="Blending")
     L.exblock("reading", [q], "Read the story", "Read, then answer.")

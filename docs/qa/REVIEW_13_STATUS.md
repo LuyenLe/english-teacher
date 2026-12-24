@@ -34,7 +34,7 @@ Người sửa: Claude. Mọi bài vẫn là **NHÁP**, chưa có chuyên gia du
 | L01-07 câu của riêng con | Đã sửa: ngân hàng 18 từ | Không |
 | L01-07 "ten-sentence story" | Đã sửa | Không |
 | L01-07 âm của s trong is, his | Đã sửa lời phản hồi | Không |
-| L02-01 câu hỏi cuối mơ hồ | Đã sửa: "Where did Mom get the fish?" | Không |
+| L02-01 câu hỏi cuối mơ hồ | Đã sửa: "Where did Mom put the fish?" | Không |
 | L02-01 gọi sh, ch là "letter" | Đã sửa: "letters" | Không |
 | L02-01 "Chad did chat and chat." | Đã sửa: "Chad and Mom had a chat." | Không |
 | L02-02 "Match the letter" | Đã sửa: "letters" | Không |
