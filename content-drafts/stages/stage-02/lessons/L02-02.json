@@ -6,27 +6,33 @@
   "objectives": [
     {
       "objective_id": "L02-02.O1",
-      "text": "Know that ck, ff, ll, ss and zz are two letters that make ONE sound at the end of a short word."
+      "text": "Know that ck, ff, ll, ss and zz are two letters that make ONE sound at the end of a short word.",
+      "x_text_vi": "Biết ck, ff, ll, ss, zz là hai chữ đọc MỘT âm ở cuối từ ngắn."
     },
     {
       "objective_id": "L02-02.O2",
-      "text": "Read CVC words that end in ck, ff, ll, ss or zz."
+      "text": "Read CVC words that end in ck, ff, ll, ss or zz.",
+      "x_text_vi": "Đọc từ ngắn kết thúc bằng ck, ff, ll, ss hoặc zz."
     },
     {
       "objective_id": "L02-02.O3",
-      "text": "Count the sounds in these words and spell them with the right ending."
+      "text": "Count the sounds in these words and spell them with the right ending.",
+      "x_text_vi": "Đếm số âm và đánh vần đúng phần cuối từ."
     },
     {
       "objective_id": "L02-02.O4",
-      "text": "Read a story that uses these words and answer questions."
+      "text": "Read a story that uses these words and answer questions.",
+      "x_text_vi": "Đọc truyện có các từ này và trả lời câu hỏi."
     },
     {
       "objective_id": "L02-02.O5",
-      "text": "Write words with these endings and a dictated sentence."
+      "text": "Write words with these endings and a dictated sentence.",
+      "x_text_vi": "Viết từ có các đuôi này và nghe viết một câu."
     }
   ],
+  "x_title_vi": "Hai chữ ở cuối từ: ck, ff, ll, ss, zz",
   "status": "draft",
-  "content_version": "0.1.0-draft",
+  "content_version": "0.2.0-draft",
   "prerequisites": [
     "L02-01"
   ],
@@ -35,12 +41,20 @@
       "block_id": "BL-L02-02-01",
       "type": "intro",
       "order": 1,
-      "body": "Today you learn five more digraphs. They come at the END of short words: duck, off, bell, miss, buzz.",
+      "body": "Today you will learn five more pairs of letters. They come at the end of short words.",
       "examples": [],
       "asset_refs": [],
       "metadata": {
         "title": "What you will learn",
-        "x_phase": "intro"
+        "title_vi": "Hôm nay học gì",
+        "x_phase": "intro",
+        "say": {
+          "text": "Today you will learn five more pairs of letters. They come at the end of short words.",
+          "vi": "Hôm nay con học thêm năm cặp chữ. Chúng đứng ở cuối các từ ngắn.",
+          "audio": "AUD-SY-c4e5f04df0"
+        },
+        "play": [],
+        "view": "intro"
       }
     },
     {
@@ -52,6 +66,7 @@
       "asset_refs": [],
       "metadata": {
         "title": "Warm-up",
+        "title_vi": "Khởi động: ôn bài cũ",
         "x_phase": "review",
         "exercise_ids": [
           "EX-L02-02-01",
@@ -63,115 +78,275 @@
       "block_id": "BL-L02-02-03",
       "type": "explanation",
       "order": 3,
-      "body": "In a short word with one vowel, the last sound is often written with two letters: ck for /k/ (duck), and a double letter for /f/, /l/, /s/ and /z/ (off, bell, miss, buzz). The two letters make ONE sound.",
+      "body": "At the end of a short word, one sound is often written with two letters. The two letters make one sound.",
       "examples": [
-        "duck = d - u - ck",
-        "bell = b - e - ll",
-        "miss = m - i - ss",
-        "buzz = b - u - zz",
-        "off = o - ff"
+        "duck",
+        "bell",
+        "miss",
+        "buzz",
+        "off"
       ],
-      "asset_refs": [],
+      "asset_refs": [
+        "AUD-PH-d",
+        "AUD-PH-u",
+        "AUD-PH-k",
+        "AUD-WD-duck"
+      ],
       "metadata": {
-        "title": "The end-of-word pattern",
-        "x_phase": "teach"
+        "title": "Two letters at the end",
+        "title_vi": "Hai chữ ở cuối từ",
+        "x_phase": "teach",
+        "words": [
+          {
+            "word": "duck",
+            "graphemes": [
+              "d",
+              "u",
+              "ck"
+            ]
+          },
+          {
+            "word": "bell",
+            "graphemes": [
+              "b",
+              "e",
+              "ll"
+            ]
+          },
+          {
+            "word": "miss",
+            "graphemes": [
+              "m",
+              "i",
+              "ss"
+            ]
+          },
+          {
+            "word": "buzz",
+            "graphemes": [
+              "b",
+              "u",
+              "zz"
+            ]
+          },
+          {
+            "word": "off",
+            "graphemes": [
+              "o",
+              "ff"
+            ]
+          }
+        ],
+        "say": {
+          "text": "At the end of a short word, one sound is often written with two letters. The two letters make one sound.",
+          "vi": "Ở cuối từ ngắn, một âm thường được viết bằng hai chữ. Hai chữ đó chỉ đọc một âm.",
+          "audio": "AUD-SY-516f1afc4a"
+        },
+        "play": [
+          "AUD-WD-duck"
+        ],
+        "view": "digraph",
+        "adult": {
+          "en": "This is a pattern that is often true, not a rule for every word (bus, yes and if have one letter at the end).",
+          "vi": "Đây là quy luật thường gặp, không đúng cho mọi từ (bus, yes, if chỉ có một chữ ở cuối)."
+        }
       }
     },
     {
       "block_id": "BL-L02-02-04",
       "type": "explanation",
       "order": 4,
-      "body": "The letters ck make the sound /k/, as in the word 'back'. How to say it: Same sound as c and k. Used right after a short vowel at the end of a word.",
+      "body": "The letters ck make the same sound as k. Listen. You can hear it in the word back.",
       "examples": [
         "back"
       ],
       "asset_refs": [
-        "AUD-PH-ck",
+        "AUD-PH-k",
+        "AUD-WD-back",
         "IMG-MOUTH-ck"
       ],
       "metadata": {
-        "title": "New code: ck says /k/",
+        "title": "New sound: ck",
+        "title_vi": "Âm mới: ck",
         "x_phase": "teach",
-        "x_gpc": "ck->/k/"
+        "x_gpc": "ck->/k/",
+        "grapheme": "ck",
+        "keyword": "back",
+        "position": "end",
+        "position_index": 2,
+        "say": {
+          "text": "The letters ck make the same sound as k. Listen.",
+          "vi": "ck đọc cùng âm với k. Nghe nhé.",
+          "audio": "AUD-SY-6277d76491"
+        },
+        "play": [
+          "AUD-PH-k",
+          "AUD-WD-back"
+        ],
+        "view": "sound",
+        "adult": {
+          "en": "Same sound as c and k. Used right after a short vowel at the end of a word.",
+          "vi": "Cùng âm với c và k. Dùng ngay sau nguyên âm ngắn ở cuối từ."
+        }
       }
     },
     {
       "block_id": "BL-L02-02-05",
       "type": "explanation",
       "order": 5,
-      "body": "The letters ff make the sound /f/, as in the word 'off'. How to say it: Same sound as f. Doubled letter, one sound, at the end of a short word.",
+      "body": "The letters ff make the same sound as f. Listen. You can hear it in the word off.",
       "examples": [
         "off"
       ],
       "asset_refs": [
-        "AUD-PH-ff",
+        "AUD-PH-f",
+        "AUD-WD-off",
         "IMG-MOUTH-ff"
       ],
       "metadata": {
-        "title": "New code: ff says /f/",
+        "title": "New sound: ff",
+        "title_vi": "Âm mới: ff",
         "x_phase": "teach",
-        "x_gpc": "ff->/f/"
+        "x_gpc": "ff->/f/",
+        "grapheme": "ff",
+        "keyword": "off",
+        "position": "end",
+        "position_index": 1,
+        "say": {
+          "text": "The letters ff make the same sound as f. Listen.",
+          "vi": "ff đọc cùng âm với f. Nghe nhé.",
+          "audio": "AUD-SY-25ae19b7a3"
+        },
+        "play": [
+          "AUD-PH-f",
+          "AUD-WD-off"
+        ],
+        "view": "sound",
+        "adult": {
+          "en": "Same sound as f. Doubled letter, one sound, at the end of a short word.",
+          "vi": "Cùng âm với f. Viết hai chữ, đọc một âm, ở cuối từ ngắn."
+        }
       }
     },
     {
       "block_id": "BL-L02-02-06",
       "type": "explanation",
       "order": 6,
-      "body": "The letters ll make the sound /l/, as in the word 'bell'. How to say it: Same sound as l. Doubled letter, one sound, at the end of a short word.",
+      "body": "The letters ll make the same sound as l. Listen. You can hear it in the word bell.",
       "examples": [
         "bell"
       ],
       "asset_refs": [
-        "AUD-PH-ll",
+        "AUD-PH-l",
+        "AUD-WD-bell",
         "IMG-MOUTH-ll"
       ],
       "metadata": {
-        "title": "New code: ll says /l/",
+        "title": "New sound: ll",
+        "title_vi": "Âm mới: ll",
         "x_phase": "teach",
-        "x_gpc": "ll->/l/"
+        "x_gpc": "ll->/l/",
+        "grapheme": "ll",
+        "keyword": "bell",
+        "position": "end",
+        "position_index": 2,
+        "say": {
+          "text": "The letters ll make the same sound as l. Listen.",
+          "vi": "ll đọc cùng âm với l. Nghe nhé.",
+          "audio": "AUD-SY-90f7438f68"
+        },
+        "play": [
+          "AUD-PH-l",
+          "AUD-WD-bell"
+        ],
+        "view": "sound",
+        "adult": {
+          "en": "Same sound as l. Doubled letter, one sound, at the end of a short word.",
+          "vi": "Cùng âm với l. Viết hai chữ, đọc một âm, ở cuối từ ngắn."
+        }
       }
     },
     {
       "block_id": "BL-L02-02-07",
       "type": "explanation",
       "order": 7,
-      "body": "The letters ss make the sound /s/, as in the word 'miss'. How to say it: Same sound as s. Doubled letter, one sound, at the end of a short word.",
+      "body": "The letters ss make the same sound as s. Listen. You can hear it in the word miss.",
       "examples": [
         "miss"
       ],
       "asset_refs": [
-        "AUD-PH-ss",
+        "AUD-PH-s",
+        "AUD-WD-miss",
         "IMG-MOUTH-ss"
       ],
       "metadata": {
-        "title": "New code: ss says /s/",
+        "title": "New sound: ss",
+        "title_vi": "Âm mới: ss",
         "x_phase": "teach",
-        "x_gpc": "ss->/s/"
+        "x_gpc": "ss->/s/",
+        "grapheme": "ss",
+        "keyword": "miss",
+        "position": "end",
+        "position_index": 2,
+        "say": {
+          "text": "The letters ss make the same sound as s. Listen.",
+          "vi": "ss đọc cùng âm với s. Nghe nhé.",
+          "audio": "AUD-SY-231539a2d0"
+        },
+        "play": [
+          "AUD-PH-s",
+          "AUD-WD-miss"
+        ],
+        "view": "sound",
+        "adult": {
+          "en": "Same sound as s. Doubled letter, one sound, at the end of a short word.",
+          "vi": "Cùng âm với s. Viết hai chữ, đọc một âm, ở cuối từ ngắn."
+        }
       }
     },
     {
       "block_id": "BL-L02-02-08",
       "type": "explanation",
       "order": 8,
-      "body": "The letters zz make the sound /z/, as in the word 'buzz'. How to say it: Same sound as z. Doubled letter, one sound, at the end of a short word.",
+      "body": "The letters zz make the same sound as z. Listen. You can hear it in the word buzz.",
       "examples": [
         "buzz"
       ],
       "asset_refs": [
-        "AUD-PH-zz",
+        "AUD-PH-z",
+        "AUD-WD-buzz",
         "IMG-MOUTH-zz"
       ],
       "metadata": {
-        "title": "New code: zz says /z/",
+        "title": "New sound: zz",
+        "title_vi": "Âm mới: zz",
         "x_phase": "teach",
-        "x_gpc": "zz->/z/"
+        "x_gpc": "zz->/z/",
+        "grapheme": "zz",
+        "keyword": "buzz",
+        "position": "end",
+        "position_index": 2,
+        "say": {
+          "text": "The letters zz make the same sound as z. Listen.",
+          "vi": "zz đọc cùng âm với z. Nghe nhé.",
+          "audio": "AUD-SY-629248e951"
+        },
+        "play": [
+          "AUD-PH-z",
+          "AUD-WD-buzz"
+        ],
+        "view": "sound",
+        "adult": {
+          "en": "Same sound as z. Doubled letter, one sound, at the end of a short word.",
+          "vi": "Cùng âm với z. Viết hai chữ, đọc một âm, ở cuối từ ngắn."
+        }
       }
     },
     {
       "block_id": "BL-L02-02-09",
       "type": "audio",
       "order": 9,
-      "body": "Listen to each word said sound by sound, then blended: back, duck, off, bell, miss, buzz.",
+      "body": "Listen to the sounds one by one. Then listen to the whole word.",
       "examples": [
         "back",
         "duck",
@@ -186,18 +361,43 @@
         "AUD-WD-off",
         "AUD-WD-bell",
         "AUD-WD-miss",
-        "AUD-WD-buzz"
+        "AUD-WD-buzz",
+        "AUD-PH-b",
+        "AUD-PH-a",
+        "AUD-PH-k",
+        "AUD-PH-d",
+        "AUD-PH-u",
+        "AUD-PH-o",
+        "AUD-PH-f",
+        "AUD-PH-e",
+        "AUD-PH-l",
+        "AUD-PH-m",
+        "AUD-PH-i",
+        "AUD-PH-s",
+        "AUD-PH-z"
       ],
       "metadata": {
         "title": "Listen: sounds, then the word",
-        "x_phase": "worked_example"
+        "title_vi": "Nghe từng âm, rồi nghe cả từ",
+        "x_phase": "worked_example",
+        "say": {
+          "text": "Listen to the sounds one by one. Then listen to the whole word.",
+          "vi": "Nghe từng âm một, rồi nghe cả từ.",
+          "audio": "AUD-SY-d835955127"
+        },
+        "play": [],
+        "view": "listen_blend",
+        "adult": {
+          "en": "Say the sounds one at a time without adding 'uh', then say the whole word. The learner only listens here.",
+          "vi": "Nói từng âm, không thêm 'ơ', rồi nói cả từ. Ở bước này con chỉ nghe."
+        }
       }
     },
     {
       "block_id": "BL-L02-02-10",
       "type": "example",
       "order": 10,
-      "body": "Say each sound in order, with a short touch under each letter (or letters, for a digraph). Then slide the sounds together to say the word. To spell, do the same in reverse: say the word, say each sound, and write one letter (or digraph) for each sound.",
+      "body": "Touch each letter and say its sound. Then slide the sounds together and say the word.",
       "examples": [
         "d - u - ck  ->  duck",
         "b - e - ll  ->  bell",
@@ -205,21 +405,93 @@
         "b - u - zz  ->  buzz",
         "o - ff  ->  off"
       ],
-      "asset_refs": [],
+      "asset_refs": [
+        "AUD-WD-duck",
+        "AUD-WD-bell",
+        "AUD-WD-miss",
+        "AUD-WD-buzz",
+        "AUD-WD-off",
+        "AUD-PH-d",
+        "AUD-PH-u",
+        "AUD-PH-k",
+        "AUD-PH-b",
+        "AUD-PH-e",
+        "AUD-PH-l",
+        "AUD-PH-m",
+        "AUD-PH-i",
+        "AUD-PH-s",
+        "AUD-PH-z",
+        "AUD-PH-o",
+        "AUD-PH-f"
+      ],
       "metadata": {
-        "title": "Worked example: blend and segment",
-        "x_phase": "worked_example"
+        "title": "Blend the sounds",
+        "title_vi": "Ghép âm thành từ",
+        "x_phase": "worked_example",
+        "words": [
+          {
+            "word": "duck",
+            "graphemes": [
+              "d",
+              "u",
+              "ck"
+            ]
+          },
+          {
+            "word": "bell",
+            "graphemes": [
+              "b",
+              "e",
+              "ll"
+            ]
+          },
+          {
+            "word": "miss",
+            "graphemes": [
+              "m",
+              "i",
+              "ss"
+            ]
+          },
+          {
+            "word": "buzz",
+            "graphemes": [
+              "b",
+              "u",
+              "zz"
+            ]
+          },
+          {
+            "word": "off",
+            "graphemes": [
+              "o",
+              "ff"
+            ]
+          }
+        ],
+        "say": {
+          "text": "Touch each letter and say its sound. Then slide the sounds together and say the word.",
+          "vi": "Chạm từng chữ và nói âm của nó. Rồi trượt các âm lại với nhau và nói cả từ.",
+          "audio": "AUD-SY-0cf58216d7"
+        },
+        "play": [],
+        "view": "blend",
+        "adult": {
+          "en": "To spell, go the other way: say the word, say each sound, then write one letter (or one pair of letters) for each sound.",
+          "vi": "Khi đánh vần thì làm ngược lại: nói từ, nói từng âm, rồi viết một chữ (hoặc một cặp chữ) cho mỗi âm."
+        }
       }
     },
     {
       "block_id": "BL-L02-02-11",
       "type": "exercise",
       "order": 11,
-      "body": "Try these with help. Listen, look and say the sounds.",
+      "body": "Try these together. Listen, look and say the sounds.",
       "examples": [],
       "asset_refs": [],
       "metadata": {
         "title": "Guided practice",
+        "title_vi": "Làm cùng nhau",
         "x_phase": "guided",
         "exercise_ids": [
           "EX-L02-02-03",
@@ -240,6 +512,7 @@
       "asset_refs": [],
       "metadata": {
         "title": "Independent practice",
+        "title_vi": "Tự làm",
         "x_phase": "independent",
         "exercise_ids": [
           "EX-L02-02-09",
@@ -267,6 +540,7 @@
       ],
       "metadata": {
         "title": "Read: Jack and the duck",
+        "title_vi": "Bài đọc: Jack and the duck",
         "x_phase": "reading",
         "kind": "decodable_passage",
         "passage": {
@@ -312,7 +586,16 @@
           },
           "x_naturalness_self_assessment": "Natural and coherent for a picture-book tone; ends with a rhythmic line. Needs human judgement.",
           "x_naturalness_review": "PENDING_HUMAN_REVIEW"
-        }
+        },
+        "say": {
+          "text": "Read the text by yourself first. Then listen to check.",
+          "vi": "Con tự đọc trước. Sau đó nghe để kiểm tra lại.",
+          "audio": "AUD-SY-3e6d5c3647"
+        },
+        "play": [
+          "AUD-PS-L02-02"
+        ],
+        "view": "passage"
       }
     },
     {
@@ -324,6 +607,7 @@
       "asset_refs": [],
       "metadata": {
         "title": "Read the story",
+        "title_vi": "Đọc truyện",
         "x_phase": "reading",
         "exercise_ids": [
           "EX-L02-02-17"
@@ -334,11 +618,12 @@
       "block_id": "BL-L02-02-15",
       "type": "exercise",
       "order": 15,
-      "body": "Write on paper.",
+      "body": "Listen, then write.",
       "examples": [],
       "asset_refs": [],
       "metadata": {
         "title": "Write",
+        "title_vi": "Viết",
         "x_phase": "writing",
         "exercise_ids": [
           "EX-L02-02-18",
@@ -350,11 +635,12 @@
       "block_id": "BL-L02-02-16",
       "type": "exercise",
       "order": 16,
-      "body": "Five questions. Try to get at least 4 right (PROPOSAL, not decided).",
+      "body": "Five questions. Show what you know.",
       "examples": [],
       "asset_refs": [],
       "metadata": {
         "title": "Check what you learned",
+        "title_vi": "Kiểm tra lại",
         "x_phase": "assessment",
         "exercise_ids": [
           "EX-L02-02-20",
@@ -374,7 +660,15 @@
       "asset_refs": [],
       "metadata": {
         "title": "Summary and next step",
-        "x_phase": "summary"
+        "title_vi": "Tổng kết",
+        "x_phase": "summary",
+        "say": {
+          "text": "Well done! You finished this lesson.",
+          "vi": "Giỏi lắm! Con đã học xong bài này.",
+          "audio": "AUD-SY-75a45ea519"
+        },
+        "play": [],
+        "view": "summary"
       }
     }
   ],
@@ -399,9 +693,11 @@
   },
   "x_remediation_recommendation": "Wrong on choosing the ending: replay the end-of-word pattern block and compare duck/dug, bell/bed, miss/mix. Wrong on counting sounds: repeat the sound-counting work from L02-01.",
   "x_known_gaps": [
-    "Audio and images MISSING.",
     "The pattern is explained as a tendency ('often'); the full rules (e.g. when -ck is used, exceptions such as 'bus', 'yes', 'if') are not authored.",
-    "Consonant blends, th, qu, ng, nk are not authored (rest of Stage 02)."
+    "Consonant blends, th, qu, ng, nk are not authored (rest of Stage 02).",
+    "Missing files: 28 audio, 6 image.",
+    "19 of 19 listening exercises need an adult to read aloud because the sound file is missing.",
+    "Every sound file that exists is a DRAFT machine voice; no person has listened to and approved it."
   ],
   "x_gpc_scope": {
     "taught_before": [

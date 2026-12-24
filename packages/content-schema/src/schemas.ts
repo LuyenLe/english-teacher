@@ -1,8 +1,10 @@
-// content-schema 1.0.0-draft: Zod schemas for exactly the 7 entities of spec v1.0 section 7.
-// No entity is added or removed. Gaps are documented in docs/contract/gaps.md.
+// content-schema: Zod schemas for exactly the 7 entities of spec v1.0 section 7.
+// 1.1.0-draft adds OPTIONAL fields only (what a teaching screen needs: phase, spoken line, audio, layout, hint).
+// Every 1.0.0-draft bundle stays valid and keeps its meaning. No entity is added or removed. Gaps are documented in docs/contract/gaps.md.
 import { z } from "zod";
 
 export const SCHEMA_VERSION = "1.0.0-draft";
+export const SCHEMA_VERSION_1_1 = "1.1.0-draft";
 
 export const Id = z.string().regex(/^[a-z0-9][a-z0-9._-]*$/, "ID must be non-empty, stable, lowercase [a-z0-9._-]");
 export const Version = z.string().min(1, "version must be non-empty");
@@ -14,8 +16,18 @@ export const Status = z.enum(["draft", "in_review", "approved", "published", "bl
 // CEO decision (Q-03): no scoring rule exists, so score fields are raw nullable numbers.
 const RawScore = z.number().finite().nullable();
 
+// Text for the adult who helps, beside the English the learner hears.
+export const Bilingual = z.strictObject({ en: NonEmpty, vi: NonEmpty });
+
 // 1. Stage
 export const Stage = z.strictObject({
+  title_vi: NonEmpty.optional(),
+  description_vi: NonEmpty.optional(),
+  outcomes: z.array(Bilingual).optional(),
+  skills: z.array(Bilingual).optional(),
+  exit_criteria: z.array(Bilingual).optional(),
+  // Lessons of the curriculum map that have no content yet: shown as "not written yet", never as lessons.
+  planned_lessons: z.array(z.strictObject({ lesson_id: Id, title: NonEmpty })).optional(),
   stage_id: Id,
   title: NonEmpty,
   description: NonEmpty,
@@ -63,6 +75,11 @@ export const Lesson = z.strictObject({
   content_version: Version,
   prerequisites: z.array(Id),
   blocks: z.array(ContentBlock),
+  title_vi: NonEmpty.optional(),
+  objectives_vi: z.array(NonEmpty).optional(),
+  new_graphemes: z.array(NonEmpty).optional(),
+  new_tricky_words: z.array(NonEmpty).optional(),
+  remediation: NonEmpty.optional(),
 });
 
 // 4. Exercise
@@ -87,7 +104,38 @@ export const FeedbackItem = z.strictObject({ feedback_id: Id, text: NonEmpty, fo
 // UNKNOWN until an approved rule exists (CEO Q-03): no formula, no threshold.
 export const UnknownRule = z.union([z.null(), z.literal("UNKNOWN")]);
 
+export const Phase = z.enum(["review", "guided", "independent", "reading", "writing", "assessment"]);
+export const Interaction = z.enum([
+  "pick", "pick_many", "match", "build", "build_sentence", "tap_order", "tap_word", "tap_spot",
+  "spell", "write_sentence", "count_sounds", "passage", "write",
+]);
+export const WriteMode = z.enum(["strokes", "letters", "direction", "dictate_words", "dictate_sentence", "own_sentence"]);
+const Layout = z.array(z.array(NonEmpty));
+const TeachingFields = {
+  lesson_id: Id,
+  phase: Phase,
+  interaction: Interaction,
+  say: z.strictObject({ text: NonEmpty, vi: NonEmpty, audio: Id }), // the line spoken to the learner, and its meaning for the adult
+  audio: z.strictObject({ stimulus: z.array(Id), explanation: Id.nullable(), hint: Id.nullable() }),
+  hint: NonEmpty,
+  target: z.strictObject({ kind: z.enum(["word", "grapheme", "line"]), text: NonEmpty }), // print to look at; never the answer
+  answer_word: NonEmpty, // its sounds and picture are shown only after the answer
+  layout: Layout,
+  spots: z.array(z.strictObject({ option: Id, line: z.number().int().min(0), at: z.enum(["start", "middle", "end"]) })),
+  option_images: z.array(z.strictObject({ option: Id, asset_id: Id, alt: NonEmpty })),
+  passage_block_id: Id,
+  rubric: z.strictObject({ rubric_id: Id, checklist: z.array(z.strictObject({ id: Id, text: Bilingual })).min(1) }),
+  write_mode: WriteMode,
+  dictation: z.array(z.strictObject({ text: NonEmpty, audio: Id })), // heard while writing, printed only afterwards
+  letters: z.array(NonEmpty),
+  capital_models: z.array(NonEmpty),
+  word_bank: z.array(NonEmpty),
+  model_responses: z.array(NonEmpty),
+  adult_note: NonEmpty,
+};
+
 export const Exercise = z.strictObject({
+  ...z.strictObject(TeachingFields).partial().shape,
   exercise_id: Id,
   type: ExerciseType,
   prompt: NonEmpty,
@@ -142,12 +190,14 @@ export const Attempt = z.strictObject({
   created_at: z.iso.datetime(),
 });
 
+export const DRAFT_LABEL = "NHÁP – CHƯA DUYỆT (DRAFT, NOT APPROVED)";
 export const FIXTURE_LABEL = "FIXTURE – NOT EDUCATIONAL CONTENT";
 
 // File envelope (not a spec entity): data classification and labelling.
 export const ContentBundle = z.strictObject({
-  schema_version: z.literal(SCHEMA_VERSION),
-  data_class: z.enum(["synthetic", "po_supplied"]),
+  schema_version: z.enum([SCHEMA_VERSION, SCHEMA_VERSION_1_1]),
+  // ai_draft: authored by AI, not approved. The validator allows nothing published or approved in it.
+  data_class: z.enum(["synthetic", "po_supplied", "ai_draft"]),
   placeholder: z.boolean(),
   label: z.string(),
   stages: z.array(Stage),
@@ -158,6 +208,9 @@ export const ContentBundle = z.strictObject({
   qa_approved_lessons: z.array(Id),
   learner_progress: z.array(LearnerProgress),
   attempts: z.array(Attempt),
+  // word -> its letters-for-sounds, each with the audio slot of that sound (no phonetic symbols)
+  lexicon: z.record(z.string(), z.array(z.strictObject({ g: NonEmpty, audio: Id }))).optional(),
+  letterforms: z.record(z.string(), z.strictObject({ width: z.number(), paths: z.array(NonEmpty), cue: z.string() })).optional(),
 });
 
 export type Stage = z.infer<typeof Stage>;

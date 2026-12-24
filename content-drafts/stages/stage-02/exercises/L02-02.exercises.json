@@ -1,6 +1,6 @@
 {
   "lesson_id": "L02-02",
-  "content_version": "0.1.0-draft",
+  "content_version": "0.2.0-draft",
   "exercises": [
     {
       "exercise_id": "EX-L02-02-01",
@@ -24,9 +24,9 @@
       "accepted_answers": null,
       "answer_key": "o1",
       "feedback": {
-        "correct": "Yes! 'she' is a tricky word: learn it by heart.",
+        "correct": "Yes! You heard she. It is a tricky word: learn it by heart.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "'she' is a tricky word: learn it by heart."
+        "explanation": "You heard she. It is a tricky word: learn it by heart."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -42,13 +42,26 @@
         "decoding.tricky_words"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L02-02",
       "x_phase": "review",
       "x_objective_ids": [
         "L02-02.O4"
       ],
       "x_instructions": "Listen. Tap the word you hear.",
+      "x_say": "Listen. Tap the word you hear.",
+      "x_say_vi": "Nghe rồi chạm vào từ con nghe được.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": "she",
+      "x_audio": {
+        "say": "AUD-SY-3848342fc9",
+        "stimulus": [
+          "AUD-WD-she"
+        ],
+        "explanation": "AUD-SY-b03e997aaf",
+        "hint": null
+      },
       "x_decodable_check": {
         "lesson_id": "L02-02",
         "texts": [
@@ -70,7 +83,7 @@
     {
       "exercise_id": "EX-L02-02-02",
       "type": "single_choice",
-      "prompt": "How many sounds are in the word: chin",
+      "prompt": "How many sounds are in this word?",
       "options": [
         {
           "id": "o1",
@@ -89,10 +102,10 @@
       "accepted_answers": null,
       "answer_key": "o2",
       "feedback": {
-        "correct": "Yes! 'chin' has 3 sounds: ch - i - n. A digraph is ONE sound.",
+        "correct": "Yes! The word chin has three sounds. Two letters can make one sound.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "'chin' has 3 sounds: ch - i - n. A digraph is ONE sound.",
-        "hint": "Tap one finger for each sound. Two letters that make one sound are ONE tap."
+        "explanation": "The word chin has three sounds. Two letters can make one sound.",
+        "hint": "Tap one finger for each sound. Two letters that make one sound are one tap."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -108,21 +121,39 @@
         "phonics.segmenting"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L02-02",
       "x_phase": "review",
       "x_objective_ids": [
         "L02-02.O3"
       ],
-      "x_instructions": "Tap one answer.",
+      "x_instructions": "Count the sounds in this word.",
+      "x_say": "How many sounds are in this word?",
+      "x_say_vi": "Từ này có mấy âm?",
+      "x_interaction": "count_sounds",
+      "x_target": {
+        "kind": "word",
+        "text": "chin"
+      },
+      "x_answer_word": "chin",
+      "x_audio": {
+        "say": "AUD-SY-e37d0f45e7",
+        "stimulus": [
+          "AUD-WD-chin"
+        ],
+        "explanation": "AUD-SY-0a1c7f2806",
+        "hint": "AUD-SY-98962503ab"
+      },
       "x_decodable_check": {
         "lesson_id": "L02-02",
         "texts": [
           "chin"
         ]
       },
-      "x_asset_refs": [],
-      "x_requires_audio": false,
+      "x_asset_refs": [
+        "AUD-WD-chin"
+      ],
+      "x_requires_audio": true,
       "x_remediation": {
         "lesson_id": "L02-01",
         "block_id": "BL-L02-01-03",
@@ -140,7 +171,7 @@
     {
       "exercise_id": "EX-L02-02-03",
       "type": "matching",
-      "prompt": "Match the letter and the word.",
+      "prompt": "Match the letters and the word.",
       "options": null,
       "items": {
         "left": [
@@ -168,23 +199,23 @@
         "right": [
           {
             "id": "r1",
-            "text": "buzz"
-          },
-          {
-            "id": "r2",
-            "text": "miss"
-          },
-          {
-            "id": "r3",
             "text": "bell"
           },
           {
-            "id": "r4",
+            "id": "r2",
+            "text": "back"
+          },
+          {
+            "id": "r3",
             "text": "off"
           },
           {
+            "id": "r4",
+            "text": "buzz"
+          },
+          {
             "id": "r5",
-            "text": "back"
+            "text": "miss"
           }
         ]
       },
@@ -192,29 +223,30 @@
       "answer_key": [
         [
           "l1",
-          "r5"
-        ],
-        [
-          "l2",
-          "r4"
-        ],
-        [
-          "l3",
-          "r3"
-        ],
-        [
-          "l4",
           "r2"
         ],
         [
-          "l5",
+          "l2",
+          "r3"
+        ],
+        [
+          "l3",
           "r1"
+        ],
+        [
+          "l4",
+          "r5"
+        ],
+        [
+          "l5",
+          "r4"
         ]
       ],
       "feedback": {
-        "correct": "Yes! Each letter is matched with a word that starts with (or contains) its sound.",
+        "correct": "Yes! Each word ends with that sound.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "Each letter is matched with a word that starts with (or contains) its sound."
+        "explanation": "Each word ends with that sound.",
+        "hint": "Read each word. Listen for the sound."
       },
       "scoring": {
         "method": "proportional_per_pair",
@@ -230,13 +262,24 @@
         "phonics.gpc"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L02-02",
       "x_phase": "guided",
       "x_objective_ids": [
         "L02-02.O1"
       ],
-      "x_instructions": "Match each letter to a word that has its sound.",
+      "x_instructions": "Match the letters to the word that ends with that sound.",
+      "x_say": "Match the letters to the word that ends with that sound.",
+      "x_say_vi": "Ghép cặp chữ với từ kết thúc bằng âm đó.",
+      "x_interaction": "match",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-80d10598a8",
+        "stimulus": [],
+        "explanation": "AUD-SY-677f661b5e",
+        "hint": "AUD-SY-6f5a087b31"
+      },
       "x_decodable_check": {
         "lesson_id": "L02-02",
         "texts": [
@@ -260,12 +303,17 @@
         "lesson_id": "L02-02",
         "block_id": "BL-L02-02-03",
         "note": "Letter-sound keywords"
+      },
+      "x_logic": {
+        "kind": "match_unique",
+        "target": "end",
+        "expected": []
       }
     },
     {
       "exercise_id": "EX-L02-02-04",
       "type": "single_choice",
-      "prompt": "How many sounds are in the word: duck",
+      "prompt": "How many sounds are in this word?",
       "options": [
         {
           "id": "o1",
@@ -284,10 +332,10 @@
       "accepted_answers": null,
       "answer_key": "o2",
       "feedback": {
-        "correct": "Yes! 'duck' has 3 sounds: d - u - ck. A digraph is ONE sound.",
+        "correct": "Yes! The word duck has three sounds. Two letters can make one sound.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "'duck' has 3 sounds: d - u - ck. A digraph is ONE sound.",
-        "hint": "Tap one finger for each sound. Two letters that make one sound are ONE tap."
+        "explanation": "The word duck has three sounds. Two letters can make one sound.",
+        "hint": "Tap one finger for each sound. Two letters that make one sound are one tap."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -303,21 +351,39 @@
         "phonics.segmenting"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L02-02",
       "x_phase": "guided",
       "x_objective_ids": [
         "L02-02.O3"
       ],
-      "x_instructions": "Tap one answer.",
+      "x_instructions": "Count the sounds in this word.",
+      "x_say": "How many sounds are in this word?",
+      "x_say_vi": "Từ này có mấy âm?",
+      "x_interaction": "count_sounds",
+      "x_target": {
+        "kind": "word",
+        "text": "duck"
+      },
+      "x_answer_word": "duck",
+      "x_audio": {
+        "say": "AUD-SY-e37d0f45e7",
+        "stimulus": [
+          "AUD-WD-duck"
+        ],
+        "explanation": "AUD-SY-c93f4eb48e",
+        "hint": "AUD-SY-98962503ab"
+      },
       "x_decodable_check": {
         "lesson_id": "L02-02",
         "texts": [
           "duck"
         ]
       },
-      "x_asset_refs": [],
-      "x_requires_audio": false,
+      "x_asset_refs": [
+        "AUD-WD-duck"
+      ],
+      "x_requires_audio": true,
       "x_remediation": {
         "lesson_id": "L02-02",
         "block_id": "BL-L02-02-03",
@@ -335,32 +401,32 @@
     {
       "exercise_id": "EX-L02-02-05",
       "type": "ordering",
-      "prompt": "Build the word: duck",
+      "prompt": "Build the word you hear.",
       "options": null,
       "items": [
         {
           "id": "i1",
-          "text": "u"
-        },
-        {
-          "id": "i2",
           "text": "d"
         },
         {
-          "id": "i3",
+          "id": "i2",
           "text": "ck"
+        },
+        {
+          "id": "i3",
+          "text": "u"
         }
       ],
       "accepted_answers": null,
       "answer_key": [
-        "i2",
         "i1",
-        "i3"
+        "i3",
+        "i2"
       ],
       "feedback": {
-        "correct": "Yes! The word 'duck' has 3 sounds: d - u - ck.",
+        "correct": "Yes! The word is duck. It has 3 sounds.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "The word 'duck' has 3 sounds: d - u - ck.",
+        "explanation": "The word is duck. It has 3 sounds.",
         "hint": "Say the word slowly. Which sound do you hear first?"
       },
       "scoring": {
@@ -378,13 +444,26 @@
         "phonics.encoding"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L02-02",
       "x_phase": "guided",
       "x_objective_ids": [
         "L02-02.O3"
       ],
-      "x_instructions": "Put the letters in order to build the word.",
+      "x_instructions": "Listen. Build the word you hear.",
+      "x_say": "Listen. Build the word you hear.",
+      "x_say_vi": "Nghe từ rồi ghép các chữ thành từ đó.",
+      "x_interaction": "build",
+      "x_target": null,
+      "x_answer_word": "duck",
+      "x_audio": {
+        "say": "AUD-SY-7f760b404e",
+        "stimulus": [
+          "AUD-WD-duck"
+        ],
+        "explanation": "AUD-SY-0eb8241e6a",
+        "hint": "AUD-SY-6382cc37f7"
+      },
       "x_decodable_check": {
         "lesson_id": "L02-02",
         "texts": [
@@ -396,8 +475,10 @@
           "ck"
         ]
       },
-      "x_asset_refs": [],
-      "x_requires_audio": false,
+      "x_asset_refs": [
+        "AUD-WD-duck"
+      ],
+      "x_requires_audio": true,
       "x_remediation": {
         "lesson_id": "L02-02",
         "block_id": "BL-L02-02-10",
@@ -407,32 +488,32 @@
     {
       "exercise_id": "EX-L02-02-06",
       "type": "ordering",
-      "prompt": "Build the word: bell",
+      "prompt": "Build the word you hear.",
       "options": null,
       "items": [
         {
           "id": "i1",
-          "text": "ll"
+          "text": "e"
         },
         {
           "id": "i2",
-          "text": "b"
+          "text": "ll"
         },
         {
           "id": "i3",
-          "text": "e"
+          "text": "b"
         }
       ],
       "accepted_answers": null,
       "answer_key": [
-        "i2",
         "i3",
-        "i1"
+        "i1",
+        "i2"
       ],
       "feedback": {
-        "correct": "Yes! The word 'bell' has 3 sounds: b - e - ll.",
+        "correct": "Yes! The word is bell. It has 3 sounds.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "The word 'bell' has 3 sounds: b - e - ll.",
+        "explanation": "The word is bell. It has 3 sounds.",
         "hint": "Say the word slowly. Which sound do you hear first?"
       },
       "scoring": {
@@ -450,13 +531,26 @@
         "phonics.encoding"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L02-02",
       "x_phase": "guided",
       "x_objective_ids": [
         "L02-02.O3"
       ],
-      "x_instructions": "Put the letters in order to build the word.",
+      "x_instructions": "Listen. Build the word you hear.",
+      "x_say": "Listen. Build the word you hear.",
+      "x_say_vi": "Nghe từ rồi ghép các chữ thành từ đó.",
+      "x_interaction": "build",
+      "x_target": null,
+      "x_answer_word": "bell",
+      "x_audio": {
+        "say": "AUD-SY-7f760b404e",
+        "stimulus": [
+          "AUD-WD-bell"
+        ],
+        "explanation": "AUD-SY-c95f231ee4",
+        "hint": "AUD-SY-6382cc37f7"
+      },
       "x_decodable_check": {
         "lesson_id": "L02-02",
         "texts": [
@@ -468,8 +562,10 @@
           "ll"
         ]
       },
-      "x_asset_refs": [],
-      "x_requires_audio": false,
+      "x_asset_refs": [
+        "AUD-WD-bell"
+      ],
+      "x_requires_audio": true,
       "x_remediation": {
         "lesson_id": "L02-02",
         "block_id": "BL-L02-02-10",
@@ -479,16 +575,16 @@
     {
       "exercise_id": "EX-L02-02-07",
       "type": "ordering",
-      "prompt": "Build the word: miss",
+      "prompt": "Build the word you hear.",
       "options": null,
       "items": [
         {
           "id": "i1",
-          "text": "ss"
+          "text": "m"
         },
         {
           "id": "i2",
-          "text": "m"
+          "text": "ss"
         },
         {
           "id": "i3",
@@ -497,14 +593,14 @@
       ],
       "accepted_answers": null,
       "answer_key": [
-        "i2",
+        "i1",
         "i3",
-        "i1"
+        "i2"
       ],
       "feedback": {
-        "correct": "Yes! The word 'miss' has 3 sounds: m - i - ss.",
+        "correct": "Yes! The word is miss. It has 3 sounds.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "The word 'miss' has 3 sounds: m - i - ss.",
+        "explanation": "The word is miss. It has 3 sounds.",
         "hint": "Say the word slowly. Which sound do you hear first?"
       },
       "scoring": {
@@ -522,13 +618,26 @@
         "phonics.encoding"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L02-02",
       "x_phase": "guided",
       "x_objective_ids": [
         "L02-02.O3"
       ],
-      "x_instructions": "Put the letters in order to build the word.",
+      "x_instructions": "Listen. Build the word you hear.",
+      "x_say": "Listen. Build the word you hear.",
+      "x_say_vi": "Nghe từ rồi ghép các chữ thành từ đó.",
+      "x_interaction": "build",
+      "x_target": null,
+      "x_answer_word": "miss",
+      "x_audio": {
+        "say": "AUD-SY-7f760b404e",
+        "stimulus": [
+          "AUD-WD-miss"
+        ],
+        "explanation": "AUD-SY-50e2804966",
+        "hint": "AUD-SY-6382cc37f7"
+      },
       "x_decodable_check": {
         "lesson_id": "L02-02",
         "texts": [
@@ -540,8 +649,10 @@
           "ss"
         ]
       },
-      "x_asset_refs": [],
-      "x_requires_audio": false,
+      "x_asset_refs": [
+        "AUD-WD-miss"
+      ],
+      "x_requires_audio": true,
       "x_remediation": {
         "lesson_id": "L02-02",
         "block_id": "BL-L02-02-10",
@@ -570,9 +681,9 @@
       "accepted_answers": null,
       "answer_key": "o2",
       "feedback": {
-        "correct": "Yes! You heard 'duck'. Say each sound in your head and check each letter.",
+        "correct": "Yes! You heard duck. Look at each letter and say its sound.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "You heard 'duck'. Say each sound in your head and check each letter.",
+        "explanation": "You heard duck. Look at each letter and say its sound.",
         "hint": "Sound out each word and compare."
       },
       "scoring": {
@@ -590,13 +701,26 @@
         "phonemic.awareness"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L02-02",
       "x_phase": "guided",
       "x_objective_ids": [
         "L02-02.O2"
       ],
       "x_instructions": "Listen. Tap the word you hear.",
+      "x_say": "Listen. Tap the word you hear.",
+      "x_say_vi": "Nghe rồi chạm vào từ con nghe được.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": "duck",
+      "x_audio": {
+        "say": "AUD-SY-3848342fc9",
+        "stimulus": [
+          "AUD-WD-duck"
+        ],
+        "explanation": "AUD-SY-e052bd1a1e",
+        "hint": "AUD-SY-860e3598a2"
+      },
       "x_decodable_check": {
         "lesson_id": "L02-02",
         "texts": [
@@ -618,7 +742,7 @@
     {
       "exercise_id": "EX-L02-02-09",
       "type": "single_choice",
-      "prompt": "Which word ends with the sound /k/?",
+      "prompt": "Which word ends with this sound?",
       "options": [
         {
           "id": "o1",
@@ -637,9 +761,9 @@
       "accepted_answers": null,
       "answer_key": "o1",
       "feedback": {
-        "correct": "Yes! 'duck' ends with ck, which says /k/.",
+        "correct": "Yes! Duck ends with ck.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "'duck' ends with ck, which says /k/.",
+        "explanation": "Duck ends with ck.",
         "hint": "Sound out each word."
       },
       "scoring": {
@@ -654,16 +778,30 @@
       },
       "skill_tags": [
         "phonics.gpc",
-        "decoding.word_reading"
+        "decoding.word_reading",
+        "phonemic.awareness"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L02-02",
       "x_phase": "independent",
       "x_objective_ids": [
         "L02-02.O2"
       ],
       "x_instructions": "Read each word. Tap the right word.",
+      "x_say": "Which word ends with this sound?",
+      "x_say_vi": "Từ nào kết thúc bằng âm này?",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-b914c57a9a",
+        "stimulus": [
+          "AUD-PH-k"
+        ],
+        "explanation": "AUD-SY-66e9079210",
+        "hint": "AUD-SY-e15f08ba4a"
+      },
       "x_decodable_check": {
         "lesson_id": "L02-02",
         "texts": [
@@ -672,8 +810,10 @@
           "dad"
         ]
       },
-      "x_asset_refs": [],
-      "x_requires_audio": false,
+      "x_asset_refs": [
+        "AUD-PH-k"
+      ],
+      "x_requires_audio": true,
       "x_remediation": {
         "lesson_id": "L02-02",
         "block_id": "BL-L02-02-10",
@@ -690,7 +830,7 @@
     {
       "exercise_id": "EX-L02-02-10",
       "type": "single_choice",
-      "prompt": "Which word rhymes with bell?",
+      "prompt": "Which word rhymes with this word?",
       "options": [
         {
           "id": "o1",
@@ -709,10 +849,10 @@
       "accepted_answers": null,
       "answer_key": "o2",
       "feedback": {
-        "correct": "Yes! 'tell' and 'bell' end with the same sounds (e-ll).",
+        "correct": "Yes! bell and tell end with the same sounds.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "'tell' and 'bell' end with the same sounds (e-ll).",
-        "hint": "Sound out each word."
+        "explanation": "bell and tell end with the same sounds.",
+        "hint": "Read each word. Listen to the end of the word."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -726,16 +866,33 @@
       },
       "skill_tags": [
         "phonics.gpc",
-        "decoding.word_reading"
+        "decoding.word_reading",
+        "phonemic.awareness"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L02-02",
       "x_phase": "independent",
       "x_objective_ids": [
         "L02-02.O2"
       ],
       "x_instructions": "Read each word. Tap the right word.",
+      "x_say": "Which word rhymes with this word?",
+      "x_say_vi": "Từ nào cùng vần với từ này?",
+      "x_interaction": "pick",
+      "x_target": {
+        "kind": "word",
+        "text": "bell"
+      },
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-b168c97547",
+        "stimulus": [
+          "AUD-WD-bell"
+        ],
+        "explanation": "AUD-SY-3cdc67c108",
+        "hint": "AUD-SY-872f730f70"
+      },
       "x_decodable_check": {
         "lesson_id": "L02-02",
         "texts": [
@@ -745,8 +902,10 @@
           "bell"
         ]
       },
-      "x_asset_refs": [],
-      "x_requires_audio": false,
+      "x_asset_refs": [
+        "AUD-WD-bell"
+      ],
+      "x_requires_audio": true,
       "x_remediation": {
         "lesson_id": "L02-02",
         "block_id": "BL-L02-02-10",
@@ -763,7 +922,7 @@
     {
       "exercise_id": "EX-L02-02-11",
       "type": "multiple_select",
-      "prompt": "Tap ALL the words that end with a double letter.",
+      "prompt": "Tap ALL the words that end with two letters that are the same.",
       "options": [
         {
           "id": "o1",
@@ -789,9 +948,9 @@
         "o3"
       ],
       "feedback": {
-        "correct": "Yes! miss ends with ss and puff ends with ff. mix ends with x and pin ends with n.",
+        "correct": "Yes! Miss ends with s, s. Puff ends with f, f.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "miss ends with ss and puff ends with ff. mix ends with x and pin ends with n.",
+        "explanation": "Miss ends with s, s. Puff ends with f, f.",
         "hint": "Look at the last two letters."
       },
       "scoring": {
@@ -809,13 +968,24 @@
         "decoding.word_reading"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L02-02",
       "x_phase": "independent",
       "x_objective_ids": [
         "L02-02.O1"
       ],
-      "x_instructions": "Read each word. Tap ALL the words that end with a double letter.",
+      "x_instructions": "Read each word. Tap ALL the right words.",
+      "x_say": "Tap ALL the words that end with two letters that are the same.",
+      "x_say_vi": "Chạm vào TẤT CẢ các từ kết thúc bằng hai chữ giống nhau.",
+      "x_interaction": "pick_many",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-6e6f6c4572",
+        "stimulus": [],
+        "explanation": "AUD-SY-f0c8c7aba8",
+        "hint": "AUD-SY-7c9686df67"
+      },
       "x_decodable_check": {
         "lesson_id": "L02-02",
         "texts": [
@@ -844,7 +1014,7 @@
     {
       "exercise_id": "EX-L02-02-12",
       "type": "multiple_select",
-      "prompt": "Tap ALL the words that have the letters ss.",
+      "prompt": "Tap ALL the words that have these letters.",
       "options": [
         {
           "id": "o1",
@@ -870,9 +1040,9 @@
         "o2"
       ],
       "feedback": {
-        "correct": "Yes! 'miss' has the letters ss; 'moss' has the letters ss.",
+        "correct": "Yes! Miss has the letters ss. moss has the letters ss.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "'miss' has the letters ss; 'moss' has the letters ss.",
+        "explanation": "Miss has the letters ss. moss has the letters ss.",
         "hint": "Sound out each word."
       },
       "scoring": {
@@ -890,13 +1060,27 @@
         "decoding.word_reading"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L02-02",
       "x_phase": "independent",
       "x_objective_ids": [
         "L02-02.O2"
       ],
       "x_instructions": "Read each word. Tap ALL the right words.",
+      "x_say": "Tap ALL the words that have these letters.",
+      "x_say_vi": "Chạm vào TẤT CẢ các từ có các chữ này.",
+      "x_interaction": "pick_many",
+      "x_target": {
+        "kind": "grapheme",
+        "text": "ss"
+      },
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-5b33ee16c1",
+        "stimulus": [],
+        "explanation": "AUD-SY-160e11759b",
+        "hint": "AUD-SY-e15f08ba4a"
+      },
       "x_decodable_check": {
         "lesson_id": "L02-02",
         "texts": [
@@ -944,9 +1128,9 @@
       "accepted_answers": null,
       "answer_key": "o1",
       "feedback": {
-        "correct": "Yes! You heard 'hill'. Say each sound in your head and check each letter.",
+        "correct": "Yes! You heard hill. Look at each letter and say its sound.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "You heard 'hill'. Say each sound in your head and check each letter.",
+        "explanation": "You heard hill. Look at each letter and say its sound.",
         "hint": "Sound out each word and compare."
       },
       "scoring": {
@@ -964,13 +1148,26 @@
         "phonemic.awareness"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L02-02",
       "x_phase": "independent",
       "x_objective_ids": [
         "L02-02.O2"
       ],
       "x_instructions": "Listen. Tap the word you hear.",
+      "x_say": "Listen. Tap the word you hear.",
+      "x_say_vi": "Nghe rồi chạm vào từ con nghe được.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": "hill",
+      "x_audio": {
+        "say": "AUD-SY-3848342fc9",
+        "stimulus": [
+          "AUD-WD-hill"
+        ],
+        "explanation": "AUD-SY-03066cab47",
+        "hint": "AUD-SY-860e3598a2"
+      },
       "x_decodable_check": {
         "lesson_id": "L02-02",
         "texts": [
@@ -992,7 +1189,7 @@
     {
       "exercise_id": "EX-L02-02-14",
       "type": "fill_in",
-      "prompt": "Type the word.",
+      "prompt": "Spell the word.",
       "options": null,
       "items": null,
       "accepted_answers": [
@@ -1000,10 +1197,10 @@
       ],
       "answer_key": "sock",
       "feedback": {
-        "correct": "Yes! The word is 'sock': s - o - ck. One code for each sound.",
+        "correct": "Yes! The word is sock.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "The word is 'sock': s - o - ck. One code for each sound.",
-        "hint": "Say the word, say each sound, then write a letter for each sound."
+        "explanation": "The word is sock.",
+        "hint": "Say the word. Say each sound. Then choose a letter for each sound."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -1020,13 +1217,26 @@
         "writing.spelling"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L02-02",
       "x_phase": "independent",
       "x_objective_ids": [
         "L02-02.O3"
       ],
-      "x_instructions": "Listen. Type the word you hear.",
+      "x_instructions": "Listen. Spell the word you hear.",
+      "x_say": "Listen. Spell the word you hear.",
+      "x_say_vi": "Nghe rồi đánh vần từ con nghe được.",
+      "x_interaction": "spell",
+      "x_target": null,
+      "x_answer_word": "sock",
+      "x_audio": {
+        "say": "AUD-SY-1a46b00516",
+        "stimulus": [
+          "AUD-WD-sock"
+        ],
+        "explanation": "AUD-SY-68c0629e4e",
+        "hint": "AUD-SY-ebec8d3284"
+      },
       "x_decodable_check": {
         "lesson_id": "L02-02",
         "texts": [
@@ -1042,13 +1252,13 @@
         "block_id": "BL-L02-02-10",
         "note": "Encoding practice"
       },
-      "x_case_sensitive": true,
+      "x_case_sensitive": false,
       "x_trim_whitespace": true
     },
     {
       "exercise_id": "EX-L02-02-15",
       "type": "fill_in",
-      "prompt": "Type the word.",
+      "prompt": "Spell the word.",
       "options": null,
       "items": null,
       "accepted_answers": [
@@ -1056,10 +1266,10 @@
       ],
       "answer_key": "puff",
       "feedback": {
-        "correct": "Yes! The word is 'puff': p - u - ff. One code for each sound.",
+        "correct": "Yes! The word is puff.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "The word is 'puff': p - u - ff. One code for each sound.",
-        "hint": "Say the word, say each sound, then write a letter for each sound."
+        "explanation": "The word is puff.",
+        "hint": "Say the word. Say each sound. Then choose a letter for each sound."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -1076,13 +1286,26 @@
         "writing.spelling"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L02-02",
       "x_phase": "independent",
       "x_objective_ids": [
         "L02-02.O3"
       ],
-      "x_instructions": "Listen. Type the word you hear.",
+      "x_instructions": "Listen. Spell the word you hear.",
+      "x_say": "Listen. Spell the word you hear.",
+      "x_say_vi": "Nghe rồi đánh vần từ con nghe được.",
+      "x_interaction": "spell",
+      "x_target": null,
+      "x_answer_word": "puff",
+      "x_audio": {
+        "say": "AUD-SY-1a46b00516",
+        "stimulus": [
+          "AUD-WD-puff"
+        ],
+        "explanation": "AUD-SY-6ff7b3e31a",
+        "hint": "AUD-SY-ebec8d3284"
+      },
       "x_decodable_check": {
         "lesson_id": "L02-02",
         "texts": [
@@ -1098,13 +1321,13 @@
         "block_id": "BL-L02-02-10",
         "note": "Encoding practice"
       },
-      "x_case_sensitive": true,
+      "x_case_sensitive": false,
       "x_trim_whitespace": true
     },
     {
       "exercise_id": "EX-L02-02-16",
       "type": "fill_in",
-      "prompt": "Type the sentence.",
+      "prompt": "Write the sentence.",
       "options": null,
       "items": null,
       "accepted_answers": [
@@ -1132,13 +1355,26 @@
         "writing.sentence"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L02-02",
       "x_phase": "independent",
       "x_objective_ids": [
         "L02-02.O5"
       ],
-      "x_instructions": "Listen. Type the sentence you hear. Start with a capital letter and end with a mark.",
+      "x_instructions": "Listen. Write the sentence you hear. Start with a capital letter and end with a mark.",
+      "x_say": "Listen. Write the sentence you hear. Start with a capital letter and end with a mark.",
+      "x_say_vi": "Nghe rồi viết câu con nghe được. Đầu câu viết hoa, cuối câu có dấu.",
+      "x_interaction": "write_sentence",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-7a2782db91",
+        "stimulus": [
+          "AUD-SN-jack-has-a-red-sock"
+        ],
+        "explanation": "AUD-SY-2547447947",
+        "hint": "AUD-SY-5eb75fba4e"
+      },
       "x_decodable_check": {
         "lesson_id": "L02-02",
         "texts": [
@@ -1146,7 +1382,7 @@
         ]
       },
       "x_asset_refs": [
-        "AUD-SN-L02-02-01"
+        "AUD-SN-jack-has-a-red-sock"
       ],
       "x_requires_audio": true,
       "x_remediation": {
@@ -1154,7 +1390,7 @@
         "block_id": "BL-L02-02-03",
         "note": "Sentence dictation"
       },
-      "x_case_sensitive": true,
+      "x_case_sensitive": false,
       "x_trim_whitespace": true
     },
     {
@@ -1166,6 +1402,7 @@
         {
           "question_id": "q1",
           "prompt": "What is on the duck?",
+          "x_prompt_vi": "Trên con vịt có gì?",
           "options": [
             {
               "id": "o1",
@@ -1180,11 +1417,16 @@
               "text": "a dock"
             }
           ],
-          "feedback": "The story says the bell is on the duck."
+          "feedback": "The story says the bell is on the duck.",
+          "x_audio": {
+            "say": "AUD-SY-56e0531900",
+            "explanation": "AUD-SY-6dcbe945b3"
+          }
         },
         {
           "question_id": "q2",
           "prompt": "Where did the duck sit?",
+          "x_prompt_vi": "Con vịt ngồi ở đâu?",
           "options": [
             {
               "id": "o1",
@@ -1199,11 +1441,16 @@
               "text": "on a rock"
             }
           ],
-          "feedback": "The story says the duck sat on a rock."
+          "feedback": "The story says the duck sat on a rock.",
+          "x_audio": {
+            "say": "AUD-SY-bc3d9097be",
+            "explanation": "AUD-SY-5747940f99"
+          }
         },
         {
           "question_id": "q3",
           "prompt": "Where can the duck hop?",
+          "x_prompt_vi": "Con vịt nhảy được ở đâu?",
           "options": [
             {
               "id": "o1",
@@ -1218,7 +1465,11 @@
               "text": "in the mud"
             }
           ],
-          "feedback": "The story says the duck can hop on the dock."
+          "feedback": "The story says the duck can hop on the dock.",
+          "x_audio": {
+            "say": "AUD-SY-316b65ee6c",
+            "explanation": "AUD-SY-5412346c4d"
+          }
         }
       ],
       "accepted_answers": null,
@@ -1247,13 +1498,24 @@
         "comprehension.literal"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L02-02",
       "x_phase": "reading",
       "x_objective_ids": [
         "L02-02.O4"
       ],
       "x_instructions": "Read the story. Tap the answers.",
+      "x_say": "Read the text first. Then listen to each question.",
+      "x_say_vi": "Đọc bài trước, rồi nghe từng câu hỏi.",
+      "x_interaction": "passage",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-9982e9eb78",
+        "stimulus": [],
+        "explanation": "AUD-SY-ec5ba9d0ce",
+        "hint": null
+      },
       "x_decodable_check": {
         "lesson_id": "L02-02",
         "texts": []
@@ -1270,9 +1532,22 @@
     {
       "exercise_id": "EX-L02-02-18",
       "type": "short_written_response",
-      "prompt": "Write these words: duck, bell, miss.",
+      "prompt": "Listen and write. There are 3 words.",
       "options": null,
-      "items": null,
+      "items": [
+        {
+          "text": "duck",
+          "audio": "AUD-WD-duck"
+        },
+        {
+          "text": "bell",
+          "audio": "AUD-WD-bell"
+        },
+        {
+          "text": "miss",
+          "audio": "AUD-WD-miss"
+        }
+      ],
       "accepted_answers": null,
       "answer_key": {
         "type": "rubric",
@@ -1299,13 +1574,28 @@
         "phonics.encoding"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L02-02",
       "x_phase": "writing",
       "x_objective_ids": [
         "L02-02.O5"
       ],
-      "x_instructions": "Do this on paper. Listen to each word, then write it. Check with the list.",
+      "x_instructions": "Listen to each word. Then write it.",
+      "x_say": "Listen to each word. Then write it.",
+      "x_say_vi": "Nghe từng từ rồi viết.",
+      "x_interaction": "write",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-22239fbfd7",
+        "stimulus": [
+          "AUD-WD-duck",
+          "AUD-WD-bell",
+          "AUD-WD-miss"
+        ],
+        "explanation": null,
+        "hint": null
+      },
       "x_decodable_check": {
         "lesson_id": "L02-02",
         "texts": [
@@ -1319,7 +1609,7 @@
         "AUD-WD-bell",
         "AUD-WD-miss"
       ],
-      "x_requires_audio": false,
+      "x_requires_audio": true,
       "x_remediation": {
         "lesson_id": "L02-02",
         "block_id": "BL-L02-02-10",
@@ -1335,14 +1625,21 @@
       ],
       "x_correction_guidance": "Say the word slowly, tap one finger per sound, then write one letter (or digraph) for each tap.",
       "x_response_mode": "on_paper_then_self_check",
-      "x_engine_note": "short_written_response is NOT implemented by the app under default B1"
+      "x_write_mode": "dictate_words",
+      "x_word_bank": null,
+      "x_engine_note": "recorded as an attempt without right/wrong or score; checked by an adult or by the learner with the rubric"
     },
     {
       "exercise_id": "EX-L02-02-19",
       "type": "short_written_response",
-      "prompt": "Write this sentence: Jack has a pet duck.",
+      "prompt": "Listen and write the sentence. It has 5 words.",
       "options": null,
-      "items": null,
+      "items": [
+        {
+          "text": "Jack has a pet duck.",
+          "audio": "AUD-SN-jack-has-a-pet-duck"
+        }
+      ],
       "accepted_answers": null,
       "answer_key": {
         "type": "rubric",
@@ -1369,21 +1666,36 @@
         "writing.sentence"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L02-02",
       "x_phase": "writing",
       "x_objective_ids": [
         "L02-02.O5"
       ],
-      "x_instructions": "Do this on paper. Listen to the sentence, then write it. Check with the list.",
+      "x_instructions": "Listen to the sentence. Then write it.",
+      "x_say": "Listen to the sentence. Then write it.",
+      "x_say_vi": "Nghe câu rồi viết.",
+      "x_interaction": "write",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-cd4ffc06a3",
+        "stimulus": [
+          "AUD-SN-jack-has-a-pet-duck"
+        ],
+        "explanation": null,
+        "hint": null
+      },
       "x_decodable_check": {
         "lesson_id": "L02-02",
         "texts": [
           "Jack has a pet duck."
         ]
       },
-      "x_asset_refs": [],
-      "x_requires_audio": false,
+      "x_asset_refs": [
+        "AUD-SN-jack-has-a-pet-duck"
+      ],
+      "x_requires_audio": true,
       "x_remediation": {
         "lesson_id": "L02-02",
         "block_id": "BL-L02-02-03",
@@ -1399,7 +1711,12 @@
       ],
       "x_correction_guidance": "Say the sentence, count the words on your fingers, then write one word at a time with a finger space between words.",
       "x_response_mode": "on_paper_then_self_check",
-      "x_engine_note": "short_written_response is NOT implemented by the app under default B1"
+      "x_write_mode": "dictate_sentence",
+      "x_word_bank": null,
+      "x_engine_note": "recorded as an attempt without right/wrong or score; checked by an adult or by the learner with the rubric",
+      "x_capital_models": [
+        "J"
+      ]
     },
     {
       "exercise_id": "EX-L02-02-20",
@@ -1423,9 +1740,9 @@
       "accepted_answers": null,
       "answer_key": "o2",
       "feedback": {
-        "correct": "Yes! You heard 'hill'. Say each sound in your head and check each letter.",
+        "correct": "Yes! You heard hill. Look at each letter and say its sound.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "You heard 'hill'. Say each sound in your head and check each letter.",
+        "explanation": "You heard hill. Look at each letter and say its sound.",
         "hint": "Sound out each word and compare."
       },
       "scoring": {
@@ -1443,13 +1760,26 @@
         "phonemic.awareness"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L02-02",
       "x_phase": "assessment",
       "x_objective_ids": [
         "L02-02.O2"
       ],
       "x_instructions": "Listen. Tap the word you hear.",
+      "x_say": "Listen. Tap the word you hear.",
+      "x_say_vi": "Nghe rồi chạm vào từ con nghe được.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": "hill",
+      "x_audio": {
+        "say": "AUD-SY-3848342fc9",
+        "stimulus": [
+          "AUD-WD-hill"
+        ],
+        "explanation": "AUD-SY-03066cab47",
+        "hint": "AUD-SY-860e3598a2"
+      },
       "x_decodable_check": {
         "lesson_id": "L02-02",
         "texts": [
@@ -1471,7 +1801,7 @@
     {
       "exercise_id": "EX-L02-02-21",
       "type": "fill_in",
-      "prompt": "Type the word.",
+      "prompt": "Spell the word.",
       "options": null,
       "items": null,
       "accepted_answers": [
@@ -1479,10 +1809,10 @@
       ],
       "answer_key": "kiss",
       "feedback": {
-        "correct": "Yes! The word is 'kiss': k - i - ss. One code for each sound.",
+        "correct": "Yes! The word is kiss.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "The word is 'kiss': k - i - ss. One code for each sound.",
-        "hint": "Say the word, say each sound, then write a letter for each sound."
+        "explanation": "The word is kiss.",
+        "hint": "Say the word. Say each sound. Then choose a letter for each sound."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -1499,13 +1829,26 @@
         "writing.spelling"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L02-02",
       "x_phase": "assessment",
       "x_objective_ids": [
         "L02-02.O3"
       ],
-      "x_instructions": "Listen. Type the word you hear.",
+      "x_instructions": "Listen. Spell the word you hear.",
+      "x_say": "Listen. Spell the word you hear.",
+      "x_say_vi": "Nghe rồi đánh vần từ con nghe được.",
+      "x_interaction": "spell",
+      "x_target": null,
+      "x_answer_word": "kiss",
+      "x_audio": {
+        "say": "AUD-SY-1a46b00516",
+        "stimulus": [
+          "AUD-WD-kiss"
+        ],
+        "explanation": "AUD-SY-5dc1ee9d5d",
+        "hint": "AUD-SY-ebec8d3284"
+      },
       "x_decodable_check": {
         "lesson_id": "L02-02",
         "texts": [
@@ -1521,13 +1864,13 @@
         "block_id": "BL-L02-02-10",
         "note": "Encoding practice"
       },
-      "x_case_sensitive": true,
+      "x_case_sensitive": false,
       "x_trim_whitespace": true
     },
     {
       "exercise_id": "EX-L02-02-22",
       "type": "single_choice",
-      "prompt": "Which word rhymes with duck?",
+      "prompt": "Which word rhymes with this word?",
       "options": [
         {
           "id": "o1",
@@ -1546,10 +1889,10 @@
       "accepted_answers": null,
       "answer_key": "o1",
       "feedback": {
-        "correct": "Yes! 'luck' and 'duck' end with the same sounds (u-ck).",
+        "correct": "Yes! duck and luck end with the same sounds.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "'luck' and 'duck' end with the same sounds (u-ck).",
-        "hint": "Sound out each word."
+        "explanation": "duck and luck end with the same sounds.",
+        "hint": "Read each word. Listen to the end of the word."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -1563,16 +1906,33 @@
       },
       "skill_tags": [
         "phonics.gpc",
-        "decoding.word_reading"
+        "decoding.word_reading",
+        "phonemic.awareness"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L02-02",
       "x_phase": "assessment",
       "x_objective_ids": [
         "L02-02.O2"
       ],
       "x_instructions": "Read each word. Tap the right word.",
+      "x_say": "Which word rhymes with this word?",
+      "x_say_vi": "Từ nào cùng vần với từ này?",
+      "x_interaction": "pick",
+      "x_target": {
+        "kind": "word",
+        "text": "duck"
+      },
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-b168c97547",
+        "stimulus": [
+          "AUD-WD-duck"
+        ],
+        "explanation": "AUD-SY-c852150dc5",
+        "hint": "AUD-SY-872f730f70"
+      },
       "x_decodable_check": {
         "lesson_id": "L02-02",
         "texts": [
@@ -1582,8 +1942,10 @@
           "duck"
         ]
       },
-      "x_asset_refs": [],
-      "x_requires_audio": false,
+      "x_asset_refs": [
+        "AUD-WD-duck"
+      ],
+      "x_requires_audio": true,
       "x_remediation": {
         "lesson_id": "L02-02",
         "block_id": "BL-L02-02-10",
@@ -1600,7 +1962,7 @@
     {
       "exercise_id": "EX-L02-02-23",
       "type": "single_choice",
-      "prompt": "How many sounds are in the word: sock",
+      "prompt": "How many sounds are in this word?",
       "options": [
         {
           "id": "o1",
@@ -1619,10 +1981,10 @@
       "accepted_answers": null,
       "answer_key": "o2",
       "feedback": {
-        "correct": "Yes! 'sock' has 3 sounds: s - o - ck. A digraph is ONE sound.",
+        "correct": "Yes! The word sock has three sounds. Two letters can make one sound.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "'sock' has 3 sounds: s - o - ck. A digraph is ONE sound.",
-        "hint": "Tap one finger for each sound. Two letters that make one sound are ONE tap."
+        "explanation": "The word sock has three sounds. Two letters can make one sound.",
+        "hint": "Tap one finger for each sound. Two letters that make one sound are one tap."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -1638,21 +2000,39 @@
         "phonics.segmenting"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L02-02",
       "x_phase": "assessment",
       "x_objective_ids": [
         "L02-02.O3"
       ],
-      "x_instructions": "Tap one answer.",
+      "x_instructions": "Count the sounds in this word.",
+      "x_say": "How many sounds are in this word?",
+      "x_say_vi": "Từ này có mấy âm?",
+      "x_interaction": "count_sounds",
+      "x_target": {
+        "kind": "word",
+        "text": "sock"
+      },
+      "x_answer_word": "sock",
+      "x_audio": {
+        "say": "AUD-SY-e37d0f45e7",
+        "stimulus": [
+          "AUD-WD-sock"
+        ],
+        "explanation": "AUD-SY-19f2d8a26d",
+        "hint": "AUD-SY-98962503ab"
+      },
       "x_decodable_check": {
         "lesson_id": "L02-02",
         "texts": [
           "sock"
         ]
       },
-      "x_asset_refs": [],
-      "x_requires_audio": false,
+      "x_asset_refs": [
+        "AUD-WD-sock"
+      ],
+      "x_requires_audio": true,
       "x_remediation": {
         "lesson_id": "L02-02",
         "block_id": "BL-L02-02-03",
@@ -1670,7 +2050,7 @@
     {
       "exercise_id": "EX-L02-02-24",
       "type": "multiple_select",
-      "prompt": "Tap ALL the words that have the letters ll.",
+      "prompt": "Tap ALL the words that have these letters.",
       "options": [
         {
           "id": "o1",
@@ -1696,9 +2076,9 @@
         "o3"
       ],
       "feedback": {
-        "correct": "Yes! 'bell' has the letters ll; 'hill' has the letters ll.",
+        "correct": "Yes! Bell has the letters ll. hill has the letters ll.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "'bell' has the letters ll; 'hill' has the letters ll.",
+        "explanation": "Bell has the letters ll. hill has the letters ll.",
         "hint": "Sound out each word."
       },
       "scoring": {
@@ -1716,13 +2096,27 @@
         "decoding.word_reading"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L02-02",
       "x_phase": "assessment",
       "x_objective_ids": [
         "L02-02.O1"
       ],
       "x_instructions": "Read each word. Tap ALL the right words.",
+      "x_say": "Tap ALL the words that have these letters.",
+      "x_say_vi": "Chạm vào TẤT CẢ các từ có các chữ này.",
+      "x_interaction": "pick_many",
+      "x_target": {
+        "kind": "grapheme",
+        "text": "ll"
+      },
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-5b33ee16c1",
+        "stimulus": [],
+        "explanation": "AUD-SY-83ef0c4853",
+        "hint": "AUD-SY-e15f08ba4a"
+      },
       "x_decodable_check": {
         "lesson_id": "L02-02",
         "texts": [

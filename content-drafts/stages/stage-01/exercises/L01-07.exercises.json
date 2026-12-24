@@ -1,6 +1,6 @@
 {
   "lesson_id": "L01-07",
-  "content_version": "0.1.0-draft",
+  "content_version": "0.2.0-draft",
   "exercises": [
     {
       "exercise_id": "EX-L01-07-01",
@@ -24,9 +24,9 @@
       "accepted_answers": null,
       "answer_key": "o2",
       "feedback": {
-        "correct": "Yes! 'we' is a tricky word: learn it by heart.",
+        "correct": "Yes! You heard we. It is a tricky word: learn it by heart.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "'we' is a tricky word: learn it by heart."
+        "explanation": "You heard we. It is a tricky word: learn it by heart."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -42,13 +42,26 @@
         "decoding.tricky_words"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-07",
       "x_phase": "review",
       "x_objective_ids": [
         "L01-07.O4"
       ],
       "x_instructions": "Listen. Tap the word you hear.",
+      "x_say": "Listen. Tap the word you hear.",
+      "x_say_vi": "Nghe rồi chạm vào từ con nghe được.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": "we",
+      "x_audio": {
+        "say": "AUD-SY-3848342fc9",
+        "stimulus": [
+          "AUD-WD-we"
+        ],
+        "explanation": "AUD-SY-25c00e26c8",
+        "hint": null
+      },
       "x_decodable_check": {
         "lesson_id": "L01-07",
         "texts": [
@@ -70,7 +83,7 @@
     {
       "exercise_id": "EX-L01-07-02",
       "type": "multiple_select",
-      "prompt": "Tap ALL the words that end with the letter x.",
+      "prompt": "Tap ALL the words that end with this letter.",
       "options": [
         {
           "id": "o1",
@@ -96,9 +109,9 @@
         "o2"
       ],
       "feedback": {
-        "correct": "Yes! 'box' ends with the letter x; 'fix' ends with the letter x.",
+        "correct": "Yes! Box ends with the letter x. fix ends with the letter x.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "'box' ends with the letter x; 'fix' ends with the letter x.",
+        "explanation": "Box ends with the letter x. fix ends with the letter x.",
         "hint": "Sound out each word."
       },
       "scoring": {
@@ -116,13 +129,27 @@
         "decoding.word_reading"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-07",
       "x_phase": "review",
       "x_objective_ids": [
         "L01-07.O3"
       ],
       "x_instructions": "Read each word. Tap ALL the right words.",
+      "x_say": "Tap ALL the words that end with this letter.",
+      "x_say_vi": "Chạm vào TẤT CẢ các từ kết thúc bằng chữ này.",
+      "x_interaction": "pick_many",
+      "x_target": {
+        "kind": "grapheme",
+        "text": "x"
+      },
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-c5f11552e2",
+        "stimulus": [],
+        "explanation": "AUD-SY-cd63ca6e56",
+        "hint": "AUD-SY-e15f08ba4a"
+      },
       "x_decodable_check": {
         "lesson_id": "L01-07",
         "texts": [
@@ -177,10 +204,10 @@
         "o2"
       ],
       "feedback": {
-        "correct": "Yes! Both s and z can make the sound /z/. You will see s in 'is' and z in 'zip'.",
+        "correct": "Yes! The letters s and z can both make this sound: is, zip.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "Both s and z can make the sound /z/. You will see s in 'is' and z in 'zip'.",
-        "hint": "Two letters make this sound."
+        "explanation": "The letters s and z can both make this sound: is, zip.",
+        "hint": "Two of these letters make this sound."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -196,13 +223,26 @@
         "phonics.gpc"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-07",
       "x_phase": "guided",
       "x_objective_ids": [
         "L01-07.O1"
       ],
       "x_instructions": "Listen. Tap ALL the letters that can make this sound.",
+      "x_say": "Which letters can make this sound?",
+      "x_say_vi": "Những chữ nào đọc được âm này? (chọn tất cả)",
+      "x_interaction": "pick_many",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-6bcbf3f2a0",
+        "stimulus": [
+          "AUD-PH-z"
+        ],
+        "explanation": "AUD-SY-ce03c086bc",
+        "hint": "AUD-SY-b89a4183cf"
+      },
       "x_decodable_check": {
         "lesson_id": "L01-07",
         "texts": [],
@@ -214,7 +254,7 @@
         ]
       },
       "x_asset_refs": [
-        "AUD-PH-s-z"
+        "AUD-PH-z"
       ],
       "x_requires_audio": true,
       "x_remediation": {
@@ -245,9 +285,9 @@
       "accepted_answers": null,
       "answer_key": "o1",
       "feedback": {
-        "correct": "Yes! You heard 'is': the letter s says /z/ at the end.",
+        "correct": "Yes! You heard is. The letter s says its second sound at the end.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "You heard 'is': the letter s says /z/ at the end."
+        "explanation": "You heard is. The letter s says its second sound at the end."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -263,13 +303,26 @@
         "decoding.word_reading"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-07",
       "x_phase": "guided",
       "x_objective_ids": [
         "L01-07.O1"
       ],
       "x_instructions": "Listen. Tap the word you hear.",
+      "x_say": "Listen. Tap the word you hear.",
+      "x_say_vi": "Nghe rồi chạm vào từ con nghe được.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": "is",
+      "x_audio": {
+        "say": "AUD-SY-3848342fc9",
+        "stimulus": [
+          "AUD-WD-is"
+        ],
+        "explanation": "AUD-SY-673279cafd",
+        "hint": null
+      },
       "x_decodable_check": {
         "lesson_id": "L01-07",
         "texts": [
@@ -291,7 +344,7 @@
     {
       "exercise_id": "EX-L01-07-05",
       "type": "ordering",
-      "prompt": "Build the word: his",
+      "prompt": "Build the word you hear.",
       "options": null,
       "items": [
         {
@@ -314,9 +367,9 @@
         "i1"
       ],
       "feedback": {
-        "correct": "Yes! The word 'his' has 3 sounds: h - i - s.",
+        "correct": "Yes! The word is his. It has 3 sounds.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "The word 'his' has 3 sounds: h - i - s.",
+        "explanation": "The word is his. It has 3 sounds.",
         "hint": "Say the word slowly. Which sound do you hear first?"
       },
       "scoring": {
@@ -334,13 +387,26 @@
         "phonics.encoding"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-07",
       "x_phase": "guided",
       "x_objective_ids": [
         "L01-07.O1"
       ],
-      "x_instructions": "Put the letters in order to build the word.",
+      "x_instructions": "Listen. Build the word you hear.",
+      "x_say": "Listen. Build the word you hear.",
+      "x_say_vi": "Nghe từ rồi ghép các chữ thành từ đó.",
+      "x_interaction": "build",
+      "x_target": null,
+      "x_answer_word": "his",
+      "x_audio": {
+        "say": "AUD-SY-7f760b404e",
+        "stimulus": [
+          "AUD-WD-his"
+        ],
+        "explanation": "AUD-SY-f21a6dd727",
+        "hint": "AUD-SY-6382cc37f7"
+      },
       "x_decodable_check": {
         "lesson_id": "L01-07",
         "texts": [
@@ -352,8 +418,10 @@
           "s"
         ]
       },
-      "x_asset_refs": [],
-      "x_requires_audio": false,
+      "x_asset_refs": [
+        "AUD-WD-his"
+      ],
+      "x_requires_audio": true,
       "x_remediation": {
         "lesson_id": "L01-07",
         "block_id": "BL-L01-07-06",
@@ -363,16 +431,16 @@
     {
       "exercise_id": "EX-L01-07-06",
       "type": "ordering",
-      "prompt": "Build the word: has",
+      "prompt": "Build the word you hear.",
       "options": null,
       "items": [
         {
           "id": "i1",
-          "text": "h"
+          "text": "s"
         },
         {
           "id": "i2",
-          "text": "s"
+          "text": "h"
         },
         {
           "id": "i3",
@@ -381,14 +449,14 @@
       ],
       "accepted_answers": null,
       "answer_key": [
-        "i1",
+        "i2",
         "i3",
-        "i2"
+        "i1"
       ],
       "feedback": {
-        "correct": "Yes! The word 'has' has 3 sounds: h - a - s.",
+        "correct": "Yes! The word is has. It has 3 sounds.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "The word 'has' has 3 sounds: h - a - s.",
+        "explanation": "The word is has. It has 3 sounds.",
         "hint": "Say the word slowly. Which sound do you hear first?"
       },
       "scoring": {
@@ -406,13 +474,26 @@
         "phonics.encoding"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-07",
       "x_phase": "guided",
       "x_objective_ids": [
         "L01-07.O1"
       ],
-      "x_instructions": "Put the letters in order to build the word.",
+      "x_instructions": "Listen. Build the word you hear.",
+      "x_say": "Listen. Build the word you hear.",
+      "x_say_vi": "Nghe từ rồi ghép các chữ thành từ đó.",
+      "x_interaction": "build",
+      "x_target": null,
+      "x_answer_word": "has",
+      "x_audio": {
+        "say": "AUD-SY-7f760b404e",
+        "stimulus": [
+          "AUD-WD-has"
+        ],
+        "explanation": "AUD-SY-fbc08538e8",
+        "hint": "AUD-SY-6382cc37f7"
+      },
       "x_decodable_check": {
         "lesson_id": "L01-07",
         "texts": [
@@ -424,8 +505,10 @@
           "s"
         ]
       },
-      "x_asset_refs": [],
-      "x_requires_audio": false,
+      "x_asset_refs": [
+        "AUD-WD-has"
+      ],
+      "x_requires_audio": true,
       "x_remediation": {
         "lesson_id": "L01-07",
         "block_id": "BL-L01-07-06",
@@ -483,13 +566,24 @@
         "reading.sentence"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-07",
       "x_phase": "guided",
       "x_objective_ids": [
         "L01-07.O4"
       ],
-      "x_instructions": "Tap the words in order to make a sentence.",
+      "x_instructions": "Put the words in order to make a sentence.",
+      "x_say": "Put the words in order to make a sentence.",
+      "x_say_vi": "Xếp các từ thành một câu.",
+      "x_interaction": "build_sentence",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-522f111237",
+        "stimulus": [],
+        "explanation": "AUD-SY-40a22ed03f",
+        "hint": "AUD-SY-ad6729fa28"
+      },
       "x_decodable_check": {
         "lesson_id": "L01-07",
         "texts": [
@@ -507,7 +601,7 @@
     {
       "exercise_id": "EX-L01-07-08",
       "type": "multiple_select",
-      "prompt": "Tap ALL the words that end with the sound /z/.",
+      "prompt": "Tap ALL the words that end with this sound.",
       "options": [
         {
           "id": "o1",
@@ -542,9 +636,9 @@
         "o3"
       ],
       "feedback": {
-        "correct": "Yes! 'is' ends with s, which says /z/; 'has' ends with s, which says /z/; 'his' ends with s, which says /z/.",
+        "correct": "Yes! Is ends with s, and here it says its buzzing sound. has ends with s, and here it says its buzzing sound. his ends with s, and here it says its buzzing sound.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "'is' ends with s, which says /z/; 'has' ends with s, which says /z/; 'his' ends with s, which says /z/.",
+        "explanation": "Is ends with s, and here it says its buzzing sound. has ends with s, and here it says its buzzing sound. his ends with s, and here it says its buzzing sound.",
         "hint": "Sound out each word."
       },
       "scoring": {
@@ -559,16 +653,30 @@
       },
       "skill_tags": [
         "phonics.gpc",
-        "decoding.word_reading"
+        "decoding.word_reading",
+        "phonemic.awareness"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-07",
       "x_phase": "independent",
       "x_objective_ids": [
         "L01-07.O1"
       ],
       "x_instructions": "Read each word. Tap ALL the right words.",
+      "x_say": "Tap ALL the words that end with this sound.",
+      "x_say_vi": "Chạm vào TẤT CẢ các từ kết thúc bằng âm này.",
+      "x_interaction": "pick_many",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-0625780479",
+        "stimulus": [
+          "AUD-PH-z"
+        ],
+        "explanation": "AUD-SY-bd32d23fb2",
+        "hint": "AUD-SY-e15f08ba4a"
+      },
       "x_decodable_check": {
         "lesson_id": "L01-07",
         "texts": [
@@ -580,8 +688,10 @@
           "us"
         ]
       },
-      "x_asset_refs": [],
-      "x_requires_audio": false,
+      "x_asset_refs": [
+        "AUD-PH-z"
+      ],
+      "x_requires_audio": true,
       "x_remediation": {
         "lesson_id": "L01-07",
         "block_id": "BL-L01-07-06",
@@ -600,7 +710,7 @@
     {
       "exercise_id": "EX-L01-07-09",
       "type": "single_choice",
-      "prompt": "Which word rhymes with his?",
+      "prompt": "Which word rhymes with this word?",
       "options": [
         {
           "id": "o1",
@@ -619,10 +729,10 @@
       "accepted_answers": null,
       "answer_key": "o1",
       "feedback": {
-        "correct": "Yes! 'is' and 'his' end with the same sounds (i-s).",
+        "correct": "Yes! his and is end with the same sounds. The letter s says its buzzing sound in both.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "'is' and 'his' end with the same sounds (i-s).",
-        "hint": "Sound out each word."
+        "explanation": "his and is end with the same sounds. The letter s says its buzzing sound in both.",
+        "hint": "Read each word. Listen to the end of the word."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -636,16 +746,33 @@
       },
       "skill_tags": [
         "phonics.gpc",
-        "decoding.word_reading"
+        "decoding.word_reading",
+        "phonemic.awareness"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-07",
       "x_phase": "independent",
       "x_objective_ids": [
         "L01-07.O1"
       ],
       "x_instructions": "Read each word. Tap the right word.",
+      "x_say": "Which word rhymes with this word?",
+      "x_say_vi": "Từ nào cùng vần với từ này?",
+      "x_interaction": "pick",
+      "x_target": {
+        "kind": "word",
+        "text": "his"
+      },
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-b168c97547",
+        "stimulus": [
+          "AUD-WD-his"
+        ],
+        "explanation": "AUD-SY-ceaf6aa1d7",
+        "hint": "AUD-SY-872f730f70"
+      },
       "x_decodable_check": {
         "lesson_id": "L01-07",
         "texts": [
@@ -655,8 +782,10 @@
           "his"
         ]
       },
-      "x_asset_refs": [],
-      "x_requires_audio": false,
+      "x_asset_refs": [
+        "AUD-WD-his"
+      ],
+      "x_requires_audio": true,
       "x_remediation": {
         "lesson_id": "L01-07",
         "block_id": "BL-L01-07-06",
@@ -712,7 +841,7 @@
         "comprehension.vocabulary"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-07",
       "x_phase": "independent",
       "x_objective_ids": [
@@ -720,6 +849,20 @@
         "L01-07.O3"
       ],
       "x_instructions": "Read the sentence. Tap the word that fits.",
+      "x_say": "Read the sentence. Tap the word that fits.",
+      "x_say_vi": "Đọc câu. Chạm vào từ điền vào cho hợp nghĩa.",
+      "x_interaction": "pick",
+      "x_target": {
+        "kind": "line",
+        "text": "The pig is ___."
+      },
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-514b16d713",
+        "stimulus": [],
+        "explanation": "AUD-SY-72df89ef1a",
+        "hint": "AUD-SY-a4e8d6cbe7"
+      },
       "x_decodable_check": {
         "lesson_id": "L01-07",
         "texts": [
@@ -758,9 +901,9 @@
       "accepted_answers": null,
       "answer_key": "o2",
       "feedback": {
-        "correct": "Yes! Rex is a dog. 'a dig' and 'a dug' do not make sense here.",
+        "correct": "Yes! Rex is a dog.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "Rex is a dog. 'a dig' and 'a dug' do not make sense here.",
+        "explanation": "Rex is a dog.",
         "hint": "Read the sentence with each word. Which one makes sense?"
       },
       "scoring": {
@@ -778,7 +921,7 @@
         "comprehension.vocabulary"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-07",
       "x_phase": "independent",
       "x_objective_ids": [
@@ -786,6 +929,20 @@
         "L01-07.O3"
       ],
       "x_instructions": "Read the sentence. Tap the word that fits.",
+      "x_say": "Read the sentence. Tap the word that fits.",
+      "x_say_vi": "Đọc câu. Chạm vào từ điền vào cho hợp nghĩa.",
+      "x_interaction": "pick",
+      "x_target": {
+        "kind": "line",
+        "text": "Rex is a ___."
+      },
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-514b16d713",
+        "stimulus": [],
+        "explanation": "AUD-SY-453bfe7b41",
+        "hint": "AUD-SY-a4e8d6cbe7"
+      },
       "x_decodable_check": {
         "lesson_id": "L01-07",
         "texts": [
@@ -824,9 +981,9 @@
       "accepted_answers": null,
       "answer_key": "o3",
       "feedback": {
-        "correct": "Yes! 'was' is a tricky word: learn it by heart.",
+        "correct": "Yes! You heard was. It is a tricky word: learn it by heart.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "'was' is a tricky word: learn it by heart."
+        "explanation": "You heard was. It is a tricky word: learn it by heart."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -842,13 +999,26 @@
         "decoding.tricky_words"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-07",
       "x_phase": "independent",
       "x_objective_ids": [
         "L01-07.O2"
       ],
       "x_instructions": "Listen. Tap the word you hear.",
+      "x_say": "Listen. Tap the word you hear.",
+      "x_say_vi": "Nghe rồi chạm vào từ con nghe được.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": "was",
+      "x_audio": {
+        "say": "AUD-SY-3848342fc9",
+        "stimulus": [
+          "AUD-WD-was"
+        ],
+        "explanation": "AUD-SY-e285eade30",
+        "hint": null
+      },
       "x_decodable_check": {
         "lesson_id": "L01-07",
         "texts": [
@@ -870,7 +1040,7 @@
     {
       "exercise_id": "EX-L01-07-13",
       "type": "fill_in",
-      "prompt": "Type the word.",
+      "prompt": "Spell the word.",
       "options": null,
       "items": null,
       "accepted_answers": [
@@ -878,10 +1048,10 @@
       ],
       "answer_key": "his",
       "feedback": {
-        "correct": "Yes! The word is 'his': h - i - s. One code for each sound.",
+        "correct": "Yes! The word is his.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "The word is 'his': h - i - s. One code for each sound.",
-        "hint": "Say the word, say each sound, then write a letter for each sound."
+        "explanation": "The word is his.",
+        "hint": "Say the word. Say each sound. Then choose a letter for each sound."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -898,13 +1068,26 @@
         "writing.spelling"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-07",
       "x_phase": "independent",
       "x_objective_ids": [
         "L01-07.O4"
       ],
-      "x_instructions": "Listen. Type the word you hear.",
+      "x_instructions": "Listen. Spell the word you hear.",
+      "x_say": "Listen. Spell the word you hear.",
+      "x_say_vi": "Nghe rồi đánh vần từ con nghe được.",
+      "x_interaction": "spell",
+      "x_target": null,
+      "x_answer_word": "his",
+      "x_audio": {
+        "say": "AUD-SY-1a46b00516",
+        "stimulus": [
+          "AUD-WD-his"
+        ],
+        "explanation": "AUD-SY-7270b765c4",
+        "hint": "AUD-SY-ebec8d3284"
+      },
       "x_decodable_check": {
         "lesson_id": "L01-07",
         "texts": [
@@ -920,13 +1103,13 @@
         "block_id": "BL-L01-07-06",
         "note": "Encoding practice"
       },
-      "x_case_sensitive": true,
+      "x_case_sensitive": false,
       "x_trim_whitespace": true
     },
     {
       "exercise_id": "EX-L01-07-14",
       "type": "fill_in",
-      "prompt": "Type the sentence.",
+      "prompt": "Write the sentence.",
       "options": null,
       "items": null,
       "accepted_answers": [
@@ -954,13 +1137,26 @@
         "writing.sentence"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-07",
       "x_phase": "independent",
       "x_objective_ids": [
         "L01-07.O4"
       ],
-      "x_instructions": "Listen. Type the sentence you hear. Start with a capital letter and end with a mark.",
+      "x_instructions": "Listen. Write the sentence you hear. Start with a capital letter and end with a mark.",
+      "x_say": "Listen. Write the sentence you hear. Start with a capital letter and end with a mark.",
+      "x_say_vi": "Nghe rồi viết câu con nghe được. Đầu câu viết hoa, cuối câu có dấu.",
+      "x_interaction": "write_sentence",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-7a2782db91",
+        "stimulus": [
+          "AUD-SN-rex-has-a-bed"
+        ],
+        "explanation": "AUD-SY-5ea04a9d92",
+        "hint": "AUD-SY-5eb75fba4e"
+      },
       "x_decodable_check": {
         "lesson_id": "L01-07",
         "texts": [
@@ -968,7 +1164,7 @@
         ]
       },
       "x_asset_refs": [
-        "AUD-SN-L01-07-01"
+        "AUD-SN-rex-has-a-bed"
       ],
       "x_requires_audio": true,
       "x_remediation": {
@@ -976,7 +1172,7 @@
         "block_id": "BL-L01-07-04",
         "note": "Sentence dictation"
       },
-      "x_case_sensitive": true,
+      "x_case_sensitive": false,
       "x_trim_whitespace": true
     },
     {
@@ -988,6 +1184,7 @@
         {
           "question_id": "q1",
           "prompt": "What is the dog's name?",
+          "x_prompt_vi": "Con chó tên gì?",
           "options": [
             {
               "id": "o1",
@@ -1002,11 +1199,16 @@
               "text": "Tom"
             }
           ],
-          "feedback": "The story says the dog is Rex."
+          "feedback": "The story says the dog is Rex.",
+          "x_audio": {
+            "say": "AUD-SY-ba82c61424",
+            "explanation": "AUD-SY-ea13780ce5"
+          }
         },
         {
           "question_id": "q2",
           "prompt": "What did Rex do in the mud?",
+          "x_prompt_vi": "Rex làm gì trong bùn?",
           "options": [
             {
               "id": "o1",
@@ -1021,11 +1223,16 @@
               "text": "dug and dug"
             }
           ],
-          "feedback": "The story says Rex dug and dug."
+          "feedback": "The story says Rex dug and dug.",
+          "x_audio": {
+            "say": "AUD-SY-5ea35f7c92",
+            "explanation": "AUD-SY-0e648eeb05"
+          }
         },
         {
           "question_id": "q3",
           "prompt": "Why is Tom mad?",
+          "x_prompt_vi": "Vì sao Tom giận?",
           "options": [
             {
               "id": "o1",
@@ -1040,11 +1247,16 @@
               "text": "The mud is on Rex."
             }
           ],
-          "feedback": "The story says the mud is on Rex, and then Tom is mad."
+          "feedback": "The story says the mud is on Rex, and then Tom is mad.",
+          "x_audio": {
+            "say": "AUD-SY-e2013835a2",
+            "explanation": "AUD-SY-6f1d12bf41"
+          }
         },
         {
           "question_id": "q4",
           "prompt": "Where did Tom get Rex?",
+          "x_prompt_vi": "Tom cho Rex vào đâu?",
           "options": [
             {
               "id": "o1",
@@ -1059,7 +1271,11 @@
               "text": "in the van"
             }
           ],
-          "feedback": "The story says Tom got Rex in the tub."
+          "feedback": "The story says Tom got Rex in the tub.",
+          "x_audio": {
+            "say": "AUD-SY-90d31fc5cf",
+            "explanation": "AUD-SY-80fde6febe"
+          }
         }
       ],
       "accepted_answers": null,
@@ -1089,13 +1305,24 @@
         "comprehension.literal"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-07",
       "x_phase": "reading",
       "x_objective_ids": [
         "L01-07.O3"
       ],
       "x_instructions": "Read the story. Tap the answers.",
+      "x_say": "Read the text first. Then listen to each question.",
+      "x_say_vi": "Đọc bài trước, rồi nghe từng câu hỏi.",
+      "x_interaction": "passage",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-9982e9eb78",
+        "stimulus": [],
+        "explanation": "AUD-SY-ec5ba9d0ce",
+        "hint": null
+      },
       "x_decodable_check": {
         "lesson_id": "L01-07",
         "texts": []
@@ -1154,13 +1381,24 @@
         "comprehension.sequencing"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-07",
       "x_phase": "reading",
       "x_objective_ids": [
         "L01-07.O3"
       ],
       "x_instructions": "Tap the sentences in the order they happened in the story.",
+      "x_say": "Tap the sentences in the order they happened in the story.",
+      "x_say_vi": "Xếp các câu theo đúng thứ tự trong truyện.",
+      "x_interaction": "build",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-9c41901b55",
+        "stimulus": [],
+        "explanation": "AUD-SY-689641808b",
+        "hint": "AUD-SY-a3b8935b95"
+      },
       "x_decodable_check": {
         "lesson_id": "L01-07",
         "texts": [
@@ -1180,9 +1418,14 @@
     {
       "exercise_id": "EX-L01-07-17",
       "type": "short_written_response",
-      "prompt": "Write this sentence: Tom has a dog.",
+      "prompt": "Listen and write the sentence. It has 4 words.",
       "options": null,
-      "items": null,
+      "items": [
+        {
+          "text": "Tom has a dog.",
+          "audio": "AUD-SN-tom-has-a-dog"
+        }
+      ],
       "accepted_answers": null,
       "answer_key": {
         "type": "rubric",
@@ -1209,21 +1452,36 @@
         "writing.sentence"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-07",
       "x_phase": "writing",
       "x_objective_ids": [
         "L01-07.O4"
       ],
-      "x_instructions": "Do this on paper. Listen to the sentence, then write it. Check with the list.",
+      "x_instructions": "Listen to the sentence. Then write it.",
+      "x_say": "Listen to the sentence. Then write it.",
+      "x_say_vi": "Nghe câu rồi viết.",
+      "x_interaction": "write",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-cd4ffc06a3",
+        "stimulus": [
+          "AUD-SN-tom-has-a-dog"
+        ],
+        "explanation": null,
+        "hint": null
+      },
       "x_decodable_check": {
         "lesson_id": "L01-07",
         "texts": [
           "Tom has a dog."
         ]
       },
-      "x_asset_refs": [],
-      "x_requires_audio": false,
+      "x_asset_refs": [
+        "AUD-SN-tom-has-a-dog"
+      ],
+      "x_requires_audio": true,
       "x_remediation": {
         "lesson_id": "L01-07",
         "block_id": "BL-L01-07-04",
@@ -1239,12 +1497,17 @@
       ],
       "x_correction_guidance": "Say the sentence, count the words on your fingers, then write one word at a time with a finger space between words.",
       "x_response_mode": "on_paper_then_self_check",
-      "x_engine_note": "short_written_response is NOT implemented by the app under default B1"
+      "x_write_mode": "dictate_sentence",
+      "x_word_bank": null,
+      "x_engine_note": "recorded as an attempt without right/wrong or score; checked by an adult or by the learner with the rubric",
+      "x_capital_models": [
+        "T"
+      ]
     },
     {
       "exercise_id": "EX-L01-07-18",
       "type": "short_written_response",
-      "prompt": "Write ONE sentence about Rex using these words: Rex, has, a, bed. You can use them in any order that makes sense.",
+      "prompt": "Write ONE sentence of your own about Rex. The words in the box can help you.",
       "options": null,
       "items": null,
       "accepted_answers": null,
@@ -1272,17 +1535,48 @@
         "writing.sentence"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-07",
       "x_phase": "writing",
       "x_objective_ids": [
         "L01-07.O4"
       ],
-      "x_instructions": "Do this on paper. Check with the list.",
+      "x_instructions": "Write your own sentence about Rex. Say it first. Then write it.",
+      "x_say": "Write your own sentence about Rex. Say it first. Then write it.",
+      "x_say_vi": "Viết một câu của riêng con về Rex. Nói thành lời trước, rồi viết.",
+      "x_interaction": "write",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-95fab91fa0",
+        "stimulus": [],
+        "explanation": null,
+        "hint": null
+      },
       "x_decodable_check": {
         "lesson_id": "L01-07",
         "texts": [
-          "Rex has a bed."
+          "Rex is wet.",
+          "Rex can dig in the mud.",
+          "The dog has a big bed.",
+          "Tom",
+          "Rex",
+          "a",
+          "the",
+          "dog",
+          "bed",
+          "mud",
+          "tub",
+          "rug",
+          "wet",
+          "big",
+          "is",
+          "has",
+          "sat",
+          "can",
+          "in",
+          "on",
+          "dig"
         ]
       },
       "x_asset_refs": [],
@@ -1293,7 +1587,9 @@
         "note": ""
       },
       "x_model_responses": [
-        "Rex has a bed."
+        "Rex is wet.",
+        "Rex can dig in the mud.",
+        "The dog has a big bed."
       ],
       "x_common_errors": [
         "Words in the wrong order",
@@ -1301,7 +1597,28 @@
       ],
       "x_correction_guidance": "Read the sentence aloud. Does it sound right? Then check the capital letter, spaces and end mark.",
       "x_response_mode": "on_paper_then_self_check",
-      "x_engine_note": "short_written_response is NOT implemented by the app under default B1"
+      "x_write_mode": "own_sentence",
+      "x_word_bank": [
+        "Tom",
+        "Rex",
+        "a",
+        "the",
+        "dog",
+        "bed",
+        "mud",
+        "tub",
+        "rug",
+        "wet",
+        "big",
+        "is",
+        "has",
+        "sat",
+        "can",
+        "in",
+        "on",
+        "dig"
+      ],
+      "x_engine_note": "recorded as an attempt without right/wrong or score; checked by an adult or by the learner with the rubric"
     },
     {
       "exercise_id": "EX-L01-07-19",
@@ -1325,9 +1642,9 @@
       "accepted_answers": null,
       "answer_key": "o1",
       "feedback": {
-        "correct": "Yes! You heard 'vet'. Say each sound in your head and check each letter.",
+        "correct": "Yes! You heard vet. Look at each letter and say its sound.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "You heard 'vet'. Say each sound in your head and check each letter.",
+        "explanation": "You heard vet. Look at each letter and say its sound.",
         "hint": "Sound out each word and compare."
       },
       "scoring": {
@@ -1345,13 +1662,26 @@
         "phonemic.awareness"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-07",
       "x_phase": "assessment",
       "x_objective_ids": [
         "L01-07.O1"
       ],
       "x_instructions": "Listen. Tap the word you hear.",
+      "x_say": "Listen. Tap the word you hear.",
+      "x_say_vi": "Nghe rồi chạm vào từ con nghe được.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": "vet",
+      "x_audio": {
+        "say": "AUD-SY-3848342fc9",
+        "stimulus": [
+          "AUD-WD-vet"
+        ],
+        "explanation": "AUD-SY-4669937795",
+        "hint": "AUD-SY-860e3598a2"
+      },
       "x_decodable_check": {
         "lesson_id": "L01-07",
         "texts": [
@@ -1373,7 +1703,7 @@
     {
       "exercise_id": "EX-L01-07-20",
       "type": "single_choice",
-      "prompt": "Which word ends with the sound /z/?",
+      "prompt": "Which word ends with this sound?",
       "options": [
         {
           "id": "o1",
@@ -1392,9 +1722,9 @@
       "accepted_answers": null,
       "answer_key": "o1",
       "feedback": {
-        "correct": "Yes! 'has' ends with s, which says /z/.",
+        "correct": "Yes! Has ends with s, and here it says its buzzing sound.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "'has' ends with s, which says /z/.",
+        "explanation": "Has ends with s, and here it says its buzzing sound.",
         "hint": "Sound out each word."
       },
       "scoring": {
@@ -1409,16 +1739,30 @@
       },
       "skill_tags": [
         "phonics.gpc",
-        "decoding.word_reading"
+        "decoding.word_reading",
+        "phonemic.awareness"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-07",
       "x_phase": "assessment",
       "x_objective_ids": [
         "L01-07.O1"
       ],
       "x_instructions": "Read each word. Tap the right word.",
+      "x_say": "Which word ends with this sound?",
+      "x_say_vi": "Từ nào kết thúc bằng âm này?",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-b914c57a9a",
+        "stimulus": [
+          "AUD-PH-z"
+        ],
+        "explanation": "AUD-SY-6edf08857e",
+        "hint": "AUD-SY-e15f08ba4a"
+      },
       "x_decodable_check": {
         "lesson_id": "L01-07",
         "texts": [
@@ -1427,8 +1771,10 @@
           "yes"
         ]
       },
-      "x_asset_refs": [],
-      "x_requires_audio": false,
+      "x_asset_refs": [
+        "AUD-PH-z"
+      ],
+      "x_requires_audio": true,
       "x_remediation": {
         "lesson_id": "L01-07",
         "block_id": "BL-L01-07-06",
@@ -1445,7 +1791,7 @@
     {
       "exercise_id": "EX-L01-07-21",
       "type": "fill_in",
-      "prompt": "Type the word.",
+      "prompt": "Spell the word.",
       "options": null,
       "items": null,
       "accepted_answers": [
@@ -1453,10 +1799,10 @@
       ],
       "answer_key": "fix",
       "feedback": {
-        "correct": "Yes! The word is 'fix': f - i - x. One code for each sound.",
+        "correct": "Yes! The word is fix.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "The word is 'fix': f - i - x. One code for each sound.",
-        "hint": "Say the word, say each sound, then write a letter for each sound."
+        "explanation": "The word is fix.",
+        "hint": "Say the word. Say each sound. Then choose a letter for each sound."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -1473,13 +1819,26 @@
         "writing.spelling"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-07",
       "x_phase": "assessment",
       "x_objective_ids": [
         "L01-07.O5"
       ],
-      "x_instructions": "Listen. Type the word you hear.",
+      "x_instructions": "Listen. Spell the word you hear.",
+      "x_say": "Listen. Spell the word you hear.",
+      "x_say_vi": "Nghe rồi đánh vần từ con nghe được.",
+      "x_interaction": "spell",
+      "x_target": null,
+      "x_answer_word": "fix",
+      "x_audio": {
+        "say": "AUD-SY-1a46b00516",
+        "stimulus": [
+          "AUD-WD-fix"
+        ],
+        "explanation": "AUD-SY-9fee68fb2e",
+        "hint": "AUD-SY-ebec8d3284"
+      },
       "x_decodable_check": {
         "lesson_id": "L01-07",
         "texts": [
@@ -1495,13 +1854,13 @@
         "block_id": "BL-L01-07-06",
         "note": "Encoding practice"
       },
-      "x_case_sensitive": true,
+      "x_case_sensitive": false,
       "x_trim_whitespace": true
     },
     {
       "exercise_id": "EX-L01-07-22",
       "type": "fill_in",
-      "prompt": "Type the word.",
+      "prompt": "Spell the word.",
       "options": null,
       "items": null,
       "accepted_answers": [
@@ -1509,10 +1868,10 @@
       ],
       "answer_key": "pup",
       "feedback": {
-        "correct": "Yes! The word is 'pup': p - u - p. One code for each sound.",
+        "correct": "Yes! The word is pup.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "The word is 'pup': p - u - p. One code for each sound.",
-        "hint": "Say the word, say each sound, then write a letter for each sound."
+        "explanation": "The word is pup.",
+        "hint": "Say the word. Say each sound. Then choose a letter for each sound."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -1529,13 +1888,26 @@
         "writing.spelling"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-07",
       "x_phase": "assessment",
       "x_objective_ids": [
         "L01-07.O5"
       ],
-      "x_instructions": "Listen. Type the word you hear.",
+      "x_instructions": "Listen. Spell the word you hear.",
+      "x_say": "Listen. Spell the word you hear.",
+      "x_say_vi": "Nghe rồi đánh vần từ con nghe được.",
+      "x_interaction": "spell",
+      "x_target": null,
+      "x_answer_word": "pup",
+      "x_audio": {
+        "say": "AUD-SY-1a46b00516",
+        "stimulus": [
+          "AUD-WD-pup"
+        ],
+        "explanation": "AUD-SY-a4721fc497",
+        "hint": "AUD-SY-ebec8d3284"
+      },
       "x_decodable_check": {
         "lesson_id": "L01-07",
         "texts": [
@@ -1551,13 +1923,13 @@
         "block_id": "BL-L01-07-06",
         "note": "Encoding practice"
       },
-      "x_case_sensitive": true,
+      "x_case_sensitive": false,
       "x_trim_whitespace": true
     },
     {
       "exercise_id": "EX-L01-07-23",
       "type": "fill_in",
-      "prompt": "Type the sentence.",
+      "prompt": "Write the sentence.",
       "options": null,
       "items": null,
       "accepted_answers": [
@@ -1585,13 +1957,26 @@
         "writing.sentence"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-07",
       "x_phase": "assessment",
       "x_objective_ids": [
         "L01-07.O4"
       ],
-      "x_instructions": "Listen. Type the sentence you hear. Start with a capital letter and end with a mark.",
+      "x_instructions": "Listen. Write the sentence you hear. Start with a capital letter and end with a mark.",
+      "x_say": "Listen. Write the sentence you hear. Start with a capital letter and end with a mark.",
+      "x_say_vi": "Nghe rồi viết câu con nghe được. Đầu câu viết hoa, cuối câu có dấu.",
+      "x_interaction": "write_sentence",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-7a2782db91",
+        "stimulus": [
+          "AUD-SN-tom-was-mad"
+        ],
+        "explanation": "AUD-SY-8c057500ae",
+        "hint": "AUD-SY-5eb75fba4e"
+      },
       "x_decodable_check": {
         "lesson_id": "L01-07",
         "texts": [
@@ -1599,7 +1984,7 @@
         ]
       },
       "x_asset_refs": [
-        "AUD-SN-L01-07-02"
+        "AUD-SN-tom-was-mad"
       ],
       "x_requires_audio": true,
       "x_remediation": {
@@ -1607,7 +1992,7 @@
         "block_id": "BL-L01-07-04",
         "note": "Sentence dictation"
       },
-      "x_case_sensitive": true,
+      "x_case_sensitive": false,
       "x_trim_whitespace": true
     },
     {
@@ -1632,9 +2017,9 @@
       "accepted_answers": null,
       "answer_key": "o1",
       "feedback": {
-        "correct": "Yes! A dog can get in a tub. 'Tom got Rex in the tap' does not make sense here.",
+        "correct": "Yes! A dog can get in a tub. A dog cannot get in a tap.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "A dog can get in a tub. 'Tom got Rex in the tap' does not make sense here.",
+        "explanation": "A dog can get in a tub. A dog cannot get in a tap.",
         "hint": "Read the sentence with each word. Which one makes sense?"
       },
       "scoring": {
@@ -1652,7 +2037,7 @@
         "comprehension.vocabulary"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-07",
       "x_phase": "assessment",
       "x_objective_ids": [
@@ -1660,6 +2045,20 @@
         "L01-07.O5"
       ],
       "x_instructions": "Read the sentence. Tap the word that fits.",
+      "x_say": "Read the sentence. Tap the word that fits.",
+      "x_say_vi": "Đọc câu. Chạm vào từ điền vào cho hợp nghĩa.",
+      "x_interaction": "pick",
+      "x_target": {
+        "kind": "line",
+        "text": "Tom got Rex in the ___."
+      },
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-514b16d713",
+        "stimulus": [],
+        "explanation": "AUD-SY-6438cc7169",
+        "hint": "AUD-SY-a4e8d6cbe7"
+      },
       "x_decodable_check": {
         "lesson_id": "L01-07",
         "texts": [

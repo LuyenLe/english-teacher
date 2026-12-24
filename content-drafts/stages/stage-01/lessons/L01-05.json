@@ -6,31 +6,38 @@
   "objectives": [
     {
       "objective_id": "L01-05.O1",
-      "text": "Learn the sound each new letter makes (/b/, /f/, /l/, /dʒ/): hear it, say it, and link it to a keyword word."
+      "text": "Learn the sound of each new letter: hear it, say it, and find it in a word.",
+      "x_text_vi": "Học âm của từng chữ mới: nghe, nói theo và tìm âm đó trong từ."
     },
     {
       "objective_id": "L01-05.O2",
-      "text": "Choose the letter that makes a sound you hear (b, f, l, j)."
+      "text": "Choose the letter that makes a sound you hear (b, f, l, j).",
+      "x_text_vi": "Nghe âm và chọn đúng chữ (b, f, l, j)."
     },
     {
       "objective_id": "L01-05.O3",
-      "text": "Read and spell CVC words with the letters taught so far."
+      "text": "Read and spell CVC words with the letters taught so far.",
+      "x_text_vi": "Đọc và đánh vần từ ba chữ bằng các chữ đã học."
     },
     {
       "objective_id": "L01-05.O4",
-      "text": "Read the tricky words 'no' and 'go' and know what a comma is for."
+      "text": "Read the tricky words 'no' and 'go' and know what a comma is for.",
+      "x_text_vi": "Đọc từ đặc biệt 'no', 'go' và biết dấu phẩy để làm gì."
     },
     {
       "objective_id": "L01-05.O5",
-      "text": "Read a five-sentence passage and write a dictated sentence."
+      "text": "Read a five-sentence passage and write a dictated sentence.",
+      "x_text_vi": "Đọc một đoạn năm câu và nghe viết một câu."
     },
     {
       "objective_id": "L01-05.O6",
-      "text": "Form the letters b, f, l and j."
+      "text": "Form the letters b, f, l and j.",
+      "x_text_vi": "Viết đúng nét các chữ b, f, l và j."
     }
   ],
+  "x_title_vi": "Thêm âm mới: b, f, l, j",
   "status": "draft",
-  "content_version": "0.1.0-draft",
+  "content_version": "0.2.0-draft",
   "prerequisites": [
     "L01-04"
   ],
@@ -39,12 +46,20 @@
       "block_id": "BL-L01-05-01",
       "type": "intro",
       "order": 1,
-      "body": "Today: b, f, l, j, the tricky words 'no' and 'go', and the comma.",
+      "body": "Today you will learn four more sounds, two tricky words and the comma.",
       "examples": [],
       "asset_refs": [],
       "metadata": {
         "title": "What you will learn",
-        "x_phase": "intro"
+        "title_vi": "Hôm nay học gì",
+        "x_phase": "intro",
+        "say": {
+          "text": "Today you will learn four more sounds, two tricky words and the comma.",
+          "vi": "Hôm nay con học thêm bốn âm, hai từ đặc biệt và dấu phẩy.",
+          "audio": "AUD-SY-314f3fa9e7"
+        },
+        "play": [],
+        "view": "intro"
       }
     },
     {
@@ -56,6 +71,7 @@
       "asset_refs": [],
       "metadata": {
         "title": "Warm-up",
+        "title_vi": "Khởi động: ôn bài cũ",
         "x_phase": "review",
         "exercise_ids": [
           "EX-L01-05-01",
@@ -67,72 +83,152 @@
       "block_id": "BL-L01-05-03",
       "type": "explanation",
       "order": 3,
-      "body": "The letter b makes the sound /b/, as in the word 'bat'. How to say it: Lips together, voiced pop. Clip it.",
+      "body": "The letter b makes this sound. Listen. You can hear it in the word bat.",
       "examples": [
         "bat"
       ],
       "asset_refs": [
         "AUD-PH-b",
+        "AUD-WD-bat",
         "IMG-MOUTH-b"
       ],
       "metadata": {
-        "title": "New code: b says /b/",
+        "title": "New sound: b",
+        "title_vi": "Âm mới: b",
         "x_phase": "teach",
-        "x_gpc": "b->/b/"
+        "x_gpc": "b->/b/",
+        "grapheme": "b",
+        "keyword": "bat",
+        "position": "start",
+        "position_index": 0,
+        "say": {
+          "text": "The letter b makes this sound. Listen.",
+          "vi": "Chữ b đọc là âm này. Nghe nhé.",
+          "audio": "AUD-SY-8b6a8dc4e9"
+        },
+        "play": [
+          "AUD-PH-b",
+          "AUD-WD-bat"
+        ],
+        "view": "sound",
+        "adult": {
+          "en": "Lips together, voiced pop. Clip it.",
+          "vi": "Mím môi rồi bật ra, có rung cổ họng. Nói gọn."
+        }
       }
     },
     {
       "block_id": "BL-L01-05-04",
       "type": "explanation",
       "order": 4,
-      "body": "The letter f makes the sound /f/, as in the word 'fan'. How to say it: Top teeth rest on the bottom lip, blow air. No voice. Can be held.",
+      "body": "The letter f makes this sound. Listen. You can hear it in the word fan.",
       "examples": [
         "fan"
       ],
       "asset_refs": [
         "AUD-PH-f",
+        "AUD-WD-fan",
         "IMG-MOUTH-f"
       ],
       "metadata": {
-        "title": "New code: f says /f/",
+        "title": "New sound: f",
+        "title_vi": "Âm mới: f",
         "x_phase": "teach",
-        "x_gpc": "f->/f/"
+        "x_gpc": "f->/f/",
+        "grapheme": "f",
+        "keyword": "fan",
+        "position": "start",
+        "position_index": 0,
+        "say": {
+          "text": "The letter f makes this sound. Listen.",
+          "vi": "Chữ f đọc là âm này. Nghe nhé.",
+          "audio": "AUD-SY-c41cc46598"
+        },
+        "play": [
+          "AUD-PH-f",
+          "AUD-WD-fan"
+        ],
+        "view": "sound",
+        "adult": {
+          "en": "Top teeth rest on the bottom lip, blow air. No voice. Can be held.",
+          "vi": "Răng trên chạm môi dưới, thổi hơi. Không rung cổ họng. Kéo dài được."
+        }
       }
     },
     {
       "block_id": "BL-L01-05-05",
       "type": "explanation",
       "order": 5,
-      "body": "The letter l makes the sound /l/, as in the word 'lap'. How to say it: Tongue tip behind the top teeth, voice flows around the sides. Can be held.",
+      "body": "The letter l makes this sound. Listen. You can hear it in the word lap.",
       "examples": [
         "lap"
       ],
       "asset_refs": [
         "AUD-PH-l",
+        "AUD-WD-lap",
         "IMG-MOUTH-l"
       ],
       "metadata": {
-        "title": "New code: l says /l/",
+        "title": "New sound: l",
+        "title_vi": "Âm mới: l",
         "x_phase": "teach",
-        "x_gpc": "l->/l/"
+        "x_gpc": "l->/l/",
+        "grapheme": "l",
+        "keyword": "lap",
+        "position": "start",
+        "position_index": 0,
+        "say": {
+          "text": "The letter l makes this sound. Listen.",
+          "vi": "Chữ l đọc là âm này. Nghe nhé.",
+          "audio": "AUD-SY-51d504db1f"
+        },
+        "play": [
+          "AUD-PH-l",
+          "AUD-WD-lap"
+        ],
+        "view": "sound",
+        "adult": {
+          "en": "Tongue tip behind the top teeth, voice flows around the sides. Can be held.",
+          "vi": "Đầu lưỡi sau răng trên, tiếng thoát ra hai bên lưỡi. Kéo dài được."
+        }
       }
     },
     {
       "block_id": "BL-L01-05-06",
       "type": "explanation",
       "order": 6,
-      "body": "The letter j makes the sound /dʒ/, as in the word 'jam'. How to say it: Tongue touches the roof then releases, lips slightly rounded, voiced. Clip it.",
+      "body": "The letter j makes this sound. Listen. You can hear it in the word jam.",
       "examples": [
         "jam"
       ],
       "asset_refs": [
         "AUD-PH-j",
+        "AUD-WD-jam",
         "IMG-MOUTH-j"
       ],
       "metadata": {
-        "title": "New code: j says /dʒ/",
+        "title": "New sound: j",
+        "title_vi": "Âm mới: j",
         "x_phase": "teach",
-        "x_gpc": "j->/dʒ/"
+        "x_gpc": "j->/dʒ/",
+        "grapheme": "j",
+        "keyword": "jam",
+        "position": "start",
+        "position_index": 0,
+        "say": {
+          "text": "The letter j makes this sound. Listen.",
+          "vi": "Chữ j đọc là âm này. Nghe nhé.",
+          "audio": "AUD-SY-d727a672db"
+        },
+        "play": [
+          "AUD-PH-j",
+          "AUD-WD-jam"
+        ],
+        "view": "sound",
+        "adult": {
+          "en": "Tongue touches the roof then releases, lips slightly rounded, voiced. Clip it.",
+          "vi": "Lưỡi chạm vòm miệng rồi nhả ra, môi hơi tròn, có rung cổ họng. Nói gọn."
+        }
       }
     },
     {
@@ -149,17 +245,35 @@
       ],
       "metadata": {
         "title": "How to write the letters",
-        "x_phase": "teach"
+        "title_vi": "Cách viết các chữ",
+        "x_phase": "teach",
+        "letters": [
+          "b",
+          "f",
+          "l",
+          "j"
+        ],
+        "say": {
+          "text": "Watch how to write the letter. Then trace it with your finger.",
+          "vi": "Xem cách viết chữ, rồi tô theo bằng ngón tay.",
+          "audio": "AUD-SY-e7e96107dc"
+        },
+        "play": [],
+        "view": "formation",
+        "adult": {
+          "en": "Say each step aloud while the learner traces. Check the start point and the direction first, the shape second.",
+          "vi": "Đọc to từng bước khi con tô chữ. Xem điểm bắt đầu và hướng nét trước, hình chữ sau."
+        }
       }
     },
     {
       "block_id": "BL-L01-05-08",
       "type": "explanation",
       "order": 8,
-      "body": "Some words have a part that does not follow the codes you know yet. We mark that part and learn the whole word by heart. Learn: no, go.",
+      "body": "Some words have a part that does not follow the sounds you know. We mark that part with a heart and learn the whole word by heart.",
       "examples": [
-        "no  /noʊ/  - o says its name /oʊ/; learn the whole word.",
-        "go  /ɡoʊ/  - o says its name /oʊ/; learn the whole word."
+        "no",
+        "go"
       ],
       "asset_refs": [
         "AUD-WD-no",
@@ -167,11 +281,41 @@
       ],
       "metadata": {
         "title": "Tricky words",
+        "title_vi": "Từ đặc biệt",
         "x_phase": "teach",
         "x_tricky_words": [
           "no",
           "go"
-        ]
+        ],
+        "words": [
+          {
+            "word": "no",
+            "heart": [
+              1
+            ]
+          },
+          {
+            "word": "go",
+            "heart": [
+              1
+            ]
+          }
+        ],
+        "x_reviewer_notes": [
+          "no /noʊ/ - o says its name /oʊ/; learn the whole word.",
+          "go /ɡoʊ/ - o says its name /oʊ/; learn the whole word."
+        ],
+        "say": {
+          "text": "Some words have a part that does not follow the sounds you know. We mark that part with a heart and learn the whole word by heart.",
+          "vi": "Có từ có phần không đọc theo âm đã học. Phần đó được đánh dấu trái tim, và ta học thuộc cả từ.",
+          "audio": "AUD-SY-6ad3a4b247"
+        },
+        "play": [],
+        "view": "tricky",
+        "adult": {
+          "en": "Point to the heart letters: this part must be remembered. The other letters say the sounds already taught.",
+          "vi": "Chỉ vào chữ có trái tim: phần này phải nhớ. Các chữ còn lại đọc theo âm đã học."
+        }
       }
     },
     {
@@ -185,15 +329,26 @@
       "asset_refs": [],
       "metadata": {
         "title": "The comma",
+        "title_vi": "Dấu phẩy",
         "x_phase": "teach",
-        "x_punctuation": ","
+        "x_punctuation": ",",
+        "marks": [
+          ","
+        ],
+        "say": {
+          "text": "This is a comma. It shows a short pause.",
+          "vi": "Đây là dấu phẩy. Gặp dấu phẩy thì ngắt nghỉ một chút.",
+          "audio": "AUD-SY-0317518395"
+        },
+        "play": [],
+        "view": "comma"
       }
     },
     {
       "block_id": "BL-L01-05-10",
       "type": "audio",
       "order": 10,
-      "body": "Listen to each word said sound by sound, then blended: bat, fan, lap, jam, big, jug.",
+      "body": "Listen to the sounds one by one. Then listen to the whole word.",
       "examples": [
         "bat",
         "fan",
@@ -208,39 +363,127 @@
         "AUD-WD-lap",
         "AUD-WD-jam",
         "AUD-WD-big",
-        "AUD-WD-jug"
+        "AUD-WD-jug",
+        "AUD-PH-b",
+        "AUD-PH-a",
+        "AUD-PH-t",
+        "AUD-PH-f",
+        "AUD-PH-n",
+        "AUD-PH-l",
+        "AUD-PH-p",
+        "AUD-PH-j",
+        "AUD-PH-m",
+        "AUD-PH-i",
+        "AUD-PH-g",
+        "AUD-PH-u"
       ],
       "metadata": {
         "title": "Listen: sounds, then the word",
-        "x_phase": "worked_example"
+        "title_vi": "Nghe từng âm, rồi nghe cả từ",
+        "x_phase": "worked_example",
+        "say": {
+          "text": "Listen to the sounds one by one. Then listen to the whole word.",
+          "vi": "Nghe từng âm một, rồi nghe cả từ.",
+          "audio": "AUD-SY-d835955127"
+        },
+        "play": [],
+        "view": "listen_blend",
+        "adult": {
+          "en": "Say the sounds one at a time without adding 'uh', then say the whole word. The learner only listens here.",
+          "vi": "Nói từng âm, không thêm 'ơ', rồi nói cả từ. Ở bước này con chỉ nghe."
+        }
       }
     },
     {
       "block_id": "BL-L01-05-11",
       "type": "example",
       "order": 11,
-      "body": "Say each sound in order, with a short touch under each letter (or letters, for a digraph). Then slide the sounds together to say the word. To spell, do the same in reverse: say the word, say each sound, and write one letter (or digraph) for each sound.",
+      "body": "Touch each letter and say its sound. Then slide the sounds together and say the word.",
       "examples": [
         "b - i - g  ->  big",
         "f - u - n  ->  fun",
         "l - a - p  ->  lap",
         "j - e - t  ->  jet"
       ],
-      "asset_refs": [],
+      "asset_refs": [
+        "AUD-WD-big",
+        "AUD-WD-fun",
+        "AUD-WD-lap",
+        "AUD-WD-jet",
+        "AUD-PH-b",
+        "AUD-PH-i",
+        "AUD-PH-g",
+        "AUD-PH-f",
+        "AUD-PH-u",
+        "AUD-PH-n",
+        "AUD-PH-l",
+        "AUD-PH-a",
+        "AUD-PH-p",
+        "AUD-PH-j",
+        "AUD-PH-e",
+        "AUD-PH-t"
+      ],
       "metadata": {
-        "title": "Worked example: blend and segment",
-        "x_phase": "worked_example"
+        "title": "Blend the sounds",
+        "title_vi": "Ghép âm thành từ",
+        "x_phase": "worked_example",
+        "words": [
+          {
+            "word": "big",
+            "graphemes": [
+              "b",
+              "i",
+              "g"
+            ]
+          },
+          {
+            "word": "fun",
+            "graphemes": [
+              "f",
+              "u",
+              "n"
+            ]
+          },
+          {
+            "word": "lap",
+            "graphemes": [
+              "l",
+              "a",
+              "p"
+            ]
+          },
+          {
+            "word": "jet",
+            "graphemes": [
+              "j",
+              "e",
+              "t"
+            ]
+          }
+        ],
+        "say": {
+          "text": "Touch each letter and say its sound. Then slide the sounds together and say the word.",
+          "vi": "Chạm từng chữ và nói âm của nó. Rồi trượt các âm lại với nhau và nói cả từ.",
+          "audio": "AUD-SY-0cf58216d7"
+        },
+        "play": [],
+        "view": "blend",
+        "adult": {
+          "en": "To spell, go the other way: say the word, say each sound, then write one letter (or one pair of letters) for each sound.",
+          "vi": "Khi đánh vần thì làm ngược lại: nói từ, nói từng âm, rồi viết một chữ (hoặc một cặp chữ) cho mỗi âm."
+        }
       }
     },
     {
       "block_id": "BL-L01-05-12",
       "type": "exercise",
       "order": 12,
-      "body": "Try these with help. Listen, look and say the sounds.",
+      "body": "Try these together. Listen, look and say the sounds.",
       "examples": [],
       "asset_refs": [],
       "metadata": {
         "title": "Guided practice",
+        "title_vi": "Làm cùng nhau",
         "x_phase": "guided",
         "exercise_ids": [
           "EX-L01-05-03",
@@ -263,6 +506,7 @@
       "asset_refs": [],
       "metadata": {
         "title": "Independent practice",
+        "title_vi": "Tự làm",
         "x_phase": "independent",
         "exercise_ids": [
           "EX-L01-05-11",
@@ -291,6 +535,7 @@
       ],
       "metadata": {
         "title": "Read: A bug on the jam",
+        "title_vi": "Bài đọc: A bug on the jam",
         "x_phase": "reading",
         "kind": "decodable_passage",
         "passage": {
@@ -334,7 +579,16 @@
           },
           "x_naturalness_self_assessment": "Natural and coherent: a small picnic with a funny ending. Needs human judgement.",
           "x_naturalness_review": "PENDING_HUMAN_REVIEW"
-        }
+        },
+        "say": {
+          "text": "Read the text by yourself first. Then listen to check.",
+          "vi": "Con tự đọc trước. Sau đó nghe để kiểm tra lại.",
+          "audio": "AUD-SY-3e6d5c3647"
+        },
+        "play": [
+          "AUD-PS-L01-05"
+        ],
+        "view": "passage"
       }
     },
     {
@@ -346,6 +600,7 @@
       "asset_refs": [],
       "metadata": {
         "title": "Read the passage",
+        "title_vi": "Đọc đoạn văn",
         "x_phase": "reading",
         "exercise_ids": [
           "EX-L01-05-20"
@@ -356,11 +611,12 @@
       "block_id": "BL-L01-05-16",
       "type": "exercise",
       "order": 16,
-      "body": "Write on paper.",
+      "body": "Listen, then write.",
       "examples": [],
       "asset_refs": [],
       "metadata": {
         "title": "Write",
+        "title_vi": "Viết",
         "x_phase": "writing",
         "exercise_ids": [
           "EX-L01-05-21",
@@ -373,11 +629,12 @@
       "block_id": "BL-L01-05-17",
       "type": "exercise",
       "order": 17,
-      "body": "Five questions. Try to get at least 4 right (PROPOSAL, not decided).",
+      "body": "Five questions. Show what you know.",
       "examples": [],
       "asset_refs": [],
       "metadata": {
         "title": "Check what you learned",
+        "title_vi": "Kiểm tra lại",
         "x_phase": "assessment",
         "exercise_ids": [
           "EX-L01-05-24",
@@ -397,7 +654,15 @@
       "asset_refs": [],
       "metadata": {
         "title": "Summary and next step",
-        "x_phase": "summary"
+        "title_vi": "Tổng kết",
+        "x_phase": "summary",
+        "say": {
+          "text": "Well done! You finished this lesson.",
+          "vi": "Giỏi lắm! Con đã học xong bài này.",
+          "audio": "AUD-SY-75a45ea519"
+        },
+        "play": [],
+        "view": "summary"
       }
     }
   ],
@@ -422,7 +687,9 @@
   },
   "x_remediation_recommendation": "Wrong on b vs d or b vs p: replay the new-code block for b and the formation block; practise with letter tiles. Wrong on tricky words: repeat the tricky-word block.",
   "x_known_gaps": [
-    "Audio and images MISSING."
+    "Missing files: 28 audio, 5 image.",
+    "23 of 23 listening exercises need an adult to read aloud because the sound file is missing.",
+    "Every sound file that exists is a DRAFT machine voice; no person has listened to and approved it."
   ],
   "x_gpc_scope": {
     "taught_before": [

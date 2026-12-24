@@ -6,23 +6,28 @@
   "objectives": [
     {
       "objective_id": "L00-04.O1",
-      "text": "Say or choose the name of each letter from N to Z when you hear it."
+      "text": "Say or choose the name of each letter from N to Z when you hear it.",
+      "x_text_vi": "Nghe tên và chọn đúng chữ cái từ N đến Z."
     },
     {
       "objective_id": "L00-04.O2",
-      "text": "Match the capital and lower-case form of each letter from N to Z."
+      "text": "Match the capital and lower-case form of each letter from N to Z.",
+      "x_text_vi": "Ghép chữ hoa với chữ thường từ N đến Z."
     },
     {
       "objective_id": "L00-04.O3",
-      "text": "Put letters in alphabet order and say which letter comes before, after or between others."
+      "text": "Put letters in alphabet order and say which letter comes before, after or between others.",
+      "x_text_vi": "Xếp chữ theo thứ tự và nói chữ nào đứng trước, sau hoặc ở giữa."
     },
     {
       "objective_id": "L00-04.O4",
-      "text": "Copy the lower-case letters s, t, p and n with the right start and direction."
+      "text": "Copy the lower-case letters s, t, p and n with the right start and direction.",
+      "x_text_vi": "Chép chữ thường s, t, p và n, đúng điểm bắt đầu và hướng nét."
     }
   ],
+  "x_title_vi": "Tên và hình chữ cái: N đến Z, và thứ tự bảng chữ cái",
   "status": "draft",
-  "content_version": "0.1.0-draft",
+  "content_version": "0.2.0-draft",
   "prerequisites": [
     "L00-03"
   ],
@@ -31,21 +36,41 @@
       "block_id": "BL-L00-04-01",
       "type": "intro",
       "order": 1,
-      "body": "Today: letters N to Z, and the whole alphabet in order from A to Z.",
+      "body": "Today: the letters N to Z, and the whole alphabet in order.",
       "examples": [],
       "asset_refs": [],
       "metadata": {
         "title": "What you will learn",
-        "x_phase": "intro"
+        "title_vi": "Hôm nay học gì",
+        "x_phase": "intro",
+        "say": {
+          "text": "Today: the letters N to Z, and the whole alphabet in order.",
+          "vi": "Hôm nay: chữ N đến Z và cả bảng chữ cái theo thứ tự.",
+          "audio": "AUD-SY-da65c52f99"
+        },
+        "play": [],
+        "view": "intro"
       }
     },
     {
       "block_id": "BL-L00-04-02",
       "type": "explanation",
       "order": 2,
-      "body": "Listen to each name. Look at both forms. The letters p and q look alike, so look carefully.",
+      "body": "Tap a letter to hear its name. Look at the capital letter and the small letter.",
       "examples": [
-        "Nn /ɛn/ | Oo /oʊ/ | Pp /piː/ | Qq /kjuː/ | Rr /ɑr/ | Ss /ɛs/ | Tt /tiː/ | Uu /juː/ | Vv /viː/ | Ww /ˈdʌbəljuː/ | Xx /ɛks/ | Yy /waɪ/ | Zz /ziː/"
+        "Nn",
+        "Oo",
+        "Pp",
+        "Qq",
+        "Rr",
+        "Ss",
+        "Tt",
+        "Uu",
+        "Vv",
+        "Ww",
+        "Xx",
+        "Yy",
+        "Zz"
       ],
       "asset_refs": [
         "AUD-LN-n",
@@ -64,29 +89,120 @@
       ],
       "metadata": {
         "title": "Letter names N to Z",
-        "x_phase": "teach"
+        "title_vi": "Tên chữ cái từ N đến Z",
+        "x_phase": "teach",
+        "letters": [
+          "n",
+          "o",
+          "p",
+          "q",
+          "r",
+          "s",
+          "t",
+          "u",
+          "v",
+          "w",
+          "x",
+          "y",
+          "z"
+        ],
+        "say": {
+          "text": "Tap a letter to hear its name. Look at the capital letter and the small letter.",
+          "vi": "Chạm vào chữ để nghe tên. Nhìn chữ hoa và chữ thường.",
+          "audio": "AUD-SY-6e4a453c5d"
+        },
+        "play": [],
+        "view": "letter_names",
+        "adult": {
+          "en": "p and q look alike: compare them side by side. These are the letter names, not the sounds.",
+          "vi": "p và q dễ nhầm: đặt cạnh nhau để so sánh. Đây là tên chữ, chưa phải âm."
+        }
       }
     },
     {
       "block_id": "BL-L00-04-03",
       "type": "example",
       "order": 3,
-      "body": "The alphabet has 26 letters. Say them in order: A B C D E F G H I J K L M N O P Q R S T U V W X Y Z. To find what comes after M, say the letters up to M: the next one is N.",
+      "body": "Say the letters in order. To find what comes after a letter, say the letters up to it, then say the next one.",
       "examples": [
         "A B C D E F G H I J K L M",
         "N O P Q R S T U V W X Y Z"
       ],
-      "asset_refs": [],
+      "asset_refs": [
+        "AUD-LN-a",
+        "AUD-LN-b",
+        "AUD-LN-c",
+        "AUD-LN-d",
+        "AUD-LN-e",
+        "AUD-LN-f",
+        "AUD-LN-g",
+        "AUD-LN-h",
+        "AUD-LN-i",
+        "AUD-LN-j",
+        "AUD-LN-k",
+        "AUD-LN-l",
+        "AUD-LN-m",
+        "AUD-LN-n",
+        "AUD-LN-o",
+        "AUD-LN-p",
+        "AUD-LN-q",
+        "AUD-LN-r",
+        "AUD-LN-s",
+        "AUD-LN-t",
+        "AUD-LN-u",
+        "AUD-LN-v",
+        "AUD-LN-w",
+        "AUD-LN-x",
+        "AUD-LN-y",
+        "AUD-LN-z"
+      ],
       "metadata": {
-        "title": "Worked example: the alphabet in order",
-        "x_phase": "worked_example"
+        "title": "The alphabet in order",
+        "title_vi": "Bảng chữ cái theo thứ tự",
+        "x_phase": "worked_example",
+        "letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l",
+          "m",
+          "n",
+          "o",
+          "p",
+          "q",
+          "r",
+          "s",
+          "t",
+          "u",
+          "v",
+          "w",
+          "x",
+          "y",
+          "z"
+        ],
+        "ordered": true,
+        "say": {
+          "text": "Say the letters in order. To find what comes after a letter, say the letters up to it, then say the next one.",
+          "vi": "Đọc các chữ theo thứ tự. Muốn biết chữ nào đứng sau, đọc đến chữ đó rồi đọc tiếp.",
+          "audio": "AUD-SY-da8255566b"
+        },
+        "play": [],
+        "view": "letter_names"
       }
     },
     {
       "block_id": "BL-L00-04-04",
       "type": "image",
       "order": 4,
-      "body": "Follow the numbered arrows. Cues: s: Start on the right near the top. Curve to the left, slant down through the middle, curve to the right at the bottom, and finish by curling back to the left. / t: Start at the top. Draw a straight line down. Lift your pencil. Draw a short line across. / p: Start just below the top. Draw a straight line down past the line. Go back up to the top of the line, make a round bump to the right and back to the line. / n: Start just below the top. Draw a line down. Go back up, make one hump to the right and go down.",
+      "body": "Cues: s: Start on the right near the top. Curve to the left, slant down through the middle, curve to the right at the bottom, and finish by curling back to the left. / t: Start at the top. Draw a straight line down. Lift your pencil. Draw a short line across. / p: Start just below the top. Draw a straight line down past the line. Go back up to the top of the line, make a round bump to the right and back to the line. / n: Start just below the top. Draw a line down. Go back up, make one hump to the right and go down.",
       "examples": [],
       "asset_refs": [
         "IMG-FORM-s",
@@ -96,7 +212,25 @@
       ],
       "metadata": {
         "title": "How to write s, t, p, n",
-        "x_phase": "teach"
+        "title_vi": "Cách viết s, t, p, n",
+        "x_phase": "teach",
+        "letters": [
+          "s",
+          "t",
+          "p",
+          "n"
+        ],
+        "say": {
+          "text": "Watch how to write the letter. Then trace it with your finger.",
+          "vi": "Xem cách viết chữ, rồi tô theo bằng ngón tay.",
+          "audio": "AUD-SY-e7e96107dc"
+        },
+        "play": [],
+        "view": "formation",
+        "adult": {
+          "en": "Say each step aloud while the learner traces. Check the start point and the direction first, the shape second.",
+          "vi": "Đọc to từng bước khi con tô chữ. Xem điểm bắt đầu và hướng nét trước, hình chữ sau."
+        }
       }
     },
     {
@@ -108,6 +242,7 @@
       "asset_refs": [],
       "metadata": {
         "title": "Warm-up",
+        "title_vi": "Khởi động: ôn bài cũ",
         "x_phase": "review",
         "exercise_ids": [
           "EX-L00-04-01"
@@ -118,11 +253,12 @@
       "block_id": "BL-L00-04-06",
       "type": "exercise",
       "order": 6,
-      "body": "Try these with help. Read the hint if you are unsure.",
+      "body": "Try these together.",
       "examples": [],
       "asset_refs": [],
       "metadata": {
         "title": "Guided practice",
+        "title_vi": "Làm cùng nhau",
         "x_phase": "guided",
         "exercise_ids": [
           "EX-L00-04-02",
@@ -140,6 +276,7 @@
       "asset_refs": [],
       "metadata": {
         "title": "Independent practice",
+        "title_vi": "Tự làm",
         "x_phase": "independent",
         "exercise_ids": [
           "EX-L00-04-05",
@@ -160,6 +297,7 @@
       "asset_refs": [],
       "metadata": {
         "title": "Write the letters",
+        "title_vi": "Viết chữ",
         "x_phase": "writing",
         "exercise_ids": [
           "EX-L00-04-11"
@@ -170,11 +308,12 @@
       "block_id": "BL-L00-04-09",
       "type": "exercise",
       "order": 9,
-      "body": "Four questions. Try to get at least 3 right (PROPOSAL, not decided).",
+      "body": "Four questions. Show what you know.",
       "examples": [],
       "asset_refs": [],
       "metadata": {
         "title": "Check what you learned",
+        "title_vi": "Kiểm tra lại",
         "x_phase": "assessment",
         "exercise_ids": [
           "EX-L00-04-12",
@@ -193,7 +332,15 @@
       "asset_refs": [],
       "metadata": {
         "title": "Summary and next step",
-        "x_phase": "summary"
+        "title_vi": "Tổng kết",
+        "x_phase": "summary",
+        "say": {
+          "text": "Well done! You finished this lesson.",
+          "vi": "Giỏi lắm! Con đã học xong bài này.",
+          "audio": "AUD-SY-75a45ea519"
+        },
+        "play": [],
+        "view": "summary"
       }
     }
   ],
@@ -216,15 +363,17 @@
     "status": "PROPOSAL - mastery thresholds are an open PO decision"
   },
   "x_remediation_recommendation": "If 2 or fewer are correct: replay letter-name audio for N-Z; practise alphabet order with a physical alphabet strip.",
-  "x_known_gaps": [
-    "Letter-name audio for N-Z MISSING; 4 'listen' exercises cannot run until then."
-  ],
   "x_gpc_scope": {
     "taught_before": [],
     "new_in_this_lesson": [],
     "tricky_words_taught_before": [],
     "tricky_words_new": []
   },
+  "x_known_gaps": [
+    "Missing files: 26 audio, 0 image.",
+    "4 of 4 listening exercises need an adult to read aloud because the sound file is missing.",
+    "Every sound file that exists is a DRAFT machine voice; no person has listened to and approved it."
+  ],
   "x_exercise_ids": [
     "EX-L00-04-01",
     "EX-L00-04-02",

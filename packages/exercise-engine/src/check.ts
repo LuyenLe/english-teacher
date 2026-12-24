@@ -113,6 +113,12 @@ function checkTyped(ex: Exercise, key: string[], answer: unknown): CheckOutcome 
 }
 
 export function checkAnswer(ex: Exercise, answer: unknown): CheckOutcome {
+  if (ex.type === "short_written_response" && ex.rubric) {
+    // The learner's own writing: stored, never judged by the app (no right/wrong, no score).
+    const a = answer as { checked?: unknown; text?: unknown } | null;
+    if (typeof a !== "object" || a === null || !isStrArr(a.checked)) return reject("INVALID_SUBMISSION", "written response expects { checked: string[], text?: string }");
+    return { status: "not_checkable", is_correct: null, feedback_id: null };
+  }
   if (ex.type === "short_written_response")
     return reject("FR04_NOT_IMPLEMENTED", "short_written_response is not implemented (FR-04 blocked, CEO Q-02)");
   const key = ex.answer_key ?? [];

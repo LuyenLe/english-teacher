@@ -1,28 +1,28 @@
 {
   "lesson_id": "L01-01",
-  "content_version": "0.1.0-draft",
+  "content_version": "0.2.0-draft",
   "exercises": [
     {
       "exercise_id": "EX-L01-01-01",
       "type": "single_choice",
-      "prompt": "In what direction do we read the letters in a word?",
+      "prompt": "Where do you start reading this word? Tap the place.",
       "options": [
         {
           "id": "o1",
-          "text": "From left to right"
+          "text": "At the right"
         },
         {
           "id": "o2",
-          "text": "From right to left"
+          "text": "At the left"
         }
       ],
       "items": null,
       "accepted_answers": null,
-      "answer_key": "o1",
+      "answer_key": "o2",
       "feedback": {
-        "correct": "Yes! We read letters in a word from left to right, like a line of print.",
+        "correct": "Yes! We read the letters in a word from left to right.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "We read letters in a word from left to right, like a line of print."
+        "explanation": "We read the letters in a word from left to right."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -38,13 +38,24 @@
         "print.concepts"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-01",
       "x_phase": "review",
       "x_objective_ids": [
         "L01-01.O1"
       ],
       "x_instructions": "Tap one answer.",
+      "x_say": "Where do you start reading this word? Tap the place.",
+      "x_say_vi": "Đọc từ này bắt đầu ở đâu? Chạm vào chỗ đó.",
+      "x_interaction": "tap_spot",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-891c66a331",
+        "stimulus": [],
+        "explanation": "AUD-SY-c9bf4822d0",
+        "hint": null
+      },
       "x_decodable_check": {
         "lesson_id": "L01-01",
         "texts": []
@@ -55,7 +66,24 @@
         "lesson_id": "L00-01",
         "block_id": "BL-L00-01-03",
         "note": "Review of L00-01"
-      }
+      },
+      "x_layout": [
+        [
+          "sat"
+        ]
+      ],
+      "x_spots": [
+        {
+          "option": "o1",
+          "line": 0,
+          "at": "end"
+        },
+        {
+          "option": "o2",
+          "line": 0,
+          "at": "start"
+        }
+      ]
     },
     {
       "exercise_id": "EX-L01-01-02",
@@ -97,13 +125,26 @@
         "alphabet.letter_names"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-01",
       "x_phase": "review",
       "x_objective_ids": [
         "L01-01.O1"
       ],
       "x_instructions": "Listen. Tap the letter you hear.",
+      "x_say": "Listen. Tap the letter you hear.",
+      "x_say_vi": "Nghe tên chữ rồi chạm vào chữ đó.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-678073eeae",
+        "stimulus": [
+          "AUD-LN-p"
+        ],
+        "explanation": "AUD-SY-e4e5b44e2c",
+        "hint": null
+      },
       "x_decodable_check": {
         "lesson_id": "L01-01",
         "texts": []
@@ -140,9 +181,9 @@
       "accepted_answers": null,
       "answer_key": "o1",
       "feedback": {
-        "correct": "Yes! The letter s makes the sound /s/, as in 'sat'.",
+        "correct": "Yes! The letter s makes this sound, as in sat.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "The letter s makes the sound /s/, as in 'sat'.",
+        "explanation": "The letter s makes this sound, as in sat.",
         "hint": "Say the sound yourself, then look at each letter."
       },
       "scoring": {
@@ -159,13 +200,26 @@
         "phonics.gpc"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-01",
       "x_phase": "guided",
       "x_objective_ids": [
         "L01-01.O2"
       ],
       "x_instructions": "Listen. Tap the letter that makes this sound.",
+      "x_say": "Listen. Tap the letter that makes this sound.",
+      "x_say_vi": "Nghe âm rồi chạm vào chữ đọc ra âm đó.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": "sat",
+      "x_audio": {
+        "say": "AUD-SY-cfb16cade0",
+        "stimulus": [
+          "AUD-PH-s"
+        ],
+        "explanation": "AUD-SY-391d8af943",
+        "hint": "AUD-SY-ffacdfeac6"
+      },
       "x_decodable_check": {
         "lesson_id": "L01-01",
         "texts": [],
@@ -207,9 +261,9 @@
       "accepted_answers": null,
       "answer_key": "o2",
       "feedback": {
-        "correct": "Yes! The letter a makes the sound /æ/, as in 'at'.",
+        "correct": "Yes! The letter a makes this sound, as in at.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "The letter a makes the sound /æ/, as in 'at'.",
+        "explanation": "The letter a makes this sound, as in at.",
         "hint": "Say the sound yourself, then look at each letter."
       },
       "scoring": {
@@ -226,13 +280,26 @@
         "phonics.gpc"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-01",
       "x_phase": "guided",
       "x_objective_ids": [
         "L01-01.O2"
       ],
       "x_instructions": "Listen. Tap the letter that makes this sound.",
+      "x_say": "Listen. Tap the letter that makes this sound.",
+      "x_say_vi": "Nghe âm rồi chạm vào chữ đọc ra âm đó.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": "at",
+      "x_audio": {
+        "say": "AUD-SY-cfb16cade0",
+        "stimulus": [
+          "AUD-PH-a"
+        ],
+        "explanation": "AUD-SY-0eebdd90b3",
+        "hint": "AUD-SY-ffacdfeac6"
+      },
       "x_decodable_check": {
         "lesson_id": "L01-01",
         "texts": [],
@@ -274,9 +341,9 @@
       "accepted_answers": null,
       "answer_key": "o3",
       "feedback": {
-        "correct": "Yes! The letter t makes the sound /t/, as in 'tap'.",
+        "correct": "Yes! The letter t makes this sound, as in tap.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "The letter t makes the sound /t/, as in 'tap'.",
+        "explanation": "The letter t makes this sound, as in tap.",
         "hint": "Say the sound yourself, then look at each letter."
       },
       "scoring": {
@@ -293,13 +360,26 @@
         "phonics.gpc"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-01",
       "x_phase": "guided",
       "x_objective_ids": [
         "L01-01.O2"
       ],
       "x_instructions": "Listen. Tap the letter that makes this sound.",
+      "x_say": "Listen. Tap the letter that makes this sound.",
+      "x_say_vi": "Nghe âm rồi chạm vào chữ đọc ra âm đó.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": "tap",
+      "x_audio": {
+        "say": "AUD-SY-cfb16cade0",
+        "stimulus": [
+          "AUD-PH-t"
+        ],
+        "explanation": "AUD-SY-3a4ac88fd1",
+        "hint": "AUD-SY-ffacdfeac6"
+      },
       "x_decodable_check": {
         "lesson_id": "L01-01",
         "texts": [],
@@ -341,9 +421,9 @@
       "accepted_answers": null,
       "answer_key": "o1",
       "feedback": {
-        "correct": "Yes! The letter p makes the sound /p/, as in 'pat'.",
+        "correct": "Yes! The letter p makes this sound, as in pat.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "The letter p makes the sound /p/, as in 'pat'.",
+        "explanation": "The letter p makes this sound, as in pat.",
         "hint": "Say the sound yourself, then look at each letter."
       },
       "scoring": {
@@ -360,13 +440,26 @@
         "phonics.gpc"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-01",
       "x_phase": "guided",
       "x_objective_ids": [
         "L01-01.O2"
       ],
       "x_instructions": "Listen. Tap the letter that makes this sound.",
+      "x_say": "Listen. Tap the letter that makes this sound.",
+      "x_say_vi": "Nghe âm rồi chạm vào chữ đọc ra âm đó.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": "pat",
+      "x_audio": {
+        "say": "AUD-SY-cfb16cade0",
+        "stimulus": [
+          "AUD-PH-p"
+        ],
+        "explanation": "AUD-SY-c5c2022f62",
+        "hint": "AUD-SY-ffacdfeac6"
+      },
       "x_decodable_check": {
         "lesson_id": "L01-01",
         "texts": [],
@@ -413,19 +506,19 @@
         "right": [
           {
             "id": "r1",
-            "text": "pat"
-          },
-          {
-            "id": "r2",
-            "text": "tap"
-          },
-          {
-            "id": "r3",
             "text": "at"
           },
           {
-            "id": "r4",
+            "id": "r2",
             "text": "sat"
+          },
+          {
+            "id": "r3",
+            "text": "pat"
+          },
+          {
+            "id": "r4",
+            "text": "tap"
           }
         ]
       },
@@ -433,25 +526,26 @@
       "answer_key": [
         [
           "l1",
-          "r4"
-        ],
-        [
-          "l2",
-          "r3"
-        ],
-        [
-          "l3",
           "r2"
         ],
         [
-          "l4",
+          "l2",
           "r1"
+        ],
+        [
+          "l3",
+          "r4"
+        ],
+        [
+          "l4",
+          "r3"
         ]
       ],
       "feedback": {
-        "correct": "Yes! Each letter is matched with a word that starts with (or contains) its sound.",
+        "correct": "Yes! Each word starts with that sound.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "Each letter is matched with a word that starts with (or contains) its sound."
+        "explanation": "Each word starts with that sound.",
+        "hint": "Read each word. Listen for the sound."
       },
       "scoring": {
         "method": "proportional_per_pair",
@@ -467,14 +561,25 @@
         "phonics.gpc"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-01",
       "x_phase": "guided",
       "x_objective_ids": [
         "L01-01.O1",
         "L01-01.O2"
       ],
-      "x_instructions": "Match each letter to a word that has its sound.",
+      "x_instructions": "Match each letter to the word that starts with that sound.",
+      "x_say": "Match each letter to the word that starts with that sound.",
+      "x_say_vi": "Ghép mỗi chữ với từ bắt đầu bằng âm của chữ đó.",
+      "x_interaction": "match",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-9764fd4974",
+        "stimulus": [],
+        "explanation": "AUD-SY-ebe401c7c4",
+        "hint": "AUD-SY-6f5a087b31"
+      },
       "x_decodable_check": {
         "lesson_id": "L01-01",
         "texts": [
@@ -496,37 +601,42 @@
         "lesson_id": "L01-01",
         "block_id": "BL-L01-01-03",
         "note": "Letter-sound keywords"
+      },
+      "x_logic": {
+        "kind": "match_unique",
+        "target": "start",
+        "expected": []
       }
     },
     {
       "exercise_id": "EX-L01-01-08",
       "type": "ordering",
-      "prompt": "Build the word: sat",
+      "prompt": "Build the word you hear.",
       "options": null,
       "items": [
         {
           "id": "i1",
-          "text": "s"
+          "text": "a"
         },
         {
           "id": "i2",
-          "text": "t"
+          "text": "s"
         },
         {
           "id": "i3",
-          "text": "a"
+          "text": "t"
         }
       ],
       "accepted_answers": null,
       "answer_key": [
+        "i2",
         "i1",
-        "i3",
-        "i2"
+        "i3"
       ],
       "feedback": {
-        "correct": "Yes! The word 'sat' has 3 sounds: s - a - t.",
+        "correct": "Yes! The word is sat. It has 3 sounds.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "The word 'sat' has 3 sounds: s - a - t.",
+        "explanation": "The word is sat. It has 3 sounds.",
         "hint": "Say the word slowly. Which sound do you hear first?"
       },
       "scoring": {
@@ -544,13 +654,26 @@
         "phonics.encoding"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-01",
       "x_phase": "guided",
       "x_objective_ids": [
         "L01-01.O4"
       ],
-      "x_instructions": "Put the letters in order to build the word.",
+      "x_instructions": "Listen. Build the word you hear.",
+      "x_say": "Listen. Build the word you hear.",
+      "x_say_vi": "Nghe từ rồi ghép các chữ thành từ đó.",
+      "x_interaction": "build",
+      "x_target": null,
+      "x_answer_word": "sat",
+      "x_audio": {
+        "say": "AUD-SY-7f760b404e",
+        "stimulus": [
+          "AUD-WD-sat"
+        ],
+        "explanation": "AUD-SY-bb5f49adce",
+        "hint": "AUD-SY-6382cc37f7"
+      },
       "x_decodable_check": {
         "lesson_id": "L01-01",
         "texts": [
@@ -562,8 +685,10 @@
           "t"
         ]
       },
-      "x_asset_refs": [],
-      "x_requires_audio": false,
+      "x_asset_refs": [
+        "AUD-WD-sat"
+      ],
+      "x_requires_audio": true,
       "x_remediation": {
         "lesson_id": "L01-01",
         "block_id": "BL-L01-01-09",
@@ -573,12 +698,12 @@
     {
       "exercise_id": "EX-L01-01-09",
       "type": "ordering",
-      "prompt": "Build the word: tap",
+      "prompt": "Build the word you hear.",
       "options": null,
       "items": [
         {
           "id": "i1",
-          "text": "a"
+          "text": "t"
         },
         {
           "id": "i2",
@@ -586,19 +711,19 @@
         },
         {
           "id": "i3",
-          "text": "t"
+          "text": "a"
         }
       ],
       "accepted_answers": null,
       "answer_key": [
-        "i3",
         "i1",
+        "i3",
         "i2"
       ],
       "feedback": {
-        "correct": "Yes! The word 'tap' has 3 sounds: t - a - p.",
+        "correct": "Yes! The word is tap. It has 3 sounds.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "The word 'tap' has 3 sounds: t - a - p.",
+        "explanation": "The word is tap. It has 3 sounds.",
         "hint": "Say the word slowly. Which sound do you hear first?"
       },
       "scoring": {
@@ -616,13 +741,26 @@
         "phonics.encoding"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-01",
       "x_phase": "guided",
       "x_objective_ids": [
         "L01-01.O4"
       ],
-      "x_instructions": "Put the letters in order to build the word.",
+      "x_instructions": "Listen. Build the word you hear.",
+      "x_say": "Listen. Build the word you hear.",
+      "x_say_vi": "Nghe từ rồi ghép các chữ thành từ đó.",
+      "x_interaction": "build",
+      "x_target": null,
+      "x_answer_word": "tap",
+      "x_audio": {
+        "say": "AUD-SY-7f760b404e",
+        "stimulus": [
+          "AUD-WD-tap"
+        ],
+        "explanation": "AUD-SY-4fb9a3cb4d",
+        "hint": "AUD-SY-6382cc37f7"
+      },
       "x_decodable_check": {
         "lesson_id": "L01-01",
         "texts": [
@@ -634,8 +772,10 @@
           "p"
         ]
       },
-      "x_asset_refs": [],
-      "x_requires_audio": false,
+      "x_asset_refs": [
+        "AUD-WD-tap"
+      ],
+      "x_requires_audio": true,
       "x_remediation": {
         "lesson_id": "L01-01",
         "block_id": "BL-L01-01-09",
@@ -645,7 +785,7 @@
     {
       "exercise_id": "EX-L01-01-10",
       "type": "single_choice",
-      "prompt": "Which word starts with the sound /s/?",
+      "prompt": "Which word starts with this sound?",
       "options": [
         {
           "id": "o1",
@@ -664,9 +804,9 @@
       "accepted_answers": null,
       "answer_key": "o2",
       "feedback": {
-        "correct": "Yes! 'sat' begins with s, which says /s/.",
+        "correct": "Yes! Sat starts with s.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "'sat' begins with s, which says /s/.",
+        "explanation": "Sat starts with s.",
         "hint": "Sound out each word."
       },
       "scoring": {
@@ -681,16 +821,30 @@
       },
       "skill_tags": [
         "phonics.gpc",
-        "decoding.word_reading"
+        "decoding.word_reading",
+        "phonemic.awareness"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-01",
       "x_phase": "independent",
       "x_objective_ids": [
         "L01-01.O3"
       ],
       "x_instructions": "Read each word. Tap the right word.",
+      "x_say": "Which word starts with this sound?",
+      "x_say_vi": "Từ nào bắt đầu bằng âm này?",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-1f72038d73",
+        "stimulus": [
+          "AUD-PH-s"
+        ],
+        "explanation": "AUD-SY-2e66975d19",
+        "hint": "AUD-SY-e15f08ba4a"
+      },
       "x_decodable_check": {
         "lesson_id": "L01-01",
         "texts": [
@@ -699,8 +853,10 @@
           "at"
         ]
       },
-      "x_asset_refs": [],
-      "x_requires_audio": false,
+      "x_asset_refs": [
+        "AUD-PH-s"
+      ],
+      "x_requires_audio": true,
       "x_remediation": {
         "lesson_id": "L01-01",
         "block_id": "BL-L01-01-09",
@@ -717,7 +873,7 @@
     {
       "exercise_id": "EX-L01-01-11",
       "type": "single_choice",
-      "prompt": "Which word ends with the sound /t/?",
+      "prompt": "Which word ends with this sound?",
       "options": [
         {
           "id": "o1",
@@ -736,9 +892,9 @@
       "accepted_answers": null,
       "answer_key": "o3",
       "feedback": {
-        "correct": "Yes! 'pat' ends with t, which says /t/.",
+        "correct": "Yes! Pat ends with t.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "'pat' ends with t, which says /t/.",
+        "explanation": "Pat ends with t.",
         "hint": "Sound out each word."
       },
       "scoring": {
@@ -753,16 +909,30 @@
       },
       "skill_tags": [
         "phonics.gpc",
-        "decoding.word_reading"
+        "decoding.word_reading",
+        "phonemic.awareness"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-01",
       "x_phase": "independent",
       "x_objective_ids": [
         "L01-01.O3"
       ],
       "x_instructions": "Read each word. Tap the right word.",
+      "x_say": "Which word ends with this sound?",
+      "x_say_vi": "Từ nào kết thúc bằng âm này?",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-b914c57a9a",
+        "stimulus": [
+          "AUD-PH-t"
+        ],
+        "explanation": "AUD-SY-7385b3f530",
+        "hint": "AUD-SY-e15f08ba4a"
+      },
       "x_decodable_check": {
         "lesson_id": "L01-01",
         "texts": [
@@ -771,8 +941,10 @@
           "tap"
         ]
       },
-      "x_asset_refs": [],
-      "x_requires_audio": false,
+      "x_asset_refs": [
+        "AUD-PH-t"
+      ],
+      "x_requires_audio": true,
       "x_remediation": {
         "lesson_id": "L01-01",
         "block_id": "BL-L01-01-09",
@@ -789,7 +961,7 @@
     {
       "exercise_id": "EX-L01-01-12",
       "type": "single_choice",
-      "prompt": "Which word rhymes with sat?",
+      "prompt": "Which word rhymes with this word?",
       "options": [
         {
           "id": "o1",
@@ -808,10 +980,10 @@
       "accepted_answers": null,
       "answer_key": "o1",
       "feedback": {
-        "correct": "Yes! 'pat' and 'sat' end with the same sounds (a-t).",
+        "correct": "Yes! sat and pat end with the same sounds.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "'pat' and 'sat' end with the same sounds (a-t).",
-        "hint": "Sound out each word."
+        "explanation": "sat and pat end with the same sounds.",
+        "hint": "Read each word. Listen to the end of the word."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -825,16 +997,33 @@
       },
       "skill_tags": [
         "phonics.gpc",
-        "decoding.word_reading"
+        "decoding.word_reading",
+        "phonemic.awareness"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-01",
       "x_phase": "independent",
       "x_objective_ids": [
         "L01-01.O3"
       ],
       "x_instructions": "Read each word. Tap the right word.",
+      "x_say": "Which word rhymes with this word?",
+      "x_say_vi": "Từ nào cùng vần với từ này?",
+      "x_interaction": "pick",
+      "x_target": {
+        "kind": "word",
+        "text": "sat"
+      },
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-b168c97547",
+        "stimulus": [
+          "AUD-WD-sat"
+        ],
+        "explanation": "AUD-SY-14ce2d1978",
+        "hint": "AUD-SY-872f730f70"
+      },
       "x_decodable_check": {
         "lesson_id": "L01-01",
         "texts": [
@@ -844,8 +1033,10 @@
           "sat"
         ]
       },
-      "x_asset_refs": [],
-      "x_requires_audio": false,
+      "x_asset_refs": [
+        "AUD-WD-sat"
+      ],
+      "x_requires_audio": true,
       "x_remediation": {
         "lesson_id": "L01-01",
         "block_id": "BL-L01-01-09",
@@ -862,7 +1053,7 @@
     {
       "exercise_id": "EX-L01-01-13",
       "type": "multiple_select",
-      "prompt": "Tap ALL the words that end with the sound /t/.",
+      "prompt": "Tap ALL the words that end with this sound.",
       "options": [
         {
           "id": "o1",
@@ -888,9 +1079,9 @@
         "o2"
       ],
       "feedback": {
-        "correct": "Yes! 'sat' ends with t, which says /t/; 'pat' ends with t, which says /t/.",
+        "correct": "Yes! Sat ends with t. pat ends with t.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "'sat' ends with t, which says /t/; 'pat' ends with t, which says /t/.",
+        "explanation": "Sat ends with t. pat ends with t.",
         "hint": "Sound out each word."
       },
       "scoring": {
@@ -905,16 +1096,30 @@
       },
       "skill_tags": [
         "phonics.gpc",
-        "decoding.word_reading"
+        "decoding.word_reading",
+        "phonemic.awareness"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-01",
       "x_phase": "independent",
       "x_objective_ids": [
         "L01-01.O3"
       ],
       "x_instructions": "Read each word. Tap ALL the right words.",
+      "x_say": "Tap ALL the words that end with this sound.",
+      "x_say_vi": "Chạm vào TẤT CẢ các từ kết thúc bằng âm này.",
+      "x_interaction": "pick_many",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-0625780479",
+        "stimulus": [
+          "AUD-PH-t"
+        ],
+        "explanation": "AUD-SY-2b51431362",
+        "hint": "AUD-SY-e15f08ba4a"
+      },
       "x_decodable_check": {
         "lesson_id": "L01-01",
         "texts": [
@@ -924,8 +1129,10 @@
           "sap"
         ]
       },
-      "x_asset_refs": [],
-      "x_requires_audio": false,
+      "x_asset_refs": [
+        "AUD-PH-t"
+      ],
+      "x_requires_audio": true,
       "x_remediation": {
         "lesson_id": "L01-01",
         "block_id": "BL-L01-01-09",
@@ -962,9 +1169,9 @@
       "accepted_answers": null,
       "answer_key": "o2",
       "feedback": {
-        "correct": "Yes! You heard 'tap'. Say each sound in your head and check each letter.",
+        "correct": "Yes! You heard tap. Look at each letter and say its sound.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "You heard 'tap'. Say each sound in your head and check each letter.",
+        "explanation": "You heard tap. Look at each letter and say its sound.",
         "hint": "Sound out each word and compare."
       },
       "scoring": {
@@ -982,13 +1189,26 @@
         "phonemic.awareness"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-01",
       "x_phase": "independent",
       "x_objective_ids": [
         "L01-01.O3"
       ],
       "x_instructions": "Listen. Tap the word you hear.",
+      "x_say": "Listen. Tap the word you hear.",
+      "x_say_vi": "Nghe rồi chạm vào từ con nghe được.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": "tap",
+      "x_audio": {
+        "say": "AUD-SY-3848342fc9",
+        "stimulus": [
+          "AUD-WD-tap"
+        ],
+        "explanation": "AUD-SY-c314e72aaa",
+        "hint": "AUD-SY-860e3598a2"
+      },
       "x_decodable_check": {
         "lesson_id": "L01-01",
         "texts": [
@@ -1010,7 +1230,7 @@
     {
       "exercise_id": "EX-L01-01-15",
       "type": "fill_in",
-      "prompt": "Type the word.",
+      "prompt": "Spell the word.",
       "options": null,
       "items": null,
       "accepted_answers": [
@@ -1018,10 +1238,10 @@
       ],
       "answer_key": "pat",
       "feedback": {
-        "correct": "Yes! The word is 'pat': p - a - t. One code for each sound.",
+        "correct": "Yes! The word is pat.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "The word is 'pat': p - a - t. One code for each sound.",
-        "hint": "Say the word, say each sound, then write a letter for each sound."
+        "explanation": "The word is pat.",
+        "hint": "Say the word. Say each sound. Then choose a letter for each sound."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -1038,13 +1258,26 @@
         "writing.spelling"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-01",
       "x_phase": "independent",
       "x_objective_ids": [
         "L01-01.O4"
       ],
-      "x_instructions": "Listen. Type the word you hear.",
+      "x_instructions": "Listen. Spell the word you hear.",
+      "x_say": "Listen. Spell the word you hear.",
+      "x_say_vi": "Nghe rồi đánh vần từ con nghe được.",
+      "x_interaction": "spell",
+      "x_target": null,
+      "x_answer_word": "pat",
+      "x_audio": {
+        "say": "AUD-SY-1a46b00516",
+        "stimulus": [
+          "AUD-WD-pat"
+        ],
+        "explanation": "AUD-SY-2050aefb3b",
+        "hint": "AUD-SY-ebec8d3284"
+      },
       "x_decodable_check": {
         "lesson_id": "L01-01",
         "texts": [
@@ -1060,13 +1293,13 @@
         "block_id": "BL-L01-01-09",
         "note": "Encoding practice"
       },
-      "x_case_sensitive": true,
+      "x_case_sensitive": false,
       "x_trim_whitespace": true
     },
     {
       "exercise_id": "EX-L01-01-16",
       "type": "fill_in",
-      "prompt": "Type the word.",
+      "prompt": "Spell the word.",
       "options": null,
       "items": null,
       "accepted_answers": [
@@ -1074,10 +1307,10 @@
       ],
       "answer_key": "sat",
       "feedback": {
-        "correct": "Yes! The word is 'sat': s - a - t. One code for each sound.",
+        "correct": "Yes! The word is sat.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "The word is 'sat': s - a - t. One code for each sound.",
-        "hint": "Say the word, say each sound, then write a letter for each sound."
+        "explanation": "The word is sat.",
+        "hint": "Say the word. Say each sound. Then choose a letter for each sound."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -1094,13 +1327,26 @@
         "writing.spelling"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-01",
       "x_phase": "independent",
       "x_objective_ids": [
         "L01-01.O4"
       ],
-      "x_instructions": "Listen. Type the word you hear.",
+      "x_instructions": "Listen. Spell the word you hear.",
+      "x_say": "Listen. Spell the word you hear.",
+      "x_say_vi": "Nghe rồi đánh vần từ con nghe được.",
+      "x_interaction": "spell",
+      "x_target": null,
+      "x_answer_word": "sat",
+      "x_audio": {
+        "say": "AUD-SY-1a46b00516",
+        "stimulus": [
+          "AUD-WD-sat"
+        ],
+        "explanation": "AUD-SY-1f901cad2b",
+        "hint": "AUD-SY-ebec8d3284"
+      },
       "x_decodable_check": {
         "lesson_id": "L01-01",
         "texts": [
@@ -1116,7 +1362,7 @@
         "block_id": "BL-L01-01-09",
         "note": "Encoding practice"
       },
-      "x_case_sensitive": true,
+      "x_case_sensitive": false,
       "x_trim_whitespace": true
     },
     {
@@ -1127,27 +1373,35 @@
       "items": [
         {
           "question_id": "q1",
-          "prompt": "Who sat?",
+          "prompt": "Who sat? Tap the name.",
+          "x_prompt_vi": "Ai đã ngồi? Chạm vào tên.",
           "options": [
             {
               "id": "o1",
-              "text": "Pat"
+              "text": "sat"
             },
             {
               "id": "o2",
-              "text": "tap"
-            },
-            {
-              "id": "o3",
-              "text": "at"
+              "text": "Pat"
             }
           ],
-          "feedback": "The sentence says Pat sat."
+          "feedback": "The sentence says Pat sat. Pat is a name.",
+          "x_audio": {
+            "say": "AUD-SY-6c0980374a",
+            "explanation": "AUD-SY-9b4c9440ea"
+          },
+          "x_interaction": "tap_word",
+          "x_layout": [
+            [
+              "Pat",
+              "sat"
+            ]
+          ]
         }
       ],
       "accepted_answers": null,
       "answer_key": {
-        "q1": "o1"
+        "q1": "o2"
       },
       "feedback": {
         "correct": "Yes! Read each word, then the whole sentence.",
@@ -1169,13 +1423,24 @@
         "comprehension.literal"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-01",
       "x_phase": "reading",
       "x_objective_ids": [
         "L01-01.O3"
       ],
       "x_instructions": "Read the sentence. Tap the answer.",
+      "x_say": "Read the text first. Then listen to each question.",
+      "x_say_vi": "Đọc bài trước, rồi nghe từng câu hỏi.",
+      "x_interaction": "passage",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-9982e9eb78",
+        "stimulus": [],
+        "explanation": "AUD-SY-92e5dfbdf8",
+        "hint": null
+      },
       "x_decodable_check": {
         "lesson_id": "L01-01",
         "texts": []
@@ -1220,13 +1485,24 @@
         "writing.letter_formation"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-01",
       "x_phase": "writing",
       "x_objective_ids": [
         "L01-01.O5"
       ],
-      "x_instructions": "Do this on paper. Check with the list.",
+      "x_instructions": "Write each letter three times. Say the steps as you write.",
+      "x_say": "Write each letter three times. Say the steps as you write.",
+      "x_say_vi": "Viết mỗi chữ ba lần. Vừa viết vừa nói các bước.",
+      "x_interaction": "write",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-60afab3841",
+        "stimulus": [],
+        "explanation": null,
+        "hint": null
+      },
       "x_decodable_check": {
         "lesson_id": "L01-01",
         "texts": []
@@ -1253,14 +1529,35 @@
       ],
       "x_correction_guidance": "Trace the model three times while saying the cue, then copy once from memory.",
       "x_response_mode": "on_paper_then_self_check",
-      "x_engine_note": "short_written_response is NOT implemented by the app under default B1"
+      "x_write_mode": "letters",
+      "x_word_bank": null,
+      "x_engine_note": "recorded as an attempt without right/wrong or score; checked by an adult or by the learner with the rubric",
+      "x_letters": [
+        "s",
+        "a",
+        "t",
+        "p"
+      ]
     },
     {
       "exercise_id": "EX-L01-01-19",
       "type": "short_written_response",
-      "prompt": "Write these words: at, sat, pat.",
+      "prompt": "Listen and write. There are 3 words.",
       "options": null,
-      "items": null,
+      "items": [
+        {
+          "text": "at",
+          "audio": "AUD-WD-at"
+        },
+        {
+          "text": "sat",
+          "audio": "AUD-WD-sat"
+        },
+        {
+          "text": "pat",
+          "audio": "AUD-WD-pat"
+        }
+      ],
       "accepted_answers": null,
       "answer_key": {
         "type": "rubric",
@@ -1287,13 +1584,28 @@
         "phonics.encoding"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-01",
       "x_phase": "writing",
       "x_objective_ids": [
         "L01-01.O4"
       ],
-      "x_instructions": "Do this on paper. Listen to each word, then write it. Check with the list.",
+      "x_instructions": "Listen to each word. Then write it.",
+      "x_say": "Listen to each word. Then write it.",
+      "x_say_vi": "Nghe từng từ rồi viết.",
+      "x_interaction": "write",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-22239fbfd7",
+        "stimulus": [
+          "AUD-WD-at",
+          "AUD-WD-sat",
+          "AUD-WD-pat"
+        ],
+        "explanation": null,
+        "hint": null
+      },
       "x_decodable_check": {
         "lesson_id": "L01-01",
         "texts": [
@@ -1307,7 +1619,7 @@
         "AUD-WD-sat",
         "AUD-WD-pat"
       ],
-      "x_requires_audio": false,
+      "x_requires_audio": true,
       "x_remediation": {
         "lesson_id": "L01-01",
         "block_id": "BL-L01-01-09",
@@ -1323,7 +1635,9 @@
       ],
       "x_correction_guidance": "Say the word slowly, tap one finger per sound, then write one letter (or digraph) for each tap.",
       "x_response_mode": "on_paper_then_self_check",
-      "x_engine_note": "short_written_response is NOT implemented by the app under default B1"
+      "x_write_mode": "dictate_words",
+      "x_word_bank": null,
+      "x_engine_note": "recorded as an attempt without right/wrong or score; checked by an adult or by the learner with the rubric"
     },
     {
       "exercise_id": "EX-L01-01-20",
@@ -1347,9 +1661,9 @@
       "accepted_answers": null,
       "answer_key": "o3",
       "feedback": {
-        "correct": "Yes! The letter p makes the sound /p/, as in 'pat'.",
+        "correct": "Yes! The letter p makes this sound, as in pat.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "The letter p makes the sound /p/, as in 'pat'.",
+        "explanation": "The letter p makes this sound, as in pat.",
         "hint": "Say the sound yourself, then look at each letter."
       },
       "scoring": {
@@ -1366,13 +1680,26 @@
         "phonics.gpc"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-01",
       "x_phase": "assessment",
       "x_objective_ids": [
         "L01-01.O2"
       ],
       "x_instructions": "Listen. Tap the letter that makes this sound.",
+      "x_say": "Listen. Tap the letter that makes this sound.",
+      "x_say_vi": "Nghe âm rồi chạm vào chữ đọc ra âm đó.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": "pat",
+      "x_audio": {
+        "say": "AUD-SY-cfb16cade0",
+        "stimulus": [
+          "AUD-PH-p"
+        ],
+        "explanation": "AUD-SY-c5c2022f62",
+        "hint": "AUD-SY-ffacdfeac6"
+      },
       "x_decodable_check": {
         "lesson_id": "L01-01",
         "texts": [],
@@ -1414,9 +1741,9 @@
       "accepted_answers": null,
       "answer_key": "o1",
       "feedback": {
-        "correct": "Yes! You heard 'sat'. Say each sound in your head and check each letter.",
+        "correct": "Yes! You heard sat. Look at each letter and say its sound.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "You heard 'sat'. Say each sound in your head and check each letter.",
+        "explanation": "You heard sat. Look at each letter and say its sound.",
         "hint": "Sound out each word and compare."
       },
       "scoring": {
@@ -1434,13 +1761,26 @@
         "phonemic.awareness"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-01",
       "x_phase": "assessment",
       "x_objective_ids": [
         "L01-01.O3"
       ],
       "x_instructions": "Listen. Tap the word you hear.",
+      "x_say": "Listen. Tap the word you hear.",
+      "x_say_vi": "Nghe rồi chạm vào từ con nghe được.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": "sat",
+      "x_audio": {
+        "say": "AUD-SY-3848342fc9",
+        "stimulus": [
+          "AUD-WD-sat"
+        ],
+        "explanation": "AUD-SY-f1e24bd3b3",
+        "hint": "AUD-SY-860e3598a2"
+      },
       "x_decodable_check": {
         "lesson_id": "L01-01",
         "texts": [
@@ -1462,7 +1802,7 @@
     {
       "exercise_id": "EX-L01-01-22",
       "type": "single_choice",
-      "prompt": "Which word starts with the sound /t/?",
+      "prompt": "Which word starts with this sound?",
       "options": [
         {
           "id": "o1",
@@ -1481,9 +1821,9 @@
       "accepted_answers": null,
       "answer_key": "o2",
       "feedback": {
-        "correct": "Yes! 'tap' begins with t, which says /t/.",
+        "correct": "Yes! Tap starts with t.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "'tap' begins with t, which says /t/.",
+        "explanation": "Tap starts with t.",
         "hint": "Sound out each word."
       },
       "scoring": {
@@ -1498,16 +1838,30 @@
       },
       "skill_tags": [
         "phonics.gpc",
-        "decoding.word_reading"
+        "decoding.word_reading",
+        "phonemic.awareness"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-01",
       "x_phase": "assessment",
       "x_objective_ids": [
         "L01-01.O3"
       ],
       "x_instructions": "Read each word. Tap the right word.",
+      "x_say": "Which word starts with this sound?",
+      "x_say_vi": "Từ nào bắt đầu bằng âm này?",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-1f72038d73",
+        "stimulus": [
+          "AUD-PH-t"
+        ],
+        "explanation": "AUD-SY-b5776d9c6f",
+        "hint": "AUD-SY-e15f08ba4a"
+      },
       "x_decodable_check": {
         "lesson_id": "L01-01",
         "texts": [
@@ -1516,8 +1870,10 @@
           "pat"
         ]
       },
-      "x_asset_refs": [],
-      "x_requires_audio": false,
+      "x_asset_refs": [
+        "AUD-PH-t"
+      ],
+      "x_requires_audio": true,
       "x_remediation": {
         "lesson_id": "L01-01",
         "block_id": "BL-L01-01-09",
@@ -1534,7 +1890,7 @@
     {
       "exercise_id": "EX-L01-01-23",
       "type": "fill_in",
-      "prompt": "Type the word.",
+      "prompt": "Spell the word.",
       "options": null,
       "items": null,
       "accepted_answers": [
@@ -1542,10 +1898,10 @@
       ],
       "answer_key": "sap",
       "feedback": {
-        "correct": "Yes! The word is 'sap': s - a - p. One code for each sound.",
+        "correct": "Yes! The word is sap.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "The word is 'sap': s - a - p. One code for each sound.",
-        "hint": "Say the word, say each sound, then write a letter for each sound."
+        "explanation": "The word is sap.",
+        "hint": "Say the word. Say each sound. Then choose a letter for each sound."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -1562,13 +1918,26 @@
         "writing.spelling"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-01",
       "x_phase": "assessment",
       "x_objective_ids": [
         "L01-01.O4"
       ],
-      "x_instructions": "Listen. Type the word you hear.",
+      "x_instructions": "Listen. Spell the word you hear.",
+      "x_say": "Listen. Spell the word you hear.",
+      "x_say_vi": "Nghe rồi đánh vần từ con nghe được.",
+      "x_interaction": "spell",
+      "x_target": null,
+      "x_answer_word": "sap",
+      "x_audio": {
+        "say": "AUD-SY-1a46b00516",
+        "stimulus": [
+          "AUD-WD-sap"
+        ],
+        "explanation": "AUD-SY-58f0c2d03f",
+        "hint": "AUD-SY-ebec8d3284"
+      },
       "x_decodable_check": {
         "lesson_id": "L01-01",
         "texts": [
@@ -1584,13 +1953,13 @@
         "block_id": "BL-L01-01-09",
         "note": "Encoding practice"
       },
-      "x_case_sensitive": true,
+      "x_case_sensitive": false,
       "x_trim_whitespace": true
     },
     {
       "exercise_id": "EX-L01-01-24",
       "type": "single_choice",
-      "prompt": "Which word rhymes with tap?",
+      "prompt": "Which word rhymes with this word?",
       "options": [
         {
           "id": "o1",
@@ -1609,10 +1978,10 @@
       "accepted_answers": null,
       "answer_key": "o1",
       "feedback": {
-        "correct": "Yes! 'sap' and 'tap' end with the same sounds (a-p).",
+        "correct": "Yes! tap and sap end with the same sounds.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "'sap' and 'tap' end with the same sounds (a-p).",
-        "hint": "Sound out each word."
+        "explanation": "tap and sap end with the same sounds.",
+        "hint": "Read each word. Listen to the end of the word."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -1626,16 +1995,33 @@
       },
       "skill_tags": [
         "phonics.gpc",
-        "decoding.word_reading"
+        "decoding.word_reading",
+        "phonemic.awareness"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-01",
       "x_phase": "assessment",
       "x_objective_ids": [
         "L01-01.O3"
       ],
       "x_instructions": "Read each word. Tap the right word.",
+      "x_say": "Which word rhymes with this word?",
+      "x_say_vi": "Từ nào cùng vần với từ này?",
+      "x_interaction": "pick",
+      "x_target": {
+        "kind": "word",
+        "text": "tap"
+      },
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-b168c97547",
+        "stimulus": [
+          "AUD-WD-tap"
+        ],
+        "explanation": "AUD-SY-451d5d1461",
+        "hint": "AUD-SY-872f730f70"
+      },
       "x_decodable_check": {
         "lesson_id": "L01-01",
         "texts": [
@@ -1645,8 +2031,10 @@
           "tap"
         ]
       },
-      "x_asset_refs": [],
-      "x_requires_audio": false,
+      "x_asset_refs": [
+        "AUD-WD-tap"
+      ],
+      "x_requires_audio": true,
       "x_remediation": {
         "lesson_id": "L01-01",
         "block_id": "BL-L01-01-09",

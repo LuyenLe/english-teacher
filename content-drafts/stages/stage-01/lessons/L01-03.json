@@ -6,31 +6,38 @@
   "objectives": [
     {
       "objective_id": "L01-03.O1",
-      "text": "Learn the sound each new letter makes (/ɡ/, /ɑ/, /k/): hear it, say it, link it to a keyword word; know that c and k both make /k/."
+      "text": "Learn the sound of each new letter: hear it, say it, and find it in a word. Know that c and k make the same sound.",
+      "x_text_vi": "Học âm của từng chữ mới: nghe, nói theo và tìm âm đó trong từ. Biết c và k đọc cùng một âm."
     },
     {
       "objective_id": "L01-03.O2",
-      "text": "Choose the letter(s) that make a sound you hear (g, o, c, k)."
+      "text": "Choose the letter(s) that make a sound you hear (g, o, c, k).",
+      "x_text_vi": "Nghe âm và chọn đúng chữ (g, o, c, k)."
     },
     {
       "objective_id": "L01-03.O3",
-      "text": "Read and spell CVC words with the letters taught so far."
+      "text": "Read and spell CVC words with the letters taught so far.",
+      "x_text_vi": "Đọc và đánh vần từ ba chữ bằng các chữ đã học."
     },
     {
       "objective_id": "L01-03.O4",
-      "text": "Read the tricky words 'I' and 'the', and a four-sentence passage."
+      "text": "Read the tricky words 'I' and 'the', and a four-sentence passage.",
+      "x_text_vi": "Đọc từ đặc biệt 'I', 'the' và một đoạn bốn câu."
     },
     {
       "objective_id": "L01-03.O5",
-      "text": "Write a short dictated sentence with a capital letter and an end mark."
+      "text": "Write a short dictated sentence with a capital letter and an end mark.",
+      "x_text_vi": "Nghe và viết một câu ngắn, có chữ hoa đầu câu và dấu cuối câu."
     },
     {
       "objective_id": "L01-03.O6",
-      "text": "Form the letters g, o, c and k."
+      "text": "Form the letters g, o, c and k.",
+      "x_text_vi": "Viết đúng nét các chữ g, o, c và k."
     }
   ],
+  "x_title_vi": "Thêm âm mới: g, o, c, k",
   "status": "draft",
-  "content_version": "0.1.0-draft",
+  "content_version": "0.2.0-draft",
   "prerequisites": [
     "L01-02"
   ],
@@ -39,12 +46,20 @@
       "block_id": "BL-L01-03-01",
       "type": "intro",
       "order": 1,
-      "body": "Today: g, o, c, k. Two letters (c and k) make the same sound. You will also learn two tricky words and write a sentence.",
+      "body": "Today you will learn four more letters. Two of them make the same sound. You will also write a sentence.",
       "examples": [],
       "asset_refs": [],
       "metadata": {
         "title": "What you will learn",
-        "x_phase": "intro"
+        "title_vi": "Hôm nay học gì",
+        "x_phase": "intro",
+        "say": {
+          "text": "Today you will learn four more letters. Two of them make the same sound. You will also write a sentence.",
+          "vi": "Hôm nay con học thêm bốn chữ. Hai chữ trong đó đọc cùng một âm. Con cũng sẽ viết một câu.",
+          "audio": "AUD-SY-e340ab53d9"
+        },
+        "play": [],
+        "view": "intro"
       }
     },
     {
@@ -56,6 +71,7 @@
       "asset_refs": [],
       "metadata": {
         "title": "Warm-up",
+        "title_vi": "Khởi động: ôn bài cũ",
         "x_phase": "review",
         "exercise_ids": [
           "EX-L01-03-01",
@@ -67,72 +83,152 @@
       "block_id": "BL-L01-03-03",
       "type": "explanation",
       "order": 3,
-      "body": "The letter g makes the sound /ɡ/, as in the word 'got'. How to say it: Back of the tongue lifts to the roof of the mouth, voiced pop. Clip it.",
+      "body": "The letter g makes this sound. Listen. You can hear it in the word got.",
       "examples": [
         "got"
       ],
       "asset_refs": [
         "AUD-PH-g",
+        "AUD-WD-got",
         "IMG-MOUTH-g"
       ],
       "metadata": {
-        "title": "New code: g says /ɡ/",
+        "title": "New sound: g",
+        "title_vi": "Âm mới: g",
         "x_phase": "teach",
-        "x_gpc": "g->/ɡ/"
+        "x_gpc": "g->/ɡ/",
+        "grapheme": "g",
+        "keyword": "got",
+        "position": "start",
+        "position_index": 0,
+        "say": {
+          "text": "The letter g makes this sound. Listen.",
+          "vi": "Chữ g đọc là âm này. Nghe nhé.",
+          "audio": "AUD-SY-7069411fcb"
+        },
+        "play": [
+          "AUD-PH-g",
+          "AUD-WD-got"
+        ],
+        "view": "sound",
+        "adult": {
+          "en": "Back of the tongue lifts to the roof of the mouth, voiced pop. Clip it.",
+          "vi": "Cuống lưỡi nâng chạm vòm miệng rồi bật ra, có rung cổ họng. Nói gọn."
+        }
       }
     },
     {
       "block_id": "BL-L01-03-04",
       "type": "explanation",
       "order": 4,
-      "body": "The letter o makes the sound /ɑ/, as in the word 'on'. How to say it: Mouth open, tongue low and back, lips relaxed (not rounded). Short vowel; accent variants such as [ɔ] in dog/log/fog are accepted.",
+      "body": "The letter o makes this sound. Listen. You can hear it in the word on.",
       "examples": [
         "on"
       ],
       "asset_refs": [
         "AUD-PH-o",
+        "AUD-WD-on",
         "IMG-MOUTH-o"
       ],
       "metadata": {
-        "title": "New code: o says /ɑ/",
+        "title": "New sound: o",
+        "title_vi": "Âm mới: o",
         "x_phase": "teach",
-        "x_gpc": "o->/ɑ/"
+        "x_gpc": "o->/ɑ/",
+        "grapheme": "o",
+        "keyword": "on",
+        "position": "start",
+        "position_index": 0,
+        "say": {
+          "text": "The letter o makes this sound. Listen.",
+          "vi": "Chữ o đọc là âm này. Nghe nhé.",
+          "audio": "AUD-SY-734d2e7a47"
+        },
+        "play": [
+          "AUD-PH-o",
+          "AUD-WD-on"
+        ],
+        "view": "sound",
+        "adult": {
+          "en": "Mouth open, tongue low and back, lips relaxed (not rounded). Short vowel; a slightly different vowel in dog, log and fog is accepted.",
+          "vi": "Miệng mở, lưỡi thấp và lùi về sau, môi thả lỏng, không tròn môi. Âm ngắn. Giọng vùng miền ở dog, log, fog có thể khác một chút, vẫn chấp nhận."
+        }
       }
     },
     {
       "block_id": "BL-L01-03-05",
       "type": "explanation",
       "order": 5,
-      "body": "The letter c makes the sound /k/, as in the word 'cat'. How to say it: Back of the tongue lifts to the roof of the mouth, no voice, puff of air. Clip it.",
+      "body": "The letter c makes this sound. Listen. You can hear it in the word cat.",
       "examples": [
         "cat"
       ],
       "asset_refs": [
-        "AUD-PH-c",
+        "AUD-PH-k",
+        "AUD-WD-cat",
         "IMG-MOUTH-c"
       ],
       "metadata": {
-        "title": "New code: c says /k/",
+        "title": "New sound: c",
+        "title_vi": "Âm mới: c",
         "x_phase": "teach",
-        "x_gpc": "c->/k/"
+        "x_gpc": "c->/k/",
+        "grapheme": "c",
+        "keyword": "cat",
+        "position": "start",
+        "position_index": 0,
+        "say": {
+          "text": "The letter c makes this sound. Listen.",
+          "vi": "Chữ c đọc là âm này. Nghe nhé.",
+          "audio": "AUD-SY-7f463846cd"
+        },
+        "play": [
+          "AUD-PH-k",
+          "AUD-WD-cat"
+        ],
+        "view": "sound",
+        "adult": {
+          "en": "Back of the tongue lifts to the roof of the mouth, no voice, puff of air. Clip it.",
+          "vi": "Cuống lưỡi nâng chạm vòm miệng rồi bật hơi, không rung cổ họng. Nói gọn."
+        }
       }
     },
     {
       "block_id": "BL-L01-03-06",
       "type": "explanation",
       "order": 6,
-      "body": "The letter k makes the sound /k/, as in the word 'kid'. How to say it: Same sound as c. Clip it.",
+      "body": "The letter k makes the same sound as c. Listen. You can hear it in the word kid.",
       "examples": [
         "kid"
       ],
       "asset_refs": [
         "AUD-PH-k",
+        "AUD-WD-kid",
         "IMG-MOUTH-k"
       ],
       "metadata": {
-        "title": "New code: k says /k/",
+        "title": "New sound: k",
+        "title_vi": "Âm mới: k",
         "x_phase": "teach",
-        "x_gpc": "k->/k/"
+        "x_gpc": "k->/k/",
+        "grapheme": "k",
+        "keyword": "kid",
+        "position": "start",
+        "position_index": 0,
+        "say": {
+          "text": "The letter k makes the same sound as c. Listen.",
+          "vi": "k đọc cùng âm với c. Nghe nhé.",
+          "audio": "AUD-SY-09835dfdca"
+        },
+        "play": [
+          "AUD-PH-k",
+          "AUD-WD-kid"
+        ],
+        "view": "sound",
+        "adult": {
+          "en": "Same sound as c. Clip it.",
+          "vi": "Cùng âm với c. Nói gọn."
+        }
       }
     },
     {
@@ -149,17 +245,35 @@
       ],
       "metadata": {
         "title": "How to write the letters",
-        "x_phase": "teach"
+        "title_vi": "Cách viết các chữ",
+        "x_phase": "teach",
+        "letters": [
+          "g",
+          "o",
+          "c",
+          "k"
+        ],
+        "say": {
+          "text": "Watch how to write the letter. Then trace it with your finger.",
+          "vi": "Xem cách viết chữ, rồi tô theo bằng ngón tay.",
+          "audio": "AUD-SY-e7e96107dc"
+        },
+        "play": [],
+        "view": "formation",
+        "adult": {
+          "en": "Say each step aloud while the learner traces. Check the start point and the direction first, the shape second.",
+          "vi": "Đọc to từng bước khi con tô chữ. Xem điểm bắt đầu và hướng nét trước, hình chữ sau."
+        }
       }
     },
     {
       "block_id": "BL-L01-03-08",
       "type": "explanation",
       "order": 8,
-      "body": "Some words have a part that does not follow the codes you know yet. We mark that part and learn the whole word by heart. Learn: I, the.",
+      "body": "Some words have a part that does not follow the sounds you know. We mark that part with a heart and learn the whole word by heart.",
       "examples": [
-        "I  /aɪ/  - The letter i says its name /aɪ/ when it is a word by itself.",
-        "the  /ðə/  - th and e are not taught yet as a code; learn the whole word."
+        "I",
+        "the"
       ],
       "asset_refs": [
         "AUD-WD-i",
@@ -167,18 +281,50 @@
       ],
       "metadata": {
         "title": "Tricky words",
+        "title_vi": "Từ đặc biệt",
         "x_phase": "teach",
         "x_tricky_words": [
           "I",
           "the"
-        ]
+        ],
+        "words": [
+          {
+            "word": "I",
+            "heart": [
+              0
+            ]
+          },
+          {
+            "word": "the",
+            "heart": [
+              0,
+              1,
+              2
+            ]
+          }
+        ],
+        "x_reviewer_notes": [
+          "I /aɪ/ - The letter i says its name /aɪ/ when it is a word by itself.",
+          "the /ðə/ - th and e are not taught yet as a code; learn the whole word."
+        ],
+        "say": {
+          "text": "Some words have a part that does not follow the sounds you know. We mark that part with a heart and learn the whole word by heart.",
+          "vi": "Có từ có phần không đọc theo âm đã học. Phần đó được đánh dấu trái tim, và ta học thuộc cả từ.",
+          "audio": "AUD-SY-6ad3a4b247"
+        },
+        "play": [],
+        "view": "tricky",
+        "adult": {
+          "en": "Point to the heart letters: this part must be remembered. The other letters say the sounds already taught.",
+          "vi": "Chỉ vào chữ có trái tim: phần này phải nhớ. Các chữ còn lại đọc theo âm đã học."
+        }
       }
     },
     {
       "block_id": "BL-L01-03-09",
       "type": "audio",
       "order": 9,
-      "body": "Listen to each word said sound by sound, then blended: got, dog, cat, cot, kid, can.",
+      "body": "Listen to the sounds one by one. Then listen to the whole word.",
       "examples": [
         "got",
         "dog",
@@ -193,39 +339,118 @@
         "AUD-WD-cat",
         "AUD-WD-cot",
         "AUD-WD-kid",
-        "AUD-WD-can"
+        "AUD-WD-can",
+        "AUD-PH-g",
+        "AUD-PH-o",
+        "AUD-PH-t",
+        "AUD-PH-d",
+        "AUD-PH-k",
+        "AUD-PH-a",
+        "AUD-PH-i",
+        "AUD-PH-n"
       ],
       "metadata": {
         "title": "Listen: sounds, then the word",
-        "x_phase": "worked_example"
+        "title_vi": "Nghe từng âm, rồi nghe cả từ",
+        "x_phase": "worked_example",
+        "say": {
+          "text": "Listen to the sounds one by one. Then listen to the whole word.",
+          "vi": "Nghe từng âm một, rồi nghe cả từ.",
+          "audio": "AUD-SY-d835955127"
+        },
+        "play": [],
+        "view": "listen_blend",
+        "adult": {
+          "en": "Say the sounds one at a time without adding 'uh', then say the whole word. The learner only listens here.",
+          "vi": "Nói từng âm, không thêm 'ơ', rồi nói cả từ. Ở bước này con chỉ nghe."
+        }
       }
     },
     {
       "block_id": "BL-L01-03-10",
       "type": "example",
       "order": 10,
-      "body": "Say each sound in order, with a short touch under each letter (or letters, for a digraph). Then slide the sounds together to say the word. To spell, do the same in reverse: say the word, say each sound, and write one letter (or digraph) for each sound.",
+      "body": "Touch each letter and say its sound. Then slide the sounds together and say the word.",
       "examples": [
         "d - o - g  ->  dog",
         "c - a - t  ->  cat",
         "k - i - d  ->  kid",
         "g - o - t  ->  got"
       ],
-      "asset_refs": [],
+      "asset_refs": [
+        "AUD-WD-dog",
+        "AUD-WD-cat",
+        "AUD-WD-kid",
+        "AUD-WD-got",
+        "AUD-PH-d",
+        "AUD-PH-o",
+        "AUD-PH-g",
+        "AUD-PH-k",
+        "AUD-PH-a",
+        "AUD-PH-t",
+        "AUD-PH-i"
+      ],
       "metadata": {
-        "title": "Worked example: blend and segment",
-        "x_phase": "worked_example"
+        "title": "Blend the sounds",
+        "title_vi": "Ghép âm thành từ",
+        "x_phase": "worked_example",
+        "words": [
+          {
+            "word": "dog",
+            "graphemes": [
+              "d",
+              "o",
+              "g"
+            ]
+          },
+          {
+            "word": "cat",
+            "graphemes": [
+              "c",
+              "a",
+              "t"
+            ]
+          },
+          {
+            "word": "kid",
+            "graphemes": [
+              "k",
+              "i",
+              "d"
+            ]
+          },
+          {
+            "word": "got",
+            "graphemes": [
+              "g",
+              "o",
+              "t"
+            ]
+          }
+        ],
+        "say": {
+          "text": "Touch each letter and say its sound. Then slide the sounds together and say the word.",
+          "vi": "Chạm từng chữ và nói âm của nó. Rồi trượt các âm lại với nhau và nói cả từ.",
+          "audio": "AUD-SY-0cf58216d7"
+        },
+        "play": [],
+        "view": "blend",
+        "adult": {
+          "en": "To spell, go the other way: say the word, say each sound, then write one letter (or one pair of letters) for each sound.",
+          "vi": "Khi đánh vần thì làm ngược lại: nói từ, nói từng âm, rồi viết một chữ (hoặc một cặp chữ) cho mỗi âm."
+        }
       }
     },
     {
       "block_id": "BL-L01-03-11",
       "type": "exercise",
       "order": 11,
-      "body": "Try these with help. Listen, look and say the sounds.",
+      "body": "Try these together. Listen, look and say the sounds.",
       "examples": [],
       "asset_refs": [],
       "metadata": {
         "title": "Guided practice",
+        "title_vi": "Làm cùng nhau",
         "x_phase": "guided",
         "exercise_ids": [
           "EX-L01-03-03",
@@ -247,6 +472,7 @@
       "asset_refs": [],
       "metadata": {
         "title": "Independent practice",
+        "title_vi": "Tự làm",
         "x_phase": "independent",
         "exercise_ids": [
           "EX-L01-03-10",
@@ -275,11 +501,12 @@
         "IMG-ILL-L01-03-01"
       ],
       "metadata": {
-        "title": "Read: Tom's pets",
+        "title": "Read: Tom and a dog",
+        "title_vi": "Bài đọc: Tom and a dog",
         "x_phase": "reading",
         "kind": "decodable_passage",
         "passage": {
-          "title": "Tom's pets",
+          "title": "Tom and a dog",
           "text": "Tom got a cat and a dog. The cat sat on a mat. The dog can dig. Tom can nap on a cot.",
           "locale": "en-US",
           "grapheme_scope": [
@@ -314,7 +541,16 @@
           },
           "x_naturalness_self_assessment": "Natural and coherent: a child and two pets, each sentence shows one action. Needs human judgement.",
           "x_naturalness_review": "PENDING_HUMAN_REVIEW"
-        }
+        },
+        "say": {
+          "text": "Read the text by yourself first. Then listen to check.",
+          "vi": "Con tự đọc trước. Sau đó nghe để kiểm tra lại.",
+          "audio": "AUD-SY-3e6d5c3647"
+        },
+        "play": [
+          "AUD-PS-L01-03"
+        ],
+        "view": "passage"
       }
     },
     {
@@ -326,6 +562,7 @@
       "asset_refs": [],
       "metadata": {
         "title": "Read the passage",
+        "title_vi": "Đọc đoạn văn",
         "x_phase": "reading",
         "exercise_ids": [
           "EX-L01-03-20"
@@ -336,11 +573,12 @@
       "block_id": "BL-L01-03-15",
       "type": "exercise",
       "order": 15,
-      "body": "Write on paper.",
+      "body": "Listen, then write.",
       "examples": [],
       "asset_refs": [],
       "metadata": {
         "title": "Write",
+        "title_vi": "Viết",
         "x_phase": "writing",
         "exercise_ids": [
           "EX-L01-03-21",
@@ -353,11 +591,12 @@
       "block_id": "BL-L01-03-16",
       "type": "exercise",
       "order": 16,
-      "body": "Five questions. Try to get at least 4 right (PROPOSAL, not decided).",
+      "body": "Five questions. Show what you know.",
       "examples": [],
       "asset_refs": [],
       "metadata": {
         "title": "Check what you learned",
+        "title_vi": "Kiểm tra lại",
         "x_phase": "assessment",
         "exercise_ids": [
           "EX-L01-03-24",
@@ -377,7 +616,15 @@
       "asset_refs": [],
       "metadata": {
         "title": "Summary and next step",
-        "x_phase": "summary"
+        "title_vi": "Tổng kết",
+        "x_phase": "summary",
+        "say": {
+          "text": "Well done! You finished this lesson.",
+          "vi": "Giỏi lắm! Con đã học xong bài này.",
+          "audio": "AUD-SY-75a45ea519"
+        },
+        "play": [],
+        "view": "summary"
       }
     }
   ],
@@ -404,7 +651,10 @@
   "x_known_gaps": [
     "Which letter (c or k) spells /k/ in a word is not taught as a rule yet; dictation accepts only the standard spelling. Proposal: teach 'c before a/o/u, k before i/e' in a later lesson.",
     "Audio and images MISSING.",
-    "Accent: o may be [ɔ] in dog (accepted variant)."
+    "Accent: o may be [ɔ] in dog (accepted variant).",
+    "Missing files: 21 audio, 5 image.",
+    "21 of 21 listening exercises need an adult to read aloud because the sound file is missing.",
+    "Every sound file that exists is a DRAFT machine voice; no person has listened to and approved it."
   ],
   "x_gpc_scope": {
     "taught_before": [

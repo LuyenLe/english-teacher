@@ -6,27 +6,33 @@
   "objectives": [
     {
       "objective_id": "L00-02.O1",
-      "text": "Tell one letter from a word."
+      "text": "Tell one letter from a word.",
+      "x_text_vi": "Phân biệt một chữ cái với một từ."
     },
     {
       "objective_id": "L00-02.O2",
-      "text": "Tell a word from a sentence."
+      "text": "Tell a word from a sentence.",
+      "x_text_vi": "Phân biệt một từ với một câu."
     },
     {
       "objective_id": "L00-02.O3",
-      "text": "Name the marks that end a sentence: period (.), question mark (?), exclamation mark (!)."
+      "text": "Name the marks that end a sentence: period (.), question mark (?), exclamation mark (!).",
+      "x_text_vi": "Gọi tên các dấu kết thúc câu: dấu chấm (.), dấu hỏi (?), dấu than (!)."
     },
     {
       "objective_id": "L00-02.O4",
-      "text": "Count the words in a short sentence by their spaces."
+      "text": "Count the words in a short sentence by their spaces.",
+      "x_text_vi": "Đếm số từ trong câu ngắn nhờ các khoảng trắng."
     },
     {
       "objective_id": "L00-02.O5",
-      "text": "Draw the pre-writing strokes: vertical line, horizontal line, circle, slanted line."
+      "text": "Draw the pre-writing strokes: vertical line, horizontal line, circle, slanted line.",
+      "x_text_vi": "Vẽ các nét chuẩn bị viết: nét đứng, nét ngang, vòng tròn, nét xiên."
     }
   ],
+  "x_title_vi": "Chữ cái, từ và câu",
   "status": "draft",
-  "content_version": "0.1.0-draft",
+  "content_version": "0.2.0-draft",
   "prerequisites": [
     "L00-01"
   ],
@@ -35,72 +41,163 @@
       "block_id": "BL-L00-02-01",
       "type": "intro",
       "order": 1,
-      "body": "Today you will learn the parts of print: letters, words and sentences. You will also practise the strokes you need for writing.",
+      "body": "Today you will learn about letters, words and sentences.",
       "examples": [],
       "asset_refs": [],
       "metadata": {
         "title": "What you will learn",
-        "x_phase": "intro"
+        "title_vi": "Hôm nay học gì",
+        "x_phase": "intro",
+        "say": {
+          "text": "Today you will learn about letters, words and sentences.",
+          "vi": "Hôm nay con học về chữ cái, từ và câu.",
+          "audio": "AUD-SY-ea8dc7b562"
+        },
+        "play": [],
+        "view": "intro"
       }
     },
     {
       "block_id": "BL-L00-02-02",
       "type": "explanation",
       "order": 2,
-      "body": "A letter is one shape, like m. A word is letters together with a space on each side, like mat. A sentence is words that say a whole idea. A sentence starts with a capital letter and ends with a mark.",
+      "body": "This is one letter. This is a word: letters with a space on each side. Some words have only one letter, like a and I. This is a sentence: words that say a whole idea. It starts with a capital letter and ends with a mark.",
       "examples": [
-        "m = one letter",
-        "mat = one word",
-        "The mat is wet. = one sentence"
+        "m",
+        "mat",
+        "The mat is wet."
       ],
       "asset_refs": [],
       "metadata": {
         "title": "Letter, word, sentence",
-        "x_phase": "teach"
+        "title_vi": "Chữ cái, từ, câu",
+        "x_phase": "teach",
+        "units": [
+          {
+            "kind": "letter",
+            "text": "m"
+          },
+          {
+            "kind": "word",
+            "text": "mat"
+          },
+          {
+            "kind": "one_letter_word",
+            "text": "a"
+          },
+          {
+            "kind": "one_letter_word",
+            "text": "I"
+          },
+          {
+            "kind": "sentence",
+            "text": "The mat is wet."
+          }
+        ],
+        "say": {
+          "text": "This is one letter. This is a word: letters with a space on each side. Some words have only one letter, like a and I. This is a sentence: words that say a whole idea. It starts with a capital letter and ends with a mark.",
+          "vi": "Đây là một chữ cái. Đây là một từ: các chữ có khoảng trắng hai bên. Có từ chỉ gồm một chữ, như a và I. Đây là một câu: các từ nói trọn một ý, bắt đầu bằng chữ hoa và kết thúc bằng dấu câu.",
+          "audio": "AUD-SY-356d2c53b5"
+        },
+        "play": [],
+        "view": "units",
+        "adult": {
+          "en": "Show the spaces with your finger. One letter can be a word when it stands alone: a, I.",
+          "vi": "Chỉ vào các khoảng trắng. Một chữ cái đứng riêng cũng có thể là một từ: a, I."
+        }
       }
     },
     {
       "block_id": "BL-L00-02-03",
       "type": "explanation",
       "order": 3,
-      "body": "A period (.) ends a sentence that tells something. A question mark (?) ends a question. An exclamation mark (!) ends a sentence with strong feeling.",
+      "body": "Three marks can end a sentence: a period, a question mark and an exclamation mark. Listen to each sentence.",
       "examples": [
         "The dog ran.",
         "Can the dog run?",
         "The dog ran!"
       ],
-      "asset_refs": [],
+      "asset_refs": [
+        "AUD-SN-the-dog-ran",
+        "AUD-SN-can-the-dog-run"
+      ],
       "metadata": {
         "title": "Marks that end a sentence",
-        "x_phase": "teach"
+        "title_vi": "Dấu kết thúc câu",
+        "x_phase": "teach",
+        "say": {
+          "text": "Three marks can end a sentence: a period, a question mark and an exclamation mark. Listen to each sentence.",
+          "vi": "Có ba dấu kết thúc câu: dấu chấm, dấu hỏi và dấu than. Nghe từng câu nhé.",
+          "audio": "AUD-SY-2a95a6ea37"
+        },
+        "play": [
+          "AUD-SN-the-dog-ran",
+          "AUD-SN-can-the-dog-run"
+        ],
+        "view": "end_marks",
+        "adult": {
+          "en": "A period tells something. A question mark asks. An exclamation mark shows strong feeling. Change your voice for each one.",
+          "vi": "Dấu chấm để kể, dấu hỏi để hỏi, dấu than để nói mạnh. Đổi giọng đọc cho từng dấu."
+        }
       }
     },
     {
       "block_id": "BL-L00-02-04",
       "type": "example",
       "order": 4,
-      "body": "Look at: The dog sat. Point to the first word and say one. Move to the next space and say two. Move to the next space and say three. There are three words.",
+      "body": "Point to the first word and say one. Move to the next word and say two. Move to the next word and say three.",
       "examples": [
-        "The (1) dog (2) sat. (3)"
+        "The dog sat."
       ],
       "asset_refs": [],
       "metadata": {
-        "title": "Worked example: counting words",
-        "x_phase": "worked_example"
+        "title": "Count the words",
+        "title_vi": "Đếm từ",
+        "x_phase": "worked_example",
+        "layout": [
+          [
+            "The",
+            "dog",
+            "sat."
+          ]
+        ],
+        "say": {
+          "text": "Point to the first word and say one. Move to the next word and say two. Move to the next word and say three.",
+          "vi": "Chỉ vào từ thứ nhất, nói một. Sang từ kế tiếp, nói hai. Sang từ kế tiếp nữa, nói ba.",
+          "audio": "AUD-SY-ea49b20f56"
+        },
+        "play": [],
+        "view": "count_words"
       }
     },
     {
       "block_id": "BL-L00-02-05",
       "type": "image",
       "order": 5,
-      "body": "Four strokes: a line down, a line across, a circle (go round to the left and down), and a slanted line down.",
+      "body": "Watch each line. Then trace it with your finger.",
       "examples": [],
-      "asset_refs": [
-        "IMG-ILL-L00-02-01"
-      ],
+      "asset_refs": [],
       "metadata": {
-        "title": "Pre-writing strokes",
-        "x_phase": "teach"
+        "title": "Lines and circles for writing",
+        "title_vi": "Nét cơ bản để tập viết",
+        "x_phase": "teach",
+        "strokes": [
+          "down",
+          "across",
+          "circle",
+          "slant"
+        ],
+        "say": {
+          "text": "Watch each line. Then trace it with your finger.",
+          "vi": "Xem từng nét, rồi tô theo bằng ngón tay.",
+          "audio": "AUD-SY-99f4608338"
+        },
+        "play": [],
+        "view": "strokes",
+        "adult": {
+          "en": "Down: top to bottom. Across: left to right. Circle: go round to the left and close it. Slant: top to bottom.",
+          "vi": "Nét đứng: trên xuống. Nét ngang: trái sang phải. Vòng tròn: vòng sang trái rồi khép lại. Nét xiên: trên xuống."
+        }
       }
     },
     {
@@ -112,6 +209,7 @@
       "asset_refs": [],
       "metadata": {
         "title": "Warm-up",
+        "title_vi": "Khởi động: ôn bài cũ",
         "x_phase": "review",
         "exercise_ids": [
           "EX-L00-02-01"
@@ -122,11 +220,12 @@
       "block_id": "BL-L00-02-07",
       "type": "exercise",
       "order": 7,
-      "body": "Try these with help. Read the hint if you are unsure.",
+      "body": "Try these together.",
       "examples": [],
       "asset_refs": [],
       "metadata": {
         "title": "Guided practice",
+        "title_vi": "Làm cùng nhau",
         "x_phase": "guided",
         "exercise_ids": [
           "EX-L00-02-02",
@@ -146,6 +245,7 @@
       "asset_refs": [],
       "metadata": {
         "title": "Independent practice",
+        "title_vi": "Tự làm",
         "x_phase": "independent",
         "exercise_ids": [
           "EX-L00-02-07",
@@ -159,11 +259,12 @@
       "block_id": "BL-L00-02-09",
       "type": "exercise",
       "order": 9,
-      "body": "Practise the strokes on paper.",
+      "body": "Draw the lines and circles.",
       "examples": [],
       "asset_refs": [],
       "metadata": {
         "title": "Pre-writing",
+        "title_vi": "Tập nét",
         "x_phase": "writing",
         "exercise_ids": [
           "EX-L00-02-11"
@@ -174,11 +275,12 @@
       "block_id": "BL-L00-02-10",
       "type": "exercise",
       "order": 10,
-      "body": "Four questions. Try to get at least 3 right (PROPOSAL, not decided).",
+      "body": "Four questions. Show what you know.",
       "examples": [],
       "asset_refs": [],
       "metadata": {
         "title": "Check what you learned",
+        "title_vi": "Kiểm tra lại",
         "x_phase": "assessment",
         "exercise_ids": [
           "EX-L00-02-12",
@@ -197,7 +299,15 @@
       "asset_refs": [],
       "metadata": {
         "title": "Summary and next step",
-        "x_phase": "summary"
+        "title_vi": "Tổng kết",
+        "x_phase": "summary",
+        "say": {
+          "text": "Well done! You finished this lesson.",
+          "vi": "Giỏi lắm! Con đã học xong bài này.",
+          "audio": "AUD-SY-75a45ea519"
+        },
+        "play": [],
+        "view": "summary"
       }
     }
   ],
@@ -221,8 +331,10 @@
   },
   "x_remediation_recommendation": "If 2 or fewer are correct: redo the worked example of counting words with real sentences; use physical word cards.",
   "x_known_gaps": [
-    "Pre-writing is on paper: the app cannot see it (short_written_response is not implemented under B1).",
-    "1 illustration (IMG-ILL-L00-02-01)."
+    "The app cannot judge handwriting: an adult or the learner checks it with the list.",
+    "Missing files: 4 audio, 0 image.",
+    "2 of 2 listening exercises need an adult to read aloud because the sound file is missing.",
+    "Every sound file that exists is a DRAFT machine voice; no person has listened to and approved it."
   ],
   "x_gpc_scope": {
     "taught_before": [],

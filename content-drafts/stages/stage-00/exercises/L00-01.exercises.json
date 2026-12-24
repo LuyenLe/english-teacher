@@ -1,6 +1,6 @@
 {
   "lesson_id": "L00-01",
-  "content_version": "0.1.0-draft",
+  "content_version": "0.2.0-draft",
   "exercises": [
     {
       "exercise_id": "EX-L00-01-01",
@@ -9,20 +9,20 @@
       "options": [
         {
           "id": "o1",
-          "text": "a picture of a dog"
+          "text": "picture"
         },
         {
           "id": "o2",
-          "text": "the word dog"
+          "text": "dog"
         }
       ],
       "items": null,
       "accepted_answers": null,
       "answer_key": "o2",
       "feedback": {
-        "correct": "Yes! Print is made of letters. The word dog is print. A picture is not print.",
+        "correct": "Yes! Print is made of letters. A picture is not print.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "Print is made of letters. The word dog is print. A picture is not print.",
+        "explanation": "Print is made of letters. A picture is not print.",
         "hint": "Print is writing with letters."
       },
       "scoring": {
@@ -39,31 +39,48 @@
         "print.concepts"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L00-01",
       "x_phase": "guided",
       "x_objective_ids": [
         "L00-01.O1"
       ],
-      "x_instructions": "Tap one answer.",
+      "x_instructions": "Tap one.",
+      "x_say": "Which one is print?",
+      "x_say_vi": "Cái nào là chữ in?",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-c24a2ed3ee",
+        "stimulus": [],
+        "explanation": "AUD-SY-f1a5747b06",
+        "hint": "AUD-SY-9dd256df8f"
+      },
       "x_decodable_check": {
         "lesson_id": "L00-01",
         "texts": []
       },
       "x_asset_refs": [
-        "IMG-ILL-L00-01-02"
+        "IMG-OBJ-dog"
       ],
       "x_requires_audio": false,
       "x_remediation": {
         "lesson_id": "L00-01",
         "block_id": "BL-L00-01-02",
         "note": "Print vs picture"
+      },
+      "x_option_media": {
+        "o1": {
+          "image": "IMG-OBJ-dog",
+          "alt": "a picture of a dog"
+        }
       }
     },
     {
       "exercise_id": "EX-L00-01-02",
       "type": "single_choice",
-      "prompt": "Where do you start reading a line?",
+      "prompt": "Where do you start reading this line? Tap the place.",
       "options": [
         {
           "id": "o1",
@@ -71,20 +88,21 @@
         },
         {
           "id": "o2",
-          "text": "At the right"
+          "text": "In the middle"
         },
         {
           "id": "o3",
-          "text": "In the middle"
+          "text": "At the right"
         }
       ],
       "items": null,
       "accepted_answers": null,
       "answer_key": "o1",
       "feedback": {
-        "correct": "Yes! You start at the left end of the line and move to the right.",
+        "correct": "Yes! You start at the left and move to the right.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "You start at the left end of the line and move to the right."
+        "explanation": "You start at the left and move to the right.",
+        "hint": "Which side is left? Look for the green dot in the first part of the lesson."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -100,13 +118,24 @@
         "print.concepts"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L00-01",
       "x_phase": "guided",
       "x_objective_ids": [
         "L00-01.O2"
       ],
-      "x_instructions": "Tap one answer.",
+      "x_instructions": "Tap a place on the page.",
+      "x_say": "Where do you start reading this line? Tap the place.",
+      "x_say_vi": "Đọc dòng này bắt đầu ở đâu? Chạm vào chỗ đó.",
+      "x_interaction": "tap_spot",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-1b7979d0a9",
+        "stimulus": [],
+        "explanation": "AUD-SY-3e7d9f3e0e",
+        "hint": "AUD-SY-c486e38a6a"
+      },
       "x_decodable_check": {
         "lesson_id": "L00-01",
         "texts": []
@@ -117,7 +146,31 @@
         "lesson_id": "L00-01",
         "block_id": "BL-L00-01-03",
         "note": ""
-      }
+      },
+      "x_layout": [
+        [
+          "The",
+          "dog",
+          "sat."
+        ]
+      ],
+      "x_spots": [
+        {
+          "option": "o1",
+          "line": 0,
+          "at": "start"
+        },
+        {
+          "option": "o2",
+          "line": 0,
+          "at": "middle"
+        },
+        {
+          "option": "o3",
+          "line": 0,
+          "at": "end"
+        }
+      ]
     },
     {
       "exercise_id": "EX-L00-01-03",
@@ -145,9 +198,10 @@
         "i3"
       ],
       "feedback": {
-        "correct": "Yes! You read from left to right: the left word first.",
+        "correct": "Yes! You read from left to right.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "You read from left to right: the left word first."
+        "explanation": "You read from left to right.",
+        "hint": "Start on the left."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -163,13 +217,24 @@
         "print.concepts"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L00-01",
       "x_phase": "guided",
       "x_objective_ids": [
         "L00-01.O2"
       ],
-      "x_instructions": "Tap the words in the order you read them. You do not have to read the words; use their places.",
+      "x_instructions": "Touch the words in the order you read them.",
+      "x_say": "Touch the words in the order you read them.",
+      "x_say_vi": "Chạm các từ theo đúng thứ tự đọc.",
+      "x_interaction": "tap_order",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-bf1baae490",
+        "stimulus": [],
+        "explanation": "AUD-SY-567e892e66",
+        "hint": "AUD-SY-10017a8a8c"
+      },
       "x_decodable_check": {
         "lesson_id": "L00-01",
         "texts": []
@@ -187,13 +252,12 @@
           "dog",
           "sat."
         ]
-      ],
-      "x_interaction": "tap_in_reading_order"
+      ]
     },
     {
       "exercise_id": "EX-L00-01-04",
       "type": "single_choice",
-      "prompt": "Look at the line: The dog sat. Which word do you read first?",
+      "prompt": "Which word do you read first? Tap it.",
       "options": [
         {
           "id": "o1",
@@ -214,7 +278,8 @@
       "feedback": {
         "correct": "Yes! The first word is the one on the left.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "The first word is the one on the left."
+        "explanation": "The first word is the one on the left.",
+        "hint": "Find the green dot. That is the left side."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -230,13 +295,24 @@
         "print.concepts"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L00-01",
       "x_phase": "guided",
       "x_objective_ids": [
         "L00-01.O4"
       ],
-      "x_instructions": "Tap one answer.",
+      "x_instructions": "Tap a word on the line.",
+      "x_say": "Which word do you read first? Tap it.",
+      "x_say_vi": "Từ nào đọc trước tiên? Chạm vào từ đó.",
+      "x_interaction": "tap_word",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-f4bde49e4b",
+        "stimulus": [],
+        "explanation": "AUD-SY-76e9aae81e",
+        "hint": "AUD-SY-e951b74885"
+      },
       "x_decodable_check": {
         "lesson_id": "L00-01",
         "texts": []
@@ -247,7 +323,14 @@
         "lesson_id": "L00-01",
         "block_id": "BL-L00-01-05",
         "note": ""
-      }
+      },
+      "x_layout": [
+        [
+          "The",
+          "dog",
+          "sat."
+        ]
+      ]
     },
     {
       "exercise_id": "EX-L00-01-05",
@@ -290,9 +373,10 @@
         "i6"
       ],
       "feedback": {
-        "correct": "Yes! Read the top line from left to right, then go to the left of the next line.",
+        "correct": "Yes! Read the top line from left to right. Then go to the left of the next line.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "Read the top line from left to right, then go to the left of the next line."
+        "explanation": "Read the top line from left to right. Then go to the left of the next line.",
+        "hint": "Finish the top line first."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -308,14 +392,25 @@
         "print.concepts"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L00-01",
       "x_phase": "independent",
       "x_objective_ids": [
         "L00-01.O2",
         "L00-01.O3"
       ],
-      "x_instructions": "Tap the words in the order you read them.",
+      "x_instructions": "Touch the words in the order you read them.",
+      "x_say": "Touch the words in the order you read them.",
+      "x_say_vi": "Chạm các từ theo đúng thứ tự đọc.",
+      "x_interaction": "tap_order",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-bf1baae490",
+        "stimulus": [],
+        "explanation": "AUD-SY-a3a68ab20e",
+        "hint": "AUD-SY-4dc2a8593f"
+      },
       "x_decodable_check": {
         "lesson_id": "L00-01",
         "texts": []
@@ -338,34 +433,34 @@
           "the",
           "box."
         ]
-      ],
-      "x_interaction": "tap_in_reading_order"
+      ]
     },
     {
       "exercise_id": "EX-L00-01-06",
       "type": "single_choice",
-      "prompt": "You reached the end of the first line. Where do you go next?",
+      "prompt": "You finished the top line. Where do you go next? Tap the place.",
       "options": [
         {
           "id": "o1",
-          "text": "To the left start of the next line"
+          "text": "Start of the next line"
         },
         {
           "id": "o2",
-          "text": "Back to the top of the first line"
+          "text": "Start of the top line"
         },
         {
           "id": "o3",
-          "text": "To the right of the next line"
+          "text": "End of the next line"
         }
       ],
       "items": null,
       "accepted_answers": null,
       "answer_key": "o1",
       "feedback": {
-        "correct": "Yes! After the end of a line you sweep back to the left of the next line.",
+        "correct": "Yes! After the end of a line, go to the left of the next line.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "After the end of a line you sweep back to the left of the next line."
+        "explanation": "After the end of a line, go to the left of the next line.",
+        "hint": "Which side is left? Look for the green dot in the first part of the lesson."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -381,13 +476,24 @@
         "print.concepts"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L00-01",
       "x_phase": "independent",
       "x_objective_ids": [
         "L00-01.O3"
       ],
-      "x_instructions": "Tap one answer.",
+      "x_instructions": "Tap a place on the page.",
+      "x_say": "You finished the top line. Where do you go next? Tap the place.",
+      "x_say_vi": "Con vừa đọc hết dòng trên. Tiếp theo đi đến đâu? Chạm vào chỗ đó.",
+      "x_interaction": "tap_spot",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-33838847d8",
+        "stimulus": [],
+        "explanation": "AUD-SY-24921b4531",
+        "hint": "AUD-SY-c486e38a6a"
+      },
       "x_decodable_check": {
         "lesson_id": "L00-01",
         "texts": []
@@ -398,12 +504,41 @@
         "lesson_id": "L00-01",
         "block_id": "BL-L00-01-03",
         "note": ""
-      }
+      },
+      "x_layout": [
+        [
+          "A",
+          "cat",
+          "ran"
+        ],
+        [
+          "to",
+          "the",
+          "box."
+        ]
+      ],
+      "x_spots": [
+        {
+          "option": "o1",
+          "line": 1,
+          "at": "start"
+        },
+        {
+          "option": "o2",
+          "line": 0,
+          "at": "start"
+        },
+        {
+          "option": "o3",
+          "line": 1,
+          "at": "end"
+        }
+      ]
     },
     {
       "exercise_id": "EX-L00-01-07",
       "type": "single_choice",
-      "prompt": "Look at the line: The dog sat on a log. Which word do you read last?",
+      "prompt": "Which word do you read last? Tap it.",
       "options": [
         {
           "id": "o1",
@@ -411,20 +546,33 @@
         },
         {
           "id": "o2",
-          "text": "a"
+          "text": "dog"
         },
         {
           "id": "o3",
+          "text": "sat"
+        },
+        {
+          "id": "o4",
+          "text": "on"
+        },
+        {
+          "id": "o5",
+          "text": "a"
+        },
+        {
+          "id": "o6",
           "text": "log."
         }
       ],
       "items": null,
       "accepted_answers": null,
-      "answer_key": "o3",
+      "answer_key": "o6",
       "feedback": {
-        "correct": "Yes! The last word is on the right end of the line.",
+        "correct": "Yes! The last word is at the right end of the line.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "The last word is on the right end of the line."
+        "explanation": "The last word is at the right end of the line.",
+        "hint": "Find the green dot. That is the left side."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -440,13 +588,24 @@
         "print.concepts"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L00-01",
       "x_phase": "independent",
       "x_objective_ids": [
         "L00-01.O4"
       ],
-      "x_instructions": "Tap one answer.",
+      "x_instructions": "Tap a word on the line.",
+      "x_say": "Which word do you read last? Tap it.",
+      "x_say_vi": "Từ nào đọc cuối cùng? Chạm vào từ đó.",
+      "x_interaction": "tap_word",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-186c952fed",
+        "stimulus": [],
+        "explanation": "AUD-SY-d6c91ed3de",
+        "hint": "AUD-SY-e951b74885"
+      },
       "x_decodable_check": {
         "lesson_id": "L00-01",
         "texts": []
@@ -457,12 +616,22 @@
         "lesson_id": "L00-01",
         "block_id": "BL-L00-01-05",
         "note": ""
-      }
+      },
+      "x_layout": [
+        [
+          "The",
+          "dog",
+          "sat",
+          "on",
+          "a",
+          "log."
+        ]
+      ]
     },
     {
       "exercise_id": "EX-L00-01-08",
       "type": "short_written_response",
-      "prompt": "On a printed page, draw a line under each printed line. Start on the left, go to the right, then start the next line on the left.",
+      "prompt": "Draw a line under each line of print. Start on the left, go to the right, then start the next line on the left.",
       "options": null,
       "items": null,
       "accepted_answers": null,
@@ -491,14 +660,25 @@
         "writing.prewriting"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L00-01",
       "x_phase": "writing",
       "x_objective_ids": [
         "L00-01.O2",
         "L00-01.O3"
       ],
-      "x_instructions": "Do this on paper. A helper or you can check with the list.",
+      "x_instructions": "Draw a line under each line of words. Start at the green dot.",
+      "x_say": "Draw a line under each line of words. Start at the green dot.",
+      "x_say_vi": "Vẽ một đường dưới mỗi dòng chữ. Bắt đầu ở chấm xanh.",
+      "x_interaction": "write",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-11b3648c6c",
+        "stimulus": [],
+        "explanation": null,
+        "hint": null
+      },
       "x_decodable_check": {
         "lesson_id": "L00-01",
         "texts": []
@@ -519,7 +699,21 @@
       ],
       "x_correction_guidance": "Put a green dot at the left of each line and ask the learner to start there.",
       "x_response_mode": "on_paper_then_self_check",
-      "x_engine_note": "short_written_response is NOT implemented by the app under default B1"
+      "x_write_mode": "direction",
+      "x_word_bank": null,
+      "x_engine_note": "recorded as an attempt without right/wrong or score; checked by an adult or by the learner with the rubric",
+      "x_layout": [
+        [
+          "A",
+          "cat",
+          "ran"
+        ],
+        [
+          "to",
+          "the",
+          "box."
+        ]
+      ]
     },
     {
       "exercise_id": "EX-L00-01-09",
@@ -528,11 +722,11 @@
       "options": [
         {
           "id": "o1",
-          "text": "a picture of a cat"
+          "text": "picture"
         },
         {
           "id": "o2",
-          "text": "the word cat"
+          "text": "cat"
         }
       ],
       "items": null,
@@ -541,7 +735,8 @@
       "feedback": {
         "correct": "Yes! Print is made of letters. A picture is not print.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "Print is made of letters. A picture is not print."
+        "explanation": "Print is made of letters. A picture is not print.",
+        "hint": "Print is writing with letters."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -557,25 +752,42 @@
         "print.concepts"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L00-01",
       "x_phase": "assessment",
       "x_objective_ids": [
         "L00-01.O1"
       ],
-      "x_instructions": "Tap one answer.",
+      "x_instructions": "Tap one.",
+      "x_say": "Which one is print?",
+      "x_say_vi": "Cái nào là chữ in?",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-c24a2ed3ee",
+        "stimulus": [],
+        "explanation": "AUD-SY-f1a5747b06",
+        "hint": "AUD-SY-9dd256df8f"
+      },
       "x_decodable_check": {
         "lesson_id": "L00-01",
         "texts": []
       },
       "x_asset_refs": [
-        "IMG-ILL-L00-01-03"
+        "IMG-OBJ-cat"
       ],
       "x_requires_audio": false,
       "x_remediation": {
         "lesson_id": "L00-01",
         "block_id": "BL-L00-01-02",
-        "note": ""
+        "note": "Print vs picture"
+      },
+      "x_option_media": {
+        "o1": {
+          "image": "IMG-OBJ-cat",
+          "alt": "a picture of a cat"
+        }
       }
     },
     {
@@ -619,9 +831,9 @@
         "i6"
       ],
       "feedback": {
-        "correct": "Yes! Top line left to right, then the next line left to right.",
+        "correct": "Yes! Read the top line from left to right. Then read the next line.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "Top line left to right, then the next line left to right."
+        "explanation": "Read the top line from left to right. Then read the next line."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -637,14 +849,25 @@
         "print.concepts"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L00-01",
       "x_phase": "assessment",
       "x_objective_ids": [
         "L00-01.O2",
         "L00-01.O3"
       ],
-      "x_instructions": "Tap the words in the order you read them.",
+      "x_instructions": "Touch the words in the order you read them.",
+      "x_say": "Touch the words in the order you read them.",
+      "x_say_vi": "Chạm các từ theo đúng thứ tự đọc.",
+      "x_interaction": "tap_order",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-bf1baae490",
+        "stimulus": [],
+        "explanation": "AUD-SY-14ba0e5ddc",
+        "hint": null
+      },
       "x_decodable_check": {
         "lesson_id": "L00-01",
         "texts": []
@@ -667,34 +890,34 @@
           "a",
           "pen."
         ]
-      ],
-      "x_interaction": "tap_in_reading_order"
+      ]
     },
     {
       "exercise_id": "EX-L00-01-11",
       "type": "single_choice",
-      "prompt": "You finished the last word on a line. What do you do?",
+      "prompt": "You finished the top line. There is one more line below. Where do you go next? Tap the place.",
       "options": [
         {
           "id": "o1",
-          "text": "Go to the left start of the next line"
+          "text": "End of the next line"
         },
         {
           "id": "o2",
-          "text": "Stop reading"
+          "text": "Start of the next line"
         },
         {
           "id": "o3",
-          "text": "Go back to the first line"
+          "text": "Start of the top line"
         }
       ],
       "items": null,
       "accepted_answers": null,
-      "answer_key": "o1",
+      "answer_key": "o2",
       "feedback": {
-        "correct": "Yes! You sweep back to the left of the next line.",
+        "correct": "Yes! After the end of a line, go to the left of the next line.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "You sweep back to the left of the next line."
+        "explanation": "After the end of a line, go to the left of the next line.",
+        "hint": "Which side is left? Look for the green dot in the first part of the lesson."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -710,13 +933,24 @@
         "print.concepts"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L00-01",
       "x_phase": "assessment",
       "x_objective_ids": [
         "L00-01.O3"
       ],
-      "x_instructions": "Tap one answer.",
+      "x_instructions": "Tap a place on the page.",
+      "x_say": "You finished the top line. There is one more line below. Where do you go next? Tap the place.",
+      "x_say_vi": "Con vừa đọc hết dòng trên. Bên dưới còn một dòng nữa. Tiếp theo đi đến đâu? Chạm vào chỗ đó.",
+      "x_interaction": "tap_spot",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-a899110707",
+        "stimulus": [],
+        "explanation": "AUD-SY-24921b4531",
+        "hint": "AUD-SY-c486e38a6a"
+      },
       "x_decodable_check": {
         "lesson_id": "L00-01",
         "texts": []
@@ -727,12 +961,41 @@
         "lesson_id": "L00-01",
         "block_id": "BL-L00-01-03",
         "note": ""
-      }
+      },
+      "x_layout": [
+        [
+          "A",
+          "pig",
+          "ran"
+        ],
+        [
+          "to",
+          "a",
+          "pen."
+        ]
+      ],
+      "x_spots": [
+        {
+          "option": "o1",
+          "line": 1,
+          "at": "end"
+        },
+        {
+          "option": "o2",
+          "line": 1,
+          "at": "start"
+        },
+        {
+          "option": "o3",
+          "line": 0,
+          "at": "start"
+        }
+      ]
     },
     {
       "exercise_id": "EX-L00-01-12",
       "type": "single_choice",
-      "prompt": "Look at the line: My cat is big. Which word do you read first?",
+      "prompt": "Which word do you read first? Tap it.",
       "options": [
         {
           "id": "o1",
@@ -744,6 +1007,10 @@
         },
         {
           "id": "o3",
+          "text": "is"
+        },
+        {
+          "id": "o4",
           "text": "big."
         }
       ],
@@ -751,9 +1018,10 @@
       "accepted_answers": null,
       "answer_key": "o1",
       "feedback": {
-        "correct": "Yes! The word on the far left is read first.",
+        "correct": "Yes! The first word is the one on the left.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "The word on the far left is read first."
+        "explanation": "The first word is the one on the left.",
+        "hint": "Find the green dot. That is the left side."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -769,13 +1037,24 @@
         "print.concepts"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L00-01",
       "x_phase": "assessment",
       "x_objective_ids": [
         "L00-01.O4"
       ],
-      "x_instructions": "Tap one answer.",
+      "x_instructions": "Tap a word on the line.",
+      "x_say": "Which word do you read first? Tap it.",
+      "x_say_vi": "Từ nào đọc trước tiên? Chạm vào từ đó.",
+      "x_interaction": "tap_word",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-f4bde49e4b",
+        "stimulus": [],
+        "explanation": "AUD-SY-76e9aae81e",
+        "hint": "AUD-SY-e951b74885"
+      },
       "x_decodable_check": {
         "lesson_id": "L00-01",
         "texts": []
@@ -786,7 +1065,15 @@
         "lesson_id": "L00-01",
         "block_id": "BL-L00-01-05",
         "note": ""
-      }
+      },
+      "x_layout": [
+        [
+          "My",
+          "cat",
+          "is",
+          "big."
+        ]
+      ]
     }
   ]
 }

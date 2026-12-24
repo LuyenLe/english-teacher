@@ -1,6 +1,6 @@
 {
   "lesson_id": "L01-04",
-  "content_version": "0.1.0-draft",
+  "content_version": "0.2.0-draft",
   "exercises": [
     {
       "exercise_id": "EX-L01-04-01",
@@ -24,9 +24,9 @@
       "accepted_answers": null,
       "answer_key": "o2",
       "feedback": {
-        "correct": "Yes! 'the' is a tricky word: learn it by heart.",
+        "correct": "Yes! You heard the. It is a tricky word: learn it by heart.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "'the' is a tricky word: learn it by heart."
+        "explanation": "You heard the. It is a tricky word: learn it by heart."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -42,13 +42,26 @@
         "decoding.tricky_words"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-04",
       "x_phase": "review",
       "x_objective_ids": [
         "L01-04.O2"
       ],
       "x_instructions": "Listen. Tap the word you hear.",
+      "x_say": "Listen. Tap the word you hear.",
+      "x_say_vi": "Nghe rồi chạm vào từ con nghe được.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": "the",
+      "x_audio": {
+        "say": "AUD-SY-3848342fc9",
+        "stimulus": [
+          "AUD-WD-the"
+        ],
+        "explanation": "AUD-SY-c5b3884b6f",
+        "hint": null
+      },
       "x_decodable_check": {
         "lesson_id": "L01-04",
         "texts": [
@@ -70,7 +83,7 @@
     {
       "exercise_id": "EX-L01-04-02",
       "type": "single_choice",
-      "prompt": "Which word starts with the sound /ɡ/?",
+      "prompt": "Which word starts with this sound?",
       "options": [
         {
           "id": "o1",
@@ -89,9 +102,9 @@
       "accepted_answers": null,
       "answer_key": "o3",
       "feedback": {
-        "correct": "Yes! 'got' begins with g, which says /ɡ/.",
+        "correct": "Yes! Got starts with g.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "'got' begins with g, which says /ɡ/.",
+        "explanation": "Got starts with g.",
         "hint": "Sound out each word."
       },
       "scoring": {
@@ -106,16 +119,30 @@
       },
       "skill_tags": [
         "phonics.gpc",
-        "decoding.word_reading"
+        "decoding.word_reading",
+        "phonemic.awareness"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-04",
       "x_phase": "review",
       "x_objective_ids": [
         "L01-04.O3"
       ],
       "x_instructions": "Read each word. Tap the right word.",
+      "x_say": "Which word starts with this sound?",
+      "x_say_vi": "Từ nào bắt đầu bằng âm này?",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-1f72038d73",
+        "stimulus": [
+          "AUD-PH-g"
+        ],
+        "explanation": "AUD-SY-358362e7e4",
+        "hint": "AUD-SY-e15f08ba4a"
+      },
       "x_decodable_check": {
         "lesson_id": "L01-04",
         "texts": [
@@ -124,8 +151,10 @@
           "cot"
         ]
       },
-      "x_asset_refs": [],
-      "x_requires_audio": false,
+      "x_asset_refs": [
+        "AUD-PH-g"
+      ],
+      "x_requires_audio": true,
       "x_remediation": {
         "lesson_id": "L01-03",
         "block_id": "BL-L01-03-10",
@@ -161,9 +190,9 @@
       "accepted_answers": null,
       "answer_key": "o3",
       "feedback": {
-        "correct": "Yes! The letter e makes the sound /ɛ/, as in 'pen'.",
+        "correct": "Yes! The letter e makes this sound, as in pen.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "The letter e makes the sound /ɛ/, as in 'pen'.",
+        "explanation": "The letter e makes this sound, as in pen.",
         "hint": "Say the sound yourself, then look at each letter."
       },
       "scoring": {
@@ -180,13 +209,26 @@
         "phonics.gpc"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-04",
       "x_phase": "guided",
       "x_objective_ids": [
         "L01-04.O2"
       ],
       "x_instructions": "Listen. Tap the letter that makes this sound.",
+      "x_say": "Listen. Tap the letter that makes this sound.",
+      "x_say_vi": "Nghe âm rồi chạm vào chữ đọc ra âm đó.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": "pen",
+      "x_audio": {
+        "say": "AUD-SY-cfb16cade0",
+        "stimulus": [
+          "AUD-PH-e"
+        ],
+        "explanation": "AUD-SY-608a5aab2c",
+        "hint": "AUD-SY-ffacdfeac6"
+      },
       "x_decodable_check": {
         "lesson_id": "L01-04",
         "texts": [],
@@ -228,9 +270,9 @@
       "accepted_answers": null,
       "answer_key": "o1",
       "feedback": {
-        "correct": "Yes! The letter u makes the sound /ʌ/, as in 'sun'.",
+        "correct": "Yes! The letter u makes this sound, as in sun.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "The letter u makes the sound /ʌ/, as in 'sun'.",
+        "explanation": "The letter u makes this sound, as in sun.",
         "hint": "Say the sound yourself, then look at each letter."
       },
       "scoring": {
@@ -247,13 +289,26 @@
         "phonics.gpc"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-04",
       "x_phase": "guided",
       "x_objective_ids": [
         "L01-04.O2"
       ],
       "x_instructions": "Listen. Tap the letter that makes this sound.",
+      "x_say": "Listen. Tap the letter that makes this sound.",
+      "x_say_vi": "Nghe âm rồi chạm vào chữ đọc ra âm đó.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": "sun",
+      "x_audio": {
+        "say": "AUD-SY-cfb16cade0",
+        "stimulus": [
+          "AUD-PH-u"
+        ],
+        "explanation": "AUD-SY-192878fea1",
+        "hint": "AUD-SY-ffacdfeac6"
+      },
       "x_decodable_check": {
         "lesson_id": "L01-04",
         "texts": [],
@@ -295,9 +350,9 @@
       "accepted_answers": null,
       "answer_key": "o2",
       "feedback": {
-        "correct": "Yes! The letter r makes the sound /r/, as in 'run'.",
+        "correct": "Yes! The letter r makes this sound, as in run.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "The letter r makes the sound /r/, as in 'run'.",
+        "explanation": "The letter r makes this sound, as in run.",
         "hint": "Say the sound yourself, then look at each letter."
       },
       "scoring": {
@@ -314,13 +369,26 @@
         "phonics.gpc"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-04",
       "x_phase": "guided",
       "x_objective_ids": [
         "L01-04.O2"
       ],
       "x_instructions": "Listen. Tap the letter that makes this sound.",
+      "x_say": "Listen. Tap the letter that makes this sound.",
+      "x_say_vi": "Nghe âm rồi chạm vào chữ đọc ra âm đó.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": "run",
+      "x_audio": {
+        "say": "AUD-SY-cfb16cade0",
+        "stimulus": [
+          "AUD-PH-r"
+        ],
+        "explanation": "AUD-SY-1ccbf1acf6",
+        "hint": "AUD-SY-ffacdfeac6"
+      },
       "x_decodable_check": {
         "lesson_id": "L01-04",
         "texts": [],
@@ -362,9 +430,9 @@
       "accepted_answers": null,
       "answer_key": "o3",
       "feedback": {
-        "correct": "Yes! The letter h makes the sound /h/, as in 'hat'.",
+        "correct": "Yes! The letter h makes this sound, as in hat.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "The letter h makes the sound /h/, as in 'hat'.",
+        "explanation": "The letter h makes this sound, as in hat.",
         "hint": "Say the sound yourself, then look at each letter."
       },
       "scoring": {
@@ -381,13 +449,26 @@
         "phonics.gpc"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-04",
       "x_phase": "guided",
       "x_objective_ids": [
         "L01-04.O2"
       ],
       "x_instructions": "Listen. Tap the letter that makes this sound.",
+      "x_say": "Listen. Tap the letter that makes this sound.",
+      "x_say_vi": "Nghe âm rồi chạm vào chữ đọc ra âm đó.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": "hat",
+      "x_audio": {
+        "say": "AUD-SY-cfb16cade0",
+        "stimulus": [
+          "AUD-PH-h"
+        ],
+        "explanation": "AUD-SY-a91d3a75a3",
+        "hint": "AUD-SY-ffacdfeac6"
+      },
       "x_decodable_check": {
         "lesson_id": "L01-04",
         "texts": [],
@@ -434,19 +515,19 @@
         "right": [
           {
             "id": "r1",
-            "text": "hat"
+            "text": "rat"
           },
           {
             "id": "r2",
-            "text": "run"
+            "text": "hat"
           },
           {
             "id": "r3",
-            "text": "sun"
+            "text": "pen"
           },
           {
             "id": "r4",
-            "text": "pen"
+            "text": "sun"
           }
         ]
       },
@@ -454,25 +535,26 @@
       "answer_key": [
         [
           "l1",
-          "r4"
-        ],
-        [
-          "l2",
           "r3"
         ],
         [
+          "l2",
+          "r4"
+        ],
+        [
           "l3",
-          "r2"
+          "r1"
         ],
         [
           "l4",
-          "r1"
+          "r2"
         ]
       ],
       "feedback": {
-        "correct": "Yes! Each letter is matched with a word that starts with (or contains) its sound.",
+        "correct": "Yes! Each word has that sound.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "Each letter is matched with a word that starts with (or contains) its sound."
+        "explanation": "Each word has that sound.",
+        "hint": "Read each word. Listen for the sound."
       },
       "scoring": {
         "method": "proportional_per_pair",
@@ -488,20 +570,31 @@
         "phonics.gpc"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-04",
       "x_phase": "guided",
       "x_objective_ids": [
         "L01-04.O1",
         "L01-04.O2"
       ],
-      "x_instructions": "Match each letter to a word that has its sound.",
+      "x_instructions": "Match each letter to the word that has that sound.",
+      "x_say": "Match each letter to the word that has that sound.",
+      "x_say_vi": "Ghép mỗi chữ với từ có âm của chữ đó.",
+      "x_interaction": "match",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-0da7c558c5",
+        "stimulus": [],
+        "explanation": "AUD-SY-ba8ba9b70b",
+        "hint": "AUD-SY-6f5a087b31"
+      },
       "x_decodable_check": {
         "lesson_id": "L01-04",
         "texts": [
           "pen",
           "sun",
-          "run",
+          "rat",
           "hat"
         ],
         "graphemes": [
@@ -517,17 +610,22 @@
         "lesson_id": "L01-04",
         "block_id": "BL-L01-04-03",
         "note": "Letter-sound keywords"
+      },
+      "x_logic": {
+        "kind": "match_unique",
+        "target": "any",
+        "expected": []
       }
     },
     {
       "exercise_id": "EX-L01-04-08",
       "type": "ordering",
-      "prompt": "Build the word: hen",
+      "prompt": "Build the word you hear.",
       "options": null,
       "items": [
         {
           "id": "i1",
-          "text": "n"
+          "text": "e"
         },
         {
           "id": "i2",
@@ -535,19 +633,19 @@
         },
         {
           "id": "i3",
-          "text": "e"
+          "text": "n"
         }
       ],
       "accepted_answers": null,
       "answer_key": [
         "i2",
-        "i3",
-        "i1"
+        "i1",
+        "i3"
       ],
       "feedback": {
-        "correct": "Yes! The word 'hen' has 3 sounds: h - e - n.",
+        "correct": "Yes! The word is hen. It has 3 sounds.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "The word 'hen' has 3 sounds: h - e - n.",
+        "explanation": "The word is hen. It has 3 sounds.",
         "hint": "Say the word slowly. Which sound do you hear first?"
       },
       "scoring": {
@@ -565,13 +663,26 @@
         "phonics.encoding"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-04",
       "x_phase": "guided",
       "x_objective_ids": [
         "L01-04.O4"
       ],
-      "x_instructions": "Put the letters in order to build the word.",
+      "x_instructions": "Listen. Build the word you hear.",
+      "x_say": "Listen. Build the word you hear.",
+      "x_say_vi": "Nghe từ rồi ghép các chữ thành từ đó.",
+      "x_interaction": "build",
+      "x_target": null,
+      "x_answer_word": "hen",
+      "x_audio": {
+        "say": "AUD-SY-7f760b404e",
+        "stimulus": [
+          "AUD-WD-hen"
+        ],
+        "explanation": "AUD-SY-098d49d2bc",
+        "hint": "AUD-SY-6382cc37f7"
+      },
       "x_decodable_check": {
         "lesson_id": "L01-04",
         "texts": [
@@ -583,8 +694,10 @@
           "n"
         ]
       },
-      "x_asset_refs": [],
-      "x_requires_audio": false,
+      "x_asset_refs": [
+        "AUD-WD-hen"
+      ],
+      "x_requires_audio": true,
       "x_remediation": {
         "lesson_id": "L01-04",
         "block_id": "BL-L01-04-10",
@@ -594,32 +707,32 @@
     {
       "exercise_id": "EX-L01-04-09",
       "type": "ordering",
-      "prompt": "Build the word: run",
+      "prompt": "Build the word you hear.",
       "options": null,
       "items": [
         {
           "id": "i1",
-          "text": "r"
+          "text": "u"
         },
         {
           "id": "i2",
-          "text": "n"
+          "text": "r"
         },
         {
           "id": "i3",
-          "text": "u"
+          "text": "n"
         }
       ],
       "accepted_answers": null,
       "answer_key": [
+        "i2",
         "i1",
-        "i3",
-        "i2"
+        "i3"
       ],
       "feedback": {
-        "correct": "Yes! The word 'run' has 3 sounds: r - u - n.",
+        "correct": "Yes! The word is run. It has 3 sounds.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "The word 'run' has 3 sounds: r - u - n.",
+        "explanation": "The word is run. It has 3 sounds.",
         "hint": "Say the word slowly. Which sound do you hear first?"
       },
       "scoring": {
@@ -637,13 +750,26 @@
         "phonics.encoding"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-04",
       "x_phase": "guided",
       "x_objective_ids": [
         "L01-04.O4"
       ],
-      "x_instructions": "Put the letters in order to build the word.",
+      "x_instructions": "Listen. Build the word you hear.",
+      "x_say": "Listen. Build the word you hear.",
+      "x_say_vi": "Nghe từ rồi ghép các chữ thành từ đó.",
+      "x_interaction": "build",
+      "x_target": null,
+      "x_answer_word": "run",
+      "x_audio": {
+        "say": "AUD-SY-7f760b404e",
+        "stimulus": [
+          "AUD-WD-run"
+        ],
+        "explanation": "AUD-SY-abd4e367d9",
+        "hint": "AUD-SY-6382cc37f7"
+      },
       "x_decodable_check": {
         "lesson_id": "L01-04",
         "texts": [
@@ -655,8 +781,10 @@
           "n"
         ]
       },
-      "x_asset_refs": [],
-      "x_requires_audio": false,
+      "x_asset_refs": [
+        "AUD-WD-run"
+      ],
+      "x_requires_audio": true,
       "x_remediation": {
         "lesson_id": "L01-04",
         "block_id": "BL-L01-04-10",
@@ -719,13 +847,24 @@
         "reading.sentence"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-04",
       "x_phase": "guided",
       "x_objective_ids": [
         "L01-04.O5"
       ],
-      "x_instructions": "Tap the words in order to make a sentence.",
+      "x_instructions": "Put the words in order to make a sentence.",
+      "x_say": "Put the words in order to make a sentence.",
+      "x_say_vi": "Xếp các từ thành một câu.",
+      "x_interaction": "build_sentence",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-522f111237",
+        "stimulus": [],
+        "explanation": "AUD-SY-d342f28a45",
+        "hint": "AUD-SY-ad6729fa28"
+      },
       "x_decodable_check": {
         "lesson_id": "L01-04",
         "texts": [
@@ -743,7 +882,7 @@
     {
       "exercise_id": "EX-L01-04-11",
       "type": "single_choice",
-      "prompt": "Which word starts with the sound /h/?",
+      "prompt": "Which word starts with this sound?",
       "options": [
         {
           "id": "o1",
@@ -762,9 +901,9 @@
       "accepted_answers": null,
       "answer_key": "o1",
       "feedback": {
-        "correct": "Yes! 'hat' begins with h, which says /h/.",
+        "correct": "Yes! Hat starts with h.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "'hat' begins with h, which says /h/.",
+        "explanation": "Hat starts with h.",
         "hint": "Sound out each word."
       },
       "scoring": {
@@ -779,16 +918,30 @@
       },
       "skill_tags": [
         "phonics.gpc",
-        "decoding.word_reading"
+        "decoding.word_reading",
+        "phonemic.awareness"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-04",
       "x_phase": "independent",
       "x_objective_ids": [
         "L01-04.O3"
       ],
       "x_instructions": "Read each word. Tap the right word.",
+      "x_say": "Which word starts with this sound?",
+      "x_say_vi": "Từ nào bắt đầu bằng âm này?",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-1f72038d73",
+        "stimulus": [
+          "AUD-PH-h"
+        ],
+        "explanation": "AUD-SY-439ee09b1e",
+        "hint": "AUD-SY-e15f08ba4a"
+      },
       "x_decodable_check": {
         "lesson_id": "L01-04",
         "texts": [
@@ -797,8 +950,10 @@
           "rat"
         ]
       },
-      "x_asset_refs": [],
-      "x_requires_audio": false,
+      "x_asset_refs": [
+        "AUD-PH-h"
+      ],
+      "x_requires_audio": true,
       "x_remediation": {
         "lesson_id": "L01-04",
         "block_id": "BL-L01-04-10",
@@ -815,7 +970,7 @@
     {
       "exercise_id": "EX-L01-04-12",
       "type": "single_choice",
-      "prompt": "Which word ends with the sound /n/?",
+      "prompt": "Which word ends with this sound?",
       "options": [
         {
           "id": "o1",
@@ -834,9 +989,9 @@
       "accepted_answers": null,
       "answer_key": "o3",
       "feedback": {
-        "correct": "Yes! 'sun' ends with n, which says /n/.",
+        "correct": "Yes! Sun ends with n.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "'sun' ends with n, which says /n/.",
+        "explanation": "Sun ends with n.",
         "hint": "Sound out each word."
       },
       "scoring": {
@@ -851,16 +1006,30 @@
       },
       "skill_tags": [
         "phonics.gpc",
-        "decoding.word_reading"
+        "decoding.word_reading",
+        "phonemic.awareness"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-04",
       "x_phase": "independent",
       "x_objective_ids": [
         "L01-04.O3"
       ],
       "x_instructions": "Read each word. Tap the right word.",
+      "x_say": "Which word ends with this sound?",
+      "x_say_vi": "Từ nào kết thúc bằng âm này?",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-b914c57a9a",
+        "stimulus": [
+          "AUD-PH-n"
+        ],
+        "explanation": "AUD-SY-e0c57617cb",
+        "hint": "AUD-SY-e15f08ba4a"
+      },
       "x_decodable_check": {
         "lesson_id": "L01-04",
         "texts": [
@@ -869,8 +1038,10 @@
           "cup"
         ]
       },
-      "x_asset_refs": [],
-      "x_requires_audio": false,
+      "x_asset_refs": [
+        "AUD-PH-n"
+      ],
+      "x_requires_audio": true,
       "x_remediation": {
         "lesson_id": "L01-04",
         "block_id": "BL-L01-04-10",
@@ -887,7 +1058,7 @@
     {
       "exercise_id": "EX-L01-04-13",
       "type": "single_choice",
-      "prompt": "Which word rhymes with pen?",
+      "prompt": "Which word rhymes with this word?",
       "options": [
         {
           "id": "o1",
@@ -906,10 +1077,10 @@
       "accepted_answers": null,
       "answer_key": "o2",
       "feedback": {
-        "correct": "Yes! 'ten' and 'pen' end with the same sounds (e-n).",
+        "correct": "Yes! pen and ten end with the same sounds.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "'ten' and 'pen' end with the same sounds (e-n).",
-        "hint": "Sound out each word."
+        "explanation": "pen and ten end with the same sounds.",
+        "hint": "Read each word. Listen to the end of the word."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -923,16 +1094,33 @@
       },
       "skill_tags": [
         "phonics.gpc",
-        "decoding.word_reading"
+        "decoding.word_reading",
+        "phonemic.awareness"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-04",
       "x_phase": "independent",
       "x_objective_ids": [
         "L01-04.O3"
       ],
       "x_instructions": "Read each word. Tap the right word.",
+      "x_say": "Which word rhymes with this word?",
+      "x_say_vi": "Từ nào cùng vần với từ này?",
+      "x_interaction": "pick",
+      "x_target": {
+        "kind": "word",
+        "text": "pen"
+      },
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-b168c97547",
+        "stimulus": [
+          "AUD-WD-pen"
+        ],
+        "explanation": "AUD-SY-3e17ce3fd3",
+        "hint": "AUD-SY-872f730f70"
+      },
       "x_decodable_check": {
         "lesson_id": "L01-04",
         "texts": [
@@ -942,8 +1130,10 @@
           "pen"
         ]
       },
-      "x_asset_refs": [],
-      "x_requires_audio": false,
+      "x_asset_refs": [
+        "AUD-WD-pen"
+      ],
+      "x_requires_audio": true,
       "x_remediation": {
         "lesson_id": "L01-04",
         "block_id": "BL-L01-04-10",
@@ -960,7 +1150,7 @@
     {
       "exercise_id": "EX-L01-04-14",
       "type": "multiple_select",
-      "prompt": "Tap ALL the words that have the sound /ʌ/ in the middle.",
+      "prompt": "Tap ALL the words that have this sound in the middle.",
       "options": [
         {
           "id": "o1",
@@ -986,9 +1176,9 @@
         "o3"
       ],
       "feedback": {
-        "correct": "Yes! 'sun' has u in the middle, which says /ʌ/; 'cup' has u in the middle, which says /ʌ/.",
+        "correct": "Yes! Sun has u in the middle. cup has u in the middle.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "'sun' has u in the middle, which says /ʌ/; 'cup' has u in the middle, which says /ʌ/.",
+        "explanation": "Sun has u in the middle. cup has u in the middle.",
         "hint": "Sound out each word."
       },
       "scoring": {
@@ -1003,16 +1193,30 @@
       },
       "skill_tags": [
         "phonics.gpc",
-        "decoding.word_reading"
+        "decoding.word_reading",
+        "phonemic.awareness"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-04",
       "x_phase": "independent",
       "x_objective_ids": [
         "L01-04.O3"
       ],
       "x_instructions": "Read each word. Tap ALL the right words.",
+      "x_say": "Tap ALL the words that have this sound in the middle.",
+      "x_say_vi": "Chạm vào TẤT CẢ các từ có âm này ở giữa.",
+      "x_interaction": "pick_many",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-ac640384bf",
+        "stimulus": [
+          "AUD-PH-u"
+        ],
+        "explanation": "AUD-SY-c9a8140329",
+        "hint": "AUD-SY-e15f08ba4a"
+      },
       "x_decodable_check": {
         "lesson_id": "L01-04",
         "texts": [
@@ -1022,8 +1226,10 @@
           "dog"
         ]
       },
-      "x_asset_refs": [],
-      "x_requires_audio": false,
+      "x_asset_refs": [
+        "AUD-PH-u"
+      ],
+      "x_requires_audio": true,
       "x_remediation": {
         "lesson_id": "L01-04",
         "block_id": "BL-L01-04-10",
@@ -1080,7 +1286,7 @@
         "comprehension.vocabulary"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-04",
       "x_phase": "independent",
       "x_objective_ids": [
@@ -1088,6 +1294,20 @@
         "L01-04.O4"
       ],
       "x_instructions": "Read the sentence. Tap the word that fits.",
+      "x_say": "Read the sentence. Tap the word that fits.",
+      "x_say_vi": "Đọc câu. Chạm vào từ điền vào cho hợp nghĩa.",
+      "x_interaction": "pick",
+      "x_target": {
+        "kind": "line",
+        "text": "A ___ can run."
+      },
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-514b16d713",
+        "stimulus": [],
+        "explanation": "AUD-SY-ab8496e5aa",
+        "hint": "AUD-SY-a4e8d6cbe7"
+      },
       "x_decodable_check": {
         "lesson_id": "L01-04",
         "texts": [
@@ -1146,7 +1366,7 @@
         "comprehension.vocabulary"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-04",
       "x_phase": "independent",
       "x_objective_ids": [
@@ -1154,6 +1374,20 @@
         "L01-04.O4"
       ],
       "x_instructions": "Read the sentence. Tap the word that fits.",
+      "x_say": "Read the sentence. Tap the word that fits.",
+      "x_say_vi": "Đọc câu. Chạm vào từ điền vào cho hợp nghĩa.",
+      "x_interaction": "pick",
+      "x_target": {
+        "kind": "line",
+        "text": "A pup can ___."
+      },
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-514b16d713",
+        "stimulus": [],
+        "explanation": "AUD-SY-dd712b76a5",
+        "hint": "AUD-SY-a4e8d6cbe7"
+      },
       "x_decodable_check": {
         "lesson_id": "L01-04",
         "texts": [
@@ -1192,9 +1426,9 @@
       "accepted_answers": null,
       "answer_key": "o1",
       "feedback": {
-        "correct": "Yes! You heard 'rug'. Say each sound in your head and check each letter.",
+        "correct": "Yes! You heard rug. Look at each letter and say its sound.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "You heard 'rug'. Say each sound in your head and check each letter.",
+        "explanation": "You heard rug. Look at each letter and say its sound.",
         "hint": "Sound out each word and compare."
       },
       "scoring": {
@@ -1212,13 +1446,26 @@
         "phonemic.awareness"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-04",
       "x_phase": "independent",
       "x_objective_ids": [
         "L01-04.O3"
       ],
       "x_instructions": "Listen. Tap the word you hear.",
+      "x_say": "Listen. Tap the word you hear.",
+      "x_say_vi": "Nghe rồi chạm vào từ con nghe được.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": "rug",
+      "x_audio": {
+        "say": "AUD-SY-3848342fc9",
+        "stimulus": [
+          "AUD-WD-rug"
+        ],
+        "explanation": "AUD-SY-8df4bd55e1",
+        "hint": "AUD-SY-860e3598a2"
+      },
       "x_decodable_check": {
         "lesson_id": "L01-04",
         "texts": [
@@ -1240,7 +1487,7 @@
     {
       "exercise_id": "EX-L01-04-18",
       "type": "fill_in",
-      "prompt": "Type the word.",
+      "prompt": "Spell the word.",
       "options": null,
       "items": null,
       "accepted_answers": [
@@ -1248,10 +1495,10 @@
       ],
       "answer_key": "hen",
       "feedback": {
-        "correct": "Yes! The word is 'hen': h - e - n. One code for each sound.",
+        "correct": "Yes! The word is hen.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "The word is 'hen': h - e - n. One code for each sound.",
-        "hint": "Say the word, say each sound, then write a letter for each sound."
+        "explanation": "The word is hen.",
+        "hint": "Say the word. Say each sound. Then choose a letter for each sound."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -1268,13 +1515,26 @@
         "writing.spelling"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-04",
       "x_phase": "independent",
       "x_objective_ids": [
         "L01-04.O4"
       ],
-      "x_instructions": "Listen. Type the word you hear.",
+      "x_instructions": "Listen. Spell the word you hear.",
+      "x_say": "Listen. Spell the word you hear.",
+      "x_say_vi": "Nghe rồi đánh vần từ con nghe được.",
+      "x_interaction": "spell",
+      "x_target": null,
+      "x_answer_word": "hen",
+      "x_audio": {
+        "say": "AUD-SY-1a46b00516",
+        "stimulus": [
+          "AUD-WD-hen"
+        ],
+        "explanation": "AUD-SY-08a2233407",
+        "hint": "AUD-SY-ebec8d3284"
+      },
       "x_decodable_check": {
         "lesson_id": "L01-04",
         "texts": [
@@ -1290,13 +1550,13 @@
         "block_id": "BL-L01-04-10",
         "note": "Encoding practice"
       },
-      "x_case_sensitive": true,
+      "x_case_sensitive": false,
       "x_trim_whitespace": true
     },
     {
       "exercise_id": "EX-L01-04-19",
       "type": "fill_in",
-      "prompt": "Type the sentence.",
+      "prompt": "Write the sentence.",
       "options": null,
       "items": null,
       "accepted_answers": [
@@ -1324,13 +1584,26 @@
         "writing.sentence"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-04",
       "x_phase": "independent",
       "x_objective_ids": [
         "L01-04.O5"
       ],
-      "x_instructions": "Listen. Type the sentence you hear. Start with a capital letter and end with a mark.",
+      "x_instructions": "Listen. Write the sentence you hear. Start with a capital letter and end with a mark.",
+      "x_say": "Listen. Write the sentence you hear. Start with a capital letter and end with a mark.",
+      "x_say_vi": "Nghe rồi viết câu con nghe được. Đầu câu viết hoa, cuối câu có dấu.",
+      "x_interaction": "write_sentence",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-7a2782db91",
+        "stimulus": [
+          "AUD-SN-ted-ran-to-the-hen"
+        ],
+        "explanation": "AUD-SY-d342f28a45",
+        "hint": "AUD-SY-5eb75fba4e"
+      },
       "x_decodable_check": {
         "lesson_id": "L01-04",
         "texts": [
@@ -1338,7 +1611,7 @@
         ]
       },
       "x_asset_refs": [
-        "AUD-SN-L01-04-01"
+        "AUD-SN-ted-ran-to-the-hen"
       ],
       "x_requires_audio": true,
       "x_remediation": {
@@ -1346,7 +1619,7 @@
         "block_id": "BL-L01-04-08",
         "note": "Sentence dictation"
       },
-      "x_case_sensitive": true,
+      "x_case_sensitive": false,
       "x_trim_whitespace": true
     },
     {
@@ -1358,6 +1631,7 @@
         {
           "question_id": "q1",
           "prompt": "What did Ted get?",
+          "x_prompt_vi": "Ted có gì?",
           "options": [
             {
               "id": "o1",
@@ -1372,11 +1646,16 @@
               "text": "a red hat"
             }
           ],
-          "feedback": "The passage says Ted got a pet hen."
+          "feedback": "The passage says Ted got a pet hen.",
+          "x_audio": {
+            "say": "AUD-SY-a5d479aafd",
+            "explanation": "AUD-SY-580cf3192b"
+          }
         },
         {
           "question_id": "q2",
           "prompt": "What can the hen do?",
+          "x_prompt_vi": "Con gà mái làm được gì?",
           "options": [
             {
               "id": "o1",
@@ -1391,11 +1670,16 @@
               "text": "hum"
             }
           ],
-          "feedback": "The passage says the hen can run."
+          "feedback": "The passage says the hen can run.",
+          "x_audio": {
+            "say": "AUD-SY-02d32288e5",
+            "explanation": "AUD-SY-2217ebd233"
+          }
         },
         {
           "question_id": "q3",
           "prompt": "Who ran to the hen?",
+          "x_prompt_vi": "Ai chạy đến chỗ con gà mái?",
           "options": [
             {
               "id": "o1",
@@ -1410,11 +1694,16 @@
               "text": "Tom"
             }
           ],
-          "feedback": "The passage says Ted ran to the hen."
+          "feedback": "The passage says Ted ran to the hen.",
+          "x_audio": {
+            "say": "AUD-SY-9b27563168",
+            "explanation": "AUD-SY-bb198d056d"
+          }
         },
         {
           "question_id": "q4",
           "prompt": "Where did Ted and the hen sit?",
+          "x_prompt_vi": "Ted và con gà mái ngồi ở đâu?",
           "options": [
             {
               "id": "o1",
@@ -1429,7 +1718,11 @@
               "text": "in a tin"
             }
           ],
-          "feedback": "The passage says they sat on a rug."
+          "feedback": "The passage says they sat on a rug.",
+          "x_audio": {
+            "say": "AUD-SY-b38d25590c",
+            "explanation": "AUD-SY-bdc238907d"
+          }
         }
       ],
       "accepted_answers": null,
@@ -1459,13 +1752,24 @@
         "comprehension.literal"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-04",
       "x_phase": "reading",
       "x_objective_ids": [
         "L01-04.O4"
       ],
       "x_instructions": "Read the passage. Tap the answers.",
+      "x_say": "Read the text first. Then listen to each question.",
+      "x_say_vi": "Đọc bài trước, rồi nghe từng câu hỏi.",
+      "x_interaction": "passage",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-9982e9eb78",
+        "stimulus": [],
+        "explanation": "AUD-SY-ec5ba9d0ce",
+        "hint": null
+      },
       "x_decodable_check": {
         "lesson_id": "L01-04",
         "texts": []
@@ -1510,13 +1814,24 @@
         "writing.letter_formation"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-04",
       "x_phase": "writing",
       "x_objective_ids": [
         "L01-04.O6"
       ],
-      "x_instructions": "Do this on paper. Check with the list.",
+      "x_instructions": "Write each letter three times. Say the steps as you write.",
+      "x_say": "Write each letter three times. Say the steps as you write.",
+      "x_say_vi": "Viết mỗi chữ ba lần. Vừa viết vừa nói các bước.",
+      "x_interaction": "write",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-60afab3841",
+        "stimulus": [],
+        "explanation": null,
+        "hint": null
+      },
       "x_decodable_check": {
         "lesson_id": "L01-04",
         "texts": []
@@ -1543,14 +1858,35 @@
       ],
       "x_correction_guidance": "Trace the model three times while saying the cue, then copy once from memory.",
       "x_response_mode": "on_paper_then_self_check",
-      "x_engine_note": "short_written_response is NOT implemented by the app under default B1"
+      "x_write_mode": "letters",
+      "x_word_bank": null,
+      "x_engine_note": "recorded as an attempt without right/wrong or score; checked by an adult or by the learner with the rubric",
+      "x_letters": [
+        "e",
+        "u",
+        "r",
+        "h"
+      ]
     },
     {
       "exercise_id": "EX-L01-04-22",
       "type": "short_written_response",
-      "prompt": "Write these words: hen, run, hug.",
+      "prompt": "Listen and write. There are 3 words.",
       "options": null,
-      "items": null,
+      "items": [
+        {
+          "text": "hen",
+          "audio": "AUD-WD-hen"
+        },
+        {
+          "text": "run",
+          "audio": "AUD-WD-run"
+        },
+        {
+          "text": "hug",
+          "audio": "AUD-WD-hug"
+        }
+      ],
       "accepted_answers": null,
       "answer_key": {
         "type": "rubric",
@@ -1577,13 +1913,28 @@
         "phonics.encoding"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-04",
       "x_phase": "writing",
       "x_objective_ids": [
         "L01-04.O4"
       ],
-      "x_instructions": "Do this on paper. Listen to each word, then write it. Check with the list.",
+      "x_instructions": "Listen to each word. Then write it.",
+      "x_say": "Listen to each word. Then write it.",
+      "x_say_vi": "Nghe từng từ rồi viết.",
+      "x_interaction": "write",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-22239fbfd7",
+        "stimulus": [
+          "AUD-WD-hen",
+          "AUD-WD-run",
+          "AUD-WD-hug"
+        ],
+        "explanation": null,
+        "hint": null
+      },
       "x_decodable_check": {
         "lesson_id": "L01-04",
         "texts": [
@@ -1597,7 +1948,7 @@
         "AUD-WD-run",
         "AUD-WD-hug"
       ],
-      "x_requires_audio": false,
+      "x_requires_audio": true,
       "x_remediation": {
         "lesson_id": "L01-04",
         "block_id": "BL-L01-04-10",
@@ -1613,14 +1964,21 @@
       ],
       "x_correction_guidance": "Say the word slowly, tap one finger per sound, then write one letter (or digraph) for each tap.",
       "x_response_mode": "on_paper_then_self_check",
-      "x_engine_note": "short_written_response is NOT implemented by the app under default B1"
+      "x_write_mode": "dictate_words",
+      "x_word_bank": null,
+      "x_engine_note": "recorded as an attempt without right/wrong or score; checked by an adult or by the learner with the rubric"
     },
     {
       "exercise_id": "EX-L01-04-23",
       "type": "short_written_response",
-      "prompt": "Write this sentence: Ted ran to the hen.",
+      "prompt": "Listen and write the sentence. It has 5 words.",
       "options": null,
-      "items": null,
+      "items": [
+        {
+          "text": "Ted ran to the hen.",
+          "audio": "AUD-SN-ted-ran-to-the-hen"
+        }
+      ],
       "accepted_answers": null,
       "answer_key": {
         "type": "rubric",
@@ -1647,21 +2005,36 @@
         "writing.sentence"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-04",
       "x_phase": "writing",
       "x_objective_ids": [
         "L01-04.O5"
       ],
-      "x_instructions": "Do this on paper. Listen to the sentence, then write it. Check with the list.",
+      "x_instructions": "Listen to the sentence. Then write it.",
+      "x_say": "Listen to the sentence. Then write it.",
+      "x_say_vi": "Nghe câu rồi viết.",
+      "x_interaction": "write",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-cd4ffc06a3",
+        "stimulus": [
+          "AUD-SN-ted-ran-to-the-hen"
+        ],
+        "explanation": null,
+        "hint": null
+      },
       "x_decodable_check": {
         "lesson_id": "L01-04",
         "texts": [
           "Ted ran to the hen."
         ]
       },
-      "x_asset_refs": [],
-      "x_requires_audio": false,
+      "x_asset_refs": [
+        "AUD-SN-ted-ran-to-the-hen"
+      ],
+      "x_requires_audio": true,
       "x_remediation": {
         "lesson_id": "L01-04",
         "block_id": "BL-L01-04-08",
@@ -1677,7 +2050,12 @@
       ],
       "x_correction_guidance": "Say the sentence, count the words on your fingers, then write one word at a time with a finger space between words.",
       "x_response_mode": "on_paper_then_self_check",
-      "x_engine_note": "short_written_response is NOT implemented by the app under default B1"
+      "x_write_mode": "dictate_sentence",
+      "x_word_bank": null,
+      "x_engine_note": "recorded as an attempt without right/wrong or score; checked by an adult or by the learner with the rubric",
+      "x_capital_models": [
+        "T"
+      ]
     },
     {
       "exercise_id": "EX-L01-04-24",
@@ -1701,9 +2079,9 @@
       "accepted_answers": null,
       "answer_key": "o1",
       "feedback": {
-        "correct": "Yes! The letter h makes the sound /h/, as in 'hat'.",
+        "correct": "Yes! The letter h makes this sound, as in hat.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "The letter h makes the sound /h/, as in 'hat'.",
+        "explanation": "The letter h makes this sound, as in hat.",
         "hint": "Say the sound yourself, then look at each letter."
       },
       "scoring": {
@@ -1720,13 +2098,26 @@
         "phonics.gpc"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-04",
       "x_phase": "assessment",
       "x_objective_ids": [
         "L01-04.O2"
       ],
       "x_instructions": "Listen. Tap the letter that makes this sound.",
+      "x_say": "Listen. Tap the letter that makes this sound.",
+      "x_say_vi": "Nghe âm rồi chạm vào chữ đọc ra âm đó.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": "hat",
+      "x_audio": {
+        "say": "AUD-SY-cfb16cade0",
+        "stimulus": [
+          "AUD-PH-h"
+        ],
+        "explanation": "AUD-SY-a91d3a75a3",
+        "hint": "AUD-SY-ffacdfeac6"
+      },
       "x_decodable_check": {
         "lesson_id": "L01-04",
         "texts": [],
@@ -1768,9 +2159,9 @@
       "accepted_answers": null,
       "answer_key": "o1",
       "feedback": {
-        "correct": "Yes! You heard 'pen'. Say each sound in your head and check each letter.",
+        "correct": "Yes! You heard pen. Look at each letter and say its sound.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "You heard 'pen'. Say each sound in your head and check each letter.",
+        "explanation": "You heard pen. Look at each letter and say its sound.",
         "hint": "Sound out each word and compare."
       },
       "scoring": {
@@ -1788,13 +2179,26 @@
         "phonemic.awareness"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-04",
       "x_phase": "assessment",
       "x_objective_ids": [
         "L01-04.O3"
       ],
       "x_instructions": "Listen. Tap the word you hear.",
+      "x_say": "Listen. Tap the word you hear.",
+      "x_say_vi": "Nghe rồi chạm vào từ con nghe được.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": "pen",
+      "x_audio": {
+        "say": "AUD-SY-3848342fc9",
+        "stimulus": [
+          "AUD-WD-pen"
+        ],
+        "explanation": "AUD-SY-6626db240a",
+        "hint": "AUD-SY-860e3598a2"
+      },
       "x_decodable_check": {
         "lesson_id": "L01-04",
         "texts": [
@@ -1816,7 +2220,7 @@
     {
       "exercise_id": "EX-L01-04-26",
       "type": "single_choice",
-      "prompt": "Which word starts with the sound /r/?",
+      "prompt": "Which word starts with this sound?",
       "options": [
         {
           "id": "o1",
@@ -1835,9 +2239,9 @@
       "accepted_answers": null,
       "answer_key": "o1",
       "feedback": {
-        "correct": "Yes! 'rug' begins with r, which says /r/.",
+        "correct": "Yes! Rug starts with r.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "'rug' begins with r, which says /r/.",
+        "explanation": "Rug starts with r.",
         "hint": "Sound out each word."
       },
       "scoring": {
@@ -1852,16 +2256,30 @@
       },
       "skill_tags": [
         "phonics.gpc",
-        "decoding.word_reading"
+        "decoding.word_reading",
+        "phonemic.awareness"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-04",
       "x_phase": "assessment",
       "x_objective_ids": [
         "L01-04.O3"
       ],
       "x_instructions": "Read each word. Tap the right word.",
+      "x_say": "Which word starts with this sound?",
+      "x_say_vi": "Từ nào bắt đầu bằng âm này?",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-1f72038d73",
+        "stimulus": [
+          "AUD-PH-r"
+        ],
+        "explanation": "AUD-SY-74f757976f",
+        "hint": "AUD-SY-e15f08ba4a"
+      },
       "x_decodable_check": {
         "lesson_id": "L01-04",
         "texts": [
@@ -1870,8 +2288,10 @@
           "mug"
         ]
       },
-      "x_asset_refs": [],
-      "x_requires_audio": false,
+      "x_asset_refs": [
+        "AUD-PH-r"
+      ],
+      "x_requires_audio": true,
       "x_remediation": {
         "lesson_id": "L01-04",
         "block_id": "BL-L01-04-10",
@@ -1888,7 +2308,7 @@
     {
       "exercise_id": "EX-L01-04-27",
       "type": "fill_in",
-      "prompt": "Type the word.",
+      "prompt": "Spell the word.",
       "options": null,
       "items": null,
       "accepted_answers": [
@@ -1896,10 +2316,10 @@
       ],
       "answer_key": "sun",
       "feedback": {
-        "correct": "Yes! The word is 'sun': s - u - n. One code for each sound.",
+        "correct": "Yes! The word is sun.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "The word is 'sun': s - u - n. One code for each sound.",
-        "hint": "Say the word, say each sound, then write a letter for each sound."
+        "explanation": "The word is sun.",
+        "hint": "Say the word. Say each sound. Then choose a letter for each sound."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -1916,13 +2336,26 @@
         "writing.spelling"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-04",
       "x_phase": "assessment",
       "x_objective_ids": [
         "L01-04.O4"
       ],
-      "x_instructions": "Listen. Type the word you hear.",
+      "x_instructions": "Listen. Spell the word you hear.",
+      "x_say": "Listen. Spell the word you hear.",
+      "x_say_vi": "Nghe rồi đánh vần từ con nghe được.",
+      "x_interaction": "spell",
+      "x_target": null,
+      "x_answer_word": "sun",
+      "x_audio": {
+        "say": "AUD-SY-1a46b00516",
+        "stimulus": [
+          "AUD-WD-sun"
+        ],
+        "explanation": "AUD-SY-05d633eee7",
+        "hint": "AUD-SY-ebec8d3284"
+      },
       "x_decodable_check": {
         "lesson_id": "L01-04",
         "texts": [
@@ -1938,7 +2371,7 @@
         "block_id": "BL-L01-04-10",
         "note": "Encoding practice"
       },
-      "x_case_sensitive": true,
+      "x_case_sensitive": false,
       "x_trim_whitespace": true
     },
     {
@@ -1983,7 +2416,7 @@
         "comprehension.vocabulary"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L01-04",
       "x_phase": "assessment",
       "x_objective_ids": [
@@ -1991,6 +2424,20 @@
         "L01-04.O4"
       ],
       "x_instructions": "Read the sentence. Tap the word that fits.",
+      "x_say": "Read the sentence. Tap the word that fits.",
+      "x_say_vi": "Đọc câu. Chạm vào từ điền vào cho hợp nghĩa.",
+      "x_interaction": "pick",
+      "x_target": {
+        "kind": "line",
+        "text": "A hen can ___."
+      },
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-514b16d713",
+        "stimulus": [],
+        "explanation": "AUD-SY-3e5d55f1cd",
+        "hint": "AUD-SY-a4e8d6cbe7"
+      },
       "x_decodable_check": {
         "lesson_id": "L01-04",
         "texts": [

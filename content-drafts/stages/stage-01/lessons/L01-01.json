@@ -6,27 +6,33 @@
   "objectives": [
     {
       "objective_id": "L01-01.O1",
-      "text": "Learn the sound each new letter makes (/s/, /æ/, /t/, /p/): hear it, say it, and link it to a keyword word."
+      "text": "Learn the sound of each new letter: hear it, say it, and find it in a word.",
+      "x_text_vi": "Học âm của từng chữ mới: nghe, nói theo và tìm âm đó trong từ."
     },
     {
       "objective_id": "L01-01.O2",
-      "text": "Choose the letter that makes a sound you hear (s, a, t, p)."
+      "text": "Choose the letter that makes a sound you hear (s, a, t, p).",
+      "x_text_vi": "Nghe âm và chọn đúng chữ (s, a, t, p)."
     },
     {
       "objective_id": "L01-01.O3",
-      "text": "Blend sounds from left to right to read the words at, sat, pat, tap and sap."
+      "text": "Blend sounds from left to right to read the words at, sat, pat, tap and sap.",
+      "x_text_vi": "Ghép âm từ trái sang phải để đọc các từ at, sat, pat, tap, sap."
     },
     {
       "objective_id": "L01-01.O4",
-      "text": "Segment words into sounds and spell them with letters (at, sat, pat, tap, sap)."
+      "text": "Segment words into sounds and spell them with letters (at, sat, pat, tap, sap).",
+      "x_text_vi": "Tách từ thành từng âm và đánh vần bằng chữ (at, sat, pat, tap, sap)."
     },
     {
       "objective_id": "L01-01.O5",
-      "text": "Form the letters s, a, t and p."
+      "text": "Form the letters s, a, t and p.",
+      "x_text_vi": "Viết đúng nét các chữ s, a, t và p."
     }
   ],
+  "x_title_vi": "Những âm đầu tiên: s, a, t, p",
   "status": "draft",
-  "content_version": "0.1.0-draft",
+  "content_version": "0.2.0-draft",
   "prerequisites": [
     "L00-04"
   ],
@@ -35,12 +41,20 @@
       "block_id": "BL-L01-01-01",
       "type": "intro",
       "order": 1,
-      "body": "Letters make sounds. Today you will learn four letter-sounds and use them to read and spell your first words: at, sat, pat, tap, sap.",
+      "body": "Letters make sounds. Today you will learn four sounds and read your first words.",
       "examples": [],
       "asset_refs": [],
       "metadata": {
         "title": "What you will learn",
-        "x_phase": "intro"
+        "title_vi": "Hôm nay học gì",
+        "x_phase": "intro",
+        "say": {
+          "text": "Letters make sounds. Today you will learn four sounds and read your first words.",
+          "vi": "Mỗi chữ có một âm. Hôm nay con học bốn âm và đọc những từ đầu tiên.",
+          "audio": "AUD-SY-ee8fc9f8ea"
+        },
+        "play": [],
+        "view": "intro"
       }
     },
     {
@@ -52,6 +66,7 @@
       "asset_refs": [],
       "metadata": {
         "title": "Warm-up",
+        "title_vi": "Khởi động: ôn bài cũ",
         "x_phase": "review",
         "exercise_ids": [
           "EX-L01-01-01",
@@ -63,72 +78,152 @@
       "block_id": "BL-L01-01-03",
       "type": "explanation",
       "order": 3,
-      "body": "The letter s makes the sound /s/, as in the word 'sat'. How to say it: Teeth close together, tongue behind the top teeth, air hisses. No voice. Can be held: ssss.",
+      "body": "The letter s makes this sound. Listen. You can hear it in the word sat.",
       "examples": [
         "sat"
       ],
       "asset_refs": [
         "AUD-PH-s",
+        "AUD-WD-sat",
         "IMG-MOUTH-s"
       ],
       "metadata": {
-        "title": "New code: s says /s/",
+        "title": "New sound: s",
+        "title_vi": "Âm mới: s",
         "x_phase": "teach",
-        "x_gpc": "s->/s/"
+        "x_gpc": "s->/s/",
+        "grapheme": "s",
+        "keyword": "sat",
+        "position": "start",
+        "position_index": 0,
+        "say": {
+          "text": "The letter s makes this sound. Listen.",
+          "vi": "Chữ s đọc là âm này. Nghe nhé.",
+          "audio": "AUD-SY-15fdfc0d74"
+        },
+        "play": [
+          "AUD-PH-s",
+          "AUD-WD-sat"
+        ],
+        "view": "sound",
+        "adult": {
+          "en": "Teeth close together, tongue behind the top teeth, air hisses. No voice. Can be held: ssss.",
+          "vi": "Hai hàm răng gần khép, lưỡi sau răng trên, hơi xì ra. Không rung cổ họng. Kéo dài được: ssss."
+        }
       }
     },
     {
       "block_id": "BL-L01-01-04",
       "type": "explanation",
       "order": 4,
-      "body": "The letter a makes the sound /æ/, as in the word 'at'. How to say it: Mouth open wide, jaw drops, tongue low. Short vowel.",
+      "body": "The letter a makes this sound. Listen. You can hear it in the word at.",
       "examples": [
         "at"
       ],
       "asset_refs": [
         "AUD-PH-a",
+        "AUD-WD-at",
         "IMG-MOUTH-a"
       ],
       "metadata": {
-        "title": "New code: a says /æ/",
+        "title": "New sound: a",
+        "title_vi": "Âm mới: a",
         "x_phase": "teach",
-        "x_gpc": "a->/æ/"
+        "x_gpc": "a->/æ/",
+        "grapheme": "a",
+        "keyword": "at",
+        "position": "start",
+        "position_index": 0,
+        "say": {
+          "text": "The letter a makes this sound. Listen.",
+          "vi": "Chữ a đọc là âm này. Nghe nhé.",
+          "audio": "AUD-SY-ca7b23d7b1"
+        },
+        "play": [
+          "AUD-PH-a",
+          "AUD-WD-at"
+        ],
+        "view": "sound",
+        "adult": {
+          "en": "Mouth open wide, jaw drops, tongue low. Short vowel.",
+          "vi": "Miệng mở rộng, hàm hạ xuống, lưỡi thấp. Âm ngắn."
+        }
       }
     },
     {
       "block_id": "BL-L01-01-05",
       "type": "explanation",
       "order": 5,
-      "body": "The letter t makes the sound /t/, as in the word 'tap'. How to say it: Tongue tip taps behind the top teeth, small puff of air. No voice. Clip it: no 'tuh'.",
+      "body": "The letter t makes this sound. Listen. You can hear it in the word tap.",
       "examples": [
         "tap"
       ],
       "asset_refs": [
         "AUD-PH-t",
+        "AUD-WD-tap",
         "IMG-MOUTH-t"
       ],
       "metadata": {
-        "title": "New code: t says /t/",
+        "title": "New sound: t",
+        "title_vi": "Âm mới: t",
         "x_phase": "teach",
-        "x_gpc": "t->/t/"
+        "x_gpc": "t->/t/",
+        "grapheme": "t",
+        "keyword": "tap",
+        "position": "start",
+        "position_index": 0,
+        "say": {
+          "text": "The letter t makes this sound. Listen.",
+          "vi": "Chữ t đọc là âm này. Nghe nhé.",
+          "audio": "AUD-SY-7e62c96554"
+        },
+        "play": [
+          "AUD-PH-t",
+          "AUD-WD-tap"
+        ],
+        "view": "sound",
+        "adult": {
+          "en": "Tongue tip taps behind the top teeth, small puff of air. No voice. Clip it: no 'tuh'.",
+          "vi": "Đầu lưỡi chạm sau răng trên rồi bật nhẹ hơi. Không rung cổ họng. Nói thật gọn, không thêm 'ơ'."
+        }
       }
     },
     {
       "block_id": "BL-L01-01-06",
       "type": "explanation",
       "order": 6,
-      "body": "The letter p makes the sound /p/, as in the word 'pat'. How to say it: Lips together, pop them open with a puff of air. No voice. Clip it: no 'puh'.",
+      "body": "The letter p makes this sound. Listen. You can hear it in the word pat.",
       "examples": [
         "pat"
       ],
       "asset_refs": [
         "AUD-PH-p",
+        "AUD-WD-pat",
         "IMG-MOUTH-p"
       ],
       "metadata": {
-        "title": "New code: p says /p/",
+        "title": "New sound: p",
+        "title_vi": "Âm mới: p",
         "x_phase": "teach",
-        "x_gpc": "p->/p/"
+        "x_gpc": "p->/p/",
+        "grapheme": "p",
+        "keyword": "pat",
+        "position": "start",
+        "position_index": 0,
+        "say": {
+          "text": "The letter p makes this sound. Listen.",
+          "vi": "Chữ p đọc là âm này. Nghe nhé.",
+          "audio": "AUD-SY-ce00ef19c8"
+        },
+        "play": [
+          "AUD-PH-p",
+          "AUD-WD-pat"
+        ],
+        "view": "sound",
+        "adult": {
+          "en": "Lips together, pop them open with a puff of air. No voice. Clip it: no 'puh'.",
+          "vi": "Mím môi rồi bật hơi. Không rung cổ họng. Nói thật gọn, không thêm 'ơ'."
+        }
       }
     },
     {
@@ -145,14 +240,32 @@
       ],
       "metadata": {
         "title": "How to write the letters",
-        "x_phase": "teach"
+        "title_vi": "Cách viết các chữ",
+        "x_phase": "teach",
+        "letters": [
+          "s",
+          "a",
+          "t",
+          "p"
+        ],
+        "say": {
+          "text": "Watch how to write the letter. Then trace it with your finger.",
+          "vi": "Xem cách viết chữ, rồi tô theo bằng ngón tay.",
+          "audio": "AUD-SY-e7e96107dc"
+        },
+        "play": [],
+        "view": "formation",
+        "adult": {
+          "en": "Say each step aloud while the learner traces. Check the start point and the direction first, the shape second.",
+          "vi": "Đọc to từng bước khi con tô chữ. Xem điểm bắt đầu và hướng nét trước, hình chữ sau."
+        }
       }
     },
     {
       "block_id": "BL-L01-01-08",
       "type": "audio",
       "order": 8,
-      "body": "Listen to each word said sound by sound, then blended: at, sat, pat, tap, sap.",
+      "body": "Listen to the sounds one by one. Then listen to the whole word.",
       "examples": [
         "at",
         "sat",
@@ -165,39 +278,110 @@
         "AUD-WD-sat",
         "AUD-WD-pat",
         "AUD-WD-tap",
-        "AUD-WD-sap"
+        "AUD-WD-sap",
+        "AUD-PH-a",
+        "AUD-PH-t",
+        "AUD-PH-s",
+        "AUD-PH-p"
       ],
       "metadata": {
         "title": "Listen: sounds, then the word",
-        "x_phase": "worked_example"
+        "title_vi": "Nghe từng âm, rồi nghe cả từ",
+        "x_phase": "worked_example",
+        "say": {
+          "text": "Listen to the sounds one by one. Then listen to the whole word.",
+          "vi": "Nghe từng âm một, rồi nghe cả từ.",
+          "audio": "AUD-SY-d835955127"
+        },
+        "play": [],
+        "view": "listen_blend",
+        "adult": {
+          "en": "Say the sounds one at a time without adding 'uh', then say the whole word. The learner only listens here.",
+          "vi": "Nói từng âm, không thêm 'ơ', rồi nói cả từ. Ở bước này con chỉ nghe."
+        }
       }
     },
     {
       "block_id": "BL-L01-01-09",
       "type": "example",
       "order": 9,
-      "body": "Say each sound in order, with a short touch under each letter (or letters, for a digraph). Then slide the sounds together to say the word. To spell, do the same in reverse: say the word, say each sound, and write one letter (or digraph) for each sound.",
+      "body": "Touch each letter and say its sound. Then slide the sounds together and say the word.",
       "examples": [
         "a - t  ->  at",
         "s - a - t  ->  sat",
         "p - a - t  ->  pat",
         "t - a - p  ->  tap"
       ],
-      "asset_refs": [],
+      "asset_refs": [
+        "AUD-WD-at",
+        "AUD-WD-sat",
+        "AUD-WD-pat",
+        "AUD-WD-tap",
+        "AUD-PH-a",
+        "AUD-PH-t",
+        "AUD-PH-s",
+        "AUD-PH-p"
+      ],
       "metadata": {
-        "title": "Worked example: blend and segment",
-        "x_phase": "worked_example"
+        "title": "Blend the sounds",
+        "title_vi": "Ghép âm thành từ",
+        "x_phase": "worked_example",
+        "words": [
+          {
+            "word": "at",
+            "graphemes": [
+              "a",
+              "t"
+            ]
+          },
+          {
+            "word": "sat",
+            "graphemes": [
+              "s",
+              "a",
+              "t"
+            ]
+          },
+          {
+            "word": "pat",
+            "graphemes": [
+              "p",
+              "a",
+              "t"
+            ]
+          },
+          {
+            "word": "tap",
+            "graphemes": [
+              "t",
+              "a",
+              "p"
+            ]
+          }
+        ],
+        "say": {
+          "text": "Touch each letter and say its sound. Then slide the sounds together and say the word.",
+          "vi": "Chạm từng chữ và nói âm của nó. Rồi trượt các âm lại với nhau và nói cả từ.",
+          "audio": "AUD-SY-0cf58216d7"
+        },
+        "play": [],
+        "view": "blend",
+        "adult": {
+          "en": "To spell, go the other way: say the word, say each sound, then write one letter (or one pair of letters) for each sound.",
+          "vi": "Khi đánh vần thì làm ngược lại: nói từ, nói từng âm, rồi viết một chữ (hoặc một cặp chữ) cho mỗi âm."
+        }
       }
     },
     {
       "block_id": "BL-L01-01-10",
       "type": "exercise",
       "order": 10,
-      "body": "Try these with help. Listen, look and say the sounds.",
+      "body": "Try these together. Listen, look and say the sounds.",
       "examples": [],
       "asset_refs": [],
       "metadata": {
         "title": "Guided practice",
+        "title_vi": "Làm cùng nhau",
         "x_phase": "guided",
         "exercise_ids": [
           "EX-L01-01-03",
@@ -219,6 +403,7 @@
       "asset_refs": [],
       "metadata": {
         "title": "Independent practice",
+        "title_vi": "Tự làm",
         "x_phase": "independent",
         "exercise_ids": [
           "EX-L01-01-10",
@@ -245,6 +430,7 @@
       ],
       "metadata": {
         "title": "Read: Pat sat.",
+        "title_vi": "Bài đọc: Pat sat.",
         "x_phase": "reading",
         "kind": "decodable_caption",
         "passage": {
@@ -274,7 +460,16 @@
           },
           "x_naturalness_self_assessment": "CAPTION ONLY: four letters give too few words for a natural passage; use an illustrated caption. Proposal: do not force a longer text at this stage.",
           "x_naturalness_review": "PENDING_HUMAN_REVIEW"
-        }
+        },
+        "say": {
+          "text": "Read the text by yourself first. Then listen to check.",
+          "vi": "Con tự đọc trước. Sau đó nghe để kiểm tra lại.",
+          "audio": "AUD-SY-3e6d5c3647"
+        },
+        "play": [
+          "AUD-PS-L01-01"
+        ],
+        "view": "passage"
       }
     },
     {
@@ -286,6 +481,7 @@
       "asset_refs": [],
       "metadata": {
         "title": "Read the caption",
+        "title_vi": "Đọc câu",
         "x_phase": "reading",
         "exercise_ids": [
           "EX-L01-01-17"
@@ -296,11 +492,12 @@
       "block_id": "BL-L01-01-14",
       "type": "exercise",
       "order": 14,
-      "body": "Write on paper.",
+      "body": "Listen, then write.",
       "examples": [],
       "asset_refs": [],
       "metadata": {
         "title": "Write",
+        "title_vi": "Viết",
         "x_phase": "writing",
         "exercise_ids": [
           "EX-L01-01-18",
@@ -312,11 +509,12 @@
       "block_id": "BL-L01-01-15",
       "type": "exercise",
       "order": 15,
-      "body": "Five questions. Try to get at least 4 right (PROPOSAL, not decided).",
+      "body": "Five questions. Show what you know.",
       "examples": [],
       "asset_refs": [],
       "metadata": {
         "title": "Check what you learned",
+        "title_vi": "Kiểm tra lại",
         "x_phase": "assessment",
         "exercise_ids": [
           "EX-L01-01-20",
@@ -336,7 +534,15 @@
       "asset_refs": [],
       "metadata": {
         "title": "Summary and next step",
-        "x_phase": "summary"
+        "title_vi": "Tổng kết",
+        "x_phase": "summary",
+        "say": {
+          "text": "Well done! You finished this lesson.",
+          "vi": "Giỏi lắm! Con đã học xong bài này.",
+          "audio": "AUD-SY-75a45ea519"
+        },
+        "play": [],
+        "view": "summary"
       }
     }
   ],
@@ -362,7 +568,9 @@
   "x_remediation_recommendation": "Wrong on sound-letter items: repeat the explanation blocks and the guided listening items. Wrong on blending: repeat the worked example with letter tiles.",
   "x_known_gaps": [
     "Only caption-level reading (five real words); a passage is not possible without breaking naturalness.",
-    "All phoneme/word audio and mouth/formation images are MISSING."
+    "Missing files: 11 audio, 5 image.",
+    "20 of 20 listening exercises need an adult to read aloud because the sound file is missing.",
+    "Every sound file that exists is a DRAFT machine voice; no person has listened to and approved it."
   ],
   "x_gpc_scope": {
     "taught_before": [],

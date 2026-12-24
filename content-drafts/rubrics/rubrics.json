@@ -18,7 +18,8 @@
               "score": 1,
               "descriptor": "Starts at the left"
             }
-          ]
+          ],
+          "x_description_vi": "Bắt đầu ở đầu dòng bên trái"
         },
         {
           "criterion_id": "direction",
@@ -32,7 +33,8 @@
               "score": 1,
               "descriptor": "Moves left to right"
             }
-          ]
+          ],
+          "x_description_vi": "Đi từ trái sang phải theo dòng"
         },
         {
           "criterion_id": "sweep",
@@ -46,7 +48,8 @@
               "score": 1,
               "descriptor": "Goes to the start of the next line"
             }
-          ]
+          ],
+          "x_description_vi": "Hết dòng thì xuống đầu dòng DƯỚI bên trái, không quay lên"
         }
       ],
       "max_points": 3,
@@ -61,7 +64,7 @@
       "x_pass_proposal": "3 of 3 on two lines (PROPOSAL - mastery thresholds are an open PO decision, Spec 14)",
       "x_scored_by": "adult reviewer or learner self-check; AI may not assign the official score",
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_approval": {
         "state": "DRAFT",
         "approved_by": null,
@@ -89,7 +92,8 @@
               "score": 2,
               "descriptor": "Clear shape"
             }
-          ]
+          ],
+          "x_description_vi": "Nhìn ra được chữ"
         },
         {
           "criterion_id": "stroke",
@@ -107,7 +111,8 @@
               "score": 2,
               "descriptor": "Follows cue"
             }
-          ]
+          ],
+          "x_description_vi": "Bắt đầu đúng điểm và đi đúng hướng nét"
         },
         {
           "criterion_id": "size",
@@ -125,7 +130,8 @@
               "score": 2,
               "descriptor": "On the line, sensible heights"
             }
-          ]
+          ],
+          "x_description_vi": "Chữ nằm trên dòng kẻ; phần cao và phần thấp khác nhau"
         },
         {
           "criterion_id": "orient",
@@ -139,7 +145,8 @@
               "score": 1,
               "descriptor": "Correct"
             }
-          ]
+          ],
+          "x_description_vi": "Không viết ngược hay xoay chữ (b/d, p/q)"
         }
       ],
       "max_points": 7,
@@ -151,10 +158,10 @@
       "x_correction_guidance": "Say the cue while the learner traces. Colour the start dot green. Have the learner trace three times, then copy once from memory.",
       "x_feedback_pass": "Your letters have the right shape and start in the right place.",
       "x_feedback_revise": "Look at the start dot. Trace the letter again and say the cue as you go.",
-      "x_pass_proposal": "7 of 9 per letter group (PROPOSAL) (PROPOSAL - mastery thresholds are an open PO decision, Spec 14)",
+      "x_pass_proposal": "5 of 7 per letter group (PROPOSAL - mastery thresholds are an open PO decision, Spec 14)",
       "x_scored_by": "adult reviewer or learner self-check; AI may not assign the official score",
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_approval": {
         "state": "DRAFT",
         "approved_by": null,
@@ -182,7 +189,8 @@
               "score": 2,
               "descriptor": "Straight, top to bottom"
             }
-          ]
+          ],
+          "x_description_vi": "Nét thẳng đứng kéo từ trên xuống"
         },
         {
           "criterion_id": "horizontal",
@@ -200,7 +208,8 @@
               "score": 2,
               "descriptor": "Straight, left to right"
             }
-          ]
+          ],
+          "x_description_vi": "Nét ngang kéo từ trái sang phải"
         },
         {
           "criterion_id": "circle",
@@ -218,7 +227,8 @@
               "score": 2,
               "descriptor": "Closed, anticlockwise"
             }
-          ]
+          ],
+          "x_description_vi": "Vòng tròn vẽ ngược chiều kim đồng hồ và khép kín"
         },
         {
           "criterion_id": "slant",
@@ -236,7 +246,8 @@
               "score": 2,
               "descriptor": "Controlled slant"
             }
-          ]
+          ],
+          "x_description_vi": "Nét xiên kéo từ trên xuống"
         }
       ],
       "max_points": 8,
@@ -251,7 +262,7 @@
       "x_pass_proposal": "6 of 8 with no 0 scores (PROPOSAL - mastery thresholds are an open PO decision, Spec 14)",
       "x_scored_by": "adult reviewer or learner self-check; AI may not assign the official score",
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_approval": {
         "state": "DRAFT",
         "approved_by": null,
@@ -279,7 +290,8 @@
               "score": 2,
               "descriptor": "Follows the cue"
             }
-          ]
+          ],
+          "x_description_vi": "Bắt đầu đúng điểm và đúng thứ tự nét"
         },
         {
           "criterion_id": "shape",
@@ -297,7 +309,8 @@
               "score": 2,
               "descriptor": "Clear"
             }
-          ]
+          ],
+          "x_description_vi": "Hình chữ rõ, chỗ cần khép thì khép, cần hở thì hở"
         },
         {
           "criterion_id": "size",
@@ -315,7 +328,8 @@
               "score": 2,
               "descriptor": "On the line, correct heights"
             }
-          ]
+          ],
+          "x_description_vi": "Chữ nằm trên dòng; chữ cao (b d f h k l t) cao hơn chữ thấp"
         },
         {
           "criterion_id": "orient",
@@ -329,7 +343,8 @@
               "score": 1,
               "descriptor": "Correct"
             }
-          ]
+          ],
+          "x_description_vi": "Không viết ngược (b/d, p/q, s, g, j)"
         }
       ],
       "max_points": 7,
@@ -342,10 +357,10 @@
       "x_correction_guidance": "Trace the model three times saying the cue; then write it with eyes closed on the table; then on the line.",
       "x_feedback_pass": "Your letters have the right shape and size.",
       "x_feedback_revise": "Look at the cue again and trace the letter before you write it.",
-      "x_pass_proposal": "per letter: 6 of 8 (PROPOSAL) (PROPOSAL - mastery thresholds are an open PO decision, Spec 14)",
+      "x_pass_proposal": "per letter: 5 of 7 (PROPOSAL - mastery thresholds are an open PO decision, Spec 14)",
       "x_scored_by": "adult reviewer or learner self-check; AI may not assign the official score",
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_approval": {
         "state": "DRAFT",
         "approved_by": null,
@@ -373,7 +388,8 @@
               "score": 2,
               "descriptor": "Complete and clear"
             }
-          ]
+          ],
+          "x_description_vi": "Câu nói trọn một ý và có nghĩa"
         },
         {
           "criterion_id": "capital",
@@ -387,7 +403,8 @@
               "score": 1,
               "descriptor": "Yes"
             }
-          ]
+          ],
+          "x_description_vi": "Đầu câu viết hoa"
         },
         {
           "criterion_id": "spaces",
@@ -405,7 +422,8 @@
               "score": 2,
               "descriptor": "All words separate"
             }
-          ]
+          ],
+          "x_description_vi": "Có khoảng trắng giữa các từ"
         },
         {
           "criterion_id": "endmark",
@@ -419,7 +437,8 @@
               "score": 1,
               "descriptor": "Yes"
             }
-          ]
+          ],
+          "x_description_vi": "Có dấu kết thúc câu"
         },
         {
           "criterion_id": "words",
@@ -437,7 +456,8 @@
               "score": 2,
               "descriptor": "All correct"
             }
-          ]
+          ],
+          "x_description_vi": "Viết đúng các từ lấy từ khung gợi ý"
         }
       ],
       "max_points": 8,
@@ -448,10 +468,10 @@
       "x_correction_guidance": "Re-read your sentence aloud: does it sound right? Then check the capital, spaces and end mark.",
       "x_feedback_pass": "Your sentence says a complete idea.",
       "x_feedback_revise": "Read it aloud. Does it make sense? Check the capital letter, spaces and end mark.",
-      "x_pass_proposal": "9 of 12 (PROPOSAL) (PROPOSAL - mastery thresholds are an open PO decision, Spec 14)",
+      "x_pass_proposal": "6 of 8 (PROPOSAL - mastery thresholds are an open PO decision, Spec 14)",
       "x_scored_by": "adult reviewer or learner self-check; AI may not assign the official score",
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_approval": {
         "state": "DRAFT",
         "approved_by": null,
@@ -475,7 +495,8 @@
               "score": 1,
               "descriptor": "Capital present"
             }
-          ]
+          ],
+          "x_description_vi": "Đầu câu viết hoa (tên riêng cũng viết hoa)"
         },
         {
           "criterion_id": "spaces",
@@ -493,7 +514,8 @@
               "score": 2,
               "descriptor": "Spaces between all words"
             }
-          ]
+          ],
+          "x_description_vi": "Có khoảng trắng giữa các từ"
         },
         {
           "criterion_id": "endmark",
@@ -507,7 +529,8 @@
               "score": 1,
               "descriptor": "Mark present"
             }
-          ]
+          ],
+          "x_description_vi": "Cuối câu có đúng dấu câu"
         },
         {
           "criterion_id": "words",
@@ -525,7 +548,8 @@
               "score": 2,
               "descriptor": "All correct"
             }
-          ]
+          ],
+          "x_description_vi": "Đánh vần đúng mọi từ (từ đặc biệt thì học thuộc)"
         },
         {
           "criterion_id": "legible",
@@ -543,7 +567,8 @@
               "score": 2,
               "descriptor": "Clear"
             }
-          ]
+          ],
+          "x_description_vi": "Chữ dễ đọc"
         }
       ],
       "max_points": 8,
@@ -555,10 +580,10 @@
       "x_correction_guidance": "Hold the sentence in your head, say it, count the words, write word by word, then re-read touching each word. Fix one type of error at a time.",
       "x_feedback_pass": "You wrote the sentence with a capital, spaces and an end mark.",
       "x_feedback_revise": "Read your sentence back, touching each word. Check the capital, the spaces and the end mark.",
-      "x_pass_proposal": "8 of 10 (PROPOSAL) (PROPOSAL - mastery thresholds are an open PO decision, Spec 14)",
+      "x_pass_proposal": "6 of 8 (PROPOSAL - mastery thresholds are an open PO decision, Spec 14)",
       "x_scored_by": "adult reviewer or learner self-check; AI may not assign the official score",
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_approval": {
         "state": "DRAFT",
         "approved_by": null,
@@ -586,7 +611,8 @@
               "score": 2,
               "descriptor": "All sounds have a letter"
             }
-          ]
+          ],
+          "x_description_vi": "Mỗi âm trong từ đều có chữ (không thiếu âm)"
         },
         {
           "criterion_id": "order",
@@ -604,7 +630,8 @@
               "score": 2,
               "descriptor": "Correct"
             }
-          ]
+          ],
+          "x_description_vi": "Các chữ đúng thứ tự"
         },
         {
           "criterion_id": "code",
@@ -622,7 +649,8 @@
               "score": 2,
               "descriptor": "All correct"
             }
-          ]
+          ],
+          "x_description_vi": "Dùng đúng chữ đã học cho mỗi âm"
         },
         {
           "criterion_id": "legible",
@@ -640,7 +668,8 @@
               "score": 2,
               "descriptor": "Clear"
             }
-          ]
+          ],
+          "x_description_vi": "Chữ dễ đọc, không bị ngược"
         }
       ],
       "max_points": 8,
@@ -652,10 +681,10 @@
       "x_correction_guidance": "Segment together: say the word, tap one finger per sound, write one letter per tap. Compare with the model and fix ONE thing at a time.",
       "x_feedback_pass": "You wrote a letter for every sound.",
       "x_feedback_revise": "Say the word slowly again. Tap each sound. Is there a letter for each tap?",
-      "x_pass_proposal": "7 of 8 per word (PROPOSAL) (PROPOSAL - mastery thresholds are an open PO decision, Spec 14)",
+      "x_pass_proposal": "7 of 8 per word (PROPOSAL - mastery thresholds are an open PO decision, Spec 14)",
       "x_scored_by": "adult reviewer or learner self-check; AI may not assign the official score",
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_approval": {
         "state": "DRAFT",
         "approved_by": null,
@@ -683,7 +712,8 @@
               "score": 2,
               "descriptor": "All"
             }
-          ]
+          ],
+          "x_description_vi": "Viết hoa đầu câu và tên riêng"
         },
         {
           "criterion_id": "spaces",
@@ -701,7 +731,8 @@
               "score": 2,
               "descriptor": "All"
             }
-          ]
+          ],
+          "x_description_vi": "Có khoảng trắng giữa các từ"
         },
         {
           "criterion_id": "endmark",
@@ -715,7 +746,8 @@
               "score": 1,
               "descriptor": "Present"
             }
-          ]
+          ],
+          "x_description_vi": "Có dấu kết thúc câu"
         },
         {
           "criterion_id": "digraphs",
@@ -733,7 +765,8 @@
               "score": 2,
               "descriptor": "All correct"
             }
-          ]
+          ],
+          "x_description_vi": "Viết đúng các từ có cặp chữ"
         },
         {
           "criterion_id": "tricky",
@@ -751,7 +784,8 @@
               "score": 2,
               "descriptor": "All correct"
             }
-          ]
+          ],
+          "x_description_vi": "Viết đúng từ đặc biệt (she, the, to, was...)"
         },
         {
           "criterion_id": "legible",
@@ -769,7 +803,8 @@
               "score": 2,
               "descriptor": "Clear"
             }
-          ]
+          ],
+          "x_description_vi": "Chữ dễ đọc"
         }
       ],
       "max_points": 11,
@@ -781,10 +816,10 @@
       "x_correction_guidance": "Say the sentence, count the words, write word by word. After writing, re-read touching each word; check digraph words and tricky words last.",
       "x_feedback_pass": "Your sentence has a capital, spaces, an end mark and the right digraphs.",
       "x_feedback_revise": "Read it back, touching each word. Check the names, the digraph words and the tricky words.",
-      "x_pass_proposal": "10 of 13 (PROPOSAL) (PROPOSAL - mastery thresholds are an open PO decision, Spec 14)",
+      "x_pass_proposal": "8 of 11 (PROPOSAL - mastery thresholds are an open PO decision, Spec 14)",
       "x_scored_by": "adult reviewer or learner self-check; AI may not assign the official score",
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_approval": {
         "state": "DRAFT",
         "approved_by": null,
@@ -812,7 +847,8 @@
               "score": 2,
               "descriptor": "All sounds have a code"
             }
-          ]
+          ],
+          "x_description_vi": "Mỗi âm đều có chữ (hai chữ một âm thì tính là MỘT)"
         },
         {
           "criterion_id": "digraph",
@@ -830,7 +866,8 @@
               "score": 2,
               "descriptor": "Correct digraph"
             }
-          ]
+          ],
+          "x_description_vi": "Dùng đúng cặp chữ cho âm (sh, ch, ck, ff, ll, ss, zz)"
         },
         {
           "criterion_id": "order",
@@ -848,7 +885,8 @@
               "score": 2,
               "descriptor": "Correct"
             }
-          ]
+          ],
+          "x_description_vi": "Các chữ đúng thứ tự"
         },
         {
           "criterion_id": "legible",
@@ -866,7 +904,8 @@
               "score": 2,
               "descriptor": "Clear"
             }
-          ]
+          ],
+          "x_description_vi": "Chữ dễ đọc; hai chữ của một cặp viết liền nhau"
         }
       ],
       "max_points": 8,
@@ -879,10 +918,10 @@
       "x_correction_guidance": "Count sounds on fingers (a digraph is ONE tap), underline each digraph with a 'sound button', then compare with the model.",
       "x_feedback_pass": "You used the right digraph and a code for every sound.",
       "x_feedback_revise": "Tap the sounds again. Which two letters make ONE sound in this word?",
-      "x_pass_proposal": "7 of 8 per word (PROPOSAL) (PROPOSAL - mastery thresholds are an open PO decision, Spec 14)",
+      "x_pass_proposal": "7 of 8 per word (PROPOSAL - mastery thresholds are an open PO decision, Spec 14)",
       "x_scored_by": "adult reviewer or learner self-check; AI may not assign the official score",
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_approval": {
         "state": "DRAFT",
         "approved_by": null,

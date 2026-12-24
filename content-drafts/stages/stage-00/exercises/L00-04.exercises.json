@@ -1,11 +1,11 @@
 {
   "lesson_id": "L00-04",
-  "content_version": "0.1.0-draft",
+  "content_version": "0.2.0-draft",
   "exercises": [
     {
       "exercise_id": "EX-L00-04-01",
       "type": "single_choice",
-      "prompt": "Find the lower-case letter for capital D.",
+      "prompt": "Look at this capital letter. Tap its small letter.",
       "options": [
         {
           "id": "o1",
@@ -42,13 +42,27 @@
         "alphabet.case_matching"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L00-04",
       "x_phase": "review",
       "x_objective_ids": [
         "L00-04.O2"
       ],
       "x_instructions": "Tap one answer.",
+      "x_say": "Look at this capital letter. Tap its small letter.",
+      "x_say_vi": "Nhìn chữ hoa này. Chạm vào chữ thường của nó.",
+      "x_interaction": "pick",
+      "x_target": {
+        "kind": "grapheme",
+        "text": "D"
+      },
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-7b9aeed7fa",
+        "stimulus": [],
+        "explanation": "AUD-SY-0841574470",
+        "hint": null
+      },
       "x_decodable_check": {
         "lesson_id": "L00-04",
         "texts": []
@@ -96,7 +110,7 @@
         "right": [
           {
             "id": "r1",
-            "text": "s"
+            "text": "o"
           },
           {
             "id": "r2",
@@ -104,19 +118,19 @@
           },
           {
             "id": "r3",
-            "text": "q"
+            "text": "s"
           },
           {
             "id": "r4",
-            "text": "p"
+            "text": "n"
           },
           {
             "id": "r5",
-            "text": "o"
+            "text": "p"
           },
           {
             "id": "r6",
-            "text": "n"
+            "text": "q"
           }
         ]
       },
@@ -124,19 +138,19 @@
       "answer_key": [
         [
           "l1",
-          "r6"
-        ],
-        [
-          "l2",
-          "r5"
-        ],
-        [
-          "l3",
           "r4"
         ],
         [
+          "l2",
+          "r1"
+        ],
+        [
+          "l3",
+          "r5"
+        ],
+        [
           "l4",
-          "r3"
+          "r6"
         ],
         [
           "l5",
@@ -144,13 +158,13 @@
         ],
         [
           "l6",
-          "r1"
+          "r3"
         ]
       ],
       "feedback": {
-        "correct": "Yes! Each capital letter has a lower-case partner with the same name.",
+        "correct": "Yes! A capital letter and its small letter have the same name.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "Each capital letter has a lower-case partner with the same name."
+        "explanation": "A capital letter and its small letter have the same name."
       },
       "scoring": {
         "method": "proportional_per_pair",
@@ -166,13 +180,24 @@
         "alphabet.case_matching"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L00-04",
       "x_phase": "guided",
       "x_objective_ids": [
         "L00-04.O2"
       ],
-      "x_instructions": "Match each capital letter to its lower-case letter.",
+      "x_instructions": "Match each capital letter to its small letter.",
+      "x_say": "Match each capital letter to its small letter.",
+      "x_say_vi": "Ghép mỗi chữ hoa với chữ thường.",
+      "x_interaction": "match",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-98fc5b371e",
+        "stimulus": [],
+        "explanation": "AUD-SY-c43a788c2b",
+        "hint": null
+      },
       "x_decodable_check": {
         "lesson_id": "L00-04",
         "texts": []
@@ -224,31 +249,31 @@
         "right": [
           {
             "id": "r1",
-            "text": "z"
-          },
-          {
-            "id": "r2",
-            "text": "y"
-          },
-          {
-            "id": "r3",
-            "text": "x"
-          },
-          {
-            "id": "r4",
-            "text": "w"
-          },
-          {
-            "id": "r5",
-            "text": "v"
-          },
-          {
-            "id": "r6",
             "text": "u"
           },
           {
-            "id": "r7",
+            "id": "r2",
+            "text": "v"
+          },
+          {
+            "id": "r3",
+            "text": "y"
+          },
+          {
+            "id": "r4",
             "text": "t"
+          },
+          {
+            "id": "r5",
+            "text": "z"
+          },
+          {
+            "id": "r6",
+            "text": "w"
+          },
+          {
+            "id": "r7",
+            "text": "x"
           }
         ]
       },
@@ -256,37 +281,37 @@
       "answer_key": [
         [
           "l1",
-          "r7"
-        ],
-        [
-          "l2",
-          "r6"
-        ],
-        [
-          "l3",
-          "r5"
-        ],
-        [
-          "l4",
           "r4"
         ],
         [
-          "l5",
-          "r3"
+          "l2",
+          "r1"
         ],
         [
-          "l6",
+          "l3",
           "r2"
         ],
         [
+          "l4",
+          "r6"
+        ],
+        [
+          "l5",
+          "r7"
+        ],
+        [
+          "l6",
+          "r3"
+        ],
+        [
           "l7",
-          "r1"
+          "r5"
         ]
       ],
       "feedback": {
-        "correct": "Yes! Each capital letter has a lower-case partner with the same name.",
+        "correct": "Yes! A capital letter and its small letter have the same name.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "Each capital letter has a lower-case partner with the same name."
+        "explanation": "A capital letter and its small letter have the same name."
       },
       "scoring": {
         "method": "proportional_per_pair",
@@ -302,13 +327,24 @@
         "alphabet.case_matching"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L00-04",
       "x_phase": "guided",
       "x_objective_ids": [
         "L00-04.O2"
       ],
-      "x_instructions": "Match each capital letter to its lower-case letter.",
+      "x_instructions": "Match each capital letter to its small letter.",
+      "x_say": "Match each capital letter to its small letter.",
+      "x_say_vi": "Ghép mỗi chữ hoa với chữ thường.",
+      "x_interaction": "match",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-98fc5b371e",
+        "stimulus": [],
+        "explanation": "AUD-SY-c43a788c2b",
+        "hint": null
+      },
       "x_decodable_check": {
         "lesson_id": "L00-04",
         "texts": []
@@ -343,9 +379,9 @@
       "accepted_answers": null,
       "answer_key": "o2",
       "feedback": {
-        "correct": "Yes! The name of this letter is 'cue'. q has a tail that goes down on the right.",
+        "correct": "Yes! This is the letter q. It has a tail that goes down on the right.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "The name of this letter is 'cue'. q has a tail that goes down on the right."
+        "explanation": "This is the letter q. It has a tail that goes down on the right."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -361,7 +397,7 @@
         "alphabet.letter_names"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L00-04",
       "x_phase": "guided",
       "x_objective_ids": [
@@ -369,6 +405,19 @@
         "L00-04.O3"
       ],
       "x_instructions": "Listen. Tap the letter you hear.",
+      "x_say": "Listen. Tap the letter you hear.",
+      "x_say_vi": "Nghe tên chữ rồi chạm vào chữ đó.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-678073eeae",
+        "stimulus": [
+          "AUD-LN-q"
+        ],
+        "explanation": "AUD-SY-17f9d8946e",
+        "hint": null
+      },
       "x_decodable_check": {
         "lesson_id": "L00-04",
         "texts": []
@@ -423,13 +472,26 @@
         "alphabet.letter_names"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L00-04",
       "x_phase": "independent",
       "x_objective_ids": [
         "L00-04.O1"
       ],
       "x_instructions": "Listen. Tap the letter you hear.",
+      "x_say": "Listen. Tap the letter you hear.",
+      "x_say_vi": "Nghe tên chữ rồi chạm vào chữ đó.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-678073eeae",
+        "stimulus": [
+          "AUD-LN-s"
+        ],
+        "explanation": "AUD-SY-abafb18f8f",
+        "hint": null
+      },
       "x_decodable_check": {
         "lesson_id": "L00-04",
         "texts": []
@@ -484,13 +546,26 @@
         "alphabet.letter_names"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L00-04",
       "x_phase": "independent",
       "x_objective_ids": [
         "L00-04.O1"
       ],
       "x_instructions": "Listen. Tap the letter you hear.",
+      "x_say": "Listen. Tap the letter you hear.",
+      "x_say_vi": "Nghe tên chữ rồi chạm vào chữ đó.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-678073eeae",
+        "stimulus": [
+          "AUD-LN-n"
+        ],
+        "explanation": "AUD-SY-f6da1464fe",
+        "hint": null
+      },
       "x_decodable_check": {
         "lesson_id": "L00-04",
         "texts": []
@@ -507,18 +582,30 @@
     },
     {
       "exercise_id": "EX-L00-04-07",
-      "type": "fill_in",
-      "prompt": "Type the capital letter for t.",
-      "options": null,
-      "items": null,
-      "accepted_answers": [
-        "T"
+      "type": "single_choice",
+      "prompt": "Look at this letter. Tap its capital form.",
+      "options": [
+        {
+          "id": "o1",
+          "text": "t"
+        },
+        {
+          "id": "o2",
+          "text": "F"
+        },
+        {
+          "id": "o3",
+          "text": "T"
+        }
       ],
-      "answer_key": "T",
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o3",
       "feedback": {
         "correct": "Yes! The capital partner of t is T.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "The capital partner of t is T."
+        "explanation": "The capital partner of t is T.",
+        "hint": "Look at the size and the shape."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -534,13 +621,27 @@
         "alphabet.case_matching"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L00-04",
       "x_phase": "independent",
       "x_objective_ids": [
         "L00-04.O2"
       ],
-      "x_instructions": "Type one capital letter.",
+      "x_instructions": "Tap one letter.",
+      "x_say": "Look at this letter. Tap its capital form.",
+      "x_say_vi": "Nhìn chữ này. Chạm vào chữ hoa của nó.",
+      "x_interaction": "pick",
+      "x_target": {
+        "kind": "grapheme",
+        "text": "t"
+      },
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-db4f5e529a",
+        "stimulus": [],
+        "explanation": "AUD-SY-36adbc11a0",
+        "hint": "AUD-SY-624792509a"
+      },
       "x_decodable_check": {
         "lesson_id": "L00-04",
         "texts": []
@@ -551,22 +652,20 @@
         "lesson_id": "L00-04",
         "block_id": "BL-L00-04-02",
         "note": ""
-      },
-      "x_case_sensitive": true,
-      "x_trim_whitespace": true
+      }
     },
     {
       "exercise_id": "EX-L00-04-08",
       "type": "single_choice",
-      "prompt": "Which letter comes between M and O?",
+      "prompt": "Which letter goes in the space?",
       "options": [
         {
           "id": "o1",
-          "text": "N"
+          "text": "L"
         },
         {
           "id": "o2",
-          "text": "L"
+          "text": "N"
         },
         {
           "id": "o3",
@@ -575,7 +674,7 @@
       ],
       "items": null,
       "accepted_answers": null,
-      "answer_key": "o1",
+      "answer_key": "o2",
       "feedback": {
         "correct": "Yes! The alphabet goes M, N, O.",
         "incorrect": "Not quite. Look again and try once more.",
@@ -595,13 +694,27 @@
         "alphabet.order"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L00-04",
       "x_phase": "independent",
       "x_objective_ids": [
         "L00-04.O3"
       ],
       "x_instructions": "Tap one answer.",
+      "x_say": "Which letter goes in the space?",
+      "x_say_vi": "Chữ nào nằm ở chỗ trống?",
+      "x_interaction": "pick",
+      "x_target": {
+        "kind": "line",
+        "text": "M _ O"
+      },
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-d300dd9458",
+        "stimulus": [],
+        "explanation": "AUD-SY-01dab269ad",
+        "hint": null
+      },
       "x_decodable_check": {
         "lesson_id": "L00-04",
         "texts": []
@@ -668,13 +781,24 @@
         "alphabet.order"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L00-04",
       "x_phase": "independent",
       "x_objective_ids": [
         "L00-04.O3"
       ],
       "x_instructions": "Put the letters in alphabet order.",
+      "x_say": "Put the letters in alphabet order.",
+      "x_say_vi": "Xếp các chữ theo thứ tự bảng chữ cái.",
+      "x_interaction": "build",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-84d9602daa",
+        "stimulus": [],
+        "explanation": "AUD-SY-006448a318",
+        "hint": null
+      },
       "x_decodable_check": {
         "lesson_id": "L00-04",
         "texts": []
@@ -727,13 +851,24 @@
         "alphabet.order"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L00-04",
       "x_phase": "independent",
       "x_objective_ids": [
         "L00-04.O3"
       ],
       "x_instructions": "Tap one answer.",
+      "x_say": "Which letter is the LAST letter of the alphabet?",
+      "x_say_vi": "Chữ nào là chữ CUỐI CÙNG của bảng chữ cái?",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-3a6860e3bf",
+        "stimulus": [],
+        "explanation": "AUD-SY-7714398207",
+        "hint": null
+      },
       "x_decodable_check": {
         "lesson_id": "L00-04",
         "texts": []
@@ -777,13 +912,24 @@
         "writing.letter_formation"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L00-04",
       "x_phase": "writing",
       "x_objective_ids": [
         "L00-04.O4"
       ],
-      "x_instructions": "Do this on paper. Check with the list.",
+      "x_instructions": "Write each letter three times. Say the steps as you write.",
+      "x_say": "Write each letter three times. Say the steps as you write.",
+      "x_say_vi": "Viết mỗi chữ ba lần. Vừa viết vừa nói các bước.",
+      "x_interaction": "write",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-60afab3841",
+        "stimulus": [],
+        "explanation": null,
+        "hint": null
+      },
       "x_decodable_check": {
         "lesson_id": "L00-04",
         "texts": []
@@ -809,12 +955,20 @@
       ],
       "x_correction_guidance": "Trace the model three times while saying the cue, then copy once from memory.",
       "x_response_mode": "on_paper_then_self_check",
-      "x_engine_note": "short_written_response is NOT implemented by the app under default B1"
+      "x_write_mode": "letters",
+      "x_word_bank": null,
+      "x_engine_note": "recorded as an attempt without right/wrong or score; checked by an adult or by the learner with the rubric",
+      "x_letters": [
+        "s",
+        "t",
+        "p",
+        "n"
+      ]
     },
     {
       "exercise_id": "EX-L00-04-12",
       "type": "single_choice",
-      "prompt": "Find the lower-case letter for capital R.",
+      "prompt": "Look at this capital letter. Tap its small letter.",
       "options": [
         {
           "id": "o1",
@@ -851,13 +1005,27 @@
         "alphabet.case_matching"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L00-04",
       "x_phase": "assessment",
       "x_objective_ids": [
         "L00-04.O2"
       ],
       "x_instructions": "Tap one answer.",
+      "x_say": "Look at this capital letter. Tap its small letter.",
+      "x_say_vi": "Nhìn chữ hoa này. Chạm vào chữ thường của nó.",
+      "x_interaction": "pick",
+      "x_target": {
+        "kind": "grapheme",
+        "text": "R"
+      },
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-7b9aeed7fa",
+        "stimulus": [],
+        "explanation": "AUD-SY-65b3119870",
+        "hint": null
+      },
       "x_decodable_check": {
         "lesson_id": "L00-04",
         "texts": []
@@ -910,13 +1078,26 @@
         "alphabet.letter_names"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L00-04",
       "x_phase": "assessment",
       "x_objective_ids": [
         "L00-04.O1"
       ],
       "x_instructions": "Listen. Tap the letter you hear.",
+      "x_say": "Listen. Tap the letter you hear.",
+      "x_say_vi": "Nghe tên chữ rồi chạm vào chữ đó.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-678073eeae",
+        "stimulus": [
+          "AUD-LN-w"
+        ],
+        "explanation": "AUD-SY-2da26ba2c1",
+        "hint": null
+      },
       "x_decodable_check": {
         "lesson_id": "L00-04",
         "texts": []
@@ -934,24 +1115,24 @@
     {
       "exercise_id": "EX-L00-04-14",
       "type": "single_choice",
-      "prompt": "Which letter comes next? P Q R _",
+      "prompt": "Which letter comes next?",
       "options": [
         {
           "id": "o1",
-          "text": "S"
-        },
-        {
-          "id": "o2",
           "text": "T"
         },
         {
-          "id": "o3",
+          "id": "o2",
           "text": "U"
+        },
+        {
+          "id": "o3",
+          "text": "S"
         }
       ],
       "items": null,
       "accepted_answers": null,
-      "answer_key": "o1",
+      "answer_key": "o3",
       "feedback": {
         "correct": "Yes! After R comes S.",
         "incorrect": "Not quite. Look again and try once more.",
@@ -971,13 +1152,27 @@
         "alphabet.order"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L00-04",
       "x_phase": "assessment",
       "x_objective_ids": [
         "L00-04.O3"
       ],
       "x_instructions": "Tap one answer.",
+      "x_say": "Which letter comes next?",
+      "x_say_vi": "Chữ nào đến tiếp theo?",
+      "x_interaction": "pick",
+      "x_target": {
+        "kind": "line",
+        "text": "P Q R _"
+      },
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-ec19a3b129",
+        "stimulus": [],
+        "explanation": "AUD-SY-abdfce005e",
+        "hint": null
+      },
       "x_decodable_check": {
         "lesson_id": "L00-04",
         "texts": []
@@ -1044,13 +1239,24 @@
         "alphabet.order"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L00-04",
       "x_phase": "assessment",
       "x_objective_ids": [
         "L00-04.O3"
       ],
       "x_instructions": "Put the letters in alphabet order.",
+      "x_say": "Put the letters in alphabet order.",
+      "x_say_vi": "Xếp các chữ theo thứ tự bảng chữ cái.",
+      "x_interaction": "build",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-84d9602daa",
+        "stimulus": [],
+        "explanation": "AUD-SY-368af35a4e",
+        "hint": null
+      },
       "x_decodable_check": {
         "lesson_id": "L00-04",
         "texts": []

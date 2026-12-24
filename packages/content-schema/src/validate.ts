@@ -1,4 +1,4 @@
-import { ContentBundle, FIXTURE_LABEL, NOT_IMPLEMENTED_EXERCISE_TYPES } from "./schemas";
+import { ContentBundle, DRAFT_LABEL, FIXTURE_LABEL, NOT_IMPLEMENTED_EXERCISE_TYPES } from "./schemas";
 
 export interface Issue {
   code: string;
@@ -32,6 +32,14 @@ export function validateBundle(input: unknown): Issue[] {
   if (b.data_class === "synthetic") {
     if (!b.placeholder) add("LABEL", "placeholder", "synthetic data must have placeholder: true");
     if (b.label !== FIXTURE_LABEL) add("LABEL", "label", `synthetic data must carry label "${FIXTURE_LABEL}"`);
+  } else if (b.data_class === "ai_draft") {
+    if (b.placeholder) add("LABEL", "placeholder", "ai_draft content must not be marked placeholder");
+    if (b.label !== DRAFT_LABEL) add("LABEL", "label", `ai_draft content must carry label "${DRAFT_LABEL}"`);
+    // An AI draft can never look approved: no published or approved item, no approved media.
+    for (const x of [...b.stages, ...b.lessons])
+      if (x.status !== "draft") add("DRAFT_NOT_DRAFT", "status", `ai_draft item has status ${x.status}`);
+    if (b.qa_approved_lessons.length) add("DRAFT_NOT_DRAFT", "qa_approved_lessons", "ai_draft bundle lists approved lessons");
+    b.assets.forEach((a) => a.qa_status === "approved" && add("DRAFT_NOT_DRAFT", `assets.${a.asset_id}`, "ai_draft bundle contains approved media"));
   } else if (b.placeholder) {
     add("LABEL", "placeholder", "po_supplied content must not be marked placeholder");
   }
@@ -50,6 +58,7 @@ export function validateBundle(input: unknown): Issue[] {
   const stageIds = new Set(b.stages.map((s) => s.stage_id));
   const lessonIds = new Set(b.lessons.map((l) => l.lesson_id));
   const exerciseById = new Map(b.exercises.map((e) => [e.exercise_id, e]));
+  const blockIds = new Set(b.lessons.flatMap((l) => l.blocks.map((k) => k.block_id)));
   const assetIds = new Set(b.assets.map((a) => a.asset_id));
   const qaApproved = new Set(b.qa_approved_lessons);
 
@@ -84,6 +93,8 @@ export function validateBundle(input: unknown): Issue[] {
 
   b.exercises.forEach((e, i) => {
     const p = `exercises.${i}`;
+    if (e.passage_block_id && !blockIds.has(e.passage_block_id)) add("DANGLING_REF", `${p}.passage_block_id`, `unknown block ${e.passage_block_id}`);
+    if (e.type === "short_written_response" && e.rubric) return; // learner's own writing: kept without right/wrong or score, checked with the rubric
     if (NOT_IMPLEMENTED_EXERCISE_TYPES.includes(e.type)) {
       add("FR04_NOT_IMPLEMENTED", `${p}.type`, `exercise type ${e.type} is not implemented (FR-04 blocked)`);
       return;

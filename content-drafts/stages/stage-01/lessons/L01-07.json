@@ -1,32 +1,38 @@
 {
   "lesson_id": "L01-07",
   "stage_id": "S01",
-  "title": "s can say /z/; reading sentences and a story (Stage 01 checkpoint)",
+  "title": "The second sound of s; reading sentences and a story (Stage 01 checkpoint)",
   "order": 11,
   "objectives": [
     {
       "objective_id": "L01-07.O1",
-      "text": "Know that at the end of a word the letter s can say /z/ (is, his, has, as) and read these words."
+      "text": "Know the second sound of the letter s at the end of a word (is, his, has, as) and read these words.",
+      "x_text_vi": "Biết âm thứ hai của chữ s ở cuối từ (is, his, has, as) và đọc được các từ này."
     },
     {
       "objective_id": "L01-07.O2",
-      "text": "Read the tricky word 'was'."
+      "text": "Read the tricky word 'was'.",
+      "x_text_vi": "Đọc từ đặc biệt 'was'."
     },
     {
       "objective_id": "L01-07.O3",
-      "text": "Read a ten-sentence story and answer questions about what happened, why, and in what order."
+      "text": "Read an eleven-sentence story and answer questions about what happened, why, and in what order.",
+      "x_text_vi": "Đọc truyện mười một câu và trả lời: chuyện gì xảy ra, vì sao, theo thứ tự nào."
     },
     {
       "objective_id": "L01-07.O4",
-      "text": "Build and write sentences with a capital letter, spaces and an end mark."
+      "text": "Build and write sentences with a capital letter, spaces and an end mark.",
+      "x_text_vi": "Xếp và viết câu có chữ hoa, khoảng trắng và dấu cuối câu."
     },
     {
       "objective_id": "L01-07.O5",
-      "text": "Show Stage 01 skills in a mixed checkpoint (CVC reading, spelling, tricky words)."
+      "text": "Show Stage 01 skills in a mixed checkpoint (CVC reading, spelling, tricky words).",
+      "x_text_vi": "Kiểm tra tổng hợp kỹ năng Stage 01 (đọc từ, đánh vần, từ đặc biệt)."
     }
   ],
+  "x_title_vi": "Âm thứ hai của s; đọc câu và truyện (chốt Stage 01)",
   "status": "draft",
-  "content_version": "0.1.0-draft",
+  "content_version": "0.2.0-draft",
   "prerequisites": [
     "L01-06"
   ],
@@ -35,12 +41,20 @@
       "block_id": "BL-L01-07-01",
       "type": "intro",
       "order": 1,
-      "body": "Today you learn that the letter s can say /z/ at the end of some words, like is and has. Then you read a whole story about Tom and his dog Rex.",
+      "body": "Today you will learn the second sound of the letter s. Then you will read a whole story.",
       "examples": [],
       "asset_refs": [],
       "metadata": {
         "title": "What you will learn",
-        "x_phase": "intro"
+        "title_vi": "Hôm nay học gì",
+        "x_phase": "intro",
+        "say": {
+          "text": "Today you will learn the second sound of the letter s. Then you will read a whole story.",
+          "vi": "Hôm nay con học âm thứ hai của chữ s, rồi đọc cả một câu chuyện.",
+          "audio": "AUD-SY-d80ae05084"
+        },
+        "play": [],
+        "view": "intro"
       }
     },
     {
@@ -52,6 +66,7 @@
       "asset_refs": [],
       "metadata": {
         "title": "Warm-up",
+        "title_vi": "Khởi động: ôn bài cũ",
         "x_phase": "review",
         "exercise_ids": [
           "EX-L01-07-01",
@@ -63,44 +78,88 @@
       "block_id": "BL-L01-07-03",
       "type": "explanation",
       "order": 3,
-      "body": "The letter s makes the sound /z/, as in the word 'is'. How to say it: Second sound for the letter s: /z/ (voice on). Used at the end of a word here.",
+      "body": "At the end of some words, the letter s has a second sound. Listen. You can hear it in the word is.",
       "examples": [
         "is"
       ],
       "asset_refs": [
-        "AUD-PH-s-z",
+        "AUD-PH-z",
+        "AUD-WD-is",
         "IMG-MOUTH-s-z"
       ],
       "metadata": {
-        "title": "New code: s says /z/",
+        "title": "New sound: s",
+        "title_vi": "Âm mới: s",
         "x_phase": "teach",
-        "x_gpc": "s->/z/"
+        "x_gpc": "s->/z/",
+        "grapheme": "s",
+        "keyword": "is",
+        "position": "end",
+        "position_index": 1,
+        "say": {
+          "text": "At the end of some words, the letter s has a second sound. Listen.",
+          "vi": "Ở cuối một số từ, chữ s có âm thứ hai. Nghe nhé.",
+          "audio": "AUD-SY-b007f4b726"
+        },
+        "play": [
+          "AUD-PH-z",
+          "AUD-WD-is"
+        ],
+        "view": "sound",
+        "adult": {
+          "en": "Second sound for the letter s, the same as z (voice on). Used at the end of a word here.",
+          "vi": "Âm thứ hai của chữ s: có rung cổ họng, giống âm của z. Ở đây chỉ gặp ở cuối từ."
+        }
       }
     },
     {
       "block_id": "BL-L01-07-04",
       "type": "explanation",
       "order": 4,
-      "body": "Some words have a part that does not follow the codes you know yet. We mark that part and learn the whole word by heart. Learn: was.",
+      "body": "Some words have a part that does not follow the sounds you know. We mark that part with a heart and learn the whole word by heart.",
       "examples": [
-        "was  /wʌz/  - a says /ʌ/ and s says /z/ here; learn the whole word."
+        "was"
       ],
       "asset_refs": [
         "AUD-WD-was"
       ],
       "metadata": {
         "title": "Tricky words",
+        "title_vi": "Từ đặc biệt",
         "x_phase": "teach",
         "x_tricky_words": [
           "was"
-        ]
+        ],
+        "words": [
+          {
+            "word": "was",
+            "heart": [
+              1,
+              2
+            ]
+          }
+        ],
+        "x_reviewer_notes": [
+          "was /wʌz/ - a says /ʌ/ and s says /z/ here; learn the whole word."
+        ],
+        "say": {
+          "text": "Some words have a part that does not follow the sounds you know. We mark that part with a heart and learn the whole word by heart.",
+          "vi": "Có từ có phần không đọc theo âm đã học. Phần đó được đánh dấu trái tim, và ta học thuộc cả từ.",
+          "audio": "AUD-SY-6ad3a4b247"
+        },
+        "play": [],
+        "view": "tricky",
+        "adult": {
+          "en": "Point to the heart letters: this part must be remembered. The other letters say the sounds already taught.",
+          "vi": "Chỉ vào chữ có trái tim: phần này phải nhớ. Các chữ còn lại đọc theo âm đã học."
+        }
       }
     },
     {
       "block_id": "BL-L01-07-05",
       "type": "audio",
       "order": 5,
-      "body": "Listen to each word said sound by sound, then blended: is, his, has, as, bus, yes.",
+      "body": "Listen to the sounds one by one. Then listen to the whole word.",
       "examples": [
         "is",
         "his",
@@ -115,39 +174,118 @@
         "AUD-WD-has",
         "AUD-WD-as",
         "AUD-WD-bus",
-        "AUD-WD-yes"
+        "AUD-WD-yes",
+        "AUD-PH-i",
+        "AUD-PH-z",
+        "AUD-PH-h",
+        "AUD-PH-a",
+        "AUD-PH-b",
+        "AUD-PH-u",
+        "AUD-PH-s",
+        "AUD-PH-y",
+        "AUD-PH-e"
       ],
       "metadata": {
         "title": "Listen: sounds, then the word",
-        "x_phase": "worked_example"
+        "title_vi": "Nghe từng âm, rồi nghe cả từ",
+        "x_phase": "worked_example",
+        "say": {
+          "text": "Listen to the sounds one by one. Then listen to the whole word.",
+          "vi": "Nghe từng âm một, rồi nghe cả từ.",
+          "audio": "AUD-SY-d835955127"
+        },
+        "play": [],
+        "view": "listen_blend",
+        "adult": {
+          "en": "Say the sounds one at a time without adding 'uh', then say the whole word. The learner only listens here.",
+          "vi": "Nói từng âm, không thêm 'ơ', rồi nói cả từ. Ở bước này con chỉ nghe."
+        }
       }
     },
     {
       "block_id": "BL-L01-07-06",
       "type": "example",
       "order": 6,
-      "body": "Say each sound in order, with a short touch under each letter (or letters, for a digraph). Then slide the sounds together to say the word. To spell, do the same in reverse: say the word, say each sound, and write one letter (or digraph) for each sound.",
+      "body": "Touch each letter and say its sound. Then slide the sounds together and say the word.",
       "examples": [
         "i - s  ->  is",
         "h - i - s  ->  his",
         "h - a - s  ->  has",
         "b - u - s  ->  bus"
       ],
-      "asset_refs": [],
+      "asset_refs": [
+        "AUD-WD-is",
+        "AUD-WD-his",
+        "AUD-WD-has",
+        "AUD-WD-bus",
+        "AUD-PH-i",
+        "AUD-PH-z",
+        "AUD-PH-h",
+        "AUD-PH-a",
+        "AUD-PH-b",
+        "AUD-PH-u",
+        "AUD-PH-s"
+      ],
       "metadata": {
-        "title": "Worked example: blend and segment",
-        "x_phase": "worked_example"
+        "title": "Blend the sounds",
+        "title_vi": "Ghép âm thành từ",
+        "x_phase": "worked_example",
+        "words": [
+          {
+            "word": "is",
+            "graphemes": [
+              "i",
+              "s"
+            ]
+          },
+          {
+            "word": "his",
+            "graphemes": [
+              "h",
+              "i",
+              "s"
+            ]
+          },
+          {
+            "word": "has",
+            "graphemes": [
+              "h",
+              "a",
+              "s"
+            ]
+          },
+          {
+            "word": "bus",
+            "graphemes": [
+              "b",
+              "u",
+              "s"
+            ]
+          }
+        ],
+        "say": {
+          "text": "Touch each letter and say its sound. Then slide the sounds together and say the word.",
+          "vi": "Chạm từng chữ và nói âm của nó. Rồi trượt các âm lại với nhau và nói cả từ.",
+          "audio": "AUD-SY-0cf58216d7"
+        },
+        "play": [],
+        "view": "blend",
+        "adult": {
+          "en": "To spell, go the other way: say the word, say each sound, then write one letter (or one pair of letters) for each sound.",
+          "vi": "Khi đánh vần thì làm ngược lại: nói từ, nói từng âm, rồi viết một chữ (hoặc một cặp chữ) cho mỗi âm."
+        }
       }
     },
     {
       "block_id": "BL-L01-07-07",
       "type": "exercise",
       "order": 7,
-      "body": "Try these with help. Listen, look and say the sounds.",
+      "body": "Try these together. Listen, look and say the sounds.",
       "examples": [],
       "asset_refs": [],
       "metadata": {
         "title": "Guided practice",
+        "title_vi": "Làm cùng nhau",
         "x_phase": "guided",
         "exercise_ids": [
           "EX-L01-07-03",
@@ -167,6 +305,7 @@
       "asset_refs": [],
       "metadata": {
         "title": "Independent practice",
+        "title_vi": "Tự làm",
         "x_phase": "independent",
         "exercise_ids": [
           "EX-L01-07-08",
@@ -193,6 +332,7 @@
       ],
       "metadata": {
         "title": "Read: Rex and the mud",
+        "title_vi": "Bài đọc: Rex and the mud",
         "x_phase": "reading",
         "kind": "decodable_passage",
         "passage": {
@@ -238,7 +378,16 @@
           },
           "x_naturalness_self_assessment": "Natural and coherent: a clear problem (mud), a reaction, a solution (the tub) and a calm ending. Eleven sentences; needs human judgement.",
           "x_naturalness_review": "PENDING_HUMAN_REVIEW"
-        }
+        },
+        "say": {
+          "text": "Read the text by yourself first. Then listen to check.",
+          "vi": "Con tự đọc trước. Sau đó nghe để kiểm tra lại.",
+          "audio": "AUD-SY-3e6d5c3647"
+        },
+        "play": [
+          "AUD-PS-L01-07"
+        ],
+        "view": "passage"
       }
     },
     {
@@ -250,6 +399,7 @@
       "asset_refs": [],
       "metadata": {
         "title": "Read the story",
+        "title_vi": "Đọc truyện",
         "x_phase": "reading",
         "exercise_ids": [
           "EX-L01-07-15",
@@ -261,11 +411,12 @@
       "block_id": "BL-L01-07-11",
       "type": "exercise",
       "order": 11,
-      "body": "Write on paper.",
+      "body": "Listen, then write.",
       "examples": [],
       "asset_refs": [],
       "metadata": {
         "title": "Write",
+        "title_vi": "Viết",
         "x_phase": "writing",
         "exercise_ids": [
           "EX-L01-07-17",
@@ -277,11 +428,12 @@
       "block_id": "BL-L01-07-12",
       "type": "exercise",
       "order": 12,
-      "body": "Six questions. Try to get at least 5 right (PROPOSAL, not decided).",
+      "body": "Six questions. Show what you know.",
       "examples": [],
       "asset_refs": [],
       "metadata": {
         "title": "Check what you learned: Stage 01 checkpoint",
+        "title_vi": "Kiểm tra lại: chốt Stage 01",
         "x_phase": "assessment",
         "exercise_ids": [
           "EX-L01-07-19",
@@ -302,7 +454,15 @@
       "asset_refs": [],
       "metadata": {
         "title": "Summary and next step",
-        "x_phase": "summary"
+        "title_vi": "Tổng kết",
+        "x_phase": "summary",
+        "say": {
+          "text": "Well done! You finished this lesson.",
+          "vi": "Giỏi lắm! Con đã học xong bài này.",
+          "audio": "AUD-SY-75a45ea519"
+        },
+        "play": [],
+        "view": "summary"
       }
     }
   ],
@@ -329,7 +489,9 @@
   "x_remediation_recommendation": "Wrong on /z/ words: replay the new-code block; contrast is/his/has with us/bus/yes. Wrong on spelling: go back to the L01-xx lesson where the code was taught (see x_remediation per exercise).",
   "x_known_gaps": [
     "Stage 01 exit criteria are only partly covered: no whole-stage assessment across L01-01..L01-07 beyond this checkpoint; word-reading fluency (speed) is not assessed.",
-    "Audio and images MISSING."
+    "Missing files: 24 audio, 2 image.",
+    "16 of 16 listening exercises need an adult to read aloud because the sound file is missing.",
+    "Every sound file that exists is a DRAFT machine voice; no person has listened to and approved it."
   ],
   "x_gpc_scope": {
     "taught_before": [

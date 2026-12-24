@@ -19,7 +19,7 @@ def build_rubrics():
                ["Single letter for a digraph sound (e.g. 'dis' for dish)", "Writing 'k' or 'c' at the end instead of 'ck' (e.g. 'duk')", "Single l/s/f at the end of short words (e.g. 'bel')", "Spaces inside a digraph"],
                "Count sounds on fingers (a digraph is ONE tap), underline each digraph with a 'sound button', then compare with the model.",
                "You used the right digraph and a code for every sound.", "Tap the sounds again. Which two letters make ONE sound in this word?",
-               "7 of 8 per word (PROPOSAL)")
+               "7 of 8 per word")
     add_rubric("RUB-S02-SENT", S, "Writing a dictated sentence with digraph words, tricky words and names",
                [("capital", "Capital letter at the start and for names", ["Missing", "Some", "All"]),
                 ("spaces", "Spaces between words", ["None", "Some", "All"]),
@@ -30,20 +30,21 @@ def build_rubrics():
                ["Missing capital for a name (Jack, Chad)", "Tricky word spelled by sound", "Digraph written as single letters"],
                "Say the sentence, count the words, write word by word. After writing, re-read touching each word; check digraph words and tricky words last.",
                "Your sentence has a capital, spaces, an end mark and the right digraphs.", "Read it back, touching each word. Check the names, the digraph words and the tricky words.",
-               "10 of 13 (PROPOSAL)")
+               "8 of 11")
 
 
 def ex_sound_count(L, phase, obj, word, remed):
     n = len(LEX[word]["pairs"])
-    L.sc(phase, obj, "Tap one answer.", f"How many sounds are in the word: {word}", ["2", "3", "4"], str(n),
-         f"'{word}' has {n} sounds: " + " - ".join(g for g, _ in LEX[word]["pairs"]) + ". A digraph is ONE sound.", skill("phonics.segmenting"),
-         hint="Tap one finger for each sound. Two letters that make one sound are ONE tap.", text=[word], remed=remed, rem_note="Segmenting")
+    L.sc(phase, obj, "Count the sounds in this word.", "How many sounds are in this word?", ["2", "3", "4"], str(n),
+         f"The word {word} has {dict([(2, 'two'), (3, 'three'), (4, 'four')])[n]} sounds. Two letters can make one sound.", skill("phonics.segmenting"),
+         hint="Tap one finger for each sound. Two letters that make one sound are one tap.", text=[word], remed=remed, rem_note="Segmenting",
+         audio=a_word(word, L.lid), target={"kind": "word", "text": word}, word=word, interaction="count_sounds")
     L.exercises[-1]["x_logic"] = {"kind": "sound_count", "target": str(n), "word": word, "expected": [str(n)]}
 
 
 def l02_01():
     L = Lesson("L02-01", S, 12, "Two letters, one sound: sh and ch",
-               ["Know that sh and ch are two letters that make ONE sound: /ʃ/ and /tʃ/.",
+               ["Know that sh and ch are two letters that make ONE sound.",
                 "Choose the digraph that makes a sound you hear.",
                 "Read CVC words that contain sh or ch.",
                 "Count the sounds in words with a digraph and spell them.",
@@ -52,15 +53,17 @@ def l02_01():
                ["L01-07"], "All single-letter codes (one sound each); s as /z/; tricky words a, I, the, to, no, go, he, we, me, be, was; sentence writing.",
                "Codes: sh->/ʃ/, ch->/tʃ/ (digraphs). Tricky word: she. Skill: sound counting with digraphs.",
                "L01-07: s as /z/; reading a story; Stage 01 codes.")
-    L.block("intro", "What you will learn", "Sometimes two letters work together to make ONE sound. Today: sh and ch.", "intro")
+    L.block("intro", "What you will learn", "Today you will learn two pairs of letters. Each pair makes one sound.", "intro")
     p7 = LESSONS["L01-07"]
     L.sc("review", 3, "Listen. Tap the word you hear.", "Which word do you hear?", place(["was", "wax", "wag"], "was", 1), "was",
-         "'was' is a tricky word: learn it by heart.", skill("decoding.tricky_words"), remed=p7.tb["was"], rem_note="Review of L01-07", audio=a_word("was", L.lid), listen=True)
+         "You heard was. It is a tricky word: learn it by heart.", skill("decoding.tricky_words"), remed=p7.tb["was"], rem_note="Review of L01-07", audio=a_word("was", L.lid), listen=True, word="was")
     ex_phon(L, "review", 2, "final", ph("x"), ["fox", "fog", "fin"], p7.tb["blend"], k=0)
     L.exblock("review", [L.exercises[0]["exercise_id"], L.exercises[1]["exercise_id"]], "Warm-up", "Remember what you learned before.")
-    dg = L.block("explanation", "Digraphs: two letters, one sound",
-                 "A digraph is two letters that make one sound. We draw a line under the two letters, a 'sound button'. In the word 'ship' there are four letters but only THREE sounds: sh - i - p.",
-                 "teach", examples=["ship = sh - i - p (3 sounds)", "chip = ch - i - p (3 sounds)"])
+    dg = L.block("explanation", "Two letters, one sound",
+                 "Sometimes two letters stand together and make one sound. In ship there are four letters but only three sounds.",
+                 "teach", examples=["ship", "chip"], view="digraph", play=[a_word("ship", L.lid)], assets=sound_ids(L, "ship"),
+                 meta={"words": [{"word": "ship", "graphemes": ["sh", "i", "p"]}, {"word": "chip", "graphemes": ["ch", "i", "p"]}]},
+                 adult="Put one finger under sh: two letters, one tap, one sound. Then tap i and p.")
     L.__dict__.setdefault("tb", {})["digraph"] = dg
     for gr, p in [("sh", "/ʃ/"), ("ch", "/tʃ/")]:
         teach_block(L, gr, p)
@@ -77,45 +80,45 @@ def l02_01():
     ex_build(L, "guided", 3, "chin", ["ch", "i", "n"], bl); g.append(L.exercises[-1]["exercise_id"])
     ex_build(L, "guided", 3, "dish", ["d", "i", "sh"], bl); g.append(L.exercises[-1]["exercise_id"])
     ex_sentence_build(L, "guided", 5, "She got a fish.", tb["she"]); g.append(L.exercises[-1]["exercise_id"])
-    L.exblock("guided", g, "Guided practice", "Try these with help. Listen, look and say the sounds.")
+    L.exblock("guided", g, "Guided practice", "Try these together. Listen, look and say the sounds.")
     i = []
     ex_phon(L, "independent", 2, "initial", ph("sh"), ["shed", "bed", "red"], bl, k=0); i.append(L.exercises[-1]["exercise_id"])
     ex_phon(L, "independent", 2, "final", ph("sh"), ["dish", "dig", "did"], bl, k=1); i.append(L.exercises[-1]["exercise_id"])
     ex_phon(L, "independent", 2, "rhyme", "chip", ["ship", "chop", "chin"], bl, k=2); i.append(L.exercises[-1]["exercise_id"])
     ex_phon(L, "independent", 2, "has_grapheme", "sh", ["fish", "chip", "shop", "chat"], bl, multi=True); i.append(L.exercises[-1]["exercise_id"])
-    cloze(L, "independent", [2, 4], "Chad and Mom go to the ___.", ["shop", "chop", "shut"], "shop", "You can go to a shop. You cannot go to a chop or a shut.", bl, k=0); i.append(L.exercises[-1]["exercise_id"])
-    cloze(L, "independent", [2, 4], "The fish is in the ___.", ["dish", "dash", "dip"], "dish", "A fish can be in a dish. It cannot be in a dash or a dip.", bl, k=1); i.append(L.exercises[-1]["exercise_id"])
+    cloze(L, "independent", [2, 4], "Chad and Mom go to the ___.", ["shop", "chop", "shut"], "shop", "You can go to a shop.", bl, k=0); i.append(L.exercises[-1]["exercise_id"])
+    cloze(L, "independent", [2, 4], "The fish is in the ___.", ["dish", "dash", "dip"], "dish", "A fish can be in a dish.", bl, k=1); i.append(L.exercises[-1]["exercise_id"])
     ex_listen_word(L, "independent", 2, "chop", ["chop", "shop", "chip"], bl, k=0); i.append(L.exercises[-1]["exercise_id"])
     L.sc("independent", 4, "Listen. Tap the word you hear.", "Which word do you hear?", place(["she", "shed", "shin"], "she", 2), "she",
-         "'she' is a tricky word: learn it by heart.", skill("decoding.tricky_words"), remed=tb["she"], rem_note="Tricky word 'she'", audio=a_word("she", L.lid), listen=True); i.append(L.exercises[-1]["exercise_id"])
+         "You heard she. It is a tricky word: learn it by heart.", skill("decoding.tricky_words"), remed=tb["she"], rem_note="Tricky word 'she'", audio=a_word("she", L.lid), listen=True, word="she"); i.append(L.exercises[-1]["exercise_id"])
     ex_dict_word(L, "independent", 3, "fish", bl); i.append(L.exercises[-1]["exercise_id"])
     ex_dict_sent(L, "independent", 5, "She got a fish.", 1, tb["she"]); i.append(L.exercises[-1]["exercise_id"])
     L.exblock("independent", i, "Independent practice", "Now try these by yourself.")
-    pb = L.passage("Chad and the fish", "Chad and Mom go to the shop. Chad got a pet fish. Mom got a big dish. She got the fish in the dish. Mom and Chad got in the van. Chad did chat and chat.",
+    pb = L.passage("Chad and the fish", "Chad and Mom go to the shop. Chad got a pet fish. Mom got a big dish. She got the fish in the dish. Mom and Chad got in the van. Chad and Mom had a chat.",
                    "Natural and coherent: a short trip to a shop with a clear sequence. 'She got the fish in the dish' uses 'got' to mean 'put' - consider whether this idiom is clear enough for beginners. Needs human judgement.",
                    "Chad and Mom at a shop with a pet fish and a dish; then in a van")
     q = L.passage_q("reading", 4, "Read the story. Tap the answers.", pb,
                     [("Who got a pet fish?", ["Chad", "Mom", "Dad"], "Chad", "The story says Chad got a pet fish."),
                      ("What did Mom get?", ["a big dish", "a big ship", "a big fish"], "a big dish", "The story says Mom got a big dish."),
-                     ("Where is the fish at the end?", ["in the dish", "in the van", "in the shed"], "in the dish", "The story says she got the fish in the dish."),
-                     ("Who did chat and chat?", ["Chad", "Mom", "the fish"], "Chad", "The last sentence says Chad did chat and chat.")],
+                     ("Where did Mom get the fish?", ["in the dish", "in the shed", "in the mud"], "in the dish", "The story says she got the fish in the dish."),
+                     ("Who had a chat?", ["Chad and Mom", "Mom and Dad", "Chad and the fish"], "Chad and Mom", "The last sentence says Chad and Mom had a chat.")],
                     "Read each sentence slowly and find the answer.", skill("reading.fluency.accuracy", "comprehension.literal"), remed=bl, rem_note="Blending")
     L.exblock("reading", [q], "Read the story", "Read, then answer.")
     w = []
     write_words(L, 5, ["ship", "chip", "dish"], bl, rubric="RUB-S02-WORD"); w.append(L.exercises[-1]["exercise_id"])
     write_sentence(L, 5, "She got a fish.", tb["she"], rubric="RUB-S02-SENT"); w.append(L.exercises[-1]["exercise_id"])
-    L.exblock("writing", w, "Write", "Write on paper.")
+    L.exblock("writing", w, "Write", "Listen, then write.")
     a = []
     ex_listen_letter(L, "assessment", 1, "ch", "/tʃ/", ["sh", "c"], tb["ch"], k=2); a.append(L.exercises[-1]["exercise_id"])
     ex_listen_word(L, "assessment", 2, "chin", ["chin", "shin", "chip"], bl, k=0); a.append(L.exercises[-1]["exercise_id"])
     ex_phon(L, "assessment", 2, "initial", ph("ch"), ["chop", "shop", "top"], bl, k=0); a.append(L.exercises[-1]["exercise_id"])
     ex_dict_word(L, "assessment", 3, "rush", bl); a.append(L.exercises[-1]["exercise_id"])
     ex_sound_count(L, "assessment", 3, "chop", dg); a.append(L.exercises[-1]["exercise_id"])
-    L.exblock("assessment", a, "Check what you learned", "Five questions. Try to get at least 4 right (PROPOSAL, not decided).")
+    L.exblock("assessment", a, "Check what you learned", "Five questions. Show what you know.")
     L.block("summary", "Summary and next step", "sh and ch are digraphs: two letters, one sound. You read a story and wrote a sentence. Next: ck, ff, ll, ss, zz.", "summary")
     L.d["x_assessment_threshold_proposal"] = {"exercise_ids": a, "pass": "4 of 5", "status": "PROPOSAL - mastery thresholds are an open PO decision"}
     L.d["x_remediation_recommendation"] = "Wrong on sh vs ch: replay both new-code blocks and mouth images (sh: lips forward, air flows; ch: starts with a stop). Wrong on counting sounds: repeat the digraph explanation with tiles."
-    L.d["x_known_gaps"] = ["Audio and images MISSING.", "Only sh and ch of the Stage 02 digraphs are taught here; th, qu, ng, nk and consonant blends are not authored."]
+    L.d["x_known_gaps"] = ["Only sh and ch of the Stage 02 digraphs are taught here; th, qu, ng, nk and consonant blends are not authored."]
     return L
 
 
@@ -129,15 +132,19 @@ def l02_02():
                ["L02-01"], "Digraphs sh, ch; counting sounds with digraphs; tricky word she; sentence writing.",
                "Codes: ck->/k/, ff->/f/, ll->/l/, ss->/s/, zz->/z/ (digraphs at the end of a short word).",
                "L02-01: digraphs sh and ch; sound counting.")
-    L.block("intro", "What you will learn", "Today you learn five more digraphs. They come at the END of short words: duck, off, bell, miss, buzz.", "intro")
+    L.block("intro", "What you will learn", "Today you will learn five more pairs of letters. They come at the end of short words.", "intro")
     p1 = LESSONS["L02-01"]
     L.sc("review", 3, "Listen. Tap the word you hear.", "Which word do you hear?", place(["she", "shed", "shin"], "she", 0), "she",
-         "'she' is a tricky word: learn it by heart.", skill("decoding.tricky_words"), remed=p1.tb["she"], rem_note="Review of L02-01", audio=a_word("she", L.lid), listen=True)
+         "You heard she. It is a tricky word: learn it by heart.", skill("decoding.tricky_words"), remed=p1.tb["she"], rem_note="Review of L02-01", audio=a_word("she", L.lid), listen=True, word="she")
     ex_sound_count(L, "review", 2, "chin", p1.tb["digraph"])
     L.exblock("review", [L.exercises[0]["exercise_id"], L.exercises[1]["exercise_id"]], "Warm-up", "Remember what you learned before.")
-    pat = L.block("explanation", "The end-of-word pattern",
-                  "In a short word with one vowel, the last sound is often written with two letters: ck for /k/ (duck), and a double letter for /f/, /l/, /s/ and /z/ (off, bell, miss, buzz). The two letters make ONE sound.",
-                  "teach", examples=["duck = d - u - ck", "bell = b - e - ll", "miss = m - i - ss", "buzz = b - u - zz", "off = o - ff"])
+    pat = L.block("explanation", "Two letters at the end",
+                  "At the end of a short word, one sound is often written with two letters. The two letters make one sound.",
+                  "teach", examples=["duck", "bell", "miss", "buzz", "off"], view="digraph", play=[a_word("duck", L.lid)],
+                  assets=sound_ids(L, "duck"),
+                  meta={"words": [{"word": w, "graphemes": g} for w, g in (("duck", ["d", "u", "ck"]), ("bell", ["b", "e", "ll"]),
+                                                                          ("miss", ["m", "i", "ss"]), ("buzz", ["b", "u", "zz"]), ("off", ["o", "ff"]))]},
+                  adult="This is a pattern that is often true, not a rule for every word (bus, yes and if have one letter at the end).")
     L.__dict__.setdefault("tb", {})["pattern"] = pat
     for gr, p in [("ck", "/k/"), ("ff", "/f/"), ("ll", "/l/"), ("ss", "/s/"), ("zz", "/z/")]:
         teach_block(L, gr, p)
@@ -151,12 +158,12 @@ def l02_02():
     ex_build(L, "guided", 2, "bell", ["b", "e", "ll"], bl); g.append(L.exercises[-1]["exercise_id"])
     ex_build(L, "guided", 2, "miss", ["m", "i", "ss"], bl); g.append(L.exercises[-1]["exercise_id"])
     ex_listen_word(L, "guided", 1, "duck", ["duck", "dock", "deck"], bl, k=1); g.append(L.exercises[-1]["exercise_id"])
-    L.exblock("guided", g, "Guided practice", "Try these with help. Listen, look and say the sounds.")
+    L.exblock("guided", g, "Guided practice", "Try these together. Listen, look and say the sounds.")
     i = []
     ex_phon(L, "independent", 1, "final", ph("ck"), ["duck", "dug", "dad"], bl, k=0); i.append(L.exercises[-1]["exercise_id"])
     ex_phon(L, "independent", 1, "rhyme", "bell", ["tell", "hill", "doll"], bl, k=1); i.append(L.exercises[-1]["exercise_id"])
-    L.ms("independent", 0, "Read each word. Tap ALL the words that end with a double letter.", "Tap ALL the words that end with a double letter.",
-         ["miss", "mix", "puff", "pin"], ["miss", "puff"], "miss ends with ss and puff ends with ff. mix ends with x and pin ends with n.", skill("phonics.gpc", "decoding.word_reading"),
+    L.ms("independent", 0, "Read each word. Tap ALL the right words.", "Tap ALL the words that end with two letters that are the same.",
+         ["miss", "mix", "puff", "pin"], ["miss", "puff"], "Miss ends with s, s. Puff ends with f, f.", skill("phonics.gpc", "decoding.word_reading"),
          hint="Look at the last two letters.", text=["miss", "mix", "puff", "pin"], remed=pat, rem_note="End-of-word pattern")
     L.exercises[-1]["x_logic"] = {"kind": "double_letter_end", "target": "double", "expected": ["miss", "puff"]}; i.append(L.exercises[-1]["exercise_id"])
     ex_phon(L, "independent", 1, "has_grapheme", "ss", ["miss", "moss", "mix", "mud"], bl, multi=True); i.append(L.exercises[-1]["exercise_id"])
@@ -177,18 +184,18 @@ def l02_02():
     w = []
     write_words(L, 4, ["duck", "bell", "miss"], bl, rubric="RUB-S02-WORD"); w.append(L.exercises[-1]["exercise_id"])
     write_sentence(L, 4, "Jack has a pet duck.", pat, rubric="RUB-S02-SENT"); w.append(L.exercises[-1]["exercise_id"])
-    L.exblock("writing", w, "Write", "Write on paper.")
+    L.exblock("writing", w, "Write", "Listen, then write.")
     a = []
     ex_listen_word(L, "assessment", 1, "hill", ["hill", "hull", "hiss"], bl, k=1); a.append(L.exercises[-1]["exercise_id"])
     ex_dict_word(L, "assessment", 2, "kiss", bl); a.append(L.exercises[-1]["exercise_id"])
     ex_phon(L, "assessment", 1, "rhyme", "duck", ["luck", "lock", "sock"], bl, k=0); a.append(L.exercises[-1]["exercise_id"])
     ex_sound_count(L, "assessment", 2, "sock", pat); a.append(L.exercises[-1]["exercise_id"])
     ex_phon(L, "assessment", 0, "has_grapheme", "ll", ["bell", "bed", "hill", "bad"], bl, multi=True); a.append(L.exercises[-1]["exercise_id"])
-    L.exblock("assessment", a, "Check what you learned", "Five questions. Try to get at least 4 right (PROPOSAL, not decided).")
+    L.exblock("assessment", a, "Check what you learned", "Five questions. Show what you know.")
     L.block("summary", "Summary and next step", "ck, ff, ll, ss and zz are digraphs at the end of short words. Next (not yet authored): consonant blends and more digraphs.", "summary")
     L.d["x_assessment_threshold_proposal"] = {"exercise_ids": a, "pass": "4 of 5", "status": "PROPOSAL - mastery thresholds are an open PO decision"}
     L.d["x_remediation_recommendation"] = "Wrong on choosing the ending: replay the end-of-word pattern block and compare duck/dug, bell/bed, miss/mix. Wrong on counting sounds: repeat the sound-counting work from L02-01."
-    L.d["x_known_gaps"] = ["Audio and images MISSING.", "The pattern is explained as a tendency ('often'); the full rules (e.g. when -ck is used, exceptions such as 'bus', 'yes', 'if') are not authored.",
+    L.d["x_known_gaps"] = ["The pattern is explained as a tendency ('often'); the full rules (e.g. when -ck is used, exceptions such as 'bus', 'yes', 'if') are not authored.",
                            "Consonant blends, th, qu, ng, nk are not authored (rest of Stage 02)."]
     return L
 

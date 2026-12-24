@@ -1,19 +1,19 @@
 {
   "lesson_id": "L00-02",
-  "content_version": "0.1.0-draft",
+  "content_version": "0.2.0-draft",
   "exercises": [
     {
       "exercise_id": "EX-L00-02-01",
       "type": "single_choice",
-      "prompt": "Where do you start reading a line?",
+      "prompt": "Where do you start reading this line? Tap the place.",
       "options": [
         {
           "id": "o1",
-          "text": "At the left"
+          "text": "At the right"
         },
         {
           "id": "o2",
-          "text": "At the right"
+          "text": "At the left"
         },
         {
           "id": "o3",
@@ -22,11 +22,12 @@
       ],
       "items": null,
       "accepted_answers": null,
-      "answer_key": "o1",
+      "answer_key": "o2",
       "feedback": {
-        "correct": "Yes! You start at the left end of the line.",
+        "correct": "Yes! You start at the left and move to the right.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "You start at the left end of the line."
+        "explanation": "You start at the left and move to the right.",
+        "hint": "Which side is left? Look for the green dot in the first part of the lesson."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -42,13 +43,24 @@
         "print.concepts"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L00-02",
       "x_phase": "review",
       "x_objective_ids": [
         "L00-02.O2"
       ],
-      "x_instructions": "Tap one answer.",
+      "x_instructions": "Tap a place on the page.",
+      "x_say": "Where do you start reading this line? Tap the place.",
+      "x_say_vi": "Đọc dòng này bắt đầu ở đâu? Chạm vào chỗ đó.",
+      "x_interaction": "tap_spot",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-1b7979d0a9",
+        "stimulus": [],
+        "explanation": "AUD-SY-3e7d9f3e0e",
+        "hint": "AUD-SY-c486e38a6a"
+      },
       "x_decodable_check": {
         "lesson_id": "L00-02",
         "texts": []
@@ -56,10 +68,34 @@
       "x_asset_refs": [],
       "x_requires_audio": false,
       "x_remediation": {
-        "lesson_id": "L00-02",
-        "block_id": "BL-L00-02-02",
+        "lesson_id": "L00-01",
+        "block_id": "BL-L00-01-03",
         "note": "Review of L00-01"
-      }
+      },
+      "x_layout": [
+        [
+          "A",
+          "cat",
+          "sat."
+        ]
+      ],
+      "x_spots": [
+        {
+          "option": "o1",
+          "line": 0,
+          "at": "end"
+        },
+        {
+          "option": "o2",
+          "line": 0,
+          "at": "start"
+        },
+        {
+          "option": "o3",
+          "line": 0,
+          "at": "middle"
+        }
+      ]
     },
     {
       "exercise_id": "EX-L00-02-02",
@@ -101,13 +137,24 @@
         "print.word_sentence"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L00-02",
       "x_phase": "guided",
       "x_objective_ids": [
         "L00-02.O1"
       ],
       "x_instructions": "Tap one answer.",
+      "x_say": "Which one is ONE letter?",
+      "x_say_vi": "Cái nào là MỘT chữ cái?",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-16eaf7ca06",
+        "stimulus": [],
+        "explanation": "AUD-SY-39abe83d80",
+        "hint": null
+      },
       "x_decodable_check": {
         "lesson_id": "L00-02",
         "texts": []
@@ -160,13 +207,24 @@
         "print.word_sentence"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L00-02",
       "x_phase": "guided",
       "x_objective_ids": [
         "L00-02.O1"
       ],
       "x_instructions": "Tap one answer.",
+      "x_say": "Which one is ONE word?",
+      "x_say_vi": "Cái nào là MỘT từ?",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-939551b0fe",
+        "stimulus": [],
+        "explanation": "AUD-SY-d2a7709b8c",
+        "hint": null
+      },
       "x_decodable_check": {
         "lesson_id": "L00-02",
         "texts": []
@@ -219,13 +277,24 @@
         "print.word_sentence"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L00-02",
       "x_phase": "guided",
       "x_objective_ids": [
         "L00-02.O2"
       ],
       "x_instructions": "Tap one answer.",
+      "x_say": "Which one is a sentence?",
+      "x_say_vi": "Cái nào là một câu?",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-4ab15afe8f",
+        "stimulus": [],
+        "explanation": "AUD-SY-0637e44c38",
+        "hint": null
+      },
       "x_decodable_check": {
         "lesson_id": "L00-02",
         "texts": []
@@ -272,9 +341,9 @@
         "o3"
       ],
       "feedback": {
-        "correct": "Yes! A period, a question mark and an exclamation mark end sentences. A comma and a letter do not.",
+        "correct": "Yes! A period, a question mark and an exclamation mark can end a sentence.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "A period, a question mark and an exclamation mark end sentences. A comma and a letter do not."
+        "explanation": "A period, a question mark and an exclamation mark can end a sentence."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -290,13 +359,24 @@
         "print.word_sentence"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L00-02",
       "x_phase": "guided",
       "x_objective_ids": [
         "L00-02.O3"
       ],
       "x_instructions": "Tap ALL the right answers.",
+      "x_say": "Which marks can end a sentence?",
+      "x_say_vi": "Những dấu nào có thể kết thúc câu? (chọn tất cả)",
+      "x_interaction": "pick_many",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-db5f0f22aa",
+        "stimulus": [],
+        "explanation": "AUD-SY-84617f4f84",
+        "hint": null
+      },
       "x_decodable_check": {
         "lesson_id": "L00-02",
         "texts": []
@@ -312,7 +392,7 @@
     {
       "exercise_id": "EX-L00-02-06",
       "type": "single_choice",
-      "prompt": "How many words are in: The dog sat.",
+      "prompt": "How many words are in this line?",
       "options": [
         {
           "id": "o1",
@@ -331,9 +411,10 @@
       "accepted_answers": null,
       "answer_key": "o2",
       "feedback": {
-        "correct": "Yes! The, dog, sat: three words.",
+        "correct": "Yes! There are three words. Look for the spaces.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "The, dog, sat: three words."
+        "explanation": "There are three words. Look for the spaces.",
+        "hint": "Point to each word and count."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -349,13 +430,27 @@
         "print.word_sentence"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L00-02",
       "x_phase": "guided",
       "x_objective_ids": [
         "L00-02.O4"
       ],
       "x_instructions": "Tap one answer.",
+      "x_say": "How many words are in this line?",
+      "x_say_vi": "Dòng này có mấy từ?",
+      "x_interaction": "pick",
+      "x_target": {
+        "kind": "line",
+        "text": "The dog sat."
+      },
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-5d0edcf502",
+        "stimulus": [],
+        "explanation": "AUD-SY-b666f1260c",
+        "hint": "AUD-SY-396892bea5"
+      },
       "x_decodable_check": {
         "lesson_id": "L00-02",
         "texts": []
@@ -371,7 +466,7 @@
     {
       "exercise_id": "EX-L00-02-07",
       "type": "single_choice",
-      "prompt": "How many words are in: A big dog ran.",
+      "prompt": "How many words are in this line?",
       "options": [
         {
           "id": "o1",
@@ -390,9 +485,10 @@
       "accepted_answers": null,
       "answer_key": "o2",
       "feedback": {
-        "correct": "Yes! A, big, dog, ran: four words.",
+        "correct": "Yes! There are four words. Look for the spaces.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "A, big, dog, ran: four words."
+        "explanation": "There are four words. Look for the spaces.",
+        "hint": "Point to each word and count."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -408,13 +504,27 @@
         "print.word_sentence"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L00-02",
       "x_phase": "independent",
       "x_objective_ids": [
         "L00-02.O4"
       ],
       "x_instructions": "Tap one answer.",
+      "x_say": "How many words are in this line?",
+      "x_say_vi": "Dòng này có mấy từ?",
+      "x_interaction": "pick",
+      "x_target": {
+        "kind": "line",
+        "text": "A big dog ran."
+      },
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-5d0edcf502",
+        "stimulus": [],
+        "explanation": "AUD-SY-58b1716d87",
+        "hint": "AUD-SY-396892bea5"
+      },
       "x_decodable_check": {
         "lesson_id": "L00-02",
         "texts": []
@@ -463,13 +573,24 @@
         "print.word_sentence"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L00-02",
       "x_phase": "independent",
       "x_objective_ids": [
         "L00-02.O2"
       ],
       "x_instructions": "Tap one answer.",
+      "x_say": "Which sentence starts with a capital letter?",
+      "x_say_vi": "Câu nào bắt đầu bằng chữ hoa?",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-1e36d18c23",
+        "stimulus": [],
+        "explanation": "AUD-SY-37121fd824",
+        "hint": null
+      },
       "x_decodable_check": {
         "lesson_id": "L00-02",
         "texts": []
@@ -499,17 +620,17 @@
           },
           {
             "id": "l3",
-            "text": "The mat sat."
+            "text": "The cat sat."
           }
         ],
         "right": [
           {
             "id": "r1",
-            "text": "a sentence"
+            "text": "a word"
           },
           {
             "id": "r2",
-            "text": "a word"
+            "text": "a sentence"
           },
           {
             "id": "r3",
@@ -525,17 +646,17 @@
         ],
         [
           "l2",
-          "r2"
+          "r1"
         ],
         [
           "l3",
-          "r1"
+          "r2"
         ]
       ],
       "feedback": {
-        "correct": "Yes! One shape is a letter. Letters with spaces around are a word. Words that say an idea are a sentence.",
+        "correct": "Yes! A word has a space on each side. A sentence starts with a capital letter and ends with a mark.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "One shape is a letter. Letters with spaces around are a word. Words that say an idea are a sentence."
+        "explanation": "A word has a space on each side. A sentence starts with a capital letter and ends with a mark."
       },
       "scoring": {
         "method": "proportional_per_pair",
@@ -551,14 +672,25 @@
         "print.word_sentence"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L00-02",
       "x_phase": "independent",
       "x_objective_ids": [
         "L00-02.O1",
         "L00-02.O2"
       ],
-      "x_instructions": "Match each one to its name.",
+      "x_instructions": "Match each one to its name: a letter, a word, or a sentence.",
+      "x_say": "Match each one to its name: a letter, a word, or a sentence.",
+      "x_say_vi": "Ghép mỗi mục với tên của nó: a letter (chữ cái), a word (từ), a sentence (câu). Đọc giúp con ba tên này.",
+      "x_interaction": "match",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-886afd22d2",
+        "stimulus": [],
+        "explanation": "AUD-SY-65ea7dfe6a",
+        "hint": null
+      },
       "x_decodable_check": {
         "lesson_id": "L00-02",
         "texts": []
@@ -574,7 +706,7 @@
     {
       "exercise_id": "EX-L00-02-10",
       "type": "single_choice",
-      "prompt": "Look at: Can it run  Which mark goes at the end?",
+      "prompt": "Listen to the sentence. Which mark goes at the end?",
       "options": [
         {
           "id": "o1",
@@ -593,9 +725,10 @@
       "accepted_answers": null,
       "answer_key": "o2",
       "feedback": {
-        "correct": "Yes! A question ends with a question mark.",
+        "correct": "Yes! This sentence asks something. It ends with a question mark.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "A question ends with a question mark."
+        "explanation": "This sentence asks something. It ends with a question mark.",
+        "hint": "Does the voice ask or tell?"
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -611,19 +744,37 @@
         "print.word_sentence"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L00-02",
       "x_phase": "independent",
       "x_objective_ids": [
         "L00-02.O3"
       ],
       "x_instructions": "Tap one answer.",
+      "x_say": "Listen to the sentence. Which mark goes at the end?",
+      "x_say_vi": "Nghe câu. Cuối câu là dấu nào?",
+      "x_interaction": "pick",
+      "x_target": {
+        "kind": "line",
+        "text": "Can it run _"
+      },
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-a4bf7518cf",
+        "stimulus": [
+          "AUD-SN-can-it-run"
+        ],
+        "explanation": "AUD-SY-9c3572e225",
+        "hint": "AUD-SY-299f0ad679"
+      },
       "x_decodable_check": {
         "lesson_id": "L00-02",
         "texts": []
       },
-      "x_asset_refs": [],
-      "x_requires_audio": false,
+      "x_asset_refs": [
+        "AUD-SN-can-it-run"
+      ],
+      "x_requires_audio": true,
       "x_remediation": {
         "lesson_id": "L00-02",
         "block_id": "BL-L00-02-03",
@@ -661,13 +812,24 @@
         "writing.prewriting"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L00-02",
       "x_phase": "writing",
       "x_objective_ids": [
         "L00-02.O5"
       ],
-      "x_instructions": "Do this on paper. Check with the list.",
+      "x_instructions": "Draw each line and circle. Do it slowly.",
+      "x_say": "Draw each line and circle. Do it slowly.",
+      "x_say_vi": "Vẽ từng nét và vòng tròn, vẽ chậm.",
+      "x_interaction": "write",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-3c577fc882",
+        "stimulus": [],
+        "explanation": null,
+        "hint": null
+      },
       "x_decodable_check": {
         "lesson_id": "L00-02",
         "texts": []
@@ -688,7 +850,9 @@
       ],
       "x_correction_guidance": "Show each stroke with the pencil first; then trace dotted models.",
       "x_response_mode": "on_paper_then_self_check",
-      "x_engine_note": "short_written_response is NOT implemented by the app under default B1"
+      "x_write_mode": "strokes",
+      "x_word_bank": null,
+      "x_engine_note": "recorded as an attempt without right/wrong or score; checked by an adult or by the learner with the rubric"
     },
     {
       "exercise_id": "EX-L00-02-12",
@@ -730,13 +894,24 @@
         "print.word_sentence"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L00-02",
       "x_phase": "assessment",
       "x_objective_ids": [
         "L00-02.O1"
       ],
       "x_instructions": "Tap one answer.",
+      "x_say": "Which one is ONE letter?",
+      "x_say_vi": "Cái nào là MỘT chữ cái?",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-16eaf7ca06",
+        "stimulus": [],
+        "explanation": "AUD-SY-39abe83d80",
+        "hint": null
+      },
       "x_decodable_check": {
         "lesson_id": "L00-02",
         "texts": []
@@ -752,7 +927,7 @@
     {
       "exercise_id": "EX-L00-02-13",
       "type": "single_choice",
-      "prompt": "How many words are in: My dog can run.",
+      "prompt": "How many words are in this line?",
       "options": [
         {
           "id": "o1",
@@ -771,9 +946,10 @@
       "accepted_answers": null,
       "answer_key": "o2",
       "feedback": {
-        "correct": "Yes! My, dog, can, run: four words.",
+        "correct": "Yes! There are four words. Look for the spaces.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "My, dog, can, run: four words."
+        "explanation": "There are four words. Look for the spaces.",
+        "hint": "Point to each word and count."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -789,13 +965,27 @@
         "print.word_sentence"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L00-02",
       "x_phase": "assessment",
       "x_objective_ids": [
         "L00-02.O4"
       ],
       "x_instructions": "Tap one answer.",
+      "x_say": "How many words are in this line?",
+      "x_say_vi": "Dòng này có mấy từ?",
+      "x_interaction": "pick",
+      "x_target": {
+        "kind": "line",
+        "text": "My dog can run."
+      },
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-5d0edcf502",
+        "stimulus": [],
+        "explanation": "AUD-SY-58b1716d87",
+        "hint": "AUD-SY-396892bea5"
+      },
       "x_decodable_check": {
         "lesson_id": "L00-02",
         "texts": []
@@ -848,13 +1038,24 @@
         "print.word_sentence"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L00-02",
       "x_phase": "assessment",
       "x_objective_ids": [
         "L00-02.O2"
       ],
       "x_instructions": "Tap one answer.",
+      "x_say": "Which one is a sentence?",
+      "x_say_vi": "Cái nào là một câu?",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-4ab15afe8f",
+        "stimulus": [],
+        "explanation": "AUD-SY-dce1a2f7e8",
+        "hint": null
+      },
       "x_decodable_check": {
         "lesson_id": "L00-02",
         "texts": []
@@ -870,7 +1071,7 @@
     {
       "exercise_id": "EX-L00-02-15",
       "type": "single_choice",
-      "prompt": "Look at: Can it hop  Which mark goes at the end?",
+      "prompt": "Listen to the sentence. Which mark goes at the end?",
       "options": [
         {
           "id": "o1",
@@ -889,9 +1090,10 @@
       "accepted_answers": null,
       "answer_key": "o2",
       "feedback": {
-        "correct": "Yes! A question ends with a question mark.",
+        "correct": "Yes! This sentence asks something. It ends with a question mark.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "A question ends with a question mark."
+        "explanation": "This sentence asks something. It ends with a question mark.",
+        "hint": "Does the voice ask or tell?"
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -907,19 +1109,37 @@
         "print.word_sentence"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L00-02",
       "x_phase": "assessment",
       "x_objective_ids": [
         "L00-02.O3"
       ],
       "x_instructions": "Tap one answer.",
+      "x_say": "Listen to the sentence. Which mark goes at the end?",
+      "x_say_vi": "Nghe câu. Cuối câu là dấu nào?",
+      "x_interaction": "pick",
+      "x_target": {
+        "kind": "line",
+        "text": "Can it hop _"
+      },
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-a4bf7518cf",
+        "stimulus": [
+          "AUD-SN-can-it-hop"
+        ],
+        "explanation": "AUD-SY-9c3572e225",
+        "hint": "AUD-SY-299f0ad679"
+      },
       "x_decodable_check": {
         "lesson_id": "L00-02",
         "texts": []
       },
-      "x_asset_refs": [],
-      "x_requires_audio": false,
+      "x_asset_refs": [
+        "AUD-SN-can-it-hop"
+      ],
+      "x_requires_audio": true,
       "x_remediation": {
         "lesson_id": "L00-02",
         "block_id": "BL-L00-02-03",

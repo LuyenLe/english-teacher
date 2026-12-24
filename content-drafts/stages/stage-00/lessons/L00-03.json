@@ -6,23 +6,28 @@
   "objectives": [
     {
       "objective_id": "L00-03.O1",
-      "text": "Say or choose the name of each letter from A to M when you hear it."
+      "text": "Say or choose the name of each letter from A to M when you hear it.",
+      "x_text_vi": "Nghe tên và chọn đúng chữ cái từ A đến M."
     },
     {
       "objective_id": "L00-03.O2",
-      "text": "Match the capital and lower-case form of each letter from A to M."
+      "text": "Match the capital and lower-case form of each letter from A to M.",
+      "x_text_vi": "Ghép chữ hoa với chữ thường từ A đến M."
     },
     {
       "objective_id": "L00-03.O3",
-      "text": "Tell look-alike letters apart (b and d, and others)."
+      "text": "Tell look-alike letters apart (b and d, and others).",
+      "x_text_vi": "Phân biệt các chữ dễ nhầm (b và d...)."
     },
     {
       "objective_id": "L00-03.O4",
-      "text": "Copy the lower-case letters a, b, c and d with the right start and direction."
+      "text": "Copy the lower-case letters a, b, c and d with the right start and direction.",
+      "x_text_vi": "Chép chữ thường a, b, c và d, đúng điểm bắt đầu và hướng nét."
     }
   ],
+  "x_title_vi": "Tên và hình chữ cái: A đến M",
   "status": "draft",
-  "content_version": "0.1.0-draft",
+  "content_version": "0.2.0-draft",
   "prerequisites": [
     "L00-02"
   ],
@@ -31,21 +36,41 @@
       "block_id": "BL-L00-03-01",
       "type": "intro",
       "order": 1,
-      "body": "Every letter has a name and two forms: a capital and a lower-case letter. Today: A to M.",
+      "body": "Every letter has a name, a capital form and a small form. Today: A to M.",
       "examples": [],
       "asset_refs": [],
       "metadata": {
         "title": "What you will learn",
-        "x_phase": "intro"
+        "title_vi": "Hôm nay học gì",
+        "x_phase": "intro",
+        "say": {
+          "text": "Every letter has a name, a capital form and a small form. Today: A to M.",
+          "vi": "Mỗi chữ cái có tên, có chữ hoa và chữ thường. Hôm nay: A đến M.",
+          "audio": "AUD-SY-0617ee4c83"
+        },
+        "play": [],
+        "view": "intro"
       }
     },
     {
       "block_id": "BL-L00-03-02",
       "type": "explanation",
       "order": 2,
-      "body": "Listen to each name. Look at both forms. The names are not the sounds the letters make in words: sounds come in Stage 01.",
+      "body": "Tap a letter to hear its name. Look at the capital letter and the small letter.",
       "examples": [
-        "Aa /eɪ/ | Bb /biː/ | Cc /siː/ | Dd /diː/ | Ee /iː/ | Ff /ɛf/ | Gg /dʒiː/ | Hh /eɪtʃ/ | Ii /aɪ/ | Jj /dʒeɪ/ | Kk /keɪ/ | Ll /ɛl/ | Mm /ɛm/"
+        "Aa",
+        "Bb",
+        "Cc",
+        "Dd",
+        "Ee",
+        "Ff",
+        "Gg",
+        "Hh",
+        "Ii",
+        "Jj",
+        "Kk",
+        "Ll",
+        "Mm"
       ],
       "asset_refs": [
         "AUD-LN-a",
@@ -64,29 +89,71 @@
       ],
       "metadata": {
         "title": "Letter names A to M",
-        "x_phase": "teach"
+        "title_vi": "Tên chữ cái từ A đến M",
+        "x_phase": "teach",
+        "letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l",
+          "m"
+        ],
+        "say": {
+          "text": "Tap a letter to hear its name. Look at the capital letter and the small letter.",
+          "vi": "Chạm vào chữ để nghe tên. Nhìn chữ hoa và chữ thường.",
+          "audio": "AUD-SY-6e4a453c5d"
+        },
+        "play": [],
+        "view": "letter_names",
+        "adult": {
+          "en": "These are the letter NAMES. The sounds the letters make in words come later, in Stage 01.",
+          "vi": "Đây là TÊN chữ cái. Âm của chữ khi đọc từ sẽ học ở Stage 01."
+        }
       }
     },
     {
       "block_id": "BL-L00-03-03",
       "type": "example",
       "order": 3,
-      "body": "b and d look alike. For b: draw the line first, then the bump on the right. For d: draw the round part first, then the line on the right. Say it while you write it.",
+      "body": "b and d look alike. For b, draw the line first, then the bump. For d, draw the round part first, then the line.",
       "examples": [
-        "b: line, then bump",
-        "d: circle, then line"
+        "b",
+        "d"
       ],
-      "asset_refs": [],
+      "asset_refs": [
+        "IMG-FORM-b",
+        "IMG-FORM-d"
+      ],
       "metadata": {
-        "title": "Worked example: b and d",
-        "x_phase": "worked_example"
+        "title": "Look-alike letters: b and d",
+        "title_vi": "Hai chữ dễ nhầm: b và d",
+        "x_phase": "worked_example",
+        "letters": [
+          "b",
+          "d"
+        ],
+        "say": {
+          "text": "b and d look alike. For b, draw the line first, then the bump. For d, draw the round part first, then the line.",
+          "vi": "b và d trông giống nhau. Chữ b: vẽ nét thẳng trước, rồi nét cong. Chữ d: vẽ nét tròn trước, rồi nét thẳng.",
+          "audio": "AUD-SY-9b7726329b"
+        },
+        "play": [],
+        "view": "formation"
       }
     },
     {
       "block_id": "BL-L00-03-04",
       "type": "image",
       "order": 4,
-      "body": "Follow the numbered arrows. Cues: a: Start just below the top on the right. Go round to the left and down in a circle (anticlockwise) until it closes. Then draw a straight line down the right side. / b: Start at the top. Draw a straight line down. Go back up the line to the middle, then draw a round bump to the right and back to the line. / c: Start on the right, a little below the top. Curve up and over to the left, down and round, and stop at the bottom right. Do not close it. / d: Start on the right. Go round to the left and down in a circle (anticlockwise) until it closes. Then go up to the top and draw a straight line down the right side.",
+      "body": "Cues: a: Start just below the top on the right. Go round to the left and down in a circle (anticlockwise) until it closes. Then draw a straight line down the right side. / b: Start at the top. Draw a straight line down. Go back up the line to the middle, then draw a round bump to the right and back to the line. / c: Start on the right, a little below the top. Curve up and over to the left, down and round, and stop at the bottom right. Do not close it. / d: Start on the right. Go round to the left and down in a circle (anticlockwise) until it closes. Then go up to the top and draw a straight line down the right side.",
       "examples": [],
       "asset_refs": [
         "IMG-FORM-a",
@@ -96,7 +163,25 @@
       ],
       "metadata": {
         "title": "How to write a, b, c, d",
-        "x_phase": "teach"
+        "title_vi": "Cách viết a, b, c, d",
+        "x_phase": "teach",
+        "letters": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "say": {
+          "text": "Watch how to write the letter. Then trace it with your finger.",
+          "vi": "Xem cách viết chữ, rồi tô theo bằng ngón tay.",
+          "audio": "AUD-SY-e7e96107dc"
+        },
+        "play": [],
+        "view": "formation",
+        "adult": {
+          "en": "Say each step aloud while the learner traces. Check the start point and the direction first, the shape second.",
+          "vi": "Đọc to từng bước khi con tô chữ. Xem điểm bắt đầu và hướng nét trước, hình chữ sau."
+        }
       }
     },
     {
@@ -108,6 +193,7 @@
       "asset_refs": [],
       "metadata": {
         "title": "Warm-up",
+        "title_vi": "Khởi động: ôn bài cũ",
         "x_phase": "review",
         "exercise_ids": [
           "EX-L00-03-01"
@@ -118,11 +204,12 @@
       "block_id": "BL-L00-03-06",
       "type": "exercise",
       "order": 6,
-      "body": "Try these with help. Read the hint if you are unsure.",
+      "body": "Try these together.",
       "examples": [],
       "asset_refs": [],
       "metadata": {
         "title": "Guided practice",
+        "title_vi": "Làm cùng nhau",
         "x_phase": "guided",
         "exercise_ids": [
           "EX-L00-03-02",
@@ -141,6 +228,7 @@
       "asset_refs": [],
       "metadata": {
         "title": "Independent practice",
+        "title_vi": "Tự làm",
         "x_phase": "independent",
         "exercise_ids": [
           "EX-L00-03-06",
@@ -161,6 +249,7 @@
       "asset_refs": [],
       "metadata": {
         "title": "Write the letters",
+        "title_vi": "Viết chữ",
         "x_phase": "writing",
         "exercise_ids": [
           "EX-L00-03-12"
@@ -171,11 +260,12 @@
       "block_id": "BL-L00-03-09",
       "type": "exercise",
       "order": 9,
-      "body": "Four questions. Try to get at least 3 right (PROPOSAL, not decided).",
+      "body": "Four questions. Show what you know.",
       "examples": [],
       "asset_refs": [],
       "metadata": {
         "title": "Check what you learned",
+        "title_vi": "Kiểm tra lại",
         "x_phase": "assessment",
         "exercise_ids": [
           "EX-L00-03-13",
@@ -194,7 +284,15 @@
       "asset_refs": [],
       "metadata": {
         "title": "Summary and next step",
-        "x_phase": "summary"
+        "title_vi": "Tổng kết",
+        "x_phase": "summary",
+        "say": {
+          "text": "Well done! You finished this lesson.",
+          "vi": "Giỏi lắm! Con đã học xong bài này.",
+          "audio": "AUD-SY-75a45ea519"
+        },
+        "play": [],
+        "view": "summary"
       }
     }
   ],
@@ -218,8 +316,10 @@
   },
   "x_remediation_recommendation": "If 2 or fewer are correct: replay letter-name audio for A-M and repeat the matching exercises with letter cards.",
   "x_known_gaps": [
-    "Letter-name audio (13 files, AUD-LN-a..m) MISSING; 2 'listen' exercises cannot run until then.",
-    "Capital-letter formation is not authored (style undecided)."
+    "Capital-letter formation is not authored (style undecided).",
+    "Missing files: 13 audio, 0 image.",
+    "4 of 4 listening exercises need an adult to read aloud because the sound file is missing.",
+    "Every sound file that exists is a DRAFT machine voice; no person has listened to and approved it."
   ],
   "x_gpc_scope": {
     "taught_before": [],

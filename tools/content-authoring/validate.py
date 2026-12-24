@@ -8,17 +8,50 @@ does NOT replace human review: machine checks cover only what is machine-checkab
 
 Usage: python3 validate.py [--json out.json]     exit code 1 if any ERROR.
 """
-import glob, json, os, sys
+import glob, json, os, re, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from gpc_data import GPCS, TRICKY, LESSON_ORDER, ORD
 from gpc_check import analyze_text, LEX
 from phonics_helpers import logic_matches
+from lib import IPA
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 BLOCK_TYPES = {"intro", "explanation", "example", "audio", "image", "exercise", "summary"}
 EX_TYPES = {"single_choice", "multiple_select", "matching", "ordering", "fill_in", "listen_and_select",
             "read_passage_answer", "short_written_response"}
 ALLOWED_STATUS = {"draft", "in_review"}
+
+
+def learner_strings(e):
+    """Every string of an exercise that the app may show or speak (reviewer-only x_ fields are not listed)."""
+    out = [("prompt", e["prompt"]), ("say", e["x_say"]), ("instructions", e["x_instructions"])]
+    out += [("feedback." + k, v) for k, v in e["feedback"].items()]
+    out += [("option", o["text"]) for o in (e["options"] or [])]
+    if e["x_target"]:
+        out.append(("target", e["x_target"]["text"]))
+    if e["type"] == "matching":
+        out += [("item", x["text"]) for side in e["items"].values() for x in side]
+    elif e["type"] == "ordering":
+        out += [("item", x["text"]) for x in e["items"]]
+    elif e["type"] == "read_passage_answer":
+        for q in e["items"]:
+            out += [("question", q["prompt"]), ("question feedback", q["feedback"])] + [("option", o["text"]) for o in q["options"]]
+    return out
+
+
+def before_answer(e):
+    """What the learner can see or read BEFORE answering. The answer of a spelling or dictation task must not be here."""
+    return " ".join([e["prompt"], e["x_say"], e["x_instructions"], e["feedback"].get("hint", ""), (e["x_target"] or {}).get("text", "")])
+
+
+def hidden_answers(e):
+    if e["type"] == "fill_in":
+        return e["accepted_answers"]
+    if e["x_interaction"] == "build":
+        return [e["x_answer_word"]] if e["x_answer_word"] else []
+    return [i["text"] for i in e["items"]] if e["type"] == "short_written_response" and e["items"] else []
+
+
 PHASES_ALL = ["intro", "teach", "worked_example", "guided", "independent", "reading", "writing", "assessment", "summary"]
 REQ_FIELDS = {
     "stage": ["stage_id", "title", "description", "order", "status", "curriculum_version", "prerequisites"],
@@ -88,8 +121,11 @@ def main():
         need(r, a, REQ_FIELDS["asset"], "GLOBAL", "E", f"asset {aid}")
         if a["qa_status"] not in ("MISSING", "DRAFT"):
             r.err("GLOBAL", "F", f"asset {aid} qa_status {a['qa_status']}: only MISSING/DRAFT allowed in this delivery")
-        if a["uri"] or a["license"] or a["source"] or a["creator"]:
-            r.err("GLOBAL", "F", f"asset {aid} claims uri/license/source/creator but no real asset exists")
+        given = [bool(a[k]) for k in ("uri", "license", "source", "creator")]
+        if a["qa_status"] == "MISSING" and any(given):
+            r.err("GLOBAL", "F", f"asset {aid} is MISSING but claims uri/license/source/creator")
+        if a["qa_status"] == "DRAFT" and (not all(given) or not os.path.exists(os.path.join(ROOT, "content-drafts", a["uri"] or "?"))):
+            r.err("GLOBAL", "F", f"asset {aid} is DRAFT but the file or its source/licence is not there")
         if a["locale"] != "en-US":
             r.err("GLOBAL", "B", f"asset {aid} locale {a['locale']} != en-US")
 
@@ -98,7 +134,8 @@ def main():
         L = json.load(open(p, encoding="utf-8"))
         lessons[L["lesson_id"]] = L
     metrics = {"lessons": 0, "exercises": 0, "exercises_with_key": 0, "passages": 0, "captions": 0, "passages_gpc_ok": 0,
-               "writing_activities": 0, "requires_audio": 0, "text_only_testable": 0, "assets_missing": len(assets)}
+               "writing_activities": 0, "requires_audio": 0, "text_only_testable": 0,
+               "assets_missing": sum(a["qa_status"] == "MISSING" for a in assets.values()), "assets_draft": sum(a["qa_status"] == "DRAFT" for a in assets.values())}
     seen_ids = set()
     for lid in LESSON_ORDER:
         if lid not in lessons:
@@ -139,6 +176,17 @@ def main():
             seen_ids.add(b["block_id"])
             bids[b["block_id"]] = b
             phases.add(b["metadata"].get("x_phase"))
+            for k, t in [("body", b["body"]), ("title", b["metadata"]["title"])] + [("example", x) for x in b["examples"]] \
+                    + ([("say", b["metadata"]["say"]["text"])] if "say" in b["metadata"] else []) \
+                    + [("adult " + k, v) for k, v in b["metadata"].get("adult", {}).items()]:
+                if t is None:
+                    r.err(lid, "D", f"{b['block_id']} {k}: Vietnamese line for the adult is missing")
+                elif IPA.search(t):
+                    r.err(lid, "D", f"{b['block_id']} {k}: phonetic symbols in text the app shows: {t}")
+                elif "PROPOSAL" in t:
+                    r.err(lid, "D", f"{b['block_id']} {k}: reviewer note in learner text: {t}")
+            if b["type"] != "exercise" and not b["metadata"]["say"]["audio"]:
+                r.err(lid, "D", f"{b['block_id']} has no spoken line for a learner who cannot read")
             for aref in b["asset_refs"]:
                 if aref not in assets:
                     r.err(lid, "E", f"block {b['block_id']} asset {aref} not in manifest")
@@ -198,7 +246,25 @@ def main():
                 r.err(lid, "D", f"{eid} incorrect-feedback reveals the explanation on the first wrong attempt")
             if not e["scoring"] or "method" not in e["scoring"] or not e["scoring"].get("max_points"):
                 r.err(lid, "D", f"{eid} scoring rule missing")
-            key = (e["prompt"], json.dumps(e["options"]), json.dumps(e["items"], sort_keys=True) if e["items"] else "", json.dumps(e["accepted_answers"]), json.dumps(e["x_asset_refs"]))
+            for k, t in learner_strings(e):
+                if IPA.search(t):
+                    r.err(lid, "D", f"{eid} {k}: phonetic symbols shown to the learner: {t}")
+            if not e["x_audio"]["say"] or not e["x_say_vi"]:
+                r.err(lid, "D", f"{eid} has no spoken instruction or no line for the adult")
+            if e["type"] == "read_passage_answer" and any(not q["x_prompt_vi"] or not q["x_audio"]["say"] for q in e["items"]):
+                r.err(lid, "D", f"{eid} has a question without speech or without a line for the adult")
+            seen_words = [w.lower().strip(".,!?") for w in before_answer(e).split()]
+            for ans in hidden_answers(e):
+                parts = [w.lower().strip(".,!?") for w in ans.split()]
+                if any(seen_words[i:i + len(parts)] == parts for i in range(len(seen_words))) and ans.lower() not in ("a",):
+                    r.err(lid, "D", f"{eid} shows its own answer '{ans}' before the learner answers")
+            if e["x_requires_audio"] and not e["x_audio"]["stimulus"]:
+                r.err(lid, "D", f"{eid} needs audio but has no sound to play")
+            if e["type"] == "matching":
+                same = [i for i, (a, b) in enumerate(zip(e["items"]["left"], e["items"]["right"])) if [a["id"], b["id"]] in e["answer_key"]]
+                if len(same) == len(e["items"]["left"]):
+                    r.err(lid, "D", f"{eid} pairs are printed in answer order")
+            key = (e["prompt"], json.dumps(e["x_target"]), json.dumps(e["options"]), json.dumps(e["items"], sort_keys=True) if e["items"] else "", json.dumps(e["accepted_answers"]), json.dumps(e["x_asset_refs"]))
             if key in prompts:
                 r.err(lid, "D", f"{eid} duplicates another exercise in the lesson")
             prompts.add(key)
@@ -273,7 +339,7 @@ def main():
                     r.err(lid, "B", f"{eid} grapheme '{g}' not taught by {lid}")
             # logic re-check
             lg = e.get("x_logic")
-            if lg:
+            if lg and lg["kind"] != "match_unique":   # match_unique is proven when the exercise is built (ex_match_keywords)
                 texts = [o["text"] for o in (e["options"] or [])]
                 if lg["kind"] == "sound_count":
                     exp = [lg["target"]]
@@ -321,6 +387,11 @@ def main():
     for rid, rb in rubrics.items():
         if rb["status"] not in ALLOWED_STATUS or rb["x_approval"]["state"] != "DRAFT":
             r.err("GLOBAL", "F", f"rubric {rid} not DRAFT")
+        m = re.search(r"(\d+) of (\d+)", rb["x_pass_proposal"])
+        if not m or int(m[2]) != rb["max_points"] or int(m[1]) > rb["max_points"]:
+            r.err("GLOBAL", "D", f"rubric {rid}: threshold '{rb['x_pass_proposal']}' does not fit the maximum {rb['max_points']}")
+        if any(not c["x_description_vi"] for c in rb["criteria"]):
+            r.err("GLOBAL", "D", f"rubric {rid}: a criterion has no Vietnamese line")
         if not rb["criteria"] or not rb["x_common_errors"] or not rb["x_correction_guidance"]:
             r.err("GLOBAL", "D", f"rubric {rid} incomplete")
     stage_rubrics = {}

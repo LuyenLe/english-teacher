@@ -6,106 +6,201 @@
   "objectives": [
     {
       "objective_id": "L00-01.O1",
-      "text": "Tell print (letters and words) apart from a picture."
+      "text": "Tell print (letters and words) apart from a picture.",
+      "x_text_vi": "Phân biệt chữ in với hình vẽ."
     },
     {
       "objective_id": "L00-01.O2",
-      "text": "Show where to start reading a line and which way to move: left to right."
+      "text": "Show where to start reading a line and which way to move: left to right.",
+      "x_text_vi": "Biết bắt đầu đọc ở đâu và đọc từ trái sang phải."
     },
     {
       "objective_id": "L00-01.O3",
-      "text": "Show the return sweep: at the end of a line, go to the left start of the next line."
+      "text": "Show the return sweep: at the end of a line, go to the left start of the next line.",
+      "x_text_vi": "Biết xuống dòng: hết dòng thì về đầu dòng dưới bên trái."
     },
     {
       "objective_id": "L00-01.O4",
-      "text": "Find the first and the last word of a line by their position."
+      "text": "Find the first and the last word of a line by their position.",
+      "x_text_vi": "Tìm từ đầu và từ cuối của một dòng theo vị trí."
     }
   ],
+  "x_title_vi": "Chữ in: hình, từ và chỗ bắt đầu đọc",
   "status": "draft",
-  "content_version": "0.1.0-draft",
+  "content_version": "0.2.0-draft",
   "prerequisites": [],
   "blocks": [
     {
       "block_id": "BL-L00-01-01",
       "type": "intro",
       "order": 1,
-      "body": "Print is the writing on a page or screen. Today you will learn where to start reading and which way to go.",
+      "body": "Today you will learn where to start reading and which way to go.",
       "examples": [],
       "asset_refs": [],
       "metadata": {
         "title": "What you will learn",
-        "x_phase": "intro"
+        "title_vi": "Hôm nay học gì",
+        "x_phase": "intro",
+        "say": {
+          "text": "Today you will learn where to start reading and which way to go.",
+          "vi": "Hôm nay con học đọc bắt đầu từ đâu và đi theo hướng nào.",
+          "audio": "AUD-SY-ac698a47c5"
+        },
+        "play": [],
+        "view": "intro"
       }
     },
     {
       "block_id": "BL-L00-01-02",
       "type": "explanation",
       "order": 2,
-      "body": "A picture shows something. Print is writing: letters that make words. Words are separated by spaces. You do not need to read the words today. You only need to look at WHERE they are.",
+      "body": "This is a picture. This is print. Print is made of letters.",
       "examples": [
-        "picture of a dog -> a picture",
-        "dog -> print (a word)"
+        "dog"
       ],
       "asset_refs": [
-        "IMG-ILL-L00-01-02"
+        "IMG-OBJ-dog"
       ],
       "metadata": {
         "title": "Print and pictures",
-        "x_phase": "teach"
+        "title_vi": "Chữ và hình",
+        "x_phase": "teach",
+        "word": "dog",
+        "image": "IMG-OBJ-dog",
+        "say": {
+          "text": "This is a picture. This is print. Print is made of letters.",
+          "vi": "Đây là hình. Đây là chữ in. Chữ in được tạo từ các chữ cái.",
+          "audio": "AUD-SY-8f46da7317"
+        },
+        "play": [],
+        "view": "picture_print",
+        "adult": {
+          "en": "The learner does not need to read any word in this lesson. Point to the picture, then to the letters.",
+          "vi": "Bài này con chưa cần đọc từ nào. Chỉ vào hình, rồi chỉ vào chữ."
+        }
       }
     },
     {
       "block_id": "BL-L00-01-03",
       "type": "image",
       "order": 3,
-      "body": "Look at the arrows. Start at the green dot on the left. Follow the arrow to the right. At the end of the line, go down to the left start of the next line.",
+      "body": "Start at the green dot on the left. Go to the right. At the end of the line, go down to the next line and start on the left again.",
       "examples": [],
-      "asset_refs": [
-        "IMG-ILL-L00-01-01"
-      ],
+      "asset_refs": [],
       "metadata": {
         "title": "Which way do we go?",
-        "x_phase": "teach"
+        "title_vi": "Đọc theo hướng nào?",
+        "x_phase": "teach",
+        "layout": [
+          [
+            "The",
+            "dog",
+            "sat"
+          ],
+          [
+            "on",
+            "a",
+            "log."
+          ]
+        ],
+        "say": {
+          "text": "Start at the green dot on the left. Go to the right. At the end of the line, go down to the next line and start on the left again.",
+          "vi": "Bắt đầu ở chấm xanh bên trái, đi sang phải. Hết dòng thì xuống dòng dưới và bắt đầu lại từ bên trái.",
+          "audio": "AUD-SY-90c431b901"
+        },
+        "play": [],
+        "view": "path",
+        "adult": {
+          "en": "Move your finger under the words while you say the line. Let the learner do it after you.",
+          "vi": "Đưa ngón tay dưới các từ khi đọc dòng chữ. Sau đó để con làm theo."
+        }
       }
     },
     {
       "block_id": "BL-L00-01-04",
       "type": "audio",
       "order": 4,
-      "body": "A reader points to each word while reading: 'The dog sat on a log.' Watch where the finger starts and where it moves.",
+      "body": "Listen, and watch the words.",
       "examples": [],
       "asset_refs": [
-        "AUD-SN-L00-01-01"
+        "AUD-SN-the-dog-sat-on-a-log"
       ],
       "metadata": {
         "title": "Listen and watch",
-        "x_phase": "worked_example"
+        "title_vi": "Nghe và nhìn theo",
+        "x_phase": "worked_example",
+        "layout": [
+          [
+            "The",
+            "dog",
+            "sat"
+          ],
+          [
+            "on",
+            "a",
+            "log."
+          ]
+        ],
+        "say": {
+          "text": "Listen, and watch the words.",
+          "vi": "Nghe và nhìn theo từng từ.",
+          "audio": "AUD-SY-45d0f27715"
+        },
+        "play": [
+          "AUD-SN-the-dog-sat-on-a-log"
+        ],
+        "view": "read_along",
+        "adult": {
+          "en": "Read slowly: 'The dog sat on a log.' Touch each word as you say it.",
+          "vi": "Đọc chậm: 'The dog sat on a log.' Đọc đến từ nào chỉ vào từ đó."
+        }
       }
     },
     {
       "block_id": "BL-L00-01-05",
       "type": "example",
       "order": 5,
-      "body": "Step 1: put your finger on the green dot at the left of the top line. Step 2: move to the right, one word at a time. Step 3: at the end of the line, move your finger to the left start of the next line. Step 4: keep going to the right.",
+      "body": "Touch each word. Start at the green dot.",
       "examples": [
         "The dog sat",
         "on a log."
       ],
       "asset_refs": [],
       "metadata": {
-        "title": "Worked example: reading the lines",
-        "x_phase": "worked_example"
+        "title": "Your turn: touch each word",
+        "title_vi": "Đến lượt con: chạm từng từ",
+        "x_phase": "worked_example",
+        "layout": [
+          [
+            "The",
+            "dog",
+            "sat"
+          ],
+          [
+            "on",
+            "a",
+            "log."
+          ]
+        ],
+        "say": {
+          "text": "Touch each word. Start at the green dot.",
+          "vi": "Chạm từng từ. Bắt đầu ở chấm xanh.",
+          "audio": "AUD-SY-4d36c746a9"
+        },
+        "play": [],
+        "view": "path_try"
       }
     },
     {
       "block_id": "BL-L00-01-06",
       "type": "exercise",
       "order": 6,
-      "body": "Try these with help. Read the hint if you are unsure.",
+      "body": "Try these together.",
       "examples": [],
       "asset_refs": [],
       "metadata": {
         "title": "Guided practice",
+        "title_vi": "Làm cùng nhau",
         "x_phase": "guided",
         "exercise_ids": [
           "EX-L00-01-01",
@@ -124,6 +219,7 @@
       "asset_refs": [],
       "metadata": {
         "title": "Independent practice",
+        "title_vi": "Tự làm",
         "x_phase": "independent",
         "exercise_ids": [
           "EX-L00-01-05",
@@ -136,11 +232,12 @@
       "block_id": "BL-L00-01-08",
       "type": "exercise",
       "order": 8,
-      "body": "Show the reading path on paper.",
+      "body": "Show the reading path with your finger or a pencil.",
       "examples": [],
       "asset_refs": [],
       "metadata": {
         "title": "Show it with a pencil",
+        "title_vi": "Vẽ đường đọc",
         "x_phase": "writing",
         "exercise_ids": [
           "EX-L00-01-08"
@@ -151,11 +248,12 @@
       "block_id": "BL-L00-01-09",
       "type": "exercise",
       "order": 9,
-      "body": "Four questions. Try to get at least 3 right (PROPOSAL, not decided).",
+      "body": "Four questions. Show what you know.",
       "examples": [],
       "asset_refs": [],
       "metadata": {
         "title": "Check what you learned",
+        "title_vi": "Kiểm tra lại",
         "x_phase": "assessment",
         "exercise_ids": [
           "EX-L00-01-09",
@@ -174,7 +272,15 @@
       "asset_refs": [],
       "metadata": {
         "title": "Summary and next step",
-        "x_phase": "summary"
+        "title_vi": "Tổng kết",
+        "x_phase": "summary",
+        "say": {
+          "text": "Well done! You finished this lesson.",
+          "vi": "Giỏi lắm! Con đã học xong bài này.",
+          "audio": "AUD-SY-75a45ea519"
+        },
+        "play": [],
+        "view": "summary"
       }
     }
   ],
@@ -197,16 +303,17 @@
     "status": "PROPOSAL - mastery thresholds are an open PO decision"
   },
   "x_remediation_recommendation": "If 2 or fewer are correct: repeat the 'Which way do we go?' image block with a physical finger-tracking activity, then retry.",
-  "x_known_gaps": [
-    "Needs 3 illustrations (IMG-ILL-L00-01-01..03).",
-    "Instructions must be narrated or localised for non-readers (UI language is an open decision B6)."
-  ],
   "x_gpc_scope": {
     "taught_before": [],
     "new_in_this_lesson": [],
     "tricky_words_taught_before": [],
     "tricky_words_new": []
   },
+  "x_known_gaps": [
+    "Missing files: 1 audio, 0 image.",
+    "0 of 0 listening exercises need an adult to read aloud because the sound file is missing.",
+    "Every sound file that exists is a DRAFT machine voice; no person has listened to and approved it."
+  ],
   "x_exercise_ids": [
     "EX-L00-01-01",
     "EX-L00-01-02",

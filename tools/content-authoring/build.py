@@ -12,6 +12,7 @@ from lib import *
 from gpc_data import GPCS, TRICKY, PUNCT, LESSON_ORDER
 from gpc_check import lexicon_json
 from letters import FORMATION
+from letterforms import STROKES
 import stage00, stage01, stage02
 import curriculum_map
 
@@ -46,12 +47,18 @@ def main(check=False):
         "planned_not_authored": curriculum_map.PLANNED_GPC,
     })
     put("content-drafts/curriculum-map/lexicon.json", {"status": "draft", "note": "Decodable word bank with grapheme-phoneme segmentation; decodable_from = first lesson in which every code is taught.", "words": lexicon_json()})
-    put("content-drafts/curriculum-map/letter_formation.json", {"status": "draft", "style": "PROPOSAL: plain vertical print; style is an open PO decision", "lowercase": FORMATION})
+    put("content-drafts/curriculum-map/letter_formation.json", {"status": "draft", "style": "PROPOSAL: plain vertical print; style is an open PO decision", "lowercase": FORMATION,
+        "strokes": {k: {"width": w, "paths": d} for k, (w, d) in STROKES.items()}})
     put("content-drafts/curriculum-map/skill_tags.json", {"skill_tags": {k: v for k, v in sorted(SKILLS.items())}})
     # assets
+    for w in PICTURES:
+        a_obj(w)
+    for aid, a in ASSETS.items():
+        if aid in DRAWN:
+            out["content-drafts/" + a["uri"]] = DRAWN[aid] + "\n"
     assets = sorted(ASSETS.values(), key=lambda a: a["asset_id"])
-    put("content-drafts/assets-manifest/audio.json", {"status": "all MISSING - no audio exists", "assets": [a for a in assets if a["asset_type"] == "audio"]})
-    put("content-drafts/assets-manifest/images.json", {"status": "all MISSING - no image exists", "assets": [a for a in assets if a["asset_type"] == "image"]})
+    put("content-drafts/assets-manifest/audio.json", {"status": "MISSING = no file; DRAFT = machine voice, not heard or approved by a person", "assets": [a for a in assets if a["asset_type"] == "audio"]})
+    put("content-drafts/assets-manifest/images.json", {"status": "MISSING = no file; DRAFT = own drawing, not approved", "assets": [a for a in assets if a["asset_type"] == "image"]})
     put("content-drafts/rubrics/rubrics.json", {"status": "draft", "rubrics": [RUBRICS[k] for k in sorted(RUBRICS)]})
 
     changed = []

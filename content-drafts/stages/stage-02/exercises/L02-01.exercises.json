@@ -1,6 +1,6 @@
 {
   "lesson_id": "L02-01",
-  "content_version": "0.1.0-draft",
+  "content_version": "0.2.0-draft",
   "exercises": [
     {
       "exercise_id": "EX-L02-01-01",
@@ -24,9 +24,9 @@
       "accepted_answers": null,
       "answer_key": "o2",
       "feedback": {
-        "correct": "Yes! 'was' is a tricky word: learn it by heart.",
+        "correct": "Yes! You heard was. It is a tricky word: learn it by heart.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "'was' is a tricky word: learn it by heart."
+        "explanation": "You heard was. It is a tricky word: learn it by heart."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -42,13 +42,26 @@
         "decoding.tricky_words"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L02-01",
       "x_phase": "review",
       "x_objective_ids": [
         "L02-01.O4"
       ],
       "x_instructions": "Listen. Tap the word you hear.",
+      "x_say": "Listen. Tap the word you hear.",
+      "x_say_vi": "Nghe rồi chạm vào từ con nghe được.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": "was",
+      "x_audio": {
+        "say": "AUD-SY-3848342fc9",
+        "stimulus": [
+          "AUD-WD-was"
+        ],
+        "explanation": "AUD-SY-e285eade30",
+        "hint": null
+      },
       "x_decodable_check": {
         "lesson_id": "L02-01",
         "texts": [
@@ -70,7 +83,7 @@
     {
       "exercise_id": "EX-L02-01-02",
       "type": "single_choice",
-      "prompt": "Which word ends with the sound /ks/?",
+      "prompt": "Which word ends with this sound?",
       "options": [
         {
           "id": "o1",
@@ -89,9 +102,9 @@
       "accepted_answers": null,
       "answer_key": "o1",
       "feedback": {
-        "correct": "Yes! 'fox' ends with x, which says /ks/.",
+        "correct": "Yes! Fox ends with x.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "'fox' ends with x, which says /ks/.",
+        "explanation": "Fox ends with x.",
         "hint": "Sound out each word."
       },
       "scoring": {
@@ -106,16 +119,30 @@
       },
       "skill_tags": [
         "phonics.gpc",
-        "decoding.word_reading"
+        "decoding.word_reading",
+        "phonemic.awareness"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L02-01",
       "x_phase": "review",
       "x_objective_ids": [
         "L02-01.O3"
       ],
       "x_instructions": "Read each word. Tap the right word.",
+      "x_say": "Which word ends with this sound?",
+      "x_say_vi": "Từ nào kết thúc bằng âm này?",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-b914c57a9a",
+        "stimulus": [
+          "AUD-PH-x"
+        ],
+        "explanation": "AUD-SY-11a78a9761",
+        "hint": "AUD-SY-e15f08ba4a"
+      },
       "x_decodable_check": {
         "lesson_id": "L02-01",
         "texts": [
@@ -124,8 +151,10 @@
           "fin"
         ]
       },
-      "x_asset_refs": [],
-      "x_requires_audio": false,
+      "x_asset_refs": [
+        "AUD-PH-x"
+      ],
+      "x_requires_audio": true,
       "x_remediation": {
         "lesson_id": "L01-07",
         "block_id": "BL-L01-07-06",
@@ -142,7 +171,7 @@
     {
       "exercise_id": "EX-L02-01-03",
       "type": "listen_and_select",
-      "prompt": "Which letter makes this sound?",
+      "prompt": "Which letters make this sound?",
       "options": [
         {
           "id": "o1",
@@ -161,9 +190,9 @@
       "accepted_answers": null,
       "answer_key": "o1",
       "feedback": {
-        "correct": "Yes! The letter sh makes the sound /ʃ/, as in 'ship'.",
+        "correct": "Yes! The letters sh make this sound, as in ship.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "The letter sh makes the sound /ʃ/, as in 'ship'.",
+        "explanation": "The letters sh make this sound, as in ship.",
         "hint": "Say the sound yourself, then look at each letter."
       },
       "scoring": {
@@ -180,13 +209,26 @@
         "phonics.gpc"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L02-01",
       "x_phase": "guided",
       "x_objective_ids": [
         "L02-01.O2"
       ],
-      "x_instructions": "Listen. Tap the letter that makes this sound.",
+      "x_instructions": "Listen. Tap the letters that make this sound.",
+      "x_say": "Listen. Tap the letters that make this sound.",
+      "x_say_vi": "Nghe âm rồi chạm vào chữ (hoặc cặp chữ) đọc ra âm đó.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": "ship",
+      "x_audio": {
+        "say": "AUD-SY-856fc68491",
+        "stimulus": [
+          "AUD-PH-sh"
+        ],
+        "explanation": "AUD-SY-b4300b4f56",
+        "hint": "AUD-SY-ffacdfeac6"
+      },
       "x_decodable_check": {
         "lesson_id": "L02-01",
         "texts": [],
@@ -209,7 +251,7 @@
     {
       "exercise_id": "EX-L02-01-04",
       "type": "listen_and_select",
-      "prompt": "Which letter makes this sound?",
+      "prompt": "Which letters make this sound?",
       "options": [
         {
           "id": "o1",
@@ -228,9 +270,9 @@
       "accepted_answers": null,
       "answer_key": "o2",
       "feedback": {
-        "correct": "Yes! The letter ch makes the sound /tʃ/, as in 'chip'.",
+        "correct": "Yes! The letters ch make this sound, as in chip.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "The letter ch makes the sound /tʃ/, as in 'chip'.",
+        "explanation": "The letters ch make this sound, as in chip.",
         "hint": "Say the sound yourself, then look at each letter."
       },
       "scoring": {
@@ -247,13 +289,26 @@
         "phonics.gpc"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L02-01",
       "x_phase": "guided",
       "x_objective_ids": [
         "L02-01.O2"
       ],
-      "x_instructions": "Listen. Tap the letter that makes this sound.",
+      "x_instructions": "Listen. Tap the letters that make this sound.",
+      "x_say": "Listen. Tap the letters that make this sound.",
+      "x_say_vi": "Nghe âm rồi chạm vào chữ (hoặc cặp chữ) đọc ra âm đó.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": "chip",
+      "x_audio": {
+        "say": "AUD-SY-856fc68491",
+        "stimulus": [
+          "AUD-PH-ch"
+        ],
+        "explanation": "AUD-SY-4632a05b8e",
+        "hint": "AUD-SY-ffacdfeac6"
+      },
       "x_decodable_check": {
         "lesson_id": "L02-01",
         "texts": [],
@@ -276,7 +331,7 @@
     {
       "exercise_id": "EX-L02-01-05",
       "type": "matching",
-      "prompt": "Match the letter and the word.",
+      "prompt": "Match the letters and the word.",
       "options": null,
       "items": {
         "left": [
@@ -312,9 +367,10 @@
         ]
       ],
       "feedback": {
-        "correct": "Yes! Each letter is matched with a word that starts with (or contains) its sound.",
+        "correct": "Yes! Each word starts with that sound.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "Each letter is matched with a word that starts with (or contains) its sound."
+        "explanation": "Each word starts with that sound.",
+        "hint": "Read each word. Listen for the sound."
       },
       "scoring": {
         "method": "proportional_per_pair",
@@ -330,14 +386,25 @@
         "phonics.gpc"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L02-01",
       "x_phase": "guided",
       "x_objective_ids": [
         "L02-01.O1",
         "L02-01.O2"
       ],
-      "x_instructions": "Match each letter to a word that has its sound.",
+      "x_instructions": "Match the letters to the word that starts with that sound.",
+      "x_say": "Match the letters to the word that starts with that sound.",
+      "x_say_vi": "Ghép cặp chữ với từ bắt đầu bằng âm đó.",
+      "x_interaction": "match",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-7f4c05c162",
+        "stimulus": [],
+        "explanation": "AUD-SY-ebe401c7c4",
+        "hint": "AUD-SY-6f5a087b31"
+      },
       "x_decodable_check": {
         "lesson_id": "L02-01",
         "texts": [
@@ -355,12 +422,17 @@
         "lesson_id": "L02-01",
         "block_id": "BL-L02-01-04",
         "note": "Letter-sound keywords"
+      },
+      "x_logic": {
+        "kind": "match_unique",
+        "target": "start",
+        "expected": []
       }
     },
     {
       "exercise_id": "EX-L02-01-06",
       "type": "single_choice",
-      "prompt": "How many sounds are in the word: ship",
+      "prompt": "How many sounds are in this word?",
       "options": [
         {
           "id": "o1",
@@ -379,10 +451,10 @@
       "accepted_answers": null,
       "answer_key": "o2",
       "feedback": {
-        "correct": "Yes! 'ship' has 3 sounds: sh - i - p. A digraph is ONE sound.",
+        "correct": "Yes! The word ship has three sounds. Two letters can make one sound.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "'ship' has 3 sounds: sh - i - p. A digraph is ONE sound.",
-        "hint": "Tap one finger for each sound. Two letters that make one sound are ONE tap."
+        "explanation": "The word ship has three sounds. Two letters can make one sound.",
+        "hint": "Tap one finger for each sound. Two letters that make one sound are one tap."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -398,21 +470,39 @@
         "phonics.segmenting"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L02-01",
       "x_phase": "guided",
       "x_objective_ids": [
         "L02-01.O4"
       ],
-      "x_instructions": "Tap one answer.",
+      "x_instructions": "Count the sounds in this word.",
+      "x_say": "How many sounds are in this word?",
+      "x_say_vi": "Từ này có mấy âm?",
+      "x_interaction": "count_sounds",
+      "x_target": {
+        "kind": "word",
+        "text": "ship"
+      },
+      "x_answer_word": "ship",
+      "x_audio": {
+        "say": "AUD-SY-e37d0f45e7",
+        "stimulus": [
+          "AUD-WD-ship"
+        ],
+        "explanation": "AUD-SY-1ca5933cfc",
+        "hint": "AUD-SY-98962503ab"
+      },
       "x_decodable_check": {
         "lesson_id": "L02-01",
         "texts": [
           "ship"
         ]
       },
-      "x_asset_refs": [],
-      "x_requires_audio": false,
+      "x_asset_refs": [
+        "AUD-WD-ship"
+      ],
+      "x_requires_audio": true,
       "x_remediation": {
         "lesson_id": "L02-01",
         "block_id": "BL-L02-01-03",
@@ -430,7 +520,7 @@
     {
       "exercise_id": "EX-L02-01-07",
       "type": "ordering",
-      "prompt": "Build the word: shop",
+      "prompt": "Build the word you hear.",
       "options": null,
       "items": [
         {
@@ -439,23 +529,23 @@
         },
         {
           "id": "i2",
-          "text": "p"
+          "text": "sh"
         },
         {
           "id": "i3",
-          "text": "sh"
+          "text": "p"
         }
       ],
       "accepted_answers": null,
       "answer_key": [
-        "i3",
+        "i2",
         "i1",
-        "i2"
+        "i3"
       ],
       "feedback": {
-        "correct": "Yes! The word 'shop' has 3 sounds: sh - o - p.",
+        "correct": "Yes! The word is shop. It has 3 sounds.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "The word 'shop' has 3 sounds: sh - o - p.",
+        "explanation": "The word is shop. It has 3 sounds.",
         "hint": "Say the word slowly. Which sound do you hear first?"
       },
       "scoring": {
@@ -473,13 +563,26 @@
         "phonics.encoding"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L02-01",
       "x_phase": "guided",
       "x_objective_ids": [
         "L02-01.O4"
       ],
-      "x_instructions": "Put the letters in order to build the word.",
+      "x_instructions": "Listen. Build the word you hear.",
+      "x_say": "Listen. Build the word you hear.",
+      "x_say_vi": "Nghe từ rồi ghép các chữ thành từ đó.",
+      "x_interaction": "build",
+      "x_target": null,
+      "x_answer_word": "shop",
+      "x_audio": {
+        "say": "AUD-SY-7f760b404e",
+        "stimulus": [
+          "AUD-WD-shop"
+        ],
+        "explanation": "AUD-SY-ec5cf8fc09",
+        "hint": "AUD-SY-6382cc37f7"
+      },
       "x_decodable_check": {
         "lesson_id": "L02-01",
         "texts": [
@@ -491,8 +594,10 @@
           "p"
         ]
       },
-      "x_asset_refs": [],
-      "x_requires_audio": false,
+      "x_asset_refs": [
+        "AUD-WD-shop"
+      ],
+      "x_requires_audio": true,
       "x_remediation": {
         "lesson_id": "L02-01",
         "block_id": "BL-L02-01-08",
@@ -502,16 +607,16 @@
     {
       "exercise_id": "EX-L02-01-08",
       "type": "ordering",
-      "prompt": "Build the word: chin",
+      "prompt": "Build the word you hear.",
       "options": null,
       "items": [
         {
           "id": "i1",
-          "text": "ch"
+          "text": "n"
         },
         {
           "id": "i2",
-          "text": "n"
+          "text": "ch"
         },
         {
           "id": "i3",
@@ -520,14 +625,14 @@
       ],
       "accepted_answers": null,
       "answer_key": [
-        "i1",
+        "i2",
         "i3",
-        "i2"
+        "i1"
       ],
       "feedback": {
-        "correct": "Yes! The word 'chin' has 3 sounds: ch - i - n.",
+        "correct": "Yes! The word is chin. It has 3 sounds.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "The word 'chin' has 3 sounds: ch - i - n.",
+        "explanation": "The word is chin. It has 3 sounds.",
         "hint": "Say the word slowly. Which sound do you hear first?"
       },
       "scoring": {
@@ -545,13 +650,26 @@
         "phonics.encoding"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L02-01",
       "x_phase": "guided",
       "x_objective_ids": [
         "L02-01.O4"
       ],
-      "x_instructions": "Put the letters in order to build the word.",
+      "x_instructions": "Listen. Build the word you hear.",
+      "x_say": "Listen. Build the word you hear.",
+      "x_say_vi": "Nghe từ rồi ghép các chữ thành từ đó.",
+      "x_interaction": "build",
+      "x_target": null,
+      "x_answer_word": "chin",
+      "x_audio": {
+        "say": "AUD-SY-7f760b404e",
+        "stimulus": [
+          "AUD-WD-chin"
+        ],
+        "explanation": "AUD-SY-97ca020d7d",
+        "hint": "AUD-SY-6382cc37f7"
+      },
       "x_decodable_check": {
         "lesson_id": "L02-01",
         "texts": [
@@ -563,8 +681,10 @@
           "n"
         ]
       },
-      "x_asset_refs": [],
-      "x_requires_audio": false,
+      "x_asset_refs": [
+        "AUD-WD-chin"
+      ],
+      "x_requires_audio": true,
       "x_remediation": {
         "lesson_id": "L02-01",
         "block_id": "BL-L02-01-08",
@@ -574,7 +694,7 @@
     {
       "exercise_id": "EX-L02-01-09",
       "type": "ordering",
-      "prompt": "Build the word: dish",
+      "prompt": "Build the word you hear.",
       "options": null,
       "items": [
         {
@@ -583,23 +703,23 @@
         },
         {
           "id": "i2",
-          "text": "sh"
+          "text": "d"
         },
         {
           "id": "i3",
-          "text": "d"
+          "text": "sh"
         }
       ],
       "accepted_answers": null,
       "answer_key": [
-        "i3",
+        "i2",
         "i1",
-        "i2"
+        "i3"
       ],
       "feedback": {
-        "correct": "Yes! The word 'dish' has 3 sounds: d - i - sh.",
+        "correct": "Yes! The word is dish. It has 3 sounds.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "The word 'dish' has 3 sounds: d - i - sh.",
+        "explanation": "The word is dish. It has 3 sounds.",
         "hint": "Say the word slowly. Which sound do you hear first?"
       },
       "scoring": {
@@ -617,13 +737,26 @@
         "phonics.encoding"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L02-01",
       "x_phase": "guided",
       "x_objective_ids": [
         "L02-01.O4"
       ],
-      "x_instructions": "Put the letters in order to build the word.",
+      "x_instructions": "Listen. Build the word you hear.",
+      "x_say": "Listen. Build the word you hear.",
+      "x_say_vi": "Nghe từ rồi ghép các chữ thành từ đó.",
+      "x_interaction": "build",
+      "x_target": null,
+      "x_answer_word": "dish",
+      "x_audio": {
+        "say": "AUD-SY-7f760b404e",
+        "stimulus": [
+          "AUD-WD-dish"
+        ],
+        "explanation": "AUD-SY-dd16a3fbb8",
+        "hint": "AUD-SY-6382cc37f7"
+      },
       "x_decodable_check": {
         "lesson_id": "L02-01",
         "texts": [
@@ -635,8 +768,10 @@
           "sh"
         ]
       },
-      "x_asset_refs": [],
-      "x_requires_audio": false,
+      "x_asset_refs": [
+        "AUD-WD-dish"
+      ],
+      "x_requires_audio": true,
       "x_remediation": {
         "lesson_id": "L02-01",
         "block_id": "BL-L02-01-08",
@@ -694,13 +829,24 @@
         "reading.sentence"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L02-01",
       "x_phase": "guided",
       "x_objective_ids": [
         "L02-01.O6"
       ],
-      "x_instructions": "Tap the words in order to make a sentence.",
+      "x_instructions": "Put the words in order to make a sentence.",
+      "x_say": "Put the words in order to make a sentence.",
+      "x_say_vi": "Xếp các từ thành một câu.",
+      "x_interaction": "build_sentence",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-522f111237",
+        "stimulus": [],
+        "explanation": "AUD-SY-d359b4f5b0",
+        "hint": "AUD-SY-ad6729fa28"
+      },
       "x_decodable_check": {
         "lesson_id": "L02-01",
         "texts": [
@@ -718,7 +864,7 @@
     {
       "exercise_id": "EX-L02-01-11",
       "type": "single_choice",
-      "prompt": "Which word starts with the sound /ʃ/?",
+      "prompt": "Which word starts with this sound?",
       "options": [
         {
           "id": "o1",
@@ -737,9 +883,9 @@
       "accepted_answers": null,
       "answer_key": "o1",
       "feedback": {
-        "correct": "Yes! 'shed' begins with sh, which says /ʃ/.",
+        "correct": "Yes! Shed starts with sh.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "'shed' begins with sh, which says /ʃ/.",
+        "explanation": "Shed starts with sh.",
         "hint": "Sound out each word."
       },
       "scoring": {
@@ -754,16 +900,30 @@
       },
       "skill_tags": [
         "phonics.gpc",
-        "decoding.word_reading"
+        "decoding.word_reading",
+        "phonemic.awareness"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L02-01",
       "x_phase": "independent",
       "x_objective_ids": [
         "L02-01.O3"
       ],
       "x_instructions": "Read each word. Tap the right word.",
+      "x_say": "Which word starts with this sound?",
+      "x_say_vi": "Từ nào bắt đầu bằng âm này?",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-1f72038d73",
+        "stimulus": [
+          "AUD-PH-sh"
+        ],
+        "explanation": "AUD-SY-9d771552e9",
+        "hint": "AUD-SY-e15f08ba4a"
+      },
       "x_decodable_check": {
         "lesson_id": "L02-01",
         "texts": [
@@ -772,8 +932,10 @@
           "red"
         ]
       },
-      "x_asset_refs": [],
-      "x_requires_audio": false,
+      "x_asset_refs": [
+        "AUD-PH-sh"
+      ],
+      "x_requires_audio": true,
       "x_remediation": {
         "lesson_id": "L02-01",
         "block_id": "BL-L02-01-08",
@@ -790,7 +952,7 @@
     {
       "exercise_id": "EX-L02-01-12",
       "type": "single_choice",
-      "prompt": "Which word ends with the sound /ʃ/?",
+      "prompt": "Which word ends with this sound?",
       "options": [
         {
           "id": "o1",
@@ -809,9 +971,9 @@
       "accepted_answers": null,
       "answer_key": "o2",
       "feedback": {
-        "correct": "Yes! 'dish' ends with sh, which says /ʃ/.",
+        "correct": "Yes! Dish ends with sh.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "'dish' ends with sh, which says /ʃ/.",
+        "explanation": "Dish ends with sh.",
         "hint": "Sound out each word."
       },
       "scoring": {
@@ -826,16 +988,30 @@
       },
       "skill_tags": [
         "phonics.gpc",
-        "decoding.word_reading"
+        "decoding.word_reading",
+        "phonemic.awareness"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L02-01",
       "x_phase": "independent",
       "x_objective_ids": [
         "L02-01.O3"
       ],
       "x_instructions": "Read each word. Tap the right word.",
+      "x_say": "Which word ends with this sound?",
+      "x_say_vi": "Từ nào kết thúc bằng âm này?",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-b914c57a9a",
+        "stimulus": [
+          "AUD-PH-sh"
+        ],
+        "explanation": "AUD-SY-1b88894eaf",
+        "hint": "AUD-SY-e15f08ba4a"
+      },
       "x_decodable_check": {
         "lesson_id": "L02-01",
         "texts": [
@@ -844,8 +1020,10 @@
           "did"
         ]
       },
-      "x_asset_refs": [],
-      "x_requires_audio": false,
+      "x_asset_refs": [
+        "AUD-PH-sh"
+      ],
+      "x_requires_audio": true,
       "x_remediation": {
         "lesson_id": "L02-01",
         "block_id": "BL-L02-01-08",
@@ -862,7 +1040,7 @@
     {
       "exercise_id": "EX-L02-01-13",
       "type": "single_choice",
-      "prompt": "Which word rhymes with chip?",
+      "prompt": "Which word rhymes with this word?",
       "options": [
         {
           "id": "o1",
@@ -881,10 +1059,10 @@
       "accepted_answers": null,
       "answer_key": "o3",
       "feedback": {
-        "correct": "Yes! 'ship' and 'chip' end with the same sounds (i-p).",
+        "correct": "Yes! chip and ship end with the same sounds.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "'ship' and 'chip' end with the same sounds (i-p).",
-        "hint": "Sound out each word."
+        "explanation": "chip and ship end with the same sounds.",
+        "hint": "Read each word. Listen to the end of the word."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -898,16 +1076,33 @@
       },
       "skill_tags": [
         "phonics.gpc",
-        "decoding.word_reading"
+        "decoding.word_reading",
+        "phonemic.awareness"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L02-01",
       "x_phase": "independent",
       "x_objective_ids": [
         "L02-01.O3"
       ],
       "x_instructions": "Read each word. Tap the right word.",
+      "x_say": "Which word rhymes with this word?",
+      "x_say_vi": "Từ nào cùng vần với từ này?",
+      "x_interaction": "pick",
+      "x_target": {
+        "kind": "word",
+        "text": "chip"
+      },
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-b168c97547",
+        "stimulus": [
+          "AUD-WD-chip"
+        ],
+        "explanation": "AUD-SY-f6fdbd6f7c",
+        "hint": "AUD-SY-872f730f70"
+      },
       "x_decodable_check": {
         "lesson_id": "L02-01",
         "texts": [
@@ -917,8 +1112,10 @@
           "chip"
         ]
       },
-      "x_asset_refs": [],
-      "x_requires_audio": false,
+      "x_asset_refs": [
+        "AUD-WD-chip"
+      ],
+      "x_requires_audio": true,
       "x_remediation": {
         "lesson_id": "L02-01",
         "block_id": "BL-L02-01-08",
@@ -935,7 +1132,7 @@
     {
       "exercise_id": "EX-L02-01-14",
       "type": "multiple_select",
-      "prompt": "Tap ALL the words that have the letters sh.",
+      "prompt": "Tap ALL the words that have these letters.",
       "options": [
         {
           "id": "o1",
@@ -961,9 +1158,9 @@
         "o3"
       ],
       "feedback": {
-        "correct": "Yes! 'fish' has the letters sh; 'shop' has the letters sh.",
+        "correct": "Yes! Fish has the letters sh. shop has the letters sh.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "'fish' has the letters sh; 'shop' has the letters sh.",
+        "explanation": "Fish has the letters sh. shop has the letters sh.",
         "hint": "Sound out each word."
       },
       "scoring": {
@@ -981,13 +1178,27 @@
         "decoding.word_reading"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L02-01",
       "x_phase": "independent",
       "x_objective_ids": [
         "L02-01.O3"
       ],
       "x_instructions": "Read each word. Tap ALL the right words.",
+      "x_say": "Tap ALL the words that have these letters.",
+      "x_say_vi": "Chạm vào TẤT CẢ các từ có các chữ này.",
+      "x_interaction": "pick_many",
+      "x_target": {
+        "kind": "grapheme",
+        "text": "sh"
+      },
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-5b33ee16c1",
+        "stimulus": [],
+        "explanation": "AUD-SY-d29e146321",
+        "hint": "AUD-SY-e15f08ba4a"
+      },
       "x_decodable_check": {
         "lesson_id": "L02-01",
         "texts": [
@@ -1035,9 +1246,9 @@
       "accepted_answers": null,
       "answer_key": "o1",
       "feedback": {
-        "correct": "Yes! You can go to a shop. You cannot go to a chop or a shut.",
+        "correct": "Yes! You can go to a shop.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "You can go to a shop. You cannot go to a chop or a shut.",
+        "explanation": "You can go to a shop.",
         "hint": "Read the sentence with each word. Which one makes sense?"
       },
       "scoring": {
@@ -1055,7 +1266,7 @@
         "comprehension.vocabulary"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L02-01",
       "x_phase": "independent",
       "x_objective_ids": [
@@ -1063,6 +1274,20 @@
         "L02-01.O5"
       ],
       "x_instructions": "Read the sentence. Tap the word that fits.",
+      "x_say": "Read the sentence. Tap the word that fits.",
+      "x_say_vi": "Đọc câu. Chạm vào từ điền vào cho hợp nghĩa.",
+      "x_interaction": "pick",
+      "x_target": {
+        "kind": "line",
+        "text": "Chad and Mom go to the ___."
+      },
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-514b16d713",
+        "stimulus": [],
+        "explanation": "AUD-SY-448690634b",
+        "hint": "AUD-SY-a4e8d6cbe7"
+      },
       "x_decodable_check": {
         "lesson_id": "L02-01",
         "texts": [
@@ -1101,9 +1326,9 @@
       "accepted_answers": null,
       "answer_key": "o2",
       "feedback": {
-        "correct": "Yes! A fish can be in a dish. It cannot be in a dash or a dip.",
+        "correct": "Yes! A fish can be in a dish.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "A fish can be in a dish. It cannot be in a dash or a dip.",
+        "explanation": "A fish can be in a dish.",
         "hint": "Read the sentence with each word. Which one makes sense?"
       },
       "scoring": {
@@ -1121,7 +1346,7 @@
         "comprehension.vocabulary"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L02-01",
       "x_phase": "independent",
       "x_objective_ids": [
@@ -1129,6 +1354,20 @@
         "L02-01.O5"
       ],
       "x_instructions": "Read the sentence. Tap the word that fits.",
+      "x_say": "Read the sentence. Tap the word that fits.",
+      "x_say_vi": "Đọc câu. Chạm vào từ điền vào cho hợp nghĩa.",
+      "x_interaction": "pick",
+      "x_target": {
+        "kind": "line",
+        "text": "The fish is in the ___."
+      },
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-514b16d713",
+        "stimulus": [],
+        "explanation": "AUD-SY-a9b1da2b82",
+        "hint": "AUD-SY-a4e8d6cbe7"
+      },
       "x_decodable_check": {
         "lesson_id": "L02-01",
         "texts": [
@@ -1167,9 +1406,9 @@
       "accepted_answers": null,
       "answer_key": "o1",
       "feedback": {
-        "correct": "Yes! You heard 'chop'. Say each sound in your head and check each letter.",
+        "correct": "Yes! You heard chop. Look at each letter and say its sound.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "You heard 'chop'. Say each sound in your head and check each letter.",
+        "explanation": "You heard chop. Look at each letter and say its sound.",
         "hint": "Sound out each word and compare."
       },
       "scoring": {
@@ -1187,13 +1426,26 @@
         "phonemic.awareness"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L02-01",
       "x_phase": "independent",
       "x_objective_ids": [
         "L02-01.O3"
       ],
       "x_instructions": "Listen. Tap the word you hear.",
+      "x_say": "Listen. Tap the word you hear.",
+      "x_say_vi": "Nghe rồi chạm vào từ con nghe được.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": "chop",
+      "x_audio": {
+        "say": "AUD-SY-3848342fc9",
+        "stimulus": [
+          "AUD-WD-chop"
+        ],
+        "explanation": "AUD-SY-43c6b35529",
+        "hint": "AUD-SY-860e3598a2"
+      },
       "x_decodable_check": {
         "lesson_id": "L02-01",
         "texts": [
@@ -1234,9 +1486,9 @@
       "accepted_answers": null,
       "answer_key": "o3",
       "feedback": {
-        "correct": "Yes! 'she' is a tricky word: learn it by heart.",
+        "correct": "Yes! You heard she. It is a tricky word: learn it by heart.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "'she' is a tricky word: learn it by heart."
+        "explanation": "You heard she. It is a tricky word: learn it by heart."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -1252,13 +1504,26 @@
         "decoding.tricky_words"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L02-01",
       "x_phase": "independent",
       "x_objective_ids": [
         "L02-01.O5"
       ],
       "x_instructions": "Listen. Tap the word you hear.",
+      "x_say": "Listen. Tap the word you hear.",
+      "x_say_vi": "Nghe rồi chạm vào từ con nghe được.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": "she",
+      "x_audio": {
+        "say": "AUD-SY-3848342fc9",
+        "stimulus": [
+          "AUD-WD-she"
+        ],
+        "explanation": "AUD-SY-b03e997aaf",
+        "hint": null
+      },
       "x_decodable_check": {
         "lesson_id": "L02-01",
         "texts": [
@@ -1280,7 +1545,7 @@
     {
       "exercise_id": "EX-L02-01-19",
       "type": "fill_in",
-      "prompt": "Type the word.",
+      "prompt": "Spell the word.",
       "options": null,
       "items": null,
       "accepted_answers": [
@@ -1288,10 +1553,10 @@
       ],
       "answer_key": "fish",
       "feedback": {
-        "correct": "Yes! The word is 'fish': f - i - sh. One code for each sound.",
+        "correct": "Yes! The word is fish.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "The word is 'fish': f - i - sh. One code for each sound.",
-        "hint": "Say the word, say each sound, then write a letter for each sound."
+        "explanation": "The word is fish.",
+        "hint": "Say the word. Say each sound. Then choose a letter for each sound."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -1308,13 +1573,26 @@
         "writing.spelling"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L02-01",
       "x_phase": "independent",
       "x_objective_ids": [
         "L02-01.O4"
       ],
-      "x_instructions": "Listen. Type the word you hear.",
+      "x_instructions": "Listen. Spell the word you hear.",
+      "x_say": "Listen. Spell the word you hear.",
+      "x_say_vi": "Nghe rồi đánh vần từ con nghe được.",
+      "x_interaction": "spell",
+      "x_target": null,
+      "x_answer_word": "fish",
+      "x_audio": {
+        "say": "AUD-SY-1a46b00516",
+        "stimulus": [
+          "AUD-WD-fish"
+        ],
+        "explanation": "AUD-SY-6512b20a7b",
+        "hint": "AUD-SY-ebec8d3284"
+      },
       "x_decodable_check": {
         "lesson_id": "L02-01",
         "texts": [
@@ -1330,13 +1608,13 @@
         "block_id": "BL-L02-01-08",
         "note": "Encoding practice"
       },
-      "x_case_sensitive": true,
+      "x_case_sensitive": false,
       "x_trim_whitespace": true
     },
     {
       "exercise_id": "EX-L02-01-20",
       "type": "fill_in",
-      "prompt": "Type the sentence.",
+      "prompt": "Write the sentence.",
       "options": null,
       "items": null,
       "accepted_answers": [
@@ -1364,13 +1642,26 @@
         "writing.sentence"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L02-01",
       "x_phase": "independent",
       "x_objective_ids": [
         "L02-01.O6"
       ],
-      "x_instructions": "Listen. Type the sentence you hear. Start with a capital letter and end with a mark.",
+      "x_instructions": "Listen. Write the sentence you hear. Start with a capital letter and end with a mark.",
+      "x_say": "Listen. Write the sentence you hear. Start with a capital letter and end with a mark.",
+      "x_say_vi": "Nghe rồi viết câu con nghe được. Đầu câu viết hoa, cuối câu có dấu.",
+      "x_interaction": "write_sentence",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-7a2782db91",
+        "stimulus": [
+          "AUD-SN-she-got-a-fish"
+        ],
+        "explanation": "AUD-SY-d359b4f5b0",
+        "hint": "AUD-SY-5eb75fba4e"
+      },
       "x_decodable_check": {
         "lesson_id": "L02-01",
         "texts": [
@@ -1378,7 +1669,7 @@
         ]
       },
       "x_asset_refs": [
-        "AUD-SN-L02-01-01"
+        "AUD-SN-she-got-a-fish"
       ],
       "x_requires_audio": true,
       "x_remediation": {
@@ -1386,7 +1677,7 @@
         "block_id": "BL-L02-01-06",
         "note": "Sentence dictation"
       },
-      "x_case_sensitive": true,
+      "x_case_sensitive": false,
       "x_trim_whitespace": true
     },
     {
@@ -1398,6 +1689,7 @@
         {
           "question_id": "q1",
           "prompt": "Who got a pet fish?",
+          "x_prompt_vi": "Ai có con cá cảnh?",
           "options": [
             {
               "id": "o1",
@@ -1412,11 +1704,16 @@
               "text": "Chad"
             }
           ],
-          "feedback": "The story says Chad got a pet fish."
+          "feedback": "The story says Chad got a pet fish.",
+          "x_audio": {
+            "say": "AUD-SY-5b020bbac6",
+            "explanation": "AUD-SY-fe79203fa4"
+          }
         },
         {
           "question_id": "q2",
           "prompt": "What did Mom get?",
+          "x_prompt_vi": "Mẹ có gì?",
           "options": [
             {
               "id": "o1",
@@ -1431,52 +1728,66 @@
               "text": "a big ship"
             }
           ],
-          "feedback": "The story says Mom got a big dish."
+          "feedback": "The story says Mom got a big dish.",
+          "x_audio": {
+            "say": "AUD-SY-bdbfc56da7",
+            "explanation": "AUD-SY-2facc7b03e"
+          }
         },
         {
           "question_id": "q3",
-          "prompt": "Where is the fish at the end?",
+          "prompt": "Where did Mom get the fish?",
+          "x_prompt_vi": "Mẹ cho con cá vào đâu?",
           "options": [
             {
               "id": "o1",
-              "text": "in the dish"
-            },
-            {
-              "id": "o2",
               "text": "in the shed"
             },
             {
+              "id": "o2",
+              "text": "in the dish"
+            },
+            {
               "id": "o3",
-              "text": "in the van"
+              "text": "in the mud"
             }
           ],
-          "feedback": "The story says she got the fish in the dish."
+          "feedback": "The story says she got the fish in the dish.",
+          "x_audio": {
+            "say": "AUD-SY-9ec80bec61",
+            "explanation": "AUD-SY-78f56fe928"
+          }
         },
         {
           "question_id": "q4",
-          "prompt": "Who did chat and chat?",
+          "prompt": "Who had a chat?",
+          "x_prompt_vi": "Ai trò chuyện với nhau?",
           "options": [
             {
               "id": "o1",
-              "text": "Mom"
+              "text": "Mom and Dad"
             },
             {
               "id": "o2",
-              "text": "Chad"
+              "text": "Chad and Mom"
             },
             {
               "id": "o3",
-              "text": "the fish"
+              "text": "Chad and the fish"
             }
           ],
-          "feedback": "The last sentence says Chad did chat and chat."
+          "feedback": "The last sentence says Chad and Mom had a chat.",
+          "x_audio": {
+            "say": "AUD-SY-bfc02b0e65",
+            "explanation": "AUD-SY-bcc0c93f23"
+          }
         }
       ],
       "accepted_answers": null,
       "answer_key": {
         "q1": "o3",
         "q2": "o2",
-        "q3": "o1",
+        "q3": "o2",
         "q4": "o2"
       },
       "feedback": {
@@ -1499,13 +1810,24 @@
         "comprehension.literal"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L02-01",
       "x_phase": "reading",
       "x_objective_ids": [
         "L02-01.O5"
       ],
       "x_instructions": "Read the story. Tap the answers.",
+      "x_say": "Read the text first. Then listen to each question.",
+      "x_say_vi": "Đọc bài trước, rồi nghe từng câu hỏi.",
+      "x_interaction": "passage",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-9982e9eb78",
+        "stimulus": [],
+        "explanation": "AUD-SY-ec5ba9d0ce",
+        "hint": null
+      },
       "x_decodable_check": {
         "lesson_id": "L02-01",
         "texts": []
@@ -1522,9 +1844,22 @@
     {
       "exercise_id": "EX-L02-01-22",
       "type": "short_written_response",
-      "prompt": "Write these words: ship, chip, dish.",
+      "prompt": "Listen and write. There are 3 words.",
       "options": null,
-      "items": null,
+      "items": [
+        {
+          "text": "ship",
+          "audio": "AUD-WD-ship"
+        },
+        {
+          "text": "chip",
+          "audio": "AUD-WD-chip"
+        },
+        {
+          "text": "dish",
+          "audio": "AUD-WD-dish"
+        }
+      ],
       "accepted_answers": null,
       "answer_key": {
         "type": "rubric",
@@ -1551,13 +1886,28 @@
         "phonics.encoding"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L02-01",
       "x_phase": "writing",
       "x_objective_ids": [
         "L02-01.O6"
       ],
-      "x_instructions": "Do this on paper. Listen to each word, then write it. Check with the list.",
+      "x_instructions": "Listen to each word. Then write it.",
+      "x_say": "Listen to each word. Then write it.",
+      "x_say_vi": "Nghe từng từ rồi viết.",
+      "x_interaction": "write",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-22239fbfd7",
+        "stimulus": [
+          "AUD-WD-ship",
+          "AUD-WD-chip",
+          "AUD-WD-dish"
+        ],
+        "explanation": null,
+        "hint": null
+      },
       "x_decodable_check": {
         "lesson_id": "L02-01",
         "texts": [
@@ -1571,7 +1921,7 @@
         "AUD-WD-chip",
         "AUD-WD-dish"
       ],
-      "x_requires_audio": false,
+      "x_requires_audio": true,
       "x_remediation": {
         "lesson_id": "L02-01",
         "block_id": "BL-L02-01-08",
@@ -1587,14 +1937,21 @@
       ],
       "x_correction_guidance": "Say the word slowly, tap one finger per sound, then write one letter (or digraph) for each tap.",
       "x_response_mode": "on_paper_then_self_check",
-      "x_engine_note": "short_written_response is NOT implemented by the app under default B1"
+      "x_write_mode": "dictate_words",
+      "x_word_bank": null,
+      "x_engine_note": "recorded as an attempt without right/wrong or score; checked by an adult or by the learner with the rubric"
     },
     {
       "exercise_id": "EX-L02-01-23",
       "type": "short_written_response",
-      "prompt": "Write this sentence: She got a fish.",
+      "prompt": "Listen and write the sentence. It has 4 words.",
       "options": null,
-      "items": null,
+      "items": [
+        {
+          "text": "She got a fish.",
+          "audio": "AUD-SN-she-got-a-fish"
+        }
+      ],
       "accepted_answers": null,
       "answer_key": {
         "type": "rubric",
@@ -1621,21 +1978,36 @@
         "writing.sentence"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L02-01",
       "x_phase": "writing",
       "x_objective_ids": [
         "L02-01.O6"
       ],
-      "x_instructions": "Do this on paper. Listen to the sentence, then write it. Check with the list.",
+      "x_instructions": "Listen to the sentence. Then write it.",
+      "x_say": "Listen to the sentence. Then write it.",
+      "x_say_vi": "Nghe câu rồi viết.",
+      "x_interaction": "write",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-cd4ffc06a3",
+        "stimulus": [
+          "AUD-SN-she-got-a-fish"
+        ],
+        "explanation": null,
+        "hint": null
+      },
       "x_decodable_check": {
         "lesson_id": "L02-01",
         "texts": [
           "She got a fish."
         ]
       },
-      "x_asset_refs": [],
-      "x_requires_audio": false,
+      "x_asset_refs": [
+        "AUD-SN-she-got-a-fish"
+      ],
+      "x_requires_audio": true,
       "x_remediation": {
         "lesson_id": "L02-01",
         "block_id": "BL-L02-01-06",
@@ -1651,12 +2023,17 @@
       ],
       "x_correction_guidance": "Say the sentence, count the words on your fingers, then write one word at a time with a finger space between words.",
       "x_response_mode": "on_paper_then_self_check",
-      "x_engine_note": "short_written_response is NOT implemented by the app under default B1"
+      "x_write_mode": "dictate_sentence",
+      "x_word_bank": null,
+      "x_engine_note": "recorded as an attempt without right/wrong or score; checked by an adult or by the learner with the rubric",
+      "x_capital_models": [
+        "S"
+      ]
     },
     {
       "exercise_id": "EX-L02-01-24",
       "type": "listen_and_select",
-      "prompt": "Which letter makes this sound?",
+      "prompt": "Which letters make this sound?",
       "options": [
         {
           "id": "o1",
@@ -1675,9 +2052,9 @@
       "accepted_answers": null,
       "answer_key": "o3",
       "feedback": {
-        "correct": "Yes! The letter ch makes the sound /tʃ/, as in 'chip'.",
+        "correct": "Yes! The letters ch make this sound, as in chip.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "The letter ch makes the sound /tʃ/, as in 'chip'.",
+        "explanation": "The letters ch make this sound, as in chip.",
         "hint": "Say the sound yourself, then look at each letter."
       },
       "scoring": {
@@ -1694,13 +2071,26 @@
         "phonics.gpc"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L02-01",
       "x_phase": "assessment",
       "x_objective_ids": [
         "L02-01.O2"
       ],
-      "x_instructions": "Listen. Tap the letter that makes this sound.",
+      "x_instructions": "Listen. Tap the letters that make this sound.",
+      "x_say": "Listen. Tap the letters that make this sound.",
+      "x_say_vi": "Nghe âm rồi chạm vào chữ (hoặc cặp chữ) đọc ra âm đó.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": "chip",
+      "x_audio": {
+        "say": "AUD-SY-856fc68491",
+        "stimulus": [
+          "AUD-PH-ch"
+        ],
+        "explanation": "AUD-SY-4632a05b8e",
+        "hint": "AUD-SY-ffacdfeac6"
+      },
       "x_decodable_check": {
         "lesson_id": "L02-01",
         "texts": [],
@@ -1742,9 +2132,9 @@
       "accepted_answers": null,
       "answer_key": "o1",
       "feedback": {
-        "correct": "Yes! You heard 'chin'. Say each sound in your head and check each letter.",
+        "correct": "Yes! You heard chin. Look at each letter and say its sound.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "You heard 'chin'. Say each sound in your head and check each letter.",
+        "explanation": "You heard chin. Look at each letter and say its sound.",
         "hint": "Sound out each word and compare."
       },
       "scoring": {
@@ -1762,13 +2152,26 @@
         "phonemic.awareness"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L02-01",
       "x_phase": "assessment",
       "x_objective_ids": [
         "L02-01.O3"
       ],
       "x_instructions": "Listen. Tap the word you hear.",
+      "x_say": "Listen. Tap the word you hear.",
+      "x_say_vi": "Nghe rồi chạm vào từ con nghe được.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": "chin",
+      "x_audio": {
+        "say": "AUD-SY-3848342fc9",
+        "stimulus": [
+          "AUD-WD-chin"
+        ],
+        "explanation": "AUD-SY-ac179c36b1",
+        "hint": "AUD-SY-860e3598a2"
+      },
       "x_decodable_check": {
         "lesson_id": "L02-01",
         "texts": [
@@ -1790,7 +2193,7 @@
     {
       "exercise_id": "EX-L02-01-26",
       "type": "single_choice",
-      "prompt": "Which word starts with the sound /tʃ/?",
+      "prompt": "Which word starts with this sound?",
       "options": [
         {
           "id": "o1",
@@ -1809,9 +2212,9 @@
       "accepted_answers": null,
       "answer_key": "o1",
       "feedback": {
-        "correct": "Yes! 'chop' begins with ch, which says /tʃ/.",
+        "correct": "Yes! Chop starts with ch.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "'chop' begins with ch, which says /tʃ/.",
+        "explanation": "Chop starts with ch.",
         "hint": "Sound out each word."
       },
       "scoring": {
@@ -1826,16 +2229,30 @@
       },
       "skill_tags": [
         "phonics.gpc",
-        "decoding.word_reading"
+        "decoding.word_reading",
+        "phonemic.awareness"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L02-01",
       "x_phase": "assessment",
       "x_objective_ids": [
         "L02-01.O3"
       ],
       "x_instructions": "Read each word. Tap the right word.",
+      "x_say": "Which word starts with this sound?",
+      "x_say_vi": "Từ nào bắt đầu bằng âm này?",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-1f72038d73",
+        "stimulus": [
+          "AUD-PH-ch"
+        ],
+        "explanation": "AUD-SY-682cf4ee4d",
+        "hint": "AUD-SY-e15f08ba4a"
+      },
       "x_decodable_check": {
         "lesson_id": "L02-01",
         "texts": [
@@ -1844,8 +2261,10 @@
           "top"
         ]
       },
-      "x_asset_refs": [],
-      "x_requires_audio": false,
+      "x_asset_refs": [
+        "AUD-PH-ch"
+      ],
+      "x_requires_audio": true,
       "x_remediation": {
         "lesson_id": "L02-01",
         "block_id": "BL-L02-01-08",
@@ -1862,7 +2281,7 @@
     {
       "exercise_id": "EX-L02-01-27",
       "type": "fill_in",
-      "prompt": "Type the word.",
+      "prompt": "Spell the word.",
       "options": null,
       "items": null,
       "accepted_answers": [
@@ -1870,10 +2289,10 @@
       ],
       "answer_key": "rush",
       "feedback": {
-        "correct": "Yes! The word is 'rush': r - u - sh. One code for each sound.",
+        "correct": "Yes! The word is rush.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "The word is 'rush': r - u - sh. One code for each sound.",
-        "hint": "Say the word, say each sound, then write a letter for each sound."
+        "explanation": "The word is rush.",
+        "hint": "Say the word. Say each sound. Then choose a letter for each sound."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -1890,13 +2309,26 @@
         "writing.spelling"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L02-01",
       "x_phase": "assessment",
       "x_objective_ids": [
         "L02-01.O4"
       ],
-      "x_instructions": "Listen. Type the word you hear.",
+      "x_instructions": "Listen. Spell the word you hear.",
+      "x_say": "Listen. Spell the word you hear.",
+      "x_say_vi": "Nghe rồi đánh vần từ con nghe được.",
+      "x_interaction": "spell",
+      "x_target": null,
+      "x_answer_word": "rush",
+      "x_audio": {
+        "say": "AUD-SY-1a46b00516",
+        "stimulus": [
+          "AUD-WD-rush"
+        ],
+        "explanation": "AUD-SY-42ddeb0ba2",
+        "hint": "AUD-SY-ebec8d3284"
+      },
       "x_decodable_check": {
         "lesson_id": "L02-01",
         "texts": [
@@ -1912,13 +2344,13 @@
         "block_id": "BL-L02-01-08",
         "note": "Encoding practice"
       },
-      "x_case_sensitive": true,
+      "x_case_sensitive": false,
       "x_trim_whitespace": true
     },
     {
       "exercise_id": "EX-L02-01-28",
       "type": "single_choice",
-      "prompt": "How many sounds are in the word: chop",
+      "prompt": "How many sounds are in this word?",
       "options": [
         {
           "id": "o1",
@@ -1937,10 +2369,10 @@
       "accepted_answers": null,
       "answer_key": "o2",
       "feedback": {
-        "correct": "Yes! 'chop' has 3 sounds: ch - o - p. A digraph is ONE sound.",
+        "correct": "Yes! The word chop has three sounds. Two letters can make one sound.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "'chop' has 3 sounds: ch - o - p. A digraph is ONE sound.",
-        "hint": "Tap one finger for each sound. Two letters that make one sound are ONE tap."
+        "explanation": "The word chop has three sounds. Two letters can make one sound.",
+        "hint": "Tap one finger for each sound. Two letters that make one sound are one tap."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -1956,21 +2388,39 @@
         "phonics.segmenting"
       ],
       "status": "draft",
-      "content_version": "0.1.0-draft",
+      "content_version": "0.2.0-draft",
       "x_lesson_id": "L02-01",
       "x_phase": "assessment",
       "x_objective_ids": [
         "L02-01.O4"
       ],
-      "x_instructions": "Tap one answer.",
+      "x_instructions": "Count the sounds in this word.",
+      "x_say": "How many sounds are in this word?",
+      "x_say_vi": "Từ này có mấy âm?",
+      "x_interaction": "count_sounds",
+      "x_target": {
+        "kind": "word",
+        "text": "chop"
+      },
+      "x_answer_word": "chop",
+      "x_audio": {
+        "say": "AUD-SY-e37d0f45e7",
+        "stimulus": [
+          "AUD-WD-chop"
+        ],
+        "explanation": "AUD-SY-d0190d0bf1",
+        "hint": "AUD-SY-98962503ab"
+      },
       "x_decodable_check": {
         "lesson_id": "L02-01",
         "texts": [
           "chop"
         ]
       },
-      "x_asset_refs": [],
-      "x_requires_audio": false,
+      "x_asset_refs": [
+        "AUD-WD-chop"
+      ],
+      "x_requires_audio": true,
       "x_remediation": {
         "lesson_id": "L02-01",
         "block_id": "BL-L02-01-03",

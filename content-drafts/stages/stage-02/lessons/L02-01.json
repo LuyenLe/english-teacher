@@ -6,31 +6,38 @@
   "objectives": [
     {
       "objective_id": "L02-01.O1",
-      "text": "Know that sh and ch are two letters that make ONE sound: /ʃ/ and /tʃ/."
+      "text": "Know that sh and ch are two letters that make ONE sound.",
+      "x_text_vi": "Biết sh và ch là hai chữ đọc thành MỘT âm."
     },
     {
       "objective_id": "L02-01.O2",
-      "text": "Choose the digraph that makes a sound you hear."
+      "text": "Choose the digraph that makes a sound you hear.",
+      "x_text_vi": "Nghe âm và chọn đúng cặp chữ."
     },
     {
       "objective_id": "L02-01.O3",
-      "text": "Read CVC words that contain sh or ch."
+      "text": "Read CVC words that contain sh or ch.",
+      "x_text_vi": "Đọc từ ngắn có sh hoặc ch."
     },
     {
       "objective_id": "L02-01.O4",
-      "text": "Count the sounds in words with a digraph and spell them."
+      "text": "Count the sounds in words with a digraph and spell them.",
+      "x_text_vi": "Đếm số âm trong từ có cặp chữ và đánh vần."
     },
     {
       "objective_id": "L02-01.O5",
-      "text": "Read the tricky word 'she' and a six-sentence story."
+      "text": "Read the tricky word 'she' and a six-sentence story.",
+      "x_text_vi": "Đọc từ đặc biệt 'she' và truyện sáu câu."
     },
     {
       "objective_id": "L02-01.O6",
-      "text": "Write words with sh and ch and a dictated sentence."
+      "text": "Write words with sh and ch and a dictated sentence.",
+      "x_text_vi": "Viết từ có sh, ch và nghe viết một câu."
     }
   ],
+  "x_title_vi": "Hai chữ, một âm: sh và ch",
   "status": "draft",
-  "content_version": "0.1.0-draft",
+  "content_version": "0.2.0-draft",
   "prerequisites": [
     "L01-07"
   ],
@@ -39,12 +46,20 @@
       "block_id": "BL-L02-01-01",
       "type": "intro",
       "order": 1,
-      "body": "Sometimes two letters work together to make ONE sound. Today: sh and ch.",
+      "body": "Today you will learn two pairs of letters. Each pair makes one sound.",
       "examples": [],
       "asset_refs": [],
       "metadata": {
         "title": "What you will learn",
-        "x_phase": "intro"
+        "title_vi": "Hôm nay học gì",
+        "x_phase": "intro",
+        "say": {
+          "text": "Today you will learn two pairs of letters. Each pair makes one sound.",
+          "vi": "Hôm nay con học hai cặp chữ. Mỗi cặp đọc thành một âm.",
+          "audio": "AUD-SY-598d64a615"
+        },
+        "play": [],
+        "view": "intro"
       }
     },
     {
@@ -56,6 +71,7 @@
       "asset_refs": [],
       "metadata": {
         "title": "Warm-up",
+        "title_vi": "Khởi động: ôn bài cũ",
         "x_phase": "review",
         "exercise_ids": [
           "EX-L02-01-01",
@@ -67,77 +83,177 @@
       "block_id": "BL-L02-01-03",
       "type": "explanation",
       "order": 3,
-      "body": "A digraph is two letters that make one sound. We draw a line under the two letters, a 'sound button'. In the word 'ship' there are four letters but only THREE sounds: sh - i - p.",
+      "body": "Sometimes two letters stand together and make one sound. In ship there are four letters but only three sounds.",
       "examples": [
-        "ship = sh - i - p (3 sounds)",
-        "chip = ch - i - p (3 sounds)"
+        "ship",
+        "chip"
       ],
-      "asset_refs": [],
+      "asset_refs": [
+        "AUD-PH-sh",
+        "AUD-PH-i",
+        "AUD-PH-p",
+        "AUD-WD-ship"
+      ],
       "metadata": {
-        "title": "Digraphs: two letters, one sound",
-        "x_phase": "teach"
+        "title": "Two letters, one sound",
+        "title_vi": "Hai chữ, một âm",
+        "x_phase": "teach",
+        "words": [
+          {
+            "word": "ship",
+            "graphemes": [
+              "sh",
+              "i",
+              "p"
+            ]
+          },
+          {
+            "word": "chip",
+            "graphemes": [
+              "ch",
+              "i",
+              "p"
+            ]
+          }
+        ],
+        "say": {
+          "text": "Sometimes two letters stand together and make one sound. In ship there are four letters but only three sounds.",
+          "vi": "Có khi hai chữ đứng cạnh nhau và chỉ đọc một âm. Từ ship có bốn chữ nhưng chỉ có ba âm.",
+          "audio": "AUD-SY-89a7a57489"
+        },
+        "play": [
+          "AUD-WD-ship"
+        ],
+        "view": "digraph",
+        "adult": {
+          "en": "Put one finger under sh: two letters, one tap, one sound. Then tap i and p.",
+          "vi": "Đặt một ngón tay dưới sh: hai chữ, một lần chạm, một âm. Rồi chạm i và p."
+        }
       }
     },
     {
       "block_id": "BL-L02-01-04",
       "type": "explanation",
       "order": 4,
-      "body": "The letters sh make the sound /ʃ/, as in the word 'ship'. How to say it: Lips pushed forward, teeth close, air flows. No voice. Can be held: shhh.",
+      "body": "Two letters, one sound. The letters sh make this sound. Listen. You can hear it in the word ship.",
       "examples": [
         "ship"
       ],
       "asset_refs": [
         "AUD-PH-sh",
+        "AUD-WD-ship",
         "IMG-MOUTH-sh"
       ],
       "metadata": {
-        "title": "New code: sh says /ʃ/",
+        "title": "New sound: sh",
+        "title_vi": "Âm mới: sh",
         "x_phase": "teach",
-        "x_gpc": "sh->/ʃ/"
+        "x_gpc": "sh->/ʃ/",
+        "grapheme": "sh",
+        "keyword": "ship",
+        "position": "start",
+        "position_index": 0,
+        "say": {
+          "text": "Two letters, one sound. The letters sh make this sound. Listen.",
+          "vi": "Hai chữ, một âm. sh đọc là âm này. Nghe nhé.",
+          "audio": "AUD-SY-dc674e9478"
+        },
+        "play": [
+          "AUD-PH-sh",
+          "AUD-WD-ship"
+        ],
+        "view": "sound",
+        "adult": {
+          "en": "Lips pushed forward, teeth close, air flows. No voice. Can be held: shhh.",
+          "vi": "Chu môi, răng gần khép, hơi thổi ra. Không rung cổ họng. Kéo dài được: shhh."
+        }
       }
     },
     {
       "block_id": "BL-L02-01-05",
       "type": "explanation",
       "order": 5,
-      "body": "The letters ch make the sound /tʃ/, as in the word 'chip'. How to say it: Tongue touches the roof then releases with a hiss: /t/ + /ʃ/ said as one quick sound. No voice. Clip it.",
+      "body": "Two letters, one sound. The letters ch make this sound. Listen. You can hear it in the word chip.",
       "examples": [
         "chip"
       ],
       "asset_refs": [
         "AUD-PH-ch",
+        "AUD-WD-chip",
         "IMG-MOUTH-ch"
       ],
       "metadata": {
-        "title": "New code: ch says /tʃ/",
+        "title": "New sound: ch",
+        "title_vi": "Âm mới: ch",
         "x_phase": "teach",
-        "x_gpc": "ch->/tʃ/"
+        "x_gpc": "ch->/tʃ/",
+        "grapheme": "ch",
+        "keyword": "chip",
+        "position": "start",
+        "position_index": 0,
+        "say": {
+          "text": "Two letters, one sound. The letters ch make this sound. Listen.",
+          "vi": "Hai chữ, một âm. ch đọc là âm này. Nghe nhé.",
+          "audio": "AUD-SY-71302807ca"
+        },
+        "play": [
+          "AUD-PH-ch",
+          "AUD-WD-chip"
+        ],
+        "view": "sound",
+        "adult": {
+          "en": "Tongue touches the roof then releases with a hiss, said as one quick sound. No voice. Clip it.",
+          "vi": "Lưỡi chạm vòm miệng rồi nhả ra có tiếng xì, nói thành một âm nhanh gọn. Không rung cổ họng."
+        }
       }
     },
     {
       "block_id": "BL-L02-01-06",
       "type": "explanation",
       "order": 6,
-      "body": "Some words have a part that does not follow the codes you know yet. We mark that part and learn the whole word by heart. Learn: she.",
+      "body": "Some words have a part that does not follow the sounds you know. We mark that part with a heart and learn the whole word by heart.",
       "examples": [
-        "she  /ʃiː/  - sh is taught, but e says its name /iː/; learn the whole word."
+        "she"
       ],
       "asset_refs": [
         "AUD-WD-she"
       ],
       "metadata": {
         "title": "Tricky words",
+        "title_vi": "Từ đặc biệt",
         "x_phase": "teach",
         "x_tricky_words": [
           "she"
-        ]
+        ],
+        "words": [
+          {
+            "word": "she",
+            "heart": [
+              2
+            ]
+          }
+        ],
+        "x_reviewer_notes": [
+          "she /ʃiː/ - sh is taught, but e says its name /iː/; learn the whole word."
+        ],
+        "say": {
+          "text": "Some words have a part that does not follow the sounds you know. We mark that part with a heart and learn the whole word by heart.",
+          "vi": "Có từ có phần không đọc theo âm đã học. Phần đó được đánh dấu trái tim, và ta học thuộc cả từ.",
+          "audio": "AUD-SY-6ad3a4b247"
+        },
+        "play": [],
+        "view": "tricky",
+        "adult": {
+          "en": "Point to the heart letters: this part must be remembered. The other letters say the sounds already taught.",
+          "vi": "Chỉ vào chữ có trái tim: phần này phải nhớ. Các chữ còn lại đọc theo âm đã học."
+        }
       }
     },
     {
       "block_id": "BL-L02-01-07",
       "type": "audio",
       "order": 7,
-      "body": "Listen to each word said sound by sound, then blended: ship, shop, dish, fish, chip, chin.",
+      "body": "Listen to the sounds one by one. Then listen to the whole word.",
       "examples": [
         "ship",
         "shop",
@@ -152,39 +268,119 @@
         "AUD-WD-dish",
         "AUD-WD-fish",
         "AUD-WD-chip",
-        "AUD-WD-chin"
+        "AUD-WD-chin",
+        "AUD-PH-sh",
+        "AUD-PH-i",
+        "AUD-PH-p",
+        "AUD-PH-o",
+        "AUD-PH-d",
+        "AUD-PH-f",
+        "AUD-PH-ch",
+        "AUD-PH-n"
       ],
       "metadata": {
         "title": "Listen: sounds, then the word",
-        "x_phase": "worked_example"
+        "title_vi": "Nghe từng âm, rồi nghe cả từ",
+        "x_phase": "worked_example",
+        "say": {
+          "text": "Listen to the sounds one by one. Then listen to the whole word.",
+          "vi": "Nghe từng âm một, rồi nghe cả từ.",
+          "audio": "AUD-SY-d835955127"
+        },
+        "play": [],
+        "view": "listen_blend",
+        "adult": {
+          "en": "Say the sounds one at a time without adding 'uh', then say the whole word. The learner only listens here.",
+          "vi": "Nói từng âm, không thêm 'ơ', rồi nói cả từ. Ở bước này con chỉ nghe."
+        }
       }
     },
     {
       "block_id": "BL-L02-01-08",
       "type": "example",
       "order": 8,
-      "body": "Say each sound in order, with a short touch under each letter (or letters, for a digraph). Then slide the sounds together to say the word. To spell, do the same in reverse: say the word, say each sound, and write one letter (or digraph) for each sound.",
+      "body": "Touch each letter and say its sound. Then slide the sounds together and say the word.",
       "examples": [
         "sh - i - p  ->  ship",
         "d - i - sh  ->  dish",
         "ch - o - p  ->  chop",
         "m - u - ch  ->  much"
       ],
-      "asset_refs": [],
+      "asset_refs": [
+        "AUD-WD-ship",
+        "AUD-WD-dish",
+        "AUD-WD-chop",
+        "AUD-WD-much",
+        "AUD-PH-sh",
+        "AUD-PH-i",
+        "AUD-PH-p",
+        "AUD-PH-d",
+        "AUD-PH-ch",
+        "AUD-PH-o",
+        "AUD-PH-m",
+        "AUD-PH-u"
+      ],
       "metadata": {
-        "title": "Worked example: blend and segment",
-        "x_phase": "worked_example"
+        "title": "Blend the sounds",
+        "title_vi": "Ghép âm thành từ",
+        "x_phase": "worked_example",
+        "words": [
+          {
+            "word": "ship",
+            "graphemes": [
+              "sh",
+              "i",
+              "p"
+            ]
+          },
+          {
+            "word": "dish",
+            "graphemes": [
+              "d",
+              "i",
+              "sh"
+            ]
+          },
+          {
+            "word": "chop",
+            "graphemes": [
+              "ch",
+              "o",
+              "p"
+            ]
+          },
+          {
+            "word": "much",
+            "graphemes": [
+              "m",
+              "u",
+              "ch"
+            ]
+          }
+        ],
+        "say": {
+          "text": "Touch each letter and say its sound. Then slide the sounds together and say the word.",
+          "vi": "Chạm từng chữ và nói âm của nó. Rồi trượt các âm lại với nhau và nói cả từ.",
+          "audio": "AUD-SY-0cf58216d7"
+        },
+        "play": [],
+        "view": "blend",
+        "adult": {
+          "en": "To spell, go the other way: say the word, say each sound, then write one letter (or one pair of letters) for each sound.",
+          "vi": "Khi đánh vần thì làm ngược lại: nói từ, nói từng âm, rồi viết một chữ (hoặc một cặp chữ) cho mỗi âm."
+        }
       }
     },
     {
       "block_id": "BL-L02-01-09",
       "type": "exercise",
       "order": 9,
-      "body": "Try these with help. Listen, look and say the sounds.",
+      "body": "Try these together. Listen, look and say the sounds.",
       "examples": [],
       "asset_refs": [],
       "metadata": {
         "title": "Guided practice",
+        "title_vi": "Làm cùng nhau",
         "x_phase": "guided",
         "exercise_ids": [
           "EX-L02-01-03",
@@ -207,6 +403,7 @@
       "asset_refs": [],
       "metadata": {
         "title": "Independent practice",
+        "title_vi": "Tự làm",
         "x_phase": "independent",
         "exercise_ids": [
           "EX-L02-01-11",
@@ -228,7 +425,7 @@
       "order": 11,
       "body": "Read the passage aloud, then check the words you found hard.",
       "examples": [
-        "Chad and Mom go to the shop. Chad got a pet fish. Mom got a big dish. She got the fish in the dish. Mom and Chad got in the van. Chad did chat and chat."
+        "Chad and Mom go to the shop. Chad got a pet fish. Mom got a big dish. She got the fish in the dish. Mom and Chad got in the van. Chad and Mom had a chat."
       ],
       "asset_refs": [
         "AUD-PS-L02-01",
@@ -236,11 +433,12 @@
       ],
       "metadata": {
         "title": "Read: Chad and the fish",
+        "title_vi": "Bài đọc: Chad and the fish",
         "x_phase": "reading",
         "kind": "decodable_passage",
         "passage": {
           "title": "Chad and the fish",
-          "text": "Chad and Mom go to the shop. Chad got a pet fish. Mom got a big dish. She got the fish in the dish. Mom and Chad got in the van. Chad did chat and chat.",
+          "text": "Chad and Mom go to the shop. Chad got a pet fish. Mom got a big dish. She got the fish in the dish. Mom and Chad got in the van. Chad and Mom had a chat.",
           "locale": "en-US",
           "grapheme_scope": [
             "a->/æ/",
@@ -250,6 +448,7 @@
             "e->/ɛ/",
             "f->/f/",
             "g->/ɡ/",
+            "h->/h/",
             "i->/ɪ/",
             "m->/m/",
             "n->/n/",
@@ -271,16 +470,25 @@
             "to"
           ],
           "stats": {
-            "word_count": 36,
+            "word_count": 37,
             "unique_words": 18,
             "sentence_count": 6,
-            "avg_words_per_sentence": 6.0,
+            "avg_words_per_sentence": 6.2,
             "max_phonemes_in_word": 3,
-            "tricky_ratio": 0.25
+            "tricky_ratio": 0.27
           },
           "x_naturalness_self_assessment": "Natural and coherent: a short trip to a shop with a clear sequence. 'She got the fish in the dish' uses 'got' to mean 'put' - consider whether this idiom is clear enough for beginners. Needs human judgement.",
           "x_naturalness_review": "PENDING_HUMAN_REVIEW"
-        }
+        },
+        "say": {
+          "text": "Read the text by yourself first. Then listen to check.",
+          "vi": "Con tự đọc trước. Sau đó nghe để kiểm tra lại.",
+          "audio": "AUD-SY-3e6d5c3647"
+        },
+        "play": [
+          "AUD-PS-L02-01"
+        ],
+        "view": "passage"
       }
     },
     {
@@ -292,6 +500,7 @@
       "asset_refs": [],
       "metadata": {
         "title": "Read the story",
+        "title_vi": "Đọc truyện",
         "x_phase": "reading",
         "exercise_ids": [
           "EX-L02-01-21"
@@ -302,11 +511,12 @@
       "block_id": "BL-L02-01-13",
       "type": "exercise",
       "order": 13,
-      "body": "Write on paper.",
+      "body": "Listen, then write.",
       "examples": [],
       "asset_refs": [],
       "metadata": {
         "title": "Write",
+        "title_vi": "Viết",
         "x_phase": "writing",
         "exercise_ids": [
           "EX-L02-01-22",
@@ -318,11 +528,12 @@
       "block_id": "BL-L02-01-14",
       "type": "exercise",
       "order": 14,
-      "body": "Five questions. Try to get at least 4 right (PROPOSAL, not decided).",
+      "body": "Five questions. Show what you know.",
       "examples": [],
       "asset_refs": [],
       "metadata": {
         "title": "Check what you learned",
+        "title_vi": "Kiểm tra lại",
         "x_phase": "assessment",
         "exercise_ids": [
           "EX-L02-01-24",
@@ -342,7 +553,15 @@
       "asset_refs": [],
       "metadata": {
         "title": "Summary and next step",
-        "x_phase": "summary"
+        "title_vi": "Tổng kết",
+        "x_phase": "summary",
+        "say": {
+          "text": "Well done! You finished this lesson.",
+          "vi": "Giỏi lắm! Con đã học xong bài này.",
+          "audio": "AUD-SY-75a45ea519"
+        },
+        "play": [],
+        "view": "summary"
       }
     }
   ],
@@ -367,8 +586,10 @@
   },
   "x_remediation_recommendation": "Wrong on sh vs ch: replay both new-code blocks and mouth images (sh: lips forward, air flows; ch: starts with a stop). Wrong on counting sounds: repeat the digraph explanation with tiles.",
   "x_known_gaps": [
-    "Audio and images MISSING.",
-    "Only sh and ch of the Stage 02 digraphs are taught here; th, qu, ng, nk and consonant blends are not authored."
+    "Only sh and ch of the Stage 02 digraphs are taught here; th, qu, ng, nk and consonant blends are not authored.",
+    "Missing files: 24 audio, 3 image.",
+    "22 of 22 listening exercises need an adult to read aloud because the sound file is missing.",
+    "Every sound file that exists is a DRAFT machine voice; no person has listened to and approved it."
   ],
   "x_gpc_scope": {
     "taught_before": [

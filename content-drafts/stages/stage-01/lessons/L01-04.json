@@ -6,31 +6,38 @@
   "objectives": [
     {
       "objective_id": "L01-04.O1",
-      "text": "Learn the sound each new letter makes (/ɛ/, /ʌ/, /r/, /h/): hear it, say it, and link it to a keyword word."
+      "text": "Learn the sound of each new letter: hear it, say it, and find it in a word.",
+      "x_text_vi": "Học âm của từng chữ mới: nghe, nói theo và tìm âm đó trong từ."
     },
     {
       "objective_id": "L01-04.O2",
-      "text": "Choose the letter that makes a sound you hear (e, u, r, h)."
+      "text": "Choose the letter that makes a sound you hear (e, u, r, h).",
+      "x_text_vi": "Nghe âm và chọn đúng chữ (e, u, r, h)."
     },
     {
       "objective_id": "L01-04.O3",
-      "text": "Read and spell CVC words with the letters taught so far."
+      "text": "Read and spell CVC words with the letters taught so far.",
+      "x_text_vi": "Đọc và đánh vần từ ba chữ bằng các chữ đã học."
     },
     {
       "objective_id": "L01-04.O4",
-      "text": "Read the tricky word 'to' and a four-sentence passage."
+      "text": "Read the tricky word 'to' and a four-sentence passage.",
+      "x_text_vi": "Đọc từ đặc biệt 'to' và một đoạn bốn câu."
     },
     {
       "objective_id": "L01-04.O5",
-      "text": "Write a short dictated sentence."
+      "text": "Write a short dictated sentence.",
+      "x_text_vi": "Nghe và viết một câu ngắn."
     },
     {
       "objective_id": "L01-04.O6",
-      "text": "Form the letters e, u, r and h."
+      "text": "Form the letters e, u, r and h.",
+      "x_text_vi": "Viết đúng nét các chữ e, u, r và h."
     }
   ],
+  "x_title_vi": "Thêm âm mới: e, u, r, h",
   "status": "draft",
-  "content_version": "0.1.0-draft",
+  "content_version": "0.2.0-draft",
   "prerequisites": [
     "L01-03"
   ],
@@ -39,12 +46,20 @@
       "block_id": "BL-L01-04-01",
       "type": "intro",
       "order": 1,
-      "body": "Today: e, u, r, h, and the tricky word 'to'. You will read about Ted and his hen.",
+      "body": "Today you will learn four more sounds and a tricky word. Then you will read a story.",
       "examples": [],
       "asset_refs": [],
       "metadata": {
         "title": "What you will learn",
-        "x_phase": "intro"
+        "title_vi": "Hôm nay học gì",
+        "x_phase": "intro",
+        "say": {
+          "text": "Today you will learn four more sounds and a tricky word. Then you will read a story.",
+          "vi": "Hôm nay con học thêm bốn âm và một từ đặc biệt, rồi đọc truyện.",
+          "audio": "AUD-SY-473d8e0263"
+        },
+        "play": [],
+        "view": "intro"
       }
     },
     {
@@ -56,6 +71,7 @@
       "asset_refs": [],
       "metadata": {
         "title": "Warm-up",
+        "title_vi": "Khởi động: ôn bài cũ",
         "x_phase": "review",
         "exercise_ids": [
           "EX-L01-04-01",
@@ -67,72 +83,152 @@
       "block_id": "BL-L01-04-03",
       "type": "explanation",
       "order": 3,
-      "body": "The letter e makes the sound /ɛ/, as in the word 'pen'. How to say it: Mouth half open, tongue mid-front. Short vowel.",
+      "body": "The letter e makes this sound. Listen. You can hear it in the word pen.",
       "examples": [
         "pen"
       ],
       "asset_refs": [
         "AUD-PH-e",
+        "AUD-WD-pen",
         "IMG-MOUTH-e"
       ],
       "metadata": {
-        "title": "New code: e says /ɛ/",
+        "title": "New sound: e",
+        "title_vi": "Âm mới: e",
         "x_phase": "teach",
-        "x_gpc": "e->/ɛ/"
+        "x_gpc": "e->/ɛ/",
+        "grapheme": "e",
+        "keyword": "pen",
+        "position": "middle",
+        "position_index": 1,
+        "say": {
+          "text": "The letter e makes this sound. Listen.",
+          "vi": "Chữ e đọc là âm này. Nghe nhé.",
+          "audio": "AUD-SY-d96d3fcf99"
+        },
+        "play": [
+          "AUD-PH-e",
+          "AUD-WD-pen"
+        ],
+        "view": "sound",
+        "adult": {
+          "en": "Mouth half open, tongue mid-front. Short vowel.",
+          "vi": "Miệng mở vừa, lưỡi ở giữa phía trước. Âm ngắn."
+        }
       }
     },
     {
       "block_id": "BL-L01-04-04",
       "type": "explanation",
       "order": 4,
-      "body": "The letter u makes the sound /ʌ/, as in the word 'sun'. How to say it: Mouth relaxed and half open, tongue central. Short vowel.",
+      "body": "The letter u makes this sound. Listen. You can hear it in the word sun.",
       "examples": [
         "sun"
       ],
       "asset_refs": [
         "AUD-PH-u",
+        "AUD-WD-sun",
         "IMG-MOUTH-u"
       ],
       "metadata": {
-        "title": "New code: u says /ʌ/",
+        "title": "New sound: u",
+        "title_vi": "Âm mới: u",
         "x_phase": "teach",
-        "x_gpc": "u->/ʌ/"
+        "x_gpc": "u->/ʌ/",
+        "grapheme": "u",
+        "keyword": "sun",
+        "position": "middle",
+        "position_index": 1,
+        "say": {
+          "text": "The letter u makes this sound. Listen.",
+          "vi": "Chữ u đọc là âm này. Nghe nhé.",
+          "audio": "AUD-SY-2d6e880b02"
+        },
+        "play": [
+          "AUD-PH-u",
+          "AUD-WD-sun"
+        ],
+        "view": "sound",
+        "adult": {
+          "en": "Mouth relaxed and half open, tongue central. Short vowel.",
+          "vi": "Miệng thả lỏng, mở vừa, lưỡi ở giữa. Âm ngắn."
+        }
       }
     },
     {
       "block_id": "BL-L01-04-05",
       "type": "explanation",
       "order": 5,
-      "body": "The letter r makes the sound /r/, as in the word 'run'. How to say it: Tongue pulled back and bunched, lips slightly rounded, voiced. Can be held.",
+      "body": "The letter r makes this sound. Listen. You can hear it in the word run.",
       "examples": [
         "run"
       ],
       "asset_refs": [
         "AUD-PH-r",
+        "AUD-WD-run",
         "IMG-MOUTH-r"
       ],
       "metadata": {
-        "title": "New code: r says /r/",
+        "title": "New sound: r",
+        "title_vi": "Âm mới: r",
         "x_phase": "teach",
-        "x_gpc": "r->/r/"
+        "x_gpc": "r->/r/",
+        "grapheme": "r",
+        "keyword": "run",
+        "position": "start",
+        "position_index": 0,
+        "say": {
+          "text": "The letter r makes this sound. Listen.",
+          "vi": "Chữ r đọc là âm này. Nghe nhé.",
+          "audio": "AUD-SY-990ad5e4bf"
+        },
+        "play": [
+          "AUD-PH-r",
+          "AUD-WD-run"
+        ],
+        "view": "sound",
+        "adult": {
+          "en": "Tongue pulled back and bunched, lips slightly rounded, voiced. Can be held.",
+          "vi": "Lưỡi co về phía sau, môi hơi tròn, có rung cổ họng. Kéo dài được."
+        }
       }
     },
     {
       "block_id": "BL-L01-04-06",
       "type": "explanation",
       "order": 6,
-      "body": "The letter h makes the sound /h/, as in the word 'hat'. How to say it: Mouth open, breathe out softly like fogging a mirror. No voice.",
+      "body": "The letter h makes this sound. Listen. You can hear it in the word hat.",
       "examples": [
         "hat"
       ],
       "asset_refs": [
         "AUD-PH-h",
+        "AUD-WD-hat",
         "IMG-MOUTH-h"
       ],
       "metadata": {
-        "title": "New code: h says /h/",
+        "title": "New sound: h",
+        "title_vi": "Âm mới: h",
         "x_phase": "teach",
-        "x_gpc": "h->/h/"
+        "x_gpc": "h->/h/",
+        "grapheme": "h",
+        "keyword": "hat",
+        "position": "start",
+        "position_index": 0,
+        "say": {
+          "text": "The letter h makes this sound. Listen.",
+          "vi": "Chữ h đọc là âm này. Nghe nhé.",
+          "audio": "AUD-SY-3855bcb5f2"
+        },
+        "play": [
+          "AUD-PH-h",
+          "AUD-WD-hat"
+        ],
+        "view": "sound",
+        "adult": {
+          "en": "Mouth open, breathe out softly like fogging a mirror. No voice.",
+          "vi": "Mở miệng, thở nhẹ ra như hà hơi lên gương. Không rung cổ họng."
+        }
       }
     },
     {
@@ -149,33 +245,74 @@
       ],
       "metadata": {
         "title": "How to write the letters",
-        "x_phase": "teach"
+        "title_vi": "Cách viết các chữ",
+        "x_phase": "teach",
+        "letters": [
+          "e",
+          "u",
+          "r",
+          "h"
+        ],
+        "say": {
+          "text": "Watch how to write the letter. Then trace it with your finger.",
+          "vi": "Xem cách viết chữ, rồi tô theo bằng ngón tay.",
+          "audio": "AUD-SY-e7e96107dc"
+        },
+        "play": [],
+        "view": "formation",
+        "adult": {
+          "en": "Say each step aloud while the learner traces. Check the start point and the direction first, the shape second.",
+          "vi": "Đọc to từng bước khi con tô chữ. Xem điểm bắt đầu và hướng nét trước, hình chữ sau."
+        }
       }
     },
     {
       "block_id": "BL-L01-04-08",
       "type": "explanation",
       "order": 8,
-      "body": "Some words have a part that does not follow the codes you know yet. We mark that part and learn the whole word by heart. Learn: to.",
+      "body": "Some words have a part that does not follow the sounds you know. We mark that part with a heart and learn the whole word by heart.",
       "examples": [
-        "to  /tuː/  - o says /uː/ here; learn the whole word."
+        "to"
       ],
       "asset_refs": [
         "AUD-WD-to"
       ],
       "metadata": {
         "title": "Tricky words",
+        "title_vi": "Từ đặc biệt",
         "x_phase": "teach",
         "x_tricky_words": [
           "to"
-        ]
+        ],
+        "words": [
+          {
+            "word": "to",
+            "heart": [
+              1
+            ]
+          }
+        ],
+        "x_reviewer_notes": [
+          "to /tuː/ - o says /uː/ here; learn the whole word."
+        ],
+        "say": {
+          "text": "Some words have a part that does not follow the sounds you know. We mark that part with a heart and learn the whole word by heart.",
+          "vi": "Có từ có phần không đọc theo âm đã học. Phần đó được đánh dấu trái tim, và ta học thuộc cả từ.",
+          "audio": "AUD-SY-6ad3a4b247"
+        },
+        "play": [],
+        "view": "tricky",
+        "adult": {
+          "en": "Point to the heart letters: this part must be remembered. The other letters say the sounds already taught.",
+          "vi": "Chỉ vào chữ có trái tim: phần này phải nhớ. Các chữ còn lại đọc theo âm đã học."
+        }
       }
     },
     {
       "block_id": "BL-L01-04-09",
       "type": "audio",
       "order": 9,
-      "body": "Listen to each word said sound by sound, then blended: pen, hen, sun, run, hat, red.",
+      "body": "Listen to the sounds one by one. Then listen to the whole word.",
       "examples": [
         "pen",
         "hen",
@@ -190,39 +327,120 @@
         "AUD-WD-sun",
         "AUD-WD-run",
         "AUD-WD-hat",
-        "AUD-WD-red"
+        "AUD-WD-red",
+        "AUD-PH-p",
+        "AUD-PH-e",
+        "AUD-PH-n",
+        "AUD-PH-h",
+        "AUD-PH-s",
+        "AUD-PH-u",
+        "AUD-PH-r",
+        "AUD-PH-a",
+        "AUD-PH-t",
+        "AUD-PH-d"
       ],
       "metadata": {
         "title": "Listen: sounds, then the word",
-        "x_phase": "worked_example"
+        "title_vi": "Nghe từng âm, rồi nghe cả từ",
+        "x_phase": "worked_example",
+        "say": {
+          "text": "Listen to the sounds one by one. Then listen to the whole word.",
+          "vi": "Nghe từng âm một, rồi nghe cả từ.",
+          "audio": "AUD-SY-d835955127"
+        },
+        "play": [],
+        "view": "listen_blend",
+        "adult": {
+          "en": "Say the sounds one at a time without adding 'uh', then say the whole word. The learner only listens here.",
+          "vi": "Nói từng âm, không thêm 'ơ', rồi nói cả từ. Ở bước này con chỉ nghe."
+        }
       }
     },
     {
       "block_id": "BL-L01-04-10",
       "type": "example",
       "order": 10,
-      "body": "Say each sound in order, with a short touch under each letter (or letters, for a digraph). Then slide the sounds together to say the word. To spell, do the same in reverse: say the word, say each sound, and write one letter (or digraph) for each sound.",
+      "body": "Touch each letter and say its sound. Then slide the sounds together and say the word.",
       "examples": [
         "h - e - n  ->  hen",
         "r - u - n  ->  run",
         "r - e - d  ->  red",
         "h - u - t  ->  hut"
       ],
-      "asset_refs": [],
+      "asset_refs": [
+        "AUD-WD-hen",
+        "AUD-WD-run",
+        "AUD-WD-red",
+        "AUD-WD-hut",
+        "AUD-PH-h",
+        "AUD-PH-e",
+        "AUD-PH-n",
+        "AUD-PH-r",
+        "AUD-PH-u",
+        "AUD-PH-d",
+        "AUD-PH-t"
+      ],
       "metadata": {
-        "title": "Worked example: blend and segment",
-        "x_phase": "worked_example"
+        "title": "Blend the sounds",
+        "title_vi": "Ghép âm thành từ",
+        "x_phase": "worked_example",
+        "words": [
+          {
+            "word": "hen",
+            "graphemes": [
+              "h",
+              "e",
+              "n"
+            ]
+          },
+          {
+            "word": "run",
+            "graphemes": [
+              "r",
+              "u",
+              "n"
+            ]
+          },
+          {
+            "word": "red",
+            "graphemes": [
+              "r",
+              "e",
+              "d"
+            ]
+          },
+          {
+            "word": "hut",
+            "graphemes": [
+              "h",
+              "u",
+              "t"
+            ]
+          }
+        ],
+        "say": {
+          "text": "Touch each letter and say its sound. Then slide the sounds together and say the word.",
+          "vi": "Chạm từng chữ và nói âm của nó. Rồi trượt các âm lại với nhau và nói cả từ.",
+          "audio": "AUD-SY-0cf58216d7"
+        },
+        "play": [],
+        "view": "blend",
+        "adult": {
+          "en": "To spell, go the other way: say the word, say each sound, then write one letter (or one pair of letters) for each sound.",
+          "vi": "Khi đánh vần thì làm ngược lại: nói từ, nói từng âm, rồi viết một chữ (hoặc một cặp chữ) cho mỗi âm."
+        }
       }
     },
     {
       "block_id": "BL-L01-04-11",
       "type": "exercise",
       "order": 11,
-      "body": "Try these with help. Listen, look and say the sounds.",
+      "body": "Try these together. Listen, look and say the sounds.",
       "examples": [],
       "asset_refs": [],
       "metadata": {
         "title": "Guided practice",
+        "title_vi": "Làm cùng nhau",
         "x_phase": "guided",
         "exercise_ids": [
           "EX-L01-04-03",
@@ -245,6 +463,7 @@
       "asset_refs": [],
       "metadata": {
         "title": "Independent practice",
+        "title_vi": "Tự làm",
         "x_phase": "independent",
         "exercise_ids": [
           "EX-L01-04-11",
@@ -273,6 +492,7 @@
       ],
       "metadata": {
         "title": "Read: Ted and the hen",
+        "title_vi": "Bài đọc: Ted and the hen",
         "x_phase": "reading",
         "kind": "decodable_passage",
         "passage": {
@@ -315,7 +535,16 @@
           },
           "x_naturalness_self_assessment": "Natural and coherent: a short story with a beginning, action and ending. Needs human judgement.",
           "x_naturalness_review": "PENDING_HUMAN_REVIEW"
-        }
+        },
+        "say": {
+          "text": "Read the text by yourself first. Then listen to check.",
+          "vi": "Con tự đọc trước. Sau đó nghe để kiểm tra lại.",
+          "audio": "AUD-SY-3e6d5c3647"
+        },
+        "play": [
+          "AUD-PS-L01-04"
+        ],
+        "view": "passage"
       }
     },
     {
@@ -327,6 +556,7 @@
       "asset_refs": [],
       "metadata": {
         "title": "Read the passage",
+        "title_vi": "Đọc đoạn văn",
         "x_phase": "reading",
         "exercise_ids": [
           "EX-L01-04-20"
@@ -337,11 +567,12 @@
       "block_id": "BL-L01-04-15",
       "type": "exercise",
       "order": 15,
-      "body": "Write on paper.",
+      "body": "Listen, then write.",
       "examples": [],
       "asset_refs": [],
       "metadata": {
         "title": "Write",
+        "title_vi": "Viết",
         "x_phase": "writing",
         "exercise_ids": [
           "EX-L01-04-21",
@@ -354,11 +585,12 @@
       "block_id": "BL-L01-04-16",
       "type": "exercise",
       "order": 16,
-      "body": "Five questions. Try to get at least 4 right (PROPOSAL, not decided).",
+      "body": "Five questions. Show what you know.",
       "examples": [],
       "asset_refs": [],
       "metadata": {
         "title": "Check what you learned",
+        "title_vi": "Kiểm tra lại",
         "x_phase": "assessment",
         "exercise_ids": [
           "EX-L01-04-24",
@@ -378,7 +610,15 @@
       "asset_refs": [],
       "metadata": {
         "title": "Summary and next step",
-        "x_phase": "summary"
+        "title_vi": "Tổng kết",
+        "x_phase": "summary",
+        "say": {
+          "text": "Well done! You finished this lesson.",
+          "vi": "Giỏi lắm! Con đã học xong bài này.",
+          "audio": "AUD-SY-75a45ea519"
+        },
+        "play": [],
+        "view": "summary"
       }
     }
   ],
@@ -403,7 +643,9 @@
   },
   "x_remediation_recommendation": "Wrong on vowel items (e, u): replay the new-code blocks and contrast with i/a/o using word pairs (pin/pen, pan/pun). Wrong on 'to': repeat the tricky-word block.",
   "x_known_gaps": [
-    "Audio and images MISSING."
+    "Missing files: 24 audio, 5 image.",
+    "21 of 21 listening exercises need an adult to read aloud because the sound file is missing.",
+    "Every sound file that exists is a DRAFT machine voice; no person has listened to and approved it."
   ],
   "x_gpc_scope": {
     "taught_before": [
