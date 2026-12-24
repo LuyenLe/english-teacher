@@ -14,7 +14,7 @@ The spec (§7) defines 7 entities but **no JSON content schema**. This maps auth
 
 ## Extension fields (`x_`)
 Lesson: `x_prerequisite_knowledge`, `x_new_knowledge`, `x_review_knowledge`, `x_gpc_scope`, `x_exercise_ids`, `x_assessment_threshold_proposal`, `x_remediation_recommendation`, `x_known_gaps`, `x_approval`.
-Exercise: `x_lesson_id`, `x_phase`, `x_objective_ids`, `x_instructions`, `x_decodable_check`, `x_asset_refs`, `x_requires_audio`, `x_remediation`.
+Exercise: `x_lesson_id`, `x_phase`, `x_objective_ids`, `x_instructions`, `x_decodable_check`, `x_asset_refs`, `x_requires_audio`, `x_remediation`, `x_hint_vi`, `x_explanation_vi`; passage question: `x_feedback_vi`. In the app: `hint_vi`, `feedback[].text_vi` (optional, for the adult). Source of the Vietnamese lines: `tools/content-authoring/feedback_vi.py`.
 
 ## Other content files
 `gpc_progression.json`, `lexicon.json`, `letter_formation.json`, `skill_tags.json`, `curriculum_map.json`, `content-drafts/rubrics/rubrics.json` (9 stage-specific rubrics).

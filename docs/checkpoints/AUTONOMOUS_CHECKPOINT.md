@@ -2,6 +2,20 @@
 
 Hiệu lực: đến 07:00 ngày 25/12/2026 (giờ Việt Nam). Cập nhật mỗi giờ. Mục mới nhất nằm trên cùng.
 
+## Mốc 8 – 01:12, 25/12/2026 (giờ Việt Nam)
+
+- **Commit trước mốc này:** `4586e35`; mốc này được ghi trong commit kế tiếp.
+- **Việc vừa xong:**
+  - Đi hết 19 bài như một người học mới trong cùng một trình duyệt, có nghỉ giữa bài và tải lại trang (`tools/draft-import/journey.mjs`): 0 lỗi sau khi sửa.
+  - Sửa từ lượt đi đó: bài cuối chặng dẫn sang chặng sau; chặng còn bài chưa soạn không bị ghi là "Đã học xong"; trang chủ không còn hiện nhầm bài đầu tiên trong lúc đọc tiến độ.
+  - Rà mã màn hình học: tì tay lên máy tính bảng không còn làm rối nét viết; ô chữ thả ra ngoài không còn dính trên màn hình; làm lại một bước từ cuối bài thì quay về cuối bài.
+  - Mọi gợi ý và lời giải thích có dòng tiếng Việt cho người lớn (bản dịch nháp, chưa ai duyệt). Bộ kiểm tra nội dung báo lỗi nếu thiếu dòng nào.
+  - Chỗ trống trong câu được vẽ thành dòng kẻ, không còn là dấu gạch dưới bị ngắt dòng.
+- **Kết quả kiểm tra:** 204 test đạt; 27 test trình duyệt đạt; nội dung 0 lỗi, 0 cảnh báo; đi 7 bài ở 3 cỡ màn hình: 0 lỗi.
+- **Việc tiếp theo:** thử bằng bàn phím và trình đọc màn hình; đọc lại lời dẫn cho người lớn.
+- **Vướng mắc:** như mốc 6.
+- **Chờ CEO quyết định:** xem mục cuối tệp.
+
 ## Mốc 7 – 01:00, 25/12/2026 (giờ Việt Nam)
 
 - **Commit trước mốc này:** `6ac5361`; mốc này được ghi trong commit kế tiếp.

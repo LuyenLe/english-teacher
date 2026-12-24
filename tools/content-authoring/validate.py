@@ -238,6 +238,9 @@ def main():
             if not e["x_instructions"] or not e["prompt"]:
                 r.err(lid, "D", f"{eid} missing instructions or prompt")
             fb = e["feedback"]
+            for en, vi_ in [(fb.get("hint"), e.get("x_hint_vi")), (fb.get("explanation"), e.get("x_explanation_vi"))] + [(q["feedback"], q.get("x_feedback_vi")) for q in (e["items"] or []) if isinstance(q, dict) and "question_id" in q]:
+                if en and not vi_:
+                    r.err(lid, "D", f"{eid} hint or explanation without a Vietnamese line: {en}")
             if not fb.get("correct") or not fb.get("incorrect"):
                 r.err(lid, "D", f"{eid} missing feedback")
             if e["type"] != "short_written_response" and not fb.get("explanation"):

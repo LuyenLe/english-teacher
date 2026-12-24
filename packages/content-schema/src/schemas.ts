@@ -99,7 +99,7 @@ export const NOT_IMPLEMENTED_EXERCISE_TYPES: readonly string[] = ["short_written
 export const ExerciseOption = z.strictObject({ id: Id, text: NonEmpty });
 // for_wrong_answer (optional, PROPOSED, TU-10): the wrong answer this item is specific to (typed text, or option id for
 // single_choice). Absent = general feedback of the exercise. Only approved content may use it; none is authored here.
-export const FeedbackItem = z.strictObject({ feedback_id: Id, text: NonEmpty, for_wrong_answer: NonEmpty.optional() });
+export const FeedbackItem = z.strictObject({ feedback_id: Id, text: NonEmpty, text_vi: NonEmpty.optional(), for_wrong_answer: NonEmpty.optional() });
 
 // UNKNOWN until an approved rule exists (CEO Q-03): no formula, no threshold.
 export const UnknownRule = z.union([z.null(), z.literal("UNKNOWN")]);
@@ -118,6 +118,7 @@ const TeachingFields = {
   say: z.strictObject({ text: NonEmpty, vi: NonEmpty, audio: Id }), // the line spoken to the learner, and its meaning for the adult
   audio: z.strictObject({ stimulus: z.array(Id), explanation: Id.nullable(), hint: Id.nullable() }),
   hint: NonEmpty,
+  hint_vi: NonEmpty, // meaning for the adult, like say.vi
   target: z.strictObject({ kind: z.enum(["word", "grapheme", "line", "picture"]), text: NonEmpty }), // print (or the picture of a spoken word) to look at; never the answer
   answer_word: NonEmpty, // its sounds and picture are shown only after the answer
   layout: Layout,

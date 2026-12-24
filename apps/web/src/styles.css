@@ -246,3 +246,5 @@ body:has(.flow) main { padding-top: 6px; max-width: 58rem; }
 @media (max-height: 30rem) { .stepfoot { flex-wrap: nowrap; } .stepfoot .feedback { flex: 1 1 0; order: 1; max-height: 34vh; font-size: .95rem; } .stepfoot > button { flex: none; } .feedback > p, .feedback > div { padding: 5px 10px; margin-bottom: 0; } }
 .hold { min-height: 220px; }
 .stop.sofar .num { border-color: var(--ok); color: var(--ok); } .stop.sofar .state strong { color: var(--ok); }
+.feedback .gloss { display: block; color: #4a5274; font-size: .95rem; }
+.gaphold { white-space: nowrap; } .gap { display: inline-block; width: 2.2em; height: .9em; border-bottom: 4px solid var(--consonant); margin: 0 .08em; } .gap.one { width: .9em; }

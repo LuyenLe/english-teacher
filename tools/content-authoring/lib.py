@@ -7,6 +7,7 @@ import hashlib, json, os, re
 from gpc_data import GPCS, TRICKY, LESSON_ORDER, ORD
 from gpc_check import analyze_text, LEX
 from adult_vi import vi
+from feedback_vi import vi_feedback
 from pictures import PICTURES, formation_svg
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
@@ -247,6 +248,7 @@ class Lesson:
                                 for i in (obj if isinstance(obj, (list, tuple)) else [obj])],
             "x_instructions": instr,
             "x_say": say or prompt, "x_say_vi": vi(say or prompt),
+            "x_hint_vi": vi_feedback(fb[2]) if len(fb) > 2 and fb[2] else None, "x_explanation_vi": vi_feedback(explanation) if explanation else None,
             "x_interaction": interaction,
             "x_target": target,        # {"kind": "word"|"grapheme"|"line", "text": ...}: print the learner looks at. Never the answer.
             "x_answer_word": word,     # word whose sounds/letters are shown AFTER the answer
@@ -380,7 +382,7 @@ class Lesson:
         for qi, (q, opts, ans, why) in enumerate(questions):
             o = self._opts(stable_shuffle(opts, f"{self.lid}|{q}"))
             qid = f"q{qi+1}"
-            items.append({"question_id": qid, "prompt": q, "x_prompt_vi": vi(q), "options": o, "feedback": why,
+            items.append({"question_id": qid, "prompt": q, "x_prompt_vi": vi(q), "options": o, "feedback": why, "x_feedback_vi": vi_feedback(why),
                           "x_audio": {"say": a_say(q, self.lid), "explanation": a_say(why, self.lid)}})
             key[qid] = next(x["id"] for x in o if x["text"] == ans)
         return self._add("read_passage_answer", phase, obj, instr, "Read the passage. Then answer the questions.",

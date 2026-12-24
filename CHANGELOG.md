@@ -8,11 +8,18 @@
 - Sound play for learners who cannot read yet: rhyme, beats, first sounds. Pictures can be heard and their words are not printed.
 - Review page by lesson: what was practised, how the last try went, one tap to do an exercise again. Before, it was a table of exercise codes and UTC times.
 - Larger letters, tiles and writing lines on tablets held upright; a compact lesson screen for phones held sideways, where the help used to cover the answers.
+- A Vietnamese line under every hint and explanation (draft translations); the content check fails when one is missing.
+- The last lesson of a stage leads on to the next stage. A stage with lessons still to be written says that the ready ones are finished, not that the stage is finished.
+- `tools/draft-import/journey.mjs`: one new learner through the whole pathway, with breaks and reloads.
 - Search finds Vietnamese lesson names, with or without the marks.
 - A page for the adult who helps (`#/guide`).
 - A sound that fails to load stops the word and says so; the adult can read it or try again. Before, the word went on without that sound.
 - Draft machine voice (747 of 774 sounds), 87 own drawings, own print font; every sound without a file is read by an adult.
 - `tools/draft-import/walk.mjs` does every draft lesson like a learner; new content rules in `validate.py`.
+### Fixed
+- A resting hand on a touch screen no longer draws across the handwriting; a tile let go outside the exercise no longer sticks to the screen.
+- After redoing a skipped step from the last screen, the learner returns to the last screen.
+- The home page no longer shows the first lesson for a moment to a learner who has already started.
 ### Changed
 - Draft lessons moved from `content/` to `content-drafts/`; the review findings are fixed (`docs/qa/REVIEW_13_STATUS.md`).
 - Schema `1.1.0-draft`: optional fields only; `1.0` bundles stay valid.

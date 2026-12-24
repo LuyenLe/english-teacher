@@ -114,7 +114,7 @@ export function convert(src: ReturnType<typeof readSource>) {
       scoring: null, retry_policy: null, skill_tags: e.skill_tags, lesson_id: lc(e.x_lesson_id), phase: e.x_phase, interaction: e.x_interaction,
       say: { text: e.x_say, vi: e.x_say_vi, audio: lc(audio.say) },
       audio: { stimulus: audio.stimulus.map(lc), explanation: audio.explanation ? lc(audio.explanation) : null, hint: audio.hint ? lc(audio.hint) : null },
-      ...(fb.hint && { hint: fb.hint }),
+      ...(fb.hint && { hint: fb.hint, hint_vi: e.x_hint_vi }),
       ...(e.x_target && { target: e.x_target }),
       ...(e.x_answer_word && { answer_word: e.x_answer_word }),
       ...layout(e),
@@ -123,7 +123,7 @@ export function convert(src: ReturnType<typeof readSource>) {
       }),
       ...(e.x_capital_models && { capital_models: e.x_capital_models }),
     };
-    const feedback = fb.explanation ? { feedback: [{ feedback_id: `${id}-fb`, text: fb.explanation }] } : {};
+    const feedback = fb.explanation ? { feedback: [{ feedback_id: `${id}-fb`, text: fb.explanation, text_vi: e.x_explanation_vi }] } : {};
     const out: Raw[] = [];
 
     if (e.type === "read_passage_answer") {
@@ -135,7 +135,7 @@ export function convert(src: ReturnType<typeof readSource>) {
           answer_key: [lc(e.answer_key[q.question_id])], interaction: q.x_interaction ?? "pick",
           say: { text: q.prompt, vi: q.x_prompt_vi, audio: lc(q.x_audio.say) },
           audio: { stimulus: [], explanation: q.x_audio.explanation ? lc(q.x_audio.explanation) : null, hint: null },
-          feedback: [{ feedback_id: `${qid}-fb`, text: q.feedback }],
+          feedback: [{ feedback_id: `${qid}-fb`, text: q.feedback, text_vi: q.x_feedback_vi }],
           passage_block_id: lc(e.x_passage_block_id), ...layout(q),
         });
         if (ordering) throw new Error(`passage question without options: ${qid}`);

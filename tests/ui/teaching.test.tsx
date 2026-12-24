@@ -164,6 +164,28 @@ describe("one exercise", () => {
   });
 });
 
+describe("help for a Vietnamese family", () => {
+  it("puts a Vietnamese line under every hint and explanation", async () => {
+    for (const e of b.exercises) {
+      if (e.hint) expect(e.hint_vi, e.exercise_id).toBeTruthy();
+      for (const f of e.feedback ?? []) expect(f.text_vi, e.exercise_id).toBeTruthy();
+    }
+    const { l, at, e } = find((x) => x.interaction === "pick" && !!x.hint && x.phase === "guided" && x.options!.length > 2);
+    await open(l, at);
+    const wrong = e.options!.find((o) => !e.answer_key!.includes(o.id))!;
+    await act(async () => fireEvent.click([...document.querySelectorAll<HTMLElement>(".choice")].find((c) => c.textContent === wrong.text)!));
+    await press("Kiểm tra");
+    expect(document.querySelector(".feedback")!.textContent).toContain(e.hint_vi);
+    expect(document.querySelector(".feedback")!.textContent).not.toContain(e.feedback![0].text); // the explanation would give the answer away
+  });
+  it("draws the place of a missing word instead of printing underscores", async () => {
+    const { l, at } = find((x) => !!x.target?.text.includes("___"));
+    await open(l, at);
+    expect(document.querySelector(".target")!.textContent).not.toContain("_");
+    expect(screen.getByRole("img", { name: "trống" })).toBeTruthy();
+  });
+});
+
 describe("small things a real child does", () => {
   it("returns to the last screen after a skipped step was done again", async () => {
     const l = lesson("l01-01");

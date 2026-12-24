@@ -32,6 +32,12 @@ export function SayBar({ say, then = [], as: H = "h1" }: { say: SayLine; then?: 
   );
 }
 
+/** What an English line means, for the adult who reads Vietnamese. */
+export function Gloss({ vi }: { vi?: string }) {
+  const { locale } = useI18n();
+  return locale === "vi" && vi ? <span className="gloss">{vi}</span> : null;
+}
+
 /** For sounds without a file: the adult opens the lines and reads ALL of them, in order, so that a word is never half machine, half person. It starts closed because it can hold the answer. */
 export function AdultReads({ ids }: { ids: string[] }) {
   const t = useL();

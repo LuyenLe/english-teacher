@@ -163,7 +163,7 @@ def l02_02():
     ex_phon(L, "independent", 1, "final", ph("ck"), ["duck", "dug", "dad"], bl, k=0); i.append(L.exercises[-1]["exercise_id"])
     ex_phon(L, "independent", 1, "rhyme", "bell", ["tell", "hill", "doll"], bl, k=1); i.append(L.exercises[-1]["exercise_id"])
     L.ms("independent", 0, "Read each word. Tap ALL the right words.", "Tap ALL the words that end with two letters that are the same.",
-         ["miss", "mix", "puff", "pin"], ["miss", "puff"], "Miss ends with s, s. Puff ends with f, f.", skill("phonics.gpc", "decoding.word_reading"),
+         ["miss", "mix", "puff", "pin"], ["miss", "puff"], "Miss and puff end with the same letter twice.", skill("phonics.gpc", "decoding.word_reading"),
          hint="Look at the last two letters.", text=["miss", "mix", "puff", "pin"], remed=pat, rem_note="End-of-word pattern")
     L.exercises[-1]["x_logic"] = {"kind": "double_letter_end", "target": "double", "expected": ["miss", "puff"]}; i.append(L.exercises[-1]["exercise_id"])
     ex_phon(L, "independent", 1, "has_grapheme", "ss", ["miss", "moss", "mix", "mud"], bl, multi=True); i.append(L.exercises[-1]["exercise_id"])

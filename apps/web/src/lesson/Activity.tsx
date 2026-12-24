@@ -7,7 +7,7 @@ import { mediaUrl, useAudio } from "../media/audio";
 import { store } from "../progress/singleton";
 import { useBundle, useL, useWords } from "./context";
 import { Print, ReadingText, SoundBoxes, Speaker, WordPicture } from "./Print";
-import { AdultReads, SayBar } from "./Say";
+import { AdultReads, Gloss, SayBar } from "./Say";
 import { PathLines, type ViewMeta } from "./Views";
 import { missesCapital, sentenceNote, shuffled, spellingNote } from "./steps";
 import type { LKey } from "./strings";
@@ -40,7 +40,14 @@ function Choice({ o, ex, on, many, face }: { o: { id: string; text: string }; ex
 }
 
 /** What the question is about: print, or the picture of a word the learner only hears. */
-const Target = ({ ex }: { ex: Exercise }) => !ex.target ? null : ex.target.kind === "picture" ? <WordPicture word={ex.target.text} /> : <Print className={`target ${ex.target.kind}`}>{ex.target.text}</Print>;
+function Target({ ex }: { ex: Exercise }) {
+  const t = useL();
+  if (!ex.target) return null;
+  if (ex.target.kind === "picture") return <WordPicture word={ex.target.text} />;
+  // The place for the missing word is a drawn line on the writing line, and it stays with the mark after it.
+  const parts = ex.target.text.split(/(_+[.?!]?)/);
+  return <Print className={`target ${ex.target.kind}`}>{parts.map((p, i) => (p.startsWith("_") ? <span key={i} className="gaphold"><span className={`gap${p.startsWith("__") ? "" : " one"}`} role="img" aria-label={t("empty")} />{p.replace(/_/g, "")}</span> : p))}</Print>;
+}
 
 function Pick(face: Face & { many?: boolean }) {
   const { ex, many = false, round } = face;
@@ -266,7 +273,8 @@ function Checked({ ex, round, onDone, onNext }: { ex: Exercise; round: number; o
   const solved = state === "right" || state === "shown";
   const passage = ex.passage_block_id ? b.lessons.flatMap((l) => l.blocks).find((k) => k.block_id === ex.passage_block_id) : undefined;
   const text = (passage?.metadata as unknown as ViewMeta | undefined)?.passage;
-  const explain = ex.feedback?.[0]?.text;
+  const fb = ex.feedback?.[0];
+  const explain = fb && <><span lang={CONTENT_LANG}>{fb.text}</span><Gloss vi={fb.text_vi} /></>;
   const hintAllowed = ex.phase !== "assessment";
 
   const check = () => {
@@ -313,8 +321,8 @@ function Checked({ ex, round, onDone, onNext }: { ex: Exercise; round: number; o
       </div>
       <Footer>
         <div className="feedback" aria-live="polite">
-          {state === "right" && <p className="ok"><strong>{t("right")}</strong> {explain && <span lang={CONTENT_LANG}>{explain}</span>}</p>}
-          {state === "shown" && <p className="tell"><strong>{t("shown")}</strong> {explain && <span lang={CONTENT_LANG}>{explain}</span>}</p>}
+          {state === "right" && <p className="ok"><strong>{t("right")}</strong> {explain}</p>}
+          {state === "shown" && <p className="tell"><strong>{t("shown")}</strong> {explain}</p>}
           {wrong > 0 && !solved && (hintAllowed ? <Help ex={ex} last={last} /> : <p className="no"><strong>{t("wrong")}</strong></p>)}
           {solved && ex.answer_word && <div className="answerword"><SoundBoxes word={ex.answer_word} /><Speaker ids={[words.wordAudio(ex.answer_word)]} label={t("listen")} /><WordPicture word={ex.answer_word} /></div>}
           {state === "right" && isWordy(ex) && ex.interaction === "write_sentence" && missesCapital(ans as string, ex.answer_key![0]) && <p className="tell">{t("capital")} <Print>{ex.answer_key![0]}</Print></p>}
@@ -356,7 +364,7 @@ function Help({ ex, last }: { ex: Exercise; last: Ans | null }) {
       <strong>{t("wrong")}</strong>
       {lines.map((l, i) => <p key={i}>{l}</p>)}
       {mine.length > 0 && <Speaker ids={mine} label={t("listenChoice")} />}
-      {ex.hint && <p>{t("hint")}: <span lang={CONTENT_LANG}>{ex.hint}</span></p>}
+      {ex.hint && <p>{t("hint")}: <span lang={CONTENT_LANG}>{ex.hint}</span><Gloss vi={ex.hint_vi} /></p>}
     </div>
   );
 }
