@@ -61,7 +61,7 @@ def build_rubrics():
 
 # ------------------------------------------------------------------ L01-01
 def l01_01():
-    L = Lesson("L01-01", S, 5, "First sounds: s, a, t, p",
+    L = Lesson("L01-01", S, "First sounds: s, a, t, p",
                ["Learn the sound of each new letter: hear it, say it, and find it in a word.",
                 "Choose the letter that makes a sound you hear (s, a, t, p).",
                 "Blend sounds from left to right to read the words at, sat, pat, tap and sap.",
@@ -128,7 +128,7 @@ def l01_01():
 
 # ------------------------------------------------------------------ L01-02
 def l01_02():
-    L = Lesson("L01-02", S, 6, "More sounds: i, n, m, d",
+    L = Lesson("L01-02", S, "More sounds: i, n, m, d",
                ["Learn the sound of each new letter: hear it, say it, and find it in a word.",
                 "Choose the letter that makes a sound you hear (i, n, m, d).",
                 "Blend to read CVC words made from s a t p i n m d.",
@@ -201,7 +201,7 @@ def l01_02():
 
 # ------------------------------------------------------------------ L01-03
 def l01_03():
-    L = Lesson("L01-03", S, 7, "More sounds: g, o, c, k",
+    L = Lesson("L01-03", S, "More sounds: g, o, c, k",
                ["Learn the sound of each new letter: hear it, say it, and find it in a word. Know that c and k make the same sound.",
                 "Choose the letter(s) that make a sound you hear (g, o, c, k).",
                 "Read and spell CVC words with the letters taught so far.",
@@ -282,7 +282,7 @@ def l01_03():
 
 # ------------------------------------------------------------------ L01-04
 def l01_04():
-    L = Lesson("L01-04", S, 8, "More sounds: e, u, r, h",
+    L = Lesson("L01-04", S, "More sounds: e, u, r, h",
                ["Learn the sound of each new letter: hear it, say it, and find it in a word.",
                 "Choose the letter that makes a sound you hear (e, u, r, h).",
                 "Read and spell CVC words with the letters taught so far.",
@@ -355,7 +355,7 @@ def l01_04():
 
 # ------------------------------------------------------------------ L01-05
 def l01_05():
-    L = Lesson("L01-05", S, 9, "More sounds: b, f, l, j",
+    L = Lesson("L01-05", S, "More sounds: b, f, l, j",
                ["Learn the sound of each new letter: hear it, say it, and find it in a word.",
                 "Choose the letter that makes a sound you hear (b, f, l, j).",
                 "Read and spell CVC words with the letters taught so far.",
@@ -434,7 +434,7 @@ def l01_05():
 
 # ------------------------------------------------------------------ L01-06
 def l01_06():
-    L = Lesson("L01-06", S, 10, "More sounds: v, w, y, z, x",
+    L = Lesson("L01-06", S, "More sounds: v, w, y, z, x",
                ["Learn the sound of each new letter: hear it, say it, and find it in a word.",
                 "Choose the letter that makes a sound you hear (v, w, y, z, x).",
                 "Read and spell CVC words with all the single letters taught so far.",
@@ -509,7 +509,7 @@ def l01_06():
 
 # ------------------------------------------------------------------ L01-07
 def l01_07():
-    L = Lesson("L01-07", S, 11, "The second sound of s; reading sentences and a story (Stage 01 checkpoint)",
+    L = Lesson("L01-07", S, "The second sound of s; reading sentences and a story (Stage 01 checkpoint)",
                ["Know the second sound of the letter s at the end of a word (is, his, has, as) and read these words.",
                 "Read the tricky word 'was'.",
                 "Read an eleven-sentence story and answer questions about what happened, why, and in what order.",
@@ -585,13 +585,97 @@ def l01_07():
     ex_dict_sent(L, "assessment", 3, "Tom was mad.", 2, tb["was"]); a.append(L.exercises[-1]["exercise_id"])
     cloze(L, "assessment", [2, 4], "Tom got Rex in the ___.", ["tub", "tap", "tip"], "tub", "A dog can get in a tub. A dog cannot get in a tap.", bl, k=0); a.append(L.exercises[-1]["exercise_id"])
     L.exblock("assessment", a, "Check what you learned: Stage 01 checkpoint", "Six questions. Show what you know.")
-    L.block("summary", "Summary and next step", "You can read and spell CVC words with all single-letter codes, read tricky words, read a story and write sentences. Next, Stage 02: two letters that make one sound (sh, ch, ck, ff, ll, ss, zz).", "summary")
+    L.block("summary", "Summary and next step", "You can read and spell CVC words with all single-letter codes, read tricky words, read a story and write sentences. Next: a review of all of Stage 01.", "summary")
     L.d["x_assessment_threshold_proposal"] = {"exercise_ids": a, "pass": "5 of 6", "status": "PROPOSAL - mastery thresholds are an open PO decision"}
     L.d["x_remediation_recommendation"] = "Wrong on /z/ words: replay the new-code block; contrast is/his/has with us/bus/yes. Wrong on spelling: go back to the L01-xx lesson where the code was taught (see x_remediation per exercise)."
     L.d["x_known_gaps"] = ["Stage 01 exit criteria are only partly covered: no whole-stage assessment across L01-01..L01-07 beyond this checkpoint; word-reading fluency (speed) is not assessed."]
     return L
 
 
+# ------------------------------------------------------------------ L01-08
+def l01_08():
+    L = Lesson("L01-08", S, "Stage 01 review and exit check",
+               ["Hear and read the five short vowels in the middle of a word.", "Read words with all the single letters.", "Spell words from their sounds.",
+                "Read the tricky words of Stage 01.", "Read a story of about 65 words and answer questions about it.", "Write words and sentences from dictation, and a sentence of your own."],
+               ["L01-07"], "All Stage 01 codes and tricky words.", "Nothing new: this lesson brings Stage 01 together.", "L01-01 to L01-07.")
+    L.block("intro", "What you will learn", "Today you will show how well you can read and spell. Then you will read a new story.", "intro")
+    t = lambda lid, k: prev_block(lid, k)
+    def tricky(phase, w, others, k, lid):
+        L.sc(phase, 3, "Listen. Tap the word you hear.", "Which word do you hear?", place([w] + others, w, k), w, f"You heard {w}. It is a tricky word: learn it by heart.",
+             skill("decoding.tricky_words"), remed=t(lid, w), rem_note=f"Tricky word '{w}'", audio=a_word(w, L.lid), listen=True, word=w)
+    ids = lambda: L.exercises[-1]["exercise_id"]
+    r = []
+    ex_phon(L, "review", 1, "final", ph("s", 1), ["his", "hit", "him"], t("L01-07", "blend"), k=0); r.append(ids())
+    tricky("review", "was", ["wag", "wax"], 1, "L01-07"); r.append(ids())
+    L.exblock("review", r, "Warm-up", "Remember what you learned before.")
+    five = [("pan", ["p", "a", "n"]), ("pen", ["p", "e", "n"]), ("pin", ["p", "i", "n"]), ("pot", ["p", "o", "t"]), ("pup", ["p", "u", "p"])]
+    vb = L.block("explanation", "Five vowels in the middle", "Look at the letter in the middle of each word. It changes the word. Listen to each word.", "teach", view="digraph",
+                 examples=[w for w, _ in five], assets=list(dict.fromkeys([a_word(w, L.lid) for w, _ in five] + [x for w, _ in five for x in sound_ids(L, w)])),
+                 meta={"words": [{"word": w, "graphemes": g} for w, g in five]},
+                 adult="Say pan, pen, pin slowly, one after the other, and look at each other's mouths: open wide, half open, almost closed.")
+    worked_blend(L, [("jam", ["j", "a", "m"]), ("vet", ["v", "e", "t"]), ("fix", ["f", "i", "x"]), ("log", ["l", "o", "g"]), ("cup", ["c", "u", "p"])])
+    bl = L.tb["blend"]
+    g = []
+    ex_listen_word(L, "guided", 0, "pen", ["pan", "pen", "pin"], vb, k=1); g.append(ids())
+    ex_listen_word(L, "guided", 0, "cut", ["cot", "cat", "cut"], vb, k=2); g.append(ids())
+    ex_build(L, "guided", 2, "vet", ["v", "e", "t"], bl); g.append(ids())
+    ex_build(L, "guided", 2, "jug", ["j", "u", "g"], bl); g.append(ids())
+    ex_sentence_build(L, "guided", 5, "He was in the van.", t("L01-07", "was")); g.append(ids())
+    L.exblock("guided", g, "Guided practice", "Try these together. Listen, look and say the sounds.")
+    i = []
+    ex_phon(L, "independent", 0, "medial", ph("o"), ["hot", "hat", "hut"], vb, k=0); i.append(ids())
+    ex_phon(L, "independent", 1, "rhyme", "wet", ["win", "web", "jet"], bl, k=2); i.append(ids())
+    ex_phon(L, "independent", 1, "initial", ph("y"), ["wet", "yes", "jet"], bl, k=1); i.append(ids())
+    cloze(L, "independent", [1, 3], "We go to the ___.", ["bus", "bun", "bug"], "bus", "We can go to a bus.", bl, k=1); i.append(ids())
+    cloze(L, "independent", [1, 3], "The kid has a red ___.", ["cop", "cap", "zip"], "cap", "A kid can have a red cap.", bl, k=2); i.append(ids())
+    tricky("independent", "to", ["top", "tap"], 0, "L01-04"); i.append(ids())
+    tricky("independent", "go", ["got", "gap"], 2, "L01-05"); i.append(ids())
+    ex_dict_word(L, "independent", 2, "web", bl); i.append(ids())
+    ex_dict_word(L, "independent", 2, "six", bl); i.append(ids())
+    ex_dict_sent(L, "independent", 5, "I can fix the bed.", 1, t("L01-03", "the")); i.append(ids())
+    L.exblock("independent", i, "Independent practice", "Now try these by yourself.")
+    story = ("Jim and Dad got on the bus. The bus was big and red. Jim had a bag. A ham bun was in the bag. Dad had a nap. "
+             "A man and his pup sat on the bus. The pup ran to the bag. The pup got the bun! Jim was sad. The man had a jam bun. "
+             "Jim had a bit, and the pup had a bit.")
+    pb = L.passage("The pup and the bun", story, "Natural and coherent: a trip, a problem (the pup takes the bun) and a kind ending. Told in the past only. Needs human judgement.",
+                   "Jim and his dad on a red bus; a pup takes a bun out of Jim's bag; a man shares his bun")
+    q = L.passage_q("reading", 4, "Read the story. Tap the answers.", pb,
+                    [("What was in Jim's bag?", ["a ham bun", "a red cap", "a pup"], "a ham bun", "The story says a ham bun was in the bag."),
+                     ("Who had a nap?", ["Dad", "Jim", "the man"], "Dad", "The story says Dad had a nap."),
+                     ("Why was Jim sad?", ["The pup got the bun.", "Dad had a nap.", "The bus was red."], "The pup got the bun.", "The pup got the bun, and then Jim was sad."),
+                     ("Who had a jam bun?", ["the man", "Dad", "Jim"], "the man", "The story says the man had a jam bun.")],
+                    "Read each sentence slowly and find the answer.", skill("reading.fluency.accuracy", "comprehension.literal"), remed=bl, rem_note="Blending")
+    ev = ["Jim got on the bus.", "The pup got the bun.", "Jim had a bit."]
+    seq = L.order("reading", 4, "Tap the sentences in the order they happened in the story.", "Put the story in order.", ev, "First Jim got on the bus, then the pup got the bun, and last Jim had a bit.",
+                  skill("comprehension.sequencing"), hint="Which happened first? Which happened last?", text=ev, remed=bl, rem_note="Story order")
+    L.exblock("reading", [q, seq], "Read the story", "Read, then answer.")
+    w = []
+    write_words(L, 5, ["jam", "bed", "fox", "mud"], bl); w.append(ids())
+    write_sentence(L, 5, "The pup got the bun.", t("L01-03", "the")); w.append(ids())
+    bank = ["Jim", "Dad", "pup", "man", "bus", "bag", "bun", "nap", "the", "a", "was", "had", "got", "ran", "is", "on", "in", "to", "big", "sad"]
+    model = ["The pup was bad.", "Jim had a bun in his bag.", "The man got on the bus."]
+    L.written("writing", 5, "Write your own sentence about the story. Say it first. Then write it.", "Write ONE sentence of your own about the story. The words in the box can help you.", "RUB-S01-OWN",
+              model, ["Words in the wrong order", "Missing capital or end mark"], "Read the sentence aloud. Does it sound right? Then check the capital letter, spaces and end mark.",
+              skill("writing.sentence"), text=model + bank, remed=t("L01-07", "was"), mode="own_sentence", bank=bank); w.append(ids())
+    L.exblock("writing", w, "Write", "Listen, then write.")
+    a = []
+    ex_listen_word(L, "assessment", 0, "tin", ["ten", "tan", "tin"], vb, k=2); a.append(ids())
+    ex_listen_word(L, "assessment", 0, "bug", ["bag", "bug", "big"], vb, k=1); a.append(ids())
+    ex_phon(L, "assessment", 1, "initial", ph("v"), ["van", "fan", "wag"], bl, k=0); a.append(ids())
+    ex_dict_word(L, "assessment", 2, "job", bl); a.append(ids())
+    ex_dict_word(L, "assessment", 2, "yes", bl); a.append(ids())
+    tricky("assessment", "he", ["hen", "hid"], 1, "L01-06"); a.append(ids())
+    cloze(L, "assessment", [1, 3], "Dad can fix the ___.", ["van", "vet", "win"], "van", "Dad can fix a van.", bl, k=1); a.append(ids())
+    ex_dict_sent(L, "assessment", 5, "He got on the bus.", 1, t("L01-06", "he")); a.append(ids())
+    L.exblock("assessment", a, "Check what you learned: Stage 01", "Eight questions. Show what you know.")
+    L.block("summary", "Summary and next step", "You can read and spell words with all the single letters, read tricky words, and read a story. Next, in Stage 02: two letters that make one sound.", "summary")
+    L.d["x_assessment_threshold_proposal"] = {"exercise_ids": a, "pass": "6 of 8", "status": "PROPOSAL - mastery thresholds are an open PO decision"}
+    L.d["x_remediation_recommendation"] = "Vowels mixed up: repeat 'Five vowels in the middle' and build pan, pen, pin with letter cards. Spelling: go back to the lesson where the missing letter was taught. Tricky words: practise the missed ones only."
+    L.d["x_known_gaps"] = ["Reading speed is not measured: the app has no timer for children and no approved speed target. The adult can listen to the story a second time.",
+                           "The exit check is a sample (8 questions), not a test of every Stage 01 code."]
+    return L
+
+
 def build():
     build_rubrics()
-    return [l01_01(), l01_02(), l01_03(), l01_04(), l01_05(), l01_06(), l01_07()]
+    return [l01_01(), l01_02(), l01_03(), l01_04(), l01_05(), l01_06(), l01_07(), l01_08()]

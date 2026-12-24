@@ -19,6 +19,8 @@
       "x_notes": "Alt text = the formation cue in letter_formation.json.",
       "x_used_by": [
         "L00-03",
+        "L00-05",
+        "L00-10",
         "L01-01"
       ]
     },
@@ -40,6 +42,8 @@
       "x_notes": "Alt text = the formation cue in letter_formation.json.",
       "x_used_by": [
         "L00-03",
+        "L00-06",
+        "L00-09",
         "L01-05"
       ]
     },
@@ -61,6 +65,7 @@
       "x_notes": "Alt text = the formation cue in letter_formation.json.",
       "x_used_by": [
         "L00-03",
+        "L00-05",
         "L01-03"
       ]
     },
@@ -82,6 +87,7 @@
       "x_notes": "Alt text = the formation cue in letter_formation.json.",
       "x_used_by": [
         "L00-03",
+        "L00-05",
         "L01-02"
       ]
     },
@@ -102,6 +108,7 @@
       "x_script_or_description": "Static stroke-order diagram for lower-case 'e' with numbered arrows and start dot.",
       "x_notes": "Alt text = the formation cue in letter_formation.json.",
       "x_used_by": [
+        "L00-05",
         "L01-04"
       ]
     },
@@ -142,6 +149,7 @@
       "x_script_or_description": "Static stroke-order diagram for lower-case 'g' with numbered arrows and start dot.",
       "x_notes": "Alt text = the formation cue in letter_formation.json.",
       "x_used_by": [
+        "L00-05",
         "L01-03"
       ]
     },
@@ -162,6 +170,8 @@
       "x_script_or_description": "Static stroke-order diagram for lower-case 'h' with numbered arrows and start dot.",
       "x_notes": "Alt text = the formation cue in letter_formation.json.",
       "x_used_by": [
+        "L00-06",
+        "L00-08",
         "L01-04"
       ]
     },
@@ -182,6 +192,7 @@
       "x_script_or_description": "Static stroke-order diagram for lower-case 'i' with numbered arrows and start dot.",
       "x_notes": "Alt text = the formation cue in letter_formation.json.",
       "x_used_by": [
+        "L00-06",
         "L01-02"
       ]
     },
@@ -202,6 +213,7 @@
       "x_script_or_description": "Static stroke-order diagram for lower-case 'j' with numbered arrows and start dot.",
       "x_notes": "Alt text = the formation cue in letter_formation.json.",
       "x_used_by": [
+        "L00-06",
         "L01-05"
       ]
     },
@@ -222,6 +234,7 @@
       "x_script_or_description": "Static stroke-order diagram for lower-case 'k' with numbered arrows and start dot.",
       "x_notes": "Alt text = the formation cue in letter_formation.json.",
       "x_used_by": [
+        "L00-06",
         "L01-03"
       ]
     },
@@ -242,6 +255,7 @@
       "x_script_or_description": "Static stroke-order diagram for lower-case 'l' with numbered arrows and start dot.",
       "x_notes": "Alt text = the formation cue in letter_formation.json.",
       "x_used_by": [
+        "L00-06",
         "L01-05"
       ]
     },
@@ -262,6 +276,8 @@
       "x_script_or_description": "Static stroke-order diagram for lower-case 'm' with numbered arrows and start dot.",
       "x_notes": "Alt text = the formation cue in letter_formation.json.",
       "x_used_by": [
+        "L00-06",
+        "L00-08",
         "L01-02"
       ]
     },
@@ -283,6 +299,8 @@
       "x_notes": "Alt text = the formation cue in letter_formation.json.",
       "x_used_by": [
         "L00-04",
+        "L00-06",
+        "L00-08",
         "L01-02"
       ]
     },
@@ -303,6 +321,7 @@
       "x_script_or_description": "Static stroke-order diagram for lower-case 'o' with numbered arrows and start dot.",
       "x_notes": "Alt text = the formation cue in letter_formation.json.",
       "x_used_by": [
+        "L00-05",
         "L01-03"
       ]
     },
@@ -324,7 +343,30 @@
       "x_notes": "Alt text = the formation cue in letter_formation.json.",
       "x_used_by": [
         "L00-04",
+        "L00-06",
+        "L00-09",
+        "L00-10",
         "L01-01"
+      ]
+    },
+    {
+      "asset_id": "IMG-FORM-q",
+      "asset_type": "image",
+      "uri": "images/img-form-q.svg",
+      "mime_type": "image/svg+xml",
+      "locale": "en-US",
+      "target": "q",
+      "source": "Own drawing for this project (tools/content-authoring/pictures.py, letterforms.py)",
+      "creator": "Drawn as code by Claude; not reviewed",
+      "license": "Project-owned, no third-party material",
+      "version": "0.1.0-draft",
+      "qa_status": "DRAFT",
+      "transcript_match": null,
+      "x_kind": "letter_formation",
+      "x_script_or_description": "Static stroke-order diagram for lower-case 'q' with numbered arrows and start dot.",
+      "x_notes": "Alt text = the formation cue in letter_formation.json.",
+      "x_used_by": [
+        "L00-05"
       ]
     },
     {
@@ -344,6 +386,7 @@
       "x_script_or_description": "Static stroke-order diagram for lower-case 'r' with numbered arrows and start dot.",
       "x_notes": "Alt text = the formation cue in letter_formation.json.",
       "x_used_by": [
+        "L00-06",
         "L01-04"
       ]
     },
@@ -365,6 +408,8 @@
       "x_notes": "Alt text = the formation cue in letter_formation.json.",
       "x_used_by": [
         "L00-04",
+        "L00-09",
+        "L00-10",
         "L01-01"
       ]
     },
@@ -386,6 +431,8 @@
       "x_notes": "Alt text = the formation cue in letter_formation.json.",
       "x_used_by": [
         "L00-04",
+        "L00-06",
+        "L00-10",
         "L01-01"
       ]
     },
@@ -406,6 +453,7 @@
       "x_script_or_description": "Static stroke-order diagram for lower-case 'u' with numbered arrows and start dot.",
       "x_notes": "Alt text = the formation cue in letter_formation.json.",
       "x_used_by": [
+        "L00-06",
         "L01-04"
       ]
     },
@@ -426,6 +474,7 @@
       "x_script_or_description": "Static stroke-order diagram for lower-case 'v' with numbered arrows and start dot.",
       "x_notes": "Alt text = the formation cue in letter_formation.json.",
       "x_used_by": [
+        "L00-06",
         "L01-06"
       ]
     },
@@ -446,6 +495,7 @@
       "x_script_or_description": "Static stroke-order diagram for lower-case 'w' with numbered arrows and start dot.",
       "x_notes": "Alt text = the formation cue in letter_formation.json.",
       "x_used_by": [
+        "L00-06",
         "L01-06"
       ]
     },
@@ -466,6 +516,7 @@
       "x_script_or_description": "Static stroke-order diagram for lower-case 'x' with numbered arrows and start dot.",
       "x_notes": "Alt text = the formation cue in letter_formation.json.",
       "x_used_by": [
+        "L00-06",
         "L01-06"
       ]
     },
@@ -486,6 +537,7 @@
       "x_script_or_description": "Static stroke-order diagram for lower-case 'y' with numbered arrows and start dot.",
       "x_notes": "Alt text = the formation cue in letter_formation.json.",
       "x_used_by": [
+        "L00-06",
         "L01-06"
       ]
     },
@@ -506,6 +558,7 @@
       "x_script_or_description": "Static stroke-order diagram for lower-case 'z' with numbered arrows and start dot.",
       "x_notes": "Alt text = the formation cue in letter_formation.json.",
       "x_used_by": [
+        "L00-06",
         "L01-06"
       ]
     },
@@ -647,6 +700,26 @@
       "x_notes": "Illustration must support meaning only; no text in picture.",
       "x_used_by": [
         "L01-07"
+      ]
+    },
+    {
+      "asset_id": "IMG-ILL-L01-08-01",
+      "asset_type": "image",
+      "uri": null,
+      "mime_type": null,
+      "locale": "en-US",
+      "target": "Jim and his dad on a red bus; a pup takes a bun out of Jim's bag; a man shares his bun",
+      "source": null,
+      "creator": null,
+      "license": null,
+      "version": "0.0.0-missing",
+      "qa_status": "MISSING",
+      "transcript_match": null,
+      "x_kind": "illustration",
+      "x_script_or_description": "Jim and his dad on a red bus; a pup takes a bun out of Jim's bag; a man shares his bun",
+      "x_notes": "Illustration must support meaning only; no text in picture.",
+      "x_used_by": [
+        "L01-08"
       ]
     },
     {
@@ -1350,6 +1423,24 @@
       ]
     },
     {
+      "asset_id": "IMG-OBJ-apple",
+      "asset_type": "image",
+      "uri": "images/img-obj-apple.svg",
+      "mime_type": "image/svg+xml",
+      "locale": "en-US",
+      "target": "apple",
+      "source": "Own drawing for this project (tools/content-authoring/pictures.py, letterforms.py)",
+      "creator": "Drawn as code by Claude; not reviewed",
+      "license": "Project-owned, no third-party material",
+      "version": "0.1.0-draft",
+      "qa_status": "DRAFT",
+      "transcript_match": null,
+      "x_kind": "object_picture",
+      "x_script_or_description": "Simple picture of: apple. No text.",
+      "x_notes": "Own SVG drawing; needs human check.",
+      "x_used_by": []
+    },
+    {
       "asset_id": "IMG-OBJ-bag",
       "asset_type": "image",
       "uri": "images/img-obj-bag.svg",
@@ -1364,6 +1455,24 @@
       "transcript_match": null,
       "x_kind": "object_picture",
       "x_script_or_description": "Simple picture of: bag. No text.",
+      "x_notes": "Own SVG drawing; needs human check.",
+      "x_used_by": []
+    },
+    {
+      "asset_id": "IMG-OBJ-banana",
+      "asset_type": "image",
+      "uri": "images/img-obj-banana.svg",
+      "mime_type": "image/svg+xml",
+      "locale": "en-US",
+      "target": "banana",
+      "source": "Own drawing for this project (tools/content-authoring/pictures.py, letterforms.py)",
+      "creator": "Drawn as code by Claude; not reviewed",
+      "license": "Project-owned, no third-party material",
+      "version": "0.1.0-draft",
+      "qa_status": "DRAFT",
+      "transcript_match": null,
+      "x_kind": "object_picture",
+      "x_script_or_description": "Simple picture of: banana. No text.",
       "x_notes": "Own SVG drawing; needs human check.",
       "x_used_by": []
     },
@@ -1980,6 +2089,24 @@
       "x_used_by": []
     },
     {
+      "asset_id": "IMG-OBJ-pencil",
+      "asset_type": "image",
+      "uri": "images/img-obj-pencil.svg",
+      "mime_type": "image/svg+xml",
+      "locale": "en-US",
+      "target": "pencil",
+      "source": "Own drawing for this project (tools/content-authoring/pictures.py, letterforms.py)",
+      "creator": "Drawn as code by Claude; not reviewed",
+      "license": "Project-owned, no third-party material",
+      "version": "0.1.0-draft",
+      "qa_status": "DRAFT",
+      "transcript_match": null,
+      "x_kind": "object_picture",
+      "x_script_or_description": "Simple picture of: pencil. No text.",
+      "x_notes": "Own SVG drawing; needs human check.",
+      "x_used_by": []
+    },
+    {
       "asset_id": "IMG-OBJ-pig",
       "asset_type": "image",
       "uri": "images/img-obj-pig.svg",
@@ -2070,6 +2197,24 @@
       "x_used_by": []
     },
     {
+      "asset_id": "IMG-OBJ-robot",
+      "asset_type": "image",
+      "uri": "images/img-obj-robot.svg",
+      "mime_type": "image/svg+xml",
+      "locale": "en-US",
+      "target": "robot",
+      "source": "Own drawing for this project (tools/content-authoring/pictures.py, letterforms.py)",
+      "creator": "Drawn as code by Claude; not reviewed",
+      "license": "Project-owned, no third-party material",
+      "version": "0.1.0-draft",
+      "qa_status": "DRAFT",
+      "transcript_match": null,
+      "x_kind": "object_picture",
+      "x_script_or_description": "Simple picture of: robot. No text.",
+      "x_notes": "Own SVG drawing; needs human check.",
+      "x_used_by": []
+    },
+    {
       "asset_id": "IMG-OBJ-rock",
       "asset_type": "image",
       "uri": "images/img-obj-rock.svg",
@@ -2084,6 +2229,24 @@
       "transcript_match": null,
       "x_kind": "object_picture",
       "x_script_or_description": "Simple picture of: rock. No text.",
+      "x_notes": "Own SVG drawing; needs human check.",
+      "x_used_by": []
+    },
+    {
+      "asset_id": "IMG-OBJ-rocket",
+      "asset_type": "image",
+      "uri": "images/img-obj-rocket.svg",
+      "mime_type": "image/svg+xml",
+      "locale": "en-US",
+      "target": "rocket",
+      "source": "Own drawing for this project (tools/content-authoring/pictures.py, letterforms.py)",
+      "creator": "Drawn as code by Claude; not reviewed",
+      "license": "Project-owned, no third-party material",
+      "version": "0.1.0-draft",
+      "qa_status": "DRAFT",
+      "transcript_match": null,
+      "x_kind": "object_picture",
+      "x_script_or_description": "Simple picture of: rocket. No text.",
       "x_notes": "Own SVG drawing; needs human check.",
       "x_used_by": []
     },
@@ -2250,6 +2413,24 @@
       "x_used_by": []
     },
     {
+      "asset_id": "IMG-OBJ-tomato",
+      "asset_type": "image",
+      "uri": "images/img-obj-tomato.svg",
+      "mime_type": "image/svg+xml",
+      "locale": "en-US",
+      "target": "tomato",
+      "source": "Own drawing for this project (tools/content-authoring/pictures.py, letterforms.py)",
+      "creator": "Drawn as code by Claude; not reviewed",
+      "license": "Project-owned, no third-party material",
+      "version": "0.1.0-draft",
+      "qa_status": "DRAFT",
+      "transcript_match": null,
+      "x_kind": "object_picture",
+      "x_script_or_description": "Simple picture of: tomato. No text.",
+      "x_notes": "Own SVG drawing; needs human check.",
+      "x_used_by": []
+    },
+    {
       "asset_id": "IMG-OBJ-tub",
       "asset_type": "image",
       "uri": "images/img-obj-tub.svg",
@@ -2264,6 +2445,24 @@
       "transcript_match": null,
       "x_kind": "object_picture",
       "x_script_or_description": "Simple picture of: tub. No text.",
+      "x_notes": "Own SVG drawing; needs human check.",
+      "x_used_by": []
+    },
+    {
+      "asset_id": "IMG-OBJ-umbrella",
+      "asset_type": "image",
+      "uri": "images/img-obj-umbrella.svg",
+      "mime_type": "image/svg+xml",
+      "locale": "en-US",
+      "target": "umbrella",
+      "source": "Own drawing for this project (tools/content-authoring/pictures.py, letterforms.py)",
+      "creator": "Drawn as code by Claude; not reviewed",
+      "license": "Project-owned, no third-party material",
+      "version": "0.1.0-draft",
+      "qa_status": "DRAFT",
+      "transcript_match": null,
+      "x_kind": "object_picture",
+      "x_script_or_description": "Simple picture of: umbrella. No text.",
       "x_notes": "Own SVG drawing; needs human check.",
       "x_used_by": []
     },

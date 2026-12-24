@@ -10,6 +10,14 @@ All writing activities are `short_written_response` exercises scored with a stag
 | EX-L00-02-11 | L00-02 | S00 | RUB-S00-PREWRITE | Draw each stroke five times on a lined page: a line down, a line across, a circle, a slanted line. | on_paper_then_self_check |
 | EX-L00-03-12 | L00-03 | S00 | RUB-S00-LETTER-COPY | Copy each lower-case letter three times on the line: a, b, c, d. Say the cue as you write. | on_paper_then_self_check |
 | EX-L00-04-11 | L00-04 | S00 | RUB-S00-LETTER-COPY | Copy each lower-case letter three times on the line: s, t, p, n. Say the cue as you write. | on_paper_then_self_check |
+| EX-L00-05-11 | L00-05 | S00 | RUB-S00-LETTER-COPY | Copy each lower-case letter three times on the line: c, o, a, d. Say the cue as you write. | on_paper_then_self_check |
+| EX-L00-05-12 | L00-05 | S00 | RUB-S00-LETTER-COPY | Copy each lower-case letter three times on the line: g, q, e. Say the cue as you write. | on_paper_then_self_check |
+| EX-L00-06-11 | L00-06 | S00 | RUB-S00-LETTER-COPY | Copy each lower-case letter three times on the line: l, t, i, j, u, y. Say the cue as you write. | on_paper_then_self_check |
+| EX-L00-06-12 | L00-06 | S00 | RUB-S00-LETTER-COPY | Copy each lower-case letter three times on the line: h, b, n, m, r, p, k. Say the cue as you write. | on_paper_then_self_check |
+| EX-L00-06-13 | L00-06 | S00 | RUB-S00-LETTER-COPY | Copy each lower-case letter three times on the line: v, w, x, z. Say the cue as you write. | on_paper_then_self_check |
+| EX-L00-08-13 | L00-08 | S00 | RUB-S00-LETTER-COPY | Copy each lower-case letter three times on the line: h, n, m. Say the cue as you write. | on_paper_then_self_check |
+| EX-L00-09-12 | L00-09 | S00 | RUB-S00-LETTER-COPY | Copy each lower-case letter three times on the line: s, b, p. Say the cue as you write. | on_paper_then_self_check |
+| EX-L00-10-14 | L00-10 | S00 | RUB-S00-LETTER-COPY | Copy each lower-case letter three times on the line: s, a, t, p. Say the cue as you write. | on_paper_then_self_check |
 | EX-L01-01-18 | L01-01 | S01 | RUB-S01-LETTER | Write each letter three times on the line, saying the cue as you write: s, a, t, p. | on_paper_then_self_check |
 | EX-L01-01-19 | L01-01 | S01 | RUB-S01-WORD | Listen and write. There are 3 words. | on_paper_then_self_check |
 | EX-L01-02-19 | L01-02 | S01 | RUB-S01-LETTER | Write each letter three times on the line, saying the cue as you write: i, n, m, d. | on_paper_then_self_check |
@@ -28,6 +36,9 @@ All writing activities are `short_written_response` exercises scored with a stag
 | EX-L01-06-24 | L01-06 | S01 | RUB-S01-SENT | Listen and write the sentence. It has 3 words. | on_paper_then_self_check |
 | EX-L01-07-17 | L01-07 | S01 | RUB-S01-SENT | Listen and write the sentence. It has 4 words. | on_paper_then_self_check |
 | EX-L01-07-18 | L01-07 | S01 | RUB-S01-OWN | Write ONE sentence of your own about Rex. The words in the box can help you. | on_paper_then_self_check |
+| EX-L01-08-20 | L01-08 | S01 | RUB-S01-WORD | Listen and write. There are 4 words. | on_paper_then_self_check |
+| EX-L01-08-21 | L01-08 | S01 | RUB-S01-SENT | Listen and write the sentence. It has 5 words. | on_paper_then_self_check |
+| EX-L01-08-22 | L01-08 | S01 | RUB-S01-OWN | Write ONE sentence of your own about the story. The words in the box can help you. | on_paper_then_self_check |
 | EX-L02-01-22 | L02-01 | S02 | RUB-S02-WORD | Listen and write. There are 3 words. | on_paper_then_self_check |
 | EX-L02-01-23 | L02-01 | S02 | RUB-S02-SENT | Listen and write the sentence. It has 4 words. | on_paper_then_self_check |
 | EX-L02-02-18 | L02-02 | S02 | RUB-S02-WORD | Listen and write. There are 3 words. | on_paper_then_self_check |

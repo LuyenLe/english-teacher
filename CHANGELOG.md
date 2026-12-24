@@ -4,11 +4,16 @@
 ### Added
 - Home page as a map of the pathway: where the learner is, the next lesson, stages 00-07, counts for four skills. Stage page with goals, ordered lessons, exit criteria.
 - Teaching lesson flow: review, teach, guided, independent, reading, writing, check. Sound boxes, blending slider, letter tiles, spelling from hearing, handwriting on ruled lines, comparison with a model.
-- Draft machine voice (576 of 595 sounds), 79 own drawings, own print font; every sound without a file is read by an adult.
-- `tools/draft-import/walk.mjs` does all 13 lessons like a learner; new content rules in `validate.py`.
+- Six more draft lessons, all from the approved map and without new letter-sound codes: L00-05, L00-06, L00-08, L00-09, L00-10, L01-08. 19 lessons, 414 exercises.
+- Sound play for learners who cannot read yet: rhyme, beats, first sounds. Pictures can be heard and their words are not printed.
+- A page for the adult who helps (`#/guide`).
+- A sound that fails to load stops the word and says so; the adult can read it or try again. Before, the word went on without that sound.
+- Draft machine voice (747 of 774 sounds), 87 own drawings, own print font; every sound without a file is read by an adult.
+- `tools/draft-import/walk.mjs` does every draft lesson like a learner; new content rules in `validate.py`.
 ### Changed
 - Draft lessons moved from `content/` to `content-drafts/`; the review findings are fixed (`docs/qa/REVIEW_13_STATUS.md`).
 - Schema `1.1.0-draft`: optional fields only; `1.0` bundles stay valid.
+- Every lesson opens with its warm-up, before anything new.
 ### Not changed
 - Order of the letter sounds, curriculum map, approval states. Nothing is approved or published.
 

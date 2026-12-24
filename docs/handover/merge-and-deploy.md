@@ -1,5 +1,7 @@
 # Hướng dẫn merge cho CEO và deployment (bản nháp)
 
+> Bản ghi đầu tháng 12/2026, giữ lại làm lịch sử. Hiện trạng: `PROJECT_HANDOFF.md` và `../checkpoints/AUTONOMOUS_CHECKPOINT.md`.
+
 Operational pilot – no Factory Acceptance claim. Gói này chỉ hướng dẫn; Builder KHÔNG merge, KHÔNG push `main`/`integration`, KHÔNG deploy.
 
 ## 1. Chuỗi PR và SHA đã quan sát (repo LuyenLe/english-teacher, ngày 2026-12-06)

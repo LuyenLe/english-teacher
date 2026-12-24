@@ -1,5 +1,7 @@
 # Kiến trúc và quyết định đã áp dụng (bản nháp)
 
+> Bản ghi đầu tháng 12/2026, giữ lại làm lịch sử. Hiện trạng: `PROJECT_HANDOFF.md` và `../checkpoints/AUTONOMOUS_CHECKPOINT.md`.
+
 Operational pilot – no Factory Acceptance claim. Nguồn chính: `../adr/ADR-0001-architecture.md` (trạng thái ghi trong tệp: PROPOSED).
 
 ## 1. Tóm tắt kiến trúc (như đã cài)

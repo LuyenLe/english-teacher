@@ -11,6 +11,12 @@ interface AudioApi {
   play: (ids: string[], gapMs?: number) => void;
   stop: () => void;
   playing: string | null;
+  /** True from the tap until the sound is really heard: a slow network must not look like a dead button. */
+  waiting: boolean;
+  /** The list that could not be played (lost network, damaged file), until the next play or stop. */
+  broken: string[] | null;
+  /** Fetches ahead of the first tap where sounds travel in a pack. */
+  warm: (id: string) => void;
   /** Instructions start by themselves when a step opens. */
   auto: boolean;
   setAuto: (v: boolean) => void;
@@ -26,7 +32,7 @@ export function mediaUrl(b: ContentBundle, id: string, kind: "audio" | "image"):
 // Nothing to hear. Safari on phones lets an audio element play later only if it was started inside the tap, and a sound pack arrives after the tap.
 const SILENCE = "data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA=";
 
-const Ctx = createContext<AudioApi>({ has: () => false, play: () => {}, stop: () => {}, playing: null, auto: false, setAuto: () => {} });
+const Ctx = createContext<AudioApi>({ has: () => false, play: () => {}, stop: () => {}, playing: null, waiting: false, broken: null, warm: () => {}, auto: false, setAuto: () => {} });
 export const useAudio = () => useContext(Ctx);
 
 export function AudioProvider({ b, children }: { b: ContentBundle; children: ReactNode }) {
@@ -34,12 +40,16 @@ export function AudioProvider({ b, children }: { b: ContentBundle; children: Rea
   const el = useRef<HTMLAudioElement | null>(null);
   const run = useRef(0);
   const [playing, setPlaying] = useState<string | null>(null);
+  const [waiting, setWaiting] = useState(false);
+  const [broken, setBroken] = useState<string[] | null>(null);
   const [auto, setAuto] = useState(true);
   const has = useCallback((id: string) => !!urls.get(id), [urls]);
   const stop = useCallback(() => {
     run.current++;
     el.current?.pause();
     setPlaying(null);
+    setWaiting(false);
+    setBroken(null);
   }, []);
   const play = useCallback(
     (ids: string[], gapMs = 350) => {
@@ -48,6 +58,17 @@ export function AudioProvider({ b, children }: { b: ContentBundle; children: Rea
       el.current ??= new Audio();
       const a = el.current;
       a.pause();
+      setBroken(null);
+      setWaiting(list.length > 0);
+      a.onplaying = null;
+      // Stop at the first sound that fails. Going on without it would teach a wrong word ("s, t" for "sat").
+      const fail = () => {
+        if (mine !== run.current) return;
+        run.current++;
+        setPlaying(null);
+        setWaiting(false);
+        setBroken(ids);
+      };
       if (source.openMedia && list.length) {
         a.onended = a.onerror = null;
         a.src = SILENCE;
@@ -58,15 +79,21 @@ export function AudioProvider({ b, children }: { b: ContentBundle; children: Rea
         if (i >= list.length) return setPlaying(null);
         setPlaying(list[i]);
         a.onended = () => window.setTimeout(() => next(i + 1), gapMs);
-        a.onerror = () => next(i + 1);
+        a.onerror = fail;
+        a.onplaying = () => mine === run.current && setWaiting(false);
         const start = (url: string) => {
           if (mine !== run.current) return;
           a.src = url;
           // Browsers refuse sound before the first tap: stay silent, the play button remains.
-          a.play().catch(() => mine === run.current && setPlaying(null));
+          a.play().catch((e: unknown) => {
+            if (mine !== run.current) return;
+            if ((e as DOMException)?.name === "NotSupportedError") return fail();
+            setPlaying(null);
+            setWaiting(false);
+          });
         };
         const url = urls.get(list[i])!;
-        if (source.openMedia) source.openMedia(url).then(start, () => next(i + 1));
+        if (source.openMedia) source.openMedia(url).then((u) => (u ? start(u) : fail()), fail);
         else start(url);
       };
       next(0);
@@ -74,6 +101,7 @@ export function AudioProvider({ b, children }: { b: ContentBundle; children: Rea
     [urls],
   );
   useEffect(() => stop, [stop]);
-  const api = useMemo(() => ({ has, play, stop, playing, auto, setAuto }), [has, play, stop, playing, auto]);
+  const warm = useCallback((id: string) => void (urls.get(id) && source.openMedia?.(urls.get(id)!).catch(() => {})), [urls]);
+  const api = useMemo(() => ({ has, play, stop, playing, waiting, broken, warm, auto, setAuto }), [has, play, stop, playing, waiting, broken, warm, auto]);
   return <Ctx.Provider value={api}>{children}</Ctx.Provider>;
 }

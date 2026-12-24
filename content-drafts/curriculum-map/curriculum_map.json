@@ -193,13 +193,13 @@
           "lesson_id": "L00-05",
           "title": "Lower-case formation: round letters",
           "focus": "formation family c o a d g q e",
-          "status": "PLANNED_NOT_AUTHORED"
+          "status": "AUTHORED_DRAFT"
         },
         {
           "lesson_id": "L00-06",
           "title": "Lower-case formation: line, hump and slant letters",
           "focus": "formation families l t i j u y / h b n m r p k / v w x z",
-          "status": "PLANNED_NOT_AUTHORED"
+          "status": "AUTHORED_DRAFT"
         },
         {
           "lesson_id": "L00-07",
@@ -211,19 +211,19 @@
           "lesson_id": "L00-08",
           "title": "Sound play 1: rhyme and syllables (oral)",
           "focus": "phonological awareness; needs audio",
-          "status": "PLANNED_NOT_AUTHORED"
+          "status": "AUTHORED_DRAFT"
         },
         {
           "lesson_id": "L00-09",
           "title": "Sound play 2: first sounds (oral)",
           "focus": "phonemic awareness: isolating the first sound; needs audio",
-          "status": "PLANNED_NOT_AUTHORED"
+          "status": "AUTHORED_DRAFT"
         },
         {
           "lesson_id": "L00-10",
           "title": "Stage 00 consolidation and checkpoint",
           "focus": "review of all Stage 00 outcomes",
-          "status": "PLANNED_NOT_AUTHORED"
+          "status": "AUTHORED_DRAFT"
         }
       ]
     },
@@ -320,7 +320,7 @@
           "lesson_id": "L01-08",
           "title": "Stage 01 consolidation and exit assessment",
           "focus": "mixed reading/spelling review; fluency checks; exit assessment",
-          "status": "PLANNED_NOT_AUTHORED"
+          "status": "AUTHORED_DRAFT"
         }
       ]
     },

@@ -28,7 +28,7 @@ Trạng thái: **CEO ĐÃ QUYẾT ĐỊNH**, 24/12/2026.
 
 ## Cách hiểu cần CEO biết
 
-- **Điểm 2 được áp dụng cho mọi âm thanh chính thức**, không riêng 26 âm. Vì vậy tên chữ cái, từ, câu, bài đọc và lời dẫn (569 mục, khoảng 4.200 từ) cũng cần người thu trước khi ra bản chính thức. Đề xuất: ghi phần này vào cùng hợp đồng như một đợt sau, cùng người thu, và chỉ thu khi nội dung 13 bài đã được duyệt để khỏi thu lại. Danh sách: `docs/audio/later_lines.csv`.
+- **Điểm 2 được áp dụng cho mọi âm thanh chính thức**, không riêng 26 âm. Vì vậy tên chữ cái, từ, câu, bài đọc và lời dẫn (748 mục, khoảng 5.600 từ khi có 19 bài nháp) cũng cần người thu trước khi ra bản chính thức. Đề xuất: ghi phần này vào cùng hợp đồng như một đợt sau, cùng người thu, và chỉ thu khi nội dung các bài đã được duyệt để khỏi thu lại. Danh sách: `docs/audio/later_lines.csv`.
 - **26 âm không phải 26 chữ cái.** c, k và ck dùng chung một âm. Chữ q chưa có trong các bài. sh và ch được thêm vào. x là hai âm /k/ và /s/ liền nhau.
 - **Âm hữu thanh ngắn** (b, d, g, j, w, y) khó tách hoàn toàn khỏi nguyên âm. Chuẩn áp dụng: không nghe thành một nguyên âm và trẻ vẫn ghép đúng từ. Chuyên gia quyết định từng âm.
 

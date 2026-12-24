@@ -1,0 +1,323 @@
+{
+  "lesson_id": "L00-09",
+  "stage_id": "S00",
+  "title": "Sound play: the first sound in a word",
+  "order": 8,
+  "objectives": [
+    {
+      "objective_id": "L00-09.O1",
+      "text": "Hear the first sound in a spoken word.",
+      "x_text_vi": "Nghe ra âm đầu của một từ."
+    },
+    {
+      "objective_id": "L00-09.O2",
+      "text": "Find words that start with the same sound.",
+      "x_text_vi": "Tìm các từ có cùng âm đầu."
+    },
+    {
+      "objective_id": "L00-09.O3",
+      "text": "Find a word that starts with a sound you hear.",
+      "x_text_vi": "Tìm từ bắt đầu bằng âm vừa nghe."
+    },
+    {
+      "objective_id": "L00-09.O4",
+      "text": "Keep writing the letters s, b and p.",
+      "x_text_vi": "Tiếp tục luyện viết s, b và p."
+    }
+  ],
+  "x_title_vi": "Chơi với âm: âm đầu của từ",
+  "status": "draft",
+  "content_version": "0.2.0-draft",
+  "prerequisites": [
+    "L00-08"
+  ],
+  "blocks": [
+    {
+      "block_id": "BL-L00-09-01",
+      "type": "intro",
+      "order": 1,
+      "body": "Today you will listen for the first sound in a word.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "What you will learn",
+        "title_vi": "Hôm nay học gì",
+        "x_phase": "intro",
+        "say": {
+          "text": "Today you will listen for the first sound in a word.",
+          "vi": "Hôm nay con lắng nghe âm đầu của từ.",
+          "audio": "AUD-SY-4d3e0f6886"
+        },
+        "play": [],
+        "view": "intro"
+      }
+    },
+    {
+      "block_id": "BL-L00-09-04",
+      "type": "exercise",
+      "order": 2,
+      "body": "Remember what you learned before.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Warm-up",
+        "title_vi": "Khởi động: ôn bài cũ",
+        "x_phase": "review",
+        "exercise_ids": [
+          "EX-L00-09-01"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L00-09-02",
+      "type": "audio",
+      "order": 3,
+      "body": "These words start with the same sound. Tap each picture and listen.",
+      "examples": [],
+      "asset_refs": [
+        "AUD-WD-sun",
+        "AUD-WD-sock",
+        "AUD-WD-six",
+        "AUD-WD-bus",
+        "AUD-WD-bed",
+        "AUD-WD-bag",
+        "IMG-OBJ-sun",
+        "IMG-OBJ-sock",
+        "IMG-OBJ-six",
+        "IMG-OBJ-bus",
+        "IMG-OBJ-bed",
+        "IMG-OBJ-bag"
+      ],
+      "metadata": {
+        "title": "Words that start the same way",
+        "title_vi": "Các từ có cùng âm đầu",
+        "x_phase": "teach",
+        "groups": [
+          {
+            "words": [
+              "sun",
+              "sock",
+              "six"
+            ]
+          },
+          {
+            "words": [
+              "bus",
+              "bed",
+              "bag"
+            ]
+          }
+        ],
+        "say": {
+          "text": "These words start with the same sound. Tap each picture and listen.",
+          "vi": "Các từ này có cùng âm đầu. Chạm từng tranh và nghe.",
+          "audio": "AUD-SY-30aa9e00d9"
+        },
+        "play": [],
+        "view": "picture_words",
+        "adult": {
+          "en": "Say the first sound, not the letter name: s-s-sun, not 'ess'. Hold the sound a little, then say the whole word.",
+          "vi": "Đọc âm đầu, không đọc tên chữ: s-s-sun, không phải \"ét\". Giữ âm một chút rồi đọc cả từ."
+        }
+      }
+    },
+    {
+      "block_id": "BL-L00-09-03",
+      "type": "audio",
+      "order": 4,
+      "body": "Listen to the first sound. Then listen to the word.",
+      "examples": [],
+      "asset_refs": [
+        "AUD-WD-dog",
+        "AUD-WD-pig",
+        "AUD-WD-rug",
+        "IMG-OBJ-dog",
+        "IMG-OBJ-pig",
+        "IMG-OBJ-rug",
+        "AUD-PH-d",
+        "AUD-PH-p",
+        "AUD-PH-r"
+      ],
+      "metadata": {
+        "title": "First the sound, then the word",
+        "title_vi": "Âm đầu trước, cả từ sau",
+        "x_phase": "worked_example",
+        "groups": [
+          {
+            "words": [
+              "dog"
+            ],
+            "sound": "aud-ph-d"
+          },
+          {
+            "words": [
+              "pig"
+            ],
+            "sound": "aud-ph-p"
+          },
+          {
+            "words": [
+              "rug"
+            ],
+            "sound": "aud-ph-r"
+          }
+        ],
+        "say": {
+          "text": "Listen to the first sound. Then listen to the word.",
+          "vi": "Nghe âm đầu. Rồi nghe cả từ.",
+          "audio": "AUD-SY-2b3b6420f8"
+        },
+        "play": [],
+        "view": "picture_words",
+        "adult": {
+          "en": "Ask: What is the first sound in dog? Say only the sound, short and clean, with no extra vowel after it.",
+          "vi": "Hỏi: Âm đầu của dog là gì? Chỉ đọc âm đó, ngắn và gọn, không thêm nguyên âm phía sau."
+        }
+      }
+    },
+    {
+      "block_id": "BL-L00-09-05",
+      "type": "exercise",
+      "order": 5,
+      "body": "Try these together.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Guided practice",
+        "title_vi": "Làm cùng nhau",
+        "x_phase": "guided",
+        "exercise_ids": [
+          "EX-L00-09-02",
+          "EX-L00-09-03",
+          "EX-L00-09-04",
+          "EX-L00-09-05"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L00-09-06",
+      "type": "exercise",
+      "order": 6,
+      "body": "Now try these by yourself.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Independent practice",
+        "title_vi": "Tự làm",
+        "x_phase": "independent",
+        "exercise_ids": [
+          "EX-L00-09-06",
+          "EX-L00-09-07",
+          "EX-L00-09-08",
+          "EX-L00-09-09",
+          "EX-L00-09-10",
+          "EX-L00-09-11"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L00-09-07",
+      "type": "exercise",
+      "order": 7,
+      "body": "Copy the letters on paper.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Write the letters",
+        "title_vi": "Viết chữ",
+        "x_phase": "writing",
+        "exercise_ids": [
+          "EX-L00-09-12"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L00-09-08",
+      "type": "exercise",
+      "order": 8,
+      "body": "Four questions. Show what you know.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Check what you learned",
+        "title_vi": "Kiểm tra lại",
+        "x_phase": "assessment",
+        "exercise_ids": [
+          "EX-L00-09-13",
+          "EX-L00-09-14",
+          "EX-L00-09-15",
+          "EX-L00-09-16"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L00-09-09",
+      "type": "summary",
+      "order": 9,
+      "body": "You can hear the first sound in a word. Next: a check of everything in this stage.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Summary and next step",
+        "title_vi": "Tổng kết",
+        "x_phase": "summary",
+        "say": {
+          "text": "Well done! You finished this lesson.",
+          "vi": "Giỏi lắm! Con đã học xong bài này.",
+          "audio": "AUD-SY-75a45ea519"
+        },
+        "play": [],
+        "view": "summary"
+      }
+    }
+  ],
+  "x_prerequisite_knowledge": "Can hear rhyme and count beats in spoken words.",
+  "x_new_knowledge": "The first sound in a word, by ear and picture. The sounds are not linked to letters yet: that starts in Stage 01.",
+  "x_review_knowledge": "L00-08: rhyme and beats.",
+  "x_approval": {
+    "state": "DRAFT",
+    "approved_by": null,
+    "origin": "AUTHORED_BY_CLAUDE_UNDER_PO_AUTHORIZATION (DR-001); not reviewed by a literacy expert"
+  },
+  "x_assessment_threshold_proposal": {
+    "exercise_ids": [
+      "EX-L00-09-13",
+      "EX-L00-09-14",
+      "EX-L00-09-15",
+      "EX-L00-09-16"
+    ],
+    "pass": "3 of 4",
+    "status": "PROPOSAL - mastery thresholds are an open PO decision"
+  },
+  "x_remediation_recommendation": "If 2 or fewer are correct: use the learner's own name and things in the room. Say the first sound, hold it, and let the learner finish the word.",
+  "x_known_gaps": [
+    "The writing task keeps the hand in practice; it is not about first sounds.",
+    "Missing files: 1 audio, 0 image.",
+    "0 of 13 listening exercises need an adult to read aloud because the sound file is missing.",
+    "Every sound file that exists is a DRAFT machine voice; no person has listened to and approved it."
+  ],
+  "x_gpc_scope": {
+    "taught_before": [],
+    "new_in_this_lesson": [],
+    "tricky_words_taught_before": [],
+    "tricky_words_new": []
+  },
+  "x_exercise_ids": [
+    "EX-L00-09-01",
+    "EX-L00-09-02",
+    "EX-L00-09-03",
+    "EX-L00-09-04",
+    "EX-L00-09-05",
+    "EX-L00-09-06",
+    "EX-L00-09-07",
+    "EX-L00-09-08",
+    "EX-L00-09-09",
+    "EX-L00-09-10",
+    "EX-L00-09-11",
+    "EX-L00-09-12",
+    "EX-L00-09-13",
+    "EX-L00-09-14",
+    "EX-L00-09-15",
+    "EX-L00-09-16"
+  ]
+}

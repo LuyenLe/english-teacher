@@ -1,5 +1,7 @@
 # Bảng trạng thái FR / NFR / DoD (bản nháp)
 
+> Bản ghi đầu tháng 12/2026, giữ lại làm lịch sử. Hiện trạng: `PROJECT_HANDOFF.md` và `../checkpoints/AUTONOMOUS_CHECKPOINT.md`.
+
 Operational pilot – no Factory Acceptance claim. Phạm vi: phần mềm tại `83f0ebb` (PR #11), chỉ dữ liệu fixture tổng hợp có nhãn. Không mục DoD nào được đánh dấu đạt.
 Quy ước: **Đạt (fixture)** = đạt ở mức kiểm tra phần mềm bằng fixture, chưa phải đạt acceptance sản phẩm. **Không đạt** = chưa làm hoặc kiểm không đạt. **BLOCKED** = không kiểm được tới khi mở khóa.
 Chữ viết tắt bằng chứng: QA = `docs/qa/TU-07-qa-summary.md`; LOG-n = `docs/evidence/TU-0n-test-log.txt`; GAPS = `docs/contract/gaps.md`; AXE = `docs/evidence/TU-07-axe-results.json`.

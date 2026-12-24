@@ -1,0 +1,1609 @@
+{
+  "lesson_id": "L00-09",
+  "content_version": "0.2.0-draft",
+  "exercises": [
+    {
+      "exercise_id": "EX-L00-09-01",
+      "type": "single_choice",
+      "prompt": "Listen to the word. Tap the picture that rhymes with it.",
+      "options": [
+        {
+          "id": "o1",
+          "text": "dig"
+        },
+        {
+          "id": "o2",
+          "text": "pin"
+        },
+        {
+          "id": "o3",
+          "text": "cup"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o1",
+      "feedback": {
+        "correct": "Yes! Pig and dig rhyme. They end with the same sounds.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "Pig and dig rhyme. They end with the same sounds.",
+        "hint": "Say both words aloud. Listen to the end."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonemic.awareness"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L00-09",
+      "x_phase": "review",
+      "x_objective_ids": [
+        "L00-09.O1"
+      ],
+      "x_instructions": "Listen to the word. Tap the picture that rhymes with it.",
+      "x_say": "Listen to the word. Tap the picture that rhymes with it.",
+      "x_say_vi": "Nghe từ. Chạm vào tranh có từ cùng vần.",
+      "x_interaction": "pick",
+      "x_target": {
+        "kind": "picture",
+        "text": "pig"
+      },
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-9e4af6d642",
+        "stimulus": [
+          "AUD-WD-pig"
+        ],
+        "explanation": "AUD-SY-189870bb5e",
+        "hint": "AUD-SY-486ebd03dd"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L00-09",
+        "texts": []
+      },
+      "x_asset_refs": [
+        "AUD-WD-dig",
+        "AUD-WD-pin",
+        "AUD-WD-cup",
+        "IMG-OBJ-pig",
+        "AUD-WD-pig"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L00-08",
+        "block_id": "BL-L00-08-02",
+        "note": ""
+      },
+      "x_option_media": {
+        "o1": {
+          "image": "IMG-OBJ-dig",
+          "alt": "a picture of a dig"
+        },
+        "o2": {
+          "image": "IMG-OBJ-pin",
+          "alt": "a picture of a pin"
+        },
+        "o3": {
+          "image": "IMG-OBJ-cup",
+          "alt": "a picture of a cup"
+        }
+      },
+      "x_logic": {
+        "kind": "rhyme",
+        "target": "pig",
+        "expected": [
+          "dig"
+        ]
+      }
+    },
+    {
+      "exercise_id": "EX-L00-09-02",
+      "type": "single_choice",
+      "prompt": "Listen to the word. Tap the picture that starts with the same sound.",
+      "options": [
+        {
+          "id": "o1",
+          "text": "sock"
+        },
+        {
+          "id": "o2",
+          "text": "bed"
+        },
+        {
+          "id": "o3",
+          "text": "pig"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o1",
+      "feedback": {
+        "correct": "Yes! Sun and sock start with the same sound.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "Sun and sock start with the same sound.",
+        "hint": "Say each word slowly. Listen to the start."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonemic.awareness"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L00-09",
+      "x_phase": "guided",
+      "x_objective_ids": [
+        "L00-09.O2"
+      ],
+      "x_instructions": "Listen to the word. Tap the picture that starts with the same sound.",
+      "x_say": "Listen to the word. Tap the picture that starts with the same sound.",
+      "x_say_vi": "Nghe từ. Chạm vào tranh có từ cùng âm đầu.",
+      "x_interaction": "pick",
+      "x_target": {
+        "kind": "picture",
+        "text": "sun"
+      },
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-ce5b16fcad",
+        "stimulus": [
+          "AUD-WD-sun"
+        ],
+        "explanation": "AUD-SY-34e1ef2f3d",
+        "hint": "AUD-SY-94baadb959"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L00-09",
+        "texts": []
+      },
+      "x_asset_refs": [
+        "AUD-WD-sock",
+        "AUD-WD-bed",
+        "AUD-WD-pig",
+        "IMG-OBJ-sun",
+        "AUD-WD-sun"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L00-09",
+        "block_id": "BL-L00-09-02",
+        "note": ""
+      },
+      "x_option_media": {
+        "o1": {
+          "image": "IMG-OBJ-sock",
+          "alt": "a picture of a sock"
+        },
+        "o2": {
+          "image": "IMG-OBJ-bed",
+          "alt": "a picture of a bed"
+        },
+        "o3": {
+          "image": "IMG-OBJ-pig",
+          "alt": "a picture of a pig"
+        }
+      },
+      "x_logic": {
+        "kind": "initial",
+        "target": "/s/",
+        "expected": [
+          "sock"
+        ]
+      }
+    },
+    {
+      "exercise_id": "EX-L00-09-03",
+      "type": "single_choice",
+      "prompt": "Listen to the word. Tap the picture that starts with the same sound.",
+      "options": [
+        {
+          "id": "o1",
+          "text": "fan"
+        },
+        {
+          "id": "o2",
+          "text": "sun"
+        },
+        {
+          "id": "o3",
+          "text": "bag"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o3",
+      "feedback": {
+        "correct": "Yes! Bus and bag start with the same sound.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "Bus and bag start with the same sound.",
+        "hint": "Say each word slowly. Listen to the start."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonemic.awareness"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L00-09",
+      "x_phase": "guided",
+      "x_objective_ids": [
+        "L00-09.O2"
+      ],
+      "x_instructions": "Listen to the word. Tap the picture that starts with the same sound.",
+      "x_say": "Listen to the word. Tap the picture that starts with the same sound.",
+      "x_say_vi": "Nghe từ. Chạm vào tranh có từ cùng âm đầu.",
+      "x_interaction": "pick",
+      "x_target": {
+        "kind": "picture",
+        "text": "bus"
+      },
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-ce5b16fcad",
+        "stimulus": [
+          "AUD-WD-bus"
+        ],
+        "explanation": "AUD-SY-b84f358638",
+        "hint": "AUD-SY-94baadb959"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L00-09",
+        "texts": []
+      },
+      "x_asset_refs": [
+        "AUD-WD-fan",
+        "AUD-WD-sun",
+        "AUD-WD-bag",
+        "IMG-OBJ-bus",
+        "AUD-WD-bus"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L00-09",
+        "block_id": "BL-L00-09-02",
+        "note": ""
+      },
+      "x_option_media": {
+        "o1": {
+          "image": "IMG-OBJ-fan",
+          "alt": "a picture of a fan"
+        },
+        "o2": {
+          "image": "IMG-OBJ-sun",
+          "alt": "a picture of a sun"
+        },
+        "o3": {
+          "image": "IMG-OBJ-bag",
+          "alt": "a picture of a bag"
+        }
+      },
+      "x_logic": {
+        "kind": "initial",
+        "target": "/b/",
+        "expected": [
+          "bag"
+        ]
+      }
+    },
+    {
+      "exercise_id": "EX-L00-09-04",
+      "type": "single_choice",
+      "prompt": "Listen. Tap the picture that starts with this sound.",
+      "options": [
+        {
+          "id": "o1",
+          "text": "dog"
+        },
+        {
+          "id": "o2",
+          "text": "pig"
+        },
+        {
+          "id": "o3",
+          "text": "van"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o2",
+      "feedback": {
+        "correct": "Yes! The word pig starts with this sound.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The word pig starts with this sound.",
+        "hint": "Say each word slowly. Listen to the start."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonemic.awareness"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L00-09",
+      "x_phase": "guided",
+      "x_objective_ids": [
+        "L00-09.O1",
+        "L00-09.O3"
+      ],
+      "x_instructions": "Listen. Tap the picture that starts with this sound.",
+      "x_say": "Listen. Tap the picture that starts with this sound.",
+      "x_say_vi": "Nghe âm. Chạm vào tranh có từ bắt đầu bằng âm này.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-441e48d973",
+        "stimulus": [
+          "AUD-PH-p"
+        ],
+        "explanation": "AUD-SY-55e88cc0f4",
+        "hint": "AUD-SY-94baadb959"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L00-09",
+        "texts": []
+      },
+      "x_asset_refs": [
+        "AUD-WD-dog",
+        "AUD-WD-pig",
+        "AUD-WD-van",
+        "AUD-PH-p"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L00-09",
+        "block_id": "BL-L00-09-03",
+        "note": ""
+      },
+      "x_option_media": {
+        "o1": {
+          "image": "IMG-OBJ-dog",
+          "alt": "a picture of a dog"
+        },
+        "o2": {
+          "image": "IMG-OBJ-pig",
+          "alt": "a picture of a pig"
+        },
+        "o3": {
+          "image": "IMG-OBJ-van",
+          "alt": "a picture of a van"
+        }
+      },
+      "x_logic": {
+        "kind": "initial",
+        "target": "/p/",
+        "expected": [
+          "pig"
+        ]
+      }
+    },
+    {
+      "exercise_id": "EX-L00-09-05",
+      "type": "single_choice",
+      "prompt": "Listen. Tap the picture that starts with this sound.",
+      "options": [
+        {
+          "id": "o1",
+          "text": "duck"
+        },
+        {
+          "id": "o2",
+          "text": "rat"
+        },
+        {
+          "id": "o3",
+          "text": "fox"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o1",
+      "feedback": {
+        "correct": "Yes! The word duck starts with this sound.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The word duck starts with this sound.",
+        "hint": "Say each word slowly. Listen to the start."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonemic.awareness"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L00-09",
+      "x_phase": "guided",
+      "x_objective_ids": [
+        "L00-09.O1",
+        "L00-09.O3"
+      ],
+      "x_instructions": "Listen. Tap the picture that starts with this sound.",
+      "x_say": "Listen. Tap the picture that starts with this sound.",
+      "x_say_vi": "Nghe âm. Chạm vào tranh có từ bắt đầu bằng âm này.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-441e48d973",
+        "stimulus": [
+          "AUD-PH-d"
+        ],
+        "explanation": "AUD-SY-82467b14a0",
+        "hint": "AUD-SY-94baadb959"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L00-09",
+        "texts": []
+      },
+      "x_asset_refs": [
+        "AUD-WD-duck",
+        "AUD-WD-rat",
+        "AUD-WD-fox",
+        "AUD-PH-d"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L00-09",
+        "block_id": "BL-L00-09-03",
+        "note": ""
+      },
+      "x_option_media": {
+        "o1": {
+          "image": "IMG-OBJ-duck",
+          "alt": "a picture of a duck"
+        },
+        "o2": {
+          "image": "IMG-OBJ-rat",
+          "alt": "a picture of a rat"
+        },
+        "o3": {
+          "image": "IMG-OBJ-fox",
+          "alt": "a picture of a fox"
+        }
+      },
+      "x_logic": {
+        "kind": "initial",
+        "target": "/d/",
+        "expected": [
+          "duck"
+        ]
+      }
+    },
+    {
+      "exercise_id": "EX-L00-09-06",
+      "type": "single_choice",
+      "prompt": "Listen to the word. Tap the picture that starts with the same sound.",
+      "options": [
+        {
+          "id": "o1",
+          "text": "hat"
+        },
+        {
+          "id": "o2",
+          "text": "net"
+        },
+        {
+          "id": "o3",
+          "text": "tub"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o3",
+      "feedback": {
+        "correct": "Yes! Tap and tub start with the same sound.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "Tap and tub start with the same sound.",
+        "hint": "Say each word slowly. Listen to the start."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonemic.awareness"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L00-09",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L00-09.O2"
+      ],
+      "x_instructions": "Listen to the word. Tap the picture that starts with the same sound.",
+      "x_say": "Listen to the word. Tap the picture that starts with the same sound.",
+      "x_say_vi": "Nghe từ. Chạm vào tranh có từ cùng âm đầu.",
+      "x_interaction": "pick",
+      "x_target": {
+        "kind": "picture",
+        "text": "tap"
+      },
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-ce5b16fcad",
+        "stimulus": [
+          "AUD-WD-tap"
+        ],
+        "explanation": "AUD-SY-b2b70b509c",
+        "hint": "AUD-SY-94baadb959"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L00-09",
+        "texts": []
+      },
+      "x_asset_refs": [
+        "AUD-WD-hat",
+        "AUD-WD-net",
+        "AUD-WD-tub",
+        "IMG-OBJ-tap",
+        "AUD-WD-tap"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L00-09",
+        "block_id": "BL-L00-09-02",
+        "note": ""
+      },
+      "x_option_media": {
+        "o1": {
+          "image": "IMG-OBJ-hat",
+          "alt": "a picture of a hat"
+        },
+        "o2": {
+          "image": "IMG-OBJ-net",
+          "alt": "a picture of a net"
+        },
+        "o3": {
+          "image": "IMG-OBJ-tub",
+          "alt": "a picture of a tub"
+        }
+      },
+      "x_logic": {
+        "kind": "initial",
+        "target": "/t/",
+        "expected": [
+          "tub"
+        ]
+      }
+    },
+    {
+      "exercise_id": "EX-L00-09-07",
+      "type": "single_choice",
+      "prompt": "Listen to the word. Tap the picture that starts with the same sound.",
+      "options": [
+        {
+          "id": "o1",
+          "text": "net"
+        },
+        {
+          "id": "o2",
+          "text": "mud"
+        },
+        {
+          "id": "o3",
+          "text": "hen"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o2",
+      "feedback": {
+        "correct": "Yes! Map and mud start with the same sound.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "Map and mud start with the same sound.",
+        "hint": "Say each word slowly. Listen to the start."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonemic.awareness"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L00-09",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L00-09.O2"
+      ],
+      "x_instructions": "Listen to the word. Tap the picture that starts with the same sound.",
+      "x_say": "Listen to the word. Tap the picture that starts with the same sound.",
+      "x_say_vi": "Nghe từ. Chạm vào tranh có từ cùng âm đầu.",
+      "x_interaction": "pick",
+      "x_target": {
+        "kind": "picture",
+        "text": "map"
+      },
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-ce5b16fcad",
+        "stimulus": [
+          "AUD-WD-map"
+        ],
+        "explanation": "AUD-SY-8d87e3fd16",
+        "hint": "AUD-SY-94baadb959"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L00-09",
+        "texts": []
+      },
+      "x_asset_refs": [
+        "AUD-WD-net",
+        "AUD-WD-mud",
+        "AUD-WD-hen",
+        "IMG-OBJ-map",
+        "AUD-WD-map"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L00-09",
+        "block_id": "BL-L00-09-02",
+        "note": ""
+      },
+      "x_option_media": {
+        "o1": {
+          "image": "IMG-OBJ-net",
+          "alt": "a picture of a net"
+        },
+        "o2": {
+          "image": "IMG-OBJ-mud",
+          "alt": "a picture of a mud"
+        },
+        "o3": {
+          "image": "IMG-OBJ-hen",
+          "alt": "a picture of a hen"
+        }
+      },
+      "x_logic": {
+        "kind": "initial",
+        "target": "/m/",
+        "expected": [
+          "mud"
+        ]
+      }
+    },
+    {
+      "exercise_id": "EX-L00-09-08",
+      "type": "single_choice",
+      "prompt": "Listen. Tap the picture that starts with this sound.",
+      "options": [
+        {
+          "id": "o1",
+          "text": "web"
+        },
+        {
+          "id": "o2",
+          "text": "bell"
+        },
+        {
+          "id": "o3",
+          "text": "rug"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o3",
+      "feedback": {
+        "correct": "Yes! The word rug starts with this sound.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The word rug starts with this sound.",
+        "hint": "Say each word slowly. Listen to the start."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonemic.awareness"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L00-09",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L00-09.O1",
+        "L00-09.O3"
+      ],
+      "x_instructions": "Listen. Tap the picture that starts with this sound.",
+      "x_say": "Listen. Tap the picture that starts with this sound.",
+      "x_say_vi": "Nghe âm. Chạm vào tranh có từ bắt đầu bằng âm này.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-441e48d973",
+        "stimulus": [
+          "AUD-PH-r"
+        ],
+        "explanation": "AUD-SY-d9754e39a6",
+        "hint": "AUD-SY-94baadb959"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L00-09",
+        "texts": []
+      },
+      "x_asset_refs": [
+        "AUD-WD-web",
+        "AUD-WD-bell",
+        "AUD-WD-rug",
+        "AUD-PH-r"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L00-09",
+        "block_id": "BL-L00-09-03",
+        "note": ""
+      },
+      "x_option_media": {
+        "o1": {
+          "image": "IMG-OBJ-web",
+          "alt": "a picture of a web"
+        },
+        "o2": {
+          "image": "IMG-OBJ-bell",
+          "alt": "a picture of a bell"
+        },
+        "o3": {
+          "image": "IMG-OBJ-rug",
+          "alt": "a picture of a rug"
+        }
+      },
+      "x_logic": {
+        "kind": "initial",
+        "target": "/r/",
+        "expected": [
+          "rug"
+        ]
+      }
+    },
+    {
+      "exercise_id": "EX-L00-09-09",
+      "type": "single_choice",
+      "prompt": "Listen. Tap the picture that starts with this sound.",
+      "options": [
+        {
+          "id": "o1",
+          "text": "log"
+        },
+        {
+          "id": "o2",
+          "text": "web"
+        },
+        {
+          "id": "o3",
+          "text": "jam"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o1",
+      "feedback": {
+        "correct": "Yes! The word log starts with this sound.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The word log starts with this sound.",
+        "hint": "Say each word slowly. Listen to the start."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonemic.awareness"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L00-09",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L00-09.O1",
+        "L00-09.O3"
+      ],
+      "x_instructions": "Listen. Tap the picture that starts with this sound.",
+      "x_say": "Listen. Tap the picture that starts with this sound.",
+      "x_say_vi": "Nghe âm. Chạm vào tranh có từ bắt đầu bằng âm này.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-441e48d973",
+        "stimulus": [
+          "AUD-PH-l"
+        ],
+        "explanation": "AUD-SY-de9293d595",
+        "hint": "AUD-SY-94baadb959"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L00-09",
+        "texts": []
+      },
+      "x_asset_refs": [
+        "AUD-WD-log",
+        "AUD-WD-web",
+        "AUD-WD-jam",
+        "AUD-PH-l"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L00-09",
+        "block_id": "BL-L00-09-03",
+        "note": ""
+      },
+      "x_option_media": {
+        "o1": {
+          "image": "IMG-OBJ-log",
+          "alt": "a picture of a log"
+        },
+        "o2": {
+          "image": "IMG-OBJ-web",
+          "alt": "a picture of a web"
+        },
+        "o3": {
+          "image": "IMG-OBJ-jam",
+          "alt": "a picture of a jam"
+        }
+      },
+      "x_logic": {
+        "kind": "initial",
+        "target": "/l/",
+        "expected": [
+          "log"
+        ]
+      }
+    },
+    {
+      "exercise_id": "EX-L00-09-10",
+      "type": "multiple_select",
+      "prompt": "Tap the two pictures that start with the same sound.",
+      "options": [
+        {
+          "id": "o1",
+          "text": "cat"
+        },
+        {
+          "id": "o2",
+          "text": "bus"
+        },
+        {
+          "id": "o3",
+          "text": "cup"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": [
+        "o1",
+        "o3"
+      ],
+      "feedback": {
+        "correct": "Yes! Cat and cup start with the same sound.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "Cat and cup start with the same sound.",
+        "hint": "Tap Listen under each picture. Which two start the same way?"
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonemic.awareness"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L00-09",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L00-09.O2"
+      ],
+      "x_instructions": "Tap the two pictures that start with the same sound.",
+      "x_say": "Tap the two pictures that start with the same sound.",
+      "x_say_vi": "Chạm hai tranh có từ cùng âm đầu.",
+      "x_interaction": "pick_many",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-9f6ab8dd2f",
+        "stimulus": [],
+        "explanation": "AUD-SY-a6cfc91ee6",
+        "hint": "AUD-SY-0c844e5407"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L00-09",
+        "texts": []
+      },
+      "x_asset_refs": [
+        "AUD-WD-cat",
+        "AUD-WD-bus",
+        "AUD-WD-cup"
+      ],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L00-09",
+        "block_id": "BL-L00-09-02",
+        "note": ""
+      },
+      "x_option_media": {
+        "o1": {
+          "image": "IMG-OBJ-cat",
+          "alt": "a picture of a cat"
+        },
+        "o2": {
+          "image": "IMG-OBJ-bus",
+          "alt": "a picture of a bus"
+        },
+        "o3": {
+          "image": "IMG-OBJ-cup",
+          "alt": "a picture of a cup"
+        }
+      },
+      "x_logic": {
+        "kind": "initial_pair",
+        "target": "",
+        "expected": [
+          "cat",
+          "cup"
+        ]
+      }
+    },
+    {
+      "exercise_id": "EX-L00-09-11",
+      "type": "multiple_select",
+      "prompt": "Tap the two pictures that start with the same sound.",
+      "options": [
+        {
+          "id": "o1",
+          "text": "dish"
+        },
+        {
+          "id": "o2",
+          "text": "pot"
+        },
+        {
+          "id": "o3",
+          "text": "pan"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": [
+        "o2",
+        "o3"
+      ],
+      "feedback": {
+        "correct": "Yes! Pot and pan start with the same sound.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "Pot and pan start with the same sound.",
+        "hint": "Tap Listen under each picture. Which two start the same way?"
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonemic.awareness"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L00-09",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L00-09.O2"
+      ],
+      "x_instructions": "Tap the two pictures that start with the same sound.",
+      "x_say": "Tap the two pictures that start with the same sound.",
+      "x_say_vi": "Chạm hai tranh có từ cùng âm đầu.",
+      "x_interaction": "pick_many",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-9f6ab8dd2f",
+        "stimulus": [],
+        "explanation": "AUD-SY-9375936376",
+        "hint": "AUD-SY-0c844e5407"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L00-09",
+        "texts": []
+      },
+      "x_asset_refs": [
+        "AUD-WD-dish",
+        "AUD-WD-pot",
+        "AUD-WD-pan"
+      ],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L00-09",
+        "block_id": "BL-L00-09-02",
+        "note": ""
+      },
+      "x_option_media": {
+        "o1": {
+          "image": "IMG-OBJ-dish",
+          "alt": "a picture of a dish"
+        },
+        "o2": {
+          "image": "IMG-OBJ-pot",
+          "alt": "a picture of a pot"
+        },
+        "o3": {
+          "image": "IMG-OBJ-pan",
+          "alt": "a picture of a pan"
+        }
+      },
+      "x_logic": {
+        "kind": "initial_pair",
+        "target": "",
+        "expected": [
+          "pan",
+          "pot"
+        ]
+      }
+    },
+    {
+      "exercise_id": "EX-L00-09-12",
+      "type": "short_written_response",
+      "prompt": "Copy each lower-case letter three times on the line: s, b, p. Say the cue as you write.",
+      "options": null,
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": {
+        "type": "rubric",
+        "rubric_id": "RUB-S00-LETTER-COPY"
+      },
+      "feedback": {
+        "correct": "Compare your writing with the checklist. Your letters have the right shape and start in the right place.",
+        "incorrect": "Check each line of the checklist. Look at the start dot. Trace the letter again and say the cue as you go."
+      },
+      "scoring": {
+        "method": "rubric",
+        "max_points": 7,
+        "rubric_id": "RUB-S00-LETTER-COPY",
+        "scored_by": "adult reviewer or learner self-check; AI may not assign the official score"
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "writing.letter_formation"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L00-09",
+      "x_phase": "writing",
+      "x_objective_ids": [
+        "L00-09.O4"
+      ],
+      "x_instructions": "Write each letter three times. Say the steps as you write.",
+      "x_say": "Write each letter three times. Say the steps as you write.",
+      "x_say_vi": "Viết mỗi chữ ba lần. Vừa viết vừa nói các bước.",
+      "x_interaction": "write",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-60afab3841",
+        "stimulus": [],
+        "explanation": null,
+        "hint": null
+      },
+      "x_decodable_check": {
+        "lesson_id": "L00-09",
+        "texts": []
+      },
+      "x_asset_refs": [
+        "IMG-FORM-s",
+        "IMG-FORM-b",
+        "IMG-FORM-p"
+      ],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L00-06",
+        "block_id": "BL-L00-06-03",
+        "note": ""
+      },
+      "x_model_responses": [
+        "s s s   b b b   p p p (each following the cue)"
+      ],
+      "x_common_errors": [
+        "b written as d",
+        "p does not go under the line"
+      ],
+      "x_correction_guidance": "Trace the model three times while saying the cue, then copy once from memory.",
+      "x_response_mode": "on_paper_then_self_check",
+      "x_write_mode": "letters",
+      "x_word_bank": null,
+      "x_engine_note": "recorded as an attempt without right/wrong or score; checked by an adult or by the learner with the rubric",
+      "x_letters": [
+        "s",
+        "b",
+        "p"
+      ]
+    },
+    {
+      "exercise_id": "EX-L00-09-13",
+      "type": "single_choice",
+      "prompt": "Listen to the word. Tap the picture that starts with the same sound.",
+      "options": [
+        {
+          "id": "o1",
+          "text": "pan"
+        },
+        {
+          "id": "o2",
+          "text": "bell"
+        },
+        {
+          "id": "o3",
+          "text": "dish"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o2",
+      "feedback": {
+        "correct": "Yes! Bed and bell start with the same sound.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "Bed and bell start with the same sound.",
+        "hint": "Say each word slowly. Listen to the start."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonemic.awareness"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L00-09",
+      "x_phase": "assessment",
+      "x_objective_ids": [
+        "L00-09.O2"
+      ],
+      "x_instructions": "Listen to the word. Tap the picture that starts with the same sound.",
+      "x_say": "Listen to the word. Tap the picture that starts with the same sound.",
+      "x_say_vi": "Nghe từ. Chạm vào tranh có từ cùng âm đầu.",
+      "x_interaction": "pick",
+      "x_target": {
+        "kind": "picture",
+        "text": "bed"
+      },
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-ce5b16fcad",
+        "stimulus": [
+          "AUD-WD-bed"
+        ],
+        "explanation": "AUD-SY-1ac2550036",
+        "hint": "AUD-SY-94baadb959"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L00-09",
+        "texts": []
+      },
+      "x_asset_refs": [
+        "AUD-WD-pan",
+        "AUD-WD-bell",
+        "AUD-WD-dish",
+        "IMG-OBJ-bed",
+        "AUD-WD-bed"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L00-09",
+        "block_id": "BL-L00-09-02",
+        "note": ""
+      },
+      "x_option_media": {
+        "o1": {
+          "image": "IMG-OBJ-pan",
+          "alt": "a picture of a pan"
+        },
+        "o2": {
+          "image": "IMG-OBJ-bell",
+          "alt": "a picture of a bell"
+        },
+        "o3": {
+          "image": "IMG-OBJ-dish",
+          "alt": "a picture of a dish"
+        }
+      },
+      "x_logic": {
+        "kind": "initial",
+        "target": "/b/",
+        "expected": [
+          "bell"
+        ]
+      }
+    },
+    {
+      "exercise_id": "EX-L00-09-14",
+      "type": "single_choice",
+      "prompt": "Listen to the word. Tap the picture that starts with the same sound.",
+      "options": [
+        {
+          "id": "o1",
+          "text": "hat"
+        },
+        {
+          "id": "o2",
+          "text": "net"
+        },
+        {
+          "id": "o3",
+          "text": "bug"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o1",
+      "feedback": {
+        "correct": "Yes! Hen and hat start with the same sound.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "Hen and hat start with the same sound.",
+        "hint": "Say each word slowly. Listen to the start."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonemic.awareness"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L00-09",
+      "x_phase": "assessment",
+      "x_objective_ids": [
+        "L00-09.O2"
+      ],
+      "x_instructions": "Listen to the word. Tap the picture that starts with the same sound.",
+      "x_say": "Listen to the word. Tap the picture that starts with the same sound.",
+      "x_say_vi": "Nghe từ. Chạm vào tranh có từ cùng âm đầu.",
+      "x_interaction": "pick",
+      "x_target": {
+        "kind": "picture",
+        "text": "hen"
+      },
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-ce5b16fcad",
+        "stimulus": [
+          "AUD-WD-hen"
+        ],
+        "explanation": "AUD-SY-cc764d4fb3",
+        "hint": "AUD-SY-94baadb959"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L00-09",
+        "texts": []
+      },
+      "x_asset_refs": [
+        "AUD-WD-hat",
+        "AUD-WD-net",
+        "AUD-WD-bug",
+        "IMG-OBJ-hen",
+        "AUD-WD-hen"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L00-09",
+        "block_id": "BL-L00-09-02",
+        "note": ""
+      },
+      "x_option_media": {
+        "o1": {
+          "image": "IMG-OBJ-hat",
+          "alt": "a picture of a hat"
+        },
+        "o2": {
+          "image": "IMG-OBJ-net",
+          "alt": "a picture of a net"
+        },
+        "o3": {
+          "image": "IMG-OBJ-bug",
+          "alt": "a picture of a bug"
+        }
+      },
+      "x_logic": {
+        "kind": "initial",
+        "target": "/h/",
+        "expected": [
+          "hat"
+        ]
+      }
+    },
+    {
+      "exercise_id": "EX-L00-09-15",
+      "type": "single_choice",
+      "prompt": "Listen. Tap the picture that starts with this sound.",
+      "options": [
+        {
+          "id": "o1",
+          "text": "fish"
+        },
+        {
+          "id": "o2",
+          "text": "sock"
+        },
+        {
+          "id": "o3",
+          "text": "tin"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o2",
+      "feedback": {
+        "correct": "Yes! The word sock starts with this sound.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The word sock starts with this sound.",
+        "hint": "Say each word slowly. Listen to the start."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonemic.awareness"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L00-09",
+      "x_phase": "assessment",
+      "x_objective_ids": [
+        "L00-09.O1",
+        "L00-09.O3"
+      ],
+      "x_instructions": "Listen. Tap the picture that starts with this sound.",
+      "x_say": "Listen. Tap the picture that starts with this sound.",
+      "x_say_vi": "Nghe âm. Chạm vào tranh có từ bắt đầu bằng âm này.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-441e48d973",
+        "stimulus": [
+          "AUD-PH-s"
+        ],
+        "explanation": "AUD-SY-c6c815f93d",
+        "hint": "AUD-SY-94baadb959"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L00-09",
+        "texts": []
+      },
+      "x_asset_refs": [
+        "AUD-WD-fish",
+        "AUD-WD-sock",
+        "AUD-WD-tin",
+        "AUD-PH-s"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L00-09",
+        "block_id": "BL-L00-09-03",
+        "note": ""
+      },
+      "x_option_media": {
+        "o1": {
+          "image": "IMG-OBJ-fish",
+          "alt": "a picture of a fish"
+        },
+        "o2": {
+          "image": "IMG-OBJ-sock",
+          "alt": "a picture of a sock"
+        },
+        "o3": {
+          "image": "IMG-OBJ-tin",
+          "alt": "a picture of a tin"
+        }
+      },
+      "x_logic": {
+        "kind": "initial",
+        "target": "/s/",
+        "expected": [
+          "sock"
+        ]
+      }
+    },
+    {
+      "exercise_id": "EX-L00-09-16",
+      "type": "single_choice",
+      "prompt": "Listen. Tap the picture that starts with this sound.",
+      "options": [
+        {
+          "id": "o1",
+          "text": "pin"
+        },
+        {
+          "id": "o2",
+          "text": "dog"
+        },
+        {
+          "id": "o3",
+          "text": "tap"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o3",
+      "feedback": {
+        "correct": "Yes! The word tap starts with this sound.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The word tap starts with this sound.",
+        "hint": "Say each word slowly. Listen to the start."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonemic.awareness"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L00-09",
+      "x_phase": "assessment",
+      "x_objective_ids": [
+        "L00-09.O1",
+        "L00-09.O3"
+      ],
+      "x_instructions": "Listen. Tap the picture that starts with this sound.",
+      "x_say": "Listen. Tap the picture that starts with this sound.",
+      "x_say_vi": "Nghe âm. Chạm vào tranh có từ bắt đầu bằng âm này.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-441e48d973",
+        "stimulus": [
+          "AUD-PH-t"
+        ],
+        "explanation": "AUD-SY-9b0af40f74",
+        "hint": "AUD-SY-94baadb959"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L00-09",
+        "texts": []
+      },
+      "x_asset_refs": [
+        "AUD-WD-pin",
+        "AUD-WD-dog",
+        "AUD-WD-tap",
+        "AUD-PH-t"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L00-09",
+        "block_id": "BL-L00-09-03",
+        "note": ""
+      },
+      "x_option_media": {
+        "o1": {
+          "image": "IMG-OBJ-pin",
+          "alt": "a picture of a pin"
+        },
+        "o2": {
+          "image": "IMG-OBJ-dog",
+          "alt": "a picture of a dog"
+        },
+        "o3": {
+          "image": "IMG-OBJ-tap",
+          "alt": "a picture of a tap"
+        }
+      },
+      "x_logic": {
+        "kind": "initial",
+        "target": "/t/",
+        "expected": [
+          "tap"
+        ]
+      }
+    }
+  ]
+}

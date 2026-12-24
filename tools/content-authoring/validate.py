@@ -10,9 +10,9 @@ Usage: python3 validate.py [--json out.json]     exit code 1 if any ERROR.
 """
 import glob, json, os, re, sys
 sys.path.insert(0, os.path.dirname(__file__))
-from gpc_data import GPCS, TRICKY, LESSON_ORDER, ORD
+from gpc_data import GPCS, TRICKY, LESSON_ORDER, ORAL, ORD
 from gpc_check import analyze_text, LEX
-from phonics_helpers import logic_matches
+from phonics_helpers import logic_matches, rime
 from lib import IPA
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
@@ -355,6 +355,14 @@ def main():
                 texts = [o["text"] for o in (e["options"] or [])]
                 if lg["kind"] == "sound_count":
                     exp = [lg["target"]]
+                elif lg["kind"] == "beats":   # every word of the decodable lexicon has one beat
+                    exp = [str(ORAL[lg["word"]][1]) if lg["word"] in ORAL else "1"]
+                    if lg["word"] not in ORAL and lg["word"] not in LEX:
+                        r.err(lid, "D", f"{eid} unknown spoken word {lg['word']}")
+                elif lg["kind"] == "rhyme_pair":
+                    exp = sorted(o for o in texts if any(o != x and rime(o) == rime(x) for x in texts))
+                elif lg["kind"] == "initial_pair":
+                    exp = sorted(o for o in texts if any(o != x and LEX[o]["pairs"][0][1] == LEX[x]["pairs"][0][1] for x in texts))
                 elif lg["kind"] == "double_letter_end":
                     exp = sorted(w for w in texts if LEX[w]["pairs"][-1][0] in ("ff", "ll", "ss", "zz"))
                 else:
@@ -391,7 +399,7 @@ def main():
                 r.err(lid, "B", f"passage {b['block_id']} too short for a passage ({a['sentence_count']} sentences, {a['word_count']} words)")
             if a["tricky_ratio"] > 0.4:
                 r.warn(lid, f"passage {b['block_id']}: {int(a['tricky_ratio']*100)}% tricky words")
-            if not a["new_in_this_lesson"] and ORD[lid] >= ORD["L01-01"] and kind == "decodable_passage":
+            if new and not a["new_in_this_lesson"] and ORD[lid] >= ORD["L01-01"] and kind == "decodable_passage":
                 r.warn(lid, f"passage {b['block_id']} uses none of this lesson's new codes")
         if all(G in r.per_lesson.get(lid, {}) for G in ("B",)) is False:
             pass

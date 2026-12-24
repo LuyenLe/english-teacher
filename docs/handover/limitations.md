@@ -1,5 +1,7 @@
 # Giới hạn đã biết (bản nháp)
 
+> Bản ghi đầu tháng 12/2026, giữ lại làm lịch sử. Hiện trạng: `PROJECT_HANDOFF.md` và `../checkpoints/AUTONOMOUS_CHECKPOINT.md`.
+
 Nhãn bắt buộc: **Operational pilot – no Factory Acceptance claim.**
 
 1. Chưa có Auditor khác hãng; `verifier_pass_sha` cho TU-08: pending. Không có tuyên bố Factory Acceptance.

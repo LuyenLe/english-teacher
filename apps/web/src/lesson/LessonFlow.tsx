@@ -9,7 +9,7 @@ import { href } from "../router";
 import { Activity, Footer, type Outcome } from "./Activity";
 import { BundleCtx, useL } from "./context";
 import { Print } from "./Print";
-import { AdultNote, SayBar } from "./Say";
+import { AdultNote, BrokenSound, SayBar } from "./Say";
 import { BlockView, type ViewMeta } from "./Views";
 import { lessonSteps, phaseRuns } from "./steps";
 import type { LKey } from "./strings";
@@ -67,6 +67,10 @@ function Flow({ b, lesson, completed, onComplete, next }: { b: ContentBundle; le
     if (moved.current) box.current?.querySelector<HTMLElement>("[data-step-heading]")?.focus({ preventScroll: true });
     window.scrollTo?.(0, 0);
   }, [at, open, lesson, max]);
+
+  const { warm } = audio;
+  const firstSound = (steps[at]?.block.metadata as unknown as ViewMeta | undefined)?.say?.audio ?? steps[at]?.exercise?.say?.audio;
+  useEffect(() => { if (!open && firstSound) warm(firstSound); }, [open, firstSound, warm]);
 
   const go = (n: number) => {
     if (n < 0 || n >= steps.length) return;
@@ -133,6 +137,7 @@ function Flow({ b, lesson, completed, onComplete, next }: { b: ContentBundle; le
         <button type="button" className="ghostbtn sound" aria-label={t(audio.auto ? "autoOn" : "autoOff")} onClick={() => { if (audio.auto) audio.stop(); audio.setAuto(!audio.auto); }}><span aria-hidden="true">{audio.auto ? "🔊" : "🔇"}</span><span className="wide"> {t(audio.auto ? "autoOn" : "autoOff")}</span></button>
       </div>
       <p className="sr-only" aria-live="polite" data-testid="step-count">{t(`phase.${s.phase}` as LKey)}. {t("step")} {at + 1} {t("of")} {steps.length}</p>
+      <BrokenSound />
       <div className="step" data-step={s.id} key={`${s.id}/${round[s.id] ?? 0}`}>
         {s.exercise ? (
           <Activity ex={s.exercise} round={round[s.id] ?? 0} onDone={(o) => done(s.exercise!.exercise_id, o)} onNext={() => leave(s.exercise!.exercise_id)} />

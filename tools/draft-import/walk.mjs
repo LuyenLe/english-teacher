@@ -123,6 +123,12 @@ async function doExercise(e) {
     stats.written++;
     return;
   }
+  // Picture answers are for learners who can not read yet: every picture can be heard, and no printed word gives it away.
+  if (e.option_images && e.option_images.length === e.options.length) {
+    const can = e.options.filter((o) => b.assets.some((a) => a.asset_id === `aud-wd-${o.text}`)).length;
+    if ((await work.locator(".hearchoice .speaker").count()) !== can) bad(`${e.exercise_id} has pictures without a Listen button`);
+    for (const o of e.options) if (words(before).includes(words(o.text)) && !words(e.prompt ?? "").includes(words(o.text))) bad(`${e.exercise_id} prints the picture word "${o.text}"`);
+  }
   const go = work.locator(".stepfoot .primary");
   if (wrongFirst) {
     for (const n of [0, 1]) {

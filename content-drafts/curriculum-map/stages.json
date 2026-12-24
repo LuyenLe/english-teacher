@@ -69,35 +69,20 @@
       ],
       "x_planned_lessons": [
         {
-          "lesson_id": "L00-05",
-          "title": "Lower-case formation: round letters"
-        },
-        {
-          "lesson_id": "L00-06",
-          "title": "Lower-case formation: line, hump and slant letters"
-        },
-        {
           "lesson_id": "L00-07",
           "title": "Capital-letter formation"
-        },
-        {
-          "lesson_id": "L00-08",
-          "title": "Sound play 1: rhyme and syllables (oral)"
-        },
-        {
-          "lesson_id": "L00-09",
-          "title": "Sound play 2: first sounds (oral)"
-        },
-        {
-          "lesson_id": "L00-10",
-          "title": "Stage 00 consolidation and checkpoint"
         }
       ],
       "x_authored_lesson_ids": [
         "L00-01",
         "L00-02",
         "L00-03",
-        "L00-04"
+        "L00-04",
+        "L00-05",
+        "L00-06",
+        "L00-08",
+        "L00-09",
+        "L00-10"
       ],
       "x_planned_lesson_count": 10,
       "x_approval": {
@@ -182,12 +167,7 @@
           "vi": "Nghe và viết được từ ngắn cùng một câu bốn từ."
         }
       ],
-      "x_planned_lessons": [
-        {
-          "lesson_id": "L01-08",
-          "title": "Stage 01 consolidation and exit assessment"
-        }
-      ],
+      "x_planned_lessons": [],
       "x_authored_lesson_ids": [
         "L01-01",
         "L01-02",
@@ -195,7 +175,8 @@
         "L01-04",
         "L01-05",
         "L01-06",
-        "L01-07"
+        "L01-07",
+        "L01-08"
       ],
       "x_planned_lesson_count": 8,
       "x_approval": {

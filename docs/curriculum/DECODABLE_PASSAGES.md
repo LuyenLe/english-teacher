@@ -13,6 +13,7 @@ Every passage below was checked **by script** against the GPC progression (`tool
 | L01-05 | A bug on the jam | decodable_passage | 34 | 5 | 6.8 | 3 | 28% | b->/b/, j->/dʒ/, l->/l/ | a, go, the, to | PASS |
 | L01-06 | Wes and the fox | decodable_passage | 31 | 6 | 5.2 | 3 | 32% | v->/v/, w->/w/, x->/ks/, y->/j/, z->/z/ | a, go, he, the, to | PASS |
 | L01-07 | Rex and the mud | decodable_passage | 50 | 11 | 4.5 | 3 | 18% | s->/z/ | a, no, the | PASS |
+| L01-08 | The pup and the bun | decodable_passage | 67 | 11 | 6.1 | 3 | 31% | - | a, the, to, was | PASS |
 | L02-01 | Chad and the fish | decodable_passage | 37 | 6 | 6.2 | 3 | 27% | ch->/tʃ/, sh->/ʃ/ | a, go, she, the, to | PASS |
 | L02-02 | Jack and the duck | decodable_passage | 40 | 7 | 5.7 | 3 | 23% | ck->/k/, ll->/l/ | a, the | PASS |
 
@@ -115,6 +116,20 @@ Every passage below was checked **by script** against the GPC progression (`tool
 - Audio narration: `AUD-PS-L01-07`
 
 - Word segmentation audit: and = a-n-d; can = c-a-n; dig = d-i-g; dog = d-o-g; dug = d-u-g; got = g-o-t; has = h-a-s; in = i-n; is = i-s; mad = m-a-d; mud = m-u-d; not = n-o-t; on = o-n; pet = p-e-t; rex = r-e-x; rug = r-u-g; sat = s-a-t; tom = t-o-m; tub = t-u-b; wet = w-e-t
+
+### L01-08 - The pup and the bun (decodable_passage)
+
+> Jim and Dad got on the bus. The bus was big and red. Jim had a bag. A ham bun was in the bag. Dad had a nap. A man and his pup sat on the bus. The pup ran to the bag. The pup got the bun! Jim was sad. The man had a jam bun. Jim had a bit, and the pup had a bit.
+
+- Codes used: a->/æ/, b->/b/, d->/d/, e->/ɛ/, g->/ɡ/, h->/h/, i->/ɪ/, j->/dʒ/, m->/m/, n->/n/, o->/ɑ/, p->/p/, r->/r/, s->/s/, s->/z/, t->/t/, u->/ʌ/
+- New in this lesson: - (allowed because they are taught at the start of L01-08)
+- Exception (tricky) words: a, the, to, was
+- Vocabulary check: all words are in the decodable lexicon (`content-drafts/curriculum-map/lexicon.json`) or are taught tricky words.
+- Author's naturalness self-assessment: Natural and coherent: a trip, a problem (the pup takes the bun) and a kind ending. Told in the past only. Needs human judgement.
+- Human naturalness review: **PENDING_HUMAN_REVIEW**
+- Audio narration: `AUD-PS-L01-08`
+
+- Word segmentation audit: and = a-n-d; bag = b-a-g; big = b-i-g; bit = b-i-t; bun = b-u-n; bus = b-u-s; dad = d-a-d; got = g-o-t; had = h-a-d; ham = h-a-m; his = h-i-s; in = i-n; jam = j-a-m; jim = j-i-m; man = m-a-n; nap = n-a-p; on = o-n; pup = p-u-p; ran = r-a-n; red = r-e-d; sad = s-a-d; sat = s-a-t
 
 ### L02-01 - Chad and the fish (decodable_passage)
 

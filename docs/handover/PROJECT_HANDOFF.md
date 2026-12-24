@@ -1,27 +1,28 @@
-# Project Handoff — English Teacher literacy content (DRAFT)
+# Project handoff: English Teacher literacy content (DRAFT)
+
+Updated 24/12/2026. Numbers come from `docs/qa/validation_report.json`; run the commands below for the current ones.
 
 ## State
-- Authorized by PO mission (DR-001). All content `draft`; nothing approved/published; baseline untouched.
-- Authored: 13 lessons (S00: 4, S01: 7, S02: 2), 296 exercises (all with key or rubric), 9 passages/captions GPC-checked, 26 writing activities, 9 rubrics, 233 asset slots (all MISSING).
-- Learner path: continuous S00 → S01 (complete at lesson level) → S02 partial (sh/ch; ck ff ll ss zz). S02 rest and S03–S07 exist only as map (`LITERACY_CURRICULUM_MAP.md`, 91 planned lessons, 13 authored).
-- Automated gates A–E pass for 13/13; Gate F (human) pending for all. Lessons passing ALL gates: 0.
+- All content is `draft`. Nothing is approved or published. Authorization to write drafts: DR-001.
+- Authored: 19 lessons. Stage 00 has 9 of 10, Stage 01 has 8 of 8, Stage 02 has 2 of 11. Stages 03 to 07 exist only as a map.
+- Automatic checks A to E pass for all 19. Gate F, the human review, is open for all 19.
+- The app teaches every draft lesson in the internal preview. The official app shows only published lessons, so it shows none of these.
+- Sound: draft machine voice for the preview only. Official sound is recorded by a person (DR-002, `docs/audio/README.md`).
 
-## BLOCKED
-- No audio or images exist (109 exercises need audio).
-- No expert/human approval.
-- Engine does not implement `short_written_response` (B1) or audio slots (B3).
-- Open PO decisions: mastery thresholds, handwriting style, instruction language for pre-readers, GPC order approval.
+## Waiting for a person
+- Review of the 19 drafts: `HUMAN_REVIEW_PACKAGE.md`.
+- L00-07, capital letters: needs the handwriting-style decision.
+- The rest of Stage 02 and Stages 03 to 05: they need new letter-sound codes. The order of codes must be approved before those lessons are written.
+- Mastery thresholds, the language of spoken instructions, and own writing in the official app.
 
-## Regenerate / verify
+## Rebuild and check
 ```bash
-python3 tools/content-authoring/build.py --check
-python3 tools/content-authoring/validate.py --json docs/qa/validation_report.json
-python3 tools/content-authoring/render.py
+npm run draft:content
 ```
-JSON in `content/` is the source of truth (built from `tools/content-authoring/*.py`); Markdown under `docs/curriculum` and `docs/qa` is generated — edit the scripts, not the generated docs.
-
-## Next steps
-1. Human review via `HUMAN_REVIEW_PACKAGE.md`.
-2. PO decisions; commission audio/images under a licence.
-3. Engineering: content importer + rubric/audio support.
-4. Continue Phase 4: S02 remaining lessons, then S03+ only after S01–S02 are reviewed.
+```bash
+npm run draft:build
+```
+```bash
+npm run draft:share
+```
+The lessons are written in `tools/content-authoring/*.py`. The JSON in `content-drafts/` and the Markdown in `docs/curriculum/` are generated: never edit them by hand.

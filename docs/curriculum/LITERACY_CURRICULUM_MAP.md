@@ -8,8 +8,8 @@
 
 | Stage | SPEC description (verbatim) | English working title (PROPOSAL) | Planned lessons | Authored draft lessons |
 |---|---|---|---|---|
-| S00 | print awareness và nền tảng bảng chữ cái. | Print awareness and alphabet foundations | 10 | 4 |
-| S01 | phonics cơ bản và giải mã CVC. | Basic phonics and CVC decoding | 8 | 7 |
+| S00 | print awareness và nền tảng bảng chữ cái. | Print awareness and alphabet foundations | 10 | 9 |
+| S01 | phonics cơ bản và giải mã CVC. | Basic phonics and CVC decoding | 8 | 8 |
 | S02 | digraphs và consonant blends. | Digraphs and consonant blends | 11 | 2 |
 | S03 | long vowels, silent-e và vowel teams. | Long vowels, silent-e and vowel teams | 12 | 0 |
 | S04 | r-controlled vowels, diphthongs và syllables. | R-controlled vowels, diphthongs and syllables | 12 | 0 |
@@ -17,7 +17,7 @@
 | S06 | reading fluency, vocabulary và comprehension. | Reading fluency, vocabulary and comprehension | 12 | 0 |
 | S07 | independent writing, organization và editing. | Independent writing, organization and editing | 12 | 0 |
 
-Totals: 91 planned lessons (PROPOSAL), 13 authored as drafts. **Stages 00-07 are NOT complete**; only a pilot slice exists.
+Totals: 91 planned lessons (PROPOSAL), 19 authored as drafts. **Stages 00-07 are NOT complete**; only a pilot slice exists.
 
 ## Literacy domains by stage (PROPOSAL)
 
@@ -44,12 +44,12 @@ Not every domain is in every stage. Phonological/phonemic awareness work needs a
 | L00-02 | Letters, words and sentences | letter/word/sentence, end marks, counting words, pre-writing strokes | AUTHORED_DRAFT |
 | L00-03 | Letter names and shapes: A to M | names, case matching, b/d, copy a b c d | AUTHORED_DRAFT |
 | L00-04 | Letter names and shapes: N to Z, and alphabet order | names, case matching, alphabet order, copy s t p n | AUTHORED_DRAFT |
-| L00-05 | Lower-case formation: round letters | formation family c o a d g q e | PLANNED_NOT_AUTHORED |
-| L00-06 | Lower-case formation: line, hump and slant letters | formation families l t i j u y / h b n m r p k / v w x z | PLANNED_NOT_AUTHORED |
+| L00-05 | Lower-case formation: round letters | formation family c o a d g q e | AUTHORED_DRAFT |
+| L00-06 | Lower-case formation: line, hump and slant letters | formation families l t i j u y / h b n m r p k / v w x z | AUTHORED_DRAFT |
 | L00-07 | Capital-letter formation | capital letters (style decision needed) | PLANNED_NOT_AUTHORED |
-| L00-08 | Sound play 1: rhyme and syllables (oral) | phonological awareness; needs audio | PLANNED_NOT_AUTHORED |
-| L00-09 | Sound play 2: first sounds (oral) | phonemic awareness: isolating the first sound; needs audio | PLANNED_NOT_AUTHORED |
-| L00-10 | Stage 00 consolidation and checkpoint | review of all Stage 00 outcomes | PLANNED_NOT_AUTHORED |
+| L00-08 | Sound play 1: rhyme and syllables (oral) | phonological awareness; needs audio | AUTHORED_DRAFT |
+| L00-09 | Sound play 2: first sounds (oral) | phonemic awareness: isolating the first sound; needs audio | AUTHORED_DRAFT |
+| L00-10 | Stage 00 consolidation and checkpoint | review of all Stage 00 outcomes | AUTHORED_DRAFT |
 
 ## S01 - Basic phonics and CVC decoding
 
@@ -65,7 +65,7 @@ Not every domain is in every stage. Phonological/phonemic awareness work needs a
 | L01-05 | More sounds: b, f, l, j | b f l j; tricky words no, go; comma | AUTHORED_DRAFT |
 | L01-06 | More sounds: v, w, y, z, x | v w y z x; tricky words he we me be | AUTHORED_DRAFT |
 | L01-07 | s can say /z/; reading sentences and a story | s=/z/; tricky word was; Stage 01 checkpoint | AUTHORED_DRAFT |
-| L01-08 | Stage 01 consolidation and exit assessment | mixed reading/spelling review; fluency checks; exit assessment | PLANNED_NOT_AUTHORED |
+| L01-08 | Stage 01 consolidation and exit assessment | mixed reading/spelling review; fluency checks; exit assessment | AUTHORED_DRAFT |
 
 ## S02 - Digraphs and consonant blends
 

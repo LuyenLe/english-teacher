@@ -58,9 +58,25 @@
       }
     },
     {
+      "block_id": "BL-L00-02-06",
+      "type": "exercise",
+      "order": 2,
+      "body": "Remember what you learned before.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Warm-up",
+        "title_vi": "Khởi động: ôn bài cũ",
+        "x_phase": "review",
+        "exercise_ids": [
+          "EX-L00-02-01"
+        ]
+      }
+    },
+    {
       "block_id": "BL-L00-02-02",
       "type": "explanation",
-      "order": 2,
+      "order": 3,
       "body": "This is one letter. This is a word: letters with a space on each side. Some words have only one letter, like a and I. This is a sentence: words that say a whole idea. It starts with a capital letter and ends with a mark.",
       "examples": [
         "m",
@@ -110,7 +126,7 @@
     {
       "block_id": "BL-L00-02-03",
       "type": "explanation",
-      "order": 3,
+      "order": 4,
       "body": "Three marks can end a sentence: a period, a question mark and an exclamation mark. Listen to each sentence.",
       "examples": [
         "The dog ran.",
@@ -144,7 +160,7 @@
     {
       "block_id": "BL-L00-02-04",
       "type": "example",
-      "order": 4,
+      "order": 5,
       "body": "Point to the first word and say one. Move to the next word and say two. Move to the next word and say three.",
       "examples": [
         "The dog sat."
@@ -173,7 +189,7 @@
     {
       "block_id": "BL-L00-02-05",
       "type": "image",
-      "order": 5,
+      "order": 6,
       "body": "Watch each line. Then trace it with your finger.",
       "examples": [],
       "asset_refs": [],
@@ -198,22 +214,6 @@
           "en": "Down: top to bottom. Across: left to right. Circle: go round to the left and close it. Slant: top to bottom.",
           "vi": "Nét đứng: trên xuống. Nét ngang: trái sang phải. Vòng tròn: vòng sang trái rồi khép lại. Nét xiên: trên xuống."
         }
-      }
-    },
-    {
-      "block_id": "BL-L00-02-06",
-      "type": "exercise",
-      "order": 6,
-      "body": "Remember what you learned before.",
-      "examples": [],
-      "asset_refs": [],
-      "metadata": {
-        "title": "Warm-up",
-        "title_vi": "Khởi động: ôn bài cũ",
-        "x_phase": "review",
-        "exercise_ids": [
-          "EX-L00-02-01"
-        ]
       }
     },
     {

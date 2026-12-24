@@ -1,6 +1,6 @@
 # Human Review Package
 
-Everything is DRAFT. Claude-authored content is not expert approval. Gate F is PENDING_HUMAN_REVIEW for all 13 lessons.
+Everything is DRAFT. Claude-authored content is not expert approval. Gate F is PENDING_HUMAN_REVIEW for all 19 lessons.
 
 ## Reviewer roles needed
 1. **Reading/phonics specialist** — GPC order, pace, blending/segmenting method, tricky words.
@@ -11,7 +11,7 @@ Everything is DRAFT. Claude-authored content is not expert approval. Gate F is P
 6. **Accessibility/UX** — instruction language for pre-readers, audio-first design.
 
 ## What to review
-- Per-lesson sheets: `docs/curriculum/review/lessons/<LID>.md` (13, each with checklist).
+- Per-lesson sheets: `docs/curriculum/review/lessons/<LID>.md` (19, each with checklist).
 - `docs/curriculum/GPC_PROGRESSION.md`, `LITERACY_CURRICULUM_MAP.md`, `DECODABLE_PASSAGES.md`, `ANSWER_KEYS_AND_RUBRICS.md`, `ASSET_MANIFEST.md`, `docs/qa/CONTENT_QA_REPORT.md`.
 
 ## Checklist (per lesson)
@@ -22,14 +22,12 @@ Everything is DRAFT. Claude-authored content is not expert approval. Gate F is P
 - [ ] JSON matches agreed contract (Gate E)
 - [ ] Reviewer name/date/decision recorded in `x_approval` (Gate F)
 
-## Decisions needed from the PO
-1. Confirm DR-001 authorization stands.
-2. Approve or change the GPC order and pace.
-3. Mastery thresholds (currently PROPOSAL).
-4. Handwriting/print style.
-5. UI/instruction language for pre-readers.
-6. Accept caption-only passage for L01-01 (only 5 real words available).
-7. When to teach the c vs k spelling rule.
-8. Produce audio/images (cost, vendor, licensing) — none exist.
-9. Whether to implement `short_written_response` or keep paper/self-check.
-10. Whether to continue authoring Stages 02–07.
+## Questions the reviewer should answer first
+1. Is the order and pace of the letter-sound codes right (`GPC_PROGRESSION.md`)?
+2. L00-06 teaches 17 letters to write. Should it be split?
+3. L00-08 and L00-09 teach rhyme, beats and first sounds by ear only. Is that enough before Stage 01?
+4. L01-08 checks Stage 01 with eight questions. Which score means "ready for Stage 02"?
+5. When should the c or k spelling rule be taught?
+
+## Decisions for the CEO
+The current list is at the end of `docs/checkpoints/AUTONOMOUS_CHECKPOINT.md`.

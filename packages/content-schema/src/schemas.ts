@@ -107,7 +107,7 @@ export const UnknownRule = z.union([z.null(), z.literal("UNKNOWN")]);
 export const Phase = z.enum(["review", "guided", "independent", "reading", "writing", "assessment"]);
 export const Interaction = z.enum([
   "pick", "pick_many", "match", "build", "build_sentence", "tap_order", "tap_word", "tap_spot",
-  "spell", "write_sentence", "count_sounds", "passage", "write",
+  "spell", "write_sentence", "count_sounds", "count_beats", "passage", "write",
 ]);
 export const WriteMode = z.enum(["strokes", "letters", "direction", "dictate_words", "dictate_sentence", "own_sentence"]);
 const Layout = z.array(z.array(NonEmpty));
@@ -118,7 +118,7 @@ const TeachingFields = {
   say: z.strictObject({ text: NonEmpty, vi: NonEmpty, audio: Id }), // the line spoken to the learner, and its meaning for the adult
   audio: z.strictObject({ stimulus: z.array(Id), explanation: Id.nullable(), hint: Id.nullable() }),
   hint: NonEmpty,
-  target: z.strictObject({ kind: z.enum(["word", "grapheme", "line"]), text: NonEmpty }), // print to look at; never the answer
+  target: z.strictObject({ kind: z.enum(["word", "grapheme", "line", "picture"]), text: NonEmpty }), // print (or the picture of a spoken word) to look at; never the answer
   answer_word: NonEmpty, // its sounds and picture are shown only after the answer
   layout: Layout,
   spots: z.array(z.strictObject({ option: Id, line: z.number().int().min(0), at: z.enum(["start", "middle", "end"]) })),

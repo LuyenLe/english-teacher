@@ -10,20 +10,20 @@ Giọng máy Kokoro-82M v1.0 (giấy phép Apache-2.0), tạo ngoại tuyến, k
 
 | Loại | Có tệp | Cần |
 |---|---|---|
-| Lời dẫn và phản hồi | 424 | 429 |
-| Từ | 86 | 90 |
+| Lời dẫn và phản hồi | 575 | 581 |
+| Từ | 102 | 113 |
 | Tên chữ cái | 24 | 26 |
 | **Âm của chữ** | **18** | **26** |
-| Câu | 15 | 15 |
-| Đoạn đọc | 9 | 9 |
-| **Tổng** | **576** | **595** |
+| Câu | 18 | 18 |
+| Đoạn đọc | 10 | 10 |
+| **Tổng** | **747** | **774** |
 
 Còn thiếu:
 
 - Âm: i, e, u, m, n, f, h, ch.
 - Tên chữ: O, Q.
-- Từ: a, chip, dip, zip.
-- 5 câu dẫn hoặc phản hồi (danh sách trong mục `failed` của `index.json`).
+- Từ: a, chip, cup, dip, zip; và sáu từ nghe nhịp: banana, pencil, robot, rocket, tomato, umbrella.
+- 6 câu dẫn hoặc phản hồi (danh sách trong mục `failed` của `index.json`).
 
 Chỗ nào thiếu, ứng dụng không hiện nút nghe mà hiện lời để người lớn đọc. Nếu một từ thiếu một âm, người lớn đọc cả chuỗi, không ghép nửa máy nửa người.
 

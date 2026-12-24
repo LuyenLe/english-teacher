@@ -8,13 +8,13 @@
 
 | Metric | Value |
 |---|---|
-| Lessons authored (DRAFT) | 13 |
-| Exercises (all with answer key or rubric) | 296 (296 with key) |
-| Decodable passages checked by script | 8 passages + 1 caption = 9 OK of 9 |
-| Writing activities (rubric) | 26 |
-| Exercises needing audio | 198 |
-| Text-only exercises usable for loop testing now | 85 |
-| Asset slots without a file | 61 of 716 |
+| Lessons authored (DRAFT) | 19 |
+| Exercises (all with answer key or rubric) | 414 (414 with key) |
+| Decodable passages checked by script | 9 passages + 1 caption = 10 OK of 10 |
+| Writing activities (rubric) | 37 |
+| Exercises needing audio | 267 |
+| Text-only exercises usable for loop testing now | 120 |
+| Asset slots without a file | 70 of 904 |
 | Validator errors / warnings | 0 / 0 |
 
 ## Gates per lesson
@@ -27,6 +27,11 @@ Gate definitions: A curriculum alignment, B literacy accuracy, C instructional q
 | L00-02 | PASS_AUTOMATED | PASS_AUTOMATED | PASS_AUTOMATED | PASS_AUTOMATED | PASS_AUTOMATED | PENDING_HUMAN_REVIEW |
 | L00-03 | PASS_AUTOMATED | PASS_AUTOMATED | PASS_AUTOMATED | PASS_AUTOMATED | PASS_AUTOMATED | PENDING_HUMAN_REVIEW |
 | L00-04 | PASS_AUTOMATED | PASS_AUTOMATED | PASS_AUTOMATED | PASS_AUTOMATED | PASS_AUTOMATED | PENDING_HUMAN_REVIEW |
+| L00-05 | PASS_AUTOMATED | PASS_AUTOMATED | PASS_AUTOMATED | PASS_AUTOMATED | PASS_AUTOMATED | PENDING_HUMAN_REVIEW |
+| L00-06 | PASS_AUTOMATED | PASS_AUTOMATED | PASS_AUTOMATED | PASS_AUTOMATED | PASS_AUTOMATED | PENDING_HUMAN_REVIEW |
+| L00-08 | PASS_AUTOMATED | PASS_AUTOMATED | PASS_AUTOMATED | PASS_AUTOMATED | PASS_AUTOMATED | PENDING_HUMAN_REVIEW |
+| L00-09 | PASS_AUTOMATED | PASS_AUTOMATED | PASS_AUTOMATED | PASS_AUTOMATED | PASS_AUTOMATED | PENDING_HUMAN_REVIEW |
+| L00-10 | PASS_AUTOMATED | PASS_AUTOMATED | PASS_AUTOMATED | PASS_AUTOMATED | PASS_AUTOMATED | PENDING_HUMAN_REVIEW |
 | L01-01 | PASS_AUTOMATED | PASS_AUTOMATED | PASS_AUTOMATED | PASS_AUTOMATED | PASS_AUTOMATED | PENDING_HUMAN_REVIEW |
 | L01-02 | PASS_AUTOMATED | PASS_AUTOMATED | PASS_AUTOMATED | PASS_AUTOMATED | PASS_AUTOMATED | PENDING_HUMAN_REVIEW |
 | L01-03 | PASS_AUTOMATED | PASS_AUTOMATED | PASS_AUTOMATED | PASS_AUTOMATED | PASS_AUTOMATED | PENDING_HUMAN_REVIEW |
@@ -34,10 +39,11 @@ Gate definitions: A curriculum alignment, B literacy accuracy, C instructional q
 | L01-05 | PASS_AUTOMATED | PASS_AUTOMATED | PASS_AUTOMATED | PASS_AUTOMATED | PASS_AUTOMATED | PENDING_HUMAN_REVIEW |
 | L01-06 | PASS_AUTOMATED | PASS_AUTOMATED | PASS_AUTOMATED | PASS_AUTOMATED | PASS_AUTOMATED | PENDING_HUMAN_REVIEW |
 | L01-07 | PASS_AUTOMATED | PASS_AUTOMATED | PASS_AUTOMATED | PASS_AUTOMATED | PASS_AUTOMATED | PENDING_HUMAN_REVIEW |
+| L01-08 | PASS_AUTOMATED | PASS_AUTOMATED | PASS_AUTOMATED | PASS_AUTOMATED | PASS_AUTOMATED | PENDING_HUMAN_REVIEW |
 | L02-01 | PASS_AUTOMATED | PASS_AUTOMATED | PASS_AUTOMATED | PASS_AUTOMATED | PASS_AUTOMATED | PENDING_HUMAN_REVIEW |
 | L02-02 | PASS_AUTOMATED | PASS_AUTOMATED | PASS_AUTOMATED | PASS_AUTOMATED | PASS_AUTOMATED | PENDING_HUMAN_REVIEW |
 
-**Lessons that passed ALL gates including human review: 0.** Lessons that passed the automated subset of gates A-E: 13 of 13.
+**Lessons that passed ALL gates including human review: 0.** Lessons that passed the automated subset of gates A-E: 19 of 19.
 
 ## What the automated checks verify
 - A: lesson order, prerequisites exist and are earlier; new codes and tricky words in each lesson equal the GPC progression; stage list is exactly S00-S07.

@@ -1,0 +1,319 @@
+{
+  "lesson_id": "L00-05",
+  "stage_id": "S00",
+  "title": "Writing round letters",
+  "order": 5,
+  "objectives": [
+    {
+      "objective_id": "L00-05.O1",
+      "text": "Write the round letters c, o, a, d, g, q and e with the right start and direction.",
+      "x_text_vi": "Viết các chữ tròn c, o, a, d, g, q và e, đúng điểm bắt đầu và hướng nét."
+    },
+    {
+      "objective_id": "L00-05.O2",
+      "text": "Tell round letters apart by their line: no line, a tall line, a line with a tail.",
+      "x_text_vi": "Phân biệt chữ tròn theo nét thẳng: không có, nét cao, nét có đuôi."
+    },
+    {
+      "objective_id": "L00-05.O3",
+      "text": "Say or choose the name of a letter when you hear it.",
+      "x_text_vi": "Nghe tên và chọn đúng chữ cái."
+    }
+  ],
+  "x_title_vi": "Viết chữ tròn",
+  "status": "draft",
+  "content_version": "0.2.0-draft",
+  "prerequisites": [
+    "L00-04"
+  ],
+  "blocks": [
+    {
+      "block_id": "BL-L00-05-01",
+      "type": "intro",
+      "order": 1,
+      "body": "Today you will write round letters.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "What you will learn",
+        "title_vi": "Hôm nay học gì",
+        "x_phase": "intro",
+        "say": {
+          "text": "Today you will write round letters.",
+          "vi": "Hôm nay con viết các chữ tròn.",
+          "audio": "AUD-SY-f73b3c25b1"
+        },
+        "play": [],
+        "view": "intro"
+      }
+    },
+    {
+      "block_id": "BL-L00-05-05",
+      "type": "exercise",
+      "order": 2,
+      "body": "Remember what you learned before.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Warm-up",
+        "title_vi": "Khởi động: ôn bài cũ",
+        "x_phase": "review",
+        "exercise_ids": [
+          "EX-L00-05-01"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L00-05-02",
+      "type": "image",
+      "order": 3,
+      "body": "Cues: c: Start on the right, a little below the top. Curve up and over to the left, down and round, and stop at the bottom right. Do not close it. / o: Start on the right, a little below the top. Go round to the left and down in a circle (anticlockwise) until it closes. / a: Start just below the top on the right. Go round to the left and down in a circle (anticlockwise) until it closes. Then draw a straight line down the right side. / d: Start on the right. Go round to the left and down in a circle (anticlockwise) until it closes. Then go up to the top and draw a straight line down the right side. / g: Start on the right. Go round to the left and down in a circle (anticlockwise) until it closes. Then draw a straight line down past the line and hook to the left. / q: Start on the right. Go round to the left and down in a circle (anticlockwise) until it closes. Then draw a straight line down past the line.",
+      "examples": [],
+      "asset_refs": [
+        "IMG-FORM-c",
+        "IMG-FORM-o",
+        "IMG-FORM-a",
+        "IMG-FORM-d",
+        "IMG-FORM-g",
+        "IMG-FORM-q"
+      ],
+      "metadata": {
+        "title": "Letters that start like c",
+        "title_vi": "Các chữ bắt đầu giống c",
+        "x_phase": "teach",
+        "letters": [
+          "c",
+          "o",
+          "a",
+          "d",
+          "g",
+          "q"
+        ],
+        "say": {
+          "text": "These letters start with the same round line. Watch. Then trace with your finger.",
+          "vi": "Các chữ này bắt đầu bằng cùng một nét cong. Xem, rồi tô bằng ngón tay.",
+          "audio": "AUD-SY-c5abd900dd"
+        },
+        "play": [],
+        "view": "formation",
+        "adult": {
+          "en": "All six start on the right and go round to the left. If the learner starts at the bottom or goes the other way, trace the letter c again first.",
+          "vi": "Cả sáu chữ bắt đầu bên phải và vòng sang trái. Nếu con bắt đầu từ dưới hoặc đi ngược chiều, cho con tô lại chữ c trước."
+        }
+      }
+    },
+    {
+      "block_id": "BL-L00-05-03",
+      "type": "image",
+      "order": 4,
+      "body": "Cues: e: Start in the middle. Draw a line to the right. Then curve up, round to the left and down, and finish with a little curve at the bottom right.",
+      "examples": [],
+      "asset_refs": [
+        "IMG-FORM-e"
+      ],
+      "metadata": {
+        "title": "The letter e starts in the middle",
+        "title_vi": "Chữ e bắt đầu ở giữa",
+        "x_phase": "teach",
+        "letters": [
+          "e"
+        ],
+        "say": {
+          "text": "The letter e starts in the middle. Watch. Then trace with your finger.",
+          "vi": "Chữ e bắt đầu ở giữa. Xem, rồi tô bằng ngón tay.",
+          "audio": "AUD-SY-297f172643"
+        },
+        "play": [],
+        "view": "formation",
+        "adult": {
+          "en": "Say each step aloud while the learner traces. Check the start point and the direction first, the shape second.",
+          "vi": "Đọc to từng bước khi con tô chữ. Xem điểm bắt đầu và hướng nét trước, hình chữ sau."
+        }
+      }
+    },
+    {
+      "block_id": "BL-L00-05-04",
+      "type": "example",
+      "order": 5,
+      "body": "Cues: c: Start on the right, a little below the top. Curve up and over to the left, down and round, and stop at the bottom right. Do not close it. / a: Start just below the top on the right. Go round to the left and down in a circle (anticlockwise) until it closes. Then draw a straight line down the right side. / d: Start on the right. Go round to the left and down in a circle (anticlockwise) until it closes. Then go up to the top and draw a straight line down the right side. / g: Start on the right. Go round to the left and down in a circle (anticlockwise) until it closes. Then draw a straight line down past the line and hook to the left.",
+      "examples": [
+        "c",
+        "a",
+        "d",
+        "g"
+      ],
+      "asset_refs": [
+        "IMG-FORM-c",
+        "IMG-FORM-a",
+        "IMG-FORM-d",
+        "IMG-FORM-g"
+      ],
+      "metadata": {
+        "title": "From c to a, d and g",
+        "title_vi": "Từ c thành a, d và g",
+        "x_phase": "worked_example",
+        "letters": [
+          "c",
+          "a",
+          "d",
+          "g"
+        ],
+        "say": {
+          "text": "First write the round part. Then add the line. Watch and trace.",
+          "vi": "Viết phần tròn trước. Rồi thêm nét thẳng. Xem rồi tô theo.",
+          "audio": "AUD-SY-a221d0a956"
+        },
+        "play": [],
+        "view": "formation",
+        "adult": {
+          "en": "Let the learner see that the round part stays the same. Only the line changes: short, tall, or with a tail.",
+          "vi": "Cho con thấy phần tròn luôn giống nhau. Chỉ nét thẳng thay đổi: ngắn, cao, hoặc có đuôi."
+        }
+      }
+    },
+    {
+      "block_id": "BL-L00-05-06",
+      "type": "exercise",
+      "order": 6,
+      "body": "Try these together.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Guided practice",
+        "title_vi": "Làm cùng nhau",
+        "x_phase": "guided",
+        "exercise_ids": [
+          "EX-L00-05-02",
+          "EX-L00-05-03",
+          "EX-L00-05-04",
+          "EX-L00-05-05"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L00-05-07",
+      "type": "exercise",
+      "order": 7,
+      "body": "Now try these by yourself.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Independent practice",
+        "title_vi": "Tự làm",
+        "x_phase": "independent",
+        "exercise_ids": [
+          "EX-L00-05-06",
+          "EX-L00-05-07",
+          "EX-L00-05-08",
+          "EX-L00-05-09",
+          "EX-L00-05-10"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L00-05-08",
+      "type": "exercise",
+      "order": 8,
+      "body": "Copy the letters on paper.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Write the letters",
+        "title_vi": "Viết chữ",
+        "x_phase": "writing",
+        "exercise_ids": [
+          "EX-L00-05-11",
+          "EX-L00-05-12"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L00-05-09",
+      "type": "exercise",
+      "order": 9,
+      "body": "Four questions. Show what you know.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Check what you learned",
+        "title_vi": "Kiểm tra lại",
+        "x_phase": "assessment",
+        "exercise_ids": [
+          "EX-L00-05-13",
+          "EX-L00-05-14",
+          "EX-L00-05-15",
+          "EX-L00-05-16"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L00-05-10",
+      "type": "summary",
+      "order": 10,
+      "body": "The letters c, o, a, d, g and q start with the same round line. The letter e starts in the middle. Next: letters that start with a line.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Summary and next step",
+        "title_vi": "Tổng kết",
+        "x_phase": "summary",
+        "say": {
+          "text": "Well done! You finished this lesson.",
+          "vi": "Giỏi lắm! Con đã học xong bài này.",
+          "audio": "AUD-SY-75a45ea519"
+        },
+        "play": [],
+        "view": "summary"
+      }
+    }
+  ],
+  "x_prerequisite_knowledge": "Names and forms of all 26 letters; formation of a, b, c, d, s, t, p, n.",
+  "x_new_knowledge": "The round start (from the right, round to the left) shared by c, o, a, d, g and q; the different start of e; tails below the line.",
+  "x_review_knowledge": "L00-04: N-Z names; alphabet order.",
+  "x_approval": {
+    "state": "DRAFT",
+    "approved_by": null,
+    "origin": "AUTHORED_BY_CLAUDE_UNDER_PO_AUTHORIZATION (DR-001); not reviewed by a literacy expert"
+  },
+  "x_assessment_threshold_proposal": {
+    "exercise_ids": [
+      "EX-L00-05-13",
+      "EX-L00-05-14",
+      "EX-L00-05-15",
+      "EX-L00-05-16"
+    ],
+    "pass": "3 of 4",
+    "status": "PROPOSAL - mastery thresholds are an open PO decision"
+  },
+  "x_remediation_recommendation": "If 2 or fewer are correct: trace c, then a, then d with a finger in sand or on the table before using a pencil again.",
+  "x_known_gaps": [
+    "The app cannot judge handwriting: an adult or the learner checks it with the list.",
+    "Missing files: 1 audio, 0 image.",
+    "1 of 4 listening exercises need an adult to read aloud because the sound file is missing.",
+    "Every sound file that exists is a DRAFT machine voice; no person has listened to and approved it."
+  ],
+  "x_gpc_scope": {
+    "taught_before": [],
+    "new_in_this_lesson": [],
+    "tricky_words_taught_before": [],
+    "tricky_words_new": []
+  },
+  "x_exercise_ids": [
+    "EX-L00-05-01",
+    "EX-L00-05-02",
+    "EX-L00-05-03",
+    "EX-L00-05-04",
+    "EX-L00-05-05",
+    "EX-L00-05-06",
+    "EX-L00-05-07",
+    "EX-L00-05-08",
+    "EX-L00-05-09",
+    "EX-L00-05-10",
+    "EX-L00-05-11",
+    "EX-L00-05-12",
+    "EX-L00-05-13",
+    "EX-L00-05-14",
+    "EX-L00-05-15",
+    "EX-L00-05-16"
+  ]
+}

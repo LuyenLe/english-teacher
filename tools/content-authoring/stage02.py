@@ -43,7 +43,7 @@ def ex_sound_count(L, phase, obj, word, remed):
 
 
 def l02_01():
-    L = Lesson("L02-01", S, 12, "Two letters, one sound: sh and ch",
+    L = Lesson("L02-01", S, "Two letters, one sound: sh and ch",
                ["Know that sh and ch are two letters that make ONE sound.",
                 "Choose the digraph that makes a sound you hear.",
                 "Read CVC words that contain sh or ch.",
@@ -123,7 +123,7 @@ def l02_01():
 
 
 def l02_02():
-    L = Lesson("L02-02", S, 13, "Double letters at the end: ck, ff, ll, ss, zz",
+    L = Lesson("L02-02", S, "Double letters at the end: ck, ff, ll, ss, zz",
                ["Know that ck, ff, ll, ss and zz are two letters that make ONE sound at the end of a short word.",
                 "Read CVC words that end in ck, ff, ll, ss or zz.",
                 "Count the sounds in these words and spell them with the right ending.",

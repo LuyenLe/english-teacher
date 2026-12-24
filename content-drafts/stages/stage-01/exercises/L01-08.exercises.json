@@ -1,0 +1,2554 @@
+{
+  "lesson_id": "L01-08",
+  "content_version": "0.2.0-draft",
+  "exercises": [
+    {
+      "exercise_id": "EX-L01-08-01",
+      "type": "single_choice",
+      "prompt": "Which word ends with this sound?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "his"
+        },
+        {
+          "id": "o2",
+          "text": "hit"
+        },
+        {
+          "id": "o3",
+          "text": "him"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o1",
+      "feedback": {
+        "correct": "Yes! His ends with s, and here it says its buzzing sound.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "His ends with s, and here it says its buzzing sound.",
+        "hint": "Sound out each word."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.gpc",
+        "decoding.word_reading",
+        "phonemic.awareness"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L01-08",
+      "x_phase": "review",
+      "x_objective_ids": [
+        "L01-08.O2"
+      ],
+      "x_instructions": "Read each word. Tap the right word.",
+      "x_say": "Which word ends with this sound?",
+      "x_say_vi": "Từ nào kết thúc bằng âm này?",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-b914c57a9a",
+        "stimulus": [
+          "AUD-PH-z"
+        ],
+        "explanation": "AUD-SY-a37960e4a0",
+        "hint": "AUD-SY-e15f08ba4a"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L01-08",
+        "texts": [
+          "his",
+          "hit",
+          "him"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-PH-z"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L01-07",
+        "block_id": "BL-L01-07-06",
+        "note": "Decoding practice"
+      },
+      "x_logic": {
+        "kind": "final",
+        "target": "/z/",
+        "expected": [
+          "his"
+        ]
+      }
+    },
+    {
+      "exercise_id": "EX-L01-08-02",
+      "type": "listen_and_select",
+      "prompt": "Which word do you hear?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "wag"
+        },
+        {
+          "id": "o2",
+          "text": "was"
+        },
+        {
+          "id": "o3",
+          "text": "wax"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o2",
+      "feedback": {
+        "correct": "Yes! You heard was. It is a tricky word: learn it by heart.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "You heard was. It is a tricky word: learn it by heart."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "decoding.tricky_words"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L01-08",
+      "x_phase": "review",
+      "x_objective_ids": [
+        "L01-08.O4"
+      ],
+      "x_instructions": "Listen. Tap the word you hear.",
+      "x_say": "Listen. Tap the word you hear.",
+      "x_say_vi": "Nghe rồi chạm vào từ con nghe được.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": "was",
+      "x_audio": {
+        "say": "AUD-SY-3848342fc9",
+        "stimulus": [
+          "AUD-WD-was"
+        ],
+        "explanation": "AUD-SY-e285eade30",
+        "hint": null
+      },
+      "x_decodable_check": {
+        "lesson_id": "L01-08",
+        "texts": [
+          "wag",
+          "was",
+          "wax"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-WD-was"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L01-07",
+        "block_id": "BL-L01-07-04",
+        "note": "Tricky word 'was'"
+      }
+    },
+    {
+      "exercise_id": "EX-L01-08-03",
+      "type": "listen_and_select",
+      "prompt": "Which word do you hear?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "pan"
+        },
+        {
+          "id": "o2",
+          "text": "pen"
+        },
+        {
+          "id": "o3",
+          "text": "pin"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o2",
+      "feedback": {
+        "correct": "Yes! You heard pen. Look at each letter and say its sound.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "You heard pen. Look at each letter and say its sound.",
+        "hint": "Sound out each word and compare."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "decoding.word_reading",
+        "phonemic.awareness"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L01-08",
+      "x_phase": "guided",
+      "x_objective_ids": [
+        "L01-08.O1"
+      ],
+      "x_instructions": "Listen. Tap the word you hear.",
+      "x_say": "Listen. Tap the word you hear.",
+      "x_say_vi": "Nghe rồi chạm vào từ con nghe được.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": "pen",
+      "x_audio": {
+        "say": "AUD-SY-3848342fc9",
+        "stimulus": [
+          "AUD-WD-pen"
+        ],
+        "explanation": "AUD-SY-6626db240a",
+        "hint": "AUD-SY-860e3598a2"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L01-08",
+        "texts": [
+          "pan",
+          "pen",
+          "pin"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-WD-pen"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L01-08",
+        "block_id": "BL-L01-08-03",
+        "note": "Blending practice"
+      }
+    },
+    {
+      "exercise_id": "EX-L01-08-04",
+      "type": "listen_and_select",
+      "prompt": "Which word do you hear?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "cot"
+        },
+        {
+          "id": "o2",
+          "text": "cat"
+        },
+        {
+          "id": "o3",
+          "text": "cut"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o3",
+      "feedback": {
+        "correct": "Yes! You heard cut. Look at each letter and say its sound.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "You heard cut. Look at each letter and say its sound.",
+        "hint": "Sound out each word and compare."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "decoding.word_reading",
+        "phonemic.awareness"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L01-08",
+      "x_phase": "guided",
+      "x_objective_ids": [
+        "L01-08.O1"
+      ],
+      "x_instructions": "Listen. Tap the word you hear.",
+      "x_say": "Listen. Tap the word you hear.",
+      "x_say_vi": "Nghe rồi chạm vào từ con nghe được.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": "cut",
+      "x_audio": {
+        "say": "AUD-SY-3848342fc9",
+        "stimulus": [
+          "AUD-WD-cut"
+        ],
+        "explanation": "AUD-SY-762a0660ef",
+        "hint": "AUD-SY-860e3598a2"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L01-08",
+        "texts": [
+          "cot",
+          "cat",
+          "cut"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-WD-cut"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L01-08",
+        "block_id": "BL-L01-08-03",
+        "note": "Blending practice"
+      }
+    },
+    {
+      "exercise_id": "EX-L01-08-05",
+      "type": "ordering",
+      "prompt": "Build the word you hear.",
+      "options": null,
+      "items": [
+        {
+          "id": "i1",
+          "text": "e"
+        },
+        {
+          "id": "i2",
+          "text": "v"
+        },
+        {
+          "id": "i3",
+          "text": "t"
+        }
+      ],
+      "accepted_answers": null,
+      "answer_key": [
+        "i2",
+        "i1",
+        "i3"
+      ],
+      "feedback": {
+        "correct": "Yes! The word is vet. It has 3 sounds.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The word is vet. It has 3 sounds.",
+        "hint": "Say the word slowly. Which sound do you hear first?"
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.segmenting",
+        "phonics.encoding"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L01-08",
+      "x_phase": "guided",
+      "x_objective_ids": [
+        "L01-08.O3"
+      ],
+      "x_instructions": "Listen. Build the word you hear.",
+      "x_say": "Listen. Build the word you hear.",
+      "x_say_vi": "Nghe từ rồi ghép các chữ thành từ đó.",
+      "x_interaction": "build",
+      "x_target": null,
+      "x_answer_word": "vet",
+      "x_audio": {
+        "say": "AUD-SY-7f760b404e",
+        "stimulus": [
+          "AUD-WD-vet"
+        ],
+        "explanation": "AUD-SY-1d0f7c16d2",
+        "hint": "AUD-SY-6382cc37f7"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L01-08",
+        "texts": [
+          "vet"
+        ],
+        "graphemes": [
+          "v",
+          "e",
+          "t"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-WD-vet"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L01-08",
+        "block_id": "BL-L01-08-04",
+        "note": "Segmenting and spelling"
+      }
+    },
+    {
+      "exercise_id": "EX-L01-08-06",
+      "type": "ordering",
+      "prompt": "Build the word you hear.",
+      "options": null,
+      "items": [
+        {
+          "id": "i1",
+          "text": "u"
+        },
+        {
+          "id": "i2",
+          "text": "g"
+        },
+        {
+          "id": "i3",
+          "text": "j"
+        }
+      ],
+      "accepted_answers": null,
+      "answer_key": [
+        "i3",
+        "i1",
+        "i2"
+      ],
+      "feedback": {
+        "correct": "Yes! The word is jug. It has 3 sounds.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The word is jug. It has 3 sounds.",
+        "hint": "Say the word slowly. Which sound do you hear first?"
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.segmenting",
+        "phonics.encoding"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L01-08",
+      "x_phase": "guided",
+      "x_objective_ids": [
+        "L01-08.O3"
+      ],
+      "x_instructions": "Listen. Build the word you hear.",
+      "x_say": "Listen. Build the word you hear.",
+      "x_say_vi": "Nghe từ rồi ghép các chữ thành từ đó.",
+      "x_interaction": "build",
+      "x_target": null,
+      "x_answer_word": "jug",
+      "x_audio": {
+        "say": "AUD-SY-7f760b404e",
+        "stimulus": [
+          "AUD-WD-jug"
+        ],
+        "explanation": "AUD-SY-cbaddde238",
+        "hint": "AUD-SY-6382cc37f7"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L01-08",
+        "texts": [
+          "jug"
+        ],
+        "graphemes": [
+          "j",
+          "u",
+          "g"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-WD-jug"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L01-08",
+        "block_id": "BL-L01-08-04",
+        "note": "Segmenting and spelling"
+      }
+    },
+    {
+      "exercise_id": "EX-L01-08-07",
+      "type": "ordering",
+      "prompt": "Build the sentence.",
+      "options": null,
+      "items": [
+        {
+          "id": "i1",
+          "text": "in"
+        },
+        {
+          "id": "i2",
+          "text": "the"
+        },
+        {
+          "id": "i3",
+          "text": "van."
+        },
+        {
+          "id": "i4",
+          "text": "was"
+        },
+        {
+          "id": "i5",
+          "text": "He"
+        }
+      ],
+      "accepted_answers": null,
+      "answer_key": [
+        "i5",
+        "i4",
+        "i1",
+        "i2",
+        "i3"
+      ],
+      "feedback": {
+        "correct": "Yes! The sentence is: He was in the van.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The sentence is: He was in the van.",
+        "hint": "A sentence starts with a capital letter and ends with a mark."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "writing.sentence",
+        "reading.sentence"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L01-08",
+      "x_phase": "guided",
+      "x_objective_ids": [
+        "L01-08.O6"
+      ],
+      "x_instructions": "Put the words in order to make a sentence.",
+      "x_say": "Put the words in order to make a sentence.",
+      "x_say_vi": "Xếp các từ thành một câu.",
+      "x_interaction": "build_sentence",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-522f111237",
+        "stimulus": [],
+        "explanation": "AUD-SY-4e5b85d983",
+        "hint": "AUD-SY-ad6729fa28"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L01-08",
+        "texts": [
+          "He was in the van."
+        ]
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L01-07",
+        "block_id": "BL-L01-07-04",
+        "note": "Sentence construction"
+      }
+    },
+    {
+      "exercise_id": "EX-L01-08-08",
+      "type": "single_choice",
+      "prompt": "Which word has this sound in the middle?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "hot"
+        },
+        {
+          "id": "o2",
+          "text": "hat"
+        },
+        {
+          "id": "o3",
+          "text": "hut"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o1",
+      "feedback": {
+        "correct": "Yes! Hot has o in the middle.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "Hot has o in the middle.",
+        "hint": "Sound out each word."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.gpc",
+        "decoding.word_reading",
+        "phonemic.awareness"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L01-08",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L01-08.O1"
+      ],
+      "x_instructions": "Read each word. Tap the right word.",
+      "x_say": "Which word has this sound in the middle?",
+      "x_say_vi": "Từ nào có âm này ở giữa?",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-2c89ec5ae5",
+        "stimulus": [
+          "AUD-PH-o"
+        ],
+        "explanation": "AUD-SY-6ad088a2d2",
+        "hint": "AUD-SY-e15f08ba4a"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L01-08",
+        "texts": [
+          "hot",
+          "hat",
+          "hut"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-PH-o"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L01-08",
+        "block_id": "BL-L01-08-03",
+        "note": "Decoding practice"
+      },
+      "x_logic": {
+        "kind": "medial",
+        "target": "/ɑ/",
+        "expected": [
+          "hot"
+        ]
+      }
+    },
+    {
+      "exercise_id": "EX-L01-08-09",
+      "type": "single_choice",
+      "prompt": "Which word rhymes with this word?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "win"
+        },
+        {
+          "id": "o2",
+          "text": "web"
+        },
+        {
+          "id": "o3",
+          "text": "jet"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o3",
+      "feedback": {
+        "correct": "Yes! Wet and jet end with the same sounds.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "Wet and jet end with the same sounds.",
+        "hint": "Read each word. Listen to the end of the word."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.gpc",
+        "decoding.word_reading",
+        "phonemic.awareness"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L01-08",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L01-08.O2"
+      ],
+      "x_instructions": "Read each word. Tap the right word.",
+      "x_say": "Which word rhymes with this word?",
+      "x_say_vi": "Từ nào cùng vần với từ này?",
+      "x_interaction": "pick",
+      "x_target": {
+        "kind": "word",
+        "text": "wet"
+      },
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-b168c97547",
+        "stimulus": [
+          "AUD-WD-wet"
+        ],
+        "explanation": "AUD-SY-0024a13865",
+        "hint": "AUD-SY-872f730f70"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L01-08",
+        "texts": [
+          "win",
+          "web",
+          "jet",
+          "wet"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-WD-wet"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L01-08",
+        "block_id": "BL-L01-08-04",
+        "note": "Decoding practice"
+      },
+      "x_logic": {
+        "kind": "rhyme",
+        "target": "wet",
+        "expected": [
+          "jet"
+        ]
+      }
+    },
+    {
+      "exercise_id": "EX-L01-08-10",
+      "type": "single_choice",
+      "prompt": "Which word starts with this sound?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "wet"
+        },
+        {
+          "id": "o2",
+          "text": "yes"
+        },
+        {
+          "id": "o3",
+          "text": "jet"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o2",
+      "feedback": {
+        "correct": "Yes! Yes starts with y.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "Yes starts with y.",
+        "hint": "Sound out each word."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.gpc",
+        "decoding.word_reading",
+        "phonemic.awareness"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L01-08",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L01-08.O2"
+      ],
+      "x_instructions": "Read each word. Tap the right word.",
+      "x_say": "Which word starts with this sound?",
+      "x_say_vi": "Từ nào bắt đầu bằng âm này?",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-1f72038d73",
+        "stimulus": [
+          "AUD-PH-y"
+        ],
+        "explanation": "AUD-SY-0596481e7a",
+        "hint": "AUD-SY-e15f08ba4a"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L01-08",
+        "texts": [
+          "wet",
+          "yes",
+          "jet"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-PH-y"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L01-08",
+        "block_id": "BL-L01-08-04",
+        "note": "Decoding practice"
+      },
+      "x_logic": {
+        "kind": "initial",
+        "target": "/j/",
+        "expected": [
+          "yes"
+        ]
+      }
+    },
+    {
+      "exercise_id": "EX-L01-08-11",
+      "type": "single_choice",
+      "prompt": "We go to the ___.",
+      "options": [
+        {
+          "id": "o1",
+          "text": "bun"
+        },
+        {
+          "id": "o2",
+          "text": "bus"
+        },
+        {
+          "id": "o3",
+          "text": "bug"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o2",
+      "feedback": {
+        "correct": "Yes! We can go to a bus.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "We can go to a bus.",
+        "hint": "Read the sentence with each word. Which one makes sense?"
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "reading.sentence",
+        "comprehension.vocabulary"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L01-08",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L01-08.O2",
+        "L01-08.O4"
+      ],
+      "x_instructions": "Read the sentence. Tap the word that fits.",
+      "x_say": "Read the sentence. Tap the word that fits.",
+      "x_say_vi": "Đọc câu. Chạm vào từ điền vào cho hợp nghĩa.",
+      "x_interaction": "pick",
+      "x_target": {
+        "kind": "line",
+        "text": "We go to the ___."
+      },
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-514b16d713",
+        "stimulus": [],
+        "explanation": "AUD-SY-ff21fb7459",
+        "hint": "AUD-SY-a4e8d6cbe7"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L01-08",
+        "texts": [
+          "We go to the bun.",
+          "We go to the bus.",
+          "We go to the bug."
+        ]
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L01-08",
+        "block_id": "BL-L01-08-04",
+        "note": "Reading sentences"
+      }
+    },
+    {
+      "exercise_id": "EX-L01-08-12",
+      "type": "single_choice",
+      "prompt": "The kid has a red ___.",
+      "options": [
+        {
+          "id": "o1",
+          "text": "cop"
+        },
+        {
+          "id": "o2",
+          "text": "zip"
+        },
+        {
+          "id": "o3",
+          "text": "cap"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o3",
+      "feedback": {
+        "correct": "Yes! A kid can have a red cap.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "A kid can have a red cap.",
+        "hint": "Read the sentence with each word. Which one makes sense?"
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "reading.sentence",
+        "comprehension.vocabulary"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L01-08",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L01-08.O2",
+        "L01-08.O4"
+      ],
+      "x_instructions": "Read the sentence. Tap the word that fits.",
+      "x_say": "Read the sentence. Tap the word that fits.",
+      "x_say_vi": "Đọc câu. Chạm vào từ điền vào cho hợp nghĩa.",
+      "x_interaction": "pick",
+      "x_target": {
+        "kind": "line",
+        "text": "The kid has a red ___."
+      },
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-514b16d713",
+        "stimulus": [],
+        "explanation": "AUD-SY-354111e05f",
+        "hint": "AUD-SY-a4e8d6cbe7"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L01-08",
+        "texts": [
+          "The kid has a red cop.",
+          "The kid has a red zip.",
+          "The kid has a red cap."
+        ]
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L01-08",
+        "block_id": "BL-L01-08-04",
+        "note": "Reading sentences"
+      }
+    },
+    {
+      "exercise_id": "EX-L01-08-13",
+      "type": "listen_and_select",
+      "prompt": "Which word do you hear?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "to"
+        },
+        {
+          "id": "o2",
+          "text": "top"
+        },
+        {
+          "id": "o3",
+          "text": "tap"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o1",
+      "feedback": {
+        "correct": "Yes! You heard to. It is a tricky word: learn it by heart.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "You heard to. It is a tricky word: learn it by heart."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "decoding.tricky_words"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L01-08",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L01-08.O4"
+      ],
+      "x_instructions": "Listen. Tap the word you hear.",
+      "x_say": "Listen. Tap the word you hear.",
+      "x_say_vi": "Nghe rồi chạm vào từ con nghe được.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": "to",
+      "x_audio": {
+        "say": "AUD-SY-3848342fc9",
+        "stimulus": [
+          "AUD-WD-to"
+        ],
+        "explanation": "AUD-SY-407f9fa15e",
+        "hint": null
+      },
+      "x_decodable_check": {
+        "lesson_id": "L01-08",
+        "texts": [
+          "to",
+          "top",
+          "tap"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-WD-to"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L01-04",
+        "block_id": "BL-L01-04-08",
+        "note": "Tricky word 'to'"
+      }
+    },
+    {
+      "exercise_id": "EX-L01-08-14",
+      "type": "listen_and_select",
+      "prompt": "Which word do you hear?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "got"
+        },
+        {
+          "id": "o2",
+          "text": "gap"
+        },
+        {
+          "id": "o3",
+          "text": "go"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o3",
+      "feedback": {
+        "correct": "Yes! You heard go. It is a tricky word: learn it by heart.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "You heard go. It is a tricky word: learn it by heart."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "decoding.tricky_words"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L01-08",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L01-08.O4"
+      ],
+      "x_instructions": "Listen. Tap the word you hear.",
+      "x_say": "Listen. Tap the word you hear.",
+      "x_say_vi": "Nghe rồi chạm vào từ con nghe được.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": "go",
+      "x_audio": {
+        "say": "AUD-SY-3848342fc9",
+        "stimulus": [
+          "AUD-WD-go"
+        ],
+        "explanation": "AUD-SY-5fcb5a6011",
+        "hint": null
+      },
+      "x_decodable_check": {
+        "lesson_id": "L01-08",
+        "texts": [
+          "got",
+          "gap",
+          "go"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-WD-go"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L01-05",
+        "block_id": "BL-L01-05-08",
+        "note": "Tricky word 'go'"
+      }
+    },
+    {
+      "exercise_id": "EX-L01-08-15",
+      "type": "fill_in",
+      "prompt": "Spell the word.",
+      "options": null,
+      "items": null,
+      "accepted_answers": [
+        "web"
+      ],
+      "answer_key": "web",
+      "feedback": {
+        "correct": "Yes! The word is web.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The word is web.",
+        "hint": "Say the word. Say each sound. Then choose a letter for each sound."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.encoding",
+        "writing.spelling"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L01-08",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L01-08.O3"
+      ],
+      "x_instructions": "Listen. Spell the word you hear.",
+      "x_say": "Listen. Spell the word you hear.",
+      "x_say_vi": "Nghe rồi đánh vần từ con nghe được.",
+      "x_interaction": "spell",
+      "x_target": null,
+      "x_answer_word": "web",
+      "x_audio": {
+        "say": "AUD-SY-1a46b00516",
+        "stimulus": [
+          "AUD-WD-web"
+        ],
+        "explanation": "AUD-SY-e517f5d175",
+        "hint": "AUD-SY-ebec8d3284"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L01-08",
+        "texts": [
+          "web"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-WD-web"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L01-08",
+        "block_id": "BL-L01-08-04",
+        "note": "Encoding practice"
+      },
+      "x_case_sensitive": false,
+      "x_trim_whitespace": true
+    },
+    {
+      "exercise_id": "EX-L01-08-16",
+      "type": "fill_in",
+      "prompt": "Spell the word.",
+      "options": null,
+      "items": null,
+      "accepted_answers": [
+        "six"
+      ],
+      "answer_key": "six",
+      "feedback": {
+        "correct": "Yes! The word is six.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The word is six.",
+        "hint": "Say the word. Say each sound. Then choose a letter for each sound."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.encoding",
+        "writing.spelling"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L01-08",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L01-08.O3"
+      ],
+      "x_instructions": "Listen. Spell the word you hear.",
+      "x_say": "Listen. Spell the word you hear.",
+      "x_say_vi": "Nghe rồi đánh vần từ con nghe được.",
+      "x_interaction": "spell",
+      "x_target": null,
+      "x_answer_word": "six",
+      "x_audio": {
+        "say": "AUD-SY-1a46b00516",
+        "stimulus": [
+          "AUD-WD-six"
+        ],
+        "explanation": "AUD-SY-c8c6d0be6d",
+        "hint": "AUD-SY-ebec8d3284"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L01-08",
+        "texts": [
+          "six"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-WD-six"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L01-08",
+        "block_id": "BL-L01-08-04",
+        "note": "Encoding practice"
+      },
+      "x_case_sensitive": false,
+      "x_trim_whitespace": true
+    },
+    {
+      "exercise_id": "EX-L01-08-17",
+      "type": "fill_in",
+      "prompt": "Write the sentence.",
+      "options": null,
+      "items": null,
+      "accepted_answers": [
+        "I can fix the bed."
+      ],
+      "answer_key": "I can fix the bed.",
+      "feedback": {
+        "correct": "Yes! The sentence is: I can fix the bed.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The sentence is: I can fix the bed.",
+        "hint": "Say the sentence again. Count the words."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "writing.dictation",
+        "writing.sentence"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L01-08",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L01-08.O6"
+      ],
+      "x_instructions": "Listen. Write the sentence you hear. Start with a capital letter and end with a mark.",
+      "x_say": "Listen. Write the sentence you hear. Start with a capital letter and end with a mark.",
+      "x_say_vi": "Nghe rồi viết câu con nghe được. Đầu câu viết hoa, cuối câu có dấu.",
+      "x_interaction": "write_sentence",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-7a2782db91",
+        "stimulus": [
+          "AUD-SN-i-can-fix-the-bed"
+        ],
+        "explanation": "AUD-SY-c17127038c",
+        "hint": "AUD-SY-5eb75fba4e"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L01-08",
+        "texts": [
+          "I can fix the bed."
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-SN-i-can-fix-the-bed"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L01-03",
+        "block_id": "BL-L01-03-08",
+        "note": "Sentence dictation"
+      },
+      "x_case_sensitive": false,
+      "x_trim_whitespace": true
+    },
+    {
+      "exercise_id": "EX-L01-08-18",
+      "type": "read_passage_answer",
+      "prompt": "Read the passage. Then answer the questions.",
+      "options": null,
+      "items": [
+        {
+          "question_id": "q1",
+          "prompt": "What was in Jim's bag?",
+          "x_prompt_vi": "Trong túi của Jim có gì?",
+          "options": [
+            {
+              "id": "o1",
+              "text": "a red cap"
+            },
+            {
+              "id": "o2",
+              "text": "a ham bun"
+            },
+            {
+              "id": "o3",
+              "text": "a pup"
+            }
+          ],
+          "feedback": "The story says a ham bun was in the bag.",
+          "x_audio": {
+            "say": "AUD-SY-5f71fe81e1",
+            "explanation": "AUD-SY-d98b7d757c"
+          }
+        },
+        {
+          "question_id": "q2",
+          "prompt": "Who had a nap?",
+          "x_prompt_vi": "Ai ngủ một giấc?",
+          "options": [
+            {
+              "id": "o1",
+              "text": "Jim"
+            },
+            {
+              "id": "o2",
+              "text": "the man"
+            },
+            {
+              "id": "o3",
+              "text": "Dad"
+            }
+          ],
+          "feedback": "The story says Dad had a nap.",
+          "x_audio": {
+            "say": "AUD-SY-f30b856d60",
+            "explanation": "AUD-SY-373fdb6744"
+          }
+        },
+        {
+          "question_id": "q3",
+          "prompt": "Why was Jim sad?",
+          "x_prompt_vi": "Vì sao Jim buồn?",
+          "options": [
+            {
+              "id": "o1",
+              "text": "Dad had a nap."
+            },
+            {
+              "id": "o2",
+              "text": "The bus was red."
+            },
+            {
+              "id": "o3",
+              "text": "The pup got the bun."
+            }
+          ],
+          "feedback": "The pup got the bun, and then Jim was sad.",
+          "x_audio": {
+            "say": "AUD-SY-32eea0dfb6",
+            "explanation": "AUD-SY-fcf33e7ff5"
+          }
+        },
+        {
+          "question_id": "q4",
+          "prompt": "Who had a jam bun?",
+          "x_prompt_vi": "Ai có bánh mì mứt?",
+          "options": [
+            {
+              "id": "o1",
+              "text": "Dad"
+            },
+            {
+              "id": "o2",
+              "text": "the man"
+            },
+            {
+              "id": "o3",
+              "text": "Jim"
+            }
+          ],
+          "feedback": "The story says the man had a jam bun.",
+          "x_audio": {
+            "say": "AUD-SY-07df08d941",
+            "explanation": "AUD-SY-ba4028f8b6"
+          }
+        }
+      ],
+      "accepted_answers": null,
+      "answer_key": {
+        "q1": "o2",
+        "q2": "o3",
+        "q3": "o3",
+        "q4": "o2"
+      },
+      "feedback": {
+        "correct": "Yes! Read each sentence slowly and find the answer.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "Read each sentence slowly and find the answer."
+      },
+      "scoring": {
+        "method": "proportional_per_question",
+        "max_points": 4
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "reading.fluency.accuracy",
+        "comprehension.literal"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L01-08",
+      "x_phase": "reading",
+      "x_objective_ids": [
+        "L01-08.O5"
+      ],
+      "x_instructions": "Read the story. Tap the answers.",
+      "x_say": "Read the text first. Then listen to each question.",
+      "x_say_vi": "Đọc bài trước, rồi nghe từng câu hỏi.",
+      "x_interaction": "passage",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-9982e9eb78",
+        "stimulus": [],
+        "explanation": "AUD-SY-ec5ba9d0ce",
+        "hint": null
+      },
+      "x_decodable_check": {
+        "lesson_id": "L01-08",
+        "texts": []
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L01-08",
+        "block_id": "BL-L01-08-04",
+        "note": "Blending"
+      },
+      "x_passage_block_id": "BL-L01-08-07"
+    },
+    {
+      "exercise_id": "EX-L01-08-19",
+      "type": "ordering",
+      "prompt": "Put the story in order.",
+      "options": null,
+      "items": [
+        {
+          "id": "i1",
+          "text": "The pup got the bun."
+        },
+        {
+          "id": "i2",
+          "text": "Jim had a bit."
+        },
+        {
+          "id": "i3",
+          "text": "Jim got on the bus."
+        }
+      ],
+      "accepted_answers": null,
+      "answer_key": [
+        "i3",
+        "i1",
+        "i2"
+      ],
+      "feedback": {
+        "correct": "Yes! First Jim got on the bus, then the pup got the bun, and last Jim had a bit.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "First Jim got on the bus, then the pup got the bun, and last Jim had a bit.",
+        "hint": "Which happened first? Which happened last?"
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "comprehension.sequencing"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L01-08",
+      "x_phase": "reading",
+      "x_objective_ids": [
+        "L01-08.O5"
+      ],
+      "x_instructions": "Tap the sentences in the order they happened in the story.",
+      "x_say": "Tap the sentences in the order they happened in the story.",
+      "x_say_vi": "Xếp các câu theo đúng thứ tự trong truyện.",
+      "x_interaction": "build",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-9c41901b55",
+        "stimulus": [],
+        "explanation": "AUD-SY-2bbd7c50f5",
+        "hint": "AUD-SY-a3b8935b95"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L01-08",
+        "texts": [
+          "Jim got on the bus.",
+          "The pup got the bun.",
+          "Jim had a bit."
+        ]
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L01-08",
+        "block_id": "BL-L01-08-04",
+        "note": "Story order"
+      }
+    },
+    {
+      "exercise_id": "EX-L01-08-20",
+      "type": "short_written_response",
+      "prompt": "Listen and write. There are 4 words.",
+      "options": null,
+      "items": [
+        {
+          "text": "jam",
+          "audio": "AUD-WD-jam"
+        },
+        {
+          "text": "bed",
+          "audio": "AUD-WD-bed"
+        },
+        {
+          "text": "fox",
+          "audio": "AUD-WD-fox"
+        },
+        {
+          "text": "mud",
+          "audio": "AUD-WD-mud"
+        }
+      ],
+      "accepted_answers": null,
+      "answer_key": {
+        "type": "rubric",
+        "rubric_id": "RUB-S01-WORD"
+      },
+      "feedback": {
+        "correct": "Compare your writing with the checklist. You wrote a letter for every sound.",
+        "incorrect": "Check each line of the checklist. Say the word slowly again. Tap each sound. Is there a letter for each tap?"
+      },
+      "scoring": {
+        "method": "rubric",
+        "max_points": 8,
+        "rubric_id": "RUB-S01-WORD",
+        "scored_by": "adult reviewer or learner self-check; AI may not assign the official score"
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "writing.spelling",
+        "phonics.encoding"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L01-08",
+      "x_phase": "writing",
+      "x_objective_ids": [
+        "L01-08.O6"
+      ],
+      "x_instructions": "Listen to each word. Then write it.",
+      "x_say": "Listen to each word. Then write it.",
+      "x_say_vi": "Nghe từng từ rồi viết.",
+      "x_interaction": "write",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-22239fbfd7",
+        "stimulus": [
+          "AUD-WD-jam",
+          "AUD-WD-bed",
+          "AUD-WD-fox",
+          "AUD-WD-mud"
+        ],
+        "explanation": null,
+        "hint": null
+      },
+      "x_decodable_check": {
+        "lesson_id": "L01-08",
+        "texts": [
+          "jam",
+          "bed",
+          "fox",
+          "mud"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-WD-jam",
+        "AUD-WD-bed",
+        "AUD-WD-fox",
+        "AUD-WD-mud"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L01-08",
+        "block_id": "BL-L01-08-04",
+        "note": ""
+      },
+      "x_model_responses": [
+        "jam, bed, fox, mud"
+      ],
+      "x_common_errors": [
+        "A sound has no letter (missing letter)",
+        "Letters in the wrong order",
+        "A letter reversed"
+      ],
+      "x_correction_guidance": "Say the word slowly, tap one finger per sound, then write one letter (or digraph) for each tap.",
+      "x_response_mode": "on_paper_then_self_check",
+      "x_write_mode": "dictate_words",
+      "x_word_bank": null,
+      "x_engine_note": "recorded as an attempt without right/wrong or score; checked by an adult or by the learner with the rubric"
+    },
+    {
+      "exercise_id": "EX-L01-08-21",
+      "type": "short_written_response",
+      "prompt": "Listen and write the sentence. It has 5 words.",
+      "options": null,
+      "items": [
+        {
+          "text": "The pup got the bun.",
+          "audio": "AUD-SN-the-pup-got-the-bun"
+        }
+      ],
+      "accepted_answers": null,
+      "answer_key": {
+        "type": "rubric",
+        "rubric_id": "RUB-S01-SENT"
+      },
+      "feedback": {
+        "correct": "Compare your writing with the checklist. You wrote the sentence with a capital, spaces and an end mark.",
+        "incorrect": "Check each line of the checklist. Read your sentence back, touching each word. Check the capital, the spaces and the end mark."
+      },
+      "scoring": {
+        "method": "rubric",
+        "max_points": 8,
+        "rubric_id": "RUB-S01-SENT",
+        "scored_by": "adult reviewer or learner self-check; AI may not assign the official score"
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "writing.dictation",
+        "writing.sentence"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L01-08",
+      "x_phase": "writing",
+      "x_objective_ids": [
+        "L01-08.O6"
+      ],
+      "x_instructions": "Listen to the sentence. Then write it.",
+      "x_say": "Listen to the sentence. Then write it.",
+      "x_say_vi": "Nghe câu rồi viết.",
+      "x_interaction": "write",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-cd4ffc06a3",
+        "stimulus": [
+          "AUD-SN-the-pup-got-the-bun"
+        ],
+        "explanation": null,
+        "hint": null
+      },
+      "x_decodable_check": {
+        "lesson_id": "L01-08",
+        "texts": [
+          "The pup got the bun."
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-SN-the-pup-got-the-bun"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L01-03",
+        "block_id": "BL-L01-03-08",
+        "note": ""
+      },
+      "x_model_responses": [
+        "The pup got the bun."
+      ],
+      "x_common_errors": [
+        "No capital letter at the start",
+        "No mark at the end",
+        "No spaces between words"
+      ],
+      "x_correction_guidance": "Say the sentence, count the words on your fingers, then write one word at a time with a finger space between words.",
+      "x_response_mode": "on_paper_then_self_check",
+      "x_write_mode": "dictate_sentence",
+      "x_word_bank": null,
+      "x_engine_note": "recorded as an attempt without right/wrong or score; checked by an adult or by the learner with the rubric",
+      "x_capital_models": [
+        "T"
+      ]
+    },
+    {
+      "exercise_id": "EX-L01-08-22",
+      "type": "short_written_response",
+      "prompt": "Write ONE sentence of your own about the story. The words in the box can help you.",
+      "options": null,
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": {
+        "type": "rubric",
+        "rubric_id": "RUB-S01-OWN"
+      },
+      "feedback": {
+        "correct": "Compare your writing with the checklist. Your sentence says a complete idea.",
+        "incorrect": "Check each line of the checklist. Read it aloud. Does it make sense? Check the capital letter, spaces and end mark."
+      },
+      "scoring": {
+        "method": "rubric",
+        "max_points": 8,
+        "rubric_id": "RUB-S01-OWN",
+        "scored_by": "adult reviewer or learner self-check; AI may not assign the official score"
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "writing.sentence"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L01-08",
+      "x_phase": "writing",
+      "x_objective_ids": [
+        "L01-08.O6"
+      ],
+      "x_instructions": "Write your own sentence about the story. Say it first. Then write it.",
+      "x_say": "Write your own sentence about the story. Say it first. Then write it.",
+      "x_say_vi": "Tự viết một câu về câu chuyện. Nói trước, rồi viết.",
+      "x_interaction": "write",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-d40fe077fd",
+        "stimulus": [],
+        "explanation": null,
+        "hint": null
+      },
+      "x_decodable_check": {
+        "lesson_id": "L01-08",
+        "texts": [
+          "The pup was bad.",
+          "Jim had a bun in his bag.",
+          "The man got on the bus.",
+          "Jim",
+          "Dad",
+          "pup",
+          "man",
+          "bus",
+          "bag",
+          "bun",
+          "nap",
+          "the",
+          "a",
+          "was",
+          "had",
+          "got",
+          "ran",
+          "is",
+          "on",
+          "in",
+          "to",
+          "big",
+          "sad"
+        ]
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L01-07",
+        "block_id": "BL-L01-07-04",
+        "note": ""
+      },
+      "x_model_responses": [
+        "The pup was bad.",
+        "Jim had a bun in his bag.",
+        "The man got on the bus."
+      ],
+      "x_common_errors": [
+        "Words in the wrong order",
+        "Missing capital or end mark"
+      ],
+      "x_correction_guidance": "Read the sentence aloud. Does it sound right? Then check the capital letter, spaces and end mark.",
+      "x_response_mode": "on_paper_then_self_check",
+      "x_write_mode": "own_sentence",
+      "x_word_bank": [
+        "Jim",
+        "Dad",
+        "pup",
+        "man",
+        "bus",
+        "bag",
+        "bun",
+        "nap",
+        "the",
+        "a",
+        "was",
+        "had",
+        "got",
+        "ran",
+        "is",
+        "on",
+        "in",
+        "to",
+        "big",
+        "sad"
+      ],
+      "x_engine_note": "recorded as an attempt without right/wrong or score; checked by an adult or by the learner with the rubric"
+    },
+    {
+      "exercise_id": "EX-L01-08-23",
+      "type": "listen_and_select",
+      "prompt": "Which word do you hear?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "ten"
+        },
+        {
+          "id": "o2",
+          "text": "tan"
+        },
+        {
+          "id": "o3",
+          "text": "tin"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o3",
+      "feedback": {
+        "correct": "Yes! You heard tin. Look at each letter and say its sound.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "You heard tin. Look at each letter and say its sound.",
+        "hint": "Sound out each word and compare."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "decoding.word_reading",
+        "phonemic.awareness"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L01-08",
+      "x_phase": "assessment",
+      "x_objective_ids": [
+        "L01-08.O1"
+      ],
+      "x_instructions": "Listen. Tap the word you hear.",
+      "x_say": "Listen. Tap the word you hear.",
+      "x_say_vi": "Nghe rồi chạm vào từ con nghe được.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": "tin",
+      "x_audio": {
+        "say": "AUD-SY-3848342fc9",
+        "stimulus": [
+          "AUD-WD-tin"
+        ],
+        "explanation": "AUD-SY-4520090be5",
+        "hint": "AUD-SY-860e3598a2"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L01-08",
+        "texts": [
+          "ten",
+          "tan",
+          "tin"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-WD-tin"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L01-08",
+        "block_id": "BL-L01-08-03",
+        "note": "Blending practice"
+      }
+    },
+    {
+      "exercise_id": "EX-L01-08-24",
+      "type": "listen_and_select",
+      "prompt": "Which word do you hear?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "bag"
+        },
+        {
+          "id": "o2",
+          "text": "bug"
+        },
+        {
+          "id": "o3",
+          "text": "big"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o2",
+      "feedback": {
+        "correct": "Yes! You heard bug. Look at each letter and say its sound.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "You heard bug. Look at each letter and say its sound.",
+        "hint": "Sound out each word and compare."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "decoding.word_reading",
+        "phonemic.awareness"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L01-08",
+      "x_phase": "assessment",
+      "x_objective_ids": [
+        "L01-08.O1"
+      ],
+      "x_instructions": "Listen. Tap the word you hear.",
+      "x_say": "Listen. Tap the word you hear.",
+      "x_say_vi": "Nghe rồi chạm vào từ con nghe được.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": "bug",
+      "x_audio": {
+        "say": "AUD-SY-3848342fc9",
+        "stimulus": [
+          "AUD-WD-bug"
+        ],
+        "explanation": "AUD-SY-cc881d959a",
+        "hint": "AUD-SY-860e3598a2"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L01-08",
+        "texts": [
+          "bag",
+          "bug",
+          "big"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-WD-bug"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L01-08",
+        "block_id": "BL-L01-08-03",
+        "note": "Blending practice"
+      }
+    },
+    {
+      "exercise_id": "EX-L01-08-25",
+      "type": "single_choice",
+      "prompt": "Which word starts with this sound?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "van"
+        },
+        {
+          "id": "o2",
+          "text": "fan"
+        },
+        {
+          "id": "o3",
+          "text": "wag"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o1",
+      "feedback": {
+        "correct": "Yes! Van starts with v.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "Van starts with v.",
+        "hint": "Sound out each word."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.gpc",
+        "decoding.word_reading",
+        "phonemic.awareness"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L01-08",
+      "x_phase": "assessment",
+      "x_objective_ids": [
+        "L01-08.O2"
+      ],
+      "x_instructions": "Read each word. Tap the right word.",
+      "x_say": "Which word starts with this sound?",
+      "x_say_vi": "Từ nào bắt đầu bằng âm này?",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-1f72038d73",
+        "stimulus": [
+          "AUD-PH-v"
+        ],
+        "explanation": "AUD-SY-ae39ba43b6",
+        "hint": "AUD-SY-e15f08ba4a"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L01-08",
+        "texts": [
+          "van",
+          "fan",
+          "wag"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-PH-v"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L01-08",
+        "block_id": "BL-L01-08-04",
+        "note": "Decoding practice"
+      },
+      "x_logic": {
+        "kind": "initial",
+        "target": "/v/",
+        "expected": [
+          "van"
+        ]
+      }
+    },
+    {
+      "exercise_id": "EX-L01-08-26",
+      "type": "fill_in",
+      "prompt": "Spell the word.",
+      "options": null,
+      "items": null,
+      "accepted_answers": [
+        "job"
+      ],
+      "answer_key": "job",
+      "feedback": {
+        "correct": "Yes! The word is job.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The word is job.",
+        "hint": "Say the word. Say each sound. Then choose a letter for each sound."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.encoding",
+        "writing.spelling"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L01-08",
+      "x_phase": "assessment",
+      "x_objective_ids": [
+        "L01-08.O3"
+      ],
+      "x_instructions": "Listen. Spell the word you hear.",
+      "x_say": "Listen. Spell the word you hear.",
+      "x_say_vi": "Nghe rồi đánh vần từ con nghe được.",
+      "x_interaction": "spell",
+      "x_target": null,
+      "x_answer_word": "job",
+      "x_audio": {
+        "say": "AUD-SY-1a46b00516",
+        "stimulus": [
+          "AUD-WD-job"
+        ],
+        "explanation": "AUD-SY-8f9792cd6a",
+        "hint": "AUD-SY-ebec8d3284"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L01-08",
+        "texts": [
+          "job"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-WD-job"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L01-08",
+        "block_id": "BL-L01-08-04",
+        "note": "Encoding practice"
+      },
+      "x_case_sensitive": false,
+      "x_trim_whitespace": true
+    },
+    {
+      "exercise_id": "EX-L01-08-27",
+      "type": "fill_in",
+      "prompt": "Spell the word.",
+      "options": null,
+      "items": null,
+      "accepted_answers": [
+        "yes"
+      ],
+      "answer_key": "yes",
+      "feedback": {
+        "correct": "Yes! The word is yes.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The word is yes.",
+        "hint": "Say the word. Say each sound. Then choose a letter for each sound."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "phonics.encoding",
+        "writing.spelling"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L01-08",
+      "x_phase": "assessment",
+      "x_objective_ids": [
+        "L01-08.O3"
+      ],
+      "x_instructions": "Listen. Spell the word you hear.",
+      "x_say": "Listen. Spell the word you hear.",
+      "x_say_vi": "Nghe rồi đánh vần từ con nghe được.",
+      "x_interaction": "spell",
+      "x_target": null,
+      "x_answer_word": "yes",
+      "x_audio": {
+        "say": "AUD-SY-1a46b00516",
+        "stimulus": [
+          "AUD-WD-yes"
+        ],
+        "explanation": "AUD-SY-1201c69bc8",
+        "hint": "AUD-SY-ebec8d3284"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L01-08",
+        "texts": [
+          "yes"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-WD-yes"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L01-08",
+        "block_id": "BL-L01-08-04",
+        "note": "Encoding practice"
+      },
+      "x_case_sensitive": false,
+      "x_trim_whitespace": true
+    },
+    {
+      "exercise_id": "EX-L01-08-28",
+      "type": "listen_and_select",
+      "prompt": "Which word do you hear?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "hen"
+        },
+        {
+          "id": "o2",
+          "text": "he"
+        },
+        {
+          "id": "o3",
+          "text": "hid"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o2",
+      "feedback": {
+        "correct": "Yes! You heard he. It is a tricky word: learn it by heart.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "You heard he. It is a tricky word: learn it by heart."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "decoding.tricky_words"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L01-08",
+      "x_phase": "assessment",
+      "x_objective_ids": [
+        "L01-08.O4"
+      ],
+      "x_instructions": "Listen. Tap the word you hear.",
+      "x_say": "Listen. Tap the word you hear.",
+      "x_say_vi": "Nghe rồi chạm vào từ con nghe được.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": "he",
+      "x_audio": {
+        "say": "AUD-SY-3848342fc9",
+        "stimulus": [
+          "AUD-WD-he"
+        ],
+        "explanation": "AUD-SY-1bc8978294",
+        "hint": null
+      },
+      "x_decodable_check": {
+        "lesson_id": "L01-08",
+        "texts": [
+          "hen",
+          "he",
+          "hid"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-WD-he"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L01-06",
+        "block_id": "BL-L01-06-09",
+        "note": "Tricky word 'he'"
+      }
+    },
+    {
+      "exercise_id": "EX-L01-08-29",
+      "type": "single_choice",
+      "prompt": "Dad can fix the ___.",
+      "options": [
+        {
+          "id": "o1",
+          "text": "vet"
+        },
+        {
+          "id": "o2",
+          "text": "van"
+        },
+        {
+          "id": "o3",
+          "text": "win"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o2",
+      "feedback": {
+        "correct": "Yes! Dad can fix a van.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "Dad can fix a van.",
+        "hint": "Read the sentence with each word. Which one makes sense?"
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "reading.sentence",
+        "comprehension.vocabulary"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L01-08",
+      "x_phase": "assessment",
+      "x_objective_ids": [
+        "L01-08.O2",
+        "L01-08.O4"
+      ],
+      "x_instructions": "Read the sentence. Tap the word that fits.",
+      "x_say": "Read the sentence. Tap the word that fits.",
+      "x_say_vi": "Đọc câu. Chạm vào từ điền vào cho hợp nghĩa.",
+      "x_interaction": "pick",
+      "x_target": {
+        "kind": "line",
+        "text": "Dad can fix the ___."
+      },
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-514b16d713",
+        "stimulus": [],
+        "explanation": "AUD-SY-35af0a6494",
+        "hint": "AUD-SY-a4e8d6cbe7"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L01-08",
+        "texts": [
+          "Dad can fix the vet.",
+          "Dad can fix the van.",
+          "Dad can fix the win."
+        ]
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L01-08",
+        "block_id": "BL-L01-08-04",
+        "note": "Reading sentences"
+      }
+    },
+    {
+      "exercise_id": "EX-L01-08-30",
+      "type": "fill_in",
+      "prompt": "Write the sentence.",
+      "options": null,
+      "items": null,
+      "accepted_answers": [
+        "He got on the bus."
+      ],
+      "answer_key": "He got on the bus.",
+      "feedback": {
+        "correct": "Yes! The sentence is: He got on the bus.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The sentence is: He got on the bus.",
+        "hint": "Say the sentence again. Count the words."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "writing.dictation",
+        "writing.sentence"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L01-08",
+      "x_phase": "assessment",
+      "x_objective_ids": [
+        "L01-08.O6"
+      ],
+      "x_instructions": "Listen. Write the sentence you hear. Start with a capital letter and end with a mark.",
+      "x_say": "Listen. Write the sentence you hear. Start with a capital letter and end with a mark.",
+      "x_say_vi": "Nghe rồi viết câu con nghe được. Đầu câu viết hoa, cuối câu có dấu.",
+      "x_interaction": "write_sentence",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-7a2782db91",
+        "stimulus": [
+          "AUD-SN-he-got-on-the-bus"
+        ],
+        "explanation": "AUD-SY-ce5ad8d614",
+        "hint": "AUD-SY-5eb75fba4e"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L01-08",
+        "texts": [
+          "He got on the bus."
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-SN-he-got-on-the-bus"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L01-06",
+        "block_id": "BL-L01-06-09",
+        "note": "Sentence dictation"
+      },
+      "x_case_sensitive": false,
+      "x_trim_whitespace": true
+    }
+  ]
+}

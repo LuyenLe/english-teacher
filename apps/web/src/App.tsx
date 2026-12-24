@@ -5,6 +5,7 @@ import { useI18n } from "./i18n/I18nContext";
 import { CONTENT_LANG, type Locale, type StringKey } from "./i18n/strings";
 import { href, useRoute } from "./router";
 import { ExerciseListPage, ExercisePage, knownExerciseIds } from "./exercises/ExercisePages";
+import { Guide } from "./home/Guide";
 import { Home, StageInfo } from "./home/Pages";
 import { LessonFlow } from "./lesson/LessonFlow";
 import { isTeachingLesson } from "./lesson/steps";
@@ -202,7 +203,7 @@ function Shell({ children, label, draft }: { children: ReactNode; label: string 
       <div className="top">
         <a className="brand" href={href.home()}>{t("app.title")}</a>
         <nav aria-label={t("nav.label")}>
-          <a href={href.home()}>{t("nav.pathway")}</a> <a href={href.review()}>{pgStrings[locale].navReview}</a> <a href={href.search()}>{t("nav.search")}</a>
+          <a href={href.home()}>{t("nav.pathway")}</a> <a href={href.review()}>{pgStrings[locale].navReview}</a> <a href={href.search()}>{t("nav.search")}</a> <a href={href.guide()}>{t("nav.guide")}</a>
         </nav>
         <label className="lang">
           <span className="sr-only">{t("locale.label")}</span>
@@ -240,6 +241,7 @@ export function App({ load }: { load: LoadResult }) {
   else if (route.name === "lesson") body = <LessonPage b={bundle} id={route.id} />;
   else if (route.name === "search") body = <SearchPage b={bundle} q={route.q} />;
   else if (route.name === "review") body = <ReviewPage knownExercises={knownExerciseIds} />;
+  else if (route.name === "guide") body = <Guide />;
   else if (route.name === "exercises") body = <ExerciseListPage />;
   else if (route.name === "exercise") body = <ExercisePage id={route.id} />;
   else body = <h1>{t("notfound.heading")}</h1>;

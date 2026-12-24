@@ -7,21 +7,23 @@ Ngày 24/12/2026. Môi trường: Chromium không giao diện, máy chủ nội 
 | Kiểm tra | Kết quả |
 |---|---|
 | Kiểm tra kiểu (`tsc`) | 0 lỗi |
-| Test đơn vị và giao diện (`npm test`) | 185 đạt |
+| Test đơn vị và giao diện (`npm test`) | 195 đạt |
 | Test trình duyệt của ứng dụng chính thức (`npm run test:e2e`) | 27 đạt |
-| Bộ kiểm tra nội dung (`validate.py`) | 0 lỗi, 0 cảnh báo trên 13 bài, 296 bài tập |
-| Nhập bản nháp | 0 lỗi, 317 bài tập (câu hỏi đọc hiểu tách riêng), 26 hoạt động viết |
+| Bộ kiểm tra nội dung (`validate.py`) | 0 lỗi, 0 cảnh báo trên 19 bài, 414 bài tập |
+| Nhập bản nháp | 0 lỗi, 19 bài, 37 hoạt động viết |
 | Bản chính thức có chứa nội dung nháp không | Không (đã tìm trong tệp dựng) |
 | Giấy phép thư viện | Đạt |
 
-## Đi hết 13 bài như người học
+## Đi hết các bài như người học
 
 `tools/draft-import/walk.mjs` mở từng bài, làm mọi bài tập bằng nút trên màn hình, vẽ lên mọi khung viết và bấm hoàn thành.
 
 | Lượt | Bài | Bước | Trả lời | Viết | Lỗi |
 |---|---|---|---|---|---|
-| Máy tính 1280×860, trả lời đúng | 13 | 433 | 291 | 26 | 0 |
-| Điện thoại 390×844, sai hai lần trước mỗi bài | 13 | 433 | 291 | 26 | 0 |
+| Điện thoại 390×844, sai hai lần trước mỗi bài | 19 | 582 | 401 | 37 | 0 |
+| Máy tính 1280×860, trả lời đúng: 6 bài mới và L00-04, L01-01, L01-07 | 9 | 237 | 171 | 16 | 0 |
+
+10 bài còn lại đã đi hết trên máy tính ở mốc trước, khi phần ôn bài chưa được đưa lên đầu mọi bài. Trong đó L01-02, L01-06, L02-01, L02-02 đã đi lại sau thay đổi: 0 lỗi.
 
 Ở mỗi bước, công cụ báo lỗi khi:
 
@@ -31,6 +33,12 @@ Ngày 24/12/2026. Môi trường: Chromium không giao diện, máy chủ nội 
 - ứng dụng từ chối đáp án của chính nó, không giúp sau lần sai đầu, hoặc không cho xem đáp án sau lần sai thứ hai;
 - thiếu dải "NHÁP – CHƯA DUYỆT", hoặc có chữ nói rằng nội dung đã duyệt;
 - trang tràn ngang, nút quá nhỏ, lỗi trợ năng (axe), lỗi trang, hoặc có yêu cầu ra ngoài mạng.
+
+## Mạng chậm và mất mạng (giả lập, không phải máy thật)
+
+- Máy chậm 4 lần, mạng 1,6 Mbit/s, trễ 150 ms, tệp có nén: trang chủ của bản xem thử dùng được sau 2,0 đến 2,3 giây (3 lần đo). Mức đã duyệt là 3 giây. Nếu máy chủ không nén, thời gian là 8,7 giây, nên nơi đặt ứng dụng phải bật nén.
+- Mọi bài nằm chung một tệp dữ liệu. Khi có nhiều bài hơn, cần tách theo chặng để giữ mức 3 giây.
+- Mất mạng giữa bài: ứng dụng dừng từ đang phát, báo "Không phát được âm thanh", cho thử lại hoặc cho người lớn đọc. Đã thử trên cả hai kiểu bản xem thử.
 
 ## Lỗi công cụ này đã tìm ra và đã sửa
 

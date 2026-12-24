@@ -1,0 +1,321 @@
+{
+  "lesson_id": "L00-08",
+  "stage_id": "S00",
+  "title": "Sound play: words that rhyme, and beats in words",
+  "order": 7,
+  "objectives": [
+    {
+      "objective_id": "L00-08.O1",
+      "text": "Hear when two words rhyme.",
+      "x_text_vi": "Nghe ra hai từ cùng vần."
+    },
+    {
+      "objective_id": "L00-08.O2",
+      "text": "Find the word that rhymes with a word you hear.",
+      "x_text_vi": "Tìm từ cùng vần với từ vừa nghe."
+    },
+    {
+      "objective_id": "L00-08.O3",
+      "text": "Clap the beats in a word and count them.",
+      "x_text_vi": "Vỗ tay theo nhịp của từ và đếm."
+    },
+    {
+      "objective_id": "L00-08.O4",
+      "text": "Keep writing the letters h, n and m.",
+      "x_text_vi": "Tiếp tục luyện viết h, n và m."
+    }
+  ],
+  "x_title_vi": "Chơi với âm: từ cùng vần và nhịp trong từ",
+  "status": "draft",
+  "content_version": "0.2.0-draft",
+  "prerequisites": [
+    "L00-06"
+  ],
+  "blocks": [
+    {
+      "block_id": "BL-L00-08-01",
+      "type": "intro",
+      "order": 1,
+      "body": "Today you will listen and play with words. There is nothing to read.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "What you will learn",
+        "title_vi": "Hôm nay học gì",
+        "x_phase": "intro",
+        "say": {
+          "text": "Today you will listen and play with words. There is nothing to read.",
+          "vi": "Hôm nay con nghe và chơi với từ. Không cần đọc gì cả.",
+          "audio": "AUD-SY-cd56b37828"
+        },
+        "play": [],
+        "view": "intro"
+      }
+    },
+    {
+      "block_id": "BL-L00-08-04",
+      "type": "exercise",
+      "order": 2,
+      "body": "Remember what you learned before.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Warm-up",
+        "title_vi": "Khởi động: ôn bài cũ",
+        "x_phase": "review",
+        "exercise_ids": [
+          "EX-L00-08-01"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L00-08-02",
+      "type": "audio",
+      "order": 3,
+      "body": "These words rhyme. They end with the same sounds. Tap each picture and listen.",
+      "examples": [],
+      "asset_refs": [
+        "AUD-WD-cat",
+        "AUD-WD-hat",
+        "AUD-WD-fox",
+        "AUD-WD-box",
+        "AUD-WD-sun",
+        "AUD-WD-bun",
+        "IMG-OBJ-cat",
+        "IMG-OBJ-hat",
+        "IMG-OBJ-fox",
+        "IMG-OBJ-box",
+        "IMG-OBJ-sun",
+        "IMG-OBJ-bun"
+      ],
+      "metadata": {
+        "title": "Words that rhyme",
+        "title_vi": "Các từ cùng vần",
+        "x_phase": "teach",
+        "groups": [
+          {
+            "words": [
+              "cat",
+              "hat"
+            ]
+          },
+          {
+            "words": [
+              "fox",
+              "box"
+            ]
+          },
+          {
+            "words": [
+              "sun",
+              "bun"
+            ]
+          }
+        ],
+        "say": {
+          "text": "These words rhyme. They end with the same sounds. Tap each picture and listen.",
+          "vi": "Các từ này cùng vần. Phần cuối nghe giống nhau. Chạm từng tranh và nghe.",
+          "audio": "AUD-SY-6fe73f5e7c"
+        },
+        "play": [],
+        "view": "picture_words",
+        "adult": {
+          "en": "Say each pair aloud and stretch the end: c-at, h-at. Ask the learner to say it with you.",
+          "vi": "Đọc to từng cặp và kéo dài phần cuối: c-at, h-at. Mời con đọc cùng."
+        }
+      }
+    },
+    {
+      "block_id": "BL-L00-08-03",
+      "type": "audio",
+      "order": 4,
+      "body": "Every word has beats. Listen. Then tap one circle for each beat.",
+      "examples": [],
+      "asset_refs": [
+        "AUD-WD-cat",
+        "AUD-WD-apple",
+        "AUD-WD-banana",
+        "IMG-OBJ-cat",
+        "IMG-OBJ-apple",
+        "IMG-OBJ-banana"
+      ],
+      "metadata": {
+        "title": "Beats in words",
+        "title_vi": "Nhịp trong từ",
+        "x_phase": "worked_example",
+        "beats": [
+          {
+            "word": "cat",
+            "n": 1
+          },
+          {
+            "word": "apple",
+            "n": 2
+          },
+          {
+            "word": "banana",
+            "n": 3
+          }
+        ],
+        "say": {
+          "text": "Every word has beats. Listen. Then tap one circle for each beat.",
+          "vi": "Từ nào cũng có nhịp. Nghe nhé. Rồi chạm một vòng tròn cho mỗi nhịp.",
+          "audio": "AUD-SY-710c6edb36"
+        },
+        "play": [],
+        "view": "beats",
+        "adult": {
+          "en": "Clap together: cat, one clap. Ap-ple, two claps. Ba-na-na, three claps. Do it once more with the learner's own name.",
+          "vi": "Cùng vỗ tay: cat, một cái. Ap-ple, hai cái. Ba-na-na, ba cái. Làm lại với tên của con."
+        }
+      }
+    },
+    {
+      "block_id": "BL-L00-08-05",
+      "type": "exercise",
+      "order": 5,
+      "body": "Try these together.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Guided practice",
+        "title_vi": "Làm cùng nhau",
+        "x_phase": "guided",
+        "exercise_ids": [
+          "EX-L00-08-02",
+          "EX-L00-08-03",
+          "EX-L00-08-04",
+          "EX-L00-08-05"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L00-08-06",
+      "type": "exercise",
+      "order": 6,
+      "body": "Now try these by yourself.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Independent practice",
+        "title_vi": "Tự làm",
+        "x_phase": "independent",
+        "exercise_ids": [
+          "EX-L00-08-06",
+          "EX-L00-08-07",
+          "EX-L00-08-08",
+          "EX-L00-08-09",
+          "EX-L00-08-10",
+          "EX-L00-08-11",
+          "EX-L00-08-12"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L00-08-07",
+      "type": "exercise",
+      "order": 7,
+      "body": "Copy the letters on paper.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Write the letters",
+        "title_vi": "Viết chữ",
+        "x_phase": "writing",
+        "exercise_ids": [
+          "EX-L00-08-13"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L00-08-08",
+      "type": "exercise",
+      "order": 8,
+      "body": "Four questions. Show what you know.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Check what you learned",
+        "title_vi": "Kiểm tra lại",
+        "x_phase": "assessment",
+        "exercise_ids": [
+          "EX-L00-08-14",
+          "EX-L00-08-15",
+          "EX-L00-08-16",
+          "EX-L00-08-17"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L00-08-09",
+      "type": "summary",
+      "order": 9,
+      "body": "You can hear words that rhyme and count the beats in a word. Next: the first sound in a word.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Summary and next step",
+        "title_vi": "Tổng kết",
+        "x_phase": "summary",
+        "say": {
+          "text": "Well done! You finished this lesson.",
+          "vi": "Giỏi lắm! Con đã học xong bài này.",
+          "audio": "AUD-SY-75a45ea519"
+        },
+        "play": [],
+        "view": "summary"
+      }
+    }
+  ],
+  "x_prerequisite_knowledge": "Can listen to a word and point to its picture.",
+  "x_new_knowledge": "Rhyme: words that end with the same sounds. Beats (syllables) in spoken words of one, two and three beats. By ear only: no reading.",
+  "x_review_knowledge": "L00-06: letter shapes.",
+  "x_approval": {
+    "state": "DRAFT",
+    "approved_by": null,
+    "origin": "AUTHORED_BY_CLAUDE_UNDER_PO_AUTHORIZATION (DR-001); not reviewed by a literacy expert"
+  },
+  "x_assessment_threshold_proposal": {
+    "exercise_ids": [
+      "EX-L00-08-14",
+      "EX-L00-08-15",
+      "EX-L00-08-16",
+      "EX-L00-08-17"
+    ],
+    "pass": "3 of 4",
+    "status": "PROPOSAL - mastery thresholds are an open PO decision"
+  },
+  "x_remediation_recommendation": "If 2 or fewer are correct: play with pairs only (Do cat and hat rhyme? Do cat and dog rhyme?) and clap names of family members.",
+  "x_known_gaps": [
+    "The writing task keeps the hand in practice; it is not about rhyme.",
+    "Pictures of a word can be misread (a rat for a mouse): the learner can hear every word before choosing.",
+    "Missing files: 6 audio, 0 image.",
+    "5 of 14 listening exercises need an adult to read aloud because the sound file is missing.",
+    "Every sound file that exists is a DRAFT machine voice; no person has listened to and approved it."
+  ],
+  "x_gpc_scope": {
+    "taught_before": [],
+    "new_in_this_lesson": [],
+    "tricky_words_taught_before": [],
+    "tricky_words_new": []
+  },
+  "x_exercise_ids": [
+    "EX-L00-08-01",
+    "EX-L00-08-02",
+    "EX-L00-08-03",
+    "EX-L00-08-04",
+    "EX-L00-08-05",
+    "EX-L00-08-06",
+    "EX-L00-08-07",
+    "EX-L00-08-08",
+    "EX-L00-08-09",
+    "EX-L00-08-10",
+    "EX-L00-08-11",
+    "EX-L00-08-12",
+    "EX-L00-08-13",
+    "EX-L00-08-14",
+    "EX-L00-08-15",
+    "EX-L00-08-16",
+    "EX-L00-08-17"
+  ]
+}

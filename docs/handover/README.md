@@ -1,5 +1,7 @@
 # Gói bàn giao TU-08 (BẢN NHÁP) – English Teacher
 
+> Bản ghi đầu tháng 12/2026, giữ lại làm lịch sử. Hiện trạng: `PROJECT_HANDOFF.md` và `../checkpoints/AUTONOMOUS_CHECKPOINT.md`.
+
 **Operational pilot – no Factory Acceptance claim.**
 Bản nháp do Claude tạo (task TU-08, cấp L2). Chưa có Auditor khác hãng; `verifier_pass_sha`: pending. Dữ liệu trong repo chỉ là fixture tổng hợp có nhãn "FIXTURE – NOT EDUCATIONAL CONTENT"; không có nội dung giáo dục đã duyệt. Không mục DoD nào được đánh dấu đạt; DoD #1 và Product Acceptance là BLOCKED (chờ G-01).
 

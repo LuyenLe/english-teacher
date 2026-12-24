@@ -2,6 +2,21 @@
 
 Hiệu lực: đến 07:00 ngày 25/12/2026 (giờ Việt Nam). Cập nhật mỗi giờ. Mục mới nhất nằm trên cùng.
 
+## Mốc 6 – 22:48, 24/12/2026 (giờ Việt Nam)
+
+- **Commit trước mốc này:** `dcb57e9`; mốc này được ghi trong commit kế tiếp.
+- **Việc vừa xong:**
+  - Sáu bài nháp mới, đúng tên và thứ tự trong bản đồ đã có, không thêm mã âm: L00-05, L00-06 (viết chữ thường), L00-08, L00-09 (chơi với âm, chỉ nghe), L00-10, L01-08 (ôn và kiểm tra cuối chặng). Tổng 19 bài, 414 bài tập, tất cả là nháp.
+  - Kiểu màn hình mới cho trẻ chưa biết đọc: chọn tranh nghe được, đếm nhịp, nhóm tranh cùng vần.
+  - Mọi bài mở đầu bằng phần ôn bài cũ.
+  - Trang "Người lớn": cách đi cùng con qua một bài.
+  - Sửa lỗi: tệp âm hỏng hoặc mất mạng từng bị bỏ qua, làm từ nghe thiếu một âm. Nay ứng dụng dừng và báo.
+  - Tài liệu bàn giao đã theo hiện trạng.
+- **Kết quả kiểm tra:** 195 test đạt; 27 test trình duyệt đạt; 19 bài đi hết trên điện thoại giả lập: 0 lỗi. Chi tiết: `docs/qa/TEACHING_FLOW_TEST_EVIDENCE.md`.
+- **Việc tiếp theo:** đọc lại từng câu của sáu bài mới; tách dữ liệu bài theo chặng để trang mở nhanh khi có nhiều bài.
+- **Vướng mắc:** các bài còn lại của Stage 02 và Stage 03 đến 07 cần duyệt thứ tự mã âm. 27 âm chưa có tệp đạt kiểm tra, người lớn đọc thay.
+- **Chờ CEO quyết định:** xem mục cuối tệp.
+
 ## Mốc 5 – 22:23, 24/12/2026 (giờ Việt Nam)
 
 - **Commit trước mốc này:** `ef0254e`; mốc này được ghi trong commit kế tiếp.
@@ -56,6 +71,6 @@ Hiệu lực: đến 07:00 ngày 25/12/2026 (giờ Việt Nam). Cập nhật m�
 
 1. ~~Nguồn giọng đọc chính thức.~~ **Đã quyết định 24/12:** người bản ngữ Mỹ có kinh nghiệm dạy phonics thu, chuyên gia độc lập duyệt (DR-002). Còn chờ CEO: người thu, chuyên gia, luật sư, ngân sách; và repo có tiếp tục công khai khi chứa bản ghi không.
 2. Lời hướng dẫn nói bằng tiếng Anh (đang làm) hay tiếng Việt.
-3. Người duyệt chuyên môn cho 13 bài nháp.
+3. Người duyệt chuyên môn cho 19 bài nháp, và duyệt thứ tự mã âm của Stage 02 trở đi (th, qu, ng, nk…). Chưa có duyệt thì chưa soạn tiếp các bài đó.
 4. Cho phép bài tự viết (FR-04) trong ứng dụng chính thức, và mức đạt của các bảng tiêu chí.
-5. Kiểu chữ viết tay (đang dùng chữ in đứng, a và g một tầng).
+5. Kiểu chữ viết tay (đang dùng chữ in đứng, a và g một tầng). Bài L00-07 (viết chữ hoa) chờ quyết định này.

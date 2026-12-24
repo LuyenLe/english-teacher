@@ -49,6 +49,25 @@ export function AdultReads({ ids }: { ids: string[] }) {
   );
 }
 
+/** A sound that should have played but did not. One place for the whole lesson, because any button can meet a lost network. */
+export function BrokenSound() {
+  const t = useL();
+  const { locale } = useI18n();
+  const b = useBundle();
+  const { broken, play } = useAudio();
+  const [open, setOpen] = useState(false);
+  const key = broken?.join();
+  useEffect(() => setOpen(false), [key]);
+  if (!broken) return null;
+  const lines = broken.filter((i) => b.read_aloud?.[i]);
+  return (
+    <div className="adultreads" role="status" data-testid="sound-failed">
+      <p>{t("soundFailed")} <button type="button" className="ghostbtn" onClick={() => play(broken)}>{t("tryAgain")}</button>{lines.length > 0 && <button type="button" className="ghostbtn" aria-expanded={open} onClick={() => setOpen(!open)}>{t(open ? "hideLine" : "showLine")}</button>}</p>
+      {open && <ul>{lines.map((i, n) => <li key={n}>{b.read_aloud![i][locale]}</li>)}</ul>}
+    </div>
+  );
+}
+
 export function AdultNote({ note }: { note?: { en: string; vi: string } }) {
   const t = useL();
   const { locale } = useI18n();

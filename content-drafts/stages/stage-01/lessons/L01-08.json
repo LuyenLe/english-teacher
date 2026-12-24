@@ -1,0 +1,565 @@
+{
+  "lesson_id": "L01-08",
+  "stage_id": "S01",
+  "title": "Stage 01 review and exit check",
+  "order": 17,
+  "objectives": [
+    {
+      "objective_id": "L01-08.O1",
+      "text": "Hear and read the five short vowels in the middle of a word.",
+      "x_text_vi": "Nghe và đọc năm nguyên âm ngắn ở giữa từ."
+    },
+    {
+      "objective_id": "L01-08.O2",
+      "text": "Read words with all the single letters.",
+      "x_text_vi": "Đọc từ có đủ các chữ đơn đã học."
+    },
+    {
+      "objective_id": "L01-08.O3",
+      "text": "Spell words from their sounds.",
+      "x_text_vi": "Đánh vần từ dựa vào các âm."
+    },
+    {
+      "objective_id": "L01-08.O4",
+      "text": "Read the tricky words of Stage 01.",
+      "x_text_vi": "Đọc các từ khó của Stage 01."
+    },
+    {
+      "objective_id": "L01-08.O5",
+      "text": "Read a story of about 65 words and answer questions about it.",
+      "x_text_vi": "Đọc một câu chuyện khoảng 65 từ và trả lời câu hỏi."
+    },
+    {
+      "objective_id": "L01-08.O6",
+      "text": "Write words and sentences from dictation, and a sentence of your own.",
+      "x_text_vi": "Nghe và viết từ, câu; tự viết một câu."
+    }
+  ],
+  "x_title_vi": "Ôn tập và kiểm tra cuối Stage 01",
+  "status": "draft",
+  "content_version": "0.2.0-draft",
+  "prerequisites": [
+    "L01-07"
+  ],
+  "blocks": [
+    {
+      "block_id": "BL-L01-08-01",
+      "type": "intro",
+      "order": 1,
+      "body": "Today you will show how well you can read and spell. Then you will read a new story.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "What you will learn",
+        "title_vi": "Hôm nay học gì",
+        "x_phase": "intro",
+        "say": {
+          "text": "Today you will show how well you can read and spell. Then you will read a new story.",
+          "vi": "Hôm nay con cho thấy con đọc và đánh vần tốt thế nào. Rồi con đọc một câu chuyện mới.",
+          "audio": "AUD-SY-174302c722"
+        },
+        "play": [],
+        "view": "intro"
+      }
+    },
+    {
+      "block_id": "BL-L01-08-02",
+      "type": "exercise",
+      "order": 2,
+      "body": "Remember what you learned before.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Warm-up",
+        "title_vi": "Khởi động: ôn bài cũ",
+        "x_phase": "review",
+        "exercise_ids": [
+          "EX-L01-08-01",
+          "EX-L01-08-02"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L01-08-03",
+      "type": "explanation",
+      "order": 3,
+      "body": "Look at the letter in the middle of each word. It changes the word. Listen to each word.",
+      "examples": [
+        "pan",
+        "pen",
+        "pin",
+        "pot",
+        "pup"
+      ],
+      "asset_refs": [
+        "AUD-WD-pan",
+        "AUD-WD-pen",
+        "AUD-WD-pin",
+        "AUD-WD-pot",
+        "AUD-WD-pup",
+        "AUD-PH-p",
+        "AUD-PH-a",
+        "AUD-PH-n",
+        "AUD-PH-e",
+        "AUD-PH-i",
+        "AUD-PH-o",
+        "AUD-PH-t",
+        "AUD-PH-u"
+      ],
+      "metadata": {
+        "title": "Five vowels in the middle",
+        "title_vi": "Năm nguyên âm ở giữa từ",
+        "x_phase": "teach",
+        "words": [
+          {
+            "word": "pan",
+            "graphemes": [
+              "p",
+              "a",
+              "n"
+            ]
+          },
+          {
+            "word": "pen",
+            "graphemes": [
+              "p",
+              "e",
+              "n"
+            ]
+          },
+          {
+            "word": "pin",
+            "graphemes": [
+              "p",
+              "i",
+              "n"
+            ]
+          },
+          {
+            "word": "pot",
+            "graphemes": [
+              "p",
+              "o",
+              "t"
+            ]
+          },
+          {
+            "word": "pup",
+            "graphemes": [
+              "p",
+              "u",
+              "p"
+            ]
+          }
+        ],
+        "say": {
+          "text": "Look at the letter in the middle of each word. It changes the word. Listen to each word.",
+          "vi": "Nhìn chữ ở giữa mỗi từ. Đổi chữ đó là thành từ khác. Nghe từng từ.",
+          "audio": "AUD-SY-ea3ac6f3a8"
+        },
+        "play": [],
+        "view": "digraph",
+        "adult": {
+          "en": "Say pan, pen, pin slowly, one after the other, and look at each other's mouths: open wide, half open, almost closed.",
+          "vi": "Đọc chậm pan, pen, pin nối nhau và nhìn miệng nhau: mở rộng, mở vừa, gần khép."
+        }
+      }
+    },
+    {
+      "block_id": "BL-L01-08-04",
+      "type": "example",
+      "order": 4,
+      "body": "Touch each letter and say its sound. Then slide the sounds together and say the word.",
+      "examples": [
+        "j - a - m  ->  jam",
+        "v - e - t  ->  vet",
+        "f - i - x  ->  fix",
+        "l - o - g  ->  log",
+        "c - u - p  ->  cup"
+      ],
+      "asset_refs": [
+        "AUD-WD-jam",
+        "AUD-WD-vet",
+        "AUD-WD-fix",
+        "AUD-WD-log",
+        "AUD-WD-cup",
+        "AUD-PH-j",
+        "AUD-PH-a",
+        "AUD-PH-m",
+        "AUD-PH-v",
+        "AUD-PH-e",
+        "AUD-PH-t",
+        "AUD-PH-f",
+        "AUD-PH-i",
+        "AUD-PH-x",
+        "AUD-PH-l",
+        "AUD-PH-o",
+        "AUD-PH-g",
+        "AUD-PH-k",
+        "AUD-PH-u",
+        "AUD-PH-p"
+      ],
+      "metadata": {
+        "title": "Blend the sounds",
+        "title_vi": "Ghép âm thành từ",
+        "x_phase": "worked_example",
+        "words": [
+          {
+            "word": "jam",
+            "graphemes": [
+              "j",
+              "a",
+              "m"
+            ]
+          },
+          {
+            "word": "vet",
+            "graphemes": [
+              "v",
+              "e",
+              "t"
+            ]
+          },
+          {
+            "word": "fix",
+            "graphemes": [
+              "f",
+              "i",
+              "x"
+            ]
+          },
+          {
+            "word": "log",
+            "graphemes": [
+              "l",
+              "o",
+              "g"
+            ]
+          },
+          {
+            "word": "cup",
+            "graphemes": [
+              "c",
+              "u",
+              "p"
+            ]
+          }
+        ],
+        "say": {
+          "text": "Touch each letter and say its sound. Then slide the sounds together and say the word.",
+          "vi": "Chạm từng chữ và nói âm của nó. Rồi trượt các âm lại với nhau và nói cả từ.",
+          "audio": "AUD-SY-0cf58216d7"
+        },
+        "play": [],
+        "view": "blend",
+        "adult": {
+          "en": "To spell, go the other way: say the word, say each sound, then write one letter (or one pair of letters) for each sound.",
+          "vi": "Khi đánh vần thì làm ngược lại: nói từ, nói từng âm, rồi viết một chữ (hoặc một cặp chữ) cho mỗi âm."
+        }
+      }
+    },
+    {
+      "block_id": "BL-L01-08-05",
+      "type": "exercise",
+      "order": 5,
+      "body": "Try these together. Listen, look and say the sounds.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Guided practice",
+        "title_vi": "Làm cùng nhau",
+        "x_phase": "guided",
+        "exercise_ids": [
+          "EX-L01-08-03",
+          "EX-L01-08-04",
+          "EX-L01-08-05",
+          "EX-L01-08-06",
+          "EX-L01-08-07"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L01-08-06",
+      "type": "exercise",
+      "order": 6,
+      "body": "Now try these by yourself.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Independent practice",
+        "title_vi": "Tự làm",
+        "x_phase": "independent",
+        "exercise_ids": [
+          "EX-L01-08-08",
+          "EX-L01-08-09",
+          "EX-L01-08-10",
+          "EX-L01-08-11",
+          "EX-L01-08-12",
+          "EX-L01-08-13",
+          "EX-L01-08-14",
+          "EX-L01-08-15",
+          "EX-L01-08-16",
+          "EX-L01-08-17"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L01-08-07",
+      "type": "example",
+      "order": 7,
+      "body": "Read the passage aloud, then check the words you found hard.",
+      "examples": [
+        "Jim and Dad got on the bus. The bus was big and red. Jim had a bag. A ham bun was in the bag. Dad had a nap. A man and his pup sat on the bus. The pup ran to the bag. The pup got the bun! Jim was sad. The man had a jam bun. Jim had a bit, and the pup had a bit."
+      ],
+      "asset_refs": [
+        "AUD-PS-L01-08",
+        "IMG-ILL-L01-08-01"
+      ],
+      "metadata": {
+        "title": "Read: The pup and the bun",
+        "title_vi": "Bài đọc: The pup and the bun",
+        "x_phase": "reading",
+        "kind": "decodable_passage",
+        "passage": {
+          "title": "The pup and the bun",
+          "text": "Jim and Dad got on the bus. The bus was big and red. Jim had a bag. A ham bun was in the bag. Dad had a nap. A man and his pup sat on the bus. The pup ran to the bag. The pup got the bun! Jim was sad. The man had a jam bun. Jim had a bit, and the pup had a bit.",
+          "locale": "en-US",
+          "grapheme_scope": [
+            "a->/æ/",
+            "b->/b/",
+            "d->/d/",
+            "e->/ɛ/",
+            "g->/ɡ/",
+            "h->/h/",
+            "i->/ɪ/",
+            "j->/dʒ/",
+            "m->/m/",
+            "n->/n/",
+            "o->/ɑ/",
+            "p->/p/",
+            "r->/r/",
+            "s->/s/",
+            "s->/z/",
+            "t->/t/",
+            "u->/ʌ/"
+          ],
+          "new_in_this_lesson": [],
+          "exception_words": [
+            "a",
+            "the",
+            "to",
+            "was"
+          ],
+          "stats": {
+            "word_count": 67,
+            "unique_words": 26,
+            "sentence_count": 11,
+            "avg_words_per_sentence": 6.1,
+            "max_phonemes_in_word": 3,
+            "tricky_ratio": 0.31
+          },
+          "x_naturalness_self_assessment": "Natural and coherent: a trip, a problem (the pup takes the bun) and a kind ending. Told in the past only. Needs human judgement.",
+          "x_naturalness_review": "PENDING_HUMAN_REVIEW"
+        },
+        "say": {
+          "text": "Read the text by yourself first. Then listen to check.",
+          "vi": "Con tự đọc trước. Sau đó nghe để kiểm tra lại.",
+          "audio": "AUD-SY-3e6d5c3647"
+        },
+        "play": [
+          "AUD-PS-L01-08"
+        ],
+        "view": "passage",
+        "adult": {
+          "en": "The word and ends with two sounds close together: n, d. If it is hard, say a, n, d slowly, then the whole word.",
+          "vi": "Từ and kết thúc bằng hai âm liền nhau: n, d. Nếu con thấy khó, nói chậm a, n, d rồi nói cả từ."
+        }
+      }
+    },
+    {
+      "block_id": "BL-L01-08-08",
+      "type": "exercise",
+      "order": 8,
+      "body": "Read, then answer.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Read the story",
+        "title_vi": "Đọc truyện",
+        "x_phase": "reading",
+        "exercise_ids": [
+          "EX-L01-08-18",
+          "EX-L01-08-19"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L01-08-09",
+      "type": "exercise",
+      "order": 9,
+      "body": "Listen, then write.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Write",
+        "title_vi": "Viết",
+        "x_phase": "writing",
+        "exercise_ids": [
+          "EX-L01-08-20",
+          "EX-L01-08-21",
+          "EX-L01-08-22"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L01-08-10",
+      "type": "exercise",
+      "order": 10,
+      "body": "Eight questions. Show what you know.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Check what you learned: Stage 01",
+        "title_vi": "Kiểm tra những gì đã học: Stage 01",
+        "x_phase": "assessment",
+        "exercise_ids": [
+          "EX-L01-08-23",
+          "EX-L01-08-24",
+          "EX-L01-08-25",
+          "EX-L01-08-26",
+          "EX-L01-08-27",
+          "EX-L01-08-28",
+          "EX-L01-08-29",
+          "EX-L01-08-30"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L01-08-11",
+      "type": "summary",
+      "order": 11,
+      "body": "You can read and spell words with all the single letters, read tricky words, and read a story. Next, in Stage 02: two letters that make one sound.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Summary and next step",
+        "title_vi": "Tổng kết",
+        "x_phase": "summary",
+        "say": {
+          "text": "Well done! You finished this lesson.",
+          "vi": "Giỏi lắm! Con đã học xong bài này.",
+          "audio": "AUD-SY-75a45ea519"
+        },
+        "play": [],
+        "view": "summary"
+      }
+    }
+  ],
+  "x_prerequisite_knowledge": "All Stage 01 codes and tricky words.",
+  "x_new_knowledge": "Nothing new: this lesson brings Stage 01 together.",
+  "x_review_knowledge": "L01-01 to L01-07.",
+  "x_approval": {
+    "state": "DRAFT",
+    "approved_by": null,
+    "origin": "AUTHORED_BY_CLAUDE_UNDER_PO_AUTHORIZATION (DR-001); not reviewed by a literacy expert"
+  },
+  "x_assessment_threshold_proposal": {
+    "exercise_ids": [
+      "EX-L01-08-23",
+      "EX-L01-08-24",
+      "EX-L01-08-25",
+      "EX-L01-08-26",
+      "EX-L01-08-27",
+      "EX-L01-08-28",
+      "EX-L01-08-29",
+      "EX-L01-08-30"
+    ],
+    "pass": "6 of 8",
+    "status": "PROPOSAL - mastery thresholds are an open PO decision"
+  },
+  "x_remediation_recommendation": "Vowels mixed up: repeat 'Five vowels in the middle' and build pan, pen, pin with letter cards. Spelling: go back to the lesson where the missing letter was taught. Tricky words: practise the missed ones only.",
+  "x_known_gaps": [
+    "Reading speed is not measured: the app has no timer for children and no approved speed target. The adult can listen to the story a second time.",
+    "The exit check is a sample (8 questions), not a test of every Stage 01 code.",
+    "Missing files: 7 audio, 1 image.",
+    "0 of 23 listening exercises need an adult to read aloud because the sound file is missing.",
+    "Every sound file that exists is a DRAFT machine voice; no person has listened to and approved it."
+  ],
+  "x_gpc_scope": {
+    "taught_before": [
+      "s->/s/",
+      "a->/æ/",
+      "t->/t/",
+      "p->/p/",
+      "i->/ɪ/",
+      "n->/n/",
+      "m->/m/",
+      "d->/d/",
+      "g->/ɡ/",
+      "o->/ɑ/",
+      "c->/k/",
+      "k->/k/",
+      "e->/ɛ/",
+      "u->/ʌ/",
+      "r->/r/",
+      "h->/h/",
+      "b->/b/",
+      "f->/f/",
+      "l->/l/",
+      "j->/dʒ/",
+      "v->/v/",
+      "w->/w/",
+      "y->/j/",
+      "z->/z/",
+      "x->/ks/",
+      "s->/z/"
+    ],
+    "new_in_this_lesson": [],
+    "tricky_words_taught_before": [
+      "I",
+      "a",
+      "be",
+      "go",
+      "he",
+      "me",
+      "no",
+      "the",
+      "to",
+      "was",
+      "we"
+    ],
+    "tricky_words_new": []
+  },
+  "x_exercise_ids": [
+    "EX-L01-08-01",
+    "EX-L01-08-02",
+    "EX-L01-08-03",
+    "EX-L01-08-04",
+    "EX-L01-08-05",
+    "EX-L01-08-06",
+    "EX-L01-08-07",
+    "EX-L01-08-08",
+    "EX-L01-08-09",
+    "EX-L01-08-10",
+    "EX-L01-08-11",
+    "EX-L01-08-12",
+    "EX-L01-08-13",
+    "EX-L01-08-14",
+    "EX-L01-08-15",
+    "EX-L01-08-16",
+    "EX-L01-08-17",
+    "EX-L01-08-18",
+    "EX-L01-08-19",
+    "EX-L01-08-20",
+    "EX-L01-08-21",
+    "EX-L01-08-22",
+    "EX-L01-08-23",
+    "EX-L01-08-24",
+    "EX-L01-08-25",
+    "EX-L01-08-26",
+    "EX-L01-08-27",
+    "EX-L01-08-28",
+    "EX-L01-08-29",
+    "EX-L01-08-30"
+  ]
+}

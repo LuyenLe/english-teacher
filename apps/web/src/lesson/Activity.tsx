@@ -27,13 +27,20 @@ function Choice({ o, ex, on, many, face }: { o: { id: string; text: string }; ex
   const right = face.solved && ex.answer_key!.includes(o.id);
   const out = face.tried.includes(o.id) && !many;
   const long = o.text.includes(" ");
-  return (
+  const say = useWords();
+  const t = useL();
+  const button = (
     <button type="button" role={many ? "checkbox" : "radio"} aria-checked={on} disabled={face.locked || out} className={`choice${on ? " on" : ""}${right ? " right" : ""}${out && !right ? " out" : ""}${long ? " long" : ""}`}
       onClick={() => face.set(many ? (on ? (face.ans as string[]).filter((x) => x !== o.id) : [...(face.ans as string[]), o.id]) : o.id)}>
       {url ? <img src={url} alt={img!.alt} width={96} height={96} /> : <Print>{o.text}</Print>}
     </button>
   );
+  // A learner who cannot read must be able to hear every picture's word before choosing.
+  return url && say.canHear(o.text) ? <div className="hearchoice">{button}<Speaker ids={[say.wordAudio(o.text)]} label={t("listen")} /></div> : button;
 }
+
+/** What the question is about: print, or the picture of a word the learner only hears. */
+const Target = ({ ex }: { ex: Exercise }) => !ex.target ? null : ex.target.kind === "picture" ? <WordPicture word={ex.target.text} /> : <Print className={`target ${ex.target.kind}`}>{ex.target.text}</Print>;
 
 function Pick(face: Face & { many?: boolean }) {
   const { ex, many = false, round } = face;
@@ -42,7 +49,7 @@ function Pick(face: Face & { many?: boolean }) {
   const list = useMemo(() => (numbers ? ex.options! : shuffled(ex.options!, `${ex.exercise_id}/${round}`)), [ex, numbers, round]);
   return (
     <>
-      {ex.target && <Print className={`target ${ex.target.kind}`}>{ex.target.text}</Print>}
+      <Target ex={ex} />
       {many && <p className="gloss">{t("chooseMany")}</p>}
       <div className="choices" role={many ? "group" : "radiogroup"} aria-label={ex.say!.text} lang={CONTENT_LANG}>
         {list.map((o) => <Choice key={o.id} o={o} ex={ex} many={many} on={many ? (face.ans as string[]).includes(o.id) : face.ans === o.id} face={face} />)}
@@ -51,15 +58,15 @@ function Pick(face: Face & { many?: boolean }) {
   );
 }
 
-function CountSounds(face: Face) {
+function CountSounds(face: Face & { beats?: boolean }) {
   const t = useL();
   const [n, setN] = useState(0);
   const max = Math.max(...face.ex.options!.map((o) => Number(o.text)));
   return (
     <>
-      <Print className="target word">{face.ex.target!.text}</Print>
-      <div className="counters" role="group" aria-label={t("count")}>{Array.from({ length: max + 1 }, (_, i) => <button type="button" key={i} aria-label={`${i + 1}`} aria-pressed={i < n} disabled={face.locked} className={i < n ? "on" : ""} onClick={() => setN(i + 1 === n ? i : i + 1)} />)}</div>
-      <p className="gloss">{t("count")}</p>
+      <Target ex={face.ex} />
+      <div className="counters" role="group" aria-label={t(face.beats ? "countBeats" : "count")}>{Array.from({ length: max + 1 }, (_, i) => <button type="button" key={i} aria-label={`${i + 1}`} aria-pressed={i < n} disabled={face.locked} className={i < n ? "on" : ""} onClick={() => setN(i + 1 === n ? i : i + 1)} />)}</div>
+      <p className="gloss">{t(face.beats ? "countBeats" : "count")}</p>
       <Pick {...face} ex={{ ...face.ex, target: undefined }} />
     </>
   );
@@ -210,7 +217,7 @@ function WriteSentence(face: Face) {
 }
 
 const FACES: Record<string, (f: Face) => ReactNode> = {
-  pick: (f) => <Pick {...f} />, pick_many: (f) => <Pick {...f} many />, count_sounds: (f) => <CountSounds {...f} />, tap_word: (f) => <TapWord {...f} />, tap_spot: (f) => <TapSpot {...f} />,
+  pick: (f) => <Pick {...f} />, pick_many: (f) => <Pick {...f} many />, count_sounds: (f) => <CountSounds {...f} />, count_beats: (f) => <CountSounds {...f} beats />, tap_word: (f) => <TapWord {...f} />, tap_spot: (f) => <TapSpot {...f} />,
   tap_order: (f) => <TapOrder {...f} />, build: (f) => <Build {...f} />, build_sentence: (f) => <Build {...f} />, match: (f) => <Match {...f} />, spell: (f) => <Spell {...f} />, write_sentence: (f) => <WriteSentence {...f} />,
 };
 export const knownInteractions = [...Object.keys(FACES), "write"];
@@ -330,7 +337,7 @@ function Help({ ex, last }: { ex: Exercise; last: Ans | null }) {
   } else if (typeof last === "string" && ex.options) {
     const text = ex.options.find((o) => o.id === last)?.text ?? "";
     mine = [`aud-wd-${text.toLowerCase()}`, ...(ex.audio!.stimulus[0]?.startsWith("aud-ln-") ? [`aud-ln-${text}`] : [`aud-ph-${text}`])].filter(audio.has).slice(0, 1);
-    if (ex.interaction !== "tap_spot") lines.push(<>{t("yourChoice")}: <Print>{text}</Print></>);
+    if (ex.interaction !== "tap_spot" && !ex.option_images) lines.push(<>{t("yourChoice")}: <Print>{text}</Print></>);
   }
   return (
     <div className="no">

@@ -162,6 +162,81 @@ describe("one exercise", () => {
   });
 });
 
+describe("sound play, for learners who cannot read yet", () => {
+  // This build plays and shows approved media only, so the test says that these files are there and approved.
+  const withSound = (ids: string[]) => {
+    const like = b.assets.find((a) => a.asset_type === "audio")!;
+    const rest = b.assets.filter((a) => !ids.includes(a.asset_id)).map((a) => (a.asset_type === "image" ? { ...a, qa_status: "approved" as const } : a));
+    return { ...b, assets: [...rest, ...ids.map((id) => ({ ...like, asset_id: id, qa_status: "approved" as const }))] };
+  };
+  it("shows pictures to choose from, lets each one be heard, and prints none of the words", async () => {
+    const { l, at, e } = find((x) => x.interaction === "pick" && x.target?.kind === "picture" && x.option_images?.length === x.options!.length && x.phase === "guided");
+    await open(l, at, withSound(e.options!.map((o) => `aud-wd-${o.text}`)));
+    const area = document.querySelector(".activity")!;
+    expect(area.querySelectorAll(".hearchoice .speaker")).toHaveLength(e.options!.length);
+    const printed = area.textContent!.toLowerCase().split(/[^a-z]+/);
+    for (const w of [e.target!.text, ...e.options!.map((o) => o.text)]) expect(printed).not.toContain(w);
+  });
+  it("counts beats with circles and accepts only the right number", async () => {
+    const { l, at, e } = find((x) => x.interaction === "count_beats" && x.phase !== "assessment");
+    await open(l, at);
+    const wrong = e.options!.find((o) => !e.answer_key!.includes(o.id))!;
+    const right = e.options!.find((o) => e.answer_key!.includes(o.id))!;
+    await act(async () => fireEvent.click(screen.getByRole("radio", { name: wrong.text })));
+    await press("Kiểm tra");
+    expect(document.querySelector(".feedback .no")).toBeTruthy();
+    await act(async () => fireEvent.click(screen.getByRole("radio", { name: right.text })));
+    await press("Kiểm tra");
+    expect(document.querySelector(".feedback .ok")).toBeTruthy();
+  });
+  it("looks back before anything new in every lesson after the first", () => {
+    for (const l of b.lessons.slice(1)) {
+      const p = phaseRuns(lessonSteps(b, l)).map((r) => r.phase);
+      expect(p.includes("review"), l.lesson_id).toBe(true);
+      expect(p.filter((x) => x === "review"), l.lesson_id).toHaveLength(1);
+      expect(p.indexOf("review"), l.lesson_id).toBeLessThan(p.indexOf("guided"));
+    }
+  });
+});
+
+describe("the page for the adult", () => {
+  it("is one tap away and names the buttons exactly as the lessons show them", () => {
+    window.location.hash = "#/guide";
+    render(<I18nProvider initial="vi"><App load={{ ok: true, bundle: b }} /></I18nProvider>);
+    expect(screen.getByRole("heading", { level: 1, name: "Dành cho người lớn đi kèm" })).toBeTruthy();
+    expect(screen.getByRole("link", { name: "Người lớn" }).getAttribute("href")).toBe("#/guide");
+    const text = document.querySelector(".guide")!.textContent!;
+    for (const k of ["complete", "showLine", "adult"] as const) expect(text).toContain(`“${lessonStrings.vi[k]}”`);
+    window.location.hash = "";
+  });
+});
+
+describe("a sound that fails while the lesson is open", () => {
+  it("stops the word instead of skipping a sound, says so, and lets the adult read or try again", async () => {
+    const l = b.lessons.find((x) => x.blocks.some((k) => k.metadata.view === "listen_blend"))!;
+    const at = lessonSteps(b, l).findIndex((s) => s.block.metadata.view === "listen_blend");
+    const bundle = { ...b, assets: b.assets.map((a) => ({ ...a, qa_status: "approved" as const })) };
+    const played: string[] = [];
+    let el: HTMLAudioElement | undefined;
+    vi.spyOn(HTMLMediaElement.prototype, "play").mockImplementation(function (this: HTMLAudioElement) { el = this; played.push(this.src); return Promise.resolve(); });
+    const word = lessonSteps(b, l)[at].block.examples[0];
+    for (const x of [`aud-wd-${word}`, ...b.lexicon![word].map((s) => s.audio)]) if (!bundle.assets.some((a) => a.asset_id === x)) bundle.assets.push({ ...bundle.assets.find((a) => a.asset_type === "audio")!, asset_id: x, uri: `audio/${x}.mp3` });
+    await open(l, at, bundle);
+    await press(lessonStrings.vi.slow);
+    const before = played.length;
+    expect(screen.queryByTestId("sound-failed")).toBeNull();
+    await act(async () => el!.onerror!(new Event("error")));
+    expect(played).toHaveLength(before);
+    const box = screen.getByTestId("sound-failed");
+    expect(box.textContent).toContain(lessonStrings.vi.soundFailed);
+    await act(async () => fireEvent.click(within(box).getByRole("button", { name: lessonStrings.vi.showLine })));
+    expect(within(box).getAllByRole("listitem").length).toBeGreaterThan(1);
+    await act(async () => fireEvent.click(within(box).getByRole("button", { name: lessonStrings.vi.tryAgain })));
+    expect(screen.queryByTestId("sound-failed")).toBeNull();
+    expect(played.length).toBeGreaterThan(before);
+  });
+});
+
 describe("the map of the pathway", () => {
   const live = { ...b, stages: b.stages.map((s) => ({ ...s, status: "published" as const })), lessons: b.lessons.map((l) => ({ ...l, status: "published" as const })) };
   const facts = (done: string[], last?: string): Facts => {

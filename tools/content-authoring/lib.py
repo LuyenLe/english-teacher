@@ -165,11 +165,11 @@ def stable_shuffle(seq, seed):
 AND_NOTE = "The word and ends with two sounds close together: n, d. If it is hard, say a, n, d slowly, then the whole word."
 
 class Lesson:
-    def __init__(self, lid, stage_id, order, title, objectives, prereq_lessons,
+    def __init__(self, lid, stage_id, title, objectives, prereq_lessons,
                  prereq_knowledge, new_knowledge, review_knowledge):
         self.lid, self.stage_id = lid, stage_id
         self.d = {
-            "lesson_id": lid, "stage_id": stage_id, "title": title, "order": order,
+            "lesson_id": lid, "stage_id": stage_id, "title": title, "order": ORD[lid] + 1,
             "objectives": [{"objective_id": f"{lid}.O{i+1}", "text": t, "x_text_vi": vi(t)} for i, t in enumerate(objectives)],
             "x_title_vi": vi(title),
             "status": "draft", "content_version": CONTENT_VERSION,
@@ -287,7 +287,7 @@ class Lesson:
                          rem_note=rem_note, requires_audio=bool(audio) or listen, **kw)
 
     def ms(self, phase, obj, instr, prompt, options, answers, why, tags, hint=None, text=None,
-           remed=None, rem_note="", audio=None, **kw):
+           remed=None, rem_note="", audio=None, assets=(), **kw):
         kw.setdefault("interaction", "pick_many")
         if audio:
             kw.setdefault("stimulus", [audio])
@@ -299,7 +299,7 @@ class Lesson:
                          ("Yes! " + why, "Not quite. " + why, hint), tags, options=opts,
                          scoring={"method": "all_or_nothing", "max_points": 1},
                          text=options if text is None else text, remed=remed, rem_note=rem_note,
-                         assets=[audio] if audio else (), requires_audio=bool(audio), **kw)
+                         assets=list(assets) + ([audio] if audio else []), requires_audio=bool(audio), **kw)
 
     def gr(self, graphemes):
         """Mark the last exercise's options/items as GRAPHEMES to be checked against the taught set."""
@@ -445,6 +445,13 @@ class Lesson:
                 "Every sound file that exists is a DRAFT machine voice; no person has listened to and approved it."]
 
     def out(self):
+        # Every lesson looks back first: the warm-up stands right after the opening, wherever it was written.
+        b = self.d["blocks"]
+        warm = [x for x in b if x["metadata"]["x_phase"] == "review"]
+        rest = [x for x in b if x["metadata"]["x_phase"] != "review"]
+        self.d["blocks"] = rest[:1] + warm + rest[1:]
+        for n, x in enumerate(self.d["blocks"]):
+            x["order"] = n + 1
         # derive lesson-level scope
         pairs_before, pairs_new = [], []
         for g in GPCS:

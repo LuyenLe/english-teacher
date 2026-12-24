@@ -1,0 +1,353 @@
+{
+  "lesson_id": "L00-10",
+  "stage_id": "S00",
+  "title": "Stage 00 review and checkpoint",
+  "order": 9,
+  "objectives": [
+    {
+      "objective_id": "L00-10.O1",
+      "text": "Show where to start reading and which way to go.",
+      "x_text_vi": "Chỉ ra chỗ bắt đầu đọc và hướng đọc."
+    },
+    {
+      "objective_id": "L00-10.O2",
+      "text": "Tell a letter, a word and a sentence apart.",
+      "x_text_vi": "Phân biệt chữ cái, từ và câu."
+    },
+    {
+      "objective_id": "L00-10.O3",
+      "text": "Name letters, match capital and small letters, and put letters in order.",
+      "x_text_vi": "Gọi tên chữ, ghép chữ hoa với chữ thường, xếp chữ theo thứ tự."
+    },
+    {
+      "objective_id": "L00-10.O4",
+      "text": "Hear rhyme, beats and first sounds.",
+      "x_text_vi": "Nghe ra vần, nhịp và âm đầu."
+    },
+    {
+      "objective_id": "L00-10.O5",
+      "text": "Write the small letters needed for the first reading lesson: s, a, t, p.",
+      "x_text_vi": "Viết các chữ thường cần cho bài đọc đầu tiên: s, a, t, p."
+    }
+  ],
+  "x_title_vi": "Ôn tập và kiểm tra Stage 00",
+  "status": "draft",
+  "content_version": "0.2.0-draft",
+  "prerequisites": [
+    "L00-09"
+  ],
+  "blocks": [
+    {
+      "block_id": "BL-L00-10-01",
+      "type": "intro",
+      "order": 1,
+      "body": "Today you will show everything you know about print, letters and sounds.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "What you will learn",
+        "title_vi": "Hôm nay học gì",
+        "x_phase": "intro",
+        "say": {
+          "text": "Today you will show everything you know about print, letters and sounds.",
+          "vi": "Hôm nay con cho thấy mọi điều con biết về chữ in, chữ cái và âm.",
+          "audio": "AUD-SY-12080126ec"
+        },
+        "play": [],
+        "view": "intro"
+      }
+    },
+    {
+      "block_id": "BL-L00-10-04",
+      "type": "exercise",
+      "order": 2,
+      "body": "Remember what you learned before.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Warm-up",
+        "title_vi": "Khởi động: ôn bài cũ",
+        "x_phase": "review",
+        "exercise_ids": [
+          "EX-L00-10-01",
+          "EX-L00-10-02"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L00-10-02",
+      "type": "explanation",
+      "order": 3,
+      "body": "Point to a letter and say its name. Then tap it to check.",
+      "examples": [],
+      "asset_refs": [
+        "AUD-LN-a",
+        "AUD-LN-b",
+        "AUD-LN-c",
+        "AUD-LN-d",
+        "AUD-LN-e",
+        "AUD-LN-f",
+        "AUD-LN-g",
+        "AUD-LN-h",
+        "AUD-LN-i",
+        "AUD-LN-j",
+        "AUD-LN-k",
+        "AUD-LN-l",
+        "AUD-LN-m",
+        "AUD-LN-n",
+        "AUD-LN-o",
+        "AUD-LN-p",
+        "AUD-LN-q",
+        "AUD-LN-r",
+        "AUD-LN-s",
+        "AUD-LN-t",
+        "AUD-LN-u",
+        "AUD-LN-v",
+        "AUD-LN-w",
+        "AUD-LN-x",
+        "AUD-LN-y",
+        "AUD-LN-z"
+      ],
+      "metadata": {
+        "title": "All the letters",
+        "title_vi": "Tất cả chữ cái",
+        "x_phase": "teach",
+        "letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l",
+          "m",
+          "n",
+          "o",
+          "p",
+          "q",
+          "r",
+          "s",
+          "t",
+          "u",
+          "v",
+          "w",
+          "x",
+          "y",
+          "z"
+        ],
+        "ordered": true,
+        "say": {
+          "text": "Point to a letter and say its name. Then tap it to check.",
+          "vi": "Chỉ vào một chữ và nói tên. Rồi chạm vào để kiểm tra.",
+          "audio": "AUD-SY-c15a8a38ad"
+        },
+        "play": [],
+        "view": "letter_names",
+        "adult": {
+          "en": "Go in order first. Then point to letters here and there. Note the ones that are slow or wrong and practise only those.",
+          "vi": "Đi theo thứ tự trước. Sau đó chỉ bất kỳ chữ nào. Ghi lại chữ con đọc chậm hoặc sai và chỉ luyện các chữ đó."
+        }
+      }
+    },
+    {
+      "block_id": "BL-L00-10-03",
+      "type": "example",
+      "order": 4,
+      "body": "Touch each word. Start at the green dot.",
+      "examples": [
+        "The cat sat",
+        "on a mat."
+      ],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Touch each word",
+        "title_vi": "Chạm từng từ",
+        "x_phase": "worked_example",
+        "layout": [
+          [
+            "The",
+            "cat",
+            "sat"
+          ],
+          [
+            "on",
+            "a",
+            "mat."
+          ]
+        ],
+        "say": {
+          "text": "Touch each word. Start at the green dot.",
+          "vi": "Chạm từng từ. Bắt đầu ở chấm xanh.",
+          "audio": "AUD-SY-4d36c746a9"
+        },
+        "play": [],
+        "view": "path_try"
+      }
+    },
+    {
+      "block_id": "BL-L00-10-05",
+      "type": "exercise",
+      "order": 5,
+      "body": "Try these together.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Guided practice",
+        "title_vi": "Làm cùng nhau",
+        "x_phase": "guided",
+        "exercise_ids": [
+          "EX-L00-10-03",
+          "EX-L00-10-04",
+          "EX-L00-10-05",
+          "EX-L00-10-06"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L00-10-06",
+      "type": "exercise",
+      "order": 6,
+      "body": "Now try these by yourself.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Independent practice",
+        "title_vi": "Tự làm",
+        "x_phase": "independent",
+        "exercise_ids": [
+          "EX-L00-10-07",
+          "EX-L00-10-08",
+          "EX-L00-10-09",
+          "EX-L00-10-10",
+          "EX-L00-10-11",
+          "EX-L00-10-12",
+          "EX-L00-10-13"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L00-10-07",
+      "type": "exercise",
+      "order": 7,
+      "body": "Copy the letters on paper.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Write the letters",
+        "title_vi": "Viết chữ",
+        "x_phase": "writing",
+        "exercise_ids": [
+          "EX-L00-10-14"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L00-10-08",
+      "type": "exercise",
+      "order": 8,
+      "body": "Eight questions. Show what you know.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Check what you learned",
+        "title_vi": "Kiểm tra lại",
+        "x_phase": "assessment",
+        "exercise_ids": [
+          "EX-L00-10-15",
+          "EX-L00-10-16",
+          "EX-L00-10-17",
+          "EX-L00-10-18",
+          "EX-L00-10-19",
+          "EX-L00-10-20",
+          "EX-L00-10-21",
+          "EX-L00-10-22"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L00-10-09",
+      "type": "summary",
+      "order": 9,
+      "body": "You know how print works, you know the letters, and you can hear sounds in words. Next, in Stage 01: the sounds the letters make, and reading your first words.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Summary and next step",
+        "title_vi": "Tổng kết",
+        "x_phase": "summary",
+        "say": {
+          "text": "Well done! You finished this lesson.",
+          "vi": "Giỏi lắm! Con đã học xong bài này.",
+          "audio": "AUD-SY-75a45ea519"
+        },
+        "play": [],
+        "view": "summary"
+      }
+    }
+  ],
+  "x_prerequisite_knowledge": "All of Stage 00.",
+  "x_new_knowledge": "Nothing new: this lesson brings Stage 00 together.",
+  "x_review_knowledge": "L00-01 to L00-09.",
+  "x_approval": {
+    "state": "DRAFT",
+    "approved_by": null,
+    "origin": "AUTHORED_BY_CLAUDE_UNDER_PO_AUTHORIZATION (DR-001); not reviewed by a literacy expert"
+  },
+  "x_assessment_threshold_proposal": {
+    "exercise_ids": [
+      "EX-L00-10-15",
+      "EX-L00-10-16",
+      "EX-L00-10-17",
+      "EX-L00-10-18",
+      "EX-L00-10-19",
+      "EX-L00-10-20",
+      "EX-L00-10-21",
+      "EX-L00-10-22"
+    ],
+    "pass": "6 of 8",
+    "status": "PROPOSAL - mastery thresholds are an open PO decision"
+  },
+  "x_remediation_recommendation": "Go back to the lesson named in each wrong exercise. A learner who is slow on a few letter names can start Stage 01 and keep practising those names.",
+  "x_known_gaps": [
+    "The app cannot judge handwriting: an adult or the learner checks it with the list.",
+    "The exit criteria of Stage 00 ask for all 26 letters in random order: this lesson checks only a sample. The adult note in 'All the letters' covers the rest.",
+    "Missing files: 3 audio, 0 image.",
+    "1 of 11 listening exercises need an adult to read aloud because the sound file is missing.",
+    "Every sound file that exists is a DRAFT machine voice; no person has listened to and approved it."
+  ],
+  "x_gpc_scope": {
+    "taught_before": [],
+    "new_in_this_lesson": [],
+    "tricky_words_taught_before": [],
+    "tricky_words_new": []
+  },
+  "x_exercise_ids": [
+    "EX-L00-10-01",
+    "EX-L00-10-02",
+    "EX-L00-10-03",
+    "EX-L00-10-04",
+    "EX-L00-10-05",
+    "EX-L00-10-06",
+    "EX-L00-10-07",
+    "EX-L00-10-08",
+    "EX-L00-10-09",
+    "EX-L00-10-10",
+    "EX-L00-10-11",
+    "EX-L00-10-12",
+    "EX-L00-10-13",
+    "EX-L00-10-14",
+    "EX-L00-10-15",
+    "EX-L00-10-16",
+    "EX-L00-10-17",
+    "EX-L00-10-18",
+    "EX-L00-10-19",
+    "EX-L00-10-20",
+    "EX-L00-10-21",
+    "EX-L00-10-22"
+  ]
+}

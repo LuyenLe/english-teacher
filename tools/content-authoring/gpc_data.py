@@ -7,8 +7,8 @@ synthetic phonics practice; it is not copied from any one programme.
 """
 
 LESSON_ORDER = [
-    "L00-01", "L00-02", "L00-03", "L00-04",
-    "L01-01", "L01-02", "L01-03", "L01-04", "L01-05", "L01-06", "L01-07",
+    "L00-01", "L00-02", "L00-03", "L00-04", "L00-05", "L00-06", "L00-08", "L00-09", "L00-10",   # L00-07 (capital letters) waits for the handwriting-style decision
+    "L01-01", "L01-02", "L01-03", "L01-04", "L01-05", "L01-06", "L01-07", "L01-08",
     "L02-01", "L02-02",
 ]
 ORD = {lid: i for i, lid in enumerate(LESSON_ORDER)}
@@ -71,6 +71,13 @@ TRICKY = {
     "be":  ("L01-06", "/biː/", "e says its name /iː/; learn the whole word."),
     "was": ("L01-07", "/wʌz/", "a says /ʌ/ and s says /z/ here; learn the whole word."),
     "she": ("L02-01", "/ʃiː/", "sh is taught, but e says its name /iː/; learn the whole word."),
+}
+
+# Words the learner only HEARS (Stage 00 sound play). They are never printed for reading, so they are not in the decodable lexicon.
+# word: (pronunciation, beats)
+ORAL = {
+    "apple": ("/ˈæpəl/", 2), "robot": ("/ˈroʊbɑt/", 2), "pencil": ("/ˈpɛnsəl/", 2), "rocket": ("/ˈrɑkət/", 2),
+    "banana": ("/bəˈnænə/", 3), "umbrella": ("/əmˈbrɛlə/", 3), "tomato": ("/təˈmeɪtoʊ/", 3),
 }
 
 PUNCT = {  # mark: taught_in

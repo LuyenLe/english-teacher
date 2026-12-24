@@ -27,6 +27,8 @@ export interface ViewMeta {
   position?: "start" | "middle" | "end";
   passage?: { title: string; text: string };
   ordered?: boolean;
+  groups?: { words: string[]; sound?: string }[];
+  beats?: { word: string; n: number }[];
 }
 type V = { k: ContentBlock; m: ViewMeta };
 
@@ -339,10 +341,52 @@ function Passage({ m }: V) {
   );
 }
 
+/** Sound play for learners who cannot read yet: pictures to tap and hear. The words are not printed. */
+function PictureWords({ m }: V) {
+  const t = useL();
+  const words = useWords();
+  const audio = useAudio();
+  return (
+    <div className="picgroups">
+      {m.groups!.map((g, n) => {
+        const ids = [...(g.sound ? [g.sound] : []), ...g.words.map(words.wordAudio)];
+        return (
+          <section key={n} className="picgroup" aria-label={g.words.join(", ")}>
+            {g.words.map((w) => (
+              <button type="button" key={w} className={`picword${audio.playing === words.wordAudio(w) ? " on" : ""}`} aria-label={`${t("listen")}: ${w}`} disabled={!words.canHear(w)} onClick={() => audio.play([words.wordAudio(w)])}><WordPicture word={w} /></button>
+            ))}
+            <div className="row">{g.sound && <Speaker ids={[g.sound]} label={t("firstSound")} />}<Speaker ids={ids} label={t(g.sound ? "soundThenWord" : "together")} /></div>
+            <AdultReads ids={ids} />
+          </section>
+        );
+      })}
+    </div>
+  );
+}
+
+/** One circle for each beat of a spoken word. */
+function Beats({ m }: V) {
+  const t = useL();
+  const words = useWords();
+  const [at, setAt] = useState(0);
+  const [n, setN] = useState(0);
+  const x = m.beats![at];
+  return (
+    <div className="stage-card">
+      <WordTabs words={m.beats!.map((b) => b.word)} at={at} setAt={(i) => { setAt(i); setN(0); }} />
+      <WordPicture word={x.word} />
+      <Speaker big ids={[words.wordAudio(x.word)]} label={t("listen")} />
+      <div className="counters" role="group" aria-label={t("countBeats")}>{Array.from({ length: x.n }, (_, i) => <button type="button" key={i} aria-label={`${i + 1}`} aria-pressed={i < n} className={i < n ? "on" : ""} onClick={() => setN(i + 1 === n ? i : i + 1)} />)}</div>
+      <p className="gloss">{t("countBeats")}</p>
+      <AdultReads key={x.word} ids={[words.wordAudio(x.word)]} />
+    </div>
+  );
+}
+
 const VIEWS: Record<string, (v: V) => ReactNode> = {
   intro: Intro, picture_print: PicturePrint, path: ({ m }) => <PathLines layout={m.layout!} />, read_along: ReadAlong, path_try: PathTry, units: Units, end_marks: EndMarks,
   count_words: CountWords, strokes: BasicStrokes, letter_names: LetterNames, formation: Formation, sound: Sound, listen_blend: ListenBlend, blend: Blend, tricky: Tricky,
-  digraph: Digraph, comma: Comma, passage: Passage,
+  digraph: Digraph, picture_words: PictureWords, beats: Beats, comma: Comma, passage: Passage,
 };
 export const knownViews = Object.keys(VIEWS);
 

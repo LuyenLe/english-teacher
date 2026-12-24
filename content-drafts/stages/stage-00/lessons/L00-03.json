@@ -53,9 +53,25 @@
       }
     },
     {
+      "block_id": "BL-L00-03-05",
+      "type": "exercise",
+      "order": 2,
+      "body": "Remember what you learned before.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Warm-up",
+        "title_vi": "Khởi động: ôn bài cũ",
+        "x_phase": "review",
+        "exercise_ids": [
+          "EX-L00-03-01"
+        ]
+      }
+    },
+    {
       "block_id": "BL-L00-03-02",
       "type": "explanation",
-      "order": 2,
+      "order": 3,
       "body": "Tap a letter to hear its name. Look at the capital letter and the small letter.",
       "examples": [
         "Aa",
@@ -122,7 +138,7 @@
     {
       "block_id": "BL-L00-03-03",
       "type": "example",
-      "order": 3,
+      "order": 4,
       "body": "b and d look alike. For b, draw the line first, then the bump. For d, draw the round part first, then the line.",
       "examples": [
         "b",
@@ -152,7 +168,7 @@
     {
       "block_id": "BL-L00-03-04",
       "type": "image",
-      "order": 4,
+      "order": 5,
       "body": "Cues: a: Start just below the top on the right. Go round to the left and down in a circle (anticlockwise) until it closes. Then draw a straight line down the right side. / b: Start at the top. Draw a straight line down. Go back up the line to the middle, then draw a round bump to the right and back to the line. / c: Start on the right, a little below the top. Curve up and over to the left, down and round, and stop at the bottom right. Do not close it. / d: Start on the right. Go round to the left and down in a circle (anticlockwise) until it closes. Then go up to the top and draw a straight line down the right side.",
       "examples": [],
       "asset_refs": [
@@ -182,22 +198,6 @@
           "en": "Say each step aloud while the learner traces. Check the start point and the direction first, the shape second.",
           "vi": "Đọc to từng bước khi con tô chữ. Xem điểm bắt đầu và hướng nét trước, hình chữ sau."
         }
-      }
-    },
-    {
-      "block_id": "BL-L00-03-05",
-      "type": "exercise",
-      "order": 5,
-      "body": "Remember what you learned before.",
-      "examples": [],
-      "asset_refs": [],
-      "metadata": {
-        "title": "Warm-up",
-        "title_vi": "Khởi động: ôn bài cũ",
-        "x_phase": "review",
-        "exercise_ids": [
-          "EX-L00-03-01"
-        ]
       }
     },
     {

@@ -6,18 +6,18 @@
 
 | Type | Kind | Count | Status | Brief (first example) |
 |---|---|---|---|---|
-| audio | instruction | 429 | 424 DRAFT, 5 MISSING | Read aloud to the learner, warm and slow, en-US: "Earlier letters come first: C, F, M, R, W." |
+| audio | instruction | 581 | 575 DRAFT, 6 MISSING | Read aloud to the learner, warm and slow, en-US: "Wet and jet end with the same sounds." |
 | audio | letter_name | 26 | 24 DRAFT, 2 MISSING | Say the NAME of the letter 'a' (not its sound), once. |
-| audio | passage_narration | 9 | 9 DRAFT, 0 MISSING | Narrate the whole passage at a slow, clear pace: "Pat sat." |
+| audio | passage_narration | 10 | 10 DRAFT, 0 MISSING | Narrate the whole passage at a slow, clear pace: "Pat sat." |
 | audio | phoneme | 26 | 18 DRAFT, 8 MISSING | Say ONLY the sound /æ/, once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous. |
-| audio | sentence | 15 | 15 DRAFT, 0 MISSING | Read aloud: "Can it hop?"  (en-US, natural phrasing, not word-by-word) |
-| audio | word | 90 | 86 DRAFT, 4 MISSING | Say the word 'a' once, clearly, en-US, neutral intonation. Say the weak form /ə/, NOT the letter name. |
-| image | illustration | 9 | 0 DRAFT, 9 MISSING | A child called Pat sitting on a mat |
-| image | letter_formation | 25 | 25 DRAFT, 0 MISSING | Static stroke-order diagram for lower-case 'a' with numbered arrows and start dot. |
+| audio | sentence | 18 | 18 DRAFT, 0 MISSING | Read aloud: "Can it hop?"  (en-US, natural phrasing, not word-by-word) |
+| audio | word | 113 | 102 DRAFT, 11 MISSING | Say the word 'a' once, clearly, en-US, neutral intonation. Say the weak form /ə/, NOT the letter name. |
+| image | illustration | 10 | 0 DRAFT, 10 MISSING | A child called Pat sitting on a mat |
+| image | letter_formation | 26 | 26 DRAFT, 0 MISSING | Static stroke-order diagram for lower-case 'a' with numbered arrows and start dot. |
 | image | mouth_position | 33 | 0 DRAFT, 33 MISSING | Static side-view mouth/tongue position for the sound of 'a'. |
-| image | object_picture | 54 | 54 DRAFT, 0 MISSING | Simple picture of: bag. No text. |
+| image | object_picture | 61 | 61 DRAFT, 0 MISSING | Simple picture of: apple. No text. |
 
-Total: **716** asset slots (595 audio, 121 image).
+Total: **904** asset slots (774 audio, 130 image).
 
 ## Production requirements (PROPOSAL)
 - Voice: one speaker, General American (en-US), clear and not exaggerated; neutral pace; no background noise. Accent variants are accepted for the learner, but the reference recording must be one consistent en-US voice.
@@ -34,6 +34,11 @@ Total: **716** asset slots (595 audio, 121 image).
 | L00-02 | 34 | 0 |
 | L00-03 | 41 | 4 |
 | L00-04 | 54 | 4 |
+| L00-05 | 37 | 7 |
+| L00-06 | 43 | 17 |
+| L00-08 | 64 | 3 |
+| L00-09 | 68 | 3 |
+| L00-10 | 93 | 4 |
 | L01-01 | 64 | 9 |
 | L01-02 | 79 | 9 |
 | L01-03 | 92 | 9 |
@@ -41,6 +46,7 @@ Total: **716** asset slots (595 audio, 121 image).
 | L01-05 | 96 | 9 |
 | L01-06 | 97 | 11 |
 | L01-07 | 86 | 2 |
+| L01-08 | 112 | 1 |
 | L02-01 | 93 | 3 |
 | L02-02 | 89 | 6 |
 

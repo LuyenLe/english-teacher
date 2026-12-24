@@ -1,5 +1,7 @@
 # Defect, gaps còn mở và câu hỏi chờ PO (bản nháp)
 
+> Bản ghi đầu tháng 12/2026, giữ lại làm lịch sử. Hiện trạng: `PROJECT_HANDOFF.md` và `../checkpoints/AUTONOMOUS_CHECKPOINT.md`.
+
 Operational pilot – no Factory Acceptance claim. Chi tiết gốc: `../qa/TU-07-qa-summary.md` mục 6-7, `../contract/gaps.md`.
 
 ## A. Defect và quan sát đang mở (chưa sửa)

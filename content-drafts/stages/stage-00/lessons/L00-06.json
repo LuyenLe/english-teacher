@@ -1,0 +1,372 @@
+{
+  "lesson_id": "L00-06",
+  "stage_id": "S00",
+  "title": "Writing letters with lines, humps and slants",
+  "order": 6,
+  "objectives": [
+    {
+      "objective_id": "L00-06.O1",
+      "text": "Write the line letters l, t, i, j, u and y with the right start and direction.",
+      "x_text_vi": "Viết các chữ nét thẳng l, t, i, j, u và y, đúng điểm bắt đầu và hướng nét."
+    },
+    {
+      "objective_id": "L00-06.O2",
+      "text": "Write the hump letters h, b, n, m, r, p and k with the right start and direction.",
+      "x_text_vi": "Viết các chữ có vòm h, b, n, m, r, p và k, đúng điểm bắt đầu và hướng nét."
+    },
+    {
+      "objective_id": "L00-06.O3",
+      "text": "Write the slant letters v, w, x and z with the right start and direction.",
+      "x_text_vi": "Viết các chữ nét xiên v, w, x và z, đúng điểm bắt đầu và hướng nét."
+    },
+    {
+      "objective_id": "L00-06.O4",
+      "text": "Tell letters apart by their shape: a dot, humps, a tall line, slanted lines.",
+      "x_text_vi": "Phân biệt chữ theo hình: có chấm, có vòm, nét cao, nét xiên."
+    }
+  ],
+  "x_title_vi": "Viết chữ có nét thẳng, vòm và nét xiên",
+  "status": "draft",
+  "content_version": "0.2.0-draft",
+  "prerequisites": [
+    "L00-05"
+  ],
+  "blocks": [
+    {
+      "block_id": "BL-L00-06-01",
+      "type": "intro",
+      "order": 1,
+      "body": "Today you will write letters with lines, humps and slants.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "What you will learn",
+        "title_vi": "Hôm nay học gì",
+        "x_phase": "intro",
+        "say": {
+          "text": "Today you will write letters with lines, humps and slants.",
+          "vi": "Hôm nay con viết các chữ có nét thẳng, vòm và nét xiên.",
+          "audio": "AUD-SY-c8bfde851a"
+        },
+        "play": [],
+        "view": "intro"
+      }
+    },
+    {
+      "block_id": "BL-L00-06-06",
+      "type": "exercise",
+      "order": 2,
+      "body": "Remember what you learned before.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Warm-up",
+        "title_vi": "Khởi động: ôn bài cũ",
+        "x_phase": "review",
+        "exercise_ids": [
+          "EX-L00-06-01"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L00-06-02",
+      "type": "image",
+      "order": 3,
+      "body": "Cues: l: Start at the top. Draw one straight line down. / t: Start at the top. Draw a straight line down. Lift your pencil. Draw a short line across. / i: Start just below the top. Draw a short straight line down. Lift your pencil. Add a dot above. / j: Start just below the top. Draw a straight line down past the line and hook to the left. Lift your pencil. Add a dot above. / u: Start just below the top on the left. Go down, curve round at the bottom and up to the right. Then draw a straight line down the right side. / y: Slant down from the top left to the line. Lift your pencil. Start at the top right and slant down through the first line, past the line, and curve to the left.",
+      "examples": [],
+      "asset_refs": [
+        "IMG-FORM-l",
+        "IMG-FORM-t",
+        "IMG-FORM-i",
+        "IMG-FORM-j",
+        "IMG-FORM-u",
+        "IMG-FORM-y"
+      ],
+      "metadata": {
+        "title": "Letters that start with a line down",
+        "title_vi": "Các chữ bắt đầu bằng nét thẳng xuống",
+        "x_phase": "teach",
+        "letters": [
+          "l",
+          "t",
+          "i",
+          "j",
+          "u",
+          "y"
+        ],
+        "say": {
+          "text": "These letters start with a line. Watch. Then trace with your finger.",
+          "vi": "Các chữ này bắt đầu bằng một nét. Xem, rồi tô bằng ngón tay.",
+          "audio": "AUD-SY-621acb92d1"
+        },
+        "play": [],
+        "view": "formation",
+        "adult": {
+          "en": "One group at a time is enough for one sitting. The letter y has two slanted lines, and its tail goes under the line.",
+          "vi": "Mỗi lần ngồi học chỉ cần một nhóm. Chữ y có hai nét xiên, đuôi đi xuống dưới dòng kẻ."
+        }
+      }
+    },
+    {
+      "block_id": "BL-L00-06-03",
+      "type": "image",
+      "order": 4,
+      "body": "Cues: h: Start at the top. Draw a straight line down. Go back up to the middle, make a hump to the right, then go straight down. / b: Start at the top. Draw a straight line down. Go back up the line to the middle, then draw a round bump to the right and back to the line. / n: Start just below the top. Draw a line down. Go back up, make one hump to the right and go down. / m: Start just below the top. Draw a line down. Go back up, make a hump to the right and go down. Go back up, make another hump and go down. / r: Start just below the top. Draw a line down. Go back up and make a small curve over to the right. / p: Start just below the top. Draw a straight line down past the line. Go back up to the top of the line, make a round bump to the right and back to the line. / k: Start at the top. Draw a straight line down. Lift your pencil. Start at the right, slant in to the line, then slant out to the bottom right.",
+      "examples": [],
+      "asset_refs": [
+        "IMG-FORM-h",
+        "IMG-FORM-b",
+        "IMG-FORM-n",
+        "IMG-FORM-m",
+        "IMG-FORM-r",
+        "IMG-FORM-p",
+        "IMG-FORM-k"
+      ],
+      "metadata": {
+        "title": "Letters with a hump or a bump",
+        "title_vi": "Các chữ có vòm hoặc bụng tròn",
+        "x_phase": "teach",
+        "letters": [
+          "h",
+          "b",
+          "n",
+          "m",
+          "r",
+          "p",
+          "k"
+        ],
+        "say": {
+          "text": "Go down. Go back up. Then go over. Watch, and trace with your finger.",
+          "vi": "Đi xuống. Đi ngược lên. Rồi vòng sang. Xem, rồi tô bằng ngón tay.",
+          "audio": "AUD-SY-40061dc240"
+        },
+        "play": [],
+        "view": "formation",
+        "adult": {
+          "en": "The pencil goes back up on the same line. Check that it does not leave the paper, except for the letter k.",
+          "vi": "Bút đi ngược lên trên chính nét vừa viết. Kiểm tra con không nhấc bút, trừ chữ k."
+        }
+      }
+    },
+    {
+      "block_id": "BL-L00-06-04",
+      "type": "image",
+      "order": 5,
+      "body": "Cues: v: Start at the top left. Slant down to the point on the line. Then slant up to the top right. / w: Start at the top left. Slant down, up, down, up: two points on the line. / x: Slant down from the top left to the bottom right. Lift your pencil. Slant down from the top right to the bottom left, crossing the first line. / z: Draw a line across the top to the right. Slant down to the left. Draw a line across the bottom to the right.",
+      "examples": [],
+      "asset_refs": [
+        "IMG-FORM-v",
+        "IMG-FORM-w",
+        "IMG-FORM-x",
+        "IMG-FORM-z"
+      ],
+      "metadata": {
+        "title": "Letters with slanted lines",
+        "title_vi": "Các chữ có nét xiên",
+        "x_phase": "teach",
+        "letters": [
+          "v",
+          "w",
+          "x",
+          "z"
+        ],
+        "say": {
+          "text": "These letters have slanted lines. Watch. Then trace with your finger.",
+          "vi": "Các chữ này có nét xiên. Xem, rồi tô bằng ngón tay.",
+          "audio": "AUD-SY-aaf8e519c4"
+        },
+        "play": [],
+        "view": "formation",
+        "adult": {
+          "en": "Say each step aloud while the learner traces. Check the start point and the direction first, the shape second.",
+          "vi": "Đọc to từng bước khi con tô chữ. Xem điểm bắt đầu và hướng nét trước, hình chữ sau."
+        }
+      }
+    },
+    {
+      "block_id": "BL-L00-06-05",
+      "type": "example",
+      "order": 6,
+      "body": "Cues: n: Start just below the top. Draw a line down. Go back up, make one hump to the right and go down. / m: Start just below the top. Draw a line down. Go back up, make a hump to the right and go down. Go back up, make another hump and go down. / h: Start at the top. Draw a straight line down. Go back up to the middle, make a hump to the right, then go straight down.",
+      "examples": [
+        "n",
+        "m",
+        "h"
+      ],
+      "asset_refs": [
+        "IMG-FORM-n",
+        "IMG-FORM-m",
+        "IMG-FORM-h"
+      ],
+      "metadata": {
+        "title": "From n to m and h",
+        "title_vi": "Từ n thành m và h",
+        "x_phase": "worked_example",
+        "letters": [
+          "n",
+          "m",
+          "h"
+        ],
+        "say": {
+          "text": "One hump, two humps, or a tall line first. Watch and trace.",
+          "vi": "Một vòm, hai vòm, hoặc nét cao trước. Xem rồi tô theo.",
+          "audio": "AUD-SY-4daf74dbb2"
+        },
+        "play": [],
+        "view": "formation",
+        "adult": {
+          "en": "Count the humps together: n has one, m has two. The letter h is like n with a tall line.",
+          "vi": "Cùng đếm số cái vòm: n có một, m có hai. Chữ h giống n nhưng nét thẳng cao hơn."
+        }
+      }
+    },
+    {
+      "block_id": "BL-L00-06-07",
+      "type": "exercise",
+      "order": 7,
+      "body": "Try these together.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Guided practice",
+        "title_vi": "Làm cùng nhau",
+        "x_phase": "guided",
+        "exercise_ids": [
+          "EX-L00-06-02",
+          "EX-L00-06-03",
+          "EX-L00-06-04",
+          "EX-L00-06-05"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L00-06-08",
+      "type": "exercise",
+      "order": 8,
+      "body": "Now try these by yourself.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Independent practice",
+        "title_vi": "Tự làm",
+        "x_phase": "independent",
+        "exercise_ids": [
+          "EX-L00-06-06",
+          "EX-L00-06-07",
+          "EX-L00-06-08",
+          "EX-L00-06-09",
+          "EX-L00-06-10"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L00-06-09",
+      "type": "exercise",
+      "order": 9,
+      "body": "Copy the letters on paper.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Write the letters",
+        "title_vi": "Viết chữ",
+        "x_phase": "writing",
+        "exercise_ids": [
+          "EX-L00-06-11",
+          "EX-L00-06-12",
+          "EX-L00-06-13"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L00-06-10",
+      "type": "exercise",
+      "order": 10,
+      "body": "Four questions. Show what you know.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Check what you learned",
+        "title_vi": "Kiểm tra lại",
+        "x_phase": "assessment",
+        "exercise_ids": [
+          "EX-L00-06-14",
+          "EX-L00-06-15",
+          "EX-L00-06-16",
+          "EX-L00-06-17"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L00-06-11",
+      "type": "summary",
+      "order": 11,
+      "body": "You can write letters with lines, humps and slants. Next: listening for words that rhyme.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Summary and next step",
+        "title_vi": "Tổng kết",
+        "x_phase": "summary",
+        "say": {
+          "text": "Well done! You finished this lesson.",
+          "vi": "Giỏi lắm! Con đã học xong bài này.",
+          "audio": "AUD-SY-75a45ea519"
+        },
+        "play": [],
+        "view": "summary"
+      }
+    }
+  ],
+  "x_prerequisite_knowledge": "Formation of the round letters c, o, a, d, g, q, e; names and forms of all 26 letters.",
+  "x_new_knowledge": "Three groups of letters by first movement: a line down; down, back up and over; slanted lines.",
+  "x_review_knowledge": "L00-05: round letters.",
+  "x_approval": {
+    "state": "DRAFT",
+    "approved_by": null,
+    "origin": "AUTHORED_BY_CLAUDE_UNDER_PO_AUTHORIZATION (DR-001); not reviewed by a literacy expert"
+  },
+  "x_assessment_threshold_proposal": {
+    "exercise_ids": [
+      "EX-L00-06-14",
+      "EX-L00-06-15",
+      "EX-L00-06-16",
+      "EX-L00-06-17"
+    ],
+    "pass": "3 of 4",
+    "status": "PROPOSAL - mastery thresholds are an open PO decision"
+  },
+  "x_remediation_recommendation": "If 2 or fewer are correct: go back to the group with mistakes and trace one letter at a time. Do not correct speed or size yet.",
+  "x_known_gaps": [
+    "The app cannot judge handwriting: an adult or the learner checks it with the list.",
+    "The curriculum map lists 24 letters for L00-05 and L00-06. The letter s is written in L00-04; the letter f is first written in L01-05.",
+    "Seventeen letters are a lot for one sitting: whether to split this lesson is a question for the reviewer.",
+    "Missing files: 0 audio, 0 image.",
+    "0 of 4 listening exercises need an adult to read aloud because the sound file is missing.",
+    "Every sound file that exists is a DRAFT machine voice; no person has listened to and approved it."
+  ],
+  "x_gpc_scope": {
+    "taught_before": [],
+    "new_in_this_lesson": [],
+    "tricky_words_taught_before": [],
+    "tricky_words_new": []
+  },
+  "x_exercise_ids": [
+    "EX-L00-06-01",
+    "EX-L00-06-02",
+    "EX-L00-06-03",
+    "EX-L00-06-04",
+    "EX-L00-06-05",
+    "EX-L00-06-06",
+    "EX-L00-06-07",
+    "EX-L00-06-08",
+    "EX-L00-06-09",
+    "EX-L00-06-10",
+    "EX-L00-06-11",
+    "EX-L00-06-12",
+    "EX-L00-06-13",
+    "EX-L00-06-14",
+    "EX-L00-06-15",
+    "EX-L00-06-16",
+    "EX-L00-06-17"
+  ]
+}

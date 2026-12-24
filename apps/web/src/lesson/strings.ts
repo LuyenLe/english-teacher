@@ -5,7 +5,7 @@ const en = {
   "phase.reading": "Read", "phase.writing": "Write", "phase.check": "Check",
   phases: "Parts of the lesson", step: "Step", of: "of", close: "Leave the lesson", back: "Back", next: "Next", start: "Start", check: "Check", skip: "Skip",
   again: "Listen again", listen: "Listen", autoOn: "Sound on", autoOff: "Sound off", say: "What the lesson says",
-  noAudio: "No sound yet. An adult reads it aloud.", showLine: "Show the line to read", hideLine: "Hide the line",
+  noAudio: "No sound yet. An adult reads it aloud.", showLine: "Show the line to read", soundFailed: "The sound could not be played.", tryAgain: "Try again", hideLine: "Hide the line",
   adult: "For the adult", adultRead: "Read aloud to the learner",
   right: "Correct!", wrong: "Not yet. Try once more.", shown: "Here is the answer.", hint: "Hint", yourChoice: "You chose", listenChoice: "Hear your choice",
   sounds: "The sounds", capital: "Remember: a sentence starts with a capital letter.",
@@ -20,7 +20,7 @@ const en = {
   startHere: "Start here", nextLine: "next line", print: "print", picture: "picture", letter: "one letter", word1: "one word", oneLetterWord: "a word with one letter", sentence: "one sentence",
   slide: "Slide to join the sounds", heart: "remember this part", slow: "Sound by sound", whole: "Whole word", image: "Picture of", touch: "Touch each word",
   learned: "In this lesson", complete: "Finish the lesson", completed: "Lesson finished", saveFail: "Could not save. Please try again.", redo: "Skipped or worth another try", nextLesson: "Next lesson", toStage: "Back to the stage",
-  resume: "Continue from step", restart: "Start from the beginning", saveError: "Your answer was not saved on this device.", count: "Tap once for each sound",
+  resume: "Continue from step", restart: "Start from the beginning", saveError: "Your answer was not saved on this device.", count: "Tap once for each sound", countBeats: "Tap once for each beat", firstSound: "First sound", soundThenWord: "Sound, then word", together: "Listen to all",
   "stroke.down": "down", "stroke.across": "across", "stroke.circle": "circle", "stroke.slant": "slant", "mark..": "telling", "mark.?": "asking", "mark.!": "strong feeling",
 };
 export type LKey = keyof typeof en;
@@ -29,7 +29,7 @@ const vi: Record<LKey, string> = {
   "phase.reading": "Đọc", "phase.writing": "Viết", "phase.check": "Kiểm tra lại",
   phases: "Các phần của bài", step: "Bước", of: "trên", close: "Rời bài học", back: "Quay lại", next: "Tiếp", start: "Bắt đầu", check: "Kiểm tra", skip: "Bỏ qua",
   again: "Nghe lại", listen: "Nghe", autoOn: "Đang bật tiếng", autoOff: "Đang tắt tiếng", say: "Lời hướng dẫn",
-  noAudio: "Chưa có âm thanh. Người lớn đọc cho con nghe.", showLine: "Hiện lời đọc", hideLine: "Ẩn lời đọc",
+  noAudio: "Chưa có âm thanh. Người lớn đọc cho con nghe.", showLine: "Hiện lời đọc", soundFailed: "Không phát được âm thanh.", tryAgain: "Thử lại", hideLine: "Ẩn lời đọc",
   adult: "Dành cho người lớn", adultRead: "Đọc cho con nghe",
   right: "Đúng rồi!", wrong: "Chưa đúng. Con thử lại nhé.", shown: "Đáp án đây.", hint: "Gợi ý", yourChoice: "Con chọn", listenChoice: "Nghe lựa chọn của con",
   sounds: "Các âm", capital: "Nhớ nhé: đầu câu viết hoa.",
@@ -44,7 +44,7 @@ const vi: Record<LKey, string> = {
   startHere: "Bắt đầu ở đây", nextLine: "xuống dòng", print: "chữ in", picture: "hình", letter: "một chữ cái", word1: "một từ", oneLetterWord: "từ chỉ có một chữ", sentence: "một câu",
   slide: "Kéo để nối các âm", heart: "phần phải nhớ", slow: "Từng âm", whole: "Cả từ", image: "Hình", touch: "Chạm từng từ",
   learned: "Trong bài này", complete: "Hoàn thành bài", completed: "Đã học xong bài này", saveFail: "Chưa lưu được. Con thử lại nhé.", redo: "Bỏ qua hoặc nên làm lại", nextLesson: "Bài tiếp theo", toStage: "Về chặng học",
-  resume: "Học tiếp từ bước", restart: "Học lại từ đầu", saveError: "Câu trả lời chưa lưu được trên máy này.", count: "Chạm một lần cho mỗi âm",
+  resume: "Học tiếp từ bước", restart: "Học lại từ đầu", saveError: "Câu trả lời chưa lưu được trên máy này.", count: "Chạm một lần cho mỗi âm", countBeats: "Chạm một lần cho mỗi nhịp", firstSound: "Âm đầu", soundThenWord: "Âm rồi cả từ", together: "Nghe cả nhóm",
   "stroke.down": "nét đứng", "stroke.across": "nét ngang", "stroke.circle": "vòng tròn", "stroke.slant": "nét xiên", "mark..": "để kể", "mark.?": "để hỏi", "mark.!": "để nói mạnh",
 };
 export const lessonStrings: Record<Locale, Record<LKey, string>> = { en, vi };

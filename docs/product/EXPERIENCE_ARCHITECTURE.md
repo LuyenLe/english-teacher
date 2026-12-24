@@ -46,7 +46,7 @@ Không phải bài nào cũng đủ bảy giai đoạn: Stage 00 chưa có phầ
 | | Bản chính thức | Bản xem thử nội bộ |
 |---|---|---|
 | Lệnh | `npm run build` | `npm run draft:build` |
-| Nội dung | chỉ dữ liệu mẫu, sau này chỉ bài đã xuất bản | 13 bài nháp, có dải "NHÁP – CHƯA DUYỆT" ở mọi màn |
+| Nội dung | chỉ dữ liệu mẫu, sau này chỉ bài đã xuất bản | các bài nháp, có dải "NHÁP – CHƯA DUYỆT" ở mọi màn |
 | Âm và hình | chỉ tệp đã duyệt | cả tệp nháp |
 | Nơi lưu tiến độ | cơ sở dữ liệu chính | cơ sở dữ liệu riêng, không trộn |
 
