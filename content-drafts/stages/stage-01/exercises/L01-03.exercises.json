@@ -1673,7 +1673,7 @@
             }
           ],
           "feedback": "The passage says Tom got a cat and a dog.",
-          "x_feedback_vi": "Bài đọc nói Tom có một con mèo và một con chó.",
+          "x_feedback_vi": "Trong bài, Tom có một con mèo và một con chó.",
           "x_audio": {
             "say": "AUD-SY-5b2dab5eec",
             "explanation": "AUD-SY-3d33c66c0e"
@@ -1698,7 +1698,7 @@
             }
           ],
           "feedback": "The passage says the cat sat on a mat.",
-          "x_feedback_vi": "Bài đọc nói con mèo ngồi trên tấm thảm.",
+          "x_feedback_vi": "Trong bài, con mèo ngồi trên tấm thảm.",
           "x_audio": {
             "say": "AUD-SY-4dc0f9000b",
             "explanation": "AUD-SY-c676182039"
@@ -1723,7 +1723,7 @@
             }
           ],
           "feedback": "The passage says the dog can dig.",
-          "x_feedback_vi": "Bài đọc nói con chó biết đào.",
+          "x_feedback_vi": "Trong bài, con chó biết đào.",
           "x_audio": {
             "say": "AUD-SY-3d7bac17f9",
             "explanation": "AUD-SY-7235675804"
@@ -1748,7 +1748,7 @@
             }
           ],
           "feedback": "The passage says Tom can nap on a cot.",
-          "x_feedback_vi": "Bài đọc nói Tom có thể ngủ trưa trên giường nhỏ.",
+          "x_feedback_vi": "Trong bài, Tom có thể ngủ trưa trên giường nhỏ.",
           "x_audio": {
             "say": "AUD-SY-fa71aecb32",
             "explanation": "AUD-SY-2af6b498cd"

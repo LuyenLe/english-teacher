@@ -1440,7 +1440,7 @@
             }
           ],
           "feedback": "The story says a ham bun was in the bag.",
-          "x_feedback_vi": "Truyện nói trong túi có một cái bánh kẹp giăm bông.",
+          "x_feedback_vi": "Trong truyện, trong túi có một cái bánh kẹp giăm bông.",
           "x_audio": {
             "say": "AUD-SY-5f71fe81e1",
             "explanation": "AUD-SY-d98b7d757c"
@@ -1465,7 +1465,7 @@
             }
           ],
           "feedback": "The story says Dad had a nap.",
-          "x_feedback_vi": "Truyện nói Bố ngủ trưa.",
+          "x_feedback_vi": "Trong truyện, Bố ngủ trưa.",
           "x_audio": {
             "say": "AUD-SY-f30b856d60",
             "explanation": "AUD-SY-373fdb6744"
@@ -1515,7 +1515,7 @@
             }
           ],
           "feedback": "The story says the man had a jam bun.",
-          "x_feedback_vi": "Truyện nói người đàn ông có một cái bánh mứt.",
+          "x_feedback_vi": "Trong truyện, người đàn ông có một cái bánh mứt.",
           "x_audio": {
             "say": "AUD-SY-07df08d941",
             "explanation": "AUD-SY-ba4028f8b6"

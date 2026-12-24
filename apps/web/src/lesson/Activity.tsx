@@ -175,7 +175,7 @@ function Build(face: Face) {
       <div className="bank" role="group" aria-label={t("letters")}>
         {bank.map((i) => <button type="button" key={i} className={`tile${drag?.i === i && drag.moved ? " lifted" : ""}`} disabled={face.locked || placed.includes(i)} onPointerDown={(e) => { e.currentTarget.releasePointerCapture?.(e.pointerId); setDrag({ i, id: e.pointerId, x: e.clientX, y: e.clientY, from: [e.clientX, e.clientY], moved: false }); }} onClick={() => !placed.includes(i) && put(i)}><Print>{items[i]}</Print></button>)}
       </div>
-      {drag?.moved && <span className="tile ghosttile" style={{ left: `calc(${drag.x}px / var(--grow, 1))`, top: `calc(${drag.y}px / var(--grow, 1))` }}><Print>{items[drag.i]}</Print></span>}
+      {drag?.moved && <span className="tile ghosttile" style={{ left: drag.x, top: drag.y }}><Print>{items[drag.i]}</Print></span>}
     </div>
   );
 }

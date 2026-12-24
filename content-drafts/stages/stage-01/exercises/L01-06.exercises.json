@@ -1758,7 +1758,7 @@
             }
           ],
           "feedback": "The passage says Wes and Zed got a pet fox.",
-          "x_feedback_vi": "Bài đọc nói Wes và Zed có một con cáo để nuôi.",
+          "x_feedback_vi": "Trong bài, Wes và Zed có một con cáo để nuôi.",
           "x_audio": {
             "say": "AUD-SY-edf429e58e",
             "explanation": "AUD-SY-a21e0bcaf0"
@@ -1783,7 +1783,7 @@
             }
           ],
           "feedback": "The passage says he ran to a box and got in. He is the fox.",
-          "x_feedback_vi": "Bài đọc nói nó chạy đến cái hộp rồi chui vào. Nó là con cáo.",
+          "x_feedback_vi": "Trong bài, nó chạy đến cái hộp rồi chui vào. Nó là con cáo.",
           "x_audio": {
             "say": "AUD-SY-a504192ee1",
             "explanation": "AUD-SY-94228a97ff"
@@ -1808,7 +1808,7 @@
             }
           ],
           "feedback": "The passage says Wes, Zed, and the fox got in the van.",
-          "x_feedback_vi": "Bài đọc nói Wes, Zed và con cáo lên xe van.",
+          "x_feedback_vi": "Trong bài, Wes, Zed và con cáo lên xe van.",
           "x_audio": {
             "say": "AUD-SY-44c6016f97",
             "explanation": "AUD-SY-a1759d0f53"

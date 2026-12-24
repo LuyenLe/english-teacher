@@ -1228,7 +1228,7 @@
             }
           ],
           "feedback": "The story says the dog is Rex.",
-          "x_feedback_vi": "Truyện nói con chó tên là Rex.",
+          "x_feedback_vi": "Trong truyện, con chó tên là Rex.",
           "x_audio": {
             "say": "AUD-SY-ba82c61424",
             "explanation": "AUD-SY-ea13780ce5"
@@ -1253,7 +1253,7 @@
             }
           ],
           "feedback": "The story says Rex dug and dug.",
-          "x_feedback_vi": "Truyện nói Rex cứ đào mãi.",
+          "x_feedback_vi": "Trong truyện, Rex cứ đào mãi.",
           "x_audio": {
             "say": "AUD-SY-5ea35f7c92",
             "explanation": "AUD-SY-0e648eeb05"
@@ -1278,7 +1278,7 @@
             }
           ],
           "feedback": "The story says the mud is on Rex, and then Tom is mad.",
-          "x_feedback_vi": "Truyện nói bùn dính lên Rex, rồi Tom giận.",
+          "x_feedback_vi": "Trong truyện, bùn dính lên Rex, rồi Tom giận.",
           "x_audio": {
             "say": "AUD-SY-e2013835a2",
             "explanation": "AUD-SY-6f1d12bf41"
@@ -1303,7 +1303,7 @@
             }
           ],
           "feedback": "The story says Tom got Rex in the tub. Then Rex is wet.",
-          "x_feedback_vi": "Truyện nói Tom cho Rex vào bồn tắm. Rồi Rex bị ướt.",
+          "x_feedback_vi": "Trong truyện, Tom cho Rex vào bồn tắm. Rồi Rex bị ướt.",
           "x_audio": {
             "say": "AUD-SY-27f633ab2d",
             "explanation": "AUD-SY-ee19d78866"

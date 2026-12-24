@@ -1685,7 +1685,7 @@
             }
           ],
           "feedback": "The passage says Ted got a pet hen.",
-          "x_feedback_vi": "Bài đọc nói Ted có một con gà mái để nuôi.",
+          "x_feedback_vi": "Trong bài, Ted có một con gà mái để nuôi.",
           "x_audio": {
             "say": "AUD-SY-a5d479aafd",
             "explanation": "AUD-SY-580cf3192b"
@@ -1710,7 +1710,7 @@
             }
           ],
           "feedback": "The passage says the hen can run.",
-          "x_feedback_vi": "Bài đọc nói con gà mái biết chạy.",
+          "x_feedback_vi": "Trong bài, con gà mái biết chạy.",
           "x_audio": {
             "say": "AUD-SY-02d32288e5",
             "explanation": "AUD-SY-2217ebd233"
@@ -1735,7 +1735,7 @@
             }
           ],
           "feedback": "The passage says Ted ran to the hen.",
-          "x_feedback_vi": "Bài đọc nói Ted chạy đến chỗ con gà mái.",
+          "x_feedback_vi": "Trong bài, Ted chạy đến chỗ con gà mái.",
           "x_audio": {
             "say": "AUD-SY-9b27563168",
             "explanation": "AUD-SY-bb198d056d"
@@ -1760,7 +1760,7 @@
             }
           ],
           "feedback": "The passage says they sat on a rug.",
-          "x_feedback_vi": "Bài đọc nói cả hai ngồi trên tấm thảm.",
+          "x_feedback_vi": "Trong bài, cả hai ngồi trên tấm thảm.",
           "x_audio": {
             "say": "AUD-SY-b38d25590c",
             "explanation": "AUD-SY-bdc238907d"

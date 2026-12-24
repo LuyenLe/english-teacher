@@ -23,7 +23,7 @@ function draftSource(): Plugin {
       }
     },
     transformIndexHtml: (html) =>
-      html.replace(/<title>.*<\/title>/, `<title>${TITLE}</title>\n    <meta name="claude:search" content="Bản xem thử nội bộ của English Teacher, ứng dụng dạy đọc và viết tiếng Anh từ đầu bằng cách ghép âm. Có lộ trình chặng 00 đến 07 và 13 bài học nháp với âm thanh máy, tập viết trên dòng kẻ, nghe viết và bài đọc. Nội dung chưa được duyệt.">`),
+      html.replace(/<title>.*<\/title>/, `<title>${TITLE}</title>\n    <meta name="claude:search" content="Bản xem thử nội bộ của English Teacher, ứng dụng dạy đọc và viết tiếng Anh từ đầu bằng cách ghép âm. Có lộ trình chặng 00 đến 07 và ${read().lessons.length} bài học nháp với âm thanh máy, tập viết trên dòng kẻ, nghe viết và bài đọc. Nội dung chưa được duyệt.">`),
     buildEnd() {
       if (!swapped) this.error("draft preview: content/source.ts was not replaced");
     },

@@ -1512,7 +1512,7 @@
             }
           ],
           "feedback": "The passage says Pam sat in a pan.",
-          "x_feedback_vi": "Bài đọc nói Pam ngồi trong cái chảo.",
+          "x_feedback_vi": "Trong bài, Pam ngồi trong cái chảo.",
           "x_audio": {
             "say": "AUD-SY-c4fb98efee",
             "explanation": "AUD-SY-bc55befd38"
@@ -1537,7 +1537,7 @@
             }
           ],
           "feedback": "The passage says Dad sat in a pit.",
-          "x_feedback_vi": "Bài đọc nói Bố ngồi trong cái hố.",
+          "x_feedback_vi": "Trong bài, Bố ngồi trong cái hố.",
           "x_audio": {
             "say": "AUD-SY-90e57fc695",
             "explanation": "AUD-SY-4914d8b894"
@@ -1562,7 +1562,7 @@
             }
           ],
           "feedback": "The passage says Dan sat and sat.",
-          "x_feedback_vi": "Bài đọc nói Dan cứ ngồi mãi.",
+          "x_feedback_vi": "Trong bài, Dan cứ ngồi mãi.",
           "x_audio": {
             "say": "AUD-SY-6cf05317af",
             "explanation": "AUD-SY-d3bffa5f0d"

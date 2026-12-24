@@ -1745,7 +1745,7 @@
             }
           ],
           "feedback": "The story says Chad got a pet fish.",
-          "x_feedback_vi": "Truyện nói Chad có một con cá để nuôi.",
+          "x_feedback_vi": "Trong truyện, Chad có một con cá để nuôi.",
           "x_audio": {
             "say": "AUD-SY-5b020bbac6",
             "explanation": "AUD-SY-fe79203fa4"
@@ -1770,7 +1770,7 @@
             }
           ],
           "feedback": "The story says Mom got a big dish.",
-          "x_feedback_vi": "Truyện nói Mẹ lấy một cái đĩa to.",
+          "x_feedback_vi": "Trong truyện, Mẹ lấy một cái đĩa to.",
           "x_audio": {
             "say": "AUD-SY-bdbfc56da7",
             "explanation": "AUD-SY-2facc7b03e"
@@ -1795,7 +1795,7 @@
             }
           ],
           "feedback": "The story says she got the fish in the dish. She put it there.",
-          "x_feedback_vi": "Truyện nói mẹ thả con cá vào đĩa. Mẹ đặt nó vào đó.",
+          "x_feedback_vi": "Trong truyện, mẹ thả con cá vào đĩa. Mẹ đặt nó vào đó.",
           "x_audio": {
             "say": "AUD-SY-29f967ab9e",
             "explanation": "AUD-SY-e116c7b5e7"
@@ -1820,7 +1820,7 @@
             }
           ],
           "feedback": "The last sentence says Chad and Mom had a chat.",
-          "x_feedback_vi": "Câu cuối nói Chad và Mẹ trò chuyện.",
+          "x_feedback_vi": "Theo câu cuối, Chad và Mẹ trò chuyện.",
           "x_audio": {
             "say": "AUD-SY-bfc02b0e65",
             "explanation": "AUD-SY-bcc0c93f23"

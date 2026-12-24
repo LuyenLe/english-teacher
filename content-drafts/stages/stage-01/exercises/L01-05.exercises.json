@@ -1660,7 +1660,7 @@
             }
           ],
           "feedback": "The passage says Jim got a big bag.",
-          "x_feedback_vi": "Bài đọc nói Jim có một cái túi to.",
+          "x_feedback_vi": "Trong bài, Jim có một cái túi to.",
           "x_audio": {
             "say": "AUD-SY-4274c8a6e0",
             "explanation": "AUD-SY-83ee3c06ec"
@@ -1685,7 +1685,7 @@
             }
           ],
           "feedback": "The passage says Jen got a bun, a jug, and the jam.",
-          "x_feedback_vi": "Bài đọc nói Jen lấy một cái bánh, một cái bình và lọ mứt.",
+          "x_feedback_vi": "Trong bài, Jen lấy một cái bánh, một cái bình và lọ mứt.",
           "x_audio": {
             "say": "AUD-SY-928a144a83",
             "explanation": "AUD-SY-f412ec3295"
@@ -1710,7 +1710,7 @@
             }
           ],
           "feedback": "The passage says Jen and Jim sat on the log.",
-          "x_feedback_vi": "Bài đọc nói Jen và Jim ngồi trên khúc gỗ.",
+          "x_feedback_vi": "Trong bài, Jen và Jim ngồi trên khúc gỗ.",
           "x_audio": {
             "say": "AUD-SY-0fe81fce03",
             "explanation": "AUD-SY-8246b86c26"
@@ -1735,7 +1735,7 @@
             }
           ],
           "feedback": "The last sentence says a bug sat on the jam.",
-          "x_feedback_vi": "Câu cuối nói một con bọ đậu trên mứt.",
+          "x_feedback_vi": "Theo câu cuối, một con bọ đậu trên mứt.",
           "x_audio": {
             "say": "AUD-SY-ae4a3e1bb9",
             "explanation": "AUD-SY-1e3cf1a869"

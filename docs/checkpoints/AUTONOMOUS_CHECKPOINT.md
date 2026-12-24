@@ -12,7 +12,10 @@ Hiệu lực: đến 07:00 ngày 25/12/2026 (giờ Việt Nam). Cập nhật m�
   - Mọi gợi ý và lời giải thích có dòng tiếng Việt cho người lớn (bản dịch nháp, chưa ai duyệt). Bộ kiểm tra nội dung báo lỗi nếu thiếu dòng nào.
   - Chỗ trống trong câu được vẽ thành dòng kẻ, không còn là dấu gạch dưới bị ngắt dòng.
 - **Kết quả kiểm tra:** 204 test đạt; 27 test trình duyệt đạt; nội dung 0 lỗi, 0 cảnh báo; đi 7 bài ở 3 cỡ màn hình: 0 lỗi.
-- **Việc tiếp theo:** thử bằng bàn phím và trình đọc màn hình; đọc lại lời dẫn cho người lớn.
+  - Chỉ dùng bàn phím đi hết L01-01: tới được mọi nút, không chỗ nào mất dấu con trỏ. Chưa thử với trình đọc màn hình thật.
+  - Đọc lại lời dẫn và lời giải thích tiếng Việt; sửa cách gọi "cái vòm" cho thống nhất.
+  - Máy tính bảng: bỏ cách phóng to bằng `zoom` vì có thể làm lệch nét viết trên iPad; đặt cỡ trực tiếp. Chưa thử được trên iPad thật.
+- **Việc tiếp theo:** không còn việc lớn nào làm được mà không cần phê duyệt; chu kỳ sau chỉ sửa lỗi thật nếu tìm thấy, rồi báo cáo cuối lúc 07:00.
 - **Vướng mắc:** như mốc 6.
 - **Chờ CEO quyết định:** xem mục cuối tệp.
 

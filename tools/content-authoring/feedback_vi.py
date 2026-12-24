@@ -37,8 +37,8 @@ PATTERNS = [
     (r"After (\w) comes (\w)\.", "Sau {0} là {1}."),
     (r"Earlier letters come first: (.+)\.", "Chữ nào đến trước thì xếp trước: {0}."),
     (r"This is the letter (\w)\.", "Đây là chữ {0}."),
-    (r"This is the letter (\w): two humps\.", "Đây là chữ {0}: có hai nét cong."),
-    (r"This is the letter (\w): one hump\.", "Đây là chữ {0}: có một nét cong."),
+    (r"This is the letter (\w): two humps\.", "Đây là chữ {0}: có hai cái vòm."),
+    (r"This is the letter (\w): one hump\.", "Đây là chữ {0}: có một cái vòm."),
     (r"The letter (\w) starts with the same round line as the letter (\w)\.", "Chữ {0} bắt đầu bằng nét tròn giống chữ {1}."),
     (r"The letters (\w) and (\w) have a round part\.", "Chữ {0} và chữ {1} có phần tròn."),
     (r"The letter (\w) has a round part and a tall line\.", "Chữ {0} có phần tròn và một nét thẳng cao."),
@@ -46,9 +46,9 @@ PATTERNS = [
     (r"The letters (\w) and (\w) have a tail under the line\.", "Chữ {0} và chữ {1} có đuôi ở dưới dòng kẻ."),
     (r"The letters (\w) and (\w) have a dot\.", "Chữ {0} và chữ {1} có dấu chấm ở trên."),
     (r"The letter (\w) has a dot\.", "Chữ {0} có dấu chấm ở trên."),
-    (r"The letter (\w) has two humps\.", "Chữ {0} có hai nét cong."),
-    (r"The letter (\w) has one hump\.", "Chữ {0} có một nét cong."),
-    (r"The letter (\w) has a tall line and one hump\.", "Chữ {0} có một nét thẳng cao và một nét cong."),
+    (r"The letter (\w) has two humps\.", "Chữ {0} có hai cái vòm."),
+    (r"The letter (\w) has one hump\.", "Chữ {0} có một cái vòm."),
+    (r"The letter (\w) has a tall line and one hump\.", "Chữ {0} có một nét thẳng cao và một cái vòm."),
     (r"The letters (\w) and (\w) have slanted lines\.", "Chữ {0} và chữ {1} có nét xiên."),
     (r"The letter (\w) has two slanted lines\.", "Chữ {0} có hai nét xiên."),
     (r"The sentence is: (.+)", "Câu đó là: {0}"),
@@ -72,7 +72,7 @@ Which letter goes up to the top line? => Chữ nào cao tới dòng trên cùng?
 Which letter goes below the others? => Chữ nào xuống thấp hơn các chữ khác?
 Which letters go below the others? => Những chữ nào xuống thấp hơn các chữ khác?
 Look above each letter. => Nhìn phía trên từng chữ.
-Count the humps in each letter. => Đếm số nét cong của từng chữ.
+Count the humps in each letter. => Đếm số cái vòm của từng chữ.
 Look for lines that lean. => Tìm các nét nghiêng.
 Say both words aloud. => Đọc to cả hai từ.
 Listen to the end. => Nghe phần cuối.
@@ -154,15 +154,15 @@ Look at each letter and say its sound. => Nhìn từng chữ và nói âm của 
 It is a tricky word: learn it by heart. => Đây là từ đặc biệt: con học thuộc cả từ.
 The sentence says Pat sat. => Câu này nói Pat đã ngồi.
 Pat is a name. => Pat là tên người.
-The passage says Pam sat in a pan. => Bài đọc nói Pam ngồi trong cái chảo.
-The passage says Dad sat in a pit. => Bài đọc nói Bố ngồi trong cái hố.
-The passage says Dan sat and sat. => Bài đọc nói Dan cứ ngồi mãi.
+The passage says Pam sat in a pan. => Trong bài, Pam ngồi trong cái chảo.
+The passage says Dad sat in a pit. => Trong bài, Bố ngồi trong cái hố.
+The passage says Dan sat and sat. => Trong bài, Dan cứ ngồi mãi.
 A cot is a small bed: Tom can nap on a cot. => Cot là giường nhỏ: Tom có thể ngủ trưa trên đó.
 A dog can dig. => Con chó biết đào.
-The passage says Tom got a cat and a dog. => Bài đọc nói Tom có một con mèo và một con chó.
-The passage says the cat sat on a mat. => Bài đọc nói con mèo ngồi trên tấm thảm.
-The passage says the dog can dig. => Bài đọc nói con chó biết đào.
-The passage says Tom can nap on a cot. => Bài đọc nói Tom có thể ngủ trưa trên giường nhỏ.
+The passage says Tom got a cat and a dog. => Trong bài, Tom có một con mèo và một con chó.
+The passage says the cat sat on a mat. => Trong bài, con mèo ngồi trên tấm thảm.
+The passage says the dog can dig. => Trong bài, con chó biết đào.
+The passage says Tom can nap on a cot. => Trong bài, Tom có thể ngủ trưa trên giường nhỏ.
 A cat can sit on a mat. => Con mèo có thể ngồi trên tấm thảm.
 A cot or a cap cannot sit. => Cái giường hay cái mũ thì không biết ngồi.
 A hen can run. => Con gà mái biết chạy.
@@ -170,54 +170,54 @@ A hum or a hut cannot run. => Tiếng ngân nga hay túp lều thì không biế
 A pup can run. => Con chó con biết chạy.
 'A pup can rug' does not make sense. => Câu 'A pup can rug' không có nghĩa.
 'A hen can rug' does not make sense. => Câu 'A hen can rug' không có nghĩa.
-The passage says Ted got a pet hen. => Bài đọc nói Ted có một con gà mái để nuôi.
-The passage says the hen can run. => Bài đọc nói con gà mái biết chạy.
-The passage says Ted ran to the hen. => Bài đọc nói Ted chạy đến chỗ con gà mái.
-The passage says they sat on a rug. => Bài đọc nói cả hai ngồi trên tấm thảm.
+The passage says Ted got a pet hen. => Trong bài, Ted có một con gà mái để nuôi.
+The passage says the hen can run. => Trong bài, con gà mái biết chạy.
+The passage says Ted ran to the hen. => Trong bài, Ted chạy đến chỗ con gà mái.
+The passage says they sat on a rug. => Trong bài, cả hai ngồi trên tấm thảm.
 A comma is a small mark with a tail. => Dấu phẩy là một dấu nhỏ có đuôi.
 A hen can live in a pen. => Con gà mái có thể sống trong chuồng.
-The passage says Jim got a big bag. => Bài đọc nói Jim có một cái túi to.
-The passage says Jen got a bun, a jug, and the jam. => Bài đọc nói Jen lấy một cái bánh, một cái bình và lọ mứt.
-The passage says Jen and Jim sat on the log. => Bài đọc nói Jen và Jim ngồi trên khúc gỗ.
-The last sentence says a bug sat on the jam. => Câu cuối nói một con bọ đậu trên mứt.
+The passage says Jim got a big bag. => Trong bài, Jim có một cái túi to.
+The passage says Jen got a bun, a jug, and the jam. => Trong bài, Jen lấy một cái bánh, một cái bình và lọ mứt.
+The passage says Jen and Jim sat on the log. => Trong bài, Jen và Jim ngồi trên khúc gỗ.
+The last sentence says a bug sat on the jam. => Theo câu cuối, một con bọ đậu trên mứt.
 You can sit in a van. => Con có thể ngồi trong xe van.
 You cannot sit in a web or in wax. => Con không thể ngồi trong mạng nhện hay trong sáp.
-The passage says Wes and Zed got a pet fox. => Bài đọc nói Wes và Zed có một con cáo để nuôi.
-The passage says he ran to a box and got in. => Bài đọc nói nó chạy đến cái hộp rồi chui vào.
+The passage says Wes and Zed got a pet fox. => Trong bài, Wes và Zed có một con cáo để nuôi.
+The passage says he ran to a box and got in. => Trong bài, nó chạy đến cái hộp rồi chui vào.
 He is the fox. => Nó là con cáo.
-The passage says Wes, Zed, and the fox got in the van. => Bài đọc nói Wes, Zed và con cáo lên xe van.
+The passage says Wes, Zed, and the fox got in the van. => Trong bài, Wes, Zed và con cáo lên xe van.
 The letter s says its second sound at the end. => Chữ s ở cuối đọc là âm thứ hai của nó.
 The letter s says its buzzing sound in both. => Trong cả hai từ, chữ s đọc là âm rung.
 A pig can be big. => Con lợn có thể to.
 A pig is not a bug or a bag. => Con lợn không phải là con bọ hay cái túi.
 Rex is a dog. => Rex là con chó.
-The story says the dog is Rex. => Truyện nói con chó tên là Rex.
-The story says Rex dug and dug. => Truyện nói Rex cứ đào mãi.
-The story says the mud is on Rex, and then Tom is mad. => Truyện nói bùn dính lên Rex, rồi Tom giận.
-The story says Tom got Rex in the tub. => Truyện nói Tom cho Rex vào bồn tắm.
+The story says the dog is Rex. => Trong truyện, con chó tên là Rex.
+The story says Rex dug and dug. => Trong truyện, Rex cứ đào mãi.
+The story says the mud is on Rex, and then Tom is mad. => Trong truyện, bùn dính lên Rex, rồi Tom giận.
+The story says Tom got Rex in the tub. => Trong truyện, Tom cho Rex vào bồn tắm.
 Then Rex is wet. => Rồi Rex bị ướt.
 First Rex dug in the mud, then Tom got Rex in the tub, and last they sat on the rug. => Đầu tiên Rex đào trong bùn, rồi Tom cho Rex vào bồn tắm, cuối cùng cả hai ngồi trên tấm thảm.
 A dog can get in a tub. => Con chó có thể vào bồn tắm.
 A dog cannot get in a tap. => Con chó không thể chui vào vòi nước.
 We can go to a bus. => Ta có thể đi đến xe buýt.
 A kid can have a red cap. => Một bạn nhỏ có thể có mũ đỏ.
-The story says a ham bun was in the bag. => Truyện nói trong túi có một cái bánh kẹp giăm bông.
-The story says Dad had a nap. => Truyện nói Bố ngủ trưa.
+The story says a ham bun was in the bag. => Trong truyện, trong túi có một cái bánh kẹp giăm bông.
+The story says Dad had a nap. => Trong truyện, Bố ngủ trưa.
 The pup got the bun, and then Jim was sad. => Con chó con lấy mất cái bánh, rồi Jim buồn.
-The story says the man had a jam bun. => Truyện nói người đàn ông có một cái bánh mứt.
+The story says the man had a jam bun. => Trong truyện, người đàn ông có một cái bánh mứt.
 First Jim got on the bus, then the pup got the bun, and last Jim had a bit. => Đầu tiên Jim lên xe buýt, rồi con chó con lấy cái bánh, cuối cùng Jim được ăn một miếng.
 Dad can fix a van. => Bố có thể sửa xe van.
 Two letters can make one sound. => Hai chữ có thể đọc thành một âm.
 You can go to a shop. => Con có thể đi đến cửa hàng.
 A fish can be in a dish. => Con cá có thể ở trong cái đĩa.
-The story says Chad got a pet fish. => Truyện nói Chad có một con cá để nuôi.
-The story says Mom got a big dish. => Truyện nói Mẹ lấy một cái đĩa to.
-The story says she got the fish in the dish. => Truyện nói mẹ thả con cá vào đĩa.
+The story says Chad got a pet fish. => Trong truyện, Chad có một con cá để nuôi.
+The story says Mom got a big dish. => Trong truyện, Mẹ lấy một cái đĩa to.
+The story says she got the fish in the dish. => Trong truyện, mẹ thả con cá vào đĩa.
 She put it there. => Mẹ đặt nó vào đó.
-The last sentence says Chad and Mom had a chat. => Câu cuối nói Chad và Mẹ trò chuyện.
-The story says the bell is on the duck. => Truyện nói cái chuông ở trên con vịt.
-The story says the duck sat on a rock. => Truyện nói con vịt ngồi trên tảng đá.
-The story says the duck can hop on the dock. => Truyện nói con vịt nhảy được trên cầu tàu.
+The last sentence says Chad and Mom had a chat. => Theo câu cuối, Chad và Mẹ trò chuyện.
+The story says the bell is on the duck. => Trong truyện, cái chuông ở trên con vịt.
+The story says the duck sat on a rock. => Trong truyện, con vịt ngồi trên tảng đá.
+The story says the duck can hop on the dock. => Trong truyện, con vịt nhảy được trên cầu tàu.
 """.strip().splitlines():
     _en, _vi = _line.split(" => ")
     assert _en not in VI, _en

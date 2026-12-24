@@ -27,7 +27,14 @@ Cỡ màn hình khác, sau lần sửa bố cục cuối, đều 0 lỗi (Chromi
 
 - máy tính bảng dựng đứng 820×1180: L00-05, L00-08, L01-01, L01-06; sai hai lần trước mỗi bài: L00-10, L02-02;
 - điện thoại xoay ngang 844×390, sai hai lần: L00-08, L01-01, L01-07; và 667×375: L02-01;
+- máy tính bảng lớn 1024×1366: L02-01;
 - màn hình lớn 1920×1080: L01-08.
+
+Sau khi đổi cách đặt cỡ chữ cho máy tính bảng, đi lại ở 820×1180: L00-01, L00-05, L00-08, L01-01, L01-06, L01-07: 0 lỗi.
+
+Lộ trình liền mạch: `tools/draft-import/journey.mjs` đi 19 bài trong một trình duyệt, có nghỉ và tải lại: 0 lỗi. Lượt này bấm "Bỏ qua" để kiểm tra đường đi và tiến độ, không kiểm tra câu trả lời.
+
+Cảm ứng nhiều điểm (giả lập): tì tay khi viết không tạo nét thừa; thả ô chữ ra ngoài không để lại ô dính.
 
 10 bài còn lại đã đi hết trên máy tính ở mốc trước, khi phần ôn bài chưa được đưa lên đầu mọi bài. Trong đó L01-02, L01-06, L02-01, L02-02 đã đi lại sau thay đổi: 0 lỗi.
 

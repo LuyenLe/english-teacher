@@ -1450,7 +1450,7 @@
             }
           ],
           "feedback": "The story says the bell is on the duck.",
-          "x_feedback_vi": "Truyện nói cái chuông ở trên con vịt.",
+          "x_feedback_vi": "Trong truyện, cái chuông ở trên con vịt.",
           "x_audio": {
             "say": "AUD-SY-56e0531900",
             "explanation": "AUD-SY-6dcbe945b3"
@@ -1475,7 +1475,7 @@
             }
           ],
           "feedback": "The story says the duck sat on a rock.",
-          "x_feedback_vi": "Truyện nói con vịt ngồi trên tảng đá.",
+          "x_feedback_vi": "Trong truyện, con vịt ngồi trên tảng đá.",
           "x_audio": {
             "say": "AUD-SY-bc3d9097be",
             "explanation": "AUD-SY-5747940f99"
@@ -1500,7 +1500,7 @@
             }
           ],
           "feedback": "The story says the duck can hop on the dock.",
-          "x_feedback_vi": "Truyện nói con vịt nhảy được trên cầu tàu.",
+          "x_feedback_vi": "Trong truyện, con vịt nhảy được trên cầu tàu.",
           "x_audio": {
             "say": "AUD-SY-316b65ee6c",
             "explanation": "AUD-SY-5412346c4d"
