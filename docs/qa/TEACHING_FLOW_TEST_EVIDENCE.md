@@ -7,7 +7,7 @@ Ngày 24/12/2026. Môi trường: Chromium không giao diện, máy chủ nội 
 | Kiểm tra | Kết quả |
 |---|---|
 | Kiểm tra kiểu (`tsc`) | 0 lỗi |
-| Test đơn vị và giao diện (`npm test`) | 183 đạt |
+| Test đơn vị và giao diện (`npm test`) | 185 đạt |
 | Test trình duyệt của ứng dụng chính thức (`npm run test:e2e`) | 27 đạt |
 | Bộ kiểm tra nội dung (`validate.py`) | 0 lỗi, 0 cảnh báo trên 13 bài, 296 bài tập |
 | Nhập bản nháp | 0 lỗi, 317 bài tập (câu hỏi đọc hiểu tách riêng), 26 hoạt động viết |
@@ -38,6 +38,8 @@ Ngày 24/12/2026. Môi trường: Chromium không giao diện, máy chủ nội 
 - Nút nghe không có tên cho trình đọc màn hình.
 - Bài ghép đôi, đánh vần và tập nét bị vỡ bố cục do trùng tên kiểu.
 - Bài chạm theo thứ tự không xóa lựa chọn cũ sau khi sai.
+
+Rà mã sau đó sửa thêm: bài bị bỏ qua nay được mời làm lại ở màn cuối; phần kiểm tra cuối bài không còn gợi ý; kéo thả tính theo quãng đường của ngón tay. Kéo thả đã thử bằng chuột và bằng cảm ứng giả lập.
 
 ## Ảnh màn hình
 

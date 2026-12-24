@@ -1161,7 +1161,7 @@
         "correct": "Yes! Fish has the letters sh. shop has the letters sh.",
         "incorrect": "Not quite. Look again and try once more.",
         "explanation": "Fish has the letters sh. shop has the letters sh.",
-        "hint": "Sound out each word."
+        "hint": "Look for the letters in each word."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -1197,7 +1197,7 @@
         "say": "AUD-SY-5b33ee16c1",
         "stimulus": [],
         "explanation": "AUD-SY-d29e146321",
-        "hint": "AUD-SY-e15f08ba4a"
+        "hint": "AUD-SY-a455579e6f"
       },
       "x_decodable_check": {
         "lesson_id": "L02-01",

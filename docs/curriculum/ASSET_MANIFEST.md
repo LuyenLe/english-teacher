@@ -6,7 +6,7 @@
 
 | Type | Kind | Count | Status | Brief (first example) |
 |---|---|---|---|---|
-| audio | instruction | 428 | 423 DRAFT, 5 MISSING | Read aloud to the learner, warm and slow, en-US: "Earlier letters come first: C, F, M, R, W." |
+| audio | instruction | 429 | 424 DRAFT, 5 MISSING | Read aloud to the learner, warm and slow, en-US: "Earlier letters come first: C, F, M, R, W." |
 | audio | letter_name | 26 | 24 DRAFT, 2 MISSING | Say the NAME of the letter 'a' (not its sound), once. |
 | audio | passage_narration | 9 | 9 DRAFT, 0 MISSING | Narrate the whole passage at a slow, clear pace: "Pat sat." |
 | audio | phoneme | 26 | 18 DRAFT, 8 MISSING | Say ONLY the sound /æ/, once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous. |
@@ -17,7 +17,7 @@
 | image | mouth_position | 33 | 0 DRAFT, 33 MISSING | Static side-view mouth/tongue position for the sound of 'a'. |
 | image | object_picture | 54 | 54 DRAFT, 0 MISSING | Simple picture of: bag. No text. |
 
-Total: **715** asset slots (594 audio, 121 image).
+Total: **716** asset slots (595 audio, 121 image).
 
 ## Production requirements (PROPOSAL)
 - Voice: one speaker, General American (en-US), clear and not exaggerated; neutral pace; no background noise. Accent variants are accepted for the learner, but the reference recording must be one consistent en-US voice.
@@ -41,8 +41,8 @@ Total: **715** asset slots (594 audio, 121 image).
 | L01-05 | 96 | 9 |
 | L01-06 | 97 | 11 |
 | L01-07 | 86 | 2 |
-| L02-01 | 92 | 3 |
-| L02-02 | 88 | 6 |
+| L02-01 | 93 | 3 |
+| L02-02 | 89 | 6 |
 
 (Shared assets, e.g. a phoneme used in several lessons, are counted in each lesson that uses them.)
 

@@ -8,7 +8,7 @@ Trẻ (hoặc người mới bắt đầu) chưa biết đọc, có người l�
 
 ## Ba tầng
 
-1. **Trang chủ** trả lời ba câu: con đang ở đâu, học gì tiếp, đã luyện được gì. Lộ trình 00–07 luôn hiện đủ. Bốn kỹ năng (đọc, đánh vần, viết, hiểu bài) hiện bằng số bài tập đã làm được, không phải điểm.
+1. **Trang chủ** trả lời ba câu: con đang ở đâu, học gì tiếp, đã luyện gì. Lộ trình 00–07 luôn hiện đủ. Bốn kỹ năng (đọc, đánh vần, viết, hiểu bài) hiện bằng số bài tập đã xong, không phải điểm.
 2. **Trang chặng**: học xong làm được gì, các bài theo thứ tự với chữ mới của từng bài, điều kiện hoàn thành, các bài chưa soạn. Mức đạt chưa chốt nên trang nói rõ là chưa đánh giá.
 3. **Bài học** toàn màn hình, mỗi lúc một việc.
 

@@ -2,6 +2,15 @@
 
 Hiệu lực: đến 07:00 ngày 25/12/2026 (giờ Việt Nam). Cập nhật mỗi giờ. Mục mới nhất nằm trên cùng.
 
+## Mốc 3 – 21:56, 24/12/2026 (giờ Việt Nam)
+
+- **Commit trước mốc này:** `4614732`; mốc này được ghi trong commit kế tiếp.
+- **Việc vừa xong:** bản xem thử riêng tư đã lên (chỉ chủ tài khoản mở được); rà mã và sửa: bài bỏ qua được mời làm lại ở cuối bài, phần kiểm tra không còn gợi ý, nhãn đếm bài tập nói đúng mức, kéo thả ổn định hơn, phím Enter dùng được khi gõ từ, một gợi ý chưa trúng ở L02-02.
+- **Kết quả kiểm tra:** 185 test đạt; 13 bài đi hết sau khi sửa mã, 2 bài Stage 02 đi lại sau khi sửa gợi ý: 0 lỗi. Test trình duyệt của ứng dụng chính thức: 27 đạt ở mốc 2, chưa chạy lại sau lần sửa này.
+- **Việc tiếp theo:** chạy lại test trình duyệt; rà nội dung 10 bài còn lại từng câu một.
+- **Vướng mắc:** 19 âm chưa có tệp đạt kiểm tra, trong đó 8 âm đơn. Chưa thử trên điện thoại thật.
+- **Chờ CEO quyết định:** xem mục cuối tệp.
+
 ## Mốc 2 – 21:55, 24/12/2026 (giờ Việt Nam)
 
 - **Commit trước mốc này:** `e434038`; mốc này được ghi trong commit kế tiếp.

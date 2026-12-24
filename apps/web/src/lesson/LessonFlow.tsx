@@ -56,6 +56,7 @@ function Flow({ b, lesson, completed, onComplete, next }: { b: ContentBundle; le
   const [max, setMax] = useState(saved.max);
   const [round, setRound] = useState<Record<string, number>>({});
   const [missed, setMissed] = useState<string[]>([]);
+  const answered = useRef(new Set<string>()); // finished in this visit, so that leaving a step without an answer can be told apart
   const [fail, setFail] = useState(false);
   const box = useRef<HTMLDivElement>(null);
   const moved = useRef(false);
@@ -102,7 +103,16 @@ function Flow({ b, lesson, completed, onComplete, next }: { b: ContentBundle; le
   const m = s.block.metadata as unknown as ViewMeta;
   const run = runs.findIndex((r) => at >= r.from && at <= r.to);
   const end = at === steps.length - 1;
-  const done = (id: string, o: Outcome) => setMissed((x) => (o === "shown" ? [...new Set([...x, id])] : x.filter((y) => y !== id)));
+  const again = (id: string) => setMissed((x) => [...new Set([...x, id])]);
+  const done = (id: string, o: Outcome) => {
+    answered.current.add(id);
+    if (o === "shown") again(id);
+    else setMissed((x) => x.filter((y) => y !== id));
+  };
+  const leave = (id: string) => {
+    if (!answered.current.has(id)) again(id); // skipped: offered once more on the last screen
+    go(at + 1);
+  };
 
   return (
     <div className={`flow ph-${s.phase}`} ref={box}>
@@ -125,7 +135,7 @@ function Flow({ b, lesson, completed, onComplete, next }: { b: ContentBundle; le
       <p className="sr-only" aria-live="polite" data-testid="step-count">{t(`phase.${s.phase}` as LKey)}. {t("step")} {at + 1} {t("of")} {steps.length}</p>
       <div className="step" data-step={s.id} key={`${s.id}/${round[s.id] ?? 0}`}>
         {s.exercise ? (
-          <Activity ex={s.exercise} round={round[s.id] ?? 0} onDone={(o) => done(s.exercise!.exercise_id, o)} onNext={() => go(at + 1)} />
+          <Activity ex={s.exercise} round={round[s.id] ?? 0} onDone={(o) => done(s.exercise!.exercise_id, o)} onNext={() => leave(s.exercise!.exercise_id)} />
         ) : end ? (
           <>
             <SayBar say={m.say} />

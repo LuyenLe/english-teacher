@@ -23,6 +23,9 @@ export function mediaUrl(b: ContentBundle, id: string, kind: "audio" | "image"):
   return isLocalImageUri(a.uri) ? source.mediaBase + a.uri : null;
 }
 
+// Nothing to hear. Safari on phones lets an audio element play later only if it was started inside the tap, and a sound pack arrives after the tap.
+const SILENCE = "data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA=";
+
 const Ctx = createContext<AudioApi>({ has: () => false, play: () => {}, stop: () => {}, playing: null, auto: false, setAuto: () => {} });
 export const useAudio = () => useContext(Ctx);
 
@@ -45,6 +48,11 @@ export function AudioProvider({ b, children }: { b: ContentBundle; children: Rea
       el.current ??= new Audio();
       const a = el.current;
       a.pause();
+      if (source.openMedia && list.length) {
+        a.onended = a.onerror = null;
+        a.src = SILENCE;
+        a.play().catch(() => {});
+      }
       const next = (i: number) => {
         if (mine !== run.current) return;
         if (i >= list.length) return setPlaying(null);

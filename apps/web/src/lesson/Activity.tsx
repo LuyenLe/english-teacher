@@ -125,7 +125,7 @@ function Build(face: Face) {
   const items = ex.items!;
   const placed = face.ans as number[];
   const bank = useMemo(() => { const x = shuffled(items.map((_, i) => i), `${ex.exercise_id}/${round}`); return x.map((i) => items[i]).join() === ex.answer_key!.join() ? [...x.slice(1), x[0]] : x; }, [ex, items, round]);
-  const [drag, setDrag] = useState<{ i: number; x: number; y: number; moved: boolean } | null>(null);
+  const [drag, setDrag] = useState<{ i: number; x: number; y: number; from: [number, number]; moved: boolean } | null>(null);
   const words = ex.interaction === "build_sentence" || items.some((x) => x.includes(" "));
   const tall = items.some((x) => x.split(" ").length > 2);
   const put = (i: number, before?: number) => { const rest = placed.filter((x) => x !== i); const n = before === undefined ? rest.length : before; face.set([...rest.slice(0, n), i, ...rest.slice(n)]); };
@@ -136,7 +136,7 @@ function Build(face: Face) {
     setDrag(null);
   };
   return (
-    <div className={`build${words ? " words" : ""}${tall ? " tall" : ""}`} onPointerMove={(e) => drag && setDrag({ ...drag, x: e.clientX, y: e.clientY, moved: drag.moved || Math.hypot(e.movementX, e.movementY) > 2 })} onPointerUp={drop} onPointerCancel={() => setDrag(null)}>
+    <div className={`build${words ? " words" : ""}${tall ? " tall" : ""}`} onPointerMove={(e) => drag && setDrag({ ...drag, x: e.clientX, y: e.clientY, moved: drag.moved || Math.hypot(e.clientX - drag.from[0], e.clientY - drag.from[1]) > 8 })} onPointerUp={drop} onPointerCancel={() => setDrag(null)}>
       <ol className="slots" data-line aria-label={t("typed")}>
         {items.map((_, n) => (
           <li key={n} data-slot={n}>
@@ -147,7 +147,7 @@ function Build(face: Face) {
         ))}
       </ol>
       <div className="bank" role="group" aria-label={t("letters")}>
-        {bank.map((i) => <button type="button" key={i} className={`tile${drag?.i === i && drag.moved ? " lifted" : ""}`} disabled={face.locked || placed.includes(i)} onPointerDown={(e) => { e.currentTarget.releasePointerCapture?.(e.pointerId); setDrag({ i, x: e.clientX, y: e.clientY, moved: false }); }} onClick={() => !placed.includes(i) && put(i)}><Print>{items[i]}</Print></button>)}
+        {bank.map((i) => <button type="button" key={i} className={`tile${drag?.i === i && drag.moved ? " lifted" : ""}`} disabled={face.locked || placed.includes(i)} onPointerDown={(e) => { e.currentTarget.releasePointerCapture?.(e.pointerId); setDrag({ i, x: e.clientX, y: e.clientY, from: [e.clientX, e.clientY], moved: false }); }} onClick={() => !placed.includes(i) && put(i)}><Print>{items[i]}</Print></button>)}
       </div>
       {drag?.moved && <span className="tile ghosttile" style={{ left: drag.x, top: drag.y }}><Print>{items[drag.i]}</Print></span>}
     </div>
@@ -282,7 +282,7 @@ function Checked({ ex, round, onDone, onNext }: { ex: Exercise; round: number; o
   const Shown = FACES[ex.interaction ?? "pick"] ?? FACES.pick;
 
   return (
-    <div className={`activity do-${ex.interaction}`}>
+    <div className={`activity do-${ex.interaction}`} onKeyDown={(e) => { if (e.key === "Enter" && !e.repeat && e.target instanceof HTMLInputElement && !solved && ready(ex, ans)) { e.preventDefault(); check(); } }}>
       <SayBar say={ex.say!} then={ex.audio!.stimulus} />
       <div className={text ? "withtext" : undefined}>
         {text && <section className="passage" aria-label={text.title}>{text.title !== text.text && <Print className="ptitle">{text.title}</Print>}<ReadingText text={text.text} /></section>}
@@ -296,7 +296,7 @@ function Checked({ ex, round, onDone, onNext }: { ex: Exercise; round: number; o
         <div className="feedback" aria-live="polite">
           {state === "right" && <p className="ok"><strong>{t("right")}</strong> {explain && <span lang={CONTENT_LANG}>{explain}</span>}</p>}
           {state === "shown" && <p className="tell"><strong>{t("shown")}</strong> {explain && <span lang={CONTENT_LANG}>{explain}</span>}</p>}
-          {wrong > 0 && !solved && <Help ex={ex} last={last} hint={hintAllowed} />}
+          {wrong > 0 && !solved && (hintAllowed ? <Help ex={ex} last={last} /> : <p className="no"><strong>{t("wrong")}</strong></p>)}
           {solved && ex.answer_word && <div className="answerword"><SoundBoxes word={ex.answer_word} /><Speaker ids={[words.wordAudio(ex.answer_word)]} label={t("listen")} /><WordPicture word={ex.answer_word} /></div>}
           {state === "right" && isWordy(ex) && ex.interaction === "write_sentence" && missesCapital(ans as string, ex.answer_key![0]) && <p className="tell">{t("capital")} <Print>{ex.answer_key![0]}</Print></p>}
           {failed && <p role="alert">{t("saveError")}</p>}
@@ -310,8 +310,8 @@ function Checked({ ex, round, onDone, onNext }: { ex: Exercise; round: number; o
 
 export const Footer = ({ children }: { children: ReactNode }) => <div className="stepfoot">{children}</div>;
 
-/** After a wrong answer: what exactly to look at again. It never gives the answer away. */
-function Help({ ex, last, hint }: { ex: Exercise; last: Ans | null; hint: boolean }) {
+/** After a wrong answer: what exactly to look at again. It never gives the answer away. Not used in the check at the end, which shows what the learner can do alone. */
+function Help({ ex, last }: { ex: Exercise; last: Ans | null }) {
   const t = useL();
   const audio = useAudio();
   const words = useWords();
@@ -337,7 +337,7 @@ function Help({ ex, last, hint }: { ex: Exercise; last: Ans | null; hint: boolea
       <strong>{t("wrong")}</strong>
       {lines.map((l, i) => <p key={i}>{l}</p>)}
       {mine.length > 0 && <Speaker ids={mine} label={t("listenChoice")} />}
-      {hint && ex.hint && <p>{t("hint")}: <span lang={CONTENT_LANG}>{ex.hint}</span></p>}
+      {ex.hint && <p>{t("hint")}: <span lang={CONTENT_LANG}>{ex.hint}</span></p>}
     </div>
   );
 }

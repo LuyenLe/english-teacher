@@ -4,7 +4,7 @@
 ### Added
 - Home page as a map of the pathway: where the learner is, the next lesson, stages 00-07, counts for four skills. Stage page with goals, ordered lessons, exit criteria.
 - Teaching lesson flow: review, teach, guided, independent, reading, writing, check. Sound boxes, blending slider, letter tiles, spelling from hearing, handwriting on ruled lines, comparison with a model.
-- Draft machine voice (575 of 594 sounds), 79 own drawings, own print font; every sound without a file is read by an adult.
+- Draft machine voice (576 of 595 sounds), 79 own drawings, own print font; every sound without a file is read by an adult.
 - `tools/draft-import/walk.mjs` does all 13 lessons like a learner; new content rules in `validate.py`.
 ### Changed
 - Draft lessons moved from `content/` to `content-drafts/`; the review findings are fixed (`docs/qa/REVIEW_13_STATUS.md`).

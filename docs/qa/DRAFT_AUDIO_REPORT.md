@@ -10,13 +10,13 @@ Giọng máy Kokoro-82M v1.0 (giấy phép Apache-2.0), tạo ngoại tuyến, k
 
 | Loại | Có tệp | Cần |
 |---|---|---|
-| Lời dẫn và phản hồi | 423 | 428 |
+| Lời dẫn và phản hồi | 424 | 429 |
 | Từ | 86 | 90 |
 | Tên chữ cái | 24 | 26 |
 | **Âm của chữ** | **18** | **26** |
 | Câu | 15 | 15 |
 | Đoạn đọc | 9 | 9 |
-| **Tổng** | **575** | **594** |
+| **Tổng** | **576** | **595** |
 
 Còn thiếu:
 

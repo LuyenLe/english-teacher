@@ -229,3 +229,24 @@ describe("feedback helpers", () => {
     expect(new Set(Array.from({ length: 20 }, (_, i) => shuffled(x, `s${i}`)[0])).size).toBeGreaterThan(2);
   });
 });
+
+describe("the end of a lesson", () => {
+  it("offers a skipped exercise again on the last screen, until it is done", async () => {
+    const l = lesson("l01-01");
+    const steps = lessonSteps(b, l);
+    const at = Math.max(...steps.map((s, i) => (s.exercise && s.exercise.interaction !== "write" ? i : 0)));
+    await open(l, at);
+    for (let i = at; i < steps.length - 1; i++) await act(async () => fireEvent.click(screen.queryByRole("button", { name: "Bỏ qua" }) ?? screen.getByRole("button", { name: "Tiếp" })));
+    expect(screen.getByText(/Bỏ qua hoặc nên làm lại/)).toBeTruthy();
+    await press(`Bước ${at + 1}`);
+    expect(document.querySelector("[data-step]")!.getAttribute("data-step")).toBe(steps[at].id);
+  });
+  it("points at nothing after a wrong answer in the final check", async () => {
+    const x = find((e) => e.phase === "assessment" && e.interaction === "pick" && !e.option_images);
+    const right = x.e.options!.find((o) => o.id === x.e.answer_key![0])!.text;
+    await open(x.l, x.at);
+    await act(async () => fireEvent.click(screen.getAllByRole("radio").find((r) => r.textContent !== right)!));
+    await press("Kiểm tra");
+    expect(document.querySelector(".feedback .no")!.textContent).toBe("Chưa đúng. Con thử lại nhé.");
+  });
+});

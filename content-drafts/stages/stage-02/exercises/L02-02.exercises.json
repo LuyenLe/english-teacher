@@ -1043,7 +1043,7 @@
         "correct": "Yes! Miss has the letters ss. moss has the letters ss.",
         "incorrect": "Not quite. Look again and try once more.",
         "explanation": "Miss has the letters ss. moss has the letters ss.",
-        "hint": "Sound out each word."
+        "hint": "Look for the letters in each word."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -1079,7 +1079,7 @@
         "say": "AUD-SY-5b33ee16c1",
         "stimulus": [],
         "explanation": "AUD-SY-160e11759b",
-        "hint": "AUD-SY-e15f08ba4a"
+        "hint": "AUD-SY-a455579e6f"
       },
       "x_decodable_check": {
         "lesson_id": "L02-02",
@@ -2079,7 +2079,7 @@
         "correct": "Yes! Bell has the letters ll. hill has the letters ll.",
         "incorrect": "Not quite. Look again and try once more.",
         "explanation": "Bell has the letters ll. hill has the letters ll.",
-        "hint": "Sound out each word."
+        "hint": "Look for the letters in each word."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -2115,7 +2115,7 @@
         "say": "AUD-SY-5b33ee16c1",
         "stimulus": [],
         "explanation": "AUD-SY-83ef0c4853",
-        "hint": "AUD-SY-e15f08ba4a"
+        "hint": "AUD-SY-a455579e6f"
       },
       "x_decodable_check": {
         "lesson_id": "L02-02",

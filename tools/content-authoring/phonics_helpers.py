@@ -289,7 +289,7 @@ def ex_phon(L, phase, obj, kind, target, options, remed, k=0, multi=False, hint=
         audio, kw = a_word(target, L.lid), dict(target={"kind": "word", "text": target})
     else:
         audio, kw = None, dict(target={"kind": "grapheme", "text": target})
-    h = hint or ("Read each word. Listen to the end of the word." if kind == "rhyme" else "Sound out each word.")
+    h = hint or {"rhyme": "Read each word. Listen to the end of the word.", "has_grapheme": "Look for the letters in each word."}.get(kind, "Sound out each word.")
     if multi:
         L.ms(phase, obj, "Read each word. Tap ALL the right words.", prompt, list(options), ans, why, tags,
              hint=h, text=text, remed=remed, rem_note="Decoding practice", audio=audio, **kw)
