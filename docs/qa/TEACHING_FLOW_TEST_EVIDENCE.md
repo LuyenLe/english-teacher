@@ -23,6 +23,12 @@ Ngày 24/12/2026. Môi trường: Chromium không giao diện, máy chủ nội 
 | Điện thoại 390×844, sai hai lần trước mỗi bài | 19 | 582 | 401 | 37 | 0 |
 | Máy tính 1280×860, trả lời đúng: 6 bài mới và L00-04, L01-01, L01-07 | 9 | 237 | 171 | 16 | 0 |
 
+Cỡ màn hình khác, sau lần sửa bố cục cuối, đều 0 lỗi (Chromium giả lập, không phải máy thật):
+
+- máy tính bảng dựng đứng 820×1180: L00-05, L00-08, L01-01, L01-06; sai hai lần trước mỗi bài: L00-10, L02-02;
+- điện thoại xoay ngang 844×390, sai hai lần: L00-08, L01-01, L01-07; và 667×375: L02-01;
+- màn hình lớn 1920×1080: L01-08.
+
 10 bài còn lại đã đi hết trên máy tính ở mốc trước, khi phần ôn bài chưa được đưa lên đầu mọi bài. Trong đó L01-02, L01-06, L02-01, L02-02 đã đi lại sau thay đổi: 0 lỗi.
 
 Ở mỗi bước, công cụ báo lỗi khi:

@@ -2,6 +2,21 @@
 
 Hiệu lực: đến 07:00 ngày 25/12/2026 (giờ Việt Nam). Cập nhật mỗi giờ. Mục mới nhất nằm trên cùng.
 
+## Mốc 7 – 01:00, 25/12/2026 (giờ Việt Nam)
+
+- **Commit trước mốc này:** `6ac5361`; mốc này được ghi trong commit kế tiếp.
+- **Gián đoạn:** phiên làm việc bị hệ thống tạm dừng từ 22:49 đến 00:53. Hai chu kỳ giờ rơi vào khoảng đó nên không có việc mới. Không mất dữ liệu.
+- **Việc vừa xong:**
+  - Trang "Ôn lại" theo từng bài: đã luyện gì, lần gần nhất ra sao, chạm một lần để làm lại đúng bài tập đó. Trước đây là bảng mã bài tập và giờ quốc tế.
+  - Tìm bài bằng tên tiếng Việt, gõ không dấu cũng được.
+  - Máy tính bảng: chữ, ô và dòng kẻ lớn hơn. Điện thoại xoay ngang: sửa lỗi ô gợi ý che mất đáp án.
+  - Đọc lại từng câu của sáu bài mới; đổi một từ nhiễu có thể hiểu là đúng ở L01-08.
+  - Phiếu duyệt mã âm cho phần còn lại của Stage 02 (`docs/decisions/PROPOSAL-003-stage-02-codes.md`).
+- **Kết quả kiểm tra:** 199 test đạt; 27 test trình duyệt đạt; đi bài ở 5 cỡ màn hình: 0 lỗi.
+- **Việc tiếp theo:** tập đi hết lộ trình như một người học mới, từ bài đầu tới bài cuối trong cùng một trình duyệt; sửa những gì tìm thấy.
+- **Vướng mắc:** như mốc 6.
+- **Chờ CEO quyết định:** xem mục cuối tệp.
+
 ## Mốc 6 – 22:48, 24/12/2026 (giờ Việt Nam)
 
 - **Commit trước mốc này:** `dcb57e9`; mốc này được ghi trong commit kế tiếp.
@@ -71,6 +86,6 @@ Hiệu lực: đến 07:00 ngày 25/12/2026 (giờ Việt Nam). Cập nhật m�
 
 1. ~~Nguồn giọng đọc chính thức.~~ **Đã quyết định 24/12:** người bản ngữ Mỹ có kinh nghiệm dạy phonics thu, chuyên gia độc lập duyệt (DR-002). Còn chờ CEO: người thu, chuyên gia, luật sư, ngân sách; và repo có tiếp tục công khai khi chứa bản ghi không.
 2. Lời hướng dẫn nói bằng tiếng Anh (đang làm) hay tiếng Việt.
-3. Người duyệt chuyên môn cho 19 bài nháp, và duyệt thứ tự mã âm của Stage 02 trở đi (th, qu, ng, nk…). Chưa có duyệt thì chưa soạn tiếp các bài đó.
+3. Người duyệt chuyên môn cho 19 bài nháp, và duyệt mã âm cho phần còn lại của Stage 02. Phiếu trả lời đã sẵn: `docs/decisions/PROPOSAL-003-stage-02-codes.md`. Chưa duyệt thì chưa soạn tiếp.
 4. Cho phép bài tự viết (FR-04) trong ứng dụng chính thức, và mức đạt của các bảng tiêu chí.
 5. Kiểu chữ viết tay (đang dùng chữ in đứng, a và g một tầng). Bài L00-07 (viết chữ hoa) chờ quyết định này.

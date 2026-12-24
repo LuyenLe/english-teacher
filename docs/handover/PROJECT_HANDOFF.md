@@ -12,7 +12,7 @@ Updated 24/12/2026. Numbers come from `docs/qa/validation_report.json`; run the 
 ## Waiting for a person
 - Review of the 19 drafts: `HUMAN_REVIEW_PACKAGE.md`.
 - L00-07, capital letters: needs the handwriting-style decision.
-- The rest of Stage 02 and Stages 03 to 05: they need new letter-sound codes. The order of codes must be approved before those lessons are written.
+- The rest of Stage 02 and Stages 03 to 05: they need new letter-sound codes. The order of codes must be approved before those lessons are written. The form for Stage 02 is ready: `docs/decisions/PROPOSAL-003-stage-02-codes.md`.
 - Mastery thresholds, the language of spoken instructions, and own writing in the official app.
 
 ## Rebuild and check

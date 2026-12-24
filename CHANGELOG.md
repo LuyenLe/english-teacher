@@ -7,6 +7,7 @@
 - Six more draft lessons, all from the approved map and without new letter-sound codes: L00-05, L00-06, L00-08, L00-09, L00-10, L01-08. 19 lessons, 414 exercises.
 - Sound play for learners who cannot read yet: rhyme, beats, first sounds. Pictures can be heard and their words are not printed.
 - Review page by lesson: what was practised, how the last try went, one tap to do an exercise again. Before, it was a table of exercise codes and UTC times.
+- Larger letters, tiles and writing lines on tablets held upright; a compact lesson screen for phones held sideways, where the help used to cover the answers.
 - Search finds Vietnamese lesson names, with or without the marks.
 - A page for the adult who helps (`#/guide`).
 - A sound that fails to load stops the word and says so; the adult can read it or try again. Before, the word went on without that sound.
