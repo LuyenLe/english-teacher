@@ -2,6 +2,16 @@
 
 Hiệu lực: đến 07:00 ngày 25/12/2026 (giờ Việt Nam). Cập nhật mỗi giờ. Mục mới nhất nằm trên cùng.
 
+## Mốc 13 – 05:55, 25/12/2026 (giờ Việt Nam)
+
+- **Commit trước mốc này:** `17bae41`; mốc này được ghi trong commit kế tiếp.
+- **Việc vừa xong:** dựng lại từ đầu trên một bản sao mới lấy từ GitHub, chỉ dùng các lệnh trong `README.md`: cài thư viện, kiểm tra, dựng ứng dụng chính thức, sinh lại 19 bài nháp, dựng bản xem thử. Tất cả chạy được; bài sinh lại giống hệt bản trong repo; bản xem thử dựng ra trùng tên tệp với bản đang dùng.
+- **Kết quả kiểm tra (trên bản sao mới):** 208 test đạt; 27 test trình duyệt đạt; nội dung 0 lỗi, 0 cảnh báo; giấy phép thư viện đạt; `npm ci` báo 0 lỗ hổng đã biết. Bản chính thức chỉ có dữ liệu giả, không có câu nào của bài nháp.
+  - Mọi trang ngoài bài học (trang chủ, chặng, ôn lại, tìm, người lớn, trang không tồn tại) ở 320 và 1280 điểm: không tràn ngang, không lỗi.
+- **Việc tiếp theo:** báo cáo cuối lúc 07:00.
+- **Vướng mắc:** như mốc 11. Việc dựng lại này do chính người làm chạy, chưa phải người kiểm tra độc lập.
+- **Chờ CEO quyết định:** xem mục cuối tệp.
+
 ## Mốc 12 – 04:57, 25/12/2026 (giờ Việt Nam)
 
 - **Commit trước mốc này:** `f3e675e`; mốc này được ghi trong commit kế tiếp.
