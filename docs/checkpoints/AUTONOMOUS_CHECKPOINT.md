@@ -2,7 +2,7 @@
 
 Hiệu lực: đến 07:00 ngày 25/12/2026 (giờ Việt Nam). Cập nhật mỗi giờ. Mục mới nhất nằm trên cùng.
 
-## Mốc 9 – 02:05, 25/12/2026 (giờ Việt Nam)
+## Mốc 9 – 01:59, 25/12/2026 (giờ Việt Nam)
 
 - **Commit trước mốc này:** `9a76d74`; mốc này được ghi trong commit kế tiếp.
 - **Việc vừa xong:**
