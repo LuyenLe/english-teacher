@@ -2,6 +2,18 @@
 
 Hiệu lực: đến 07:00 ngày 25/12/2026 (giờ Việt Nam). Cập nhật mỗi giờ. Mục mới nhất nằm trên cùng.
 
+## Mốc 12 – 04:57, 25/12/2026 (giờ Việt Nam)
+
+- **Commit trước mốc này:** `f3e675e`; mốc này được ghi trong commit kế tiếp.
+- **Việc vừa xong:** đi các bài trên cỡ điện thoại nhỏ nhất (320×568) lần đầu và sửa những gì hỏng:
+  - Khung gợi ý che các lựa chọn, có bài không chạm tiếp được (L00-01). Giờ khung thấp hơn trên màn hình nhỏ, và bài tự cuộn lên để thấy lựa chọn phía trên gợi ý.
+  - Hàng vòng tròn đếm âm tràn ngang màn hình; các nút giai đoạn quá hẹp và nhãn bị cắt.
+  - Giọng đọc dừng khi chuyển sang ứng dụng khác hoặc khóa máy.
+- **Kết quả kiểm tra:** 208 test đạt; 27 test trình duyệt của ứng dụng chính thức đạt; cả 19 bài ở 320×568, trả lời sai hai lần trước: 0 lỗi; đi lại vài bài ở 375×553, 390×844, 844×390, 1280×860: 0 lỗi. Đều là trình duyệt giả lập, chưa có máy thật.
+- **Việc tiếp theo:** chỉ sửa lỗi thật nếu tìm thấy; báo cáo cuối lúc 07:00.
+- **Vướng mắc:** như mốc 11.
+- **Chờ CEO quyết định:** xem mục cuối tệp.
+
 ## Mốc 11 – 03:56, 25/12/2026 (giờ Việt Nam)
 
 - **Commit trước mốc này:** `bd38f35`; mốc này được ghi trong commit kế tiếp.

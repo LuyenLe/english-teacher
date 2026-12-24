@@ -306,6 +306,17 @@ function Checked({ ex, round, onDone, onNext }: { ex: Exercise; round: number; o
     }
   };
   const face: Face = { ex, ans, set: (a) => { setAns(a); if (state === "wrong") setState("answer"); }, locked: solved, tried, round, solved };
+  // The feedback comes up from the bottom of the screen. On a small phone it would lie over the answers: move them above it.
+  const work = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const w = work.current;
+    const foot = w?.closest(".activity")?.querySelector(".stepfoot");
+    if (!w || !foot || (!wrong && !solved)) return;
+    const box = w.getBoundingClientRect();
+    const hidden = box.bottom - foot.getBoundingClientRect().top + 8;
+    const room = box.top - 64; // never push the top of the task under the bar with the lesson steps
+    if (hidden > 0 && room > 0) window.scrollBy?.(0, Math.min(hidden, room));
+  }, [wrong, solved]);
   const Shown = FACES[ex.interaction ?? "pick"] ?? FACES.pick;
 
   return (
@@ -313,7 +324,7 @@ function Checked({ ex, round, onDone, onNext }: { ex: Exercise; round: number; o
       <SayBar say={ex.say!} then={ex.audio!.stimulus} />
       <div className={text ? "withtext" : undefined}>
         {text && <section className="passage" aria-label={text.title}>{text.title !== text.text && <Print className="ptitle">{text.title}</Print>}<ReadingText text={text.text} /></section>}
-        <div className="work">
+        <div className="work" ref={work}>
           {ex.audio!.stimulus.length > 0 && <Speaker big ids={ex.audio!.stimulus} label={t("listen")} />}
           <AdultReads ids={ex.audio!.stimulus} />
           {Shown(face)}

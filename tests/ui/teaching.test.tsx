@@ -281,6 +281,20 @@ describe("the page for the adult", () => {
   });
 });
 
+describe("the voice and the rest of the phone", () => {
+  it("stops when the learner leaves for another app", async () => {
+    vi.spyOn(HTMLMediaElement.prototype, "play").mockResolvedValue(undefined);
+    const pause = vi.spyOn(HTMLMediaElement.prototype, "pause").mockImplementation(() => {});
+    const l = b.lessons.find((x) => x.blocks.some((k) => k.metadata.view === "listen_blend"))!;
+    await open(l, lessonSteps(b, l).findIndex((s) => s.block.metadata.view === "listen_blend"), { ...b, assets: b.assets.map((a) => ({ ...a, qa_status: "approved" as const })) });
+    pause.mockClear();
+    const hidden = vi.spyOn(document, "hidden", "get").mockReturnValue(true);
+    await act(async () => { document.dispatchEvent(new Event("visibilitychange")); });
+    expect(pause).toHaveBeenCalled();
+    hidden.mockRestore();
+  });
+});
+
 describe("a sound that fails while the lesson is open", () => {
   it("stops the word instead of skipping a sound, says so, and lets the adult read or try again", async () => {
     const l = b.lessons.find((x) => x.blocks.some((k) => k.metadata.view === "listen_blend"))!;

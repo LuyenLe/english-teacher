@@ -101,6 +101,12 @@ export function AudioProvider({ b, children }: { b: ContentBundle; children: Rea
     [urls],
   );
   useEffect(() => stop, [stop]);
+  // Another app, a locked screen: the voice stops, and the button is ready to play again on return.
+  useEffect(() => {
+    const hide = () => document.hidden && stop();
+    document.addEventListener("visibilitychange", hide);
+    return () => document.removeEventListener("visibilitychange", hide);
+  }, [stop]);
   const warm = useCallback((id: string) => void (urls.get(id) && source.openMedia?.(urls.get(id)!).catch(() => {})), [urls]);
   const api = useMemo(() => ({ has, play, stop, playing, waiting, broken, warm, auto, setAuto }), [has, play, stop, playing, waiting, broken, warm, auto]);
   return <Ctx.Provider value={api}>{children}</Ctx.Provider>;

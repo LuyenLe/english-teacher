@@ -18,6 +18,8 @@
 - `tools/draft-import/walk.mjs` does every draft lesson like a learner; new content rules in `validate.py`.
 - When the browser saves nothing (a private window, for example), the home page and the lesson cover say so before the learner starts. Opening a lesson asks the browser to keep the saved progress.
 ### Fixed
+- Smallest phones (320 px wide, or a page zoomed to 400%): the help no longer lies over the answers, the row of counting circles fits, the lesson steps are wide enough to tap.
+- The voice stops when the learner leaves for another app.
 - A resting hand on a touch screen no longer draws across the handwriting; a tile let go outside the exercise no longer sticks to the screen.
 - After redoing a skipped step from the last screen, the learner returns to the last screen.
 - The home page no longer shows the first lesson for a moment to a learner who has already started.
