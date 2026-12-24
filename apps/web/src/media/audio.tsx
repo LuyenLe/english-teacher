@@ -7,7 +7,7 @@ import { isLocalImageUri } from "../player/blocks";
 interface AudioApi {
   /** True when this build has a sound file for the slot that it may play. */
   has: (id: string) => boolean;
-  /** Plays the sounds one after another; slots without a file are skipped. */
+  /** Plays the sounds one after another. All or nothing: "s, (gap), t" would teach a wrong word, so a list with a missing file is not played. */
   play: (ids: string[], gapMs?: number) => void;
   stop: () => void;
   playing: string | null;
@@ -41,7 +41,7 @@ export function AudioProvider({ b, children }: { b: ContentBundle; children: Rea
   const play = useCallback(
     (ids: string[], gapMs = 350) => {
       const mine = ++run.current;
-      const list = ids.filter((i) => urls.get(i));
+      const list = ids.every((i) => urls.get(i)) ? ids : [];
       el.current ??= new Audio();
       const a = el.current;
       a.pause();

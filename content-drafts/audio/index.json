@@ -383,6 +383,389 @@
     "distance": 0
    }
   },
+  "AUD-PH-a": {
+   "uri": "audio/aud-ph-a.mp3",
+   "script": "Say ONLY the sound /æ/, once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
+   "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+   "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 384,
+   "sha256": "34682f9a68bc02ec0ad9c184110a9f6a08b38ee128028eda6a9b74435dba9bf5",
+   "auto_check": {
+    "passed": true,
+    "method": "sound joined to a carrier, phoneme model",
+    "heard": [
+     "bat"
+    ],
+    "score": 0.88,
+    "ms": 170,
+    "voiced_ms": 130,
+    "cut_from": "pt0.750.15"
+   }
+  },
+  "AUD-PH-b": {
+   "uri": "audio/aud-ph-b.mp3",
+   "script": "Say ONLY the sound /b/, once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
+   "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+   "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 312,
+   "sha256": "3c014a7e2acd242f58b791cd7cf1c0a2901fc80bf8cbd8769c8a3048b9d49572",
+   "auto_check": {
+    "passed": true,
+    "method": "sound alone, phoneme model",
+    "heard": [
+     "b"
+    ],
+    "score": 0.86,
+    "ms": 102,
+    "voiced_ms": 75,
+    "cut_from": "ini ɪ 1.0 af_heart 100"
+   }
+  },
+  "AUD-PH-d": {
+   "uri": "audio/aud-ph-d.mp3",
+   "script": "Say ONLY the sound /d/, once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
+   "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+   "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 384,
+   "sha256": "f40efec3e0620f1c9dabaaaa2dbfbe3f47e99d561ca3ac62e2cf66889d17fe7e",
+   "auto_check": {
+    "passed": true,
+    "method": "sound alone, phoneme model",
+    "heard": [
+     "d"
+    ],
+    "score": 0.96,
+    "ms": 183,
+    "voiced_ms": 15,
+    "cut_from": "fin ɛ 0.6 af_heart b4"
+   }
+  },
+  "AUD-PH-g": {
+   "uri": "audio/aud-ph-g.mp3",
+   "script": "Say ONLY the sound /ɡ/, once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
+   "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+   "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 408,
+   "sha256": "b8e8bddcad0deb281e7c37a44210f4db7fa385077ec4f93f6c5045fee12b9ce9",
+   "auto_check": {
+    "passed": true,
+    "method": "sound alone, phoneme model",
+    "heard": [
+     "ɡ"
+    ],
+    "score": 0.93,
+    "ms": 198,
+    "voiced_ms": 95,
+    "cut_from": "fin ɛ 0.6 af_heart b4"
+   }
+  },
+  "AUD-PH-j": {
+   "uri": "audio/aud-ph-j.mp3",
+   "script": "Say ONLY the sound /dʒ/, once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
+   "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+   "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 312,
+   "sha256": "56a2cde0ddb4d5eb51cd997dc556014a61e11c46cc7ce849ed853f147682ec35",
+   "auto_check": {
+    "passed": true,
+    "method": "sound alone, phoneme model",
+    "heard": [
+     "dʒ"
+    ],
+    "score": 0.89,
+    "ms": 102,
+    "voiced_ms": 45,
+    "cut_from": "ini ʌ 0.8 af_heart 100"
+   }
+  },
+  "AUD-PH-k": {
+   "uri": "audio/aud-ph-k.mp3",
+   "script": "Say ONLY the sound /k/, once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
+   "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+   "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 288,
+   "sha256": "b9a39e410ced2ed4d32e81f0ad651ced687a81a9078755e818d28b547a87f09c",
+   "auto_check": {
+    "passed": true,
+    "method": "sound alone, phoneme model",
+    "heard": [
+     "k"
+    ],
+    "score": 0.87,
+    "ms": 88,
+    "voiced_ms": 0,
+    "cut_from": "fin ɪ 0.8 af_heart"
+   }
+  },
+  "AUD-PH-l": {
+   "uri": "audio/aud-ph-l.mp3",
+   "script": "Say ONLY the sound /l/, once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
+   "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+   "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 408,
+   "sha256": "e3d2665ff228853269da5e51ef463c684bb9b78a2e1560596b1be4b23637ed34",
+   "auto_check": {
+    "passed": true,
+    "method": "sound joined to a carrier, phoneme model",
+    "heard": [
+     "lʔaːd",
+     "lajaːd"
+    ],
+    "score": 0.0,
+    "ms": 200,
+    "voiced_ms": 145,
+    "cut_from": "ini ɪt0.8-0"
+   }
+  },
+  "AUD-PH-o": {
+   "uri": "audio/aud-ph-o.mp3",
+   "script": "Say ONLY the sound /ɑ/, once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
+   "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+   "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 456,
+   "sha256": "85aab9bacbe45171e9b27b1d455ca517a41b167cea43f5a74c9d6a0a39046882",
+   "auto_check": {
+    "passed": true,
+    "method": "sound joined to a carrier, phoneme model",
+    "heard": [
+     "pɑːt"
+    ],
+    "score": 0.7,
+    "ms": 239,
+    "voiced_ms": 110,
+    "cut_from": "pt0.60.15"
+   }
+  },
+  "AUD-PH-p": {
+   "uri": "audio/aud-ph-p.mp3",
+   "script": "Say ONLY the sound /p/, once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
+   "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+   "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 288,
+   "sha256": "6efae3ddd542650a933f2bb492ff31152be4095b33a3ee92896893939c1f1a74",
+   "auto_check": {
+    "passed": true,
+    "method": "sound joined to a carrier, phoneme model",
+    "heard": [
+     "paːd",
+     "pajɛd"
+    ],
+    "score": 0.42,
+    "ms": 98,
+    "voiced_ms": 15,
+    "cut_from": "fin æ0.8"
+   }
+  },
+  "AUD-PH-r": {
+   "uri": "audio/aud-ph-r.mp3",
+   "script": "Say ONLY the sound /r/, once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
+   "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+   "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 384,
+   "sha256": "28a456992d84d7d5d3bdc37bf726116fdb765388d9650bbdc6bb583bea50e86a",
+   "auto_check": {
+    "passed": true,
+    "method": "sound joined to a carrier, phoneme model",
+    "heard": [
+     "ɹaːd",
+     "ɹajaːd"
+    ],
+    "score": 0.45,
+    "ms": 180,
+    "voiced_ms": 120,
+    "cut_from": "ini ɪt0.8-480"
+   }
+  },
+  "AUD-PH-s": {
+   "uri": "audio/aud-ph-s.mp3",
+   "script": "Say ONLY the sound /s/, once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
+   "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+   "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 408,
+   "sha256": "1d7f5e0b903f904ca99892d1620841bdb1161874a91f302f14f538ccf8d8f4c8",
+   "auto_check": {
+    "passed": true,
+    "method": "sound alone, phoneme model",
+    "heard": [
+     "s"
+    ],
+    "score": 0.82,
+    "ms": 208,
+    "voiced_ms": 0,
+    "cut_from": "fin ɪ 0.6 af_bella"
+   }
+  },
+  "AUD-PH-sh": {
+   "uri": "audio/aud-ph-sh.mp3",
+   "script": "Say ONLY the sound /ʃ/, once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
+   "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+   "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 384,
+   "sha256": "d97c755c314e7dfc5be60c52e621e6846714990be650851a31ac1520bf85463d",
+   "auto_check": {
+    "passed": true,
+    "method": "sound alone, phoneme model",
+    "heard": [
+     "ʃ"
+    ],
+    "score": 0.92,
+    "ms": 233,
+    "voiced_ms": 0,
+    "cut_from": "fin ɪ 0.6 af_bella"
+   }
+  },
+  "AUD-PH-t": {
+   "uri": "audio/aud-ph-t.mp3",
+   "script": "Say ONLY the sound /t/, once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
+   "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+   "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 336,
+   "sha256": "9d55935b7a0f349634727ce63dd7f8c3130ad091de34f9e939999634acc4ff7d",
+   "auto_check": {
+    "passed": true,
+    "method": "sound alone, phoneme model",
+    "heard": [
+     "t"
+    ],
+    "score": 0.83,
+    "ms": 138,
+    "voiced_ms": 0,
+    "cut_from": "fin ɪ 0.8 af_heart"
+   }
+  },
+  "AUD-PH-v": {
+   "uri": "audio/aud-ph-v.mp3",
+   "script": "Say ONLY the sound /v/, once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
+   "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+   "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 384,
+   "sha256": "90292e0a3ae710b6f6215131190859f3c890915b226268e627c3ebbe28f31d5d",
+   "auto_check": {
+    "passed": true,
+    "method": "sound joined to a carrier, phoneme model",
+    "heard": [
+     "vaːd",
+     "vɛɛd"
+    ],
+    "score": 0.49,
+    "ms": 165,
+    "voiced_ms": 140,
+    "cut_from": "ini æt0.8-0"
+   }
+  },
+  "AUD-PH-w": {
+   "uri": "audio/aud-ph-w.mp3",
+   "script": "Say ONLY the sound /w/, once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
+   "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+   "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 288,
+   "sha256": "ab115f194c702789c39962e5299a1e1bbda435b5e46576ea6b47e0f8e9d26e40",
+   "auto_check": {
+    "passed": true,
+    "method": "sound alone, phoneme model",
+    "heard": [
+     "w"
+    ],
+    "score": 0.85,
+    "ms": 92,
+    "voiced_ms": 75,
+    "cut_from": "ini ɪt 1.0 af_heart 90"
+   }
+  },
+  "AUD-PH-x": {
+   "uri": "audio/aud-ph-x.mp3",
+   "script": "Say ONLY the sound /ks/, once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
+   "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+   "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 480,
+   "sha256": "e3c11ae30ee4b9b0a3fc25954724fcdbec5ace87710700f2d0487bb0d9023ac1",
+   "auto_check": {
+    "passed": true,
+    "method": "sound alone, phoneme model",
+    "heard": [
+     "k",
+     "s"
+    ],
+    "score": 0.87,
+    "ms": 283,
+    "voiced_ms": 0,
+    "cut_from": "fin bɑ 0.6 af_heart"
+   }
+  },
+  "AUD-PH-y": {
+   "uri": "audio/aud-ph-y.mp3",
+   "script": "Say ONLY the sound /j/, once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
+   "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+   "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 384,
+   "sha256": "a49dbe4115028cf17c9808a4daaee9d29e91ac01fae45d6a26f0a124c680bb64",
+   "auto_check": {
+    "passed": true,
+    "method": "sound alone, phoneme model",
+    "heard": [
+     "j"
+    ],
+    "score": 0.82,
+    "ms": 172,
+    "voiced_ms": 155,
+    "cut_from": "ini ɪt 1.0 af_bella 170"
+   }
+  },
+  "AUD-PH-z": {
+   "uri": "audio/aud-ph-z.mp3",
+   "script": "Say ONLY the sound /z/, once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
+   "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+   "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 552,
+   "sha256": "87c0daf25c9b9fef3e15c2a451e1cde5c4abdd9beb492fa3b4a10bb76c07f8fa",
+   "auto_check": {
+    "passed": true,
+    "method": "sound alone, phoneme model",
+    "heard": [
+     "z"
+    ],
+    "score": 0.89,
+    "ms": 348,
+    "voiced_ms": 250,
+    "cut_from": "zːæt 0.6 af_heart 0.75"
+   }
+  },
   "AUD-PS-L01-01": {
    "uri": "audio/aud-ps-l01-01.mp3",
    "script": "Narrate the whole passage at a slow, clear pace: \"Pat sat.\"",

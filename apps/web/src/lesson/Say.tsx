@@ -12,7 +12,8 @@ export function SayBar({ say, then = [], as: H = "h1" }: { say: SayLine; then?: 
   const t = useL();
   const { locale } = useI18n();
   const audio = useAudio();
-  const ids = [say.audio, ...then];
+  // The instruction and what it points to are two lists: one can be heard without the other.
+  const ids = [[say.audio], then].filter((x) => x.every(audio.has)).flat();
   const key = ids.join();
   useEffect(() => {
     if (audio.auto) audio.play(ids);
@@ -31,19 +32,19 @@ export function SayBar({ say, then = [], as: H = "h1" }: { say: SayLine; then?: 
   );
 }
 
-/** For sounds without a file: the adult opens the line and reads it aloud. It starts closed because it can hold the answer. */
+/** For sounds without a file: the adult opens the lines and reads ALL of them, in order, so that a word is never half machine, half person. It starts closed because it can hold the answer. */
 export function AdultReads({ ids }: { ids: string[] }) {
   const t = useL();
   const { locale } = useI18n();
   const b = useBundle();
   const audio = useAudio();
   const [open, setOpen] = useState(false);
-  const missing = [...new Set(ids)].filter((i) => !audio.has(i) && b.read_aloud?.[i]);
-  if (!missing.length) return null;
+  const lines = ids.every(audio.has) ? [] : ids.filter((i) => b.read_aloud?.[i]);
+  if (!lines.length) return null;
   return (
     <div className="adultreads" data-testid="adult-reads">
       <p>{t("noAudio")} <button type="button" className="ghostbtn" aria-expanded={open} onClick={() => setOpen(!open)}>{t(open ? "hideLine" : "showLine")}</button></p>
-      {open && <ul>{missing.map((i) => <li key={i}>{b.read_aloud![i][locale]}</li>)}</ul>}
+      {open && <ul>{lines.map((i, n) => <li key={n}>{b.read_aloud![i][locale]}</li>)}</ul>}
     </div>
   );
 }

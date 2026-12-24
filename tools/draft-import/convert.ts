@@ -52,14 +52,14 @@ const BLOCK_TYPE: Record<string, string> = {
   summary: "summary_next",
 };
 
-/** What an adult says when a sound has no file yet. */
+/** What an adult says when a sound has no file. Kept for every sound: if one sound of a word is missing, the adult reads the whole word. */
 function readAloud(assets: Raw[], lessons: Raw[]) {
   const keyword = new Map<string, Raw>();
   for (const l of lessons)
     for (const b of l.blocks) if (b.metadata.view === "sound" && !keyword.has(b.metadata.play[0])) keyword.set(b.metadata.play[0], b.metadata);
   const out: Record<string, { en: string; vi: string }> = {};
   for (const a of assets) {
-    if (a.asset_type !== "audio" || a.uri || a.x_kind === "instruction") continue;
+    if (a.asset_type !== "audio" || a.x_kind === "instruction") continue;
     if (a.x_kind === "phoneme") {
       const k = keyword.get(a.asset_id);
       if (!k) throw new Error(`no keyword for the sound ${a.asset_id}`);

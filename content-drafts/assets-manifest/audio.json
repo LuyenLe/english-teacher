@@ -699,15 +699,15 @@
     {
       "asset_id": "AUD-PH-a",
       "asset_type": "audio",
-      "uri": null,
-      "mime_type": null,
+      "uri": "audio/aud-ph-a.mp3",
+      "mime_type": "audio/mpeg",
       "locale": "en-US",
       "target": "/æ/",
-      "source": null,
-      "creator": null,
-      "license": null,
-      "version": "0.0.0-missing",
-      "qa_status": "MISSING",
+      "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+      "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+      "license": "Apache-2.0 (model and voice)",
+      "version": "0.1.0-draft",
+      "qa_status": "DRAFT",
       "transcript_match": null,
       "x_kind": "phoneme",
       "x_script_or_description": "Say ONLY the sound /æ/, once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
@@ -721,20 +721,31 @@
         "L01-06",
         "L01-07",
         "L02-02"
-      ]
+      ],
+      "x_auto_check": {
+        "passed": true,
+        "method": "sound joined to a carrier, phoneme model",
+        "heard": [
+          "bat"
+        ],
+        "score": 0.88,
+        "ms": 170,
+        "voiced_ms": 130,
+        "cut_from": "pt0.750.15"
+      }
     },
     {
       "asset_id": "AUD-PH-b",
       "asset_type": "audio",
-      "uri": null,
-      "mime_type": null,
+      "uri": "audio/aud-ph-b.mp3",
+      "mime_type": "audio/mpeg",
       "locale": "en-US",
       "target": "/b/",
-      "source": null,
-      "creator": null,
-      "license": null,
-      "version": "0.0.0-missing",
-      "qa_status": "MISSING",
+      "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+      "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+      "license": "Apache-2.0 (model and voice)",
+      "version": "0.1.0-draft",
+      "qa_status": "DRAFT",
       "transcript_match": null,
       "x_kind": "phoneme",
       "x_script_or_description": "Say ONLY the sound /b/, once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
@@ -743,7 +754,18 @@
         "L01-05",
         "L01-07",
         "L02-02"
-      ]
+      ],
+      "x_auto_check": {
+        "passed": true,
+        "method": "sound alone, phoneme model",
+        "heard": [
+          "b"
+        ],
+        "score": 0.86,
+        "ms": 102,
+        "voiced_ms": 75,
+        "cut_from": "ini ɪ 1.0 af_heart 100"
+      }
     },
     {
       "asset_id": "AUD-PH-ch",
@@ -768,15 +790,15 @@
     {
       "asset_id": "AUD-PH-d",
       "asset_type": "audio",
-      "uri": null,
-      "mime_type": null,
+      "uri": "audio/aud-ph-d.mp3",
+      "mime_type": "audio/mpeg",
       "locale": "en-US",
       "target": "/d/",
-      "source": null,
-      "creator": null,
-      "license": null,
-      "version": "0.0.0-missing",
-      "qa_status": "MISSING",
+      "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+      "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+      "license": "Apache-2.0 (model and voice)",
+      "version": "0.1.0-draft",
+      "qa_status": "DRAFT",
       "transcript_match": null,
       "x_kind": "phoneme",
       "x_script_or_description": "Say ONLY the sound /d/, once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
@@ -787,7 +809,18 @@
         "L01-04",
         "L02-01",
         "L02-02"
-      ]
+      ],
+      "x_auto_check": {
+        "passed": true,
+        "method": "sound alone, phoneme model",
+        "heard": [
+          "d"
+        ],
+        "score": 0.96,
+        "ms": 183,
+        "voiced_ms": 15,
+        "cut_from": "fin ɛ 0.6 af_heart b4"
+      }
     },
     {
       "asset_id": "AUD-PH-e",
@@ -839,15 +872,15 @@
     {
       "asset_id": "AUD-PH-g",
       "asset_type": "audio",
-      "uri": null,
-      "mime_type": null,
+      "uri": "audio/aud-ph-g.mp3",
+      "mime_type": "audio/mpeg",
       "locale": "en-US",
       "target": "/ɡ/",
-      "source": null,
-      "creator": null,
-      "license": null,
-      "version": "0.0.0-missing",
-      "qa_status": "MISSING",
+      "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+      "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+      "license": "Apache-2.0 (model and voice)",
+      "version": "0.1.0-draft",
+      "qa_status": "DRAFT",
       "transcript_match": null,
       "x_kind": "phoneme",
       "x_script_or_description": "Say ONLY the sound /ɡ/, once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
@@ -856,7 +889,18 @@
         "L01-03",
         "L01-04",
         "L01-05"
-      ]
+      ],
+      "x_auto_check": {
+        "passed": true,
+        "method": "sound alone, phoneme model",
+        "heard": [
+          "ɡ"
+        ],
+        "score": 0.93,
+        "ms": 198,
+        "voiced_ms": 95,
+        "cut_from": "fin ɛ 0.6 af_heart b4"
+      }
     },
     {
       "asset_id": "AUD-PH-h",
@@ -908,35 +952,46 @@
     {
       "asset_id": "AUD-PH-j",
       "asset_type": "audio",
-      "uri": null,
-      "mime_type": null,
+      "uri": "audio/aud-ph-j.mp3",
+      "mime_type": "audio/mpeg",
       "locale": "en-US",
       "target": "/dʒ/",
-      "source": null,
-      "creator": null,
-      "license": null,
-      "version": "0.0.0-missing",
-      "qa_status": "MISSING",
+      "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+      "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+      "license": "Apache-2.0 (model and voice)",
+      "version": "0.1.0-draft",
+      "qa_status": "DRAFT",
       "transcript_match": null,
       "x_kind": "phoneme",
       "x_script_or_description": "Say ONLY the sound /dʒ/, once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
       "x_notes": "Pure phoneme, en-US, one speaker.",
       "x_used_by": [
         "L01-05"
-      ]
+      ],
+      "x_auto_check": {
+        "passed": true,
+        "method": "sound alone, phoneme model",
+        "heard": [
+          "dʒ"
+        ],
+        "score": 0.89,
+        "ms": 102,
+        "voiced_ms": 45,
+        "cut_from": "ini ʌ 0.8 af_heart 100"
+      }
     },
     {
       "asset_id": "AUD-PH-k",
       "asset_type": "audio",
-      "uri": null,
-      "mime_type": null,
+      "uri": "audio/aud-ph-k.mp3",
+      "mime_type": "audio/mpeg",
       "locale": "en-US",
       "target": "/k/",
-      "source": null,
-      "creator": null,
-      "license": null,
-      "version": "0.0.0-missing",
-      "qa_status": "MISSING",
+      "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+      "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+      "license": "Apache-2.0 (model and voice)",
+      "version": "0.1.0-draft",
+      "qa_status": "DRAFT",
       "transcript_match": null,
       "x_kind": "phoneme",
       "x_script_or_description": "Say ONLY the sound /k/, once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
@@ -944,20 +999,31 @@
       "x_used_by": [
         "L01-03",
         "L02-02"
-      ]
+      ],
+      "x_auto_check": {
+        "passed": true,
+        "method": "sound alone, phoneme model",
+        "heard": [
+          "k"
+        ],
+        "score": 0.87,
+        "ms": 88,
+        "voiced_ms": 0,
+        "cut_from": "fin ɪ 0.8 af_heart"
+      }
     },
     {
       "asset_id": "AUD-PH-l",
       "asset_type": "audio",
-      "uri": null,
-      "mime_type": null,
+      "uri": "audio/aud-ph-l.mp3",
+      "mime_type": "audio/mpeg",
       "locale": "en-US",
       "target": "/l/",
-      "source": null,
-      "creator": null,
-      "license": null,
-      "version": "0.0.0-missing",
-      "qa_status": "MISSING",
+      "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+      "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+      "license": "Apache-2.0 (model and voice)",
+      "version": "0.1.0-draft",
+      "qa_status": "DRAFT",
       "transcript_match": null,
       "x_kind": "phoneme",
       "x_script_or_description": "Say ONLY the sound /l/, once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
@@ -966,7 +1032,19 @@
         "L01-05",
         "L01-06",
         "L02-02"
-      ]
+      ],
+      "x_auto_check": {
+        "passed": true,
+        "method": "sound joined to a carrier, phoneme model",
+        "heard": [
+          "lʔaːd",
+          "lajaːd"
+        ],
+        "score": 0.0,
+        "ms": 200,
+        "voiced_ms": 145,
+        "cut_from": "ini ɪt0.8-0"
+      }
     },
     {
       "asset_id": "AUD-PH-m",
@@ -1019,15 +1097,15 @@
     {
       "asset_id": "AUD-PH-o",
       "asset_type": "audio",
-      "uri": null,
-      "mime_type": null,
+      "uri": "audio/aud-ph-o.mp3",
+      "mime_type": "audio/mpeg",
       "locale": "en-US",
       "target": "/ɑ/",
-      "source": null,
-      "creator": null,
-      "license": null,
-      "version": "0.0.0-missing",
-      "qa_status": "MISSING",
+      "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+      "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+      "license": "Apache-2.0 (model and voice)",
+      "version": "0.1.0-draft",
+      "qa_status": "DRAFT",
       "transcript_match": null,
       "x_kind": "phoneme",
       "x_script_or_description": "Say ONLY the sound /ɑ/, once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
@@ -1037,20 +1115,31 @@
         "L01-06",
         "L02-01",
         "L02-02"
-      ]
+      ],
+      "x_auto_check": {
+        "passed": true,
+        "method": "sound joined to a carrier, phoneme model",
+        "heard": [
+          "pɑːt"
+        ],
+        "score": 0.7,
+        "ms": 239,
+        "voiced_ms": 110,
+        "cut_from": "pt0.60.15"
+      }
     },
     {
       "asset_id": "AUD-PH-p",
       "asset_type": "audio",
-      "uri": null,
-      "mime_type": null,
+      "uri": "audio/aud-ph-p.mp3",
+      "mime_type": "audio/mpeg",
       "locale": "en-US",
       "target": "/p/",
-      "source": null,
-      "creator": null,
-      "license": null,
-      "version": "0.0.0-missing",
-      "qa_status": "MISSING",
+      "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+      "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+      "license": "Apache-2.0 (model and voice)",
+      "version": "0.1.0-draft",
+      "qa_status": "DRAFT",
       "transcript_match": null,
       "x_kind": "phoneme",
       "x_script_or_description": "Say ONLY the sound /p/, once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
@@ -1062,40 +1151,64 @@
         "L01-05",
         "L01-06",
         "L02-01"
-      ]
+      ],
+      "x_auto_check": {
+        "passed": true,
+        "method": "sound joined to a carrier, phoneme model",
+        "heard": [
+          "paːd",
+          "pajɛd"
+        ],
+        "score": 0.42,
+        "ms": 98,
+        "voiced_ms": 15,
+        "cut_from": "fin æ0.8"
+      }
     },
     {
       "asset_id": "AUD-PH-r",
       "asset_type": "audio",
-      "uri": null,
-      "mime_type": null,
+      "uri": "audio/aud-ph-r.mp3",
+      "mime_type": "audio/mpeg",
       "locale": "en-US",
       "target": "/r/",
-      "source": null,
-      "creator": null,
-      "license": null,
-      "version": "0.0.0-missing",
-      "qa_status": "MISSING",
+      "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+      "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+      "license": "Apache-2.0 (model and voice)",
+      "version": "0.1.0-draft",
+      "qa_status": "DRAFT",
       "transcript_match": null,
       "x_kind": "phoneme",
       "x_script_or_description": "Say ONLY the sound /r/, once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
       "x_notes": "Pure phoneme, en-US, one speaker.",
       "x_used_by": [
         "L01-04"
-      ]
+      ],
+      "x_auto_check": {
+        "passed": true,
+        "method": "sound joined to a carrier, phoneme model",
+        "heard": [
+          "ɹaːd",
+          "ɹajaːd"
+        ],
+        "score": 0.45,
+        "ms": 180,
+        "voiced_ms": 120,
+        "cut_from": "ini ɪt0.8-480"
+      }
     },
     {
       "asset_id": "AUD-PH-s",
       "asset_type": "audio",
-      "uri": null,
-      "mime_type": null,
+      "uri": "audio/aud-ph-s.mp3",
+      "mime_type": "audio/mpeg",
       "locale": "en-US",
       "target": "/s/",
-      "source": null,
-      "creator": null,
-      "license": null,
-      "version": "0.0.0-missing",
-      "qa_status": "MISSING",
+      "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+      "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+      "license": "Apache-2.0 (model and voice)",
+      "version": "0.1.0-draft",
+      "qa_status": "DRAFT",
       "transcript_match": null,
       "x_kind": "phoneme",
       "x_script_or_description": "Say ONLY the sound /s/, once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
@@ -1107,40 +1220,62 @@
         "L01-06",
         "L01-07",
         "L02-02"
-      ]
+      ],
+      "x_auto_check": {
+        "passed": true,
+        "method": "sound alone, phoneme model",
+        "heard": [
+          "s"
+        ],
+        "score": 0.82,
+        "ms": 208,
+        "voiced_ms": 0,
+        "cut_from": "fin ɪ 0.6 af_bella"
+      }
     },
     {
       "asset_id": "AUD-PH-sh",
       "asset_type": "audio",
-      "uri": null,
-      "mime_type": null,
+      "uri": "audio/aud-ph-sh.mp3",
+      "mime_type": "audio/mpeg",
       "locale": "en-US",
       "target": "/ʃ/",
-      "source": null,
-      "creator": null,
-      "license": null,
-      "version": "0.0.0-missing",
-      "qa_status": "MISSING",
+      "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+      "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+      "license": "Apache-2.0 (model and voice)",
+      "version": "0.1.0-draft",
+      "qa_status": "DRAFT",
       "transcript_match": null,
       "x_kind": "phoneme",
       "x_script_or_description": "Say ONLY the sound /ʃ/, once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
       "x_notes": "Pure phoneme, en-US, one speaker.",
       "x_used_by": [
         "L02-01"
-      ]
+      ],
+      "x_auto_check": {
+        "passed": true,
+        "method": "sound alone, phoneme model",
+        "heard": [
+          "ʃ"
+        ],
+        "score": 0.92,
+        "ms": 233,
+        "voiced_ms": 0,
+        "cut_from": "fin ɪ 0.6 af_bella"
+      }
     },
     {
       "asset_id": "AUD-PH-t",
       "asset_type": "audio",
-      "uri": null,
-      "mime_type": null,
+      "uri": "audio/aud-ph-t.mp3",
+      "mime_type": "audio/mpeg",
       "locale": "en-US",
       "target": "/t/",
-      "source": null,
-      "creator": null,
-      "license": null,
-      "version": "0.0.0-missing",
-      "qa_status": "MISSING",
+      "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+      "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+      "license": "Apache-2.0 (model and voice)",
+      "version": "0.1.0-draft",
+      "qa_status": "DRAFT",
       "transcript_match": null,
       "x_kind": "phoneme",
       "x_script_or_description": "Say ONLY the sound /t/, once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
@@ -1152,7 +1287,18 @@
         "L01-04",
         "L01-05",
         "L01-06"
-      ]
+      ],
+      "x_auto_check": {
+        "passed": true,
+        "method": "sound alone, phoneme model",
+        "heard": [
+          "t"
+        ],
+        "score": 0.83,
+        "ms": 138,
+        "voiced_ms": 0,
+        "cut_from": "fin ɪ 0.8 af_heart"
+      }
     },
     {
       "asset_id": "AUD-PH-u",
@@ -1181,55 +1327,78 @@
     {
       "asset_id": "AUD-PH-v",
       "asset_type": "audio",
-      "uri": null,
-      "mime_type": null,
+      "uri": "audio/aud-ph-v.mp3",
+      "mime_type": "audio/mpeg",
       "locale": "en-US",
       "target": "/v/",
-      "source": null,
-      "creator": null,
-      "license": null,
-      "version": "0.0.0-missing",
-      "qa_status": "MISSING",
+      "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+      "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+      "license": "Apache-2.0 (model and voice)",
+      "version": "0.1.0-draft",
+      "qa_status": "DRAFT",
       "transcript_match": null,
       "x_kind": "phoneme",
       "x_script_or_description": "Say ONLY the sound /v/, once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
       "x_notes": "Pure phoneme, en-US, one speaker.",
       "x_used_by": [
         "L01-06"
-      ]
+      ],
+      "x_auto_check": {
+        "passed": true,
+        "method": "sound joined to a carrier, phoneme model",
+        "heard": [
+          "vaːd",
+          "vɛɛd"
+        ],
+        "score": 0.49,
+        "ms": 165,
+        "voiced_ms": 140,
+        "cut_from": "ini æt0.8-0"
+      }
     },
     {
       "asset_id": "AUD-PH-w",
       "asset_type": "audio",
-      "uri": null,
-      "mime_type": null,
+      "uri": "audio/aud-ph-w.mp3",
+      "mime_type": "audio/mpeg",
       "locale": "en-US",
       "target": "/w/",
-      "source": null,
-      "creator": null,
-      "license": null,
-      "version": "0.0.0-missing",
-      "qa_status": "MISSING",
+      "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+      "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+      "license": "Apache-2.0 (model and voice)",
+      "version": "0.1.0-draft",
+      "qa_status": "DRAFT",
       "transcript_match": null,
       "x_kind": "phoneme",
       "x_script_or_description": "Say ONLY the sound /w/, once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
       "x_notes": "Pure phoneme, en-US, one speaker.",
       "x_used_by": [
         "L01-06"
-      ]
+      ],
+      "x_auto_check": {
+        "passed": true,
+        "method": "sound alone, phoneme model",
+        "heard": [
+          "w"
+        ],
+        "score": 0.85,
+        "ms": 92,
+        "voiced_ms": 75,
+        "cut_from": "ini ɪt 1.0 af_heart 90"
+      }
     },
     {
       "asset_id": "AUD-PH-x",
       "asset_type": "audio",
-      "uri": null,
-      "mime_type": null,
+      "uri": "audio/aud-ph-x.mp3",
+      "mime_type": "audio/mpeg",
       "locale": "en-US",
       "target": "/ks/",
-      "source": null,
-      "creator": null,
-      "license": null,
-      "version": "0.0.0-missing",
-      "qa_status": "MISSING",
+      "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+      "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+      "license": "Apache-2.0 (model and voice)",
+      "version": "0.1.0-draft",
+      "qa_status": "DRAFT",
       "transcript_match": null,
       "x_kind": "phoneme",
       "x_script_or_description": "Say ONLY the sound /ks/, once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
@@ -1237,20 +1406,32 @@
       "x_used_by": [
         "L01-06",
         "L02-01"
-      ]
+      ],
+      "x_auto_check": {
+        "passed": true,
+        "method": "sound alone, phoneme model",
+        "heard": [
+          "k",
+          "s"
+        ],
+        "score": 0.87,
+        "ms": 283,
+        "voiced_ms": 0,
+        "cut_from": "fin bɑ 0.6 af_heart"
+      }
     },
     {
       "asset_id": "AUD-PH-y",
       "asset_type": "audio",
-      "uri": null,
-      "mime_type": null,
+      "uri": "audio/aud-ph-y.mp3",
+      "mime_type": "audio/mpeg",
       "locale": "en-US",
       "target": "/j/",
-      "source": null,
-      "creator": null,
-      "license": null,
-      "version": "0.0.0-missing",
-      "qa_status": "MISSING",
+      "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+      "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+      "license": "Apache-2.0 (model and voice)",
+      "version": "0.1.0-draft",
+      "qa_status": "DRAFT",
       "transcript_match": null,
       "x_kind": "phoneme",
       "x_script_or_description": "Say ONLY the sound /j/, once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
@@ -1258,20 +1439,31 @@
       "x_used_by": [
         "L01-06",
         "L01-07"
-      ]
+      ],
+      "x_auto_check": {
+        "passed": true,
+        "method": "sound alone, phoneme model",
+        "heard": [
+          "j"
+        ],
+        "score": 0.82,
+        "ms": 172,
+        "voiced_ms": 155,
+        "cut_from": "ini ɪt 1.0 af_bella 170"
+      }
     },
     {
       "asset_id": "AUD-PH-z",
       "asset_type": "audio",
-      "uri": null,
-      "mime_type": null,
+      "uri": "audio/aud-ph-z.mp3",
+      "mime_type": "audio/mpeg",
       "locale": "en-US",
       "target": "/z/",
-      "source": null,
-      "creator": null,
-      "license": null,
-      "version": "0.0.0-missing",
-      "qa_status": "MISSING",
+      "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+      "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+      "license": "Apache-2.0 (model and voice)",
+      "version": "0.1.0-draft",
+      "qa_status": "DRAFT",
       "transcript_match": null,
       "x_kind": "phoneme",
       "x_script_or_description": "Say ONLY the sound /z/, once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
@@ -1280,7 +1472,18 @@
         "L01-06",
         "L01-07",
         "L02-02"
-      ]
+      ],
+      "x_auto_check": {
+        "passed": true,
+        "method": "sound alone, phoneme model",
+        "heard": [
+          "z"
+        ],
+        "score": 0.89,
+        "ms": 348,
+        "voiced_ms": 250,
+        "cut_from": "zːæt 0.6 af_heart 0.75"
+      }
     },
     {
       "asset_id": "AUD-PS-L01-01",

@@ -274,7 +274,7 @@ function Checked({ ex, round, onDone, onNext }: { ex: Exercise; round: number; o
     } else {
       setState("wrong");
       if (typeof ans === "string" && ex.options) setAns("");
-      if (hintAllowed && ex.audio?.hint) audio.play([ex.audio.hint, ...ex.audio.stimulus]);
+      if (hintAllowed && ex.audio?.hint) audio.play([ex.audio.hint, ...(ex.audio.stimulus.every(audio.has) ? ex.audio.stimulus : [])]);
     }
   };
   const face: Face = { ex, ans, set: (a) => { setAns(a); if (state === "wrong") setState("answer"); }, locked: solved, tried, round, solved };

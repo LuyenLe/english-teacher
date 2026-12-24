@@ -98,14 +98,13 @@ describe("draft import: nothing is lost, nothing leaks", () => {
     for (const b of parsed.lessons.flatMap((l) => l.blocks)) if (b.type !== "exercise") expect((b.metadata.say as any)?.vi, b.block_id).toBeTruthy();
   });
 
-  it("every sound has a file or a line that tells the adult what to say", () => {
-    const files = new Set(parsed.assets.map((a) => a.asset_id));
+  it("every sound has a line that tells the adult what to say, also when a file exists", () => {
     const need = [
       ...parsed.exercises.flatMap((e) => [...e.audio!.stimulus, ...(e.dictation ?? []).map((d) => d.audio)]),
       ...parsed.lessons.flatMap((l) => l.blocks.flatMap((b) => (b.metadata.play as string[] | undefined) ?? [])),
       ...Object.values(parsed.lexicon!).flatMap((x) => x.map((s) => s.audio)),
     ];
-    expect([...new Set(need)].filter((a) => !files.has(a) && !parsed.read_aloud![a])).toEqual([]);
+    expect([...new Set(need)].filter((a) => !parsed.read_aloud![a])).toEqual([]);
   });
 
   it("is not a multiple-choice app: every phonics lesson asks for building, spelling and handwriting", () => {

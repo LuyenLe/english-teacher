@@ -637,8 +637,8 @@
   "x_remediation_recommendation": "Wrong on sound-letter items: repeat the new-code blocks. Wrong on reading words: replay the blending audio and repeat the worked example.",
   "x_known_gaps": [
     "Passage naturalness limited by the code set (needs human judgement).",
-    "Missing files: 10 audio, 5 image.",
-    "14 of 22 listening exercises need an adult to read aloud because the sound file is missing.",
+    "Missing files: 5 audio, 5 image.",
+    "10 of 22 listening exercises need an adult to read aloud because the sound file is missing.",
     "Every sound file that exists is a DRAFT machine voice; no person has listened to and approved it."
   ],
   "x_gpc_scope": {

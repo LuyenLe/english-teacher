@@ -13,7 +13,7 @@ export const Print = ({ children, className = "" }: { children: ReactNode; class
 
 export function Speaker({ ids, label, big = false }: { ids: string[]; label: string; big?: boolean }) {
   const audio = useAudio();
-  if (!ids.some(audio.has)) return null;
+  if (!ids.length || !ids.every(audio.has)) return null;
   const on = audio.playing !== null && ids.includes(audio.playing);
   return (
     <button type="button" className={`speaker${big ? " big" : ""}${on ? " on" : ""}`} onClick={() => (on ? audio.stop() : audio.play(ids))}>

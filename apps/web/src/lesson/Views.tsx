@@ -189,14 +189,14 @@ function LetterNames({ m }: V) {
       <ul className={`alphabet${m.ordered ? " ordered" : ""}`}>
         {m.letters!.map((l) => (
           <li key={l}>
-            <button type="button" aria-label={`${upper(l)} ${l}`} className={`${on === l ? "on" : ""}${audio.has(`aud-ln-${l}`) ? "" : " silent"}`} onClick={() => { setOn(l); audio.play([`aud-ln-${l}`]); }}>
-              <Print>{upper(l)}</Print><Print>{l}</Print>
+            <button type="button" className={`${on === l ? "on" : ""}${audio.has(`aud-ln-${l}`) ? "" : " silent"}`} onClick={() => { setOn(l); audio.play([`aud-ln-${l}`]); }}>
+              <Print>{upper(l)}</Print>{" "}<Print>{l}</Print>
             </button>
           </li>
         ))}
       </ul>
       {m.ordered && <Speaker ids={missing} label={t("listen")} />}
-      {on ? <AdultReads key={on} ids={[`aud-ln-${on}`]} /> : <AdultReads ids={missing} />}
+      {on ? <AdultReads key={on} ids={[`aud-ln-${on}`]} /> : <AdultReads ids={missing.filter((i) => !audio.has(i))} />}
     </>
   );
 }
@@ -227,7 +227,11 @@ function Sound({ m }: V) {
   const at = m.position === "start" ? 0 : m.position === "end" ? g.length - 1 : 1;
   return (
     <div className="soundcard">
-      <button type="button" className={`bigletter ${kindOf(m.grapheme!)}`} onClick={() => audio.play([sound])} aria-label={`${t("listen")}: ${m.grapheme}`}><Print>{m.grapheme}</Print></button>
+      {audio.has(sound) ? (
+        <button type="button" className={`bigletter ${kindOf(m.grapheme!)}`} onClick={() => audio.play([sound])} aria-label={`${t("listen")}: ${m.grapheme}`}><Print>{m.grapheme}</Print></button>
+      ) : (
+        <span className={`bigletter ${kindOf(m.grapheme!)}`}><Print>{m.grapheme}</Print></span>
+      )}
       <div className="keyword">
         <span className="boxes" lang="en">{g.map((x, i) => <span key={i} className={`box ${i === at ? `${kindOf(x.g)} on` : "quiet"}`}><Print>{x.g}</Print></span>)}</span>
         <div className="row"><Speaker ids={[sound]} label={t("listen")} /><span onClick={() => setHeard(true)}><Speaker ids={[word]} label={t("whole")} /></span></div>

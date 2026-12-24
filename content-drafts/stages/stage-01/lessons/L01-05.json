@@ -691,8 +691,8 @@
   },
   "x_remediation_recommendation": "Wrong on b vs d or b vs p: replay the new-code block for b and the formation block; practise with letter tiles. Wrong on tricky words: repeat the tricky-word block.",
   "x_known_gaps": [
-    "Missing files: 13 audio, 5 image.",
-    "9 of 23 listening exercises need an adult to read aloud because the sound file is missing.",
+    "Missing files: 6 audio, 5 image.",
+    "3 of 23 listening exercises need an adult to read aloud because the sound file is missing.",
     "Every sound file that exists is a DRAFT machine voice; no person has listened to and approved it."
   ],
   "x_gpc_scope": {

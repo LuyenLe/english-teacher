@@ -108,6 +108,24 @@ describe("one exercise", () => {
     expect(adult.textContent).toContain(e.answer_key![0]);
   });
 
+  it("a word is never half machine, half person: one missing sound sends the whole word to the adult", async () => {
+    const l = b.lessons.find((x) => x.blocks.some((k) => k.metadata.view === "listen_blend"))!;
+    const at = lessonSteps(b, l).findIndex((s) => s.block.metadata.view === "listen_blend");
+    const word = lessonSteps(b, l)[at].block.examples[0];
+    const ids = b.lexicon![word].map((x) => x.audio);
+    const file = (id: string) => ({ ...b.assets.find((a) => a.asset_type === "audio")!, asset_id: id, qa_status: "approved" as const });
+    const rest = b.assets.filter((a) => !ids.includes(a.asset_id));
+    const wordFile = file(`aud-wd-${word}`);
+    await open(l, at, { ...b, assets: [...rest.filter((a) => a.asset_id !== wordFile.asset_id), wordFile, ...ids.slice(1).map(file)] });
+    expect(screen.queryByRole("button", { name: lessonStrings.vi.slow })).toBeNull();
+    await act(async () => fireEvent.click(within(screen.getByTestId("adult-reads")).getByRole("button")));
+    expect(within(screen.getByTestId("adult-reads")).getAllByRole("listitem")).toHaveLength(ids.length + 1);
+    cleanup();
+    await open(l, at, { ...b, assets: [...rest.filter((a) => a.asset_id !== wordFile.asset_id), wordFile, ...ids.map(file)] });
+    expect(screen.getByRole("button", { name: lessonStrings.vi.slow })).toBeTruthy();
+    expect(screen.queryByTestId("adult-reads")).toBeNull();
+  });
+
   it("media that nobody approved is never played by the official build", () => {
     expect(source).toMatchObject({ mode: "official", learnable: ["published"], media: ["approved"] });
     expect(b.assets.every((a) => a.qa_status === "pending")).toBe(true);
