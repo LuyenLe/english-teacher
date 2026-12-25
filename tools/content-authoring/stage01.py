@@ -629,7 +629,7 @@ def l01_08():
     cloze(L, "independent", [1, 3], "We go to the ___.", ["bus", "bun", "bug"], "bus", "We can go to a bus.", bl, k=1); i.append(ids())
     cloze(L, "independent", [1, 3], "The kid has a red ___.", ["cop", "cap", "hop"], "cap", "A kid can have a red cap.", bl, k=2); i.append(ids())
     tricky("independent", "to", ["top", "tap"], 0, "L01-04"); i.append(ids())
-    tricky("independent", "go", ["got", "gap"], 2, "L01-05"); i.append(ids())
+    tricky("independent", "be", ["bed", "beg"], 2, "L01-06"); i.append(ids())
     ex_dict_word(L, "independent", 2, "web", bl); i.append(ids())
     ex_dict_word(L, "independent", 2, "six", bl); i.append(ids())
     ex_dict_sent(L, "independent", 5, "I can fix the bed.", 1, t("L01-03", "the")); i.append(ids())

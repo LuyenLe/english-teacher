@@ -423,6 +423,18 @@ def main():
                 r.warn(lid, f"passage {b['block_id']} uses none of this lesson's new codes")
         if all(G in r.per_lesson.get(lid, {}) for G in ("B",)) is False:
             pass
+    # a tricky word that is taught and never met again is soon forgotten
+    met = set()
+    for L in lessons.values():
+        lid = L["lesson_id"]
+        for b in L["blocks"]:
+            met |= set(re.findall(r"[a-z]+", ((b["metadata"].get("passage") or {}).get("text") or "").lower()))
+        for e in json.load(open(os.path.join(ROOT, f"content-drafts/stages/stage-0{lid[2]}/exercises/{lid}.exercises.json"), encoding="utf-8"))["exercises"]:
+            met.add((e.get("x_answer_word") or "").lower())
+            met |= set(re.findall(r"[a-z]+", str(e["answer_key"]).lower())) if e["x_interaction"] == "write_sentence" else set()
+    for w, info in TRICKY.items():
+        if info[0] in lessons and w.lower() not in met:
+            r.err(info[0], "C", f"the tricky word '{w}' is taught, but no exercise or text uses it")
     # rubric checks
     for rid, rb in rubrics.items():
         if rb["status"] not in ALLOWED_STATUS or rb["x_approval"]["state"] != "DRAFT":

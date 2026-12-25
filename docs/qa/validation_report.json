@@ -12,7 +12,7 @@
     "requires_audio": 267,
     "text_only_testable": 120,
     "assets_missing": 70,
-    "assets_draft": 839
+    "assets_draft": 840
   },
   "gates": {
     "L00-01": {
@@ -687,6 +687,7 @@
     "AUD-SY-d96d3fcf99",
     "AUD-SY-d9754e39a6",
     "AUD-SY-d98b7d757c",
+    "AUD-SY-da19f0af23",
     "AUD-SY-da65c52f99",
     "AUD-SY-da8255566b",
     "AUD-SY-dafdad1410",

@@ -103,13 +103,13 @@ aud-wd-fun,word,fun,"Say the word 'fun' once, clearly, en-US, neutral intonation
 aud-wd-jet,word,jet,"Say the word 'jet' once, clearly, en-US, neutral intonation.",L01-05
 aud-wd-lap,word,lap,"Say the word 'lap' once, clearly, en-US, neutral intonation.",L01-05
 aud-wd-no,word,no,"Say the word 'no' once, clearly, en-US, neutral intonation.",L01-05
-aud-wd-go,word,go,"Say the word 'go' once, clearly, en-US, neutral intonation.",L01-05 L01-06 L01-08
+aud-wd-go,word,go,"Say the word 'go' once, clearly, en-US, neutral intonation.",L01-05 L01-06
 aud-wd-jug,word,jug,"Say the word 'jug' once, clearly, en-US, neutral intonation.",L01-05 L01-08
-aud-wd-be,word,be,"Say the word 'be' once, clearly, en-US, neutral intonation.",L01-06
 aud-wd-me,word,me,"Say the word 'me' once, clearly, en-US, neutral intonation.",L01-06
 aud-wd-zip,word,zip,"Say the word 'zip' once, clearly, en-US, neutral intonation.",L01-06
 aud-wd-we,word,we,"Say the word 'we' once, clearly, en-US, neutral intonation.",L01-06 L01-07
 aud-wd-yes,word,yes,"Say the word 'yes' once, clearly, en-US, neutral intonation.",L01-06 L01-07 L01-08
+aud-wd-be,word,be,"Say the word 'be' once, clearly, en-US, neutral intonation.",L01-06 L01-08
 aud-wd-he,word,he,"Say the word 'he' once, clearly, en-US, neutral intonation.",L01-06 L01-08
 aud-wd-wet,word,wet,"Say the word 'wet' once, clearly, en-US, neutral intonation.",L01-06 L01-08
 aud-wd-zap,word,zap,"Say the word 'zap' once, clearly, en-US, neutral intonation.",L01-06 L01-08
@@ -576,8 +576,8 @@ aud-sy-c41cc46598,instruction,The letter f makes this sound. Listen.,,L01-05
 aud-sy-d727a672db,instruction,The letter j makes this sound. Listen.,,L01-05
 aud-sy-dc688e4f58,instruction,Which one is a comma?,,L01-05
 aud-sy-f412ec3295,instruction,"The passage says Jen got a bun, a jug, and the jam.",,L01-05
+aud-sy-5fcb5a6011,instruction,You heard go. It is a tricky word: learn it by heart.,,L01-05 L01-06
 aud-sy-d6c86d9ee2,instruction,"The letter l makes this sound, as in lap.",,L01-05 L01-06
-aud-sy-5fcb5a6011,instruction,You heard go. It is a tricky word: learn it by heart.,,L01-05 L01-06 L01-08
 aud-sy-090a494619,instruction,Web starts with w.,,L01-06
 aud-sy-09b7821e2e,instruction,The letter z makes this sound. Listen.,,L01-06
 aud-sy-136b81d37f,instruction,The letter w makes this sound. Listen.,,L01-06
@@ -670,6 +670,7 @@ aud-sy-cc881d959a,instruction,You heard bug. Look at each letter and say its sou
 aud-sy-ce5ad8d614,instruction,The sentence is: He got on the bus.,,L01-08
 aud-sy-d40fe077fd,instruction,Write your own sentence about the story. Say it first. Then write it.,,L01-08
 aud-sy-d98b7d757c,instruction,The story says a ham bun was in the bag.,,L01-08
+aud-sy-da19f0af23,instruction,You heard be. It is a tricky word: learn it by heart.,,L01-08
 aud-sy-e517f5d175,instruction,The word is web.,,L01-08
 aud-sy-ea3ac6f3a8,instruction,Look at the letter in the middle of each word. It changes the word. Listen to each word.,,L01-08
 aud-sy-f30b856d60,instruction,Who had a nap?,,L01-08

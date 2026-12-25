@@ -1129,24 +1129,24 @@
       "options": [
         {
           "id": "o1",
-          "text": "got"
+          "text": "bed"
         },
         {
           "id": "o2",
-          "text": "gap"
+          "text": "beg"
         },
         {
           "id": "o3",
-          "text": "go"
+          "text": "be"
         }
       ],
       "items": null,
       "accepted_answers": null,
       "answer_key": "o3",
       "feedback": {
-        "correct": "Yes! You heard go. It is a tricky word: learn it by heart.",
+        "correct": "Yes! You heard be. It is a tricky word: learn it by heart.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "You heard go. It is a tricky word: learn it by heart."
+        "explanation": "You heard be. It is a tricky word: learn it by heart."
       },
       "scoring": {
         "method": "all_or_nothing",
@@ -1172,34 +1172,34 @@
       "x_say": "Listen. Tap the word you hear.",
       "x_say_vi": "Nghe rồi chạm vào từ con nghe được.",
       "x_hint_vi": null,
-      "x_explanation_vi": "Con vừa nghe từ go. Đây là từ đặc biệt: con học thuộc cả từ.",
+      "x_explanation_vi": "Con vừa nghe từ be. Đây là từ đặc biệt: con học thuộc cả từ.",
       "x_interaction": "pick",
       "x_target": null,
-      "x_answer_word": "go",
+      "x_answer_word": "be",
       "x_audio": {
         "say": "AUD-SY-3848342fc9",
         "stimulus": [
-          "AUD-WD-go"
+          "AUD-WD-be"
         ],
-        "explanation": "AUD-SY-5fcb5a6011",
+        "explanation": "AUD-SY-da19f0af23",
         "hint": null
       },
       "x_decodable_check": {
         "lesson_id": "L01-08",
         "texts": [
-          "got",
-          "gap",
-          "go"
+          "bed",
+          "beg",
+          "be"
         ]
       },
       "x_asset_refs": [
-        "AUD-WD-go"
+        "AUD-WD-be"
       ],
       "x_requires_audio": true,
       "x_remediation": {
-        "lesson_id": "L01-05",
-        "block_id": "BL-L01-05-08",
-        "note": "Tricky word 'go'"
+        "lesson_id": "L01-06",
+        "block_id": "BL-L01-06-09",
+        "note": "Tricky word 'be'"
       }
     },
     {

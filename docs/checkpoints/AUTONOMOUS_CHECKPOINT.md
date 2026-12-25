@@ -2,6 +2,16 @@
 
 Hiệu lực: đến 07:00 ngày 25/12/2026 (giờ Việt Nam). Cập nhật mỗi giờ. Mục mới nhất nằm trên cùng.
 
+## Mốc 18 – 07:16, 25/12/2026 (giờ Việt Nam)
+
+- **Commit trước mốc này:** `c7c71e2`; mốc này được ghi trong commit kế tiếp.
+- **Việc vừa xong:** từ đặc biệt "be" được dạy ở L01-06 nhưng không bài nào dùng lại. Đã đưa vào phần tự làm của L01-08, và thêm luật kiểm tra để từ đặc biệt nào đã dạy cũng phải được gặp lại.
+- **Kết quả kiểm tra:** nội dung 0 lỗi, 0 cảnh báo; 211 test đạt; cả 19 bài ở 390×844, sai hai lần: 582 bước, 0 lỗi. Giọng nháp: 753/780 tệp, vẫn thiếu 27.
+- **Để chuyên gia cân nhắc, chưa sửa:** trong Stage 00, bảy chữ (c, f, i, l, o, v, x) chưa có câu "nghe tên chữ rồi chọn"; các chữ này mới được học qua ghép chữ hoa với chữ thường và thứ tự bảng chữ cái.
+- **Việc tiếp theo:** báo cáo cuối lúc 07:40.
+- **Vướng mắc:** như mốc 15.
+- **Chờ CEO quyết định:** xem mục cuối tệp.
+
 ## Mốc 17 – 07:12, 25/12/2026 (giờ Việt Nam)
 
 - **Commit trước mốc này:** `cc925e4`; mốc này được ghi trong commit kế tiếp.
