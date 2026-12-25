@@ -103,7 +103,7 @@ export function WriteTask({ ex, onDone, onNext }: { ex: Exercise; onDone: () => 
       )}
       <Footer>
         <div className="feedback" aria-live="polite">{saved === "yes" && <p className="ok"><strong>{t("done")}</strong></p>}{saved === "fail" && <p role="alert">{t("saveError")}</p>}</div>
-        {!compare ? <button type="button" className="primary" onClick={nextPart}>{t(lastPart ? "done" : "next")}</button> : saved === "yes" ? <button type="button" className="primary" onClick={onNext}>{t("next")}</button> : <button type="button" className="primary" disabled={saved === "saving"} onClick={save}>{t("finishWriting")}</button>}
+        {!compare ? <button key={`part${at}`} type="button" className="primary" onClick={nextPart}>{t(lastPart ? "done" : "next")}</button> : saved === "yes" ? <button key="next" type="button" className="primary" onClick={onNext}>{t("next")}</button> : <button key="save" type="button" className="primary" disabled={saved === "saving"} onClick={save}>{t("finishWriting")}</button>}
         {(!compare || saved === "fail") && <button type="button" className="ghostbtn" onClick={onNext}>{t("skip")}</button>}
       </Footer>
     </div>

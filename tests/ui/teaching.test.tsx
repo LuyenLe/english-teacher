@@ -291,6 +291,18 @@ describe("no dead ends and no solution on show", () => {
       expect(e.items!.every((_, i) => e.answer_key!.includes(`${i}:${col[i].id}`)), `${e.exercise_id} round ${round}`).toBe(false);
     }
   });
+  it("shows a new button after the check, so that a double tap cannot skip the feedback", async () => {
+    const { l, at, e } = find((x) => x.interaction === "spell");
+    await open(l, at);
+    const check = screen.getByRole("button", { name: lessonStrings.vi.check });
+    fireEvent.change(document.querySelector(".spell input")!, { target: { value: e.answer_key![0] } });
+    await act(async () => fireEvent.click(check));
+    const next = screen.getByRole("button", { name: lessonStrings.vi.next });
+    expect(next).not.toBe(check);
+    const css = readFileSync(join(import.meta.dirname, "../../apps/web/src/styles.css"), "utf8");
+    expect(css).toMatch(/@keyframes arm \{ from, to \{ pointer-events: none; \} \}/);
+    expect(css).toMatch(/\.stepfoot button[^{]*\{ animation: arm /);
+  });
   it("lets the learner go on when writing cannot be saved", async () => {
     vi.spyOn(store.attempts, "add").mockRejectedValue(new Error("full"));
     const { l, at } = find((e) => e.write_mode === "own_sentence");

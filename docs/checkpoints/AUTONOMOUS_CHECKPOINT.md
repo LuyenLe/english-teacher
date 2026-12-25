@@ -2,6 +2,18 @@
 
 Hiệu lực: đến 07:00 ngày 25/12/2026 (giờ Việt Nam). Cập nhật mỗi giờ. Mục mới nhất nằm trên cùng.
 
+## Mốc 16 – 07:04, 25/12/2026 (giờ Việt Nam)
+
+- **CEO kéo dài chế độ tự chủ tới 07:40.** Lịch mỗi giờ đã tắt; báo cáo cuối đặt lúc 07:40.
+- **Commit trước mốc này:** `f34772d`; mốc này được ghi trong commit kế tiếp.
+- **Việc vừa xong:** thử cách trẻ hay chạm thật và sửa hai lỗi:
+  - Bấm đúp "Tiếp" nhảy qua hai bước, bấm đúp "Kiểm tra" bỏ mất phản hồi. Giờ nút vừa hiện ra không nhận chạm trong 0,45 giây đầu. Bàn phím không bị ảnh hưởng.
+  - Khi phóng chữ gấp đôi, chữ "m" trên bàn phím chữ cái lấn sang ô bên cạnh.
+- **Kết quả kiểm tra:** 211 test đạt (1 test mới); 27 test trình duyệt đạt; bài đi thử tự bấm đúp ở bài đầu mỗi lượt, và báo lỗi khi bỏ phần sửa ra; L00-01, L01-01, L01-02, L01-07, L02-02 đi lại: 0 lỗi. Nút quay lại của trình duyệt giữ đúng chỗ đang học.
+- **Việc tiếp theo:** thử thêm các tình huống thật khác tới 07:40.
+- **Vướng mắc:** như mốc 15.
+- **Chờ CEO quyết định:** xem mục cuối tệp.
+
 ## Mốc 15 – 06:54, 25/12/2026 (giờ Việt Nam)
 
 - **Commit trước mốc này:** `94673aa`; mốc này chỉ ghi tài liệu, mã và nội dung không đổi.

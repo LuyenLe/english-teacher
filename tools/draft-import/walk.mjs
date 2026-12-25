@@ -160,6 +160,23 @@ for (const s of b.stages) {
   await look();
   if (["s00", "s01", "s05"].includes(s.stage_id)) { await runAxe(); if (shots) await page.screenshot({ path: `${shots}/${s.stage_id}.png`, fullPage: true }); }
 }
+/** A child taps twice: only one step may go by, and the feedback must stay. The rest of the walk then runs without the short pause that guards this. */
+async function doubleTap() {
+  const now = () => page.locator(".step").getAttribute("data-step");
+  const first = await now();
+  await page.waitForTimeout(600);
+  await page.locator(".stepfoot .primary").dblclick();
+  await page.waitForTimeout(150);
+  const second = await now();
+  await page.waitForTimeout(600);
+  await page.locator(".stepfoot .ghostbtn").dblclick(); // back, or skip
+  await page.waitForTimeout(600);
+  const steps = b.lessons.find((x) => x.blocks.some((k) => k.block_id === first)).blocks.slice().sort((x, y) => x.order - y.order).map((k) => k.block_id);
+  if (steps.indexOf(second) !== 1) bad("a double tap skipped a step");
+  if (Math.abs(steps.indexOf(await now()) - 1) !== 1) bad("a double tap on the small button moved more than one step");
+  await page.addStyleTag({ content: ".stepfoot button, .finish a.primary { animation: none !important; }" });
+  while ((await now()) !== first) { await page.locator(".flowbar .tracker button").first().click(); await page.waitForTimeout(100); }
+}
 const seenKinds = new Set();
 for (const l of b.lessons.filter((x) => !only.length || only.includes(x.lesson_id))) {
   where = l.lesson_id;
@@ -168,6 +185,7 @@ for (const l of b.lessons.filter((x) => !only.length || only.includes(x.lesson_i
   await look();
   if (!stats.lessons) { await runAxe(); if (shots) await page.screenshot({ path: `${shots}/${l.lesson_id}-cover.png` }); }
   await page.locator(".cover .primary").click();
+  if (!stats.lessons) await doubleTap();
   for (const [n, k] of [...l.blocks].sort((x, y) => x.order - y.order).entries()) {
     where = `${l.lesson_id} step ${n + 1}`;
     await page.locator(`[data-step="${k.block_id}"]`).waitFor({ timeout: 4000 });

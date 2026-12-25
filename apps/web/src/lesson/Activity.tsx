@@ -339,7 +339,7 @@ function Checked({ ex, round, onDone, onNext }: { ex: Exercise; round: number; o
           {state === "right" && isWordy(ex) && ex.interaction === "write_sentence" && missesCapital(ans as string, ex.answer_key![0]) && <p className="tell">{t("capital")} <Print>{ex.answer_key![0]}</Print></p>}
           {failed && <p role="alert">{t("saveError")}</p>}
         </div>
-        {solved ? <button type="button" className="primary" onClick={onNext} autoFocus>{t("next")}</button> : <button type="button" className="primary" disabled={!ready(ex, ans)} onClick={check}>{t("check")}</button>}
+        {solved ? <button key="next" type="button" className="primary" onClick={onNext} autoFocus>{t("next")}</button> : <button key="check" type="button" className="primary" disabled={!ready(ex, ans)} onClick={check}>{t("check")}</button>}
         {!solved && <button type="button" className="ghostbtn" onClick={onNext}>{t("skip")}</button>}
       </Footer>
     </div>
