@@ -1673,7 +1673,7 @@
           "options": [
             {
               "id": "o1",
-              "text": "a bun and a bag"
+              "text": "a bun, a bag, and a bug"
             },
             {
               "id": "o2",
@@ -1681,7 +1681,7 @@
             },
             {
               "id": "o3",
-              "text": "a jug and a bug"
+              "text": "a jug, a bag, and a log"
             }
           ],
           "feedback": "The passage says Jen got a bun, a jug, and the jam.",

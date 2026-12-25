@@ -408,7 +408,7 @@ def l01_05():
                    "Jen and Jim on a log with a bag, a bun, a jug and jam; a bug on the jam")
     q = L.passage_q("reading", 4, "Read the passage. Tap the answers.", pb,
                     [("Who got a big bag?", ["Jim", "Jen", "Ben"], "Jim", "The passage says Jim got a big bag."),
-                     ("What did Jen get?", ["a bun, a jug, and the jam", "a bun and a bag", "a jug and a bug"], "a bun, a jug, and the jam", "The passage says Jen got a bun, a jug, and the jam."),
+                     ("What did Jen get?", ["a bun, a jug, and the jam", "a bun, a bag, and a bug", "a jug, a bag, and a log"], "a bun, a jug, and the jam", "The passage says Jen got a bun, a jug, and the jam."),
                      ("Where did Jen and Jim sit?", ["on the log", "on a bag", "in a jug"], "on the log", "The passage says Jen and Jim sat on the log."),
                      ("What sat on the jam?", ["a bug", "a bun", "a jug"], "a bug", "The last sentence says a bug sat on the jam.")],
                     "Read each sentence slowly and find the answer.", skill("reading.sentence", "comprehension.literal"), remed=bl, rem_note="Blending")
@@ -485,7 +485,7 @@ def l01_06():
     q = L.passage_q("reading", 3, "Read the passage. Tap the answers.", pb,
                     [("What pet did Wes and Zed get?", ["a fox", "a hen", "a pig"], "a fox", "The passage says Wes and Zed got a pet fox."),
                      ("Where did the fox go first?", ["in the box", "in a tin", "in a pit"], "in the box", "The passage says he ran to a box and got in. He is the fox."),
-                     ("Who got in the van?", ["Wes, Zed, and the fox", "Wes and Dad", "Zed and Tom"], "Wes, Zed, and the fox", "The passage says Wes, Zed, and the fox got in the van.")],
+                     ("Who got in the van?", ["Wes, Zed, and the fox", "Wes, Zed, and Dad", "Tom, Zed, and the fox"], "Wes, Zed, and the fox", "The passage says Wes, Zed, and the fox got in the van.")],
                     "Read each sentence slowly and find the answer.", skill("reading.sentence", "comprehension.literal"), remed=bl, rem_note="Blending")
     L.exblock("reading", [q], "Read the passage", "Read, then answer.")
     w = []

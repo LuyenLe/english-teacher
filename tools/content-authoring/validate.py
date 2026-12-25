@@ -313,6 +313,12 @@ def main():
                 for qid, q in qs.items():
                     if k[qid] not in [o["id"] for o in q["options"]]:
                         r.err(lid, "D", f"{eid} {qid} key not in options")
+                # the right answer must not stand out by its length: the learner would choose without reading
+                for qid, q in qs.items():
+                    size = {o["id"]: len(o["text"]) for o in q["options"]}
+                    other = max((n for i, n in size.items() if i != k[qid]), default=0)
+                    if k[qid] in size and size[k[qid]] > other * 1.5 and size[k[qid]] - other > 6:
+                        r.err(lid, "E", f"{eid} {qid} the right answer is much longer than the others")
                 pb = bids.get(e.get("x_passage_block_id"))
                 if not pb or "passage" not in pb["metadata"]:
                     r.err(lid, "D", f"{eid} passage block missing")
