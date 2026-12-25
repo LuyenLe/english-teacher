@@ -194,6 +194,10 @@ for (const l of b.lessons.filter((x) => !only.length || only.includes(x.lesson_i
     const kind = e ? `${e.interaction}${e.write_mode ?? ""}${e.passage_block_id ? "p" : ""}` : k.metadata.view;
     const fresh = !seenKinds.has(kind);
     seenKinds.add(kind);
+    if (height >= 660) {
+      const under = await page.evaluate(() => { const p = document.querySelector(".pad"); return p && window.scrollY === 0 ? p.getBoundingClientRect().bottom - document.querySelector(".stepfoot").getBoundingClientRect().top : 0; });
+      if (under > 12) bad(`the bar at the bottom covers ${Math.round(under)} px of the writing area`);
+    }
     if (fresh) { await runAxe(); if (shots) await page.screenshot({ path: `${shots}/${l.lesson_id}-${String(n + 1).padStart(2, "0")}-${kind}.png` }); }
     if (e) {
       await doExercise(e);

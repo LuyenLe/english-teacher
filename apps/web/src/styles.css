@@ -261,3 +261,12 @@ body:has(.flow) main { padding-top: 6px; max-width: 58rem; }
 /* A child taps twice. The second tap must not press the button that has just appeared under the finger: it would skip a step, or the feedback. The keyboard is not affected. */
 @keyframes arm { from, to { pointer-events: none; } }
 .stepfoot button, .finish a.primary { animation: arm .45s !important; }
+/* A phone with the browser bars showing: the writing area must be in full view above the buttons, so the model letter and its button share one row. */
+@media (max-width: 46rem) and (min-height: 30.01rem) and (max-height: 50rem) {
+  .practice { gap: 6px; } .practice .model { grid-auto-flow: column; align-items: center; gap: 14px; } .model .strokes { height: 112px; }
+  .step:has(.practice) { gap: 8px; } .teachbody:has(.practice), .teachbody:has(.practice) > * { gap: 6px; }
+  .do-letters, .do-strokes, .do-letters .work, .do-strokes .work { gap: 6px; }
+}
+@media (max-width: 46rem) and (min-height: 30.01rem) and (max-height: 38rem) {
+  .model .strokes { height: 72px; } .step:has(.practice) .tabs button { min-height: 44px; } .step:has(.practice) .say h1 { font-size: 1.1rem; } .step:has(.pad) { gap: 6px; padding-top: 2px; } .teachbody:has(.pad), .activity:has(.pad), .activity .work:has(.pad) { gap: 6px; } .activity:has(.pad) .speaker.big { min-height: 48px; padding-block: 4px; }
+}

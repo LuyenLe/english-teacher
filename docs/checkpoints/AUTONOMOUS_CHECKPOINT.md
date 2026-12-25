@@ -2,6 +2,15 @@
 
 Hiệu lực: đến 07:00 ngày 25/12/2026 (giờ Việt Nam). Cập nhật mỗi giờ. Mục mới nhất nằm trên cùng.
 
+## Mốc 19 – 07:20, 25/12/2026 (giờ Việt Nam)
+
+- **Commit trước mốc này:** `007ae42`; mốc này được ghi trong commit kế tiếp.
+- **Việc vừa xong:** thử bằng thao tác chạm (không phải chuột) ở cỡ iPhone khi thanh trình duyệt còn hiện (390×664), và sửa: khung viết bị thanh nút phía dưới che tới một nửa, nét viết bắt đầu ở phần bị che làm cuộn trang. Giờ chữ mẫu và nút "Xem lại" nằm một hàng, khung viết hiện trọn. Ở cỡ rất nhỏ 375×553 còn che tối đa 36 điểm ở mép dưới.
+- **Kết quả kiểm tra:** kéo chữ vào ô, thanh trượt ghép âm và viết hai nét bằng chạm đều đúng; 211 test đạt; L00-05, L00-06, L00-10, L01-06, L01-08, L02-02 đi lại ở 390×664 hoặc 375×553: 0 lỗi. Bài đi thử nay tự báo nếu khung viết bị che.
+- **Việc tiếp theo:** báo cáo cuối lúc 07:40.
+- **Vướng mắc:** như mốc 15.
+- **Chờ CEO quyết định:** xem mục cuối tệp.
+
 ## Mốc 18 – 07:16, 25/12/2026 (giờ Việt Nam)
 
 - **Commit trước mốc này:** `c7c71e2`; mốc này được ghi trong commit kế tiếp.
