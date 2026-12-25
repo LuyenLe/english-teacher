@@ -79,7 +79,7 @@ Words whose every code is taught by the lesson shown (new words that lesson unlo
 | L01-06 | box, fax, fix, fox, mix, rex*, six, tax, van, vet, wag, wax, web, wes*, wet, wig, win, yam, yap, yes, yet, zap, zed*, zip |
 | L01-07 | as, has, his, is |
 | L02-01 | bash, cash, chad*, chap, chat, chin, chip, chop, chum, dash, dish, fish, hush, mash, much, rich, rush, shed, shin, ship, shop, shot, shut, such, wish |
-| L02-02 | back, bell, boss, buzz, cuff, deck, dock, doll, duck, dull, fell, fill, fizz, fuss, gull, hill, hiss, huff, hull, jack*, jazz, jess*, kick, kiss, less, lock, loss, luck, mass, mess, mill, miss, moss, neck, off, pack, pass, pick, pill, puff, rock, sell, sick, sock, tell, tick, tock, toss, well, will, yell |
+| L02-02 | back, bell, boss, buzz, cuff, deck, dock, doll, duck, dull, fell, fill, fizz, fuss, gull, hill, hiss, huff, hull, jack*, jazz, jess*, kick, kiss, less, lock, loss, luck, mass, mess, mill, miss, moss, neck, off, pack, pass, pick, pill, puff, rock, sell, shell, sick, sock, tell, tick, tock, toss, well, will, yell |
 
 ## Planned, NOT authored (outline only)
 

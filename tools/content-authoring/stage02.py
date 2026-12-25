@@ -168,7 +168,7 @@ def l02_02():
     L.exercises[-1]["x_logic"] = {"kind": "double_letter_end", "target": "double", "expected": ["miss", "puff"]}; i.append(L.exercises[-1]["exercise_id"])
     ex_phon(L, "independent", 1, "has_grapheme", "ss", ["miss", "moss", "mix", "mud"], bl, multi=True); i.append(L.exercises[-1]["exercise_id"])
     ex_listen_word(L, "independent", 1, "hill", ["hill", "hull", "hiss"], bl, k=0); i.append(L.exercises[-1]["exercise_id"])
-    ex_dict_word(L, "independent", 2, "sock", bl); i.append(L.exercises[-1]["exercise_id"])
+    ex_dict_word(L, "independent", 2, "shell", bl); i.append(L.exercises[-1]["exercise_id"])
     ex_dict_word(L, "independent", 2, "puff", bl); i.append(L.exercises[-1]["exercise_id"])
     ex_dict_sent(L, "independent", 4, "Jack has a red sock.", 1, pat); i.append(L.exercises[-1]["exercise_id"])
     L.exblock("independent", i, "Independent practice", "Now try these by yourself.")
@@ -182,7 +182,7 @@ def l02_02():
                     "Read each sentence slowly and find the answer.", skill("reading.fluency.accuracy", "comprehension.literal"), remed=bl, rem_note="Blending")
     L.exblock("reading", [q], "Read the story", "Read, then answer.")
     w = []
-    write_words(L, 4, ["duck", "bell", "miss"], bl, rubric="RUB-S02-WORD"); w.append(L.exercises[-1]["exercise_id"])
+    write_words(L, 4, ["duck", "buzz", "miss"], bl, rubric="RUB-S02-WORD"); w.append(L.exercises[-1]["exercise_id"])
     write_sentence(L, 4, "Jack has a pet duck.", pat, rubric="RUB-S02-SENT"); w.append(L.exercises[-1]["exercise_id"])
     L.exblock("writing", w, "Write", "Listen, then write.")
     a = []

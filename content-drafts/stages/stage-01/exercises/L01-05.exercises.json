@@ -733,15 +733,15 @@
       "items": [
         {
           "id": "i1",
-          "text": "e"
+          "text": "o"
         },
         {
           "id": "i2",
-          "text": "j"
+          "text": "l"
         },
         {
           "id": "i3",
-          "text": "t"
+          "text": "g"
         }
       ],
       "accepted_answers": null,
@@ -751,9 +751,9 @@
         "i3"
       ],
       "feedback": {
-        "correct": "Yes! The word is jet. It has 3 sounds.",
+        "correct": "Yes! The word is log. It has 3 sounds.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "The word is jet. It has 3 sounds.",
+        "explanation": "The word is log. It has 3 sounds.",
         "hint": "Say the word slowly. Which sound do you hear first?"
       },
       "scoring": {
@@ -781,31 +781,31 @@
       "x_say": "Listen. Build the word you hear.",
       "x_say_vi": "Nghe từ rồi ghép các chữ thành từ đó.",
       "x_hint_vi": "Nói từ thật chậm. Con nghe âm nào đầu tiên?",
-      "x_explanation_vi": "Từ đó là jet. Từ này có 3 âm.",
+      "x_explanation_vi": "Từ đó là log. Từ này có 3 âm.",
       "x_interaction": "build",
       "x_target": null,
-      "x_answer_word": "jet",
+      "x_answer_word": "log",
       "x_audio": {
         "say": "AUD-SY-7f760b404e",
         "stimulus": [
-          "AUD-WD-jet"
+          "AUD-WD-log"
         ],
-        "explanation": "AUD-SY-d31f71b75d",
+        "explanation": "AUD-SY-27e1b39101",
         "hint": "AUD-SY-6382cc37f7"
       },
       "x_decodable_check": {
         "lesson_id": "L01-05",
         "texts": [
-          "jet"
+          "log"
         ],
         "graphemes": [
-          "j",
-          "e",
-          "t"
+          "l",
+          "o",
+          "g"
         ]
       },
       "x_asset_refs": [
-        "AUD-WD-jet"
+        "AUD-WD-log"
       ],
       "x_requires_audio": true,
       "x_remediation": {
@@ -1904,8 +1904,8 @@
           "audio": "AUD-WD-fan"
         },
         {
-          "text": "jug",
-          "audio": "AUD-WD-jug"
+          "text": "lap",
+          "audio": "AUD-WD-lap"
         }
       ],
       "accepted_answers": null,
@@ -1953,7 +1953,7 @@
         "stimulus": [
           "AUD-WD-bag",
           "AUD-WD-fan",
-          "AUD-WD-jug"
+          "AUD-WD-lap"
         ],
         "explanation": null,
         "hint": null
@@ -1963,13 +1963,13 @@
         "texts": [
           "bag",
           "fan",
-          "jug"
+          "lap"
         ]
       },
       "x_asset_refs": [
         "AUD-WD-bag",
         "AUD-WD-fan",
-        "AUD-WD-jug"
+        "AUD-WD-lap"
       ],
       "x_requires_audio": true,
       "x_remediation": {
@@ -1978,7 +1978,7 @@
         "note": ""
       },
       "x_model_responses": [
-        "bag, fan, jug"
+        "bag, fan, lap"
       ],
       "x_common_errors": [
         "A sound has no letter (missing letter)",

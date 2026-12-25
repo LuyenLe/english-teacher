@@ -121,7 +121,7 @@ ship shop shed shut shot shin dish fish wish rush mash cash dash bash hush
 chip chop chin chat chum much such rich chap
 back deck kick lock duck sock pick neck rock sick tick pack dock luck tock
 off huff puff cuff
-bell hill doll pill fill mill will tell well dull gull hull yell sell fell
+bell hill doll pill fill mill will tell well dull gull hull yell sell fell shell
 miss mess kiss boss moss toss hiss loss mass pass fuss less
 buzz fizz jazz
 """.split()

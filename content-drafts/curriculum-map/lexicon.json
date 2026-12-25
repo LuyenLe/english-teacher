@@ -4311,6 +4311,26 @@
       "problems": []
     },
     {
+      "word": "shell",
+      "name": false,
+      "segmentation": [
+        {
+          "grapheme": "sh",
+          "phoneme": "/ʃ/"
+        },
+        {
+          "grapheme": "e",
+          "phoneme": "/ɛ/"
+        },
+        {
+          "grapheme": "ll",
+          "phoneme": "/l/"
+        }
+      ],
+      "decodable_from": "L02-02",
+      "problems": []
+    },
+    {
       "word": "shin",
       "name": false,
       "segmentation": [
@@ -8388,6 +8408,20 @@
       {
         "g": "d",
         "audio": "AUD-PH-d"
+      }
+    ],
+    "shell": [
+      {
+        "g": "sh",
+        "audio": "AUD-PH-sh"
+      },
+      {
+        "g": "e",
+        "audio": "AUD-PH-e"
+      },
+      {
+        "g": "ll",
+        "audio": "AUD-PH-l"
       }
     ],
     "shin": [

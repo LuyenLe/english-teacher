@@ -1219,13 +1219,13 @@
       "options": null,
       "items": null,
       "accepted_answers": [
-        "sock"
+        "shell"
       ],
-      "answer_key": "sock",
+      "answer_key": "shell",
       "feedback": {
-        "correct": "Yes! The word is sock.",
+        "correct": "Yes! The word is shell.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "The word is sock.",
+        "explanation": "The word is shell.",
         "hint": "Say the word. Say each sound. Then choose the letters for each sound."
       },
       "scoring": {
@@ -1253,26 +1253,26 @@
       "x_say": "Listen. Spell the word you hear.",
       "x_say_vi": "Nghe rồi đánh vần từ con nghe được.",
       "x_hint_vi": "Nói từ đó. Nói từng âm. Rồi chọn chữ cho từng âm.",
-      "x_explanation_vi": "Từ đó là sock.",
+      "x_explanation_vi": "Từ đó là shell.",
       "x_interaction": "spell",
       "x_target": null,
-      "x_answer_word": "sock",
+      "x_answer_word": "shell",
       "x_audio": {
         "say": "AUD-SY-1a46b00516",
         "stimulus": [
-          "AUD-WD-sock"
+          "AUD-WD-shell"
         ],
-        "explanation": "AUD-SY-68c0629e4e",
+        "explanation": "AUD-SY-3f110f5080",
         "hint": "AUD-SY-aaf7fe7a2e"
       },
       "x_decodable_check": {
         "lesson_id": "L02-02",
         "texts": [
-          "sock"
+          "shell"
         ]
       },
       "x_asset_refs": [
-        "AUD-WD-sock"
+        "AUD-WD-shell"
       ],
       "x_requires_audio": true,
       "x_remediation": {
@@ -1577,8 +1577,8 @@
           "audio": "AUD-WD-duck"
         },
         {
-          "text": "bell",
-          "audio": "AUD-WD-bell"
+          "text": "buzz",
+          "audio": "AUD-WD-buzz"
         },
         {
           "text": "miss",
@@ -1629,7 +1629,7 @@
         "say": "AUD-SY-22239fbfd7",
         "stimulus": [
           "AUD-WD-duck",
-          "AUD-WD-bell",
+          "AUD-WD-buzz",
           "AUD-WD-miss"
         ],
         "explanation": null,
@@ -1639,13 +1639,13 @@
         "lesson_id": "L02-02",
         "texts": [
           "duck",
-          "bell",
+          "buzz",
           "miss"
         ]
       },
       "x_asset_refs": [
         "AUD-WD-duck",
-        "AUD-WD-bell",
+        "AUD-WD-buzz",
         "AUD-WD-miss"
       ],
       "x_requires_audio": true,
@@ -1655,7 +1655,7 @@
         "note": ""
       },
       "x_model_responses": [
-        "duck, bell, miss"
+        "duck, buzz, miss"
       ],
       "x_common_errors": [
         "A sound has no letter (missing letter)",

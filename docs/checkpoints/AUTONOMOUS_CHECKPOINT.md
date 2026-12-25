@@ -2,6 +2,18 @@
 
 Hiệu lực: đến 07:00 ngày 25/12/2026 (giờ Việt Nam). Cập nhật mỗi giờ. Mục mới nhất nằm trên cùng.
 
+## Mốc 17 – 07:12, 25/12/2026 (giờ Việt Nam)
+
+- **Commit trước mốc này:** `cc925e4`; mốc này được ghi trong commit kế tiếp.
+- **Việc vừa xong:** soi nội dung nháp bằng số liệu và sửa hai lỗi sư phạm:
+  - Chữ l, z và zz chưa bao giờ được đánh vần hay viết trong cả chương trình; chữ y vắng ngay trong bài dạy nó. Đã đổi từ trong các bài ghép, nghe viết: L01-05 (log, lap), L01-06 (yes, zap), L01-08 (log, kid, zap), L02-02 (buzz, và shell để ôn lại sh). Chỉ thêm một từ mới vào danh sách từ, "shell", ghép từ âm đã dạy. Thứ tự dạy âm không đổi.
+  - Hai câu hỏi đọc hiểu (L01-05, L01-06) có đáp án đúng dài gấp đôi các lựa chọn khác, trẻ đoán được mà không cần đọc. Đã viết lại lựa chọn sai.
+  - Bộ kiểm tra nội dung có thêm hai luật để cả hai lỗi không quay lại (đã thử trên nội dung cũ: bắt đủ).
+- **Kết quả kiểm tra:** nội dung 0 lỗi, 0 cảnh báo; 211 test đạt; bốn bài đã sửa đi lại ở 390×844, sai hai lần: 0 lỗi. Giọng nháp: 752/779 tệp, vẫn thiếu 27.
+- **Việc tiếp theo:** báo cáo cuối lúc 07:40.
+- **Vướng mắc:** như mốc 15. Các từ thay thế cần chuyên gia duyệt như phần nháp còn lại.
+- **Chờ CEO quyết định:** xem mục cuối tệp.
+
 ## Mốc 16 – 07:04, 25/12/2026 (giờ Việt Nam)
 
 - **CEO kéo dài chế độ tự chủ tới 07:40.** Lịch mỗi giờ đã tắt; báo cáo cuối đặt lúc 07:40.

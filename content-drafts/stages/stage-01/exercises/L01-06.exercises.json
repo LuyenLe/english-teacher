@@ -815,27 +815,27 @@
       "items": [
         {
           "id": "i1",
-          "text": "o"
+          "text": "s"
         },
         {
           "id": "i2",
-          "text": "x"
+          "text": "y"
         },
         {
           "id": "i3",
-          "text": "f"
+          "text": "e"
         }
       ],
       "accepted_answers": null,
       "answer_key": [
+        "i2",
         "i3",
-        "i1",
-        "i2"
+        "i1"
       ],
       "feedback": {
-        "correct": "Yes! The word is fox. The letter x says two sounds together.",
+        "correct": "Yes! The word is yes. It has 3 sounds.",
         "incorrect": "Not quite. Look again and try once more.",
-        "explanation": "The word is fox. The letter x says two sounds together.",
+        "explanation": "The word is yes. It has 3 sounds.",
         "hint": "Say the word slowly. Which sound do you hear first?"
       },
       "scoring": {
@@ -863,31 +863,31 @@
       "x_say": "Listen. Build the word you hear.",
       "x_say_vi": "Nghe từ rồi ghép các chữ thành từ đó.",
       "x_hint_vi": "Nói từ thật chậm. Con nghe âm nào đầu tiên?",
-      "x_explanation_vi": "Từ đó là fox. Chữ x đọc thành hai âm đi liền nhau.",
+      "x_explanation_vi": "Từ đó là yes. Từ này có 3 âm.",
       "x_interaction": "build",
       "x_target": null,
-      "x_answer_word": "fox",
+      "x_answer_word": "yes",
       "x_audio": {
         "say": "AUD-SY-7f760b404e",
         "stimulus": [
-          "AUD-WD-fox"
+          "AUD-WD-yes"
         ],
-        "explanation": "AUD-SY-fca5edd6f5",
+        "explanation": "AUD-SY-250a2eec27",
         "hint": "AUD-SY-6382cc37f7"
       },
       "x_decodable_check": {
         "lesson_id": "L01-06",
         "texts": [
-          "fox"
+          "yes"
         ],
         "graphemes": [
-          "f",
-          "o",
-          "x"
+          "y",
+          "e",
+          "s"
         ]
       },
       "x_asset_refs": [
-        "AUD-WD-fox"
+        "AUD-WD-yes"
       ],
       "x_requires_audio": true,
       "x_remediation": {
@@ -1970,8 +1970,8 @@
       "options": null,
       "items": [
         {
-          "text": "van",
-          "audio": "AUD-WD-van"
+          "text": "zap",
+          "audio": "AUD-WD-zap"
         },
         {
           "text": "wet",
@@ -2025,7 +2025,7 @@
       "x_audio": {
         "say": "AUD-SY-22239fbfd7",
         "stimulus": [
-          "AUD-WD-van",
+          "AUD-WD-zap",
           "AUD-WD-wet",
           "AUD-WD-fox"
         ],
@@ -2035,13 +2035,13 @@
       "x_decodable_check": {
         "lesson_id": "L01-06",
         "texts": [
-          "van",
+          "zap",
           "wet",
           "fox"
         ]
       },
       "x_asset_refs": [
-        "AUD-WD-van",
+        "AUD-WD-zap",
         "AUD-WD-wet",
         "AUD-WD-fox"
       ],
@@ -2052,7 +2052,7 @@
         "note": ""
       },
       "x_model_responses": [
-        "van, wet, fox"
+        "zap, wet, fox"
       ],
       "x_common_errors": [
         "A sound has no letter (missing letter)",

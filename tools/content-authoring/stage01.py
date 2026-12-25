@@ -387,7 +387,7 @@ def l01_05():
         ex_listen_letter(L, "guided", 1, gr, p, dis, tb[gr], k=i); g.append(L.exercises[-1]["exercise_id"])
     ex_match_keywords(L, "guided", 1, [("b", "bat"), ("f", "fan"), ("l", "lap"), ("j", "jam")], tb["b"]); g.append(L.exercises[-1]["exercise_id"])
     ex_build(L, "guided", 3, "big", ["b", "i", "g"], bl); g.append(L.exercises[-1]["exercise_id"])
-    ex_build(L, "guided", 3, "jet", ["j", "e", "t"], bl); g.append(L.exercises[-1]["exercise_id"])
+    ex_build(L, "guided", 3, "log", ["l", "o", "g"], bl); g.append(L.exercises[-1]["exercise_id"])
     L.sc("guided", 3, "Tap one answer.", "Which one is a comma?", place([".", ",", "?"], ",", 1), ",", "A comma is a small mark with a tail.",
          skill("print.word_sentence"), text=[], remed=comma, rem_note="Comma"); g.append(L.exercises[-1]["exercise_id"])
     L.exblock("guided", g, "Guided practice", "Try these together. Listen, look and say the sounds.")
@@ -415,7 +415,7 @@ def l01_05():
     L.exblock("reading", [q], "Read the passage", "Read, then answer.")
     w = []
     write_letters(L, 5, "bflj", tb["formation"]); w.append(L.exercises[-1]["exercise_id"])
-    write_words(L, 3, ["bag", "fan", "jug"], bl); w.append(L.exercises[-1]["exercise_id"])
+    write_words(L, 3, ["bag", "fan", "lap"], bl); w.append(L.exercises[-1]["exercise_id"])
     write_sentence(L, 4, "Jim got the jam.", tb["no"]); w.append(L.exercises[-1]["exercise_id"])
     L.exblock("writing", w, "Write", "Listen, then write.")
     a = []
@@ -464,7 +464,7 @@ def l01_06():
         ex_listen_letter(L, "guided", 1, gr, p, dis, tb[gr], k=i + 1); g.append(L.exercises[-1]["exercise_id"])
     ex_match_keywords(L, "guided", 1, [("v", "van"), ("w", "web"), ("y", "yes"), ("z", "zip"), ("x", "six")], tb["v"]); g.append(L.exercises[-1]["exercise_id"])
     ex_build(L, "guided", 3, "van", ["v", "a", "n"], bl); g.append(L.exercises[-1]["exercise_id"])
-    ex_build(L, "guided", 3, "fox", ["f", "o", "x"], bl); g.append(L.exercises[-1]["exercise_id"])
+    ex_build(L, "guided", 3, "yes", ["y", "e", "s"], bl); g.append(L.exercises[-1]["exercise_id"])
     L.exblock("guided", g, "Guided practice", "Try these together. Listen, look and say the sounds.")
     i = []
     ex_phon(L, "independent", 2, "initial", ph("w"), ["web", "bed", "net"], bl, k=0); i.append(L.exercises[-1]["exercise_id"])
@@ -490,7 +490,7 @@ def l01_06():
     L.exblock("reading", [q], "Read the passage", "Read, then answer.")
     w = []
     write_letters(L, 5, "vwyzx", tb["formation"]); w.append(L.exercises[-1]["exercise_id"])
-    write_words(L, 3, ["van", "wet", "fox"], bl); w.append(L.exercises[-1]["exercise_id"])
+    write_words(L, 3, ["zap", "wet", "fox"], bl); w.append(L.exercises[-1]["exercise_id"])
     write_sentence(L, 4, "We can go.", tb["we"]); w.append(L.exercises[-1]["exercise_id"])
     L.exblock("writing", w, "Write", "Listen, then write.")
     a = []
@@ -650,7 +650,7 @@ def l01_08():
                   skill("comprehension.sequencing"), hint="Which happened first? Which happened last?", text=ev, remed=bl, rem_note="Story order")
     L.exblock("reading", [q, seq], "Read the story", "Read, then answer.")
     w = []
-    write_words(L, 5, ["jam", "bed", "fox", "mud"], bl); w.append(ids())
+    write_words(L, 5, ["mud", "log", "kid", "zap"], bl); w.append(ids())
     write_sentence(L, 5, "The pup got the bun.", t("L01-03", "the")); w.append(ids())
     bank = ["Jim", "Dad", "pup", "man", "bus", "bag", "bun", "nap", "the", "a", "was", "had", "got", "ran", "is", "on", "in", "to", "big", "sad"]
     model = ["The pup was bad.", "Jim had a bun in his bag.", "The man got on the bus."]

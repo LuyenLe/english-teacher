@@ -391,6 +391,14 @@ def main():
                 metrics["requires_audio"] += 1
             elif not any(a.startswith(("AUD-", "IMG-")) for a in e["x_asset_refs"]) and e["type"] != "short_written_response":
                 metrics["text_only_testable"] += 1
+        # reading a new letter is half of it: the learner must also spell with it, in the lesson that teaches it
+        said = [e.get("x_answer_word") or "" for e in EX if e["x_interaction"] in ("build", "spell")]
+        said += [e["answer_key"] for e in EX if e["x_interaction"] == "write_sentence"]
+        said += [q["text"] for e in EX if (e.get("x_write_mode") or "").startswith("dictate") for q in e["items"]]
+        spelled = {(g, p) for x in said for w in re.findall(r"[a-z]+", str(x).lower()) if w in LEX for g, p in LEX[w]["pairs"]}
+        for g in GPCS:
+            if g["introduced_in"] == lid and (g["grapheme"], g["phoneme"]) not in spelled:
+                r.err(lid, "C", f"the learner never spells a word with the new letters '{g['grapheme']}' ({g['phoneme']})")
         for o in objective_ids - covered:
             r.err(lid, "C", f"objective {o} has no exercise")
         # passages

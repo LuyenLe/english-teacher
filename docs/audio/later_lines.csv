@@ -31,12 +31,13 @@ aud-wd-robot,word,robot,"Say the word 'robot' once, clearly, en-US, neutral into
 aud-wd-rocket,word,rocket,"Say the word 'rocket' once, clearly, en-US, neutral intonation.",L00-08
 aud-wd-tomato,word,tomato,"Say the word 'tomato' once, clearly, en-US, neutral intonation.",L00-08
 aud-wd-umbrella,word,umbrella,"Say the word 'umbrella' once, clearly, en-US, neutral intonation.",L00-08
+aud-wd-bed,word,bed,"Say the word 'bed' once, clearly, en-US, neutral intonation.",L00-08 L00-09
 aud-wd-dog,word,dog,"Say the word 'dog' once, clearly, en-US, neutral intonation.",L00-08 L00-09 L00-10 L01-03
 aud-wd-pig,word,pig,"Say the word 'pig' once, clearly, en-US, neutral intonation.",L00-08 L00-09 L00-10 L01-03
 aud-wd-rug,word,rug,"Say the word 'rug' once, clearly, en-US, neutral intonation.",L00-08 L00-09 L00-10 L01-04
 aud-wd-sun,word,sun,"Say the word 'sun' once, clearly, en-US, neutral intonation.",L00-08 L00-09 L00-10 L01-04
 aud-wd-bag,word,bag,"Say the word 'bag' once, clearly, en-US, neutral intonation.",L00-08 L00-09 L00-10 L01-05
-aud-wd-fox,word,fox,"Say the word 'fox' once, clearly, en-US, neutral intonation.",L00-08 L00-09 L00-10 L01-06 L01-08
+aud-wd-fox,word,fox,"Say the word 'fox' once, clearly, en-US, neutral intonation.",L00-08 L00-09 L00-10 L01-06
 aud-wd-bug,word,bug,"Say the word 'bug' once, clearly, en-US, neutral intonation.",L00-08 L00-09 L00-10 L01-08
 aud-wd-pan,word,pan,"Say the word 'pan' once, clearly, en-US, neutral intonation.",L00-08 L00-09 L00-10 L01-08
 aud-wd-duck,word,duck,"Say the word 'duck' once, clearly, en-US, neutral intonation.",L00-08 L00-09 L00-10 L02-02
@@ -48,7 +49,6 @@ aud-wd-hen,word,hen,"Say the word 'hen' once, clearly, en-US, neutral intonation
 aud-wd-fan,word,fan,"Say the word 'fan' once, clearly, en-US, neutral intonation.",L00-08 L00-09 L01-05
 aud-wd-van,word,van,"Say the word 'van' once, clearly, en-US, neutral intonation.",L00-08 L00-09 L01-06
 aud-wd-bus,word,bus,"Say the word 'bus' once, clearly, en-US, neutral intonation.",L00-08 L00-09 L01-07
-aud-wd-bed,word,bed,"Say the word 'bed' once, clearly, en-US, neutral intonation.",L00-08 L00-09 L01-08
 aud-wd-mud,word,mud,"Say the word 'mud' once, clearly, en-US, neutral intonation.",L00-08 L00-09 L01-08
 aud-wd-dish,word,dish,"Say the word 'dish' once, clearly, en-US, neutral intonation.",L00-08 L00-09 L02-01
 aud-wd-fish,word,fish,"Say the word 'fish' once, clearly, en-US, neutral intonation.",L00-08 L00-09 L02-01
@@ -64,7 +64,7 @@ aud-wd-net,word,net,"Say the word 'net' once, clearly, en-US, neutral intonation
 aud-wd-tub,word,tub,"Say the word 'tub' once, clearly, en-US, neutral intonation.",L00-09
 aud-wd-rat,word,rat,"Say the word 'rat' once, clearly, en-US, neutral intonation.",L00-09 L00-10
 aud-wd-pin,word,pin,"Say the word 'pin' once, clearly, en-US, neutral intonation.",L00-09 L00-10 L01-02 L01-08
-aud-wd-log,word,log,"Say the word 'log' once, clearly, en-US, neutral intonation.",L00-09 L00-10 L01-08
+aud-wd-log,word,log,"Say the word 'log' once, clearly, en-US, neutral intonation.",L00-09 L00-10 L01-05 L01-08
 aud-wd-pot,word,pot,"Say the word 'pot' once, clearly, en-US, neutral intonation.",L00-09 L00-10 L01-08
 aud-wd-tap,word,tap,"Say the word 'tap' once, clearly, en-US, neutral intonation.",L00-09 L01-01
 aud-wd-tin,word,tin,"Say the word 'tin' once, clearly, en-US, neutral intonation.",L00-09 L01-02 L01-08
@@ -88,9 +88,9 @@ aud-wd-cap,word,cap,"Say the word 'cap' once, clearly, en-US, neutral intonation
 aud-wd-cot,word,cot,"Say the word 'cot' once, clearly, en-US, neutral intonation.",L01-03
 aud-wd-got,word,got,"Say the word 'got' once, clearly, en-US, neutral intonation.",L01-03
 aud-wd-i,word,I,"Say the word 'I' once, clearly, en-US, neutral intonation.",L01-03
-aud-wd-kid,word,kid,"Say the word 'kid' once, clearly, en-US, neutral intonation.",L01-03
 aud-wd-on,word,on,"Say the word 'on' once, clearly, en-US, neutral intonation.",L01-03
 aud-wd-the,word,the,"Say the word 'the' once, clearly, en-US, neutral intonation. Say it as in 'the cat': /ðə/.",L01-03 L01-04
+aud-wd-kid,word,kid,"Say the word 'kid' once, clearly, en-US, neutral intonation.",L01-03 L01-08
 aud-wd-hug,word,hug,"Say the word 'hug' once, clearly, en-US, neutral intonation.",L01-04
 aud-wd-hut,word,hut,"Say the word 'hut' once, clearly, en-US, neutral intonation.",L01-04
 aud-wd-red,word,red,"Say the word 'red' once, clearly, en-US, neutral intonation.",L01-04
@@ -107,12 +107,12 @@ aud-wd-go,word,go,"Say the word 'go' once, clearly, en-US, neutral intonation.",
 aud-wd-jug,word,jug,"Say the word 'jug' once, clearly, en-US, neutral intonation.",L01-05 L01-08
 aud-wd-be,word,be,"Say the word 'be' once, clearly, en-US, neutral intonation.",L01-06
 aud-wd-me,word,me,"Say the word 'me' once, clearly, en-US, neutral intonation.",L01-06
-aud-wd-zap,word,zap,"Say the word 'zap' once, clearly, en-US, neutral intonation.",L01-06
 aud-wd-zip,word,zip,"Say the word 'zip' once, clearly, en-US, neutral intonation.",L01-06
 aud-wd-we,word,we,"Say the word 'we' once, clearly, en-US, neutral intonation.",L01-06 L01-07
 aud-wd-yes,word,yes,"Say the word 'yes' once, clearly, en-US, neutral intonation.",L01-06 L01-07 L01-08
 aud-wd-he,word,he,"Say the word 'he' once, clearly, en-US, neutral intonation.",L01-06 L01-08
 aud-wd-wet,word,wet,"Say the word 'wet' once, clearly, en-US, neutral intonation.",L01-06 L01-08
+aud-wd-zap,word,zap,"Say the word 'zap' once, clearly, en-US, neutral intonation.",L01-06 L01-08
 aud-wd-as,word,as,"Say the word 'as' once, clearly, en-US, neutral intonation.",L01-07
 aud-wd-has,word,has,"Say the word 'has' once, clearly, en-US, neutral intonation.",L01-07
 aud-wd-his,word,his,"Say the word 'his' once, clearly, en-US, neutral intonation.",L01-07
@@ -138,6 +138,7 @@ aud-wd-kiss,word,kiss,"Say the word 'kiss' once, clearly, en-US, neutral intonat
 aud-wd-miss,word,miss,"Say the word 'miss' once, clearly, en-US, neutral intonation.",L02-02
 aud-wd-off,word,off,"Say the word 'off' once, clearly, en-US, neutral intonation.",L02-02
 aud-wd-puff,word,puff,"Say the word 'puff' once, clearly, en-US, neutral intonation.",L02-02
+aud-wd-shell,word,shell,"Say the word 'shell' once, clearly, en-US, neutral intonation.",L02-02
 aud-sn-the-dog-sat-on-a-log,sentence,The dog sat on a log.,,L00-01
 aud-sn-can-it-hop,sentence,Can it hop?,,L00-02
 aud-sn-can-it-run,sentence,Can it run?,,L00-02
@@ -546,6 +547,7 @@ aud-sy-0317518395,instruction,This is a comma. It shows a short pause.,,L01-05
 aud-sy-0fe81fce03,instruction,Where did Jen and Jim sit?,,L01-05
 aud-sy-1e3cf1a869,instruction,The last sentence says a bug sat on the jam.,,L01-05
 aud-sy-23578e911a,instruction,The word is bat.,,L01-05
+aud-sy-27e1b39101,instruction,The word is log. It has 3 sounds.,,L01-05
 aud-sy-2a3944229d,instruction,A hen can live in a pen.,,L01-05
 aud-sy-314f3fa9e7,instruction,"Today you will learn four more sounds, two tricky words and the comma.",,L01-05
 aud-sy-38965580dc,instruction,Big starts with b.,,L01-05
@@ -571,7 +573,6 @@ aud-sy-b0108fa7c4,instruction,Jam and ham end with the same sounds.,,L01-05
 aud-sy-b24dffaa45,instruction,You heard bin. Look at each letter and say its sound.,,L01-05
 aud-sy-b47b038b9e,instruction,"The letter f makes this sound, as in fan.",,L01-05
 aud-sy-c41cc46598,instruction,The letter f makes this sound. Listen.,,L01-05
-aud-sy-d31f71b75d,instruction,The word is jet. It has 3 sounds.,,L01-05
 aud-sy-d727a672db,instruction,The letter j makes this sound. Listen.,,L01-05
 aud-sy-dc688e4f58,instruction,Which one is a comma?,,L01-05
 aud-sy-f412ec3295,instruction,"The passage says Jen got a bun, a jug, and the jam.",,L01-05
@@ -582,6 +583,7 @@ aud-sy-09b7821e2e,instruction,The letter z makes this sound. Listen.,,L01-06
 aud-sy-136b81d37f,instruction,The letter w makes this sound. Listen.,,L01-06
 aud-sy-148673e50b,instruction,Today you will learn five more sounds and four tricky words. Then you will read a story.,,L01-06
 aud-sy-1f6dd8e3e6,instruction,The word is box.,,L01-06
+aud-sy-250a2eec27,instruction,The word is yes. It has 3 sounds.,,L01-06
 aud-sy-31b88c446e,instruction,The letter y makes this sound. Listen.,,L01-06
 aud-sy-4466e8dccb,instruction,You can sit in a van. You cannot sit in a web or in wax.,,L01-06
 aud-sy-44c6016f97,instruction,Who got in the van?,,L01-06
@@ -604,7 +606,6 @@ aud-sy-c62f6ec0e6,instruction,You heard zap. Look at each letter and say its sou
 aud-sy-c9d633ed38,instruction,The letter v makes this sound. Listen.,,L01-06
 aud-sy-edf429e58e,instruction,What pet did Wes and Zed get?,,L01-06
 aud-sy-f64f8df5fd,instruction,"The letter z makes this sound, as in zip.",,L01-06
-aud-sy-fca5edd6f5,instruction,The word is fox. The letter x says two sounds together.,,L01-06
 aud-sy-25c00e26c8,instruction,You heard we. It is a tricky word: learn it by heart.,,L01-06 L01-07
 aud-sy-a48b4b22ff,instruction,Box ends with the letter x. Fix ends with the letter x.,,L01-06 L01-07
 aud-sy-c5f11552e2,instruction,Tap ALL the words that end with this letter.,,L01-06 L01-07
@@ -724,6 +725,7 @@ aud-sy-25ae19b7a3,instruction,The letters ff make the same sound as f. Listen.,,
 aud-sy-316b65ee6c,instruction,Where can the duck hop?,,L02-02
 aud-sy-398eaf8809,instruction,Miss has the letters ss. Moss has the letters ss.,,L02-02
 aud-sy-3af0242e25,instruction,You heard rock. Look at the letters and say each sound.,,L02-02
+aud-sy-3f110f5080,instruction,The word is shell.,,L02-02
 aud-sy-50e2804966,instruction,The word is miss. It has 3 sounds.,,L02-02
 aud-sy-516f1afc4a,instruction,"At the end of a short word, one sound is often written with two letters. The two letters make one sound.",,L02-02
 aud-sy-5412346c4d,instruction,The story says the duck can hop on the dock.,,L02-02
@@ -735,7 +737,6 @@ aud-sy-629248e951,instruction,The letters zz make the same sound as z. Listen.,,
 aud-sy-63a2dcec9f,instruction,Duck and luck end with the same sounds.,,L02-02
 aud-sy-66e9079210,instruction,Duck ends with ck.,,L02-02
 aud-sy-677f661b5e,instruction,Each word ends with that sound.,,L02-02
-aud-sy-68c0629e4e,instruction,The word is sock.,,L02-02
 aud-sy-6dcbe945b3,instruction,The story says the bell is on the duck.,,L02-02
 aud-sy-6e6f6c4572,instruction,Tap ALL the words that end with two letters that are the same.,,L02-02
 aud-sy-6ff7b3e31a,instruction,The word is puff.,,L02-02

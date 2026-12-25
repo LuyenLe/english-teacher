@@ -1670,20 +1670,20 @@
       "options": null,
       "items": [
         {
-          "text": "jam",
-          "audio": "AUD-WD-jam"
-        },
-        {
-          "text": "bed",
-          "audio": "AUD-WD-bed"
-        },
-        {
-          "text": "fox",
-          "audio": "AUD-WD-fox"
-        },
-        {
           "text": "mud",
           "audio": "AUD-WD-mud"
+        },
+        {
+          "text": "log",
+          "audio": "AUD-WD-log"
+        },
+        {
+          "text": "kid",
+          "audio": "AUD-WD-kid"
+        },
+        {
+          "text": "zap",
+          "audio": "AUD-WD-zap"
         }
       ],
       "accepted_answers": null,
@@ -1729,10 +1729,10 @@
       "x_audio": {
         "say": "AUD-SY-22239fbfd7",
         "stimulus": [
-          "AUD-WD-jam",
-          "AUD-WD-bed",
-          "AUD-WD-fox",
-          "AUD-WD-mud"
+          "AUD-WD-mud",
+          "AUD-WD-log",
+          "AUD-WD-kid",
+          "AUD-WD-zap"
         ],
         "explanation": null,
         "hint": null
@@ -1740,17 +1740,17 @@
       "x_decodable_check": {
         "lesson_id": "L01-08",
         "texts": [
-          "jam",
-          "bed",
-          "fox",
-          "mud"
+          "mud",
+          "log",
+          "kid",
+          "zap"
         ]
       },
       "x_asset_refs": [
-        "AUD-WD-jam",
-        "AUD-WD-bed",
-        "AUD-WD-fox",
-        "AUD-WD-mud"
+        "AUD-WD-mud",
+        "AUD-WD-log",
+        "AUD-WD-kid",
+        "AUD-WD-zap"
       ],
       "x_requires_audio": true,
       "x_remediation": {
@@ -1759,7 +1759,7 @@
         "note": ""
       },
       "x_model_responses": [
-        "jam, bed, fox, mud"
+        "mud, log, kid, zap"
       ],
       "x_common_errors": [
         "A sound has no letter (missing letter)",

@@ -18,6 +18,7 @@
 - `tools/draft-import/walk.mjs` does every draft lesson like a learner; new content rules in `validate.py`.
 - When the browser saves nothing (a private window, for example), the home page and the lesson cover say so before the learner starts. Opening a lesson asks the browser to keep the saved progress.
 ### Fixed
+- Draft lessons: every new letter (l, y, z, zz were missing) is now also spelled in the lesson that teaches it; two reading questions no longer give the answer away by its length.
 - A double tap no longer skips a step or the feedback after an answer.
 - Matching tasks never open with both columns already lined up with the answers.
 - Writing: when the browser cannot save, the learner can still go on.
