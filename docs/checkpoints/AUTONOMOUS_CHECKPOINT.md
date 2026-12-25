@@ -2,6 +2,16 @@
 
 Hiệu lực: đến 07:00 ngày 25/12/2026 (giờ Việt Nam). Cập nhật mỗi giờ. Mục mới nhất nằm trên cùng.
 
+## Kết thúc chế độ tự chủ – 07:40, 25/12/2026 (giờ Việt Nam)
+
+- **Bản cuối của mã và nội dung:** `15ed31c`. Commit ghi mục này chỉ đổi tài liệu.
+- **Lịch tự chạy của English Teacher:** đã tắt. Không còn lịch nào của dự án này đang chạy.
+- **Trạng thái:** 19 bài nháp học được từ đầu đến cuối trong bản xem thử nội bộ. **Chưa phải sản phẩm hoàn chỉnh:** chưa có chuyên gia duyệt, chưa có âm thanh chính thức, chưa thử trên máy thật hay với trẻ. Ứng dụng chính thức vẫn chỉ có dữ liệu mẫu.
+- **Bằng chứng:** 211 test, 27 test trình duyệt, nội dung 0 lỗi 0 cảnh báo, 19 bài đi hết ở 390×664 và 390×844 (`docs/qa/TEACHING_FLOW_TEST_EVIDENCE.md`).
+- **Còn thiếu:** 26 âm do người bản ngữ thu; 27 trong 780 câu đọc nháp; hình khẩu hình miệng; bài L00-07; phần còn lại của Stage 02 và Stage 03 đến 07.
+- **Không làm:** không merge, không mở PR, không xuất bản, không duyệt nội dung, không đổi thứ tự dạy âm.
+- **Chờ CEO quyết định:** xem mục cuối tệp.
+
 ## Mốc 20 – 07:24, 25/12/2026 (giờ Việt Nam)
 
 - **Commit trước mốc này:** `99623a8`; mốc này được ghi trong commit kế tiếp.
