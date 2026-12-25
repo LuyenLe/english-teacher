@@ -263,8 +263,10 @@ body:has(.flow) main { padding-top: 6px; max-width: 58rem; }
 .stepfoot button, .finish a.primary { animation: arm .45s !important; }
 /* A phone with the browser bars showing: the writing area must be in full view above the buttons, so the model letter and its button share one row. */
 @media (max-width: 46rem) and (min-height: 30.01rem) and (max-height: 50rem) {
-  .practice { gap: 6px; } .practice .model { grid-auto-flow: column; align-items: center; gap: 14px; } .model .strokes { height: 112px; }
-  .step:has(.practice) { gap: 8px; } .teachbody:has(.practice), .teachbody:has(.practice) > * { gap: 6px; }
+  .practice { gap: 6px; } .practice .model { grid-auto-flow: column; align-items: center; gap: 14px; } .model .strokes { height: 96px; }
+  .step:has(.practice) { gap: 6px; padding-top: 2px; } .step:has(.practice) .say h1 { font-size: 1.1rem; } .step:has(.practice) .say .gloss { font-size: .92rem; line-height: 1.3; } .teachbody:has(.practice), .teachbody:has(.practice) > * { gap: 6px; }
+  .step:has(.practice) .tabs { gap: 4px; } .step:has(.practice) .tabs button { min-width: min(46px, 12vw); padding-inline: 2px; }
+  .activity .work { gap: 10px; } .do-count_beats .wordpic, .do-count_sounds .wordpic { width: 76px; height: 76px; } .do-count_beats .gloss, .do-count_sounds .gloss { line-height: 1.2; } .match { row-gap: 8px; }
   .do-letters, .do-strokes, .do-letters .work, .do-strokes .work { gap: 6px; }
 }
 @media (max-width: 46rem) and (min-height: 30.01rem) and (max-height: 38rem) {

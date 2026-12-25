@@ -2,6 +2,16 @@
 
 Hiệu lực: đến 07:00 ngày 25/12/2026 (giờ Việt Nam). Cập nhật mỗi giờ. Mục mới nhất nằm trên cùng.
 
+## Mốc 20 – 07:24, 25/12/2026 (giờ Việt Nam)
+
+- **Commit trước mốc này:** `99623a8`; mốc này được ghi trong commit kế tiếp.
+- **Việc vừa xong:** đo 387 màn bài tập ở cỡ iPhone khi thanh trình duyệt còn hiện (390×664) và sửa hai chỗ: cả 9 câu đếm nhịp có toàn bộ đáp án nằm dưới thanh nút; hai màn dạy viết (L00-03, L00-06) vẫn bị che khung viết. Giờ cả hai hiện trọn.
+- **Còn lại, chấp nhận được:** ở câu đọc hiểu, đoạn văn đứng trước nên phải cuộn để thấy hết đáp án; vài bài nối có hàng cuối cần cuộn.
+- **Kết quả kiểm tra:** cả 19 bài ở 390×664, sai hai lần: 582 bước; lỗi duy nhất là khung viết ở L00-03, đã sửa và đi lại L00-03 đến L00-06, L01-05: 0 lỗi. 211 test và 27 test trình duyệt đạt.
+- **Việc tiếp theo:** báo cáo cuối lúc 07:40.
+- **Vướng mắc:** như mốc 15.
+- **Chờ CEO quyết định:** xem mục cuối tệp.
+
 ## Mốc 19 – 07:20, 25/12/2026 (giờ Việt Nam)
 
 - **Commit trước mốc này:** `007ae42`; mốc này được ghi trong commit kế tiếp.
