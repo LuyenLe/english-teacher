@@ -1,0 +1,264 @@
+#S 5 | Công việc | Ngày đầu đi làm, họp, phỏng vấn | office | tom
+== 21 | office | id-button | Ngày đầu đi làm | Chào đồng nghiệp, hỏi chỗ ngồi và việc cần làm
+ctx: Hôm nay là ngày đầu bạn đi làm. Quản lý Grace đón bạn.
+w: It's my first day. = Hôm nay là ngày đầu của tôi. ; Let me show you around. = Để tôi dẫn bạn đi một vòng. ; Who should I ask? = Tôi nên hỏi ai? ; Feel free to ask. = Cứ hỏi thoải mái nhé. ; I'm looking forward to it. = Tôi rất mong chờ.
+dlg: grace
+grace: Welcome to the team, An! How are you feeling? = Chào mừng bạn vào nhóm, An! Bạn thấy sao?
+me: A little nervous, but excited. = Hơi hồi hộp, nhưng háo hức ạ.
+grace: That's normal. Let me show you around. = Bình thường thôi. Để tôi dẫn bạn đi một vòng.
+me: Thank you. Where will I be sitting? = Cảm ơn chị. Tôi sẽ ngồi ở đâu ạ?
+grace: Right here, next to David. He'll train you this week. = Ngay đây, cạnh David. Tuần này anh ấy sẽ hướng dẫn bạn.
+me: Great. If I have a question, who should I ask? = Tốt quá. Nếu có thắc mắc, tôi nên hỏi ai ạ?
+grace: Ask David first, or send me a message. = Hỏi David trước, hoặc nhắn tin cho tôi.
+me: Got it. I'm looking forward to working with everyone. = Tôi hiểu rồi. Tôi rất mong được làm việc với mọi người.
+gist: Đoạn này xảy ra khi nào? | Ngày đầu An đi làm | Buổi phỏng vấn | Ngày An nghỉ việc
+ask: Ai hướng dẫn An tuần này? | David | Grace | Không có ai
+ask: An cảm thấy thế nào? | Hồi hộp nhưng háo hức | Mệt và buồn | Bực mình
+gap: A little [nervous|service|serious], but excited.
+gap: He'll [train|trade|try] you this week.
+gap: Ask David [first|fast|for it], or send me a message.
+link: Let me show you around. ~ Lemme show you around. ~ Let me nói nhanh thành lemme.
+link: next to David ~ next to David ~ Hai âm t gặp nhau chỉ đọc một lần: neks-to.
+1 Mong gì: working with you = được làm việc cùng bạn [] ; meeting the team = được gặp cả nhóm [] ; learning new things = được học điều mới []
+2 Khi nào: this week = tuần này [] ; next month = tháng sau [] ; at the new office = ở văn phòng mới []
+p: I'm looking forward to {1} {2}. = Tôi mong {1} {2}.
+free: Tell me about your first day at a job or school. = Kể về ngày đầu bạn đi làm hoặc đi học. | I was... / I met... / At first... | I was very nervous. At first I didn't know anyone, but people were kind. = Tôi rất hồi hộp. Lúc đầu tôi không quen ai, nhưng mọi người tử tế.
+free: A new person joins your team. What do you say? = Có người mới vào nhóm. Bạn nói gì? | Welcome... / Let me... / Feel free... | Welcome to the team! Let me show you around. Feel free to ask me anything. = Chào mừng bạn! Để tôi dẫn bạn đi một vòng. Cứ hỏi tôi bất cứ điều gì nhé.
+
+== 22 | office | spiral-calendar | Hẹn giờ họp | Đề nghị giờ, dời lịch, chốt lịch
+ctx: David cần họp với bạn về bản báo cáo.
+w: Are you available on Tuesday? = Thứ ba bạn rảnh không? ; Something came up. = Có việc đột xuất. ; Can we push it back? = Mình lùi lại được không? ; Let's say ten thirty. = Cứ cho là mười giờ rưỡi nhé. ; I'll send you an invite. = Tôi sẽ gửi lời mời họp.
+dlg: david
+david: Hi, An. Are you available on Tuesday morning? = Chào An. Sáng thứ ba bạn rảnh không?
+me: I think so. What's it about? = Chắc là có. Về việc gì vậy?
+david: The sales report. I need about an hour. = Báo cáo bán hàng. Tôi cần khoảng một tiếng.
+me: Okay. How about nine? = Được. Chín giờ nhé?
+david: Nine is a little early. Can we push it back to ten thirty? = Chín giờ hơi sớm. Lùi tới mười giờ rưỡi được không?
+me: That's fine. Should we meet in person or online? = Được thôi. Mình gặp trực tiếp hay họp trên mạng?
+david: In person is better. I'll book a room. = Trực tiếp thì hơn. Tôi sẽ đặt phòng.
+me: Perfect. I'll bring the numbers. = Tuyệt. Tôi sẽ mang số liệu theo.
+gist: Họ hẹn họp lúc nào? | Thứ ba, 10 giờ 30 | Thứ ba, 9 giờ | Thứ năm, 10 giờ 30
+ask: Họp về việc gì? | Báo cáo bán hàng | Tuyển người mới | Tiệc cuối năm
+ask: Họ họp thế nào? | Gặp trực tiếp | Họp trên mạng | Qua điện thoại
+gap: Are you available on [Tuesday|Thursday|today] morning?
+gap: The sales [report|record|resort].
+gap: I'll [book|look|cook] a room.
+link: What's it about? ~ What's it about? ~ What's it about nối một mạch: what-si-dabout.
+link: How about nine? ~ How 'bout nine? ~ About mất âm đầu, nghe như 'bout.
+1 Dời gì: the meeting = cuộc họp [] ; our call = cuộc gọi của chúng ta [] ; the interview = buổi phỏng vấn []
+2 Tới khi nào: to Thursday = sang thứ năm [] ; to the afternoon = sang buổi chiều [] ; to next week = sang tuần sau []
+p: Can we move {1} {2}? = Mình dời {1} {2} được không?
+free: You can't come to a meeting. Explain and suggest a new time. = Bạn không họp được. Hãy giải thích và đề nghị giờ khác. | Something came up / Can we...? / How about...? | I'm sorry, something came up. Can we move the meeting to Friday at three? = Xin lỗi, tôi có việc đột xuất. Mình dời cuộc họp sang ba giờ thứ sáu được không?
+free: Do you like meetings? Why or why not? = Bạn có thích họp không? Vì sao? | I like... when / too long / I prefer... | I like short meetings. When they are too long, people get tired. = Tôi thích họp ngắn. Khi họp quá dài, mọi người mệt.
+
+== 23 | office | raised-hand | Chưa hiểu thì hỏi lại | Xin nhắc lại, xác nhận và nhờ giúp
+ctx: David giao việc cho bạn nhưng nói hơi nhanh.
+w: Sorry, I didn't catch that. = Xin lỗi, tôi chưa nghe kịp. ; What do you mean by that? = Ý bạn là sao? ; So you want me to... = Vậy là bạn muốn tôi... ; Could you give me a hand? = Bạn giúp tôi một tay được không? ; Just to be clear. = Cho rõ ràng nhé.
+dlg: david
+david: Can you send the file to the client by noon? = Bạn gửi tệp cho khách trước buổi trưa được không?
+me: Sorry, I didn't catch that. By when? = Xin lỗi, tôi chưa nghe kịp. Trước khi nào?
+david: By noon. Twelve o'clock. = Trước buổi trưa. Mười hai giờ.
+me: Okay. Just to be clear, which file do you mean? = Vâng. Cho rõ nhé, ý anh là tệp nào?
+david: The price list, not the contract. = Bảng giá, không phải hợp đồng.
+me: So you want me to send the price list before twelve. = Vậy anh muốn tôi gửi bảng giá trước mười hai giờ.
+david: That's right. And copy me on the email. = Đúng rồi. Và gửi bản sao cho tôi nữa.
+me: No problem. I'll do it now. = Không thành vấn đề. Tôi làm ngay.
+gist: An cần làm gì? | Gửi bảng giá trước 12 giờ | Gửi hợp đồng tối nay | Gọi cho khách hàng
+ask: Tệp nào không cần gửi? | Hợp đồng | Bảng giá | Cả hai
+ask: An làm gì khi chưa nghe rõ? | Hỏi lại ngay | Đoán ý | Im lặng
+gap: Can you send the file to the [client|climate|clinic] by noon?
+gap: The price [list|least|lift], not the contract.
+gap: And [copy|coffee|call] me on the email.
+link: I didn't catch that. ~ I didn't catch that. ~ Didn't bỏ âm t cuối, nghe như di-dn.
+link: So you want me to send it? ~ So ya want me ta send it? ~ You và to đều đọc rất nhẹ.
+1 Mở lời: Just to be clear, = Cho rõ nhé, [] ; Let me check, = Để tôi xác nhận, []
+2 Việc gì: call the client = gọi cho khách [] ; finish the report = làm xong báo cáo [] ; book the tickets = đặt vé []
+3 Khi nào: today = hôm nay [] ; by Friday = trước thứ sáu []
+p: {1} you want me to {2} {3}? = {1} bạn muốn tôi {2} {3}?
+free: Someone speaks too fast on the phone. What do you say? = Người ta nói quá nhanh qua điện thoại. Bạn nói gì? | Sorry, I didn't... / Could you...? | Sorry, I didn't catch that. Could you say it again, a little more slowly? = Xin lỗi, tôi chưa nghe kịp. Bạn nói lại chậm hơn một chút được không?
+free: Ask a coworker for help. = Nhờ một đồng nghiệp giúp. | Do you have a minute? / Could you...? / I'm trying to... | Hey, do you have a minute? I'm trying to open this file. Could you give me a hand? = Này, bạn có một phút không? Tôi đang mở tệp này. Bạn giúp tôi một tay nhé?
+
+== 24 | office | handshake | Phỏng vấn xin việc | Nói về bản thân, điểm mạnh, lý do ứng tuyển
+ctx: Bạn đi phỏng vấn. Tom là người phỏng vấn.
+w: Tell me about yourself. = Hãy giới thiệu về bạn. ; I have three years of experience. = Tôi có ba năm kinh nghiệm. ; I'm good with people. = Tôi giỏi giao tiếp. ; I want to learn more. = Tôi muốn học thêm. ; Thank you for your time. = Cảm ơn anh đã dành thời gian.
+dlg: tom
+tom: Thanks for coming in. Tell me about yourself. = Cảm ơn bạn đã tới. Hãy giới thiệu về bạn.
+me: Sure. I have three years of experience in customer service. = Vâng. Tôi có ba năm kinh nghiệm chăm sóc khách hàng.
+tom: What do you do well? = Bạn làm tốt điều gì?
+me: I'm good with people, and I stay calm under pressure. = Tôi giỏi giao tiếp, và giữ được bình tĩnh khi áp lực.
+tom: Can you give me an example? = Bạn cho tôi một ví dụ nhé?
+me: Last year, I helped an angry customer, and now he is a regular. = Năm ngoái tôi giúp một khách đang giận, và giờ anh ấy là khách quen.
+tom: That's great. Why do you want this job? = Hay lắm. Vì sao bạn muốn công việc này?
+me: I like your products, and I want to learn more about business. = Tôi thích sản phẩm của công ty, và muốn học thêm về kinh doanh.
+gist: Đây là cuộc trò chuyện gì? | Phỏng vấn xin việc | Khách phàn nàn | Họp nhóm
+ask: An có bao nhiêu năm kinh nghiệm? | 3 năm | 13 năm | 1 năm
+ask: Vị khách giận dữ giờ ra sao? | Thành khách quen | Không quay lại | Làm cùng An
+gap: I have three years of [experience|experiment|expense] in customer service.
+gap: I stay [calm|come|cold] under pressure.
+gap: I helped an [angry|hungry|Andy] customer.
+link: Tell me about yourself. ~ Tell me 'bout yourself. ~ Tell me about nói liền một hơi.
+link: Can you give me an example? ~ C'n you gimme an example? ~ Give me nói nhanh thành gimme.
+1 Điểm mạnh: working with people = làm việc với mọi người [] ; solving problems = giải quyết vấn đề [] ; learning new things = học điều mới []
+2 Vì sao: I listen carefully = tôi lắng nghe kỹ [] ; I stay calm = tôi giữ bình tĩnh [] ; I ask a lot of questions = tôi hay đặt câu hỏi []
+p: I'm good at {1} because {2}. = Tôi giỏi {1} vì {2}.
+free: Tell me about yourself. = Hãy giới thiệu về bạn. | I'm... / I have... years of... / I like... | I'm An. I have five years of experience in sales. I like meeting people and solving problems. = Tôi là An. Tôi có năm năm kinh nghiệm bán hàng. Tôi thích gặp gỡ và giải quyết vấn đề.
+free: Tell me about a problem you solved. = Kể về một vấn đề bạn từng giải quyết. | Last year... / There was... / So I... | Last month, our printer broke before a big meeting, so I found a shop that opened early. = Tháng trước, máy in hỏng ngay trước buổi họp lớn, nên tôi tìm một tiệm mở cửa sớm.
+
+== 25 | office | laptop | Họp trên mạng | Xử lý mất tiếng, mất hình, xin nhắc lại
+ctx: Bạn đang họp trên mạng với Emma thì tiếng bị ngắt.
+w: Can you hear me? = Bạn nghe tôi không? ; You're on mute. = Bạn đang tắt tiếng. ; You're breaking up. = Tiếng của bạn bị ngắt quãng. ; Let me share my screen. = Để tôi chia sẻ màn hình. ; Let's get started. = Mình bắt đầu nhé.
+dlg: emma
+me: Hi, Emma. Can you hear me? = Chào Emma. Bạn nghe tôi không?
+emma: Yes, but you're breaking up a little. = Có, nhưng tiếng bạn hơi ngắt quãng.
+me: Sorry. Let me turn off my camera. Is it better now? = Xin lỗi. Để tôi tắt máy quay. Giờ đỡ hơn chưa?
+emma: Much better. Let's get started. = Đỡ nhiều rồi. Mình bắt đầu nhé.
+me: Okay. I'll share my screen. Can you see it? = Vâng. Tôi chia sẻ màn hình nhé. Bạn thấy không?
+emma: I can see the chart, but it's too small. = Tôi thấy biểu đồ, nhưng nhỏ quá.
+me: How about now? = Giờ thì sao?
+emma: Perfect. Go ahead. = Tốt rồi. Bạn nói đi.
+gist: Họ gặp chuyện gì? | Tiếng bị ngắt quãng | Emma tới trễ | Mất tài liệu
+ask: An làm gì để tiếng rõ hơn? | Tắt máy quay | Đổi phòng | Gọi lại
+ask: Emma nói gì về biểu đồ? | Quá nhỏ | Quá nhiều màu | Sai số
+gap: You're [breaking|baking|breathing] up a little.
+gap: Let me turn [off|on|up] my camera.
+gap: I can see the [chart|charge|cart], but it's too small.
+link: Let me turn off my camera. ~ Lemme turn off my camera. ~ Turn off nối liền, nghe như tur-noff.
+link: Is it better now? ~ Is it better now? ~ Is it nối thành i-zit. Better: âm t đọc nhẹ như d.
+1 Nhờ gì: turn up your volume = tăng âm lượng [] ; share your screen = chia sẻ màn hình [] ; say that one more time = nói lại lần nữa []
+2 Vì sao: I can't hear you = tôi không nghe thấy bạn [] ; I missed the last part = tôi bị lỡ phần cuối []
+p: Could you {1}? {2}. = Bạn {1} được không? {2}.
+free: Your internet is bad in a meeting. What do you say? = Mạng của bạn yếu khi đang họp. Bạn nói gì? | Sorry... / Can you hear me? / Let me... | Sorry, my internet is slow today. Can you hear me? Let me call in from my phone. = Xin lỗi, hôm nay mạng của tôi chậm. Bạn nghe tôi không? Để tôi gọi vào bằng điện thoại.
+free: Do you prefer working from home or at the office? = Bạn thích làm ở nhà hay ở văn phòng? | I prefer... / because... / but sometimes... | I prefer working from home because it's quiet. But sometimes I miss my coworkers. = Tôi thích làm ở nhà hơn vì yên tĩnh. Nhưng đôi khi tôi nhớ đồng nghiệp.
+
+#S 6 | Nói dài và nói sâu | Kể chuyện, nêu ý kiến, so sánh, giải quyết việc | park | sara
+== 26 | park | camping | Kể về cuối tuần | Kể việc đã xảy ra theo thứ tự
+ctx: Sáng thứ hai, Jack hỏi cuối tuần của bạn thế nào.
+w: How was your weekend? = Cuối tuần của bạn thế nào? ; We went camping. = Chúng tôi đi cắm trại. ; It started raining. = Trời bắt đầu mưa. ; In the end, = Cuối cùng thì, ; It was worth it. = Rất đáng.
+dlg: jack
+jack: Hey! How was your weekend? = Này! Cuối tuần của bạn thế nào?
+me: It was fun, but a little crazy. We went camping. = Vui, nhưng hơi điên rồ. Tụi mình đi cắm trại.
+jack: Nice! What happened? = Hay thế! Có chuyện gì à?
+me: First, we got lost. Then it started raining. = Đầu tiên tụi mình lạc đường. Rồi trời bắt đầu mưa.
+jack: Oh no! Did you go home? = Trời ơi! Bạn có về nhà không?
+me: No. We found a small cabin and made hot soup. = Không. Tụi mình tìm được một căn nhà gỗ nhỏ và nấu súp nóng.
+jack: That actually sounds great. = Nghe cũng tuyệt đấy chứ.
+me: It was. In the end, we saw a beautiful sunrise. = Đúng vậy. Cuối cùng tụi mình thấy bình minh rất đẹp.
+gist: Chuyến đi kết thúc thế nào? | Vui, được ngắm bình minh | Phải về nhà sớm | Có người bị thương
+ask: Chuyện gì xảy ra đầu tiên? | Lạc đường | Trời mưa | Nấu súp
+ask: Họ trú ở đâu? | Căn nhà gỗ nhỏ | Trong xe | Khách sạn
+gap: First, we got [lost|last|locked].
+gap: We found a small [cabin|cousin|kitchen] and made hot soup.
+gap: We saw a beautiful [sunrise|surprise|sunset].
+link: What happened? ~ What happened? ~ Đuôi ed trong happened chỉ là âm d nhẹ, không thêm tiếng.
+link: We got lost. ~ We got lost. ~ Got lost: âm t thứ nhất gần như câm, chỉ ngắt rất ngắn.
+1 Đầu tiên: we got lost = chúng tôi lạc đường [] ; we missed the bus = chúng tôi lỡ xe buýt [] ; it started raining = trời bắt đầu mưa []
+2 Cuối cùng: we had a great time = chúng tôi rất vui [] ; we got home safely = chúng tôi về nhà an toàn [] ; we laughed about it = chúng tôi cười về chuyện đó []
+p: First, {1}. In the end, {2}. = Đầu tiên, {1}. Cuối cùng, {2}.
+free: How was your weekend? = Cuối tuần của bạn thế nào? | First... / Then... / In the end... | It was relaxing. First, I slept late. Then I had lunch with my parents. In the end, we watched a movie together. = Rất thư giãn. Đầu tiên tôi ngủ dậy muộn. Rồi tôi ăn trưa với bố mẹ. Cuối cùng cả nhà xem phim.
+free: Tell me a funny story from your life. = Kể một chuyện vui của bạn. | One day... / Suddenly... / Everyone... | One day, I put salt in my coffee. I drank it in front of my boss and tried to smile. = Có lần tôi cho muối vào cà phê. Tôi uống trước mặt sếp và cố mỉm cười.
+
+== 27 | cafe | speech-balloon | Nêu ý kiến | Đồng ý, không đồng ý một cách nhẹ nhàng
+ctx: Bạn và Sara bàn chuyện dùng điện thoại trong bữa ăn.
+w: What do you think? = Bạn nghĩ sao? ; In my opinion, = Theo tôi thì, ; I see your point. = Tôi hiểu ý bạn. ; I'm not so sure. = Tôi không chắc lắm. ; It depends. = Còn tùy.
+dlg: sara
+sara: I think phones at dinner are a bad idea. What do you think? = Mình nghĩ dùng điện thoại lúc ăn tối là không hay. Bạn nghĩ sao?
+me: I see your point, but it depends. = Mình hiểu ý bạn, nhưng còn tùy.
+sara: Really? On what? = Thật à? Tùy vào gì?
+me: Sometimes I need to answer my kids. = Đôi khi mình phải trả lời các con.
+sara: That's true. But people should talk to each other. = Cũng đúng. Nhưng mọi người nên nói chuyện với nhau.
+me: I agree with that. We have a rule at home. = Điều đó thì mình đồng ý. Nhà mình có một quy định.
+sara: Oh yeah? What is it? = Vậy hả? Quy định gì?
+me: No phones for the first twenty minutes. = Hai mươi phút đầu không dùng điện thoại.
+gist: Hai người bàn về chuyện gì? | Dùng điện thoại khi ăn tối | Mua điện thoại mới | Món ăn tối nay
+ask: Quy định ở nhà An là gì? | 20 phút đầu không dùng điện thoại | Cấm hẳn điện thoại | Ăn xong trong 20 phút
+ask: Vì sao đôi khi An cần điện thoại? | Trả lời các con | Xem phim | Chụp món ăn
+gap: I see your [point|paint|pound], but it depends.
+gap: People should talk to [each other|another|their mother].
+gap: We have a [rule|room|roll] at home.
+link: What do you think? ~ Whaddaya think? ~ What do you dính thành một cụm rất ngắn.
+link: But it depends. ~ But it depends. ~ But it nối liền, nghe như bu-dit.
+1 Mở lời: In my opinion, = Theo tôi, [] ; I'm not sure, but I think = Tôi không chắc, nhưng tôi nghĩ []
+2 Chủ đề: working from home = làm việc ở nhà [] ; learning online = học trên mạng [] ; living in a big city = sống ở thành phố lớn []
+3 Ý: is a good idea = là ý hay [] ; is not for everyone = không hợp với tất cả mọi người []
+p: {1} {2} {3}. = {1} {2} {3}.
+free: Should children have phones? What do you think? = Trẻ em có nên có điện thoại không? Bạn nghĩ sao? | I think... / because... / It depends on... | I think it depends on their age. Small children don't need phones, but teenagers do. = Tôi nghĩ còn tùy tuổi. Trẻ nhỏ không cần điện thoại, nhưng thiếu niên thì cần.
+free: Is it better to live in a city or in the country? = Sống ở thành phố hay ở quê tốt hơn? | In my opinion... / There are... / but... | In my opinion, the country is better for families. The air is clean and life is slower. = Theo tôi, ở quê tốt hơn cho gia đình. Không khí sạch và cuộc sống chậm hơn.
+
+== 28 | store | balance-scale | So sánh và chọn | So sánh hai lựa chọn và nói lý do
+ctx: Bạn cần mua máy tính xách tay. Ben tư vấn cho bạn.
+w: What's the difference? = Khác nhau ở chỗ nào? ; This one is lighter. = Cái này nhẹ hơn. ; It's more expensive. = Nó đắt hơn. ; It's not as fast. = Nó không nhanh bằng. ; I'll go with this one. = Tôi chọn cái này.
+dlg: ben
+me: I'm trying to choose a laptop. What's the difference between these two? = Tôi đang chọn máy tính. Hai cái này khác nhau chỗ nào?
+ben: This one is lighter, but the other one is faster. = Cái này nhẹ hơn, nhưng cái kia nhanh hơn.
+me: Which one has a better battery? = Cái nào pin tốt hơn ạ?
+ben: The lighter one. It lasts about ten hours. = Cái nhẹ. Pin được khoảng mười tiếng.
+me: I travel a lot, so that's important to me. = Tôi hay đi lại, nên điều đó quan trọng với tôi.
+ben: Then I'd get the lighter one. It's a hundred dollars more, though. = Vậy tôi sẽ chọn cái nhẹ. Nhưng nó đắt hơn một trăm đô.
+me: That's okay. I'll go with that one. = Không sao. Tôi chọn cái đó.
+ben: Good choice. Let me get you a new one. = Chọn hay đấy. Để tôi lấy cho bạn máy mới.
+gist: Khách chọn máy nào? | Máy nhẹ hơn | Máy nhanh hơn | Không mua máy nào
+ask: Pin máy đó dùng được bao lâu? | Khoảng 10 tiếng | Khoảng 2 tiếng | Khoảng 100 phút
+ask: Vì sao khách chọn máy đó? | Hay đi lại | Thích chơi trò chơi | Vì rẻ hơn
+gap: This one is [lighter|later|louder], but the other one is faster.
+gap: It [lasts|lists|costs] about ten hours.
+gap: I [travel|trouble|trade] a lot, so that's important to me.
+link: What's the difference between these two? ~ What's the diff'rence between these two? ~ Difference thường chỉ đọc hai tiếng: dif-rence.
+link: I'm trying to choose. ~ I'm tryin' ta choose. ~ Trying to nói nhanh, nghe như try-na.
+1 Cái nào: This one = Cái này [] ; The blue one = Cái màu xanh [] ; The other one = Cái kia []
+2 Hơn gì: cheaper = rẻ hơn [] ; lighter = nhẹ hơn [] ; easier to use = dễ dùng hơn []
+3 Nhưng: it's not as fast = nó không nhanh bằng [] ; the battery is small = pin yếu []
+p: {1} is {2}, but {3}. = {1} {2}, nhưng {3}.
+free: Compare two places you know. = So sánh hai nơi bạn biết. | ... is bigger than... / but / more... | Hanoi is older than Da Nang, but Da Nang is quieter and closer to the sea. = Hà Nội cổ hơn Đà Nẵng, nhưng Đà Nẵng yên tĩnh hơn và gần biển hơn.
+free: Motorbike or bus: which is better for you? = Xe máy hay xe buýt hợp với bạn hơn? | faster, cheaper, safer / but... | A motorbike is faster, but a bus is safer and cheaper. I take the bus when it rains. = Xe máy nhanh hơn, nhưng xe buýt an toàn và rẻ hơn. Trời mưa tôi đi xe buýt.
+
+== 29 | diner | speaking-head | Khi có chuyện không ổn | Phàn nàn lịch sự và tìm cách giải quyết
+ctx: Bạn được tính sai tiền trong nhà hàng. Bạn nói với quản lý Tom.
+w: I think there's a mistake. = Tôi nghĩ có nhầm lẫn. ; We didn't order this. = Chúng tôi không gọi món này. ; Let me take care of that. = Để tôi xử lý việc đó. ; I appreciate it. = Tôi rất cảm kích. ; It's on us. = Phần này nhà hàng mời.
+dlg: tom
+me: Excuse me. I think there's a mistake on our bill. = Xin lỗi. Tôi nghĩ hóa đơn của chúng tôi có nhầm lẫn.
+tom: I'm sorry to hear that. What seems to be the problem? = Rất tiếc về việc đó. Có vấn đề gì vậy ạ?
+me: It says two desserts, but we only ordered one. = Ở đây ghi hai món tráng miệng, nhưng chúng tôi chỉ gọi một.
+tom: You're right. Let me take care of that. = Bạn nói đúng. Để tôi xử lý.
+me: Thank you. Also, the soup was cold when it came. = Cảm ơn anh. Còn nữa, súp mang ra thì bị nguội.
+tom: I apologize. We were short on staff tonight. = Tôi xin lỗi. Tối nay chúng tôi thiếu người.
+me: I understand. The rest of the meal was really good. = Tôi hiểu. Các món còn lại rất ngon.
+tom: Thank you. The dessert is on us. = Cảm ơn bạn. Món tráng miệng chúng tôi xin mời.
+gist: Khách phàn nàn về điều gì? | Hóa đơn sai và súp nguội | Bàn bị bẩn | Chờ quá lâu
+ask: Quản lý làm gì cuối cùng? | Mời món tráng miệng | Đổi bàn | Nấu lại súp
+ask: Vì sao phục vụ chưa tốt? | Thiếu nhân viên | Hết đồ ăn | Mất điện
+gap: I think there's a mistake on our [bill|bowl|bell].
+gap: It says two [desserts|deserts|dishes], but we only ordered one.
+gap: We were short on [staff|stuff|steps] tonight.
+link: What seems to be the problem? ~ What seems ta be the problem? ~ To be đọc lướt, nhấn ở problem.
+link: The dessert is on us. ~ The dessert's on us. ~ Dessert is dính lại, is on us nối thành i-zo-nus.
+1 Mở lời: Excuse me, = Xin lỗi, [] ; I'm sorry to bother you, = Xin lỗi đã làm phiền, []
+2 Chuyện gì: I think there's a mistake = tôi nghĩ có nhầm lẫn [] ; this isn't what I ordered = đây không phải món tôi gọi [] ; we've been waiting for an hour = chúng tôi đã đợi một tiếng []
+p: {1} but {2}. = {1} nhưng {2}.
+free: You got the wrong food. What do you say? = Bạn bị mang nhầm món. Bạn nói gì? | Excuse me... / I ordered... / Could you...? | Excuse me, I think this is the wrong dish. I ordered the chicken. Could you check, please? = Xin lỗi, tôi nghĩ đây là nhầm món. Tôi gọi gà. Anh kiểm tra giúp được không?
+free: Tell me about a time you had bad service. = Kể về một lần bạn gặp dịch vụ tệ. | I waited... / They... / In the end... | I waited two hours for a delivery, and it was the wrong color. In the end, they gave me my money back. = Tôi chờ giao hàng hai tiếng, mà lại sai màu. Cuối cùng họ hoàn tiền cho tôi.
+
+== 30 | home | rocket | Kế hoạch của tôi | Nói về điều đã làm, đang làm và sẽ làm
+ctx: Emma gặp lại bạn sau nhiều tháng và hỏi về tiếng Anh của bạn.
+w: It's been a while. = Lâu rồi nhỉ. ; I've been learning English. = Tôi vẫn đang học tiếng Anh. ; I used to be shy. = Trước đây tôi hay ngại. ; My goal is to travel. = Mục tiêu của tôi là đi du lịch. ; Keep it up! = Cứ thế phát huy nhé!
+dlg: emma
+emma: An! It's been a while. How have you been? = An! Lâu rồi nhỉ. Dạo này bạn thế nào?
+me: I've been great. I've been learning English every day. = Mình khỏe lắm. Ngày nào mình cũng học tiếng Anh.
+emma: I can tell! You sound so confident now. = Mình nhận ra đấy! Giờ nghe bạn tự tin lắm.
+me: Thank you. I used to be shy about speaking. = Cảm ơn bạn. Trước đây mình ngại nói lắm.
+emma: What changed? = Điều gì đã thay đổi?
+me: I started talking out loud, even when I made mistakes. = Mình bắt đầu nói thành tiếng, kể cả khi mắc lỗi.
+emma: That's the best way. What's next? = Đó là cách tốt nhất. Tiếp theo là gì?
+me: I'm going to visit my friend in Canada next year. = Năm sau mình sẽ đi thăm bạn ở Canada.
+gist: An đã thay đổi thế nào? | Tự tin nói tiếng Anh hơn | Chuyển sang nước khác | Đổi nghề
+ask: Trước đây An thế nào? | Ngại nói | Nói rất nhiều | Không thích học
+ask: Năm sau An làm gì? | Đi thăm bạn ở Canada | Học đại học | Mở quán cà phê
+gap: You sound so [confident|continent|competent] now.
+gap: I used to be [shy|sure|sheep] about speaking.
+gap: Even when I [made|met|mailed] mistakes.
+link: I used to be shy. ~ I useta be shy. ~ Used to dính lại, nghe như yoosta.
+link: I'm going to visit my friend. ~ I'm gonna visit my friend. ~ Going to nói nhanh thành gonna.
+1 Trước đây: be shy = ngại ngùng [] ; work at night = làm ca đêm [] ; live alone = sống một mình []
+2 Bây giờ: I talk to everyone = tôi nói chuyện với mọi người [] ; I feel much better = tôi thấy khỏe hơn nhiều [] ; I have more free time = tôi có nhiều thời gian rảnh hơn []
+p: I used to {1}, but now {2}. = Trước đây tôi {1}, nhưng giờ {2}.
+free: Why are you learning English? = Vì sao bạn học tiếng Anh? | I want to... / so that... / My goal is... | I want to travel and make new friends. My goal is to talk without being afraid. = Tôi muốn đi du lịch và kết bạn mới. Mục tiêu của tôi là nói mà không sợ.
+free: What are you going to do next year? = Năm sau bạn sẽ làm gì? | I'm going to... / I hope to... / First... | I'm going to change jobs. First, I want to finish this course. I hope to work with people from other countries. = Tôi sẽ đổi việc. Trước hết tôi muốn học xong khóa này. Tôi hy vọng được làm với người nước khác.

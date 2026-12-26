@@ -31,7 +31,7 @@ class Run {
     await this.w(A.play(k, { ...o, word: i => ws.forEach((x, j) => x.classList.toggle("on", i === j)) })); ws.forEach(x => x.classList.remove("on"));
   }
   async adult(t) { const e = h(`<div class="adult"><p>Từ này chưa có tiếng. Nhờ bố mẹ đọc cho con:</p><b>${esc(t)}</b><button class="btn">Đã đọc</button></div>`); this.b.append(e); await this.w(new Promise(r => $("button", e).onclick = r)); e.remove(); }
-  phase(n) { const p = $("#phase"); const o = { demo: ["eye", "Xem mẫu"], tog: ["two", "Làm cùng"], you: ["star", "Con làm"] }[n]; p.innerHTML = o ? ico(o[0]) + o[1] : ""; p.className = n || ""; this.ph0 = n; this.b.classList.toggle("lock", n === "demo"); $("#model").hidden = n === "demo" || !n; }
+  phase(n) { const p = $("#phase"); const o = { demo: ["eye", "Xem mẫu"], tog: ["two", "Làm cùng"], you: ["star", self.YOU || "Con làm"] }[n]; p.innerHTML = o ? ico(o[0]) + o[1] : ""; p.className = n || ""; this.ph0 = n; this.b.classList.toggle("lock", n === "demo"); $("#model").hidden = n === "demo" || !n; }
   async hand(el, tap = true) {
     this.chk(); if (!el) return; const H = $("#hand"), r = el.getBoundingClientRect(); H.classList.add("on"); H.style.transform = `translate(${r.left + r.width * .55}px,${r.top + r.height * .6}px)`; await this.wait(620); if (tap) { H.classList.add("tap"); fx("tap"); await this.wait(170); H.classList.remove("tap"); }
   }

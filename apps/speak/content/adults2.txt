@@ -1,0 +1,262 @@
+#S 3 | Du lịch | Sân bay, nhập cảnh, khách sạn, nhà hàng | airport | mia
+== 11 | airport | luggage | Làm thủ tục bay | Gửi hành lý, chọn chỗ ngồi, hỏi cổng
+ctx: Bạn tới quầy làm thủ tục. Sara kiểm tra vé của bạn.
+w: Here's my passport. = Hộ chiếu của tôi đây. ; I have one bag to check. = Tôi có một kiện cần gửi. ; Window or aisle? = Cạnh cửa sổ hay lối đi? ; Is the flight on time? = Chuyến bay có đúng giờ không? ; Which gate is it? = Cổng số mấy ạ?
+dlg: sara
+sara: Good afternoon. Where are you flying today? = Chào buổi chiều. Hôm nay bạn bay đi đâu?
+me: To Seattle. Here's my passport. = Tôi đi Seattle. Hộ chiếu của tôi đây.
+sara: Thank you. Are you checking any bags? = Cảm ơn. Bạn có gửi hành lý không?
+me: Just one. And this is my carry-on. = Một kiện thôi. Còn đây là hành lý xách tay.
+sara: Would you like a window or an aisle seat? = Bạn muốn ngồi cạnh cửa sổ hay lối đi?
+me: A window seat, please. Is the flight on time? = Cạnh cửa sổ ạ. Chuyến bay có đúng giờ không?
+sara: It's delayed by thirty minutes. You're at gate twelve. = Trễ ba mươi phút. Bạn ra cổng số mười hai.
+me: Gate twelve. Got it. Thanks. = Cổng mười hai. Tôi nhớ rồi. Cảm ơn.
+gist: Chuyến bay thế nào? | Bị trễ 30 phút | Đúng giờ | Bị hủy
+ask: Khách ngồi ở đâu? | Cạnh cửa sổ | Cạnh lối đi | Ghế giữa
+ask: Ra cổng số mấy? | 12 | 20 | 2
+gap: Are you [checking|chasing|choosing] any bags?
+gap: It's delayed by [thirty|thirteen|three] minutes.
+gap: You're at [gate|date|great] twelve.
+link: Got it. Thanks. ~ Got it. Thanks. ~ Got it nối liền, âm t ở giữa đọc nhẹ như d.
+link: Where are you flying today? ~ Where're you flying today? ~ Where are dính lại thành một tiếng.
+1 Chỗ nào: a window seat = ghế cạnh cửa sổ [] ; an aisle seat = ghế cạnh lối đi [] ; a seat near the front = ghế gần phía trước []
+2 Vì sao: I like the view = tôi thích ngắm cảnh [] ; My flight is long = chuyến bay của tôi dài [] ; I'm in a hurry = tôi đang vội []
+p: Can I have {1}? {2}. = Cho tôi {1} được không? {2}.
+free: Tell me about your last trip. = Kể về chuyến đi gần nhất của bạn. | I went to... / with... / by plane | I went to Da Lat with my family. We went by car, and it was fun. = Tôi đi Đà Lạt với gia đình. Chúng tôi đi ô tô, rất vui.
+free: Do you like a window seat or an aisle seat? Why? = Bạn thích ghế cửa sổ hay lối đi? Vì sao? | I prefer... / because... | I prefer an aisle seat because I can get up easily. = Tôi thích ghế lối đi hơn vì dễ đứng lên.
+
+== 12 | airport | identification-card | Qua cửa nhập cảnh | Trả lời mục đích, thời gian và nơi ở
+ctx: Bạn vừa tới nơi. Nhân viên nhập cảnh Tom hỏi bạn vài câu.
+w: What's the purpose of your visit? = Mục đích chuyến đi là gì? ; I'm here on vacation. = Tôi đi nghỉ. ; For ten days. = Mười ngày. ; I'm staying at a hotel. = Tôi ở khách sạn. ; Nothing to declare. = Không có gì phải khai báo.
+dlg: tom
+tom: Good morning. Passport, please. = Chào buổi sáng. Cho xem hộ chiếu.
+me: Good morning. Here you are. = Chào anh. Hộ chiếu đây ạ.
+tom: What's the purpose of your visit? = Mục đích chuyến đi của bạn là gì?
+me: I'm here on vacation. I'm visiting my sister. = Tôi đi nghỉ. Tôi tới thăm chị gái.
+tom: How long are you staying? = Bạn ở lại bao lâu?
+me: For ten days. I fly home on the twentieth. = Mười ngày. Ngày hai mươi tôi bay về.
+tom: And where are you staying? = Bạn ở đâu?
+me: At my sister's apartment, in Boston. = Ở căn hộ của chị tôi, tại Boston.
+gist: Người này tới để làm gì? | Nghỉ và thăm chị gái | Đi làm | Đi học
+ask: Ở lại bao lâu? | 10 ngày | 2 ngày | 20 ngày
+ask: Người này ở đâu? | Căn hộ của chị gái | Khách sạn | Nhà bạn học
+gap: What's the [purpose|purple|person] of your visit?
+gap: How [long|far|old] are you staying?
+gap: I fly home on the [twentieth|twelfth|tenth].
+link: What's the purpose of your visit? ~ What's the purpose of your visit? ~ Of đọc rất nhẹ, purpose of nghe như một từ.
+link: Here you are. ~ Here ya are. ~ You đọc lướt, nghe như ya.
+1 Vì sao tới: on vacation = đi nghỉ [] ; on business = đi công tác [] ; to visit family = để thăm gia đình []
+2 Bao lâu: for a week = trong một tuần [] ; for ten days = trong mười ngày [] ; until Friday = đến thứ sáu []
+p: I'm here {1} {2}. = Tôi tới đây {1} {2}.
+free: What's the purpose of your visit? = Mục đích chuyến đi của bạn là gì? | I'm here on... / to... / for... days | I'm here on business. I'm staying for five days at a hotel downtown. = Tôi đi công tác. Tôi ở năm ngày tại một khách sạn ở trung tâm.
+free: Where do you want to travel next? Why? = Bạn muốn đi đâu tiếp theo? Vì sao? | I want to go to... / because... | I want to go to Japan because I love the food and the trains. = Tôi muốn đi Nhật vì tôi thích đồ ăn và tàu ở đó.
+
+== 13 | hotel | bellhop-bell | Nhận phòng khách sạn | Nhận phòng, hỏi giờ ăn sáng và mạng
+ctx: Bạn tới khách sạn lúc chiều. Emma làm ở quầy lễ tân.
+w: I have a reservation. = Tôi có đặt phòng. ; What name is it under? = Đặt tên gì ạ? ; Is breakfast included? = Có gồm bữa sáng không? ; What's the Wi-Fi password? = Mật khẩu mạng là gì? ; Check-out is at eleven. = Trả phòng lúc mười một giờ.
+dlg: emma
+me: Hi. I have a reservation for two nights. = Chào chị. Tôi có đặt phòng hai đêm.
+emma: Welcome! What name is it under? = Chào mừng bạn! Đặt tên gì ạ?
+me: It's under Tran. T, R, A, N. = Tên Trần ạ. T, R, A, N.
+emma: Yes, here you are. You're in room three oh five. = Vâng, có đây ạ. Phòng của bạn là ba không năm.
+me: Great. Is breakfast included? = Tốt quá. Có gồm bữa sáng không ạ?
+emma: It is. Breakfast is from seven to ten, on the first floor. = Có ạ. Bữa sáng từ bảy tới mười giờ, ở tầng một.
+me: And what's the Wi-Fi password? = Còn mật khẩu mạng là gì ạ?
+emma: It's on your key card. Enjoy your stay! = Có ghi trên thẻ phòng. Chúc bạn ở vui vẻ!
+gist: Khách đang làm gì? | Nhận phòng | Trả phòng | Đặt bàn ăn tối
+ask: Phòng số mấy? | 305 | 315 | 350
+ask: Mật khẩu mạng ở đâu? | Trên thẻ phòng | Trên tường | Hỏi ở phòng ăn
+gap: I have a reservation for two [nights|lights|knives].
+gap: Is breakfast [included|excluded|in clothes]?
+gap: Breakfast is from [seven|eleven|six] to ten.
+link: What name is it under? ~ What name is it under? ~ Name is it under nối một mạch: nay-mi-zi-dunder.
+link: Enjoy your stay! ~ Enjoy yer stay! ~ Your đọc nhẹ, nghe như yer.
+1 Đặt gì: a room = một phòng [] ; a double room = một phòng đôi [] ; a table = một bàn []
+2 Cho ai: for two nights = cho hai đêm [] ; for tonight = cho tối nay [] ; for this weekend = cho cuối tuần này []
+p: I'd like to book {1} {2}. = Tôi muốn đặt {1} {2}.
+free: You are at the hotel desk. What do you ask? = Bạn đang ở quầy lễ tân. Bạn hỏi gì? | Is breakfast...? / What time...? / Where...? | Is breakfast included? What time is check-out? And where is the elevator? = Có gồm bữa sáng không? Mấy giờ trả phòng? Và thang máy ở đâu?
+free: What makes a good hotel? = Khách sạn tốt cần có gì? | clean, quiet, close to... / I think... | I think a good hotel is clean and quiet. The staff should be friendly. = Tôi nghĩ khách sạn tốt phải sạch và yên tĩnh. Nhân viên nên thân thiện.
+
+== 14 | diner | fork-and-knife-with-plate | Ăn ở nhà hàng | Gọi món, nói dị ứng, xin tính tiền
+ctx: Bạn ngồi vào bàn. Jack là người phục vụ.
+w: Are you ready to order? = Bạn sẵn sàng gọi món chưa? ; What do you recommend? = Bạn gợi ý món gì? ; I'm allergic to peanuts. = Tôi bị dị ứng đậu phộng. ; Could we get the check? = Cho chúng tôi tính tiền. ; It was delicious. = Món ăn rất ngon.
+dlg: jack
+jack: Hi there. Are you ready to order? = Chào bạn. Bạn sẵn sàng gọi món chưa?
+me: Almost. What do you recommend? = Gần xong rồi. Anh gợi ý món gì ạ?
+jack: The grilled salmon is really good. It comes with rice. = Cá hồi nướng rất ngon. Ăn kèm cơm.
+me: Does it have peanuts? I'm allergic. = Món đó có đậu phộng không? Tôi bị dị ứng.
+jack: No, it doesn't. You're safe. = Không ạ. Bạn yên tâm.
+me: Then I'll have the salmon, and a glass of water. = Vậy cho tôi cá hồi, và một ly nước.
+jack: Great choice. Anything to start? = Chọn hay lắm. Bạn có dùng món khai vị không?
+me: No, I'm good. Thank you. = Không, tôi đủ rồi. Cảm ơn.
+gist: Khách gọi món gì? | Cá hồi nướng và nước | Gà rán và nước ngọt | Súp đậu phộng
+ask: Khách dị ứng với gì? | Đậu phộng | Hải sản | Sữa
+ask: I'm good ở cuối nghĩa là gì? | Tôi đủ rồi, không cần thêm | Tôi khỏe | Món này ngon
+gap: It comes with [rice|rise|ice].
+gap: I'll have the [salmon|salad|sandwich], and a glass of water.
+gap: Anything to [start|stop|store]?
+link: What do you recommend? ~ Whaddaya recommend? ~ What do you dính lại thành một cụm ngắn.
+link: a glass of water ~ a glass of water ~ Glass of nối liền. Âm t trong water đọc nhẹ như d.
+1 Món chính: the salmon = cá hồi [] ; the chicken soup = súp gà [] ; the beef noodles = mì bò []
+2 Thêm bớt: with no onions = không hành [] ; with extra vegetables = thêm rau [] ; and a glass of water = và một ly nước []
+p: I'll have {1} {2}, please. = Cho tôi {1} {2}.
+free: What do you recommend in your hometown? = Ở quê bạn, bạn gợi ý món gì? | You should try... / It's... / It comes with... | You should try pho. It's a noodle soup with beef and fresh herbs. = Bạn nên thử phở. Đó là món nước với thịt bò và rau thơm.
+free: Is there any food you can't eat? = Có món nào bạn không ăn được không? | I'm allergic to... / I don't eat... | I'm allergic to shrimp, so I always ask before I order. = Tôi dị ứng tôm nên luôn hỏi trước khi gọi.
+
+== 15 | hotel | wrench | Phòng có vấn đề | Báo sự cố và nhờ giúp một cách lịch sự
+ctx: Máy lạnh trong phòng bị hỏng. Bạn gọi xuống quầy gặp Emma.
+w: There's a problem with my room. = Phòng của tôi có vấn đề. ; The air conditioner isn't working. = Máy lạnh không chạy. ; I'll send someone up. = Tôi sẽ cho người lên. ; Could I change rooms? = Tôi đổi phòng được không? ; Sorry for the trouble. = Xin lỗi vì sự bất tiện.
+dlg: emma
+emma: Front desk. How can I help you? = Lễ tân xin nghe. Tôi giúp gì được ạ?
+me: Hi, this is room three oh five. There's a problem with my room. = Chào chị, đây là phòng ba không năm. Phòng của tôi có vấn đề.
+emma: Oh, I'm sorry. What's going on? = Ồ, tôi xin lỗi. Có chuyện gì vậy ạ?
+me: The air conditioner isn't working, and it's really hot. = Máy lạnh không chạy, mà trời nóng quá.
+emma: I'll send someone up right away. = Tôi sẽ cho người lên ngay.
+me: Thank you. If they can't fix it, could I change rooms? = Cảm ơn chị. Nếu không sửa được, tôi đổi phòng nhé?
+emma: Absolutely. We have a room on the fourth floor. = Dĩ nhiên ạ. Chúng tôi còn phòng ở tầng bốn.
+me: That would be great. Thanks for your help. = Vậy tốt quá. Cảm ơn chị đã giúp.
+gist: Khách gọi vì chuyện gì? | Máy lạnh hỏng | Phòng ồn | Mất thẻ phòng
+ask: Lễ tân làm gì trước? | Cho người lên ngay | Đổi phòng ngay | Hoàn tiền
+ask: Phòng còn trống ở tầng mấy? | Tầng 4 | Tầng 5 | Tầng 14
+gap: The air conditioner isn't [working|walking|waking].
+gap: I'll [send|spend|sell] someone up right away.
+gap: We have a room on the [fourth|fourteenth|first] floor.
+link: What's going on? ~ What's goin' on? ~ Going on nói nhanh thành goin' on.
+link: Could I change rooms? ~ Could I change rooms? ~ Could I nối liền, nghe như cu-dai.
+1 Món gì: The shower = Vòi sen [] ; The TV = Ti vi [] ; The door lock = Khóa cửa []
+2 Bị sao: isn't working = không hoạt động [] ; is broken = bị hỏng [] ; is making a strange noise = kêu tiếng lạ []
+p: {1} {2}. Could you send someone up? = {1} {2}. Chị cho người lên được không?
+free: Something in your house is broken. Tell me about it. = Trong nhà bạn có thứ gì đang hỏng. Hãy kể về nó. | The ... isn't working / I need to... | The washing machine isn't working. I need to call someone to fix it. = Máy giặt không chạy. Tôi cần gọi người tới sửa.
+free: The room next door is noisy at night. What do you say? = Phòng bên cạnh ồn vào ban đêm. Bạn nói gì? | There's a lot of noise / Could you...? | The room next door is very noisy. Could you talk to them, please? = Phòng bên cạnh ồn quá. Chị nhắc họ giúp tôi được không?
+
+#S 4 | Cuộc sống hằng ngày | Đi khám, thuê nhà, hẹn hò bạn bè | home | nora
+== 16 | clinic | stethoscope | Đi khám bệnh | Tả triệu chứng và nghe lời dặn
+ctx: Bạn không khỏe. Bác sĩ Nora khám cho bạn.
+w: What brings you in today? = Hôm nay bạn khám vì sao? ; I have a sore throat. = Tôi bị đau họng. ; It started two days ago. = Bắt đầu từ hai ngày trước. ; Take this twice a day. = Uống ngày hai lần. ; Get some rest. = Nghỉ ngơi đi nhé.
+dlg: nora
+nora: Hello, An. What brings you in today? = Chào An. Hôm nay bạn khám vì sao?
+me: I have a sore throat and a bad cough. = Tôi bị đau họng và ho nhiều.
+nora: I see. When did it start? = Tôi hiểu. Bắt đầu từ khi nào?
+me: Two days ago. I had a fever last night, too. = Hai ngày trước. Tối qua tôi còn bị sốt.
+nora: Okay. Let me take a look. Open your mouth, please. = Được rồi. Để tôi xem. Bạn há miệng ra nhé.
+me: Is it serious? = Có nặng không ạ?
+nora: No, it's just a cold. Drink warm water and get some rest. = Không, chỉ là cảm thôi. Uống nước ấm và nghỉ ngơi nhé.
+me: That's a relief. Thank you, doctor. = Nhẹ cả người. Cảm ơn bác sĩ.
+gist: Bác sĩ nói bệnh gì? | Chỉ là cảm | Bệnh nặng | Dị ứng thức ăn
+ask: Tối qua An bị gì? | Sốt | Đau răng | Đau bụng
+ask: Bác sĩ dặn làm gì? | Uống nước ấm và nghỉ | Tập thể dục | Uống nước đá
+gap: I have a sore [throat|threat|coat] and a bad cough.
+gap: I had a [fever|favor|flavor] last night, too.
+gap: No, it's just a [cold|code|call].
+link: Let me take a look. ~ Lemme take a look. ~ Let me thành lemme. Take a nối thành tay-ka.
+link: When did it start? ~ When'd it start? ~ Did đọc rất ngắn, dính vào when.
+1 Bị gì: a headache = đau đầu [] ; a fever = sốt [] ; a stomachache = đau bụng [] ; a bad cough = ho nhiều []
+2 Từ khi nào: for two days = hai ngày nay [] ; since last night = từ tối qua [] ; since Monday = từ thứ hai []
+p: I've had {1} {2}. = Tôi bị {1} {2}.
+free: You feel sick. Tell the doctor about it. = Bạn thấy không khỏe. Hãy nói với bác sĩ. | I have... / It started... / I also... | I have a headache and a runny nose. It started yesterday morning. = Tôi đau đầu và sổ mũi. Bắt đầu từ sáng hôm qua.
+free: What do you do to stay healthy? = Bạn làm gì để khỏe mạnh? | I try to... / every day / I don't... | I try to walk every day, and I drink a lot of water. = Tôi cố gắng đi bộ mỗi ngày và uống nhiều nước.
+
+== 17 | store | pill | Ở nhà thuốc | Hỏi cách uống thuốc và lưu ý
+ctx: Bạn đi mua thuốc ho. Grace là dược sĩ.
+w: Do you have anything for a cough? = Có thuốc gì trị ho không? ; How often should I take it? = Tôi nên uống mấy lần? ; Take one after meals. = Uống một viên sau bữa ăn. ; It may make you sleepy. = Thuốc có thể gây buồn ngủ. ; Don't drive after taking it. = Đừng lái xe sau khi uống.
+dlg: grace
+me: Hi. Do you have anything for a cough? = Chào cô. Có thuốc gì trị ho không ạ?
+grace: Yes. Is it for you or for a child? = Có. Cho bạn hay cho trẻ em?
+me: It's for me. = Cho tôi ạ.
+grace: This one works well. Take one after dinner. = Loại này tốt. Uống một viên sau bữa tối.
+me: How many days should I take it? = Tôi nên uống mấy ngày ạ?
+grace: Three days. If you don't feel better, see a doctor. = Ba ngày. Nếu không đỡ thì đi khám nhé.
+me: Is there anything I should know? = Có gì cần lưu ý không ạ?
+grace: Yes. It may make you sleepy, so don't drive. = Có. Thuốc có thể gây buồn ngủ, nên đừng lái xe.
+gist: An mua thuốc gì? | Thuốc ho | Thuốc đau đầu | Vitamin
+ask: Uống khi nào? | Sau bữa tối | Trước bữa sáng | Mỗi bốn tiếng
+ask: Vì sao không nên lái xe? | Thuốc gây buồn ngủ | Trời tối | Đường trơn
+gap: Take one after [dinner|Denver|lunch].
+gap: If you don't feel [better|bitter|bigger], see a doctor.
+gap: It may make you [sleepy|slippery|sloppy], so don't drive.
+link: If you don't feel better ~ If you don't feel better ~ Better kiểu Mỹ: âm t ở giữa đọc nhẹ như d.
+link: Is there anything I should know? ~ Is there anything I should know? ~ Is there nói lướt. Trọng âm ở anything và know.
+1 Tần suất: How often = Mấy lần một ngày [] ; How long = Trong bao lâu [] ; When = Khi nào []
+2 Làm gì: take this medicine = uống thuốc này [] ; use this cream = bôi kem này []
+p: {1} should I {2}? = {1} tôi nên {2}?
+free: A friend has a cold. What advice do you give? = Bạn của bạn bị cảm. Bạn khuyên gì? | You should... / Don't... / If... | You should drink warm water and sleep early. If you have a fever, see a doctor. = Bạn nên uống nước ấm và ngủ sớm. Nếu sốt thì đi khám nhé.
+free: How often do you exercise? = Bạn tập thể dục mấy lần? | I exercise... / twice a week / I should... | I go running twice a week. I should do it more often. = Tôi chạy bộ hai lần một tuần. Tôi nên tập nhiều hơn.
+
+== 18 | home | key | Thuê nhà | Hỏi giá thuê, tiện ích và điều kiện
+ctx: Bạn đi xem một căn hộ. Tom là chủ nhà.
+w: How much is the rent? = Tiền thuê bao nhiêu? ; Does that include utilities? = Có gồm điện nước không? ; Are pets allowed? = Có được nuôi thú cưng không? ; When can I move in? = Khi nào tôi dọn vào được? ; I'll think about it. = Để tôi suy nghĩ đã.
+dlg: tom
+tom: Come on in. This is the living room. = Mời vào. Đây là phòng khách.
+me: It's very bright. How much is the rent? = Sáng sủa quá. Tiền thuê bao nhiêu ạ?
+tom: It's twelve hundred a month. = Một ngàn hai trăm một tháng.
+me: Does that include utilities? = Có gồm điện nước không ạ?
+tom: Water is included, but not electricity. = Có gồm nước, nhưng không gồm điện.
+me: I see. Are pets allowed? I have a small cat. = Tôi hiểu. Có được nuôi thú cưng không ạ? Tôi có một con mèo nhỏ.
+tom: Cats are fine. No dogs, though. = Mèo thì được. Nhưng không nuôi chó.
+me: Good. Can I think about it and call you tomorrow? = Tốt quá. Để tôi suy nghĩ rồi mai gọi anh nhé?
+gist: An sẽ làm gì tiếp? | Suy nghĩ rồi gọi lại | Dọn vào ngay | Tìm nhà khác luôn
+ask: Tiền thuê đã gồm gì? | Nước | Điện | Cả điện và nước
+ask: Được nuôi con gì? | Mèo | Chó | Không con nào
+gap: It's twelve [hundred|hundreds|hunting] a month.
+gap: Water is [included|excluded|concluded], but not electricity.
+gap: Can I think about it and call you [tomorrow|tonight|today]?
+link: Come on in. ~ C'mon in. ~ Come on in nối một mạch, nghe như c'mon in.
+link: Can I think about it? ~ C'n I think about it? ~ About it nối liền, nghe như a-bou-dit.
+1 Hỏi gì: How much is = Bao nhiêu tiền [] ; When can I see = Khi nào tôi xem được [] ; Can I see a photo of = Cho tôi xem ảnh []
+2 Cái gì: the apartment = căn hộ [] ; the bigger room = phòng lớn hơn [] ; the parking space = chỗ đậu xe []
+p: {1} {2}? = {1} {2}?
+free: Describe your home. = Tả ngôi nhà của bạn. | I live in... / There are... rooms / It's near... | I live in a small apartment on the third floor. There are two bedrooms and a nice kitchen. = Tôi sống trong một căn hộ nhỏ ở tầng ba. Có hai phòng ngủ và một căn bếp xinh.
+free: What do you want in a new home? = Bạn muốn gì ở ngôi nhà mới? | I'd like... / close to... / quiet | I'd like a quiet place close to my office, with a lot of light. = Tôi muốn một nơi yên tĩnh gần chỗ làm, nhiều ánh sáng.
+
+== 19 | office | calendar | Gọi điện đặt lịch | Đặt, dời và xác nhận lịch hẹn
+ctx: Bạn gọi tới phòng khám răng. Mia nghe máy.
+w: I'd like to make an appointment. = Tôi muốn đặt lịch hẹn. ; Do you have anything on Friday? = Thứ sáu còn chỗ không? ; I'm afraid we're full. = Tôi e là đã kín. ; Can I move it to Monday? = Tôi dời sang thứ hai được không? ; I'll be there. = Tôi sẽ tới.
+dlg: mia
+mia: Good morning, Smile Dental. How can I help? = Chào buổi sáng, nha khoa Smile. Tôi giúp gì được ạ?
+me: Hi. I'd like to make an appointment for a cleaning. = Chào chị. Tôi muốn đặt lịch làm sạch răng.
+mia: Sure. Does Friday at two work for you? = Vâng. Thứ sáu lúc hai giờ được không ạ?
+me: I'm sorry, I have a meeting then. Do you have anything later? = Xin lỗi, lúc đó tôi có họp. Có giờ nào trễ hơn không?
+mia: Let me see. We have four thirty. = Để tôi xem. Còn bốn giờ rưỡi.
+me: Four thirty is perfect. = Bốn giờ rưỡi là hợp nhất.
+mia: Great. Please come ten minutes early. = Tốt quá. Bạn tới sớm mười phút nhé.
+me: Will do. Thank you. = Vâng. Cảm ơn chị.
+gist: An gọi để làm gì? | Đặt lịch làm sạch răng | Hủy lịch hẹn | Hỏi giá
+ask: Lịch hẹn lúc mấy giờ? | 4 giờ 30 | 2 giờ | 4 giờ 13
+ask: Vì sao không đến lúc 2 giờ? | Có cuộc họp | Phải đón con | Bị kẹt xe
+gap: Does Friday at two [work|walk|worth] for you?
+gap: Do you have anything [later|letter|lighter]?
+gap: Please come ten minutes [early|earlier|nearly].
+link: I'd like to make an appointment. ~ I'd like ta make an appointment. ~ Make an appointment nối liền, nghe như may-ka-nappointment.
+link: How can I help? ~ How c'n I help? ~ Can đọc lướt, nhấn ở help.
+1 Hành động: make = đặt [] ; change = đổi [] ; cancel = hủy []
+2 Lịch gì: my appointment = lịch hẹn của tôi [] ; a dentist appointment = lịch khám răng []
+3 Ngày nào: for Friday = vào thứ sáu [] ; for next week = cho tuần sau []
+p: I'm calling to {1} {2} {3}. = Tôi gọi để {1} {2} {3}.
+free: Call and make an appointment for a haircut. = Hãy gọi đặt lịch cắt tóc. | I'd like to... / Do you have anything...? | Hi, I'd like to make an appointment for a haircut. Do you have anything on Saturday morning? = Chào chị, tôi muốn đặt lịch cắt tóc. Sáng thứ bảy còn chỗ không ạ?
+free: What is your schedule like this week? = Tuần này lịch của bạn thế nào? | I'm busy on... / I have... / I'm free... | I'm busy on Tuesday and Wednesday, but I'm free on Thursday evening. = Thứ ba và thứ tư tôi bận, nhưng tối thứ năm tôi rảnh.
+
+== 20 | park | party-popper | Rủ bạn đi chơi | Mời, nhận lời, từ chối khéo
+ctx: Sara rủ bạn đi chơi cuối tuần.
+w: Do you want to come? = Bạn muốn đi cùng không? ; I'd love to. = Tôi rất muốn. ; I wish I could. = Ước gì tôi đi được. ; Maybe next time. = Có lẽ để lần sau. ; What should I bring? = Tôi nên mang gì?
+dlg: sara
+sara: Hey, we're having a picnic on Sunday. Do you want to come? = Này, chủ nhật tụi mình đi dã ngoại. Bạn đi cùng không?
+me: I'd love to! What time? = Mình thích lắm! Mấy giờ?
+sara: Around eleven, at the park by the river. = Khoảng mười một giờ, ở công viên cạnh sông.
+me: Sounds good. What should I bring? = Nghe hay đó. Mình nên mang gì?
+sara: Maybe some fruit? David is bringing sandwiches. = Chắc là trái cây nhé? David mang bánh mì kẹp rồi.
+me: Sure. Can I bring a friend? = Được. Mình dẫn thêm một người bạn nhé?
+sara: Of course! The more, the merrier. = Tất nhiên rồi! Càng đông càng vui.
+me: Great. I'll see you on Sunday. = Tuyệt. Hẹn chủ nhật gặp nhé.
+gist: Họ sẽ làm gì vào chủ nhật? | Đi dã ngoại | Xem phim | Đi bơi
+ask: An sẽ mang gì? | Trái cây | Bánh mì kẹp | Nước uống
+ask: Gặp nhau ở đâu? | Công viên cạnh sông | Nhà Sara | Quán cà phê
+gap: Around [eleven|seven|a level], at the park by the river.
+gap: Maybe some [fruit|food|flute]?
+gap: David is [bringing|buying|bridging] sandwiches.
+link: Do you want to come? ~ D'you wanna come? ~ Want to nói nhanh thành wanna.
+link: What should I bring? ~ What should I bring? ~ Should I nối liền, nghe như shu-dai.
+1 Lời mời: go for a walk = đi dạo [] ; see a movie = xem phim [] ; get some coffee = đi uống cà phê []
+2 Khi nào: tonight = tối nay [] ; this weekend = cuối tuần này [] ; after work = sau giờ làm []
+p: Do you want to {1} {2}? = Bạn có muốn {1} {2} không?
+free: Invite a friend to dinner at your home. = Mời một người bạn tới nhà ăn tối. | Do you want to...? / I'm going to cook... / Around... | Do you want to come over for dinner on Friday? I'm going to cook pho. Around seven? = Thứ sáu bạn qua nhà mình ăn tối nhé? Mình sẽ nấu phở. Khoảng bảy giờ nhé?
+free: A friend invites you, but you can't go. What do you say? = Bạn được rủ nhưng không đi được. Bạn nói gì? | I wish I could, but... / Maybe next time | I wish I could, but I have to work that day. Maybe next time! = Ước gì mình đi được, nhưng hôm đó mình phải đi làm. Để lần sau nhé!

@@ -161,8 +161,9 @@ class Scene {
     if (b.bg) this.bg(b.bg); this.talker = null;
     for (const k in this.a) { const a = this.a[k]; a.fresh = (a.fresh || 0) - 1; if (a.fresh <= 0) a.el.classList.remove("dance", "hop", "shake", "spin", "happy", "shock", "wave"); else a.el.classList.remove("hop", "shake", "spin"); }
     for (const x of b.a || []) {
+      if (x[0] === "%") { const [n, v] = x.slice(1).split("="), e = this.a[n]?.el.querySelector(this.a[n].kind === "R" ? ".rig" : ".pic"); if (e) e.style.filter = `hue-rotate(${v}deg)`; continue; }
       if (x[0] === "~") { const n = x.slice(1); sfx && sfx(n); continue; }
-      const m = x.match(/^(-?)((?:[LW]:[^@!^]+)|[a-z0-9-]+)(.*)$/); if (!m) continue; let [, neg, id, r] = m;
+      const m = x.match(/^(-?)((?:[LW]:[^@!^]+)|[a-z0-9-]+(?:~\d+)?)(.*)$/); if (!m) continue; let [, neg, id, r] = m;
       if (neg) { this.rm(id); continue; }
       const p = s => { const q = s.match(/(-?[\d.]+)(?:,(-?[\d.]+))?(?:\^([\d.]+))?/); return q ? { x: +q[1], ...(q[2] ? { y: +q[2] } : {}), ...(q[3] ? { s: +q[3] } : {}) } : {}; };
       const at = r.match(/@([^!>]*)/), to = r.match(/>([^!]*)/), an = r.match(/!([a-z]+)/g), sc = !at && r.match(/\^([\d.]+)/), was = this.a[id];

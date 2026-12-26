@@ -1,0 +1,264 @@
+#S 1 | Bắt chuyện | Giới thiệu, hỏi thăm, gọi món đầu tiên | cafe | emma
+== 01 | home | waving-hand | Chào một người mới | Giới thiệu tên, nơi ở và hỏi lại người kia
+ctx: Bạn tới một buổi tiệc nhỏ. Emma bước tới bắt chuyện.
+w: Nice to meet you. = Rất vui được gặp bạn. ; I'm from Vietnam. = Tôi đến từ Việt Nam. ; How about you? = Còn bạn thì sao? ; I just moved here. = Tôi mới chuyển đến đây. ; It's great to be here. = Thật vui khi được ở đây.
+dlg: emma
+emma: Hi there! I'm Emma. = Chào bạn! Mình là Emma.
+me: Hi, Emma. I'm An. Nice to meet you. = Chào Emma. Mình là An. Rất vui được gặp bạn.
+emma: Nice to meet you too. Where are you from? = Mình cũng rất vui. Bạn đến từ đâu?
+me: I'm from Vietnam. How about you? = Mình đến từ Việt Nam. Còn bạn?
+emma: I'm from Chicago, but I live here now. = Mình đến từ Chicago, nhưng giờ sống ở đây.
+me: Oh, nice! I just moved here last month. = Ồ, hay quá! Mình mới chuyển đến tháng trước.
+emma: Welcome! Do you like it so far? = Chào mừng bạn! Tới giờ bạn thấy thích không?
+me: Yes, I love it. People are so friendly. = Có, mình rất thích. Mọi người thân thiện lắm.
+gist: Hai người đang làm gì? | Làm quen với nhau | Chia tay nhau | Hẹn giờ đi làm
+ask: An chuyển tới khi nào? | Tháng trước | Tuần trước | Năm ngoái
+ask: An thấy nơi này thế nào? | Rất thích, mọi người thân thiện | Hơi buồn vì vắng người | Đắt đỏ và ồn ào
+gap: I just moved here last [month|Monday|morning].
+gap: I'm from Chicago, but I [live|leave|left] here now.
+gap: People are so [friendly|family|finally].
+link: Nice to meet you. ~ Nice to meetcha. ~ Khi nói nhanh, meet you dính lại, nghe như meetcha.
+link: How about you? ~ How 'bout you? ~ About thường mất âm đầu, nghe như 'bout.
+1 Từ đâu: Vietnam = Việt Nam [] ; Hanoi = Hà Nội [] ; a small town = một thị trấn nhỏ []
+2 Từ khi nào: last month = tháng trước [] ; two weeks ago = hai tuần trước [] ; in June = hồi tháng sáu []
+p: I'm from {1}, and I moved here {2}. = Tôi đến từ {1}, và tôi chuyển đến đây {2}.
+free: Where are you from? = Bạn đến từ đâu? | I'm from... / I live in... / It's... | I'm from Da Nang. It's a big city by the sea, and I love it. = Tôi đến từ Đà Nẵng. Đó là một thành phố lớn bên biển, và tôi rất thích.
+free: Do you like your city? = Bạn có thích thành phố của mình không? | Yes, I do. / because / people, food, weather | Yes, I do. The food is great and the people are friendly. = Có. Đồ ăn ngon và người dân thân thiện.
+
+== 02 | office | briefcase | Bạn làm nghề gì? | Nói về công việc và hỏi thăm công việc
+ctx: Trong giờ nghỉ trưa, David ngồi cạnh bạn và hỏi về công việc.
+w: What do you do? = Bạn làm nghề gì? ; I work in sales. = Tôi làm bán hàng. ; I work for a small company. = Tôi làm cho một công ty nhỏ. ; That sounds interesting. = Nghe thú vị đấy. ; It keeps me busy. = Công việc khiến tôi khá bận.
+dlg: david
+david: So, what do you do, An? = Vậy bạn làm nghề gì, An?
+me: I work in sales for a small company. = Tôi làm bán hàng cho một công ty nhỏ.
+david: That sounds interesting. What do you sell? = Nghe thú vị đấy. Bạn bán gì?
+me: We sell furniture, mostly desks and chairs. = Chúng tôi bán nội thất, chủ yếu là bàn và ghế.
+david: Do you like your job? = Bạn có thích công việc không?
+me: I do. It keeps me busy, but I like my team. What about you? = Có. Khá bận, nhưng tôi quý đồng đội. Còn bạn?
+david: I'm a teacher. I teach math at a high school. = Tôi là giáo viên. Tôi dạy toán ở trường cấp ba.
+me: Wow, that's a hard job! = Ôi, việc đó khó đấy!
+gist: Họ nói chuyện về điều gì? | Công việc của mỗi người | Món ăn trưa | Kỳ nghỉ sắp tới
+ask: Công ty của An bán gì? | Bàn và ghế | Ô tô | Quần áo
+ask: David dạy môn gì? | Toán | Nhạc | Tiếng Anh
+gap: We sell furniture, mostly [desks|discs|dishes] and chairs.
+gap: I like my [team|time|town].
+gap: I teach [math|match|music] at a high school.
+link: What do you do? ~ Whaddaya do? ~ What do you nói nhanh dính lại thành một cụm rất ngắn.
+link: I work in sales. ~ I work in sales. ~ Âm k cuối work nối sang in, nghe như wor-kin.
+1 Làm gì: work in sales = làm bán hàng [] ; teach English = dạy tiếng Anh [] ; fix computers = sửa máy tính []
+2 Ở đâu: for a small company = cho một công ty nhỏ [] ; at a high school = ở một trường cấp ba [] ; near my house = gần nhà tôi []
+p: I {1} {2}. = Tôi {1} {2}.
+free: What do you do? = Bạn làm nghề gì? | I'm a... / I work for... / I work in... | I'm a nurse. I work at a big hospital in the city. = Tôi là y tá. Tôi làm ở một bệnh viện lớn trong thành phố.
+free: Do you like your job? Why? = Bạn có thích công việc không? Vì sao? | I like... / but / my team, the pay, the hours | Yes, I do. It's hard work, but I like helping people. = Có. Việc vất vả, nhưng tôi thích giúp người khác.
+
+== 03 | cafe | hot-beverage | Gọi cà phê | Gọi đồ uống, chọn cỡ và trả tiền
+ctx: Bạn vào quán cà phê. Ben đứng sau quầy.
+w: Can I get a latte? = Cho tôi một ly latte. ; For here or to go? = Uống tại đây hay mang đi? ; Anything else? = Còn gì nữa không ạ? ; That's it, thanks. = Vậy thôi, cảm ơn. ; Here you go. = Của bạn đây.
+dlg: ben
+ben: Good morning! What can I get for you? = Chào buổi sáng! Bạn dùng gì ạ?
+me: Hi. Can I get a medium latte, please? = Chào anh. Cho tôi một ly latte cỡ vừa.
+ben: Sure. Hot or iced? = Vâng. Nóng hay đá ạ?
+me: Iced, please. With oat milk, if you have it. = Đá ạ. Với sữa yến mạch, nếu có.
+ben: We do. Anything else? = Có ạ. Còn gì nữa không?
+me: A chocolate cookie, please. That's it. = Một bánh quy sô-cô-la. Vậy thôi ạ.
+ben: For here or to go? = Dùng tại đây hay mang đi?
+me: To go, please. = Mang đi ạ.
+gist: Khách gọi những gì? | Một ly latte đá và một bánh quy | Một ly trà nóng và bánh mì | Hai ly cà phê nóng
+ask: Khách chọn cỡ nào? | Cỡ vừa | Cỡ lớn | Cỡ nhỏ
+ask: Khách uống ở đâu? | Mang đi | Ngồi tại quán | Giao đến nhà
+gap: Can I get a [medium|menu|minimum] latte, please?
+gap: With [oat|hot|old] milk, if you have it.
+gap: For here or to [go|grow|gold]?
+link: Can I get a latte? ~ C'n I geta latte? ~ Can đọc rất nhẹ, get a dính liền thành geta.
+link: What can I get for you? ~ What can I get for ya? ~ For you nói nhanh nghe như for ya.
+1 Cỡ: a small = cỡ nhỏ [] ; a medium = cỡ vừa [] ; a large = cỡ lớn []
+2 Món: latte = latte [] ; iced tea = trà đá [] ; orange juice = nước cam []
+3 Thêm: with no sugar = không đường [] ; to go = mang đi []
+p: Can I get {1} {2} {3}, please? = Cho tôi {2} {1}, {3}.
+free: What can I get for you? = Bạn dùng gì ạ? | Can I get... / hot, iced / to go | Can I get a large iced tea, please? No sugar, and to go. = Cho tôi một trà đá cỡ lớn. Không đường, mang đi.
+free: What do you usually drink in the morning? = Buổi sáng bạn thường uống gì? | I usually drink... / with, without | I usually drink black coffee. Sometimes I have tea with milk. = Tôi thường uống cà phê đen. Đôi khi tôi uống trà sữa.
+
+== 04 | office | telephone-receiver | Đánh vần tên và số điện thoại | Đọc tên và số điện thoại cho người khác ghi
+ctx: Bạn gọi đăng ký một lớp học. Mia ghi thông tin của bạn.
+w: Can you spell that? = Bạn đánh vần giúp được không? ; One moment, please. = Chờ một chút ạ. ; Could you say that again? = Bạn nói lại được không? ; Let me read that back. = Để tôi đọc lại nhé. ; You're all set. = Xong xuôi cả rồi.
+dlg: mia
+mia: Can I have your name, please? = Cho tôi xin tên của bạn.
+me: It's An Tran. = Tên tôi là An Trần.
+mia: Can you spell your last name? = Bạn đánh vần họ được không?
+me: Sure. It's T, R, A, N. = Được ạ. T, R, A, N.
+mia: Great. And your phone number? = Tốt rồi. Còn số điện thoại?
+me: It's five five five, zero one four two. = Là năm năm năm, không một bốn hai.
+mia: Let me read that back. Five five five, zero one four two? = Để tôi đọc lại nhé. Năm năm năm, không một bốn hai?
+me: That's right. Thank you. = Đúng rồi. Cảm ơn bạn.
+gist: Mia đang làm gì? | Ghi thông tin của người gọi | Bán một chiếc điện thoại | Hỏi đường tới lớp
+ask: Bốn số cuối là gì? | 0142 | 0124 | 0412
+ask: Họ của người gọi đánh vần thế nào? | T, R, A, N | T, R, I, N | D, R, A, N
+gap: Can you spell your [last|first|lost] name?
+gap: Let me read that [back|bag|bad].
+gap: It's five five five, zero one [four|five|oh] two.
+link: Can I have your name? ~ C'n I have your name? ~ Can chỉ đọc lướt. Từ được nhấn là name.
+link: Could you say that again? ~ Couldja say that again? ~ Could you dính lại, nghe như couldja.
+1 Mở lời: Sorry. = Xin lỗi. [] ; Excuse me. = Xin lỗi bạn. []
+2 Nhờ gì: spell that = đánh vần từ đó [] ; say that again = nói lại câu đó [] ; speak more slowly = nói chậm hơn [] ; write that down = viết điều đó ra []
+p: {1} Could you {2}? = {1} Bạn có thể {2} không?
+free: Can I have your name and phone number? = Cho tôi xin tên và số điện thoại. | My name is... / spell / My number is... | My name is Linh Pham. That's P, H, A, M. My number is five five five, zero one nine nine. = Tên tôi là Linh Phạm. Là P, H, A, M. Số của tôi là năm năm năm, không một chín chín.
+free: What do you say when you don't understand? = Bạn nói gì khi chưa hiểu? | Sorry... / Could you... | Sorry, I didn't catch that. Could you speak more slowly, please? = Xin lỗi, tôi chưa nghe kịp. Bạn nói chậm hơn được không?
+
+== 05 | street | alarm-clock | Mấy giờ, ngày nào | Hỏi giờ mở cửa và hẹn giờ
+ctx: Bạn hỏi Jack giờ mở cửa của phòng tập, rồi rủ nhau đi cùng.
+w: What time does it open? = Mấy giờ mở cửa? ; It closes at ten. = Mười giờ đóng cửa. ; Are you free on Saturday? = Thứ bảy bạn rảnh không? ; That works for me. = Vậy được với tôi. ; See you then. = Hẹn gặp lúc đó nhé.
+dlg: jack
+me: Hey, Jack. What time does the gym open? = Này Jack. Phòng tập mấy giờ mở cửa?
+jack: It opens at six on weekdays. = Ngày thường mở lúc sáu giờ.
+me: How about on weekends? = Còn cuối tuần thì sao?
+jack: It opens at eight, and it closes early, at five. = Tám giờ mở, và đóng sớm, lúc năm giờ.
+me: Are you free on Saturday morning? = Sáng thứ bảy bạn rảnh không?
+jack: Yeah. Do you want to meet at nine? = Có. Gặp lúc chín giờ nhé?
+me: That works for me. = Vậy được đó.
+jack: Great. See you then! = Tuyệt. Hẹn gặp bạn nhé!
+gist: Hai người hẹn nhau làm gì? | Đi tập vào sáng thứ bảy | Đi ăn tối | Đi làm sớm
+ask: Cuối tuần phòng tập đóng lúc mấy giờ? | Năm giờ | Sáu giờ | Tám giờ
+ask: Họ gặp lúc mấy giờ? | Chín giờ | Tám giờ | Sáu giờ
+gap: It opens at six on [weekdays|weekends|Wednesdays].
+gap: It closes [early|only|nearly], at five.
+gap: Do you want to [meet|eat|need] at nine?
+link: Do you want to meet at nine? ~ D'you wanna meet at nine? ~ Want to nói nhanh thành wanna.
+link: What time does it open? ~ What time does it open? ~ Âm t cuối it nối sang open, nghe như i-dopen.
+1 Nơi nào: gym = phòng tập [] ; bank = ngân hàng [] ; museum = bảo tàng [] ; store = cửa hàng []
+2 Mở hay đóng: open = mở cửa [] ; close = đóng cửa []
+3 Ngày nào: today = hôm nay [] ; on Sunday = vào chủ nhật []
+p: What time does the {1} {2} {3}? = {1} {2} lúc mấy giờ {3}?
+free: What time do you get up on weekdays? = Ngày thường bạn dậy lúc mấy giờ? | I get up at... / on weekends... | I get up at six thirty. On weekends, I sleep until nine. = Tôi dậy lúc sáu rưỡi. Cuối tuần tôi ngủ tới chín giờ.
+free: Are you free this weekend? = Cuối tuần này bạn rảnh không? | I'm free on... / I have to... / How about...? | I'm free on Sunday afternoon. How about coffee at three? = Chiều chủ nhật tôi rảnh. Ba giờ đi cà phê nhé?
+
+#S 2 | Đi lại và mua sắm | Hỏi đường, gọi xe, thử đồ, đổi hàng | street | jack
+== 06 | street | world-map | Hỏi đường | Hỏi đường và nghe chỉ đường
+ctx: Bạn tìm ga tàu điện. Grace đang đứng ở góc phố.
+w: Excuse me. = Xin lỗi, cho tôi hỏi. ; How do I get to the station? = Tới ga đi thế nào ạ? ; Go straight. = Đi thẳng. ; Turn left at the light. = Rẽ trái ở đèn giao thông. ; It's on your right. = Nó ở bên phải bạn.
+dlg: grace
+me: Excuse me. How do I get to the subway station? = Xin lỗi. Tới ga tàu điện ngầm đi thế nào ạ?
+grace: Go straight for two blocks. = Đi thẳng hai dãy phố.
+me: Two blocks. Okay. = Hai dãy phố. Vâng.
+grace: Then turn left at the light. = Rồi rẽ trái ở đèn giao thông.
+me: Is it far from here? = Có xa đây không ạ?
+grace: Not at all. It's about a five minute walk. = Không xa đâu. Đi bộ khoảng năm phút.
+me: So, straight, then left at the light? = Vậy là đi thẳng, rồi rẽ trái ở đèn?
+grace: Exactly. It's next to the bank. = Đúng thế. Nó ở cạnh ngân hàng.
+gist: Người hỏi muốn đi đâu? | Ga tàu điện ngầm | Ngân hàng | Bệnh viện
+ask: Rẽ hướng nào ở đèn giao thông? | Rẽ trái | Rẽ phải | Đi thẳng tiếp
+ask: Đi bộ mất bao lâu? | Khoảng 5 phút | Khoảng 15 phút | Khoảng 50 phút
+gap: Go straight for two [blocks|clocks|books].
+gap: Then turn left at the [light|right|lake].
+gap: It's next to the [bank|bench|bakery].
+link: Is it far from here? ~ Is it far from here? ~ Is it dính lại, nghe như i-zit.
+link: Not at all. ~ Not at all. ~ Ba từ nối liền. Âm t ở giữa đọc nhẹ, nghe như no-da-dall.
+1 Đi đâu: station = nhà ga [] ; bank = ngân hàng [] ; nearest pharmacy = nhà thuốc gần nhất [] ; city museum = bảo tàng thành phố []
+2 Đi bằng gì: on foot = đi bộ [] ; by bus = bằng xe buýt [] ; from here = từ đây []
+p: How do I get to the {1} {2}? = Tới {1} {2} đi thế nào?
+free: How do I get to a store near your home? = Từ nhà bạn tới cửa hàng gần đó đi thế nào? | Go straight / Turn left, right / It's next to... | Go straight for one block and turn right. The store is next to the school. = Đi thẳng một dãy phố rồi rẽ phải. Cửa hàng ở cạnh trường học.
+free: How do you get to work? = Bạn đi làm bằng gì? | I take... / I ride... / It takes... | I ride my motorbike. It takes about twenty minutes. = Tôi đi xe máy. Mất khoảng hai mươi phút.
+
+== 07 | street | taxi | Đi taxi | Nói điểm đến, hỏi thời gian, trả tiền
+ctx: Bạn lên xe của tài xế David. Bạn cần tới sân bay.
+w: To the airport, please. = Cho tôi tới sân bay. ; How long will it take? = Mất bao lâu ạ? ; I'm in a hurry. = Tôi đang vội. ; Can you drop me off here? = Cho tôi xuống đây được không? ; Keep the change. = Khỏi thối lại ạ.
+dlg: david
+david: Hi! Where are you going? = Chào bạn! Bạn đi đâu?
+me: To the airport, please. Terminal two. = Cho tôi tới sân bay. Nhà ga số hai.
+david: No problem. What time is your flight? = Không thành vấn đề. Chuyến bay của bạn mấy giờ?
+me: It's at four. How long will it take? = Bốn giờ. Đi mất bao lâu ạ?
+david: About forty minutes. There's a lot of traffic today. = Khoảng bốn mươi phút. Hôm nay đông xe lắm.
+me: Is there a faster way? I'm in a hurry. = Có đường nào nhanh hơn không? Tôi đang vội.
+david: Sure. Let's take the highway. = Có. Mình đi đường cao tốc nhé.
+me: Perfect. Thank you so much. = Tuyệt. Cảm ơn anh nhiều.
+gist: Vì sao khách muốn đi nhanh? | Sắp tới giờ bay | Trễ giờ làm | Trời sắp mưa
+ask: Đi mất khoảng bao lâu? | 40 phút | 14 phút | 4 giờ
+ask: Tài xế chọn đường nào? | Đường cao tốc | Đường ven biển | Đường qua chợ
+gap: About [forty|fourteen|four] minutes.
+gap: There's a lot of [traffic|tragic|graphics] today.
+gap: Let's take the [highway|hallway|subway].
+link: There's a lot of traffic. ~ There's a lotta traffic. ~ Lot of nói nhanh thành lotta.
+link: Where are you going? ~ Where ya goin'? ~ Đuôi ing trong lời nói thân mật thường thành in.
+1 Tới đâu: to the airport = tới sân bay [] ; to the city center = tới trung tâm thành phố [] ; to this address = tới địa chỉ này [] ; to the hospital = tới bệnh viện []
+2 Bằng gì: by taxi = bằng taxi [] ; by bus = bằng xe buýt [] ; by train = bằng tàu []
+p: How long does it take to get {1} {2}? = Đi {1} {2} mất bao lâu?
+free: How long does it take to get to work? = Bạn đi làm mất bao lâu? | It takes about... / traffic / faster by... | It takes about half an hour. It's slower when it rains. = Mất khoảng nửa tiếng. Trời mưa thì chậm hơn.
+free: You are in a taxi and you are late. What do you say? = Bạn đang ngồi taxi và sắp trễ. Bạn nói gì? | I'm in a hurry / Is there...? / Can you...? | I'm in a hurry. Is there a faster way? Can you take the highway? = Tôi đang vội. Có đường nào nhanh hơn không? Anh đi đường cao tốc được không?
+
+== 08 | store | t-shirt | Thử quần áo | Hỏi cỡ, màu, phòng thử đồ
+ctx: Bạn muốn mua một chiếc áo khoác. Mia là nhân viên cửa hàng.
+w: I'm just looking. = Tôi chỉ xem thôi. ; Do you have this in blue? = Cái này có màu xanh không? ; Can I try it on? = Tôi thử được không? ; It's too tight. = Nó chật quá. ; I'll take it. = Tôi lấy cái này.
+dlg: mia
+mia: Hi! Can I help you find something? = Chào bạn! Bạn cần tìm gì không ạ?
+me: Yes. Do you have this jacket in blue? = Có. Áo khoác này có màu xanh không?
+mia: Let me check. What size are you? = Để tôi xem. Bạn mặc cỡ nào?
+me: I'm usually a medium. = Tôi thường mặc cỡ vừa.
+mia: Here's a medium in blue. The fitting room is over there. = Đây, cỡ vừa màu xanh. Phòng thử ở đằng kia.
+me: Hmm, it's a little tight. Do you have a large? = Hơi chật một chút. Có cỡ lớn không ạ?
+mia: Of course. How is this one? = Có chứ. Cái này thế nào ạ?
+me: It fits really well. I'll take it. = Vừa lắm. Tôi lấy cái này.
+gist: Cuối cùng khách làm gì? | Mua áo cỡ lớn | Không mua gì | Đổi sang quần
+ask: Vì sao khách đổi cỡ? | Áo hơi chật | Áo hơi rộng | Áo sai màu
+ask: Khách muốn màu gì? | Xanh | Đen | Đỏ
+gap: Do you have this [jacket|ticket|basket] in blue?
+gap: Hmm, it's a little [tight|light|late].
+gap: It [fits|fix|feet] really well.
+link: Can I try it on? ~ C'n I try it on? ~ Try it on nối thành một chuỗi, nghe như try-i-don.
+link: Let me check. ~ Lemme check. ~ Let me nói nhanh thành lemme.
+1 Món gì: this shirt = áo sơ mi này [] ; this jacket = áo khoác này [] ; this dress = váy này []
+2 Màu hoặc cỡ: in black = màu đen [] ; in white = màu trắng [] ; in a larger size = cỡ lớn hơn [] ; in a smaller size = cỡ nhỏ hơn []
+p: Do you have {1} {2}? = {1} có {2} không?
+free: What kind of clothes do you like? = Bạn thích kiểu quần áo nào? | I like... / comfortable, simple / I usually wear... | I like simple clothes. I usually wear jeans and a white shirt. = Tôi thích đồ đơn giản. Tôi thường mặc quần jean và áo trắng.
+free: The shoes are too small. What do you say? = Giày chật quá. Bạn nói gì? | They're too... / Do you have...? | They're too tight. Do you have these in a bigger size? = Đôi này chật quá. Có cỡ lớn hơn không?
+
+== 09 | store | receipt | Trả hàng | Nói lỗi của món đồ, xin đổi hoặc trả
+ctx: Chiếc tai nghe bạn mua bị hỏng. Bạn mang tới gặp Tom ở quầy.
+w: I'd like to return this. = Tôi muốn trả món này. ; It doesn't work. = Nó không hoạt động. ; Do you have the receipt? = Bạn có hóa đơn không? ; Can I get a refund? = Tôi được hoàn tiền không? ; I'd rather exchange it. = Tôi muốn đổi thì hơn.
+dlg: tom
+me: Hi. I'd like to return these headphones. = Chào anh. Tôi muốn trả tai nghe này.
+tom: Okay. What's wrong with them? = Vâng. Nó bị sao ạ?
+me: The left side doesn't work. = Bên trái không nghe được.
+tom: I'm sorry about that. Do you have the receipt? = Rất xin lỗi bạn. Bạn có hóa đơn không?
+me: Yes, here it is. I bought them last week. = Có, đây ạ. Tôi mua tuần trước.
+tom: Would you like a refund or an exchange? = Bạn muốn hoàn tiền hay đổi hàng?
+me: I'd like a refund, please. = Tôi muốn hoàn tiền ạ.
+tom: No problem. It takes three to five days. = Được ạ. Sẽ mất ba tới năm ngày.
+gist: Khách tới cửa hàng để làm gì? | Trả tai nghe bị hỏng | Mua tai nghe mới | Hỏi giờ mở cửa
+ask: Tai nghe bị lỗi gì? | Bên trái không nghe được | Bên phải bị gãy | Âm quá nhỏ
+ask: Bao lâu thì nhận lại tiền? | 3 đến 5 ngày | 3 đến 5 tuần | Ngay lập tức
+gap: The [left|lift|last] side doesn't work.
+gap: I [bought|brought|borrowed] them last week.
+gap: Would you like a [refund|reason|return] or an exchange?
+link: What's wrong with them? ~ What's wrong with 'em? ~ Them đứng cuối thường chỉ còn 'em.
+link: I'd like to return this. ~ I'd like ta return this. ~ To đọc rất nhẹ, gần như ta.
+1 Làm gì: return = trả [] ; exchange = đổi []
+2 Món gì: this phone = chiếc điện thoại này [] ; this bag = chiếc túi này [] ; this lamp = cái đèn này []
+3 Vì sao: it's broken = nó bị hỏng [] ; it's too big = nó to quá []
+p: I'd like to {1} {2} because {3}. = Tôi muốn {1} {2} vì {3}.
+free: Tell me about something you returned or wanted to return. = Kể về món đồ bạn từng trả hoặc muốn trả. | I bought... / It was... / so I... | I bought a shirt online, but it was too small, so I returned it. = Tôi mua một cái áo trên mạng, nhưng nó chật quá nên tôi trả lại.
+free: Do you like shopping online? = Bạn có thích mua sắm trên mạng không? | It's easy / but / I can't try... | Yes, because it's easy and cheap. But I can't try things on first. = Có, vì dễ và rẻ. Nhưng tôi không thử trước được.
+
+== 10 | market | shopping-cart | Đi siêu thị | Hỏi chỗ để hàng, số lượng và giá
+ctx: Bạn đi siêu thị mua đồ nấu bữa tối. Nora làm ở đó.
+w: Where can I find the eggs? = Trứng ở đâu ạ? ; They're in aisle three. = Ở dãy số ba. ; How much is this? = Cái này bao nhiêu? ; It's on sale. = Đang giảm giá. ; Do you need a bag? = Bạn cần túi không?
+dlg: nora
+me: Excuse me. Where can I find the eggs? = Xin lỗi, trứng ở đâu ạ?
+nora: They're in aisle three, next to the milk. = Ở dãy số ba, cạnh sữa.
+me: Thanks. And how much are these strawberries? = Cảm ơn. Dâu này bao nhiêu ạ?
+nora: They're four dollars a box. They're on sale today. = Bốn đô một hộp. Hôm nay đang giảm giá.
+me: Great. I'll take two boxes. = Tốt quá. Tôi lấy hai hộp.
+nora: Do you need a bag? = Bạn cần túi không?
+me: No, thanks. I brought my own. = Không, cảm ơn. Tôi mang túi riêng rồi.
+nora: Good for you! Have a nice evening. = Hay quá! Chúc buổi tối vui vẻ.
+gist: Khách mua những gì? | Trứng và dâu | Sữa và bánh mì | Thịt và rau
+ask: Hai hộp dâu hết bao nhiêu? | 8 đô | 4 đô | 2 đô
+ask: Khách có cần túi không? | Không, đã mang túi riêng | Có, cần hai túi | Có, cần một túi
+gap: They're in aisle [three|tree|free], next to the milk.
+gap: They're four dollars a [box|bag|bucket].
+gap: No, thanks. I [brought|bought|broke] my own.
+link: How much is this? ~ How much is this? ~ Much is nối liền, nghe như mu-chiz.
+link: Have a nice evening. ~ Have a nice evening. ~ Have a nối thành ha-va. Nice evening nối thành nigh-seevening.
+1 Món gì: fresh fruit = trái cây tươi [] ; some snacks = đồ ăn vặt [] ; bottled water = nước đóng chai []
+2 Loại nào: on sale = đang giảm giá [] ; for my kids = cho con tôi [] ; for a party = cho bữa tiệc []
+p: I'm looking for {1} {2}. = Tôi đang tìm {1} {2}.
+free: What do you usually buy at the store? = Bạn thường mua gì ở siêu thị? | I usually buy... / every week / a lot of | I usually buy rice, eggs, and vegetables. I go twice a week. = Tôi thường mua gạo, trứng và rau. Tôi đi hai lần một tuần.
+free: What are you cooking tonight? = Tối nay bạn nấu gì? | I'm going to make... / with... | I'm going to make chicken soup with rice and carrots. = Tôi sẽ nấu súp gà với cơm và cà rốt.

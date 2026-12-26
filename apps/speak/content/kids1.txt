@@ -74,7 +74,7 @@ film: Lọ sơn bị đổ | pat
 room pat@20 balloon@60,35 pat!hop :: pat: I see a red balloon! = Mình thấy quả bóng bay đỏ!
 gus@85 bucket@72 :: gus: I have blue paint! = Mình có sơn xanh!
 gus!shock bucket!spin ~splash :: gus: Oh no! = Ôi không!
--bucket pat!shock ~splash :: pat: Gus! It's a blue cat now! = Gus ơi! Giờ là mèo xanh rồi!
+-bucket %pat=185 pat!shock ~splash :: pat: Gus! It's a blue cat now! = Gus ơi! Giờ là mèo xanh rồi!
 gus!shake :: gus: I'm sorry, Pat! = Mình xin lỗi Pat!
 pat!happy :: pat: It's OK! I like blue! = Không sao! Mình thích màu xanh!
 pat!dance gus!dance rainbow@50,30!pop ~magic :: vi: Hai bạn cùng sơn một chiếc cầu vồng.
@@ -330,14 +330,14 @@ me: They are eating my lunch! = Chúng đang ăn bữa trưa của mình!
 qa: How many ducks are there? = Có mấy con vịt? [o:duck n:3] > There are three ducks. | There is three ducks. | There are two ducks.
 qa: What's in the bus? = Trong xe buýt có gì? [o:monkey n:5 r:in p:bus] > There are five monkeys in the bus. | There is one monkey in the bus. | It's a bus.
 film: Xe buýt khỉ | rex
-street bus@50 rex@15 :: rex: There is a bus. Let's go! = Có xe buýt kìa. Đi thôi!
-monkey@50,50!hop ~pop :: rex: There is a monkey in the bus! = Có một con khỉ trong xe buýt!
-monkey!hop girl@85 ~pop :: girl: There are two monkeys in the bus! = Có hai con khỉ trong xe buýt!
-bus!shake monkey!dance ~music :: rex: There are ten monkeys in the bus! = Có mười con khỉ trong xe buýt!
-panda@30 :: girl: Where is the driver? = Bác tài đâu?
+street bus@50^2.5 rex@12 :: rex: There is a bus. Let's go! = Có xe buýt kìa. Đi thôi!
+monkey@46,61^.55!hop ~pop :: rex: There is a monkey in the bus! = Có một con khỉ trong xe buýt!
+monkey!hop monkey~2@57,61^.55 girl@90 ~pop :: girl: There are two monkeys in the bus! = Có hai con khỉ trong xe buýt!
+bus!shake monkey!dance monkey~3@36,38^.6!dance monkey~4@50,38^.6!hop monkey~5@63,38^.6!dance ~music :: rex: There are five monkeys! = Có năm con khỉ!
+monkey!hop :: girl: Where is the driver? = Bác tài đâu?
 bus!shake ~honk :: monkey: I am the driver! = Tôi là tài xế đây!
 rex!shock girl!shock :: rex: Oh! I can walk! = Ôi! Mình đi bộ cũng được!
-bus@50>120 rex!dance ~honk :: vi: Chiếc xe buýt khỉ vừa đi vừa hát.
+bus!shake monkey!dance monkey~2!dance monkey~3!dance monkey~4!dance monkey~5!dance rex!dance ~honk :: vi: Chiếc xe buýt khỉ vừa đi vừa hát.
 
 == 14 | park | national-park | Ở công viên | Nói ai đang làm gì ở đâu
 w: playing = đang chơi #soccer-ball ; reading = đang đọc sách #open-book ; at home = ở nhà #house ; at school = ở trường #graduation-cap ; in the park = ở công viên #fountain ; on the beach = ở bãi biển #beach-with-umbrella
@@ -386,7 +386,7 @@ qa: What does she have? = Cô ấy có gì? [c:meg z:1.6 h:green o:balloon] > Sh
 qa: What does he have? = Bạn ấy có gì? [c:rex z:.65 h:red o:automobile] > He has a small red car. | He has a big blue car. | He is a small red car.
 film: Xe to, xe nhỏ | gus
 street rex@20 automobile@45^1.9 rex!happy :: rex: I have a big red car! = Mình có xe to màu đỏ!
-gus@90 racing-car@72^.7 gus!hop :: gus: I have a small green car. = Mình có xe nhỏ màu xanh.
+gus@90 racing-car@72^.7 %racing-car=130 gus!hop :: gus: I have a small green car. = Mình có xe nhỏ màu xanh.
 rex!happy :: rex: My car is big! = Xe mình to hơn!
 stop-sign@92 gus!shock ~honk :: gus: Oh no! The road is small! = Ôi không! Đường nhỏ quá!
 automobile!shake rex!sad ~crash :: rex: My big car can't go! = Xe to của mình không đi được!

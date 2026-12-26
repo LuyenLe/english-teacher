@@ -17,9 +17,16 @@ V = {"": ("af_heart", 1, 1), "pip": ("af_sky", 1.02, 1.16), "pat": ("af_bella", 
      "gran": ("af_aoede", .94, .96), "quill": ("af_kore", 1, 1), "chip": ("am_liam", 1.02, 1.2), "king": ("am_onyx", .96, 1), "robot": ("am_echo", .95, 1.03), "girl": ("af_nova", 1, 1.12), "boy": ("am_liam", 1, 1.22), "man": ("am_adam", 1, 1),
      "dragon": ("am_fenrir", .95, .9), "snake": ("am_eric", .92, 1.05), "sheep": ("af_river", .98, 1.08), "mice": ("af_sky", 1.05, 1.28), "bee": ("af_nova", 1.05, 1.24), "owl": ("af_kore", .95, .95), "fox": ("am_eric", 1, 1.06), "snail": ("am_puck", .9, 1.12),
      "bear": ("am_onyx", .95, .94), "duck": ("am_puck", 1.05, 1.25), "cow": ("af_alloy", .92, .92), "monkey": ("am_liam", 1.06, 1.18), "horse": ("am_adam", 1, .95),
-     "penguin": ("am_puck", 1, 1.22), "snowman": ("am_onyx", .98, 1.04), "turtle": ("am_eric", .85, .94), "elephant": ("am_onyx", .95, .88), "detective": ("am_eric", 1, 1)}
+     "penguin": ("am_puck", 1, 1.22), "snowman": ("am_onyx", .98, 1.04), "turtle": ("am_eric", .85, .94), "elephant": ("am_onyx", .95, .88), "detective": ("am_eric", 1, 1),
+     "lan": ("af_sky", 1, 1), "minh": ("am_puck", 1, 1), "emma": ("af_bella", 1, 1), "jack": ("am_fenrir", 1, 1.03), "sara": ("af_nova", 1, 1), "david": ("am_michael", 1, .97), "mia": ("af_jessica", 1, 1), "tom": ("am_echo", 1, .96), "grace": ("af_aoede", .96, .97), "ben": ("am_liam", 1, 1), "nora": ("af_kore", 1, 1), "coach": ("af_heart", 1, 1)}
+V.update({k + "~": (v, s * .74, p) for k, (v, s, p) in list(V.items()) if k})  # the same person, slowly
 NAMES = {"Pip": "pˈɪp", "Pat": "pˈæt", "Meg": "mˈɛɡ", "Gus": "ɡˈʌs", "Rex": "ɹˈɛks", "Quill": "kwˈɪl", "tiger": "tˈaɪɡɚ", "robot": "ɹˈoʊbɑːt"}
 FIX = {"ing": "ˈɪŋ", "the": "ðə", "a": "ə", "z": "zː", "un": "ˈʌn", "re": "ɹˈiː", "dis": "dˈɪs", "ful": "fəl", "less": "lˈɛs", "ly": "li", "ness": "nˈɛs", "ment": "mənt", "of": "ˈʌv", "to": "tˈuː", "read": "ɹˈiːd", "live": "lˈɪv", "wind": "wˈɪnd", "use": "jˈuːz", "tears": "tˈɪɹz", "I'm": "ˈaɪm"}
+# natural fast speech: how it is said, and which full words it stands for (used when the result is listened to)
+FAST = {"c'n": ("kən", "can"), "geta": ("ɡˈɛɾə", "get a"), "couldja": ("kˈʊdʒə", "could you"), "meetcha": ("mˈiːtʃə", "meet you"), "whaddaya": ("wˌʌɾəjə", "what do you"), "d'you": ("djə", "do you"), "ta": ("tə", "to"), "yer": ("jɚ", "your"), "ya": ("jə", "you"), "'em": ("əm", "them"), "useta": ("jˈuːstə", "used to"), "tryin'": ("tɹˈaɪɪn", "trying"), "goin'": ("ɡˈoʊɪn", "going"),
+        "'bout": ("bˈaʊt", "about"), "when'd": ("wˈɛnd", "when did"), "diff'rence": ("dˈɪfɹəns", "difference"), "gonna": ("ɡənə", "going to"), "wanna": ("wˈɑːnə", "want to"), "lemme": ("lˈɛmi", "let me"), "gimme": ("ɡˈɪmi", "give me"), "lotta": ("lˈɑːɾə", "lot of"), "c'mon": ("kəmˈɑːn", "come on"), "where're": ("wˈɛɹɚ", "where are")}
+FRE = re.compile(r"(?<![A-Za-z'])(" + "|".join(sorted(map(re.escape, FAST), key=len, reverse=True)) + r")(?![A-Za-z'])", re.I)
+full = lambda t: FRE.sub(lambda m: FAST[m[1].lower()][1], t)
 h = lambda k: hashlib.sha1(k.encode()).hexdigest()[:16]
 norm = lambda t: re.sub(r"[^a-z0-9' ]+", " ", t.lower().replace("’", "'")).split()
 NUM = dict(zip("0 1 2 3 4 5 6 7 8 9 10 12 15 20 24 90 100".split(), "zero one two three four five six seven eight nine ten twelve fifteen twenty twentyfour ninety hundred".split()))
@@ -69,15 +76,16 @@ def make(models, cache, part, kinds):
         return best
     def en_make(text, who, lev, f=1):
         vo, sp, pi = V[who]; t = re.sub(r"[\"“”_]", "", text).replace("“", ""); t = re.sub(r"\b(THAT|IS|ME|KING|AND|FRIEND|COPS)\b", lambda m: m[0].lower(), t)
-        base = (.8, .8, .84, .88, .92, .95, .97, .97)[lev] * sp / pi; x = kok(t, vo, base * f); on = np.where(np.abs(x) > .01)[0]
+        base = ((.92, .92, .94, .96, .97, .98, 1) if ROOT.endswith("adults") else (.8, .8, .84, .88, .92, .95, .97, .97))[min(lev, 6 if ROOT.endswith("adults") else 7)] * sp / pi; x = kok("".join(FAST[q.lower()][0] if q.lower() in FAST else re.match(r"\s*", q)[0] + K.tokenizer.phonemize(q.strip(), "en-us") + re.search(r"\s*$", q)[0] if q.strip() else q for q in FRE.split(t)), vo, base * f, True) if ROOT.endswith("adults") and FRE.search(t) else kok(t, vo, base * f); on = np.where(np.abs(x) > .01)[0]
         return x[max(0, on[0] - 400):on[-1] + 900] if len(on) else x
     def en(text, who, lev, x=None, ws=None):
-        vo, sp, pi = V[who]; ref = norm(re.sub(r"[\"“”_]", "", text)); best = None
+        vo, sp, pi = V[who]; ref = norm(full(re.sub(r"[\"“”_]", "", text)) if ROOT.endswith("adults") else re.sub(r"[\"“”_]", "", text)); best = None
         for f in (.97, .86):
             if ws is not None: best = (distance([NUM.get(q, q) for q in ref], [NUM.get(q, q) for w in ws for q in norm(w.word)]), x, ws, " ".join(w.word for w in ws)); break
             x = en_make(text, who, lev, f)
             seg, _ = wm.transcribe(f16(np.concatenate([pad, x, pad])), language="en", beam_size=2, word_timestamps=True, condition_on_previous_text=False)
             ws = [w for s in seg for w in s.words]; got = [NUM.get(q, q) for w in ws for q in norm(w.word)]
+            if ROOT.endswith("adults"): got = norm(full(" ".join(got)))
             d = 0 if "".join(ref) == "".join(got) else distance([NUM.get(q, q) for q in ref], got)
             if best is None or d < best[0]: best = (d, x, ws, " ".join(got))
             if d == 0: break

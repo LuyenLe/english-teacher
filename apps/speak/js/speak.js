@@ -1,6 +1,6 @@
 /* Speaking course: every sentence a child builds is spoken and then acted out on stage. Order everywhere: the app shows, both do it, the child does it. */
-const has = k => A.has(k), sk = (t, w = "") => [`s:${w}:${t}`, `s::${t}`].find(has), KID = "pip";
-const mkp = (p, q) => { const t = p.replace(/\{(\d)\}/g, (_, i) => q[i - 1]).replace(/\s+/g, " ").trim(); return t[0].toUpperCase() + t.slice(1); };
+const has = k => A.has(k), sk = (t, w = "") => [`s:${w}:${t}`, `s::${t}`].find(has), ADU = self.APPMODE === "adults"; let KID = "pip";
+const mkp = (p, q) => { const t = p.replace(/\{(\d)\}/g, (_, i) => q[i - 1]).replace(/\s+/g, " ").trim().replace(/([.?!] )(\p{L})/gu, (_, a, b) => a + b.toUpperCase()); return t[0].toUpperCase() + t.slice(1); };
 const enS = (l, q) => mkp(l.p, l.sl.map((s, i) => s.o[q[i]][0])), viS = (l, q) => mkp(l.pv, l.sl.map((s, i) => s.o[q[i]][1])), dirS = (l, q) => l.sl.flatMap((s, i) => s.o[q[i]][2]);
 const rint = n => Math.random() * n | 0, rq = l => l.sl.map(s => rint(s.o.length)), sameq = (a, b) => a.join() === b.join();
 const pc = n => RIG[n] ? `<span class="pic rg">${rig(n)}</span>` : pic(n);
@@ -69,12 +69,12 @@ async function sayIt(r, t, o = {}) {
   const box = o.box || r.b, H = r.host, who = o.who || "", w = o.el ? $$(".wd", o.el) : [], K = h(`<div class="sayb"></div>`); let foot = $(".foot", box); foot ? foot.before(K) : box.append(K); H.classList.add("hear"); const ch = $(".chat", box); if (ch) requestAnimationFrame(() => ch.scrollTop = 9e9);
   try {
     if (!Mic.ok()) {
-      const d = Math.max(2300, clipLen(t, who) * 1750 + 1100); K.innerHTML = `<button class="ring" style="--d:${d}ms"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="45"/><circle class="go" cx="50" cy="50" r="45" pathLength="100"/></svg>${ico("mic")}</button><p class="turn">${o.short ? "Con nói nào!" : "Con nói to lên!"}</p>`; if (!o.quiet) await r.P(o.p || "say"); K.classList.add("run"); o.start && o.start(); await r.w(Promise.race([wait(d), new Promise(q => $("button", K).onclick = q)])); o.stop && o.stop(); return null;
+      const d = Math.max(2300, clipLen(t, who) * 1750 + 1100); K.innerHTML = `<button class="ring" style="--d:${d}ms"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="45"/><circle class="go" cx="50" cy="50" r="45" pathLength="100"/></svg>${ico("mic")}</button><p class="turn">${o.short ? TX.now : TX.loud}</p>`; if (!o.quiet) await r.P(o.p || "say"); K.classList.add("run"); o.start && o.start(); await r.w(Promise.race([wait(d), new Promise(q => $("button", K).onclick = q)])); o.stop && o.stop(); return null;
     }
     let sc = 0, best = 0; for (let tr = 0; tr < 2; tr++) {
-      K.innerHTML = `<button class="ring mic" aria-label="Bấm rồi nói">${ico("mic")}</button><button class="lnk">Bỏ qua</button><p class="turn">Bấm vào đây rồi nói</p>`; if (!tr && !o.quiet) r.P(o.p || "say").catch(() => { }); const b = $(".ring", K), e = await r.tap([b, $(".lnk", K)]); if (e !== b) return null; A.stop(); await r.wait(120); K.classList.add("rec"); $(".turn", K).textContent = "Đang nghe con nói..."; o.start && o.start(); const T = toks(t), wm = w.length && toks(w.map(x => x.textContent).join(" ")).length === w.length;
+      K.innerHTML = `<button class="ring mic" aria-label="Bấm rồi nói">${ico("mic")}</button><button class="lnk">Bỏ qua</button><p class="turn">${TX.tap}</p>`; if (!tr && !o.quiet) r.P(o.p || "say").catch(() => { }); const b = $(".ring", K), e = await r.tap([b, $(".lnk", K)]); if (e !== b) return null; A.stop(); await r.wait(120); K.classList.add("rec"); $(".turn", K).textContent = TX.hear; o.start && o.start(); const T = toks(t), wm = w.length && toks(w.map(x => x.textContent).join(" ")).length === w.length;
       const g = await r.w(hearIt(t, q => wm && q.forEach((v, i) => w[i]?.classList.toggle("ok", v)))); o.stop && o.stop(); K.classList.remove("rec");
-      if (g.err) { K.innerHTML = `<p class="turn">Ở đây chưa dùng được micro. Con cứ nói to nhé, máy không chấm.</p>`; ST.set.micno = 1; Store.save(); await r.wait(1800); K.remove(); return sayIt(r, t, { ...o, quiet: 1 }); }
+      if (g.err) { K.innerHTML = `<p class="turn">${TX.off}</p>`; ST.set.micno = 1; Store.save(); await r.wait(1800); K.remove(); return sayIt(r, t, { ...o, quiet: 1 }); }
       sc = g.hit.filter(Boolean).length / T.length; best = Math.max(best, sc); if (sc >= .74) { mark("say", t, !tr); if (wm) w.forEach(x => x.classList.add("ok")); K.innerHTML = `<p class="turn good">${ico("ok")}Máy nghe rõ ${Math.round(sc * T.length)} trên ${T.length} từ</p>`; await r.P("sayok"); return sc; }
       if (g.text) { K.innerHTML = `<p class="turn">Máy nghe được ${Math.round(sc * T.length)} trên ${T.length} từ</p>`; } if (tr) { if (g.text) mark("say", t, false); break; } await r.P(sc > .3 ? "saymid" : "sayno"); await speak(r, t, o.el, who); w.forEach(x => x.classList.remove("ok"));
     } return best;
@@ -85,6 +85,7 @@ async function speak(r, t, el, who = "", rate) { const ws = el ? $$(".wd", el) :
 async function hostSay(r, t, el, who) { r.host.classList.add("talk"); try { await speak(r, t, el, who); } finally { r.host.classList.remove("talk"); } }
 
 /* ---------- the train ---------- */
+const TX = ADU ? { now: "Bạn nói đi", loud: "Bạn nói to lên", tap: "Bấm vào đây rồi nói", hear: "Đang nghe bạn nói...", off: "Ở đây chưa dùng được micro. Bạn cứ nói to, máy không chấm.", good: "Tôi nói đúng" } : { now: "Con nói nào!", loud: "Con nói to lên!", tap: "Bấm vào đây rồi nói", hear: "Đang nghe con nói...", off: "Ở đây chưa dùng được micro. Con cứ nói to nhé, máy không chấm.", good: "Con nói đúng" };
 const RC = { who: "#2f7de1", do: "#e8492f", what: "#219653", where: "#8e4fd0", when: "#0f8f94", how: "#d97706", link: "#5b6b8c" };
 /** Pattern as pieces: ["", text] for fixed words, [i] for slot i. */
 const pcs = l => l.p.split(/(\{\d\})/).filter(x => x.trim() || /\{/.test(x)).map(x => /^\{/.test(x) ? +x[1] - 1 : x.trim());
@@ -148,7 +149,7 @@ Object.assign(ACT, {
   },
   /** A short conversation: listen, repeat your part, then answer alone. */
   async talk(r) {
-    const l = r.L, K = l.talk, other = K.find(x => x[0] !== "me")[0]; for (let pass = 0; pass < 3; pass++) {
+    const l = r.L, K = l.talk, other = K.find(x => x[0] !== "me")[0]; for (let pass = ADU ? 1 : 0; pass < 3; pass++) {
       r.phase(["demo", "tog", "you"][pass]); r.set(`<div class="scene mini tk"></div><div class="chat"></div>`); const sc = newScene(r); sc.beat({ bg: l.tbg, a: [KID + "@28", other + "@72"] }); const C = $(".chat", r.b); await r.P(["talk", "talkt", "talky"][pass]);
       for (const [w, t, v] of K) {
         const me = w === "me", who = me ? KID : w; const e = h(`<div class="msg ${me ? "me" : ""}"><div class="en">${words(t)}</div><p class="vn">${esc(v)}</p></div>`); C.append(e); C.scrollTop = 9e9; fx("pop"); const act = async f => { const a = sc.talk(who, true); try { await f(); } finally { sc.talk(who, false); } };
@@ -167,7 +168,7 @@ Object.assign(ACT, {
   async recall(r, a) {
     const it = a.it || r.L.rc.map((_, i) => [r.L, i]).concat([[r.L, r.L.rc.length]]); await r.P(a.warm ? "warm" : "recall"); let n = 0; for (const [l, i] of it) {
       const long = i >= l.rc.length, q = l.rc[i], t = long ? l.gr.at(-1) : enS(l, q), v = long ? l.grv : viS(l, q); r.phase("you"); r.set((long ? `<div class="big3">${rig(KID)}</div>` : stageBox()) + `<div class="cue"><p class="vn">${esc(v)}</p><div class="en hidw">${words(t)}</div></div>`); const E = $(".en", r.b); if (!long) await enact(r, newScene(r), dirS(l, q), l); const s = await sayIt(r, t, { quiet: n > 0 && !Mic.ok(), el: E }); E.classList.remove("hidw"); fx("pick"); if (!n) await r.P("check"); await hostSay(r, t, E); let g = s;
-      if (s == null) { const F = h(`<div class="foot rate"><button class="btn" data-g="0">Chưa nhớ</button><button class="btn" data-g="1">Gần đúng</button><button class="btn go" data-g="2">Con nói đúng</button></div>`); r.b.append(F); const e = await r.tap($$(".btn", F)); g = +e.dataset.g; } else g = s >= .74 ? 2 : s > .4 ? 1 : 0; sched(l.id + ":" + i, g); mark("rec", t, g === 2); if (g === 2) await r.yay(); else { await sayIt(r, t, { el: E, quiet: 1, short: 1 }); fx("star"); } n++;
+      if (s == null) { const F = h(`<div class="foot rate"><button class="btn" data-g="0">Chưa nhớ</button><button class="btn" data-g="1">Gần đúng</button><button class="btn go" data-g="2">${TX.good}</button></div>`); r.b.append(F); const e = await r.tap($$(".btn", F)); g = +e.dataset.g; } else g = s >= .74 ? 2 : s > .4 ? 1 : 0; sched(l.id + ":" + i, g); mark("rec", t, g === 2); if (g === 2) await r.yay(); else { await sayIt(r, t, { el: E, quiet: 1, short: 1 }); fx("star"); } n++;
     }
   },
   async kfilm(r, a) { if (!a.solo) await r.P(a.dub ? "dub" : "filmin"); await playFilm(r, r.L.film, a); },

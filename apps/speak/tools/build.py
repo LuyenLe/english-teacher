@@ -3,7 +3,7 @@ All content is a DRAFT written with AI. Nothing here is approved."""
 import sys, os, re, json, itertools, shutil, base64, random
 HERE = os.path.dirname(os.path.abspath(__file__)); APP = os.path.dirname(HERE); LEARN = os.path.join(APP, "../learn")
 MODE = sys.argv[1] if len(sys.argv) > 1 else "kids"; OUT = f"{APP}/{MODE}"; os.makedirs(OUT + "/data", exist_ok=True); os.makedirs(OUT + "/audio", exist_ok=True)
-RIGS = set(re.findall(r"^  (\w+): *\{ (?:fur|skin)", open(LEARN + "/js/scene.js").read() + (open(APP + "/js/people.js").read() if os.path.exists(APP + "/js/people.js") else ""), re.M)); BGS = set(re.findall(r"^  (\w+): \[", open(LEARN + "/js/scene.js").read(), re.M)); PICS = {f[:-5] for f in os.listdir(LEARN + "/img")}
+SRC = open(LEARN + "/js/scene.js").read() + (open(APP + "/js/people.js").read() if MODE == "adults" else ""); RIGS = set(re.findall(r"^  (\w+): *\{ (?:fur|skin)", SRC, re.M)); BGS = set(re.findall(r"^  (\w+): \[", SRC, re.M)); PICS = {f[:-5] for f in os.listdir(LEARN + "/img")}
 ROLE = [("who", r"^(Ai|Tên|Con nào|Của ai|Hỏi ai|Người nào|Con gì$)"), ("do", r"(Làm gì|làm gì|Đang|Đã|Làm nghề)"), ("where", r"(Ở đâu|Chỗ nào)"), ("when", r"(Khi nào|Lúc nào|Khi$|Một ngày)"), ("how", r"(Thế nào|Màu|Cỡ|So sánh|Nối|Có hay|Trả lời|Vì sao|Nên|Thì)"), ("what", r"(Cái gì|Món gì|Có gì|Ý|Chuyện)")]
 err, use = [], set()
 def bad(*a): err.append(" ".join(map(str, a)))
@@ -19,13 +19,13 @@ def dirs(s, w):
         if k == "w": use.add(v); v in PICS or bad(w, "hình", v)
     return d
 def mk(p, ps):
-    t = re.sub(r"\{(\d)\}", lambda m: ps[int(m[1]) - 1], p); t = re.sub(r"\s+", " ", t).strip(); return t[0].upper() + t[1:]
+    t = re.sub(r"\{(\d)\}", lambda m: ps[int(m[1]) - 1], p); t = re.sub(r"\s+", " ", t).strip(); t = re.sub(r"([.?!] )([^\W\d_])", lambda m: m[1] + m[2].upper(), t); return t[0].upper() + t[1:]
 def beat(l, w):
     parts = l.split(" :: "); a = parts[0].split(); bg = None
     if a and a[0] in BGS: bg = a.pop(0)
     for x in a:
         m = re.match(r"^-?((?:[LW]:[^@!^]+)|[a-z0-9-]+)", x)
-        if x[0] != "~" and m and m[1][1:2] != ":" and m[1] not in RIGS: use.add(m[1]); m[1] in PICS or bad(w, "hình phim", m[1])
+        if x[0] not in "~%" and m and m[1][1:2] != ":" and m[1] not in RIGS: use.add(m[1]); m[1] in PICS or bad(w, "hình phim", m[1])
     o = {"a": a}
     if bg: o["bg"] = bg
     if len(parts) > 1:
@@ -44,22 +44,30 @@ for f in sorted(os.listdir(APP + "/content")):
         if not s: sec = None if sec == "film" else sec; continue
         if s.startswith("#S"): n, t, d, bg, host = [x.strip() for x in s[2:].split("|")]; stages.append({"id": "S" + n, "t": t, "d": d, "bg": bg, "host": host}); continue
         if s.startswith("=="):
-            n, bg, ic, t, goal = [x.strip() for x in s[2:].split("|")]; cur = {"id": "K" + n, "n": int(n), "bg": bg, "ic": ic, "t": t, "goal": goal, "sl": [], "qa": [], "talk": [], "film": None}; L.append(cur); sec = None; use.add(ic); ic in PICS or bad(n, "hình", ic); bg in BGS or bad(n, "nền", bg); continue
+            n, bg, ic, t, goal = [x.strip() for x in s[2:].split("|")]; cur = {"st": stages[-1]["id"], "id": ("K" if MODE == "kids" else "A") + n, "n": int(n), "bg": bg, "ic": ic, "t": t, "goal": goal, "sl": [], "ask": [], "gap": [], "link": [], "free": [], "dlg": [], "qa": [], "talk": [], "film": None}; L.append(cur); sec = None; use.add(ic); ic in PICS or bad(n, "hình", ic); bg in BGS or bad(n, "nền", bg); continue
         w = cur["id"]
-        m = re.match(r"^(w|p|grow|ear|talk|qa|film|say|key|note|test|sit): ?(.*)$", s)
-        if m and not (sec in ("talk", "film") and m[1] in ("w", "p")):
+        m = re.match(r"^(w|p|grow|ear|talk|qa|film|ctx|dlg|gist|ask|gap|link|free): ?(.*)$", s)
+        if m and not (sec in ("talk", "film", "dlg") and m[1] in ("w", "p")):
             k, v = m[1], m[2]; sec = k
             if k == "w":
                 cur["w"] = []
                 for x in v.split(" ; "):
                     a, b = eqs(x); b, _, i = b.partition(" #"); cur["w"].append([a, b.strip(), i.strip()]); i = i.strip()
-                    if i not in RIGS: use.add(i); i in PICS or bad(w, "hình từ", i)
+                    if MODE == "kids" and i not in RIGS: use.add(i); i in PICS or bad(w, "hình từ", i)
             elif k == "p": cur["p"], cur["pv"] = eqs(v)
             elif k == "grow": a, b = eqs(v); cur["gr"] = [x.strip() for x in a.split(" > ")]; cur["grv"] = b
             elif k == "ear": cur["ear"] = [x.strip() for x in v.split(" ~ ")]; len(cur["ear"]) == 3 or bad(w, "ear")
             elif k == "talk": cur["tbg"] = v.strip(); v.strip() in BGS or bad(w, "nền", v)
             elif k == "qa":
                 q, r = v.split(" = ", 1); mm = re.match(r"(.*?)\s*\[(.*?)\]\s*>\s*(.*)$", r); a = [x.strip() for x in mm[3].split(" | ")]; len(a) == 3 or bad(w, "qa", v); cur["qa"].append([q.strip(), mm[1], dirs(mm[2], w), *a])
+            elif k == "ctx": cur["ctx"] = v
+            elif k == "dlg": cur["oth"] = v.strip(); v.strip() in RIGS or bad(w, "ai", v)
+            elif k in ("gist", "ask"):
+                a = [x.strip() for x in v.split(" | ")]; len(a) == 4 or bad(w, k, v); (cur["ask"].insert(0, a) if k == "gist" else cur["ask"].append(a))
+            elif k == "gap":
+                a = re.match(r"(.*)\[(.*)\](.*)$", v); o = a[2].split("|"); len(o) == 3 or bad(w, k, v); cur["gap"].append([a[1], o, a[3]])
+            elif k == "link": a = [x.strip() for x in v.split(" ~ ")]; len(a) == 3 or bad(w, k, v); cur["link"].append(a)
+            elif k == "free": a = [x.strip() for x in v.split(" | ")]; len(a) == 3 or bad(w, k, v); cur["free"].append([*eqs(a[0]), [x.strip() for x in a[1].split(" / ")], *eqs(a[2])])
             elif k == "film": t, by = [x.strip() for x in v.split("|")]; cur["film"] = {"t": t, "by": by, "b": []}
             continue
         m = re.match(r"^(\d) ([^:]+): (.*)$", s)
@@ -72,11 +80,13 @@ for f in sorted(os.listdir(APP + "/content")):
             nm = m[2].strip(); cur["sl"].append({"n": nm, "r": next((r for r, q in ROLE if re.search(q, nm)), "link"), "o": o}); continue
         if sec == "talk":
             who, _, t = s.partition(": "); a, b = eqs(t); b or bad(w, "nghĩa", s); cur["talk"].append([who, a, b]); who == "me" or who in RIGS or bad(w, "ai", who); continue
+        if sec == "dlg":
+            who, _, t = s.partition(": "); a, b = eqs(t); b or bad(w, "nghĩa", s); cur["dlg"].append([who, a, b]); who in ("me", cur["oth"]) or bad(w, "ai", who); continue
         if sec == "film": cur["film"]["b"].append(beat(s, w)); continue
         bad(w, "không hiểu", s)
 si = {}; per = {}
 for i, l in enumerate(L):
-    st = i * len(stages) // len(L); l["st"] = stages[st]["id"]; l["ls"] = {}
+    l["st"] = l["st"] if "st" in l else stages[0]["id"]; l["ls"] = {}
 P = {}
 for ln in open(f"{APP}/content/{MODE}-prompts.txt"):
     if ln.strip() and ln[0] != "#": k, _, v = ln.strip().partition(" = "); P[k] = v
@@ -87,7 +97,19 @@ def pick(l):
     for q in range(3): c = [(q + (r.randrange(len(s["o"])) if q == 0 and i else i * q)) % len(s["o"]) for i, s in enumerate(S)]; o.append(c)
     return o
 tot = 0
+def adult(l):
+    w = l["id"]; c = ["v:" + l["goal"], "v:" + l["ctx"]] + [f"s::{x[0]}" for x in l["w"]]; combos = list(itertools.product(*[range(len(s["o"])) for s in l["sl"]])); len(combos) > 24 and bad(w, "quá nhiều câu", len(combos))
+    len(l["dlg"]) == 8 and len(l["w"]) == 5 and len(l["ask"]) == 3 and len(l["gap"]) == 3 and len(l["link"]) == 2 and len(l["free"]) == 2 or bad(w, "thiếu phần")
+    T = " ".join(x[1] for x in l["dlg"])
+    for a, o, b in l["gap"]: c.append("s::" + a + o[0] + b)
+    for a, t, _ in l["dlg"]:
+        for who in (["lan", "minh"] if a == "me" else [a]): c += [f"s:{who}:{t}", f"s:{who}~:{t}"]
+    for a, b, v in l["link"]: c += ["s::" + a, "s::" + b, "v:" + v]
+    c += ["s::" + mk(l["p"], [l["sl"][i]["o"][j][0] for i, j in enumerate(q)]) for q in combos]
+    for q, _, _, a, _ in l["free"]: c += ["s:coach:" + q, "s::" + a]
+    l["rc"] = pick(l); clips[w] = list(dict.fromkeys(c)); return len(combos)
 for l in L:
+    if MODE == "adults": tot += adult(l); continue
     w = l["id"]; c = []
     for k in ("w", "p", "gr", "ear"): k in l or bad(w, "thiếu", k)
     c.append("v:" + l["goal"]); c += [f"s::{x[0]}" for x in l["w"]]
@@ -108,7 +130,7 @@ for l in L:
 for x in ("zzz cross-mark check-mark-button red-question-mark crayon framed-picture open-book cooking musical-notes soccer-ball package clapper-board locomotive star trophy microphone speaking-head game-die ear sleeping-face cloud-with-rain backhand-index-pointing-up desktop-computer thought-balloon performing-arts puzzle-piece red-heart balloon chequered-flag alarm-clock books world-map railway-track deciduous-tree speech-balloon busts-in-silhouette magnifying-glass-tilted-left raised-hand hundred-points thinking-face musical-note party-popper clapping-hands input-latin-letters light-bulb headphone crescent-moon eyes").split():
     if x in PICS: use.add(x)
 for b in BGS: pass
-bgsrc = open(LEARN + "/js/scene.js").read(); i = bgsrc.index("const BG = {"); use |= {x for x in re.findall(r'\["([a-z0-9-]+)", -?\d', bgsrc[i:]) if x in PICS}
+bgsrc = SRC; i = bgsrc.index("const BG = {"); use |= {x for x in re.findall(r'\["([a-z0-9-]+)", -?\d', bgsrc[i:]) if x in PICS}
 stick = "star rocket rainbow unicorn crown sauropod ice-cream rubber-duck balloon butterfly octopus trophy lollipop dolphin red-heart sunflower t-rex cookie racing-car teddy-bear whale gem-stone cherry-blossom turtle".split(); use |= {x for x in stick if x in PICS}
 if err: print("LỖI", len(err)); print("\n".join(err[:60]))
 J = lambda o, f: json.dump(o, open(f"{OUT}/data/{f}", "w"), ensure_ascii=False, separators=(",", ":"))
@@ -118,7 +140,7 @@ J(clips, "clips.json"); J({}, "say.json"); J([[n, base64.b64encode(open(f"{LEARN
 n = sum(len(v) for v in clips.values()); print(MODE, len(L), "bài", len(stages), "chặng", tot, "câu ghép", n, "tiếng", len(use), "hình", os.path.getsize(OUT + "/data/pics.json") // 1024, "KB")
 D = OUT + "/dist"; shutil.rmtree(D, ignore_errors=True); os.makedirs(D + "/js"); os.makedirs(D + "/css"); os.makedirs(D + "/data"); os.makedirs(D + "/img")
 for f in ("core", "scene", "motion", "activities"): shutil.copy(f"{LEARN}/js/{f}.js", D + "/js/")
-for f in os.listdir(APP + "/js"): shutil.copy(f"{APP}/js/{f}", D + "/js/")
+for f in os.listdir(APP + "/js"): (f in ("speak.js", {"kids": "home.js", "adults": "home2.js"}[MODE]) or MODE == "adults") and f != {"kids": "home2.js", "adults": "home.js"}[MODE] and shutil.copy(f"{APP}/js/{f}", D + "/js/")
 for f in ("fonts", "scene", "app"): shutil.copy(f"{LEARN}/css/{f}.css", D + "/css/")
 for f in os.listdir(APP + "/css"): shutil.copy(f"{APP}/css/{f}", D + "/css/")
 shutil.copytree(LEARN + "/fonts", D + "/fonts"); shutil.copy(LEARN + "/img/backhand-index-pointing-up.webp", D + "/img/")

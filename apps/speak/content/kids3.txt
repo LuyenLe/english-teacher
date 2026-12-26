@@ -21,7 +21,7 @@ qa: What do you like? = Bạn thích gì? [c:me m:happy o:shortcake x:2 e:fish] 
 film: Hai chiếc giày | rex
 street rex@25 running-shoe@50 :: rex: I have a shoe, but it's too small. = Mình có một chiếc giày, nhưng nó nhỏ quá.
 elephant@80 elephant!sad :: elephant: I have a shoe, but it's too big! = Tôi có một chiếc giày, nhưng nó to quá!
-rex!shake :: rex: This shoe is red and blue. = Chiếc này màu đỏ và xanh.
+rex!shake :: rex: This shoe is very small. = Chiếc này bé tí.
 mouse@60^.9 mouse!hop ~pop :: mice: It's not a shoe! It's my house! = Không phải giày! Đó là nhà của tôi!
 rex!shock elephant!shock :: rex: I'm sorry! I like your house! = Xin lỗi bạn! Mình thích nhà của bạn!
 mouse!happy :: mice: It's small, but it's warm! = Nó nhỏ, nhưng mà ấm!
