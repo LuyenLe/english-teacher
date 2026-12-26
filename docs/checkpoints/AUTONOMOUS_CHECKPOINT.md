@@ -2,6 +2,14 @@
 
 Hiệu lực: đến 07:00 ngày 25/12/2026 (giờ Việt Nam). Cập nhật mỗi giờ. Mục mới nhất nằm trên cùng.
 
+## Mốc 22 – 26/12/2026, 17:20 (giờ Việt Nam)
+
+- **CEO yêu cầu:** app hoàn thiện, học được ngay, trước 16:00 ngày 27/12. Cuối mỗi bài có phim. Dạy mẫu trước. Sống động cả hình và tiếng. Ghi ở `docs/decisions/DR-005-learning-app.md`.
+- **Đã làm:** `apps/learn`: 96 bài, 69 truyện, 96 phim, khoảng 40 kiểu hoạt động, bản đồ, ôn tập, tủ sách, rạp phim, nhãn dán, góc phụ huynh.
+- **Kiểm tra:** học trò tự động đi hết 96 bài ở cỡ 375×667, không có chỗ kẹt.
+- **Đang làm:** tạo và tự kiểm khoảng 5800 đoạn tiếng, đóng gói theo bài.
+- **Tiếp theo:** sửa các đoạn tiếng máy nghe không khớp, chạy thử tốc độ thật, phát hành bản riêng cho CEO, báo cáo.
+
 ## Mốc 21 – 26/12/2026
 
 - **CEO yêu cầu:** bảng chữ cái trước, rồi quy tắc phát âm; lộ trình ghép âm, vần, từ; cách dạy của trường bản ngữ; hợp với não bộ và tâm lý theo tuổi. Ghi ở `docs/decisions/DR-003-alphabet-first-and-reading-path.md`.

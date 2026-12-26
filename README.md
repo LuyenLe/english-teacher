@@ -1,6 +1,9 @@
 # english-teacher
 English Teacher – A structured literacy learning platform for children, from alphabet and phonics to reading comprehension and independent writing.
 
+## Learning app (draft)
+`apps/learn` holds the full course: 96 draft lessons with stories, films, review and a parents' corner. See `apps/learn/README.md`.
+
 ## Two builds
 | | Official app | Internal draft preview |
 |---|---|---|
