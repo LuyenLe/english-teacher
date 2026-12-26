@@ -289,7 +289,7 @@ en:It was... | *night | lunch time | the end of the race
 en:What helped Meg go home? | *a light | a kite | a bike
 Vì sao Meg sợ? | *Trời tối, sợ ngã | Có sói | Bị lạc bạn
 write: The night light is bright. = Đèn ngủ sáng.
-test: sight fright slight dried ; prigh vie ; glight
+test: sight fright slight dried ; prigh smie ; glight
 film: Hiệp sĩ sợ tối
 castle prince@50 crescent-moon@80,15 :: king: Night is here. I need five lights!
 light-bulb@20,30!pop light-bulb@80,40 ~pop :: king: More light! Bright, bright light!
@@ -359,7 +359,7 @@ ask:
 en:What did the goat have? | *a boat | a crown | a bike
 en:Why was the boat low? | *It had too many in it. | It was old. | It was snowing.
 write: The goat is in the boat. = Con dê ở trong thuyền.
-test: moan throat glow foam ; froab stow ; boaf
+test: moan throat glow foam ; froab snoat ; boaf
 film: Người tuyết muốn tắm nắng
 snow snowman@50 pip@20 :: vi: Người tuyết ao ước được mặc áo tắm.
 snowman!hop :: man: I'm so cold! I want to go to the beach!
@@ -458,7 +458,7 @@ en:What do the goats want? | *to eat grass | to eat cake | to sleep
 en:How does the troll speak? | *He is mad. | He is shy. | He is sad.
 Dê bé nói gì để được qua? | *Đợi chị lớn của tôi | Tôi sẽ húc ông | Tôi có bánh
 write: Hooray! It is snowing! = Hoan hô! Tuyết rơi rồi!
-test: greed soak pool ; draim gook ; doam
+test: greed soak pool ; draim zook ; doam
 film: Buổi thử vai
 stage pip@30 quill@80 :: quill: Say it like you are sad, Pip.
 pip!sad :: pip: My ice cream... it fell.
@@ -591,7 +591,7 @@ en:Why was there no light? | *He had a cold. | He was mad. | He was asleep.
 en:What did Pip make? | *bean stew | a coat | a cake
 Vì sao cuối truyện bầu trời sáng bừng? | *Rồng hắt hơi ra lửa | Mặt trời mọc | Có pháo hoa
 write: We're going to swim in the lake. = Chúng mình sẽ đi bơi ở hồ.
-test: loaf scrape wheel bride bloom ; crove plight gleem ; smeet
+test: loaf scrape wheel bride bloom ; crove smight gleem ; smeet
 film: Vũ hội dưới trăng
 night full-moon-face@80,15 meg@20 gus@40 rex@60 dragon@82 ~music :: vi: Cả khu rừng tụ họp dưới trăng.
 gus!hop :: gus: Three, two, one... dance!

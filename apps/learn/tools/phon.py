@@ -160,6 +160,7 @@ def pseudo(w, code):
             p, l = G[w[i] + "_e"][0]; out.append((w[i] + "_e", " ".join(q.rstrip("01") + ("1" if is_v(q) else "") for q in p), l)); pend = i + 2; i += 1; continue
         for n in (4, 3, 2, 1):
             g = w[i:i + n]; r = [x for x in G.get(g, ()) if ORD[x[1]] <= limit and x[0]]
+            if n == 1 and i == len(w) - 1 and g in "eiouy" and not re.search("[aeiou]", w[:i]) and ORD["L03-09"] <= limit: out.append((g, {"e": "IY1", "i": "AY1", "o": "OW1", "u": "UW1", "y": "AY1"}[g], "L03-09")); i += 1; break
             if len(g) == n and r:
                 p, l = r[0]; out.append((g, " ".join(q.rstrip("01") + ("1" if is_v(q) else "") for q in p), l)); i += n; break
         else: return None

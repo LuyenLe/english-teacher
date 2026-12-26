@@ -270,7 +270,7 @@ en:Who was the fastest? | *Rabbit | Turtle | Elephant
 en:Why did Turtle stop? | *to help a bird | to eat | to sleep
 en:What did the owl think was the greatest? | *kindness | fastness | darkness
 write: Kindness is the greatest thing of all. = Lòng tốt là điều tuyệt vời nhất.
-test: deepest illness smoother treatment ; frimmer ; glimness
+test: deepest illness smoother treatment ; frimmer ; blomper
 film: Cuộc thi bánh cao nhất
 kitchen pip@20 pat@80 :: pip: My cake is tall!
 birthday-cake@30,70 birthday-cake@70,60!pop pat!hop ~pop :: pat: My cake is taller!

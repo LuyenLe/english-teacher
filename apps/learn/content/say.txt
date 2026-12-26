@@ -50,3 +50,21 @@ ar hay or? => Từ nào có {ar}, từ nào có {or}?
 air, are, ear => {air}, {ear}
 Not every book tells a story. Some books give facts. Mình xem sách thông tin khác truyện ở chỗ nào nhé! => {Not every book tells a story.} {Some books give facts.} Mình xem sách thông tin khác truyện ở chỗ nào nhé!
 Editors hunt for tiny mistakes. Đeo kính lúp vào, mình đi săn lỗi! => {Editors hunt for tiny mistakes.} Đeo kính lúp vào, mình đi săn lỗi!
+Âm s, a, t, p => Âm {s} {a} {t} {p}
+Âm i, n, m, d => Âm {i} {n} {m} {d}
+Âm g, o, c, k => Âm {g} {o} {c} {k}
+Âm e, u, r, h => Âm {e} {u} {r} {h}
+Âm b, f, l, j => Âm {b} {f} {l} {j}
+Âm v, w, y, z, x => Âm {v} {w} {y} {z} {x}
+Chữ A đến G => Chữ {=a} đến {=g}
+Chữ H đến N => Chữ {=h} đến {=n}
+Chữ O đến U => Chữ {=o} đến {=u}
+Chữ V đến Z => Chữ {=v} đến {=z}
+Chữ im lặng: kn, wr, gn => Chữ im lặng
+Hậu tố er, est, ment, ness => Các hậu tố mới
+Hậu tố ful, less, ly => Các hậu tố
+Chữ e phép thuật: i_e, o_e => Chữ {=e} phép thuật
+Chữ e phép thuật: a_e => Chữ {=e} phép thuật
+Chữ e phép thuật: u_e, e_e => Chữ {=e} phép thuật
+Viết gọn: I'm, can't, it's => Viết gọn: {I'm}, {can't}, {it's}
+Nối câu: and, but, because => Nối câu: {and}, {but}, {because}

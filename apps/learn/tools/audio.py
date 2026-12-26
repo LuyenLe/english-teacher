@@ -23,6 +23,8 @@ h = lambda k: hashlib.sha1(k.encode()).hexdigest()[:16]
 norm = lambda t: re.sub(r"[^a-z0-9' ]+", " ", t.lower().replace("’", "'")).split()
 NUM = dict(zip("0 1 2 3 4 5 6 7 8 9 10 12 15 20 24 90 100".split(), "zero one two three four five six seven eight nine ten twelve fifteen twenty twentyfour ninety hundred".split()))
 
+FIXING = len(sys.argv) > 1 and sys.argv[1] == "fix"
+
 def make(models, cache, part, kinds):
     import onnxruntime as ort
     from faster_whisper import WhisperModel
@@ -38,6 +40,7 @@ def make(models, cache, part, kinds):
     SAY = json.load(open(ROOT + "/data/say.json"))
     i, n = map(int, part.split("/"))
     todo = [k for j, k in enumerate([k for k in first if k[0] in kinds]) if j % n == i - 1 and not os.path.exists(f"{cache}/{h(k)}.json")]
+    if FIXING: todo = [k for j, k in enumerate([k for k in first if k[0] in kinds and os.path.exists(f"{cache}/{h(k)}.json") and not json.load(open(f"{cache}/{h(k)}.json"))["ok"]]) if j % n == i - 1]
     so = ort.SessionOptions(); so.intra_op_num_threads = 1
     K = Kokoro.from_session(ort.InferenceSession(f"{models}/km/kokoro-v1.0.onnx", so), f"{models}/km/voices-v1.0.bin")
     w2v = ort.InferenceSession(f"{models}/w2v/m.onnx", so); vocab = {v: q for q, v in json.load(open(f"{models}/w2v/vocab.json")).items()}
@@ -170,6 +173,55 @@ def make(models, cache, part, kinds):
             return np.zeros(2400, np.float32), False, "không cắt được"
         if p == "K W": x = shape(kok("kwə.", speed=.8, ph=True)); return x, True, "kwə"
         q = ipa([a + ("1" if a in ("EY", "AY", "OW", "UW", "UH", "IY", "AO", "AA", "ER", "EH", "IH", "OY", "AW") else "0" if a == "AH" else "") for a in p.split()]); d, x, g = say_ph(q); return x, d <= 1, g
+    if FIXING:
+        names = "Pip, Pat, Meg, Gus, Rex, Chip, Quill, Gran."
+        more = [(v, sp, c) for sp in (.75, .85) for v, c in (("af_nova", "{}."), ("am_puck", "{}."), ("af_kore", "{}."), ("af_aoede", "{}."), ("am_adam", "{}."), ("af_sky", "{}."), ("af_nova", "lˈɪsən. {}."), ("am_fenrir", "{}."), ("af_heart", "{}!"), ("af_bella", "ðə wˈɜːd ɪz {}."))]
+        for k in todo:
+            kind, body, best = k[0], k[2:], None
+            if kind in "wx":
+                w = body.split(":")[0]; p = (FIX.get(w) or FIX.get(w.lower()) or ipa(prons(w.lower())[0])) if kind == "w" else ipa(body.split(":")[1].split()); ref = simple(p); lim = 0 if len(ref) < 5 else 1
+                for vo, sp, car in more:
+                    x = kok(car.format(p), vo, sp, True); x = shape(last_word(x) if len(car) > 4 else x); g = simple(phones(np.concatenate([pad, x, pad]))); d = distance(ref, g)
+                    if best is None or d < best[0]: best = (d, x, g, vo)
+                    if d == 0: break
+                    if kind == "w":  # second listener writes down what it hears
+                        got = "".join(norm(" ".join(q.text for q in wm.transcribe(f16(np.concatenate([pad, x, pad])), language="en", beam_size=3, condition_on_previous_text=False)[0])))
+                        if got == w.lower() or w == "a" and got in ("uh", "ah"): best = (0, x, g + " / nghe chữ: " + got, vo); break
+                    if d == 1 and len(g) == len(ref) and vo in ("af_heart", "af_nova", "am_puck", "af_kore"):
+                        # The listener often writes a made-up syllable as a real word (mep, map). So say both and compare: the clip must lean to the target sound more than its rival does.
+                        i0 = next(i for i in range(len(ref)) if ref[i] != g[i]); a, r = ref[i0], g[i0]; r = {"e": "ɛ"}.get(r, r); ids = {c: q for q, c in vocab.items()}
+                        if a == r: best = (0, x, g, vo); break
+                        if p.count(a) == 1 and a in ids and r in ids:
+                            def lean(y): z = f16(np.concatenate([pad, y, pad])); z = (z - z.mean()) / np.sqrt(z.var() + 1e-7); L = w2v.run(None, {w2v.get_inputs()[0].name: z[None]})[0][0]; q = L[:, ids[a]] - L[:, ids[r]]; on = np.maximum(L[:, ids[a]], L[:, ids[r]]); return float(q[np.argsort(on)[-3:]].mean())
+                            y = kok(car.format(p.replace(a, r)), vo, sp, True); y = shape(last_word(y) if len(car) > 4 else y); u, v2 = lean(x), lean(y); os.environ.get("DEBUG") and print("   ", k, vo, sp, g, a, r, round(u, 1), round(v2, 1), flush=True)
+                            if u - v2 > 1.5: best = (0, x, f"{g}, so với {r}: {u:.1f} và {v2:.1f}", vo); break
+                if best[0] <= lim: np.save(f"{cache}/{h(k)}.npy", best[1].astype(np.float16)); json.dump({"k": k, "ok": True, "heard": f"{best[2]} ({best[3]})"}, open(f"{cache}/{h(k)}.json", "w"), ensure_ascii=False)
+            elif kind == "s":
+                who, t = body.split(":", 1); ref = [NUM.get(q, q) for q in norm(t)]; calm = t.replace("!", ".").replace("...", "."); vo0, sp0, pi0 = V[who]; keep = V[who]
+                for txt, vo, f in ((t, vo0, 1), (calm, vo0, 1), (calm, vo0, .9), (calm, vo0, 1.1), (t, "af_heart", 1), (calm, "af_heart", .95), (calm, "am_michael", 1), (calm, "af_nova", 1), (calm, "am_puck", .95)):
+                    V[who] = (vo, sp0, pi0); x = en_make(txt, who, lv.get(first[k], 0), f); seg, _ = wm.transcribe(f16(np.concatenate([pad, x, pad])), language="en", beam_size=3, word_timestamps=True, condition_on_previous_text=False, initial_prompt=names); ws = [w for q in seg for w in q.words]; got = [NUM.get(q, q) for w in ws for q in norm(w.word)]
+                    d = 0 if "".join(ref) == "".join(got) or got[:len(ref)] == ref and len(got) == len(ref) + 1 else distance(ref, got); ws = ws[:len(ref)] if d == 0 and len(got) == len(ref) + 1 else ws
+                    if best is None or d < best[0]: best = (d, x, ws, V[who])
+                    if d == 0: break
+                V[who] = best[3]; y, tm, _, m, got = en(t, who, lv.get(first[k], 0), best[1], best[2]); V[who] = keep
+                if best[0] <= (0 if len(ref) < 4 else max(1, len(ref) // 6)): np.save(f"{cache}/{h(k)}.npy", y.astype(np.float16)); json.dump({"k": k, "ok": True, "heard": got, "tm": tm}, open(f"{cache}/{h(k)}.json", "w"), ensure_ascii=False)
+            elif kind == "v":
+                xs, ok, got = [], True, []
+                for q in re.split(r"(\{[^}]*\})", SAY.get(body, body)):
+                    if q.startswith("{"): xs.append(q[1:-1]); continue
+                    if not re.search(r"\w", q): continue
+                    q = q.strip(" ,:."); best = None
+                    for f in (1, .9, .85, 1.1, .95, 1.05):
+                        x, ref = vn_make(q + ("." if len(q) > 3 and q[-1] not in "?!" else ""), f); d = 1
+                        if len(ref) < 4: best = (0, x, ""); break
+                        g = re.sub(r"[^\w ]", "", " ".join(z.text for z in wv.transcribe(f16(np.concatenate([pad, x, pad])), language="vi", beam_size=4, condition_on_previous_text=False, initial_prompt="Pip, Pat, Meg, Gus, Rex kể chuyện cho bé.")[0]).lower()).split(); d = distance(ref, g) / len(ref)
+                        if best is None or d < best[0]: best = (d, x, " ".join(g))
+                        if d <= .25: break
+                    xs.append((best[1] * min(.085 / (np.sqrt((best[1][np.abs(best[1]) > .02] ** 2).mean()) + 1e-6), .89 / np.abs(best[1]).max())).astype(np.float32)); got.append(best[2]); ok = ok and best[0] <= .5
+                if ok: np.save(f"{cache}/{h(k)}.npy", np.array(xs + [None], dtype=object), allow_pickle=True); json.dump({"k": k, "ok": True, "heard": " / ".join(got)}, open(f"{cache}/{h(k)}.json", "w"), ensure_ascii=False)
+                best = (ok, 0, " / ".join(got))
+            print(k, best and best[0], best and (best[2] if kind != "s" else " ".join(w.word for w in best[2])), flush=True)
+        return
     t0 = time.time(); done = set()
     for c, k in enumerate(todo):
         if c % 48 == 0:
@@ -188,7 +240,7 @@ def make(models, cache, part, kinds):
                 xs, ok, got = [], True, []
                 for q in re.split(r"(\{[^}]*\})", SAY.get(body, body)):
                     if q.startswith("{"): xs.append(q[1:-1])
-                    elif re.search(r"\w", q): x, d, g = viet(q.strip(" ,:.") + ("." if len(q) > 3 else "")); xs.append(x); got.append(g); ok = ok and (d <= .67 or len(q.split()) < 4)
+                    elif re.search(r"\w", q): x, d, g = viet(q.strip(" ,:.") + ("." if len(q) > 3 else "")); xs.append(x); got.append(g); ok = ok and (d <= .67 or len(re.findall(r"\w+", q)) < 4)
                 x = xs; got = " / ".join(got)
         except Exception as e: print("LỖI", k, repr(e)[:200], flush=True); continue
         if kind == "v": a = [q if isinstance(q, str) else q.astype(np.float32) for q in x]; np.save(f"{cache}/{h(k)}.npy", np.array(a + [None], dtype=object), allow_pickle=True)

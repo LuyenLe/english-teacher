@@ -107,7 +107,7 @@ ask:
 Bố muốn lấy gì? | *Tấm thảm | Bản đồ | Cái ghim
 Vì sao mẹ lấy nhầm? | *Bố không nói rõ âm cuối | Mẹ giận | Trời tối
 write: The cat is on the mat. = Con mèo ở trên tấm thảm.
-test: nod cog pod ; gat pid ; nop
+test: nod cog pod ; gan pid ; nop
 film: Cửa hàng nhầm lẫn
 shop pip@25 dad@75 :: vi: Pip đi mua đồ, nhưng quên nói âm cuối.
 pip!happy :: vi: Pip nói: Con mua một cái ca...
@@ -204,7 +204,7 @@ Xe buýt màu gì? | *Đỏ | Xanh | Tím
 Ai muốn chui vào túi cá? | *#cat | #frog | #dog
 Cuối cùng con cá ở đâu? | *Trong cái bình | Trong bụng mèo | Dưới biển
 write: Pat got on the big bus. = Pat lên chiếc xe buýt to.
-test: lap bid jut fig ; lob jid ; bef
+test: lap bid jut fig ; lof jid ; bef
 film: Bánh mì và mứt
 kitchen dad@30 jar@60,58 bread@75,58 :: Dad got a lot. Jam! A bun!
 bee@110,30>62,35!fly ~buzz :: vi: Ong bay vào. Ong cũng thích mứt!

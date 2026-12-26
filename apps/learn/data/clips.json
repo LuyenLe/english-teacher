@@ -746,7 +746,7 @@
 "w:pod",
 "v:vỏ đậu",
 "x:nop:N AA1 P",
-"x:gat:G AE1 T",
+"x:gan:G AE1 N",
 "x:pid:P IH1 D",
 "v:Tiếng Anh nói rõ cả âm cuối. Nếu bỏ mất âm cuối, bạn sẽ hiểu nhầm đấy!",
 "v:Âm cuối nghe cho rõ"
@@ -1049,7 +1049,7 @@
 "w:jut",
 "v:nhô ra",
 "x:bef:B EH1 F",
-"x:lob:L AA1 B",
+"x:lof:L AA1 F",
 "x:jid:JH IH1 D",
 "v:Hôm nay nhà Pip đi xe buýt ra chợ. Con lên xe nào!",
 "v:Âm b, f, l, j"
@@ -2655,9 +2655,9 @@
 "v:chuồng lợn",
 "w:spy",
 "v:điệp viên",
-"x:gly:G L Y",
-"x:bly:B L Y",
-"x:fo:F AA1",
+"x:gly:G L AY1",
+"x:bly:B L AY1",
+"x:fo:F OW1",
 "v:Khi không có ai đứng sau chặn lại, nguyên âm được nói to tên của mình. Mình nghe thử nhé!",
 "v:Nguyên âm nói tên mình; y ở cuối từ"
 ],
@@ -3470,7 +3470,7 @@
 "v:đã khô",
 "x:glight:G L AY1 T",
 "x:prigh:P R AY1",
-"x:vie:V AY1",
+"x:smie:S M AY1",
 "v:Ba chữ i, g, h đứng cạnh nhau mà chỉ nói một âm thôi. Con xem nhé!",
 "v:igh và ie"
 ],
@@ -3661,7 +3661,7 @@
 "v:bọt",
 "x:boaf:B OW1 F",
 "x:froab:F R OW1 B",
-"x:stow:S T OW1",
+"x:snoat:S N OW1 T",
 "v:Tròn môi lại nào. Âm này giống như tiếng reo ô, rồi khép môi lại.",
 "v:oa, ow, oe"
 ],
@@ -3911,7 +3911,7 @@
 "v:hồ bơi",
 "x:doam:D OW1 M",
 "x:draim:D R EY1 M",
-"x:gook:G UW1 K",
+"x:zook:Z UW1 K",
 "v:Giọng đọc biết vui, biết buồn, biết giận. Hôm nay con làm diễn viên nhé!",
 "v:Đọc có cảm xúc"
 ],
@@ -4282,7 +4282,7 @@
 "v:nở hoa",
 "x:smeet:S M IY1 T",
 "x:crove:K R OW1 V",
-"x:plight:P L AY1 T",
+"x:smight:S M AY1 T",
 "x:gleem:G L IY1 M",
 "v:Khu rừng phép thuật mở hội! Con đọc được cả câu chuyện dài rồi đấy.",
 "v:Lễ hội khu rừng phép thuật"
@@ -4568,7 +4568,7 @@
 "v:đồ sữa",
 "x:glair:G L EH1 R",
 "x:plair:P L EH1 R",
-"x:spear:S P IH1 R",
+"x:slear:S L IH1 R",
 "v:Bạn r lại làm phép với hai bạn nữa. Con nghe âm trong từ chair và từ ear nhé!",
 "v:air, are, ear",
 "w:air"
@@ -4651,7 +4651,7 @@
 "v:khớp",
 "x:foin:F OY1 N",
 "x:groib:G R OY1 B",
-"x:ploy:P L OY1",
+"x:stoy:S T OY1",
 "v:Miệng tròn rồi mở sang ngang. Bạn oi đứng giữa từ, bạn oy đứng cuối từ.",
 "v:oi và oy"
 ],
@@ -4755,7 +4755,7 @@
 "v:cái mõm",
 "x:tround:T R AW1 N D",
 "x:droud:D R AW1 D",
-"x:plown:P L OW1 N",
+"x:snoud:S N AW1 D",
 "v:Khi con bị đau, con kêu thế nào? Âm hôm nay nghe y như vậy đấy!",
 "v:ou và ow"
 ],
@@ -4984,7 +4984,7 @@
 "v:quần vợt",
 "x:vandip:V AE1 N D IH1 P",
 "x:robbit:R AA1 B IH1 T",
-"x:ziben:Z IH1 B EH1 N",
+"x:zimlet:Z IH1 M L EH1 T",
 "v:Từ dài chia thành từng nhịp. Nhịp đóng thì nguyên âm nói ngắn, nhịp mở thì nói tên mình.",
 "v:Từ hai nhịp: nhịp đóng và nhịp mở"
 ],
@@ -5233,8 +5233,8 @@
 "v:dải ruy băng",
 "w:ago",
 "v:trước đây",
-"x:balanda:B AH1 L AE1 N D AE1",
-"x:somat:S AA1 M AE1 T",
+"x:plasket:P L AE1 S K EH1 T",
+"x:dremmit:D R EH1 M IH1 T",
 "v:Trong từ dài, có nhịp nói to và có nhịp nói thật nhẹ, gần như ơ. Con nghe nhé!",
 "v:Âm lướt trong từ dài"
 ],
@@ -6135,7 +6135,7 @@
 "v:mượt hơn",
 "w:treatment",
 "v:sự điều trị",
-"x:glimness:G L IH1 M N AH1 Z S",
+"x:blomper:B L AA1 M P ER1",
 "x:frimmer:F R IH1 M ER1",
 "v:To, to hơn, to nhất! Hôm nay con học cách so sánh và cách tạo danh từ mới.",
 "v:Hậu tố er, est, ment, ness"
