@@ -58,11 +58,10 @@ def make(models, cache, part, kinds):
     def one(p, sp, car): x = kok(car.format(p), speed=sp, ph=True); return shape(last_word(x) if len(car) > 4 else x)
     def say_ph(p, simple_ref=None):
         best = None; ref = simple(simple_ref or p)
-        for sp in (.8, .9, .7, 1.0):
-            for car in ("{}.", "lˈɪsən. {}.", "wˈʌn wˈɜːd, {}."):
-                x = one(p, sp, car); g = simple(phones(np.concatenate([pad, x, pad]))); d = distance(ref, g)
-                if best is None or d < best[0]: best = (d, x, g)
-                if d == 0: return best
+        for vo, sp, car in (("af_heart", .8, "{}."), ("af_heart", .8, "lˈɪsən. {}."), ("af_bella", .8, "{}."), ("af_heart", .7, "wˈʌn wˈɜːd, {}."), ("af_sarah", .8, "{}."), ("af_bella", .7, "lˈɪsən. {}."), ("am_michael", .8, "{}."), ("af_heart", .95, "{}.")):
+            x = kok(car.format(p), vo, sp, True); x = shape(last_word(x) if len(car) > 4 else x); g = simple(phones(np.concatenate([pad, x, pad]))); d = distance(ref, g)
+            if best is None or d < best[0]: best = (d, x, g)
+            if d == 0: return best
         return best
     def en_make(text, who, lev, f=1):
         vo, sp, pi = V[who]; t = re.sub(r"[\"“”_]", "", text).replace("“", ""); t = re.sub(r"\b(THAT|IS|ME|KING|AND|FRIEND|COPS)\b", lambda m: m[0].lower(), t)

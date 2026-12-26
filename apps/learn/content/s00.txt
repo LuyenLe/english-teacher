@@ -122,9 +122,9 @@ open: Mỗi từ bắt đầu bằng một âm. Con giỏi nghe lắm, mình cù
 + robot | c-a-t s-u-n d-o-g p-i-g b-u-s
 film: Người máy đói bụng
 kitchen robot@30 pip@65 :: vi: Bạn người máy nói từng âm một. Con đoán xem bạn ấy muốn gì!
-robot!shake ~beep :: robot: {c} {a} {k} {e}
-birthday-cake@110>50 pip!hop :: pip: Cake!
-robot!happy birthday-cake!shrink ~crunch :: vi: Ngon quá! Người máy ăn hết cả bánh.
+robot!shake ~beep :: robot: {j} {a} {m}
+jar@110>50 pip!hop :: pip: Jam!
+robot!happy jar!shrink ~crunch :: vi: Ngon quá! Người máy ăn hết cả lọ mứt.
 robot!shake ~beep :: robot: {n} {a} {p}
 robot!sleep pip!happy ~snore :: pip: Nap!
 

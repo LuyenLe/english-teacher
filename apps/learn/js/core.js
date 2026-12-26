@@ -22,7 +22,7 @@ const Store = {
 };
 /** One observation: strand (sound, dec, pse, lis, rea, wri), what, first-try result. */
 function mark(k, what, ok, code) {
-  const c = code || (window.CUR && CUR.code); if (!c || window.CUR?.quiet) return;
+  const r0 = typeof CUR === "undefined" ? null : CUR, c = code || r0?.code; if (!c || r0?.quiet) return;
   const l = ST.l[c] ||= { s: [] }, m = l.m ||= {}, r = m[k] ||= [0, 0, []]; r[1]++; if (ok) r[0]++; else if (!r[2].includes(what)) r[2] = [...r[2], what].slice(-8);
   const t = ST.st[k] ||= [0, 0]; t[1]++; if (ok) t[0]++; Store.save();
 }
