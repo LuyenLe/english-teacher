@@ -6,7 +6,7 @@ const today = () => { const d = new Date(); return `${d.getFullYear()}-${String(
 const addDays = (s, n) => { const d = new Date(s + "T12:00"); d.setDate(d.getDate() + n); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; };
 
 /* ---------- progress: this browser first, private cloud copy when the page has one ---------- */
-const KEY = "et-learn-1";
+const KEY = self.APPKEY || "et-learn-1";
 const fresh = () => ({ v: 1, at: 0, l: {}, st: {}, stick: [], seen: {}, set: { music: 1, open: 0, mic: 0, big: 0 }, min: {} });
 let ST = fresh();
 const Store = {

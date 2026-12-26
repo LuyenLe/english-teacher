@@ -7,7 +7,7 @@ import sys, os, json, re, hashlib, wave, io, subprocess, glob, time
 import numpy as np
 sys.path.insert(0, os.path.dirname(__file__))
 from phon import ipa, CMU, EXTRA, prons, ORDER
-ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..")); REPO = os.path.abspath(ROOT + "/../.."); SR = 24000
+LEARN = os.path.abspath(os.path.join(os.path.dirname(__file__), "..")); REPO = os.path.abspath(LEARN + "/../.."); ROOT = os.path.abspath(os.environ.get("APP_ROOT", LEARN)); SR = 24000  # APP_ROOT: another app uses the same voices
 src = open(REPO + "/tools/draft-audio/make_audio.py").read()
 sys.path.insert(0, REPO + "/tools/content-authoring")
 H = {"__name__": "h", "__file__": REPO + "/tools/draft-audio/make_audio.py"}; exec(compile(src, "h", "exec"), H)
@@ -16,7 +16,8 @@ shape, last_word, simple, distance = H["shape"], H["last_word"], H["simple"], H[
 V = {"": ("af_heart", 1, 1), "pip": ("af_sky", 1.02, 1.16), "pat": ("af_bella", 1, 1.08), "meg": ("af_jessica", 1, 1.12), "gus": ("am_puck", 1, 1.16), "rex": ("am_fenrir", 1.02, 1.04), "dad": ("am_michael", 1, 1), "mom": ("af_sarah", 1, 1),
      "gran": ("af_aoede", .94, .96), "quill": ("af_kore", 1, 1), "chip": ("am_liam", 1.02, 1.2), "king": ("am_onyx", .96, 1), "robot": ("am_echo", .95, 1.03), "girl": ("af_nova", 1, 1.12), "boy": ("am_liam", 1, 1.22), "man": ("am_adam", 1, 1),
      "dragon": ("am_fenrir", .95, .9), "snake": ("am_eric", .92, 1.05), "sheep": ("af_river", .98, 1.08), "mice": ("af_sky", 1.05, 1.28), "bee": ("af_nova", 1.05, 1.24), "owl": ("af_kore", .95, .95), "fox": ("am_eric", 1, 1.06), "snail": ("am_puck", .9, 1.12),
-     "bear": ("am_onyx", .95, .94), "duck": ("am_puck", 1.05, 1.25), "cow": ("af_alloy", .92, .92), "monkey": ("am_liam", 1.06, 1.18), "horse": ("am_adam", 1, .95)}
+     "bear": ("am_onyx", .95, .94), "duck": ("am_puck", 1.05, 1.25), "cow": ("af_alloy", .92, .92), "monkey": ("am_liam", 1.06, 1.18), "horse": ("am_adam", 1, .95),
+     "penguin": ("am_puck", 1, 1.22), "snowman": ("am_onyx", .98, 1.04), "turtle": ("am_eric", .85, .94), "elephant": ("am_onyx", .95, .88), "detective": ("am_eric", 1, 1)}
 NAMES = {"Pip": "pˈɪp", "Pat": "pˈæt", "Meg": "mˈɛɡ", "Gus": "ɡˈʌs", "Rex": "ɹˈɛks", "Quill": "kwˈɪl", "tiger": "tˈaɪɡɚ", "robot": "ɹˈoʊbɑːt"}
 FIX = {"ing": "ˈɪŋ", "the": "ðə", "a": "ə", "z": "zː", "un": "ˈʌn", "re": "ɹˈiː", "dis": "dˈɪs", "ful": "fəl", "less": "lˈɛs", "ly": "li", "ness": "nˈɛs", "ment": "mənt", "of": "ˈʌv", "to": "tˈuː", "read": "ɹˈiːd", "live": "lˈɪv", "wind": "wˈɪnd", "use": "jˈuːz", "tears": "tˈɪɹz", "I'm": "ˈaɪm"}
 h = lambda k: hashlib.sha1(k.encode()).hexdigest()[:16]
@@ -32,9 +33,9 @@ def make(models, cache, part, kinds):
     from scipy.signal import resample_poly
     from piper import PiperVoice, SynthesisConfig
     os.makedirs(cache, exist_ok=True)
-    EXTRA.update({k: [v.split()] for k, v in json.load(open(ROOT + "/content/pron.json")).items()})
+    EXTRA.update({k: [v.split()] for k, v in json.load(open(LEARN + "/content/pron.json")).items()})
     clips = json.load(open(ROOT + "/data/clips.json")); first = {}
-    for c in ["common"] + ORDER:
+    for c in ["common"] + (ORDER if ROOT == LEARN else [c for c in clips if c != "common"]):
         for k in clips.get(c, []): first.setdefault(k, c)
     lv = {c: int(s["st"][1]) for c, s in ((x["id"], x) for x in json.load(open(ROOT + "/data/course.json"))["les"])}
     SAY = json.load(open(ROOT + "/data/say.json"))

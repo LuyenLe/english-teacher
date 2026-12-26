@@ -117,11 +117,11 @@ class Scene {
   put(id, o = {}, go) {
     let a = this.a[id];
     if (!a) {
-      const kind = id[1] === ":" ? id[0] : RIG[id] ? "R" : "E", t = id.slice(2), el = document.createElement("div"); el.className = `ac k${kind}`;
-      el.innerHTML = `<div class="sc"><div class="fl"><div class="an">${kind === "R" ? rig(id) : kind === "L" ? buddy(t) : kind === "W" ? `<span class="wsign">${esc(t)}</span>` : pic(id)}</div></div></div>`;
-      a = this.a[id] = { el, kind, name: id, scene: this, x: 50, y: null, s: 1, vx: 0, vy: 0, acc: 0, pxp: this.W / 100 }; el.actor = a; if (kind !== "R") a.prop = new Prop(a); if (RIG[id]?.big) el.classList.add("big"); this.A.append(el); this.set(a, o, 0); el.classList.add("in");
-      if (this.beats > 0 && !go && (kind === "R" || LIVE.test(id)) && a.y == null) { if (a.x < 34 || a.x > 66) { const X = a.x; this.set(a, { x: X < 50 ? -16 : 116 }, 0); a.enter = this.set(a, { x: X }, 1); } else el.classList.add("spring"); } else if (this.beats > 0) el.classList.add("spring");
-      if (kind === "E" && !go && a.x < 46 && LIVE.test(id) && !PEOPLE.test(id) && !a.enter) el.classList.add("flip"); return a;
+      const nm = id.replace(/~\d+$/, ""), kind = id[1] === ":" ? id[0] : RIG[nm] ? "R" : "E", t = id.slice(2), el = document.createElement("div"); el.className = `ac k${kind}`;
+      el.innerHTML = `<div class="sc"><div class="fl"><div class="an">${kind === "R" ? rig(nm) : kind === "L" ? buddy(t) : kind === "W" ? `<span class="wsign">${esc(t)}</span>` : pic(nm)}</div></div></div>`;
+      a = this.a[id] = { el, kind, name: nm, id, scene: this, x: 50, y: null, s: 1, vx: 0, vy: 0, acc: 0, pxp: this.W / 100 }; el.actor = a; if (kind !== "R") a.prop = new Prop(a); if (RIG[nm]?.big) el.classList.add("big"); this.A.append(el); this.set(a, o, 0); el.classList.add("in");
+      if (this.beats > 0 && !go && (kind === "R" || LIVE.test(nm)) && a.y == null) { if (a.x < 34 || a.x > 66) { const X = a.x; this.set(a, { x: X < 50 ? -16 : 116 }, 0); a.enter = this.set(a, { x: X }, 1); } else el.classList.add("spring"); } else if (this.beats > 0) el.classList.add("spring");
+      if (kind === "E" && !go && a.x < 46 && LIVE.test(nm) && !PEOPLE.test(nm) && !a.enter) el.classList.add("flip"); return a;
     }
     this.set(a, o, 1); return a;
   }
