@@ -1,0 +1,12 @@
+// node test/mic.cjs URL — the "say" activity with a pretend speech recogniser: right word, wrong word, silence, refused microphone
+const { chromium } = require("playwright"); (async () => {
+  const b = await chromium.launch(process.env.CHROMIUM ? { executablePath: process.env.CHROMIUM } : {});
+  await Promise.all(["right", "wrong", "silent", "refused"].map(async mode => {
+    const p = await b.newPage({ viewport: { width: 390, height: 780 } }); p.on("pageerror", e => console.log(mode, "LỖI", e.message));
+    await p.addInitScript(m => { window.HEARD = 0; window.webkitSpeechRecognition = window.SpeechRecognition = class { start() { HEARD++; setTimeout(() => { if (m === "refused") this.onerror({ error: "not-allowed" }); else if (m === "silent") this.onend(); else { const t = m === "right" ? (document.querySelector("#board .bigw,#board .big")?.innerText || "") : "banana"; this.onresult({ results: [[{ transcript: t }]] }); } }, 300); } abort() { } }; }, mode);
+    await p.goto(process.argv[2]); await p.waitForFunction(() => { try { return !!DB; } catch { return false; } });
+    await p.evaluate(async () => { document.getElementById("start").remove(); A.init(); A.has = () => true; A.load = async () => { }; A.play = async () => { await wait(60); return true; }; ST.set.open = 1; ST.set.mic = 1; ST.set.music = 0; home(); const d = await lesson("L01-01"), i = d.ses.findIndex(s => s.a.some(a => a.k === "say")); openPlay(1); const r = newRun("L01-01"); r.L = d; r.arm(); window.R = 0; ACT.say(r, d.ses[i].a.find(a => a.k === "say")).then(() => R = 1).catch(e => R = String(e)); });
+    const seen = new Set, t0 = Date.now(); while (Date.now() - t0 < 40000 && !await p.evaluate(() => R)) { await p.evaluate(() => { const m = document.querySelector("#board .micb"); if (m && !m.disabled && !m.hidden) m.click(); else [...document.querySelectorAll("#board .btn")].filter(x => x.offsetWidth && !x.disabled).pop()?.click(); }); seen.add(await p.evaluate(() => document.getElementById("cap").innerText)); await p.waitForTimeout(250); }
+    console.log(mode, "| xong:", await p.evaluate(() => R), "| micro mở:", await p.evaluate(() => HEARD), "| ghi:", await p.evaluate(() => JSON.stringify(ST.st)), "| nói sai:", [...seen].some(x => /\bsai\b/i.test(x)), "|", [...seen].filter(Boolean).join(" / ").slice(0, 330)); await p.screenshot({ path: `/tmp/claude-0/s/418176463948/scratchpad/mic_${mode}.png` });
+  })); await b.close();
+})();

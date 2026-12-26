@@ -12,7 +12,7 @@ open: A paragraph is like a sandwich! Miếng bánh trên là câu mở đầu, 
 + quiz | en:Topic: My room is cozy. Which detail does NOT fit? | *Fish live in water. | I have a soft bed. | A warm lamp glows at night.
 - Con viết đoạn văn
 + compose | Write a paragraph about your favorite animal: one topic sentence, three details, one closing sentence. | #dog #cat #dolphin | Dolphins are my favorite animals. They are very smart and can learn tricks. They talk to each other with clicks. They also help their friends when they are hurt. I hope I can swim with a dolphin one day. | My favorite animal is | cap,end,space,para | 35
-film: Đoạn văn kẹp thịt
+film: Bánh mì kẹp và đoạn văn
 kitchen gus@25 bread@60,75 :: gus: I am making a paragraph. First, the top bread. That is my topic!
 sandwich@60,60!pop gus!hop ~pop :: gus: Next, the filling. One detail, two details, three details!
 socks@80,60!pop pat@85 pat!hop :: pat: Can I add my socks?

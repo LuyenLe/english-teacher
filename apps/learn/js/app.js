@@ -86,7 +86,7 @@ async function playOne(c, k) { openPlay(1); loading(); const run = newRun(c); ru
 
 /* ---------- stickers ---------- */
 function vStick(v) {
-  const w = DB.stages.filter(s => ST.stick.some(x => x.w === s.id)); v.innerHTML = `<h2 class="sech">Nhãn dán của con</h2><p class="note">${ST.stick.length ? "Kéo nhãn dán để trang trí từng khu nhé." : "Học xong mỗi phần, con được chọn một nhãn dán."}</p>${w.map(s => `<div class="stk" data-w="${s.id}">${bgHTML(bgw(s))}${ST.stick.map((x, i) => x.w === s.id ? `<img class="s" data-i="${i}" src="img/${x.n}.webp" alt="" draggable="false" style="left:${x.x}%;top:${x.y}%">` : "").join("")}</div>`).join("")}`; if (!w.length) { v.insertAdjacentHTML("beforeend", `<div class="hero"><div class="hs"></div></div>`); heroS = new Scene($(".hs", v)); heroS.bg("stage"); heroS.beat({ a: ["pip@30!happy", "star@68^1.6!dance"] }); }
+  const w = DB.stages.filter(s => ST.stick.some(x => x.w === s.id)); v.innerHTML = `<h2 class="sech">Nhãn dán của con</h2><p class="note">${ST.stick.length ? "Kéo nhãn dán để trang trí từng khu nhé." : "Học xong mỗi phần, con được chọn một nhãn dán."}</p>${w.map(s => `<div class="stk" data-w="${s.id}">${bgHTML(bgw(s))}${ST.stick.map((x, i) => x.w === s.id ? `<img class="s" data-i="${i}" src="${isrc(x.n)}" alt="" draggable="false" style="left:${x.x}%;top:${x.y}%">` : "").join("")}</div>`).join("")}`; if (!w.length) { v.insertAdjacentHTML("beforeend", `<div class="hero"><div class="hs"></div></div>`); heroS = new Scene($(".hs", v)); heroS.bg("stage"); heroS.beat({ a: ["pip@30!happy", "star@68^1.6!dance"] }); }
   $$(".stk .s", v).forEach(e => { e.onpointerdown = ev => { e.setPointerCapture(ev.pointerId); fx("pop"); const b = e.parentNode.getBoundingClientRect(), x = ST.stick[+e.dataset.i]; e.onpointermove = m => { x.x = Math.max(4, Math.min(96, (m.clientX - b.left) / b.width * 100)); x.y = Math.max(8, Math.min(94, (m.clientY - b.top) / b.height * 100)); e.style.left = x.x + "%"; e.style.top = x.y + "%"; }; e.onpointerup = e.onpointercancel = () => { e.onpointermove = null; Store.save(); }; }; });
 }
 
@@ -113,6 +113,6 @@ async function cloud() {
 }
 {
   $("#quit").innerHTML = ico("x"); $("#model").innerHTML = ico("eye") + "Xem mẫu"; Store.load(); const ss = new Scene($("#sscene")); ss.el.style.borderRadius = 0; ss.bg("garden"); ss.beat({ a: ["pip@20!wave", "pat@50!happy", "gus@80!wave", "L:a@35!dance", "L:b@65!dance"] });
-  const boot = Promise.all([fetch("data/course.json").then(r => r.json()), fetch("data/strokes.json").then(r => r.json())]).then(([d, s]) => { DB = d; STROKE = s; PICS = new Set(d.pics); }); boot.catch(() => { $(".stt p").textContent = "Chưa tải được. Kiểm tra mạng rồi mở lại trang nhé."; });
+  const boot = Promise.all([fetch("data/course.json").then(r => r.json()), fetch("data/strokes.json").then(r => r.json()), loadPics()]).then(([d, s]) => { DB = d; STROKE = s; PICS = new Set(d.pics); }); boot.catch(() => { $(".stt p").textContent = "Chưa tải được. Kiểm tra mạng rồi mở lại trang nhé."; });
   $("#go").onclick = async () => { $("#go").disabled = true; A.init(); fx("cheer"); try { await boot; A.load("common").catch(() => { }); await wait(350); $("#start").remove(); ss.destroy(); home("learn"); setTimeout(() => $(".node.cu")?.scrollIntoView, 0); cloud(); } catch { $("#go").disabled = false; } };
 }

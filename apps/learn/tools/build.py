@@ -282,6 +282,11 @@ def main():
                 if m and m[1] not in RIGS: return icon(m[1])
         return "star"
     RIGS = {"pip", "dad", "mom", "gran", "pat", "meg", "gus", "rex", "quill", "chip"}
+    # A page may hold 512 files, so the smallest pictures (none that the page draws before loading) go into one file.
+    import base64
+    code = "".join(open(f"{ROOT}/{f}").read() for f in ("js/scene.js", "js/app.js", "js/core.js", "js/activities.js", "css/app.css", "css/scene.css", "index.html"))
+    im = sorted((os.path.getsize(f"{ROOT}/img/{f}"), f[:-5]) for f in os.listdir(ROOT + "/img") if f.endswith(".webp") and not re.search(r"(?<![\w-])" + re.escape(f[:-5]) + r"(?![\w-])", code))[:150]
+    open(ROOT + "/data/pics.json", "w").write("[\n" + ",\n".join(json.dumps([n, base64.b64encode(open(f"{ROOT}/img/{n}.webp", "rb").read()).decode()]) for _, n in im) + "\n]\n")
     cl = {"stages": stages, "pics": sorted(f[:-5] for f in os.listdir(ROOT + "/img") if f.endswith(".webp")), "gp": {g: " ".join(q.rstrip("012") for q in v[0][0].split()) if isinstance(v[0][0], str) else " ".join(q.rstrip("012") for q in v[0][0]) for g, v in phon.G.items()}, "les": [{"id": c, "ic": lic(c), "vi": out[c]["vi"], "en": out[c]["en"], "st": out[c]["st"], "n": len(out[c]["ses"]), "ses": [s["t"] for s in out[c]["ses"]], "film": L[c]["film"]["t"], "story": L[c]["story"]["t"] if L[c]["story"] else "", "gp": out[c]["gp"], "h": L[c]["heart"]} for c in ORDER], "w": bank, "P": P, "names": NAMES}
     json.dump(ALL, open(ROOT + "/data/lessons.json", "w"), ensure_ascii=False, separators=(",", ":"))
     json.dump(cl, open(ROOT + "/data/course.json", "w"), ensure_ascii=False, separators=(",", ":"))

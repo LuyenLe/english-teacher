@@ -15,7 +15,7 @@ Còn hai bạn u và e nữa. Bạn u có khi nói là you, có khi nói là oo.
 Cô Quill viết nhầm: tiger mà có tận hai chữ g! => Cô Quill viết nhầm: {tiger} mà có tận hai chữ {=g}!
 Cầu của chữ n => Cầu của chữ {=n}
 Em q đây rồi! Đuôi em quay sang phải. => Em {=q} đây rồi! Đuôi em quay sang phải.
-Giống âm s nhưng cổ họng rung như ong. => Giống âm {s} nhưng cổ họng rung như ong.
+Làm giống âm s, và cho cổ họng rung lên. => Làm giống âm {s}, và cho cổ họng rung lên.
 Gặp e, i hoặc y, chữ c và chữ g bỗng nói giọng khác. Con đoán xem? => Gặp {=e} {=i} hoặc {=y}, chữ {=c} và chữ {=g} bỗng nói giọng khác. Con đoán xem?
 Hai bạn p và h đứng cạnh nhau thì nói âm gì? Giống hệt chữ ph trong tiếng Việt! => Hai bạn {=p} và {=h} đứng cạnh nhau thì nói âm gì? Giống hệt chữ phờ trong tiếng Việt!
 K lắc đầu, đưa tay lên miệng: suỵt! => Bạn {=k} lắc đầu, đưa tay lên miệng: suỵt!

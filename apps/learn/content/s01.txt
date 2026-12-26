@@ -20,7 +20,7 @@ test: sap ; tas ; pas
 film: Pat và cái vòi nước
 kitchen pat@30 potable-water@70,55 ~drip :: vi: Tí tách. Vòi nước nhỏ giọt.
 pat@30>58 ~tap :: pat: Tap, tap!
-droplet@70,40!pop pat!shock ~splash :: vi: Nước phun lên đầu Pat!
+droplet@70,40!pop pat!shock ~splash :: vi: Nước phun ướt hết bạn Pat rồi!
 pat!shake :: pat: Tap! Tap! Tap!
 -droplet pat!happy ~ding :: vi: Pat vặn chặt lại. Hết nước rồi!
 pat!sleep :: Pat sat.

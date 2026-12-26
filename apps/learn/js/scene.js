@@ -1,6 +1,9 @@
 /* Scene engine: characters drawn in SVG, emoji actors, painted backgrounds, and the little stage language used by stories and films. */
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-const pic = (n, c = "") => `<img class="pic ${c}" src="img/${n}.webp" alt="" draggable="false">`;
+/* Small pictures travel together in data/pics.json; U[name] is ready before the first lesson opens. */
+const U = {}, isrc = n => U[n] || `img/${n}.webp`;
+async function loadPics() { const d = await fetch("data/pics.json").then(r => r.json()); for (const [n, b] of d) U[n] = URL.createObjectURL(new Blob([Uint8Array.from(atob(b), c => c.charCodeAt(0))], { type: "image/webp" })); }
+const pic = (n, c = "") => `<img class="pic ${c}" src="${isrc(n)}" alt="" draggable="false">`;
 
 /* ---------- characters ---------- */
 const RIG = {
@@ -96,7 +99,7 @@ const BG = {
   stage: [`<div class="sky" style="background:radial-gradient(circle at 50% 25%,#ff8f6b,#c22f56 75%)"></div><i class="spot"></i><i class="spot b"></i>` + grd("#e2a45e", "#b87838", 24) + `<div class="crt"></div><div class="crt r"></div><div class="val"></div>`, []],
   castle: [sky("#ffc98a", "#ffeccc") + clouds + hill("#a2c96b", "#b9dd84", 26, 1) + grd("#86bb52", "#669b38", 28), [["castle", 82, 73, 40], ["triangular-flag", 8, 76, 14], ["evergreen-tree", 24, 72, 15]]],
 };
-const bgHTML = n => { const b = BG[n] || BG.garden; return `<div class="bg bg-${n}">${b[0]}${b[1].map(p => `<img class="prop" src="img/${p[0]}.webp" alt="" style="left:${p[1]}%;top:${p[2]}%;width:calc(var(--u)*${p[3]})">`).join("")}</div>`; };
+const bgHTML = n => { const b = BG[n] || BG.garden; return `<div class="bg bg-${n}">${b[0]}${b[1].map(p => `<img class="prop" src="${isrc(p[0])}" alt="" style="left:${p[1]}%;top:${p[2]}%;width:calc(var(--u)*${p[3]})">`).join("")}</div>`; };
 
 /* ---------- stage ---------- */
 const WHO = { king: "prince", sheep: "ewe", mice: "mouse", bee: "honeybee", bird: "bird" };

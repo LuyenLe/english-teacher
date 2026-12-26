@@ -457,7 +457,7 @@ ask:
 en:What do the goats want? | *to eat grass | to eat cake | to sleep
 en:How does the troll speak? | *He is mad. | He is shy. | He is sad.
 Dê bé nói gì để được qua? | *Đợi chị lớn của tôi | Tôi sẽ húc ông | Tôi có bánh
-write: Hooray! It is snowing! = Hoan hô! Tuyết rơi rồi!
+write: Hooray! It is snowing! = Tuyết rơi rồi, vui quá!
 test: greed soak pool ; draim zook ; doam
 film: Buổi thử vai
 stage pip@30 quill@80 :: quill: Say it like you are sad, Pip.
@@ -503,7 +503,7 @@ city W:r__n@50,30!pop meg@25 ~hmm :: vi: Tấm biển bị mất hai chữ. Thá
 meg!shock cloud-with-rain@80,18!pop ~rain :: meg: Drip, drip. I see! It's rain!
 L:a@110>45 L:i@120>55 L:a!hop L:i!hop ~run :: vi: Hai bạn a và i chạy hớt hải: Bọn mình đi trú mưa!
 -W:r__n -L:a -L:i W:rain@50,30!pop ~ding :: meg: Good! Stay with r and n!
-umbrella@25,40!pop meg!dance ~cheer :: vi: Án đã phá xong!
+umbrella@25,40!pop meg!dance ~cheer :: vi: Chúng mình đã tìm ra rồi!
 
 == L07-02 | Expanding sentences | Viết câu dài và hay hơn
 open: Câu ngắn như cây trơ cành. Mình treo thêm lá, thêm hoa cho câu nhé!

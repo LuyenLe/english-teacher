@@ -197,7 +197,7 @@ test: unwrap refill dislodge unsafe ; relump ; unplib
 film: Phù thủy un
 castle mage@30 door@75^1.5 :: man: I am the wizard of Un! Lock!
 door!shake ~magic :: man: Un-lock! And it opens.
-pat@55 pat!happy mage!hop ~magic pat!sad :: man: Happy! Un-happy! Ha ha!
+pat@55 pat!happy mage!hop ~magic pat!sad :: man: Happy! Un-happy!
 pat!mad :: pat: Hey! That's unfair! Undo it!
 mage!shock ~magic pat!happy :: man: Oops. Undo! Sorry, Pat.
 mage!sad pat!hop mage!happy pat!dance mage!dance ~cheer :: pat: Let's be friends. Not un-friends!

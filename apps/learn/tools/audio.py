@@ -258,6 +258,16 @@ def pack(cache):
         m = json.load(open(f + ".json")); return np.load(f + ".npy", allow_pickle=k[0] == "v"), m
     def flat(k):
         a, m = load(k)
+        if (a is None or not m["ok"]) and k[:2] == "s:":  # short lines the listener could not confirm: join words that passed on their own
+            o, tm, t = [], [], 0.0
+            for q in re.findall(r"[A-Za-z']+|[,.!?]", k.split(":", 2)[2].replace("’", "'").replace("-", " ").replace("Patsat", "Pat sat")):
+                if q in ",.!?": y = np.zeros(4800, np.float32)
+                else:
+                    c = ("n:" if len(q) == 1 and q != "A" and q != "a" else "w:") + q.lower(); y, _ = load(c)
+                    if y is None or not _["ok"]: return None, m
+                    y = np.concatenate([y.astype(np.float32), np.zeros(1700, np.float32)]); tm.append([t, t + len(y) / SR])
+                o.append(y); t += len(y) / SR
+            return (np.concatenate(o), {"ok": True, "tm": tm}) if tm else (None, m)
         if a is None or not m["ok"]: return None, m
         if k[0] != "v": return a.astype(np.float32), m
         o = []
