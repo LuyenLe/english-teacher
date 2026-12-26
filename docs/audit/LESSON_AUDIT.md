@@ -1,5 +1,7 @@
 # Audit 95 bài học đã quy hoạch
 
+> Số bài và danh sách bài thêm trong tệp này đã được thay bằng [CODE_MAP.md](CODE_MAP.md): 96 bài, tạm tính.
+
 Trạng thái: **ĐỀ XUẤT, CHỜ CEO DUYỆT** (26/12/2026). Chưa bài nào bị đổi. Cần chuyên gia phonics xem lại.
 
 Tạo từ `tools/audit/lesson_verdicts.py`. Số đo của 23 bài đã soạn: `measurements.json`, tạo từ `tools/audit/measure.py`.
