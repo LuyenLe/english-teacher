@@ -37,7 +37,7 @@ const A = {
     if (this.ctx) { this.ctx.resume(); return; }
     this.ctx = new (window.AudioContext || window.webkitAudioContext)(); try { if (navigator.audioSession) navigator.audioSession.type = "playback"; } catch { }
     const c = this.ctx, comp = c.createDynamicsCompressor(); comp.threshold.value = -14; comp.connect(c.destination);
-    this.voice = c.createGain(); this.voice.gain.value = 1.25; this.fx = c.createGain(); this.fx.gain.value = .5; this.mus = c.createGain(); this.mus.gain.value = 0; for (const g of [this.voice, this.fx, this.mus]) g.connect(comp);
+    this.voice = c.createGain(); this.voice.gain.value = 1.25; this.fx = c.createGain(); this.fx.gain.value = .5; this.mus = c.createGain(); this.mus.gain.value = 0; for (const g of [this.voice, this.fx, this.mus]) g.connect(comp); this.an = c.createAnalyser(); this.an.fftSize = 512; this.an.smoothingTimeConstant = 0; this.voice.connect(this.an); this.wave = new Float32Array(512);
     const n = c.createBuffer(1, c.sampleRate, c.sampleRate), d = n.getChannelData(0); for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1; this.noise = n;
     document.addEventListener("visibilitychange", () => document.hidden ? c.suspend() : c.resume());
   },
@@ -53,6 +53,8 @@ const A = {
   find(k) { for (const c in this.idx) if (this.idx[c][k]) return [this.buf[c], this.idx[c][k]]; return null; },
   has(k) { return !!this.find(k); },
   stop() { if (this.cur) { const s = this.cur; this.cur = null; try { s.src.onended = null; s.src.stop(); } catch { } s.end(); } },
+  /** Loudness of the voice right now, 0 to 1, for mouths. -1 when nothing is playing. */
+  level() { if (!this.an || !this.cur) return -1; const n = performance.now(); if (n - (this.lt || 0) < 12) return this.lv; this.lt = n; this.an.getFloatTimeDomainData(this.wave); let e = 0; for (const x of this.wave) e += x * x; const v = Math.min(1, Math.sqrt(e / 512) * 6.5); return this.lv = v > (this.lv || 0) ? v : (this.lv || 0) * .72 + v * .28; },
   /** Play one clip to its end. opt: rate, word(i). Resolves false when there is no real recording. */
   play(k, opt = {}) {
     this.stop(); const f = this.find(k); if (!f || !this.ctx) return Promise.resolve(false);
