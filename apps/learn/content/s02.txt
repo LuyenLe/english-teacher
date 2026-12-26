@@ -426,7 +426,7 @@ open: Từ dài không đáng sợ. Mình cắt đôi ra, đọc từng khúc, r
 - Câu dài
 + phrase | When the sun sets, / the frogs jump in the pond. ; The twins had a picnic / on top of the hill.
 + cloze | Mom put the snack in the {lunchbox/sunset/sandbox}. / We sat on the hill at {sunset/napkin/bathtub}.
-+ spell | sunset picnic lunchbox
++ spell | sunset picnic napkin
 heart: here one small
 sents: We had a picnic at sunset. / The napkin is in my lunchbox.
 story: The picnic

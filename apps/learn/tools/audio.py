@@ -69,7 +69,7 @@ def make(models, cache, part, kinds):
         return x[max(0, on[0] - 400):on[-1] + 900] if len(on) else x
     def en(text, who, lev, x=None, ws=None):
         vo, sp, pi = V[who]; ref = norm(re.sub(r"[\"“”_]", "", text)); best = None
-        for f in (1, .93, 1.08, .86):
+        for f in (.97, .86):
             if ws is not None: best = (distance([NUM.get(q, q) for q in ref], [NUM.get(q, q) for w in ws for q in norm(w.word)]), x, ws, " ".join(w.word for w in ws)); break
             x = en_make(text, who, lev, f)
             seg, _ = wm.transcribe(f16(np.concatenate([pad, x, pad])), language="en", beam_size=2, word_timestamps=True, condition_on_previous_text=False)
@@ -108,14 +108,14 @@ def make(models, cache, part, kinds):
             seg, _ = wv.transcribe(f16(x), language="vi", beam_size=1, condition_on_previous_text=False); got = re.sub(r"[^\w ]", "", " ".join(s.text for s in seg).lower()).split()
             d = distance(ref, got) / max(1, len(ref))
             if best is None or d < best[0]: best = (d, x, " ".join(got))
-            if d <= .25: break
+            if d <= .25 or len(ref) < 4 or q > 1: break
         d, x, got = best; return x * min(.085 / (np.sqrt((x[np.abs(x) > .02] ** 2).mean()) + 1e-6), .89 / np.abs(x).max()), d, got
-    def vn_make(t):
+    def vn_make(t, f=1):
         t = re.sub(r"\b(%s)\b" % "|".join(NAMES), lambda m: f"[[{NAMES[m[1]]}]]", t).replace("...", ",")
-        b = io.BytesIO(); w = wave.open(b, "wb"); pv.synthesize_wav(t, w, syn_config=SynthesisConfig(length_scale=1.22, noise_scale=.5)); w.close(); b.seek(0); w = wave.open(b)
+        b = io.BytesIO(); w = wave.open(b, "wb"); pv.synthesize_wav(t, w, syn_config=SynthesisConfig(length_scale=1.22 / f, noise_scale=.5 if f == 1 else .35)); w.close(); b.seek(0); w = wave.open(b)
         x = resample_poly(np.frombuffer(w.readframes(9 ** 9), "<i2").astype(np.float32) / 32768, 160, 147).astype(np.float32); on = np.where(np.abs(x) > .012)[0]
         return x[max(0, on[0] - 400):on[-1] + 900], re.sub(r"[^\w ]", "", re.sub(r"\[\[.*?\]\]", "", t).lower()).split()
-    def together(ks):
+    def together(ks, f=1):
         """First listen: several clips share one 28 second window. Only clear matches are kept, the rest get the full check on their own."""
         from types import SimpleNamespace as NS
         done = set()
@@ -137,7 +137,7 @@ def make(models, cache, part, kinds):
             flush()
             for k in ks:
                 if k[0] != kind or kind == "v" and "{" in SAY.get(k[2:], k): continue
-                try: x, ref = (en_make(*k[2:].split(":", 1)[::-1], lv.get(first[k], 0)), None) if kind == "s" else vn_make(k[2:])
+                try: x, ref = (en_make(*k[2:].split(":", 1)[::-1], lv.get(first[k], 0), f), None) if kind == "s" else vn_make(k[2:], f)
                 except Exception as e: print("LỖI", k, repr(e)[:100]); continue
                 if pos + len(x) / SR + 1 > 28: flush()
                 grp.append((k, x, pos, ref)); buf += [x, np.zeros(int(1 * SR), np.float32)]; pos += len(x) / SR + 1
@@ -171,7 +171,10 @@ def make(models, cache, part, kinds):
         q = ipa([a + ("1" if a in ("EY", "AY", "OW", "UW", "UH", "IY", "AO", "AA", "ER", "EH", "IH", "OY", "AW") else "0" if a == "AH" else "") for a in p.split()]); d, x, g = say_ph(q); return x, d <= 1, g
     t0 = time.time(); done = set()
     for c, k in enumerate(todo):
-        if c % 48 == 0: done = together(todo[c:c + 48]); print(part, c, len(todo), len(done), round(time.time() - t0), flush=True)
+        if c % 48 == 0:
+            done = together(todo[c:c + 48])
+            for f in (.93, 1.08): done |= together([q for q in todo[c:c + 48] if q not in done], f)
+            print(part, c, len(todo), len(done), round(time.time() - t0), flush=True)
         if k in done: continue
         kind, body = k[0], k[2:]; tm = None
         try:
