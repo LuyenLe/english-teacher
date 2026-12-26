@@ -54,7 +54,7 @@
 /* letter buddies */
 .buddy{position:relative;display:inline-block;font:700 1em/1 Andika;color:var(--c);padding:.12em .1em .16em;white-space:nowrap}.buddy .bt{position:relative;z-index:1;text-shadow:0 .02em 0 #fff,0 .05em 0 color-mix(in srgb,var(--c) 70%,#000),0 .08em 0 color-mix(in srgb,var(--c) 60%,#000),0 .13em .08em #0004;-webkit-text-stroke:.012em #fff8}
 .buddy .eyes{position:absolute;left:50%;top:-.02em;translate:-50% 0;display:flex;gap:.03em;z-index:2}.buddy .eyes b{width:.2em;height:.23em;border-radius:50%;background:radial-gradient(circle at 55% 60%,#2b2030 0 34%,#fff 37%);box-shadow:0 .02em .04em #0003;animation:blk 3.7s infinite}
-.buddy.xh .eyes{top:.13em}.buddy .feet{position:absolute;left:50%;bottom:.03em;translate:-50% 0;width:.44em;height:.1em;background:radial-gradient(circle at 50% 100%,color-mix(in srgb,var(--c) 60%,#000) 68%,transparent 70%) 0 0/50% 100%}
+.buddy.xh .eyes{top:.17em}.buddy .feet{position:absolute;left:50%;bottom:.03em;translate:-50% 0;width:.44em;height:.1em;background:radial-gradient(circle at 50% 100%,color-mix(in srgb,var(--c) 60%,#000) 68%,transparent 70%) 0 0/50% 100%}
 .wsign{display:block;font:700 1em/1.15 Andika;color:#2a2140;background:#fffdf4;border-radius:.35em;padding:.18em .45em .24em;box-shadow:0 .09em 0 #d9c9a0,0 .16em .22em #0003;white-space:nowrap}
 .still *,.still *::before{animation-play-state:paused!important}
 @media(prefers-reduced-motion:reduce){.bg *,.rig *,.buddy *{animation:none!important}.ac.dance .an>*,.ac.fly .an>*{animation-duration:2.4s}}

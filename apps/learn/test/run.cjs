@@ -1,0 +1,7 @@
+// node test/run.cjs URL i/n [width height] — plays lessons (every n-th) from start to end as a perfect child
+const { chromium } = require("playwright"); (async () => {
+  const [, , url, part, w, h, only] = process.argv, [i, n] = part.split("/").map(Number); const b = await chromium.launch(process.env.CHROMIUM ? { executablePath: process.env.CHROMIUM } : {}), p = await b.newPage({ viewport: { width: +w || 375, height: +h || 667 } }); p.on("pageerror", e => console.log("PAGEERROR", e.message)); p.on("response", r => r.status() > 399 && console.log(r.status(), r.url()));
+  await p.goto(url); await p.addScriptTag({ path: __dirname + "/bot.js" }); await p.evaluate(() => botInit()); await p.waitForFunction(() => { try { return !!DB; } catch { return false; } }); await p.evaluate(() => { document.getElementById("start").remove(); ST.set.music = 0; ST.set.open = 1; home(); });
+  const ids = only ? only.split(",") : (await p.evaluate(() => DB.les.map(l => l.id))).filter((_, k) => k % n === i - 1), t0 = Date.now(); for (const c of ids) { await p.evaluate(c => botPlay(c), c); }
+  const o = await p.evaluate(() => ({ LOG, MISS: [...MISS], done: Object.keys(ST.l).length, m: ST.st })); console.log(part, "xong", ids.length, Math.round((Date.now() - t0) / 1000) + "s", JSON.stringify(o.m)); o.LOG.forEach(x => console.log(x.join(" | "))); o.MISS.slice(0, 40).forEach(x => console.log("THIẾU TIẾNG", x)); await b.close();
+})();

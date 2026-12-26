@@ -231,7 +231,7 @@ def main():
             if l["sents"]: acts.append({"k": "say", "s": l["sents"][:2]})
             if acts: ses.append({"t": "Đọc và viết câu", "a": acts})
         # recap part of the closing film: sounds, words with pictures
-        rg = [[a["g"], a["p"], a["i"]] for s in ses for a in s["a"] if a["k"] == "snd"]
+        rg = [[a["g"], a["p"], a["i"], a["w"]] for s in ses for a in s["a"] if a["k"] == "snd"]
         rl = [[x["l"], x["i"], x["w"]] for s in ses for a in s["a"] if a["k"] == "name" for x in a["it"]] or [[x, "", ""] for s in ses for a in s["a"] if a["k"] == "trace" and st == "S00" for x in a["ls"]][:8]
         uw = list(dict.fromkeys(allw)); rw = [w for w in uw if w in bank and bank[w].get("i")][:6] if st != "S00" else []
         film = {"k": "film", "t": vi(l["film"]["t"]), "g": rg[:6], "l": rl[:8], "w": rw, "b": beats(l["film"]["b"])}
@@ -254,7 +254,20 @@ def main():
         ob = {"id": code, "en": l["en"], "vi": l["vi"], "st": st, "open": l["open"], "ses": ses, "gp": [[g, p] for g, p, c in gp_seen if c == code], "w": [w for w in uw if w in bank], "h": l["heart"]}
         out[code] = ob
         json.dump(ob, open(f"{ROOT}/data/{code}.json", "w"), ensure_ascii=False, separators=(",", ":"))
-    cl = {"stages": stages, "les": [{"id": c, "vi": out[c]["vi"], "en": out[c]["en"], "st": out[c]["st"], "n": len(out[c]["ses"]), "ses": [s["t"] for s in out[c]["ses"]], "film": L[c]["film"]["t"], "story": L[c]["story"]["t"] if L[c]["story"] else "", "gp": out[c]["gp"], "h": L[c]["heart"]} for c in ORDER], "w": bank, "P": P, "names": NAMES}
+    def lic(c):
+        """picture that stands for the lesson on the map"""
+        o = out[c]
+        for s in o["ses"]:
+            for a in s["a"]:
+                if a["k"] == "snd": return a["i"]
+                if a["k"] == "name": return a["it"][0]["i"]
+        for b in L[c]["film"]["b"]:
+            for x in b["a"]:
+                m = re.match(r"([a-z][a-z0-9-]+)", x)
+                if m and m[1] not in RIGS: return icon(m[1])
+        return "star"
+    RIGS = {"pip", "dad", "mom", "gran", "pat", "meg", "gus", "rex", "quill", "chip"}
+    cl = {"stages": stages, "pics": sorted(f[:-5] for f in os.listdir(ROOT + "/img") if f.endswith(".webp")), "gp": {g: " ".join(q.rstrip("012") for q in v[0][0].split()) if isinstance(v[0][0], str) else " ".join(q.rstrip("012") for q in v[0][0]) for g, v in phon.G.items()}, "les": [{"id": c, "ic": lic(c), "vi": out[c]["vi"], "en": out[c]["en"], "st": out[c]["st"], "n": len(out[c]["ses"]), "ses": [s["t"] for s in out[c]["ses"]], "film": L[c]["film"]["t"], "story": L[c]["story"]["t"] if L[c]["story"] else "", "gp": out[c]["gp"], "h": L[c]["heart"]} for c in ORDER], "w": bank, "P": P, "names": NAMES}
     json.dump(cl, open(ROOT + "/data/course.json", "w"), ensure_ascii=False, separators=(",", ":"))
     json.dump(clips, open(ROOT + "/data/clips.json", "w"), ensure_ascii=False, indent=0)
     allc = {k for v in clips.values() for k in v}; from collections import Counter

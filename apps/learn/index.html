@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Xưởng chữ cái</title>
+<meta name="claude:search" content="An app that teaches Vietnamese six and seven year olds to read and write American English from zero with phonics. A child follows a map of 96 lessons: sounds, blending, spelling, tracing, short stories and a cartoon at the end of every lesson. Bright 3D-style animals, music and voices. Similar to Duolingo ABC, Reading Eggs or Teach Your Monster to Read.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/scene.css">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div id="home" class="scr" hidden>
+  <header id="top"><b id="ttl">Xưởng chữ cái</b><button id="mbtn" class="rnd" aria-label="Bật tắt nhạc"></button><button id="par" class="pbtn">Phụ huynh</button></header>
+  <main id="view"></main>
+  <nav id="tabs"></nav>
+</div>
+<div id="play" class="scr" hidden>
+  <div id="pbg" aria-hidden="true"></div>
+  <header id="phead"><button id="quit" class="rnd" aria-label="Thoát"></button><div id="bar"></div><button id="model"></button></header>
+  <div id="phase"></div>
+  <main id="board" class="board"></main>
+  <footer id="guide"><div id="host" class="ac kR"></div><p id="cap"></p></footer>
+</div>
+<div id="hand" aria-hidden="true"></div>
+<div id="sheet" hidden></div>
+<div id="start"><div id="sscene"></div><div class="stt"><h1>Xưởng chữ cái</h1><p>Học đọc, học viết tiếng Anh</p><button id="go" class="btn go big">Bắt đầu</button><small>Bản học thử. Nội dung và giọng máy chưa được chuyên gia duyệt.</small></div></div>
+<script src="js/core.js"></script>
+<script src="js/scene.js"></script>
+<script src="js/activities.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

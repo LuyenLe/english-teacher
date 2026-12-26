@@ -57,7 +57,7 @@ ${r.bow ? `<g transform="translate(88 20) rotate(18)"><path d="M0 0-15-9v18zM0 0
 <g class="tear"><path d="M${60 - ex - 4} ${ey + 14}q-6 9 0 11 6-2 0-11z" fill="#5bc0ff"/></g><g class="zz" font-family="Baloo 2" font-weight="800" fill="#fff" stroke="#5c6bc0" stroke-width="1.500"><text x="98" y="18" font-size="18">z</text><text x="110" y="2" font-size="24">z</text></g></g></svg>`;
 }
 const HUES = ["#ff5d5d", "#ff9330", "#f2b705", "#35b558", "#1fa6d6", "#5c7cfa", "#a463e8", "#ef5da8"];
-const hue = s => HUES[[...String(s).toLowerCase()].reduce((a, c) => a + c.charCodeAt(0), 0) % HUES.length];
+const hue = s => HUES[[...String(s).toLowerCase()].reduce((a, c) => a + "satpinmdgockelurhbfjvwxyzq".indexOf(c), 0) % HUES.length] || HUES[0];
 const buddy = (t, c = "") => `<span class="buddy ${/[bdfhiklt]|[A-Z]/.test(t) ? "" : "xh"} ${c}" style="--c:${hue(t)}"><i class="eyes"><b></b><b></b></i><span class="bt">${esc(t.replace("_e", "‑e"))}</span><i class="feet"></i></span>`;
 
 /* ---------- backgrounds: painted layers + emoji props [name, x, y (bottom, %), size] ---------- */
