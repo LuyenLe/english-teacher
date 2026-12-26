@@ -5,7 +5,7 @@ Hiệu lực: đến 07:00 ngày 25/12/2026 (giờ Việt Nam). Cập nhật m�
 ## Mốc 23 – 26/12/2026, 22:15 (giờ Việt Nam)
 
 - **Đã xong:** app học 96 bài có đủ hình, phim, truyện, tiếng nháp; bản riêng cho CEO đã tạo và mọi tệp khớp với repo.
-- **Âm thanh:** khoảng 5900 đoạn giọng máy; 36 đoạn không đạt vòng máy nghe lại. 27 đoạn là từ không nghĩa (app bỏ qua), còn lại mời bố mẹ đọc hoặc chỉ hiện chữ. Một số câu ngắn được ghép từ các từ đã đạt. Vài từ ngắn (a, shh, nut, sit, un, ful) dùng lại tệp âm nháp trước. **Chưa có người nghe duyệt.**
+- **Âm thanh:** khoảng 5900 đoạn giọng máy; 36 đoạn không đạt vòng máy nghe lại. 28 đoạn là từ không nghĩa (app bỏ qua), còn lại mời bố mẹ đọc hoặc chỉ hiện chữ. Một số câu ngắn được ghép từ các từ đã đạt. Vài từ ngắn (a, shh, nut, sit, un, ful) dùng lại tệp âm nháp trước. **Chưa có người nghe duyệt.**
 - **Kiểm tra:** học trò tự động đi hết 96 bài; 11 bước của luồng dùng thật đạt; thử micro với bộ nghe giả lập (đúng, sai, im lặng, bị từ chối) đạt; phim và vài buổi học chạy ở tốc độ thật; mở được khi trình duyệt không cho lưu.
 - **Chưa kiểm tra:** micro với giọng trẻ thật, Safari và máy thật, trẻ học thật, chuyên gia phonics.
 - **Trạng thái nội dung:** vẫn là NHÁP. Không merge, không phát hành production.
