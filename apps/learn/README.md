@@ -14,3 +14,5 @@ The full learning app: 96 draft lessons (Stage 00 to 07), stories, a film after 
 Run: `python3 -m http.server -d apps/learn 8123`. Never edit `data/` or `audio/` by hand.
 
 Tests: `node test/run.cjs http://localhost:8123/ 1/4` plays every fourth lesson at high speed as a perfect child and reports missing sound, dead ends and overflow. `node test/real.cjs http://localhost:8123/ L01-01 0 out` plays one session at real speed.
+
+`node test/flow.cjs URL` checks first visit, leaving and resuming, review, films, books and moving progress. `node test/mic.cjs URL` checks reading into the microphone with a pretend recogniser. A page may hold 512 files, so `build.py` puts the 150 smallest pictures into `data/pics.json`; those files need not be uploaded one by one.
