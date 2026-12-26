@@ -1,0 +1,574 @@
+{
+ "lessons": [
+  {
+   "lesson": "l00-11",
+   "title": "Bảng chữ cái: đọc từ A đến G",
+   "steps": 24,
+   "exercises": 17,
+   "new_letters": 0,
+   "new_tricky": 0,
+   "produce": 2,
+   "check": 4,
+   "chance": 0.33,
+   "passage_words": 0
+  },
+  {
+   "lesson": "l00-12",
+   "title": "Bảng chữ cái: đọc từ H đến N",
+   "steps": 27,
+   "exercises": 20,
+   "new_letters": 0,
+   "new_tricky": 0,
+   "produce": 2,
+   "check": 4,
+   "chance": 0.33,
+   "passage_words": 0
+  },
+  {
+   "lesson": "l00-13",
+   "title": "Bảng chữ cái: đọc từ O đến U",
+   "steps": 28,
+   "exercises": 21,
+   "new_letters": 0,
+   "new_tricky": 0,
+   "produce": 2,
+   "check": 4,
+   "chance": 0.33,
+   "passage_words": 0
+  },
+  {
+   "lesson": "l00-14",
+   "title": "Bảng chữ cái: đọc từ V đến Z",
+   "steps": 31,
+   "exercises": 24,
+   "new_letters": 0,
+   "new_tricky": 0,
+   "produce": 2,
+   "check": 6,
+   "chance": 0.33,
+   "passage_words": 0
+  },
+  {
+   "lesson": "l00-01",
+   "title": "Chữ in: hình, từ và chỗ bắt đầu đọc",
+   "steps": 20,
+   "exercises": 14,
+   "new_letters": 0,
+   "new_tricky": 0,
+   "produce": 1,
+   "check": 4,
+   "chance": 0.28,
+   "passage_words": 0
+  },
+  {
+   "lesson": "l00-02",
+   "title": "Chữ cái, từ và câu",
+   "steps": 21,
+   "exercises": 15,
+   "new_letters": 0,
+   "new_tricky": 0,
+   "produce": 1,
+   "check": 4,
+   "chance": 0.33,
+   "passage_words": 0
+  },
+  {
+   "lesson": "l00-03",
+   "title": "Chữ hoa và chữ thường: A đến M",
+   "steps": 21,
+   "exercises": 16,
+   "new_letters": 0,
+   "new_tricky": 0,
+   "produce": 2,
+   "check": 4,
+   "chance": 0.26,
+   "passage_words": 0
+  },
+  {
+   "lesson": "l00-04",
+   "title": "Chữ hoa và chữ thường: N đến Z, và thứ tự bảng chữ cái",
+   "steps": 20,
+   "exercises": 15,
+   "new_letters": 0,
+   "new_tricky": 0,
+   "produce": 3,
+   "check": 4,
+   "chance": 0.25,
+   "passage_words": 0
+  },
+  {
+   "lesson": "l00-05",
+   "title": "Viết chữ tròn",
+   "steps": 21,
+   "exercises": 16,
+   "new_letters": 0,
+   "new_tricky": 0,
+   "produce": 2,
+   "check": 4,
+   "chance": 0.33,
+   "passage_words": 0
+  },
+  {
+   "lesson": "l00-06",
+   "title": "Viết chữ có nét thẳng, vòm và nét xiên",
+   "steps": 23,
+   "exercises": 17,
+   "new_letters": 0,
+   "new_tricky": 0,
+   "produce": 3,
+   "check": 4,
+   "chance": 0.33,
+   "passage_words": 0
+  },
+  {
+   "lesson": "l00-08",
+   "title": "Chơi với âm: từ cùng vần và nhịp trong từ",
+   "steps": 21,
+   "exercises": 17,
+   "new_letters": 0,
+   "new_tricky": 0,
+   "produce": 1,
+   "check": 4,
+   "chance": 0.33,
+   "passage_words": 0
+  },
+  {
+   "lesson": "l00-09",
+   "title": "Chơi với âm: âm đầu của từ",
+   "steps": 20,
+   "exercises": 16,
+   "new_letters": 0,
+   "new_tricky": 0,
+   "produce": 1,
+   "check": 4,
+   "chance": 0.33,
+   "passage_words": 0
+  },
+  {
+   "lesson": "l00-10",
+   "title": "Ôn tập và kiểm tra Stage 00",
+   "steps": 26,
+   "exercises": 22,
+   "new_letters": 0,
+   "new_tricky": 0,
+   "produce": 2,
+   "check": 8,
+   "chance": 0.33,
+   "passage_words": 0
+  },
+  {
+   "lesson": "l01-01",
+   "title": "Những âm đầu tiên: s, a, t, p",
+   "steps": 40,
+   "exercises": 27,
+   "new_letters": 4,
+   "new_tricky": 0,
+   "produce": 7,
+   "check": 6,
+   "chance": 0.28,
+   "passage_words": 2
+  },
+  {
+   "lesson": "l01-02",
+   "title": "Thêm âm mới: i, n, m, d",
+   "steps": 44,
+   "exercises": 30,
+   "new_letters": 4,
+   "new_tricky": 1,
+   "produce": 7,
+   "check": 6,
+   "chance": 0.28,
+   "passage_words": 19
+  },
+  {
+   "lesson": "l01-03",
+   "title": "Thêm âm mới: g, o, c, k",
+   "steps": 48,
+   "exercises": 34,
+   "new_letters": 4,
+   "new_tricky": 2,
+   "produce": 9,
+   "check": 6,
+   "chance": 0.28,
+   "passage_words": 23
+  },
+  {
+   "lesson": "l01-04",
+   "title": "Thêm âm mới: e, u, r, h",
+   "steps": 47,
+   "exercises": 34,
+   "new_letters": 4,
+   "new_tricky": 1,
+   "produce": 9,
+   "check": 6,
+   "chance": 0.28,
+   "passage_words": 22
+  },
+  {
+   "lesson": "l01-05",
+   "title": "Thêm âm mới: b, f, l, j",
+   "steps": 48,
+   "exercises": 34,
+   "new_letters": 4,
+   "new_tricky": 2,
+   "produce": 8,
+   "check": 6,
+   "chance": 0.28,
+   "passage_words": 34
+  },
+  {
+   "lesson": "l01-06",
+   "title": "Thêm âm mới: v, w, y, z, x",
+   "steps": 48,
+   "exercises": 34,
+   "new_letters": 5,
+   "new_tricky": 4,
+   "produce": 8,
+   "check": 6,
+   "chance": 0.28,
+   "passage_words": 31
+  },
+  {
+   "lesson": "l01-07",
+   "title": "Âm thứ hai của s; đọc câu và truyện (chốt Stage 01)",
+   "steps": 39,
+   "exercises": 30,
+   "new_letters": 1,
+   "new_tricky": 1,
+   "produce": 11,
+   "check": 7,
+   "chance": 0.19,
+   "passage_words": 50
+  },
+  {
+   "lesson": "l01-08",
+   "title": "Ôn tập và kiểm tra cuối Stage 01",
+   "steps": 43,
+   "exercises": 36,
+   "new_letters": 0,
+   "new_tricky": 0,
+   "produce": 13,
+   "check": 9,
+   "chance": 0.22,
+   "passage_words": 67
+  },
+  {
+   "lesson": "l02-01",
+   "title": "Hai chữ, một âm: sh và ch",
+   "steps": 45,
+   "exercises": 34,
+   "new_letters": 2,
+   "new_tricky": 1,
+   "produce": 9,
+   "check": 6,
+   "chance": 0.28,
+   "passage_words": 37
+  },
+  {
+   "lesson": "l02-02",
+   "title": "Hai chữ ở cuối từ: ck, ff, ll, ss, zz",
+   "steps": 42,
+   "exercises": 29,
+   "new_letters": 5,
+   "new_tricky": 0,
+   "produce": 9,
+   "check": 6,
+   "chance": 0.23,
+   "passage_words": 40
+  }
+ ],
+ "exercises": 552,
+ "recognise": 438,
+ "produce": 114,
+ "interactions": {
+  "pick": 319,
+  "pick_sound": 49,
+  "build": 32,
+  "write": 41,
+  "tap_spot": 7,
+  "tap_order": 4,
+  "tap_word": 4,
+  "pick_many": 24,
+  "match": 17,
+  "count_beats": 9,
+  "spell": 26,
+  "build_sentence": 5,
+  "write_sentence": 10,
+  "count_sounds": 5
+ },
+ "check_items": {
+  "same": 56,
+  "new": 47,
+  "word seen": 19
+ },
+ "skills": {
+  "alphabet.letter_names": {
+   "recognise": 95
+  },
+  "alphabet.order": {
+   "produce": 8,
+   "recognise": 8
+  },
+  "writing.letter_formation": {
+   "produce": 20,
+   "recognise": 18
+  },
+  "print.concepts": {
+   "recognise": 16,
+   "produce": 1
+  },
+  "writing.prewriting": {
+   "produce": 2
+  },
+  "print.word_sentence": {
+   "recognise": 18
+  },
+  "alphabet.case_matching": {
+   "recognise": 17
+  },
+  "phonemic.awareness": {
+   "recognise": 111
+  },
+  "phonics.gpc": {
+   "recognise": 104
+  },
+  "phonics.segmenting": {
+   "produce": 22,
+   "recognise": 5
+  },
+  "phonics.encoding": {
+   "produce": 57
+  },
+  "decoding.word_reading": {
+   "recognise": 111
+  },
+  "writing.spelling": {
+   "produce": 35
+  },
+  "phonics.blending": {
+   "recognise": 30
+  },
+  "reading.sentence": {
+   "recognise": 35,
+   "produce": 5
+  },
+  "comprehension.literal": {
+   "recognise": 34
+  },
+  "decoding.tricky_words": {
+   "recognise": 17
+  },
+  "writing.sentence": {
+   "produce": 25
+  },
+  "comprehension.vocabulary": {
+   "recognise": 16
+  },
+  "writing.dictation": {
+   "produce": 18
+  },
+  "reading.fluency.accuracy": {
+   "recognise": 15
+  },
+  "comprehension.sequencing": {
+   "produce": 2
+  }
+ },
+ "spacing": {
+  "s": {
+   "taught": "l01-01",
+   "tested_in": 9,
+   "spelled_in": 6,
+   "lessons_left": 9
+  },
+  "a": {
+   "taught": "l01-01",
+   "tested_in": 9,
+   "spelled_in": 6,
+   "lessons_left": 9
+  },
+  "t": {
+   "taught": "l01-01",
+   "tested_in": 9,
+   "spelled_in": 5,
+   "lessons_left": 9
+  },
+  "p": {
+   "taught": "l01-01",
+   "tested_in": 10,
+   "spelled_in": 6,
+   "lessons_left": 9
+  },
+  "i": {
+   "taught": "l01-02",
+   "tested_in": 8,
+   "spelled_in": 8,
+   "lessons_left": 8
+  },
+  "n": {
+   "taught": "l01-02",
+   "tested_in": 8,
+   "spelled_in": 4,
+   "lessons_left": 8
+  },
+  "m": {
+   "taught": "l01-02",
+   "tested_in": 7,
+   "spelled_in": 2,
+   "lessons_left": 8
+  },
+  "d": {
+   "taught": "l01-02",
+   "tested_in": 7,
+   "spelled_in": 4,
+   "lessons_left": 8
+  },
+  "g": {
+   "taught": "l01-03",
+   "tested_in": 7,
+   "spelled_in": 3,
+   "lessons_left": 7
+  },
+  "o": {
+   "taught": "l01-03",
+   "tested_in": 8,
+   "spelled_in": 5,
+   "lessons_left": 7
+  },
+  "c": {
+   "taught": "l01-03",
+   "tested_in": 3,
+   "spelled_in": 1,
+   "lessons_left": 7
+  },
+  "k": {
+   "taught": "l01-03",
+   "tested_in": 3,
+   "spelled_in": 1,
+   "lessons_left": 7
+  },
+  "e": {
+   "taught": "l01-04",
+   "tested_in": 7,
+   "spelled_in": 5,
+   "lessons_left": 6
+  },
+  "u": {
+   "taught": "l01-04",
+   "tested_in": 6,
+   "spelled_in": 5,
+   "lessons_left": 6
+  },
+  "r": {
+   "taught": "l01-04",
+   "tested_in": 4,
+   "spelled_in": 2,
+   "lessons_left": 6
+  },
+  "h": {
+   "taught": "l01-04",
+   "tested_in": 4,
+   "spelled_in": 2,
+   "lessons_left": 6
+  },
+  "b": {
+   "taught": "l01-05",
+   "tested_in": 5,
+   "spelled_in": 4,
+   "lessons_left": 5
+  },
+  "f": {
+   "taught": "l01-05",
+   "tested_in": 4,
+   "spelled_in": 2,
+   "lessons_left": 5
+  },
+  "l": {
+   "taught": "l01-05",
+   "tested_in": 4,
+   "spelled_in": 1,
+   "lessons_left": 5
+  },
+  "j": {
+   "taught": "l01-05",
+   "tested_in": 2,
+   "spelled_in": 2,
+   "lessons_left": 5
+  },
+  "v": {
+   "taught": "l01-06",
+   "tested_in": 3,
+   "spelled_in": 2,
+   "lessons_left": 4
+  },
+  "w": {
+   "taught": "l01-06",
+   "tested_in": 2,
+   "spelled_in": 1,
+   "lessons_left": 4
+  },
+  "y": {
+   "taught": "l01-06",
+   "tested_in": 2,
+   "spelled_in": 2,
+   "lessons_left": 4
+  },
+  "z": {
+   "taught": "l01-06",
+   "tested_in": 3,
+   "spelled_in": 0,
+   "lessons_left": 4
+  },
+  "x": {
+   "taught": "l01-06",
+   "tested_in": 4,
+   "spelled_in": 3,
+   "lessons_left": 4
+  },
+  "sh": {
+   "taught": "l02-01",
+   "tested_in": 2,
+   "spelled_in": 2,
+   "lessons_left": 1
+  },
+  "ch": {
+   "taught": "l02-01",
+   "tested_in": 2,
+   "spelled_in": 1,
+   "lessons_left": 1
+  },
+  "ck": {
+   "taught": "l02-02",
+   "tested_in": 1,
+   "spelled_in": 1,
+   "lessons_left": 0
+  },
+  "ff": {
+   "taught": "l02-02",
+   "tested_in": 1,
+   "spelled_in": 1,
+   "lessons_left": 0
+  },
+  "ll": {
+   "taught": "l02-02",
+   "tested_in": 1,
+   "spelled_in": 1,
+   "lessons_left": 0
+  },
+  "ss": {
+   "taught": "l02-02",
+   "tested_in": 1,
+   "spelled_in": 1,
+   "lessons_left": 0
+  },
+  "zz": {
+   "taught": "l02-02",
+   "tested_in": 1,
+   "spelled_in": 0,
+   "lessons_left": 0
+  }
+ },
+ "lexicon": 272,
+ "lexicon_with_picture": 54,
+ "passage_words": 325
+}
