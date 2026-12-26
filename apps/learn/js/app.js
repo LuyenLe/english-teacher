@@ -33,7 +33,7 @@ function sheet(html) { const s = $("#sheet"); s.innerHTML = `<div class="sh" rol
 const stepIcon = (t, i) => /^Phim|xem phim/.test(t) ? "clapper-board" : /^Truyện/.test(t) ? "open-book" : /viết/i.test(t) ? "pencil" : /^Âm/.test(t) ? "ear" : ["magnifying-glass-tilted-left", "puzzle-piece", "artist-palette"][i % 3];
 function openL(i) {
   const l = DB.les[i], dn = sess(l.id), cu = l.ses.findIndex((_, k) => !dn.includes(k)); A.load(l.id).catch(() => { }); lesson(l.id).catch(() => { });
-  const e = sheet(`<div class="rowt">${pic(l.ic)}<div><h2>Bài ${i + 1}: ${esc(l.vi)}</h2><p class="note" style="margin:2px 0 0">Mỗi phần khoảng 5 đến 10 phút. Mệt thì nghỉ, mai học tiếp.</p></div><button class="rnd" data-x aria-label="Đóng">${ico("x")}</button></div>${l.ses.map((t, k) => { const d = dn.includes(k), ok = d || k === cu || ST.set.open; return `<button class="stp ${k === cu ? "cu" : ok ? "" : "lk"}" data-k="${k}" ${ok ? "" : "disabled"}>${pic(stepIcon(t, k))}<span>${esc(t)}</span>${d ? ico("ok") : ok ? ico("play") : ico("lock")}</button>`; }).join("")}`);
+  const e = sheet(`<div class="rowt">${pic(l.ic)}<div><h2>Bài ${i + 1}: ${esc(l.vi)}</h2><p class="note" style="margin:2px 0 0">Mỗi phần chỉ vài phút. Mệt thì nghỉ, mai học tiếp.</p></div><button class="rnd" data-x aria-label="Đóng">${ico("x")}</button></div>${l.ses.map((t, k) => { const d = dn.includes(k), ok = d || k === cu || ST.set.open; return `<button class="stp ${k === cu ? "cu" : ok ? "" : "lk"}" data-k="${k}" ${ok ? "" : "disabled"}>${pic(stepIcon(t, k))}<span>${esc(t)}</span>${d ? ico("ok") : ok ? ico("play") : ico("lock")}</button>`; }).join("")}`);
   $$(".stp", e).forEach(b => b.onclick = () => { fx("pick"); $("#sheet").hidden = true; playS(l.id, +b.dataset.k); });
 }
 
