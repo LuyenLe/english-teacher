@@ -1,6 +1,6 @@
 """Course text -> JSON for the app, plus the list of every clip that must exist.
 
-data/course.json: stages, lesson list, word bank, sounds, prompts.   data/<lesson>.json: activities.   data/clips.json: clips per lesson (input of audio.py)
+data/course.json: stages, lesson list, word bank, sounds, prompts.   data/lessons.json: activities of every lesson.   data/clips.json: clips per lesson (input of audio.py)
 """
 import json, os, re, sys, random
 sys.path.insert(0, os.path.dirname(__file__))
@@ -20,7 +20,7 @@ def load_say(texts):
         q = re.split(r"(?<=[.!?])\s+", t); r = [f"{{{x}}}" if len(x.split()) > 3 and not re.search(r"[^\x00-\x7f]", x) and EN.search(x) else x for x in q]
         if r != q: o[t] = " ".join(r)
     return o
-SAY = {}
+SAY = {}; ALL = {}
 
 def main():
     old = json.load(open(ROOT + "/data/clips.json")) if os.path.exists(ROOT + "/data/clips.json") else {}
@@ -268,7 +268,7 @@ def main():
         vi(l["open"]); vi(l["vi"])
         ob = {"id": code, "en": l["en"], "vi": l["vi"], "st": st, "open": l["open"], "ses": ses, "gp": [[g, p] for g, p, c in gp_seen if c == code], "w": [w for w in uw if w in bank], "h": l["heart"]}
         out[code] = ob
-        json.dump(ob, open(f"{ROOT}/data/{code}.json", "w"), ensure_ascii=False, separators=(",", ":"))
+        ALL[code] = ob
     def lic(c):
         """picture that stands for the lesson on the map"""
         o = out[c]
@@ -283,6 +283,7 @@ def main():
         return "star"
     RIGS = {"pip", "dad", "mom", "gran", "pat", "meg", "gus", "rex", "quill", "chip"}
     cl = {"stages": stages, "pics": sorted(f[:-5] for f in os.listdir(ROOT + "/img") if f.endswith(".webp")), "gp": {g: " ".join(q.rstrip("012") for q in v[0][0].split()) if isinstance(v[0][0], str) else " ".join(q.rstrip("012") for q in v[0][0]) for g, v in phon.G.items()}, "les": [{"id": c, "ic": lic(c), "vi": out[c]["vi"], "en": out[c]["en"], "st": out[c]["st"], "n": len(out[c]["ses"]), "ses": [s["t"] for s in out[c]["ses"]], "film": L[c]["film"]["t"], "story": L[c]["story"]["t"] if L[c]["story"] else "", "gp": out[c]["gp"], "h": L[c]["heart"]} for c in ORDER], "w": bank, "P": P, "names": NAMES}
+    json.dump(ALL, open(ROOT + "/data/lessons.json", "w"), ensure_ascii=False, separators=(",", ":"))
     json.dump(cl, open(ROOT + "/data/course.json", "w"), ensure_ascii=False, separators=(",", ":"))
     json.dump(clips, open(ROOT + "/data/clips.json", "w"), ensure_ascii=False, indent=0)
     allc = {k for v in clips.values() for k in v}; from collections import Counter

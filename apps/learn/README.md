@@ -7,7 +7,7 @@ The full learning app: 96 draft lessons (Stage 00 to 07), stories, a film after 
 | Meanings and pictures of words, mouth tips, narrator lines | `content/words.txt`, `tips.json`, `prompts.json`, `say.txt` |
 | Letter-sound order and word splitting | `tools/phon.py` |
 | Check that children only read letters they were taught | `python tools/course.py` |
-| Text to `data/*.json` and the list of clips | `python tools/build.py` |
+| Text to `data/*.json` and the list of clips | `python tools/build.py` (`data/lessons.json`, `course.json`, `clips.json`) |
 | Machine voices with automatic listening checks, then one sound file per lesson | `python tools/audio.py make MODELS CACHE i/n`, `… fix …`, `… pack CACHE` |
 | Page | `index.html`, `css/`, `js/core.js` (progress, sound), `scene.js` (characters, stage), `activities.js`, `app.js` |
 

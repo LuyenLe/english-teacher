@@ -10,7 +10,7 @@ const nextL = () => DB.les.find(l => !isDone(l.id)) || null, isOpen = i => ST.se
 const icoL = l => { const x = l.gp[0] && LS[l.id]?.ic; return x || l.ic; };
 const LVI = { film: "clapper-board", story: "open-book", test: "alien" };
 
-async function lesson(c) { return LS[c] ||= await fetch(`data/${c}.json`).then(r => { if (!r.ok) throw Error(r.status); return r.json(); }); }
+async function lesson(c) { return LS[c] ||= (await getJ("data/lessons.json"))[c]; }
 
 /* ---------- home ---------- */
 const TABS = [["learn", "world-map", "Học"], ["review", "alarm-clock", "Ôn"], ["books", "books", "Truyện"], ["films", "clapper-board", "Phim"], ["stick", "star", "Nhãn dán"]];

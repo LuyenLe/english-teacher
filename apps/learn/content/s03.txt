@@ -341,7 +341,7 @@ gran!dance dad!dance ~cheer :: vi: Bà thắng vì biết nói gọn!
 open: Tròn môi lại nào. Âm này giống như tiếng reo ô, rồi khép môi lại.
 - oa=sailboat:boat : boat goat road coat soap toast float toad
 - ow=snowman:snow : snow slow grow show low blow yellow
-+ blend | toe hoe Joe
++ blend | toe doe Joe
 + hear | got goat / cot coat / hop hope / rod road
 + spell | boat goat snow slow
 + sort | Cách viết nào của âm này? | oa: boat goat road coat | ow: snow slow grow show | o_e: home bone rope nose

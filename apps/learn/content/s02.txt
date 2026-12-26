@@ -121,7 +121,7 @@ en:Pip is in the... | *bath | bus | bed
 en:The moth is... | *thin | big | red
 Cuối cùng mẹ bị làm sao? | *Bị ướt | Bị ngã | Bị lạc
 write: They sat in the bath. = Họ ngồi trong bồn tắm.
-test: thud thug moss ; thep thob ; thap
+test: thud thus moss ; thep thob ; thap
 film: Dày hay mỏng?
 library quill@25 open-book@60,60 :: vi: Cô cú Quill đố cả lớp.
 quill!hop blue-book@60,60!pop -open-book :: quill: Is this thick?

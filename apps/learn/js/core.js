@@ -27,6 +27,9 @@ function mark(k, what, ok, code) {
   const t = ST.st[k] ||= [0, 0]; t[1]++; if (ok) t[0]++; Store.save();
 }
 
+/** A data file, fetched once; a failed try is not kept. */
+const JS = {}, getJ = u => JS[u] ||= fetch(u).then(r => { if (!r.ok) throw Error(r.status); return r.json(); }).catch(e => { delete JS[u]; throw e; });
+
 /* ---------- audio ---------- */
 const A = {
   ctx: null, buf: {}, idx: {}, cur: null, vol: 1,
@@ -41,10 +44,10 @@ const A = {
   async load(code) {
     if (this.buf[code]) return; this.p ||= {};
     return this.p[code] ||= (async () => {
-      const [i, b] = await Promise.all([fetch(`data/a-${code}.json`).then(r => { if (!r.ok) throw Error("audio " + r.status); return r.json(); }), fetch(`audio/${code}.mp3`).then(r => { if (!r.ok) throw Error("audio " + r.status); return r.arrayBuffer(); })]);
+      const [i, b] = await Promise.all([getJ("data/audio.json").then(d => d[code]), fetch(`audio/${code}.mp3`).then(r => { if (!r.ok) throw Error("audio " + r.status); return r.arrayBuffer(); })]);
       let ctx = this.ctx; try { ctx = new OfflineAudioContext(1, 1, 24000); } catch { }
       this.buf[code] = await new Promise((ok, no) => { const p = ctx.decodeAudioData(b, ok, no); p && p.then && p.then(ok, no); }); this.idx[code] = i;
-      const ks = Object.keys(this.buf).filter(k => k !== "common"); if (ks.length > 4) { delete this.buf[ks[0]]; delete this.idx[ks[0]]; }
+      const ks = Object.keys(this.buf).filter(k => k !== "common"); if (ks.length > 3) { delete this.buf[ks[0]]; delete this.idx[ks[0]]; }
     })().finally(() => delete this.p[code]);
   },
   find(k) { for (const c in this.idx) if (this.idx[c][k]) return [this.buf[c], this.idx[c][k]]; return null; },

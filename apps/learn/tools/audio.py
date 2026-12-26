@@ -105,6 +105,7 @@ def make(models, cache, part, kinds):
             b = io.BytesIO(); w = wave.open(b, "wb"); pv.synthesize_wav(t, w, syn_config=SynthesisConfig(length_scale=ls, noise_scale=ns)); w.close(); b.seek(0); w = wave.open(b)
             x = resample_poly(np.frombuffer(w.readframes(9 ** 9), "<i2").astype(np.float32) / 32768, 160, 147).astype(np.float32)
             on = np.where(np.abs(x) > .012)[0]; x = x[max(0, on[0] - 400):on[-1] + 900]
+            if len(ref) < 4: best = (1, x, "quá ngắn, không nghe lại"); break
             seg, _ = wv.transcribe(f16(x), language="vi", beam_size=1, condition_on_previous_text=False); got = re.sub(r"[^\w ]", "", " ".join(s.text for s in seg).lower()).split()
             d = distance(ref, got) / max(1, len(ref))
             if best is None or d < best[0]: best = (d, x, " ".join(got))
@@ -196,9 +197,9 @@ def make(models, cache, part, kinds):
     print(part, "xong", len(todo), round(time.time() - t0), flush=True)
 
 def pack(cache):
-    """One mp3 per lesson; data/a-<lesson>.json gives [start, length, word times] of every clip."""
+    """One mp3 per lesson; data/audio.json gives [start, length, word times] of every clip."""
     from phon import G
-    clips = json.load(open(ROOT + "/data/clips.json")); common = set(clips["common"]); bad = {}; tot = 0
+    clips = json.load(open(ROOT + "/data/clips.json")); common = set(clips["common"]); bad = {}; tot = 0; IX = {}
     def load(k):
         f = f"{cache}/{h(k)}"
         if not os.path.exists(f + ".json"): return None, None
@@ -225,12 +226,13 @@ def pack(cache):
             if c != "common" and k in common: continue
             a, m = flat(k)
             if a is None: bad[k] = (m or {}).get("heard", "chưa làm"); continue
-            e = [round(pos / SR, 3), round(len(a) / SR, 3)]
+            e = [round(pos / SR, 3), round(len(a) / SR + .05, 3)]
             if m.get("tm"): e.append([round(t[0], 2) for t in m["tm"]])
             idx[k] = e; g = np.zeros(4800, np.float32); buf += [a, g]; pos += len(a) + len(g)
         x = np.concatenate(buf); f = f"{ROOT}/audio/{c}.mp3"
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", "-b:a", "40k", "-map_metadata", "-1", f], input=x.astype("<f4").tobytes(), check=True)
-        json.dump(idx, open(f"{ROOT}/data/a-{c}.json", "w"), ensure_ascii=False, separators=(",", ":")); tot += os.path.getsize(f)
+        IX[c] = idx; tot += os.path.getsize(f)
+    json.dump(IX, open(ROOT + "/data/audio.json", "w"), ensure_ascii=False, separators=(",", ":"))
     json.dump({"status": "machine voice, not approved", "failed": bad}, open(ROOT + "/data/audio-report.json", "w"), ensure_ascii=False, indent=1)
     print("gói", len(clips), f"{tot / 1e6:.1f} MB", "không dùng được", len(bad))
 
