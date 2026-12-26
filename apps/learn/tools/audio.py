@@ -64,11 +64,15 @@ def make(models, cache, part, kinds):
                 if best is None or d < best[0]: best = (d, x, g)
                 if d == 0: return best
         return best
-    def en(text, who, lev):
+    def en_make(text, who, lev, f=1):
         vo, sp, pi = V[who]; t = re.sub(r"[\"“”_]", "", text).replace("“", ""); t = re.sub(r"\b(THAT|IS|ME|KING|AND|FRIEND|COPS)\b", lambda m: m[0].lower(), t)
-        base = (.8, .8, .84, .88, .92, .95, .97, .97)[lev] * sp / pi; ref = norm(t); best = None
+        base = (.8, .8, .84, .88, .92, .95, .97, .97)[lev] * sp / pi; x = kok(t, vo, base * f); on = np.where(np.abs(x) > .01)[0]
+        return x[max(0, on[0] - 400):on[-1] + 900] if len(on) else x
+    def en(text, who, lev, x=None, ws=None):
+        vo, sp, pi = V[who]; ref = norm(re.sub(r"[\"“”_]", "", text)); best = None
         for f in (1, .93, 1.08, .86):
-            x = kok(t, vo, base * f); on = np.where(np.abs(x) > .01)[0]; x = x[max(0, on[0] - 400):on[-1] + 900] if len(on) else x
+            if ws is not None: best = (distance([NUM.get(q, q) for q in ref], [NUM.get(q, q) for w in ws for q in norm(w.word)]), x, ws, " ".join(w.word for w in ws)); break
+            x = en_make(text, who, lev, f)
             seg, _ = wm.transcribe(f16(np.concatenate([pad, x, pad])), language="en", beam_size=2, word_timestamps=True, condition_on_previous_text=False)
             ws = [w for s in seg for w in s.words]; got = [NUM.get(q, q) for w in ws for q in norm(w.word)]
             d = 0 if "".join(ref) == "".join(got) else distance([NUM.get(q, q) for q in ref], got)
@@ -107,6 +111,39 @@ def make(models, cache, part, kinds):
             if best is None or d < best[0]: best = (d, x, " ".join(got))
             if d <= .25: break
         d, x, got = best; return x * min(.085 / (np.sqrt((x[np.abs(x) > .02] ** 2).mean()) + 1e-6), .89 / np.abs(x).max()), d, got
+    def vn_make(t):
+        t = re.sub(r"\b(%s)\b" % "|".join(NAMES), lambda m: f"[[{NAMES[m[1]]}]]", t).replace("...", ",")
+        b = io.BytesIO(); w = wave.open(b, "wb"); pv.synthesize_wav(t, w, syn_config=SynthesisConfig(length_scale=1.22, noise_scale=.5)); w.close(); b.seek(0); w = wave.open(b)
+        x = resample_poly(np.frombuffer(w.readframes(9 ** 9), "<i2").astype(np.float32) / 32768, 160, 147).astype(np.float32); on = np.where(np.abs(x) > .012)[0]
+        return x[max(0, on[0] - 400):on[-1] + 900], re.sub(r"[^\w ]", "", re.sub(r"\[\[.*?\]\]", "", t).lower()).split()
+    def together(ks):
+        """First listen: several clips share one 28 second window. Only clear matches are kept, the rest get the full check on their own."""
+        from types import SimpleNamespace as NS
+        done = set()
+        for kind, mod, lang in (("s", wm, "en"), ("v", wv, "vi")):
+            grp, buf, pos = [], [], 0
+            def flush():
+                nonlocal grp, buf, pos
+                if len(grp) > 1:
+                    seg, _ = mod.transcribe(f16(np.concatenate(buf)), language=lang, beam_size=2, word_timestamps=True, condition_on_previous_text=False); W = [w for q in seg for w in q.words]
+                    for k, x, a, ref in grp:
+                        ws = [NS(word=w.word, start=w.start - a + .25, end=w.end - a + .25) for w in W if a - .45 < (w.start + w.end) / 2 < a + len(x) / SR + .45]
+                        if kind == "s":
+                            who, t = k[2:].split(":", 1); y, tm, d, m, got = en(t, who, lv.get(first[k], 0), x, ws)
+                            if d == 0: np.save(f"{cache}/{h(k)}.npy", y.astype(np.float16)); json.dump({"k": k, "ok": True, "heard": got, "tm": tm}, open(f"{cache}/{h(k)}.json", "w"), ensure_ascii=False); done.add(k)
+                        else:
+                            got = re.sub(r"[^\w ]", "", " ".join(w.word for w in ws).lower()).split(); d = distance(ref, got) / max(1, len(ref))
+                            if d <= .25: y = x * min(.085 / (np.sqrt((x[np.abs(x) > .02] ** 2).mean()) + 1e-6), .89 / np.abs(x).max()); np.save(f"{cache}/{h(k)}.npy", np.array([y.astype(np.float32), None], dtype=object), allow_pickle=True); json.dump({"k": k, "ok": True, "heard": " ".join(got)}, open(f"{cache}/{h(k)}.json", "w"), ensure_ascii=False); done.add(k)
+                grp, buf, pos = [], [np.zeros(int(.4 * SR), np.float32)], .4
+            flush()
+            for k in ks:
+                if k[0] != kind or kind == "v" and "{" in SAY.get(k[2:], k): continue
+                try: x, ref = (en_make(*k[2:].split(":", 1)[::-1], lv.get(first[k], 0)), None) if kind == "s" else vn_make(k[2:])
+                except Exception as e: print("LỖI", k, repr(e)[:100]); continue
+                if pos + len(x) / SR + 1 > 28: flush()
+                grp.append((k, x, pos, ref)); buf += [x, np.zeros(int(1 * SR), np.float32)]; pos += len(x) / SR + 1
+            flush()
+        return done
     old = {"S": "s", "AE": "a", "T": "t", "P": "p", "IH": "i", "N": "n", "M": "m", "D": "d", "G": "g", "AA": "o", "K": "k", "EH": "e", "AH": "u", "R": "r", "HH": "h", "B": "b", "F": "f", "L": "l", "JH": "j", "V": "v", "W": "w", "Y": "y", "Z": "z", "K S": "x", "SH": "sh", "CH": "ch"}
     cut = {"TH": ("mˈæθ", "θ"), "DH": ("bɹˈiːð", "ð"), "NG": ("sˈɪŋ", "ŋ"), "NG K": ("θˈɪŋk", "ŋ")}
     def rd(f): return np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", f, "-f", "f32le", "-ac", "1", "-ar", str(SR), "-"], capture_output=True).stdout, "<f4").copy()
@@ -133,8 +170,10 @@ def make(models, cache, part, kinds):
             return np.zeros(2400, np.float32), False, "không cắt được"
         if p == "K W": x = shape(kok("kwə.", speed=.8, ph=True)); return x, True, "kwə"
         q = ipa([a + ("1" if a in ("EY", "AY", "OW", "UW", "UH", "IY", "AO", "AA", "ER", "EH", "IH", "OY", "AW") else "0" if a == "AH" else "") for a in p.split()]); d, x, g = say_ph(q); return x, d <= 1, g
-    t0 = time.time()
+    t0 = time.time(); done = set()
     for c, k in enumerate(todo):
+        if c % 48 == 0: done = together(todo[c:c + 48]); print(part, c, len(todo), len(done), round(time.time() - t0), flush=True)
+        if k in done: continue
         kind, body = k[0], k[2:]; tm = None
         try:
             if kind == "w": x, ok, got = word(body)
@@ -152,7 +191,6 @@ def make(models, cache, part, kinds):
         if kind == "v": a = [q if isinstance(q, str) else q.astype(np.float32) for q in x]; np.save(f"{cache}/{h(k)}.npy", np.array(a + [None], dtype=object), allow_pickle=True)
         else: np.save(f"{cache}/{h(k)}.npy", x.astype(np.float16))
         json.dump({"k": k, "ok": bool(ok), "heard": got, **({"tm": tm} if tm else {})}, open(f"{cache}/{h(k)}.json", "w"), ensure_ascii=False)
-        if c % 100 == 0: print(part, c, len(todo), round(time.time() - t0), flush=True)
     print(part, "xong", len(todo), round(time.time() - t0), flush=True)
 
 def pack(cache):

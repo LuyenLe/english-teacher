@@ -40,7 +40,7 @@ def load():
                 elif k == "write":
                     cur["write"] += [dict(zip(("en", "vi"), S(x, " = "))) for x in S(v, " / ")]
                 elif k == "test":
-                    a = [x.split() for x in v.split(";")]; cur["test"] = dict(real=a[0], pseudo=a[1] if len(a) > 1 else [])
+                    a = [x.split() for x in v.split(";")]; cur["test"] = dict(real=a[0], pseudo=(a[2] if len(a) > 2 else []) + (a[1] if len(a) > 1 else []))
                 elif k in ("story", "film"): cur[k] = dict(t=v, b=[]); mode = k
                 elif k == "ask": mode = "ask"
                 continue

@@ -20,7 +20,7 @@ en:Is Chip on a ship? | *Yes | No
 en:Pat has a wish. She can get... | *#fish | #dog | #bus
 Pat ước điều gì? | *Có một con cá | Có một con tàu | Được về nhà
 write: She has a big fish. = Bạn ấy có một con cá to.
-test: mash chug shin chap ; shob cheb
+test: mash chug shin chap ; shob cheb ; shup
 film: Suỵt! Em bé ngủ
 bed baby@50!sleep pip@15 :: vi: Em bé đang ngủ. Pip đi rón rén.
 pip@15>35 ~pop pip!shock :: pip: Shh! Shh!
@@ -51,7 +51,7 @@ en:The duck is on a... | *#mountain | #ship | #bed
 en:The bell hit... | *Rex | Gus | Dad
 Vì sao chuông rơi? | *Vịt mổ vào chuông | Gió thổi | Rex kéo chuông
 write: The bell fell off the hill. = Cái chuông rơi khỏi đồi.
-test: tuck dull hiss huff ; vack toff
+test: tuck dull hiss huff ; vack toff ; meck
 film: Chiếc tất biến mất
 room dad@30 socks@60,70 :: dad: I had a red sock and a red sock!
 -socks dad!shock ~hmm :: dad: I miss a sock!
@@ -88,7 +88,7 @@ en:The foxes had a... | *shop | ship | bus
 en:The dishes... | *fell | ran | sat
 Vì sao hộp đổ? | *Cáo trèo lên | Gus đẩy | Gió thổi
 write: The boxes fell on the dishes. = Những chiếc hộp rơi vào đĩa.
-test: gases mixes lashes ; gop fush
+test: gases mixes lashes ; gop fush ; dush
 film: Ba điều ước
 beach pip@25 crystal-ball@55,70 :: vi: Pip nhặt được quả cầu ước trên bãi biển.
 pip!happy ~magic :: pip: I get wishes!
@@ -121,7 +121,7 @@ en:Pip is in the... | *bath | bus | bed
 en:The moth is... | *thin | big | red
 Cuối cùng mẹ bị làm sao? | *Bị ướt | Bị ngã | Bị lạc
 write: They sat in the bath. = Họ ngồi trong bồn tắm.
-test: thud thug moss ; thep thob
+test: thud thug moss ; thep thob ; thap
 film: Dày hay mỏng?
 library quill@25 open-book@60,60 :: vi: Cô cú Quill đố cả lớp.
 quill!hop blue-book@60,60!pop -open-book :: quill: Is this thick?
@@ -149,7 +149,7 @@ ask:
 en:Who has a quiz? | *Miss Quill | Gus | Mom
 en:The duck is... | *quick | sick | sad
 write: The duck is quick. = Con vịt rất nhanh.
-test: quid quell ; quib quosh
+test: quid quell ; quib quosh ; quab
 film: Nữ hoàng vịt
 castle duck@50 crown@50,30!pop :: vi: Hôm nay vịt được làm nữ hoàng.
 duck!hop ~quack :: vi: Nữ hoàng ra lệnh... quác quác!
@@ -180,7 +180,7 @@ en:The ring is... | *pink | red | wet
 en:The king can... | *hum | run | dig
 Pip khuyên vua làm gì? | *Ngân nga thay vì hát to | Đi ngủ | Đổi nhẫn
 write: The king has a pink ring. = Nhà vua có chiếc nhẫn hồng.
-test: gang fang rink hunk ; zunk jing
+test: gang fang rink hunk ; zunk jing ; ving
 film: Ban nhạc bến cảng
 sea ship@50^2 rex@30 :: vi: Trên tàu, Rex tập hát.
 rex!hop ~bark :: rex: Sing, sing, sing!
@@ -217,7 +217,7 @@ ask:
 en:What did Pip get? | *#ring | #fish | #ship
 en:Who had the ring? | *the king | the fish | Chip
 write: Where is the ship? = Con tàu ở đâu?
-test: whim wham ; wheb whup
+test: whim wham ; wheb whup ; whid
 film: Phóng viên Pip
 city pip@25 microphone@38,55 :: vi: Pip làm phóng viên, đi hỏi mọi người.
 gus@110>65 :: pip: Who are you?
@@ -252,7 +252,7 @@ ask:
 en:Chip wants his... | *his ship | his hat | his dog
 en:The ship was on a... | *big wet thing | hill | bed
 write: Where is my ship? = Tàu của mình đâu?
-test: posh sung mock ; lish chuv
+test: posh sung mock ; lish chuv ; thock
 film: Robot tập kể chuyện
 stage robot@30 pip@70 :: vi: Bạn người máy đọc từng từ, đều đều.
 robot!shake ~beep :: robot: The. Dog. Ran. Up. The. Hill.
@@ -287,7 +287,7 @@ en:Gus set up the... | *tent | lamp | desk
 en:The tent fell on a... | *duck nest | big ship | bus
 Vịt nghĩ cái lều là gì? | *Một món quà | Một con cáo | Đám mây
 write: The tent fell on the nest. = Cái lều rơi lên tổ.
-test: dust limp tusk felt ; femp lund
+test: dust limp tusk felt ; femp lund ; demp
 film: Bữa sáng của Rex
 kitchen rex@25 glass-of-milk@55,58 :: rex: Milk! I went to get milk.
 rex@25>45 glass-of-milk!shake ~bark :: Bump! The milk is on the desk.
@@ -344,7 +344,7 @@ ask:
 en:The sled is... | *black | pink | red
 en:Pip went... | *up | to bed | in a ship
 write: Pip has a black sled. = Pip có xe trượt màu đen.
-test: slug clip flop blink ; glab plim
+test: slug clip flop blink ; glab plim ; flib
 film: Đồng hồ hỏng
 room mantelpiece-clock@70,50 dad@25 :: The clock went tick, tock.
 mantelpiece-clock!shake ~clock :: Tick, tock, flip, flop!
@@ -376,7 +376,7 @@ ask:
 en:Gran has a... | *red truck | black sled | pink ring
 en:The crab got the... | *dress | frog | milk
 write: The crab is on the drum. = Con cua ở trên trống.
-test: grip brag crust trend ; drig frob
+test: grip brag crust trend ; drig frob ; trab
 film: Ếch đi xe tải
 city pickup-truck@25^1.8 gus@25,45 :: gus: Trip! Trip! I am on a trip!
 pickup-truck@25>45 gus@25,45>45,45 ~honk :: gus: Brum, brum, brum!
@@ -408,7 +408,7 @@ ask:
 en:Pip has a... | *snack | swing | twig
 en:The snack can... | *skip and spin | sleep | sing
 write: The snack can spin. = Món ăn biết xoay tròn.
-test: stun snip swift spud ; stob smed
+test: stun snip swift spud ; stob smed ; snop
 film: Sao biển đi lạc
 sea starfish@30,75 pat@70 fishing-pole@80,40 :: vi: Pat câu cá, nhưng lại câu được...
 star@50,60!pop pat!shock ~pop :: pat: A star?
@@ -442,7 +442,7 @@ en:Where was the picnic? | *on the hill | in the bathtub | at the shop
 en:Who went up the hill? | *ants | ducks | Gran
 en:When did they have lunch? | *at sunset | in bed | at ten
 write: We had a picnic at sunset. = Chúng mình đi dã ngoại lúc hoàng hôn.
-test: hotdog hilltop catnip ; wimbat
+test: hotdog hilltop catnip ; wimbat ; fandip
 film: Bồn tắm bay
 bed pip@50,60 bathtub@50^1.6 :: vi: Pip mơ thấy bồn tắm biết bay.
 night bathtub@50,55!fly pip@50,40!fly ~whoosh :: pip: Up, up, up! This is a bathtub jet!
@@ -477,7 +477,7 @@ en:Why did the big ship stop? | *It hit a rock. | It was sunset. | Gus had a nap
 en:What did Gus do? | *He went back to help. | He went to win. | He sat on a rock.
 en:Who is on the small ship? | *#frog | #cat | #dog
 write: The frog went to the pond. = Con ếch đi tới cái ao.
-test: chest thump swift plank grand ; shunk threck blosh
+test: chest thump swift plank grand ; shunk threck blosh ; brint
 film: Lễ hội bến cảng
 sea ship@50^2 pip@30 pat@70 :: vi: Lễ hội bến cảng bắt đầu!
 fireworks@30,20!pop fireworks@70,20!pop ~boom :: Bang! Pop! Crash!

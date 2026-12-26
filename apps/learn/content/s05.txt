@@ -28,7 +28,7 @@ en:Who was baking? | *Gran | the fox | Rex
 en:What did the fox plan to do? | *eat the gingerbread man | go shopping | sing
 en:How did the gingerbread man get away? | *in a boat | on the fox | on a bus
 write: The dog was running and jumping. = Con chó đang chạy và nhảy.
-test: dripping trimmed shutting joking ; glimming
+test: dripping trimmed shutting joking ; glimming ; drabbing
 film: Chữ n sinh đôi
 stage W:run@35,45 W:ing@75,45 :: girl: I'm Run. I want to hold hands with Ing.
 W:run!shake ~hmm :: girl: But I'm too shy to go alone.
@@ -60,7 +60,7 @@ en:Where did the witch live? | *by a bridge | in a cage | on the beach
 en:What did the witch make? | *fudge | lunch | a badge
 en:Why did the witch win? | *The judge loved the fudge. | She was the only cook. | She was a good runner.
 write: The witch lives by the bridge. = Bà phù thủy sống cạnh cây cầu.
-test: sketch crutch hedge smudge ; blutch pradge
+test: sketch crutch hedge smudge ; blutch pradge ; plodge
 film: Rex bắt bóng
 park pip@20 rex@70 :: pip: Fetch, Rex! Catch the ball!
 tennis@25,40>80,20 rex@70>85 ~whoosh :: rex: I'll catch it! I'll catch it!
@@ -89,7 +89,7 @@ en:Why could the knight not write? | *His hands were in knots. | He had no pen. 
 en:Who helped him? | *a gnome | a king | a gnat
 en:What was the password? | *friend | knife | knee
 write: I know how to write my name. = Mình biết viết tên mình.
-test: knob wreck gnaw kneel ; knarp wrisp
+test: knob wreck gnaw kneel ; knarp wrisp ; knig
 film: Hội những chữ im lặng
 library L:k@30 L:n@42 quill@80 :: quill: Read this word for me, letters!
 L:n!hop :: girl: Nnn!
@@ -118,7 +118,7 @@ en:Who was the photo for? | *his granny | the dolphin | the zoo
 en:Why was it hard to take the photo? | *Ralph was too big. | It was dark. | The phone was wet.
 en:Why did he go up the hill? | *to look smaller | to get lunch | to call Granny
 write: The elephant took a photo. = Con voi chụp một bức ảnh.
-test: phase phantom trophy ; phlim
+test: phase phantom trophy ; phlim ; phab
 film: Alo, ai đấy?
 sea dolphin@25 telephone-receiver@40,55 ~ring :: boy: Hello? This is Dolphin.
 elephant@80 elephant!hop :: man: Hello? This is Elephant. Can I speak to my granny?
@@ -156,7 +156,7 @@ en:What did the whale lose? | *his tail | a tale | a sail
 en:Who had the tail? | *an octopus | a crab | a bear
 en:Which word means a story? | *tale | tail
 write: I can see the sea too. = Mình cũng nhìn thấy biển.
-test: pail sale ; blait
+test: pail sale ; blait ; praim
 film: Cửa hàng sinh đôi
 shop gus@25 pat@75 :: gus: I want a pear, please.
 pat!hop pear@50,60!pop ~pop :: pat: One pear! Here you go.
@@ -193,7 +193,7 @@ en:How did the king feel at first? | *unhappy | happy | sleepy
 en:What was in the box? | *a kite | a crown | dinner
 en:What does replay mean? | *play again | not play | play badly
 write: Please unlock the red box. = Làm ơn mở khóa cái hộp đỏ.
-test: unwrap refill dislodge unsafe ; relump
+test: unwrap refill dislodge unsafe ; relump ; unplib
 film: Phù thủy un
 castle mage@30 door@75^1.5 :: man: I am the wizard of Un! Lock!
 door!shake ~magic :: man: Un-lock! And it opens.
@@ -230,7 +230,7 @@ en:What was the giant like at first? | *careless | homeless | sleepy
 en:How did Meg go up the hill? | *slowly | sadly | loudly
 en:Why did the giant dance all day? | *He had no friends. | He was mad. | He was cold.
 write: The giant was kind and helpful. = Người khổng lồ tốt bụng và hay giúp đỡ.
-test: thankful spotless bravely useless ; plimful
+test: thankful spotless bravely useless ; plimful ; blotless
 film: Chú rùa cẩn thận quá
 street turtle@15 :: boy: I am careful. I look left. I look right.
 turtle@15>20 ~clock :: boy: I walk slowly. Very slowly.
@@ -270,7 +270,7 @@ en:Who was the fastest? | *Rabbit | Turtle | Elephant
 en:Why did Turtle stop? | *to help a bird | to eat | to sleep
 en:What did the owl think was the greatest? | *kindness | fastness | darkness
 write: Kindness is the greatest thing of all. = Lòng tốt là điều tuyệt vời nhất.
-test: deepest illness smoother treatment ; frimmer
+test: deepest illness smoother treatment ; frimmer ; glimness
 film: Cuộc thi bánh cao nhất
 kitchen pip@20 pat@80 :: pip: My cake is tall!
 birthday-cake@30,70 birthday-cake@70,60!pop pat!hop ~pop :: pat: My cake is taller!
@@ -307,7 +307,7 @@ en:Where was the key? | *under a dish | in a scarf | in a book
 en:How did the letters feel at first? | *useless | fearless | playful
 en:Why does a knight need the letter K? | *to be spelled right | to ride a horse | to find a key
 write: The knight unlocked the biggest door. = Chàng hiệp sĩ mở khóa cánh cửa lớn nhất.
-test: rewrap thickest fridge knitting speechless ; blotch
+test: rewrap thickest fridge knitting speechless ; blidge ; knape
 film: Hiệp sĩ chữ tốt nghiệp
 castle quill@50 pip@20 pat@35 gus@65 meg@80 :: quill: Today you become Word Knights!
 pip!hop graduation-cap@20,30!pop ~ding :: pip: I can read faster than ever!

@@ -21,7 +21,7 @@ en:The dragon is... | *shy | mad | wet
 en:Can the dragon fly at the end? | *Yes | No
 Meg khuyên rồng làm gì? | *Thử lại nhiều lần | Đi ngủ | Bỏ cuộc
 write: He can fly in the sky. = Bạn ấy bay được trên trời.
-test: pry sty spy ; bly fo
+test: pry sty spy ; bly fo ; gly
 film: Khóc nhè
 night baby@50!sleep hatching-chick@20,40 :: vi: Đêm ở rừng phép thuật, có tiếng ai khóc.
 baby!shock ~cry :: gran: Why do you cry?
@@ -55,7 +55,7 @@ en:What did Kate make? | *a cake | a cape | a kite
 en:Who is the cake for? | *the snake | Dad | the king
 Vì sao lúc đầu Kate không cho rắn ăn? | *Muốn tạo bất ngờ | Bánh hỏng | Kate ghét rắn
 write: Kate made a cake for the snake. = Kate làm bánh cho rắn.
-test: vase crate scale flame ; plame zake
+test: vase crate scale flame ; plame zake ; tave
 film: Cây đũa của chữ e
 castle L:e@20 magic-wand@30,45 :: vi: Bạn chữ e cầm đũa thần đi dạo.
 W:cap@60,45!pop ~pop billed-cap@85,45!pop :: Cap!
@@ -88,7 +88,7 @@ en:What did the bike hit? | *a stone | a bone | a rose
 en:Who told a joke? | *Gus | Mom | the bike
 Vì sao Pip hết cười? | *Xe vấp phải đá | Trời mưa | Mất mũ
 write: I ride my bike home. = Mình đạp xe về nhà.
-test: vine globe mile stole dive ; spobe tibe
+test: vine globe mile stole dive ; spobe tibe ; nobe
 film: Nụ cười bị giấu
 hill sun-behind-cloud@80,18 mom@30 mom!sad :: vi: Hôm nay mẹ không cười.
 pip@60 pip!hop :: pip: Where did it hide?
@@ -121,7 +121,7 @@ en:Who is Duke? | *a mule | a cub | a man
 en:What did Pete use? | *a flute | a rope | a bike
 Vì sao Duke chịu đi? | *Nghe tiếng sáo | Được ăn | Bị đẩy
 write: Pete has a cute mule. = Pete có con la dễ thương.
-test: fuse mute dune ; blute rupe
+test: fuse mute dune ; blute rupe ; fune
 film: Gấu con và cục đá
 snow bear@30 ice@60,75 :: vi: Gấu con thấy một cục đá lấp lánh.
 bear!hop :: gus: A cube! A cute cube!
@@ -153,7 +153,7 @@ en:Where was the race? | *on the ice | on a stage | in a cage
 en:Who helped the mice? | *a cat | a king | a snake
 Con mèo trong truyện thế nào? | *Tốt bụng | Hung dữ | Buồn ngủ
 write: The mice had a race. = Lũ chuột chạy đua.
-test: spice trace gems lace ; vace gice
+test: spice trace gems lace ; vace gice ; bice
 film: Hạt gạo khổng lồ
 city cooked-rice@55 pip@20 :: vi: Pip nấu nồi cơm bé xíu.
 cooked-rice@55^1>55^2 ~magic pip!shock :: pip: Is it... huge?
@@ -193,7 +193,7 @@ en:What lifted up? | *the bed | the cake | the ship
 en:Where did the bed land? | *on a cake | in the sea | on a rock
 en:How did the king stop the bed? | *He was singing. | He was kicking. | He was fishing.
 write: The bed landed on a cake. = Cái giường đáp xuống chiếc bánh.
-test: packed tugging blended hissing ; plimmed
+test: packed tugging blended hissing ; plimmed ; fremped
 film: Bắt trộm bánh
 kitchen pie@60,60 pip@20 :: vi: Mẹ vừa nướng bánh. Ai đó đang đến gần.
 rex@110>80 rex!shake ~sniff :: gran: Who is sniffing?
@@ -225,7 +225,7 @@ en:Why did the train stay? | *It was raining. | It was sunset. | The snail was m
 en:Snail likes... | *rain | trains only | ice
 Nhờ đâu ốc sên kịp tàu? | *Trời mưa, tàu phải dừng | Ốc chạy nhanh | Bạn cõng
 write: The snail got on the train. = Ốc sên lên tàu.
-test: drain sway faint clay ; plaim dway
+test: drain sway faint clay ; plaim dway ; daib
 film: Bức tranh ngày mưa
 room pip@25 pip!sad cloud-with-rain@85,18 ~rain :: pip: Rain, rain, go away!
 gran@60 artist-palette@75,60 gran!hop :: gran: Then we stay and paint!
@@ -258,7 +258,7 @@ en:Sheep can not... | *sleep | eat | see
 en:How many cups of tea did she have? | *three | ten | six
 en:Where did Sheep sleep at the end? | *on the feet of Pig | in the sea | in a tree
 write: Three sheep sleep by the tree. = Ba con cừu ngủ cạnh cái cây.
-test: creep steam bleed cheat ; steeb neab
+test: creep steam bleed cheat ; steeb neab ; feep
 film: Ai ăn hết trà bánh?
 forest deciduous-tree@80^1.6 pip@25 teapot@45,68 :: pip: Tea time! Green tea and sweets!
 bee@110,30>60,40!fly ~buzz :: bee: I need a sip. A sweet, sweet sip!
@@ -289,7 +289,7 @@ en:It was... | *night | lunch time | the end of the race
 en:What helped Meg go home? | *a light | a kite | a bike
 Vì sao Meg sợ? | *Trời tối, sợ ngã | Có sói | Bị lạc bạn
 write: The night light is bright. = Đèn ngủ sáng.
-test: sight fright slight dried ; prigh vie
+test: sight fright slight dried ; prigh vie ; glight
 film: Hiệp sĩ sợ tối
 castle prince@50 crescent-moon@80,15 :: king: Night is here. I need five lights!
 light-bulb@20,30!pop light-bulb@80,40 ~pop :: king: More light! Bright, bright light!
@@ -359,7 +359,7 @@ ask:
 en:What did the goat have? | *a boat | a crown | a bike
 en:Why was the boat low? | *It had too many in it. | It was old. | It was snowing.
 write: The goat is in the boat. = Con dê ở trong thuyền.
-test: moan throat glow foam ; froab stow
+test: moan throat glow foam ; froab stow ; boaf
 film: Người tuyết muốn tắm nắng
 snow snowman@50 pip@20 :: vi: Người tuyết ao ước được mặc áo tắm.
 snowman!hop :: man: I'm so cold! I want to go to the beach!
@@ -393,7 +393,7 @@ en:What did Gus think the moon was? | *a pancake | a boot | a book
 en:What did he take with him? | *a spoon | a hook | a broom
 en:Is the moon good food? | *No, it is a rock. | Yes, it is good.
 write: Look at the big moon. = Nhìn mặt trăng to kìa.
-test: scoop stood gloom brook ; foob vooch
+test: scoop stood gloom brook ; foob vooch ; doop
 film: Con cú và cái chổi
 forest owl@30,40 broom@70 :: owl: Hoo, hoo! Who took my book?
 broom!shake ~rattle owl!shock :: owl: That broom is... looking at me!
@@ -424,7 +424,7 @@ en:The stew was... | *blue | green | pink
 en:What did Pat put in the stew? | *glue | a shoe | a book
 Vì sao Pip không nói được? | *Răng bị dính keo | Pip giận | Miệng nóng
 write: The blue kite flew high. = Con diều xanh bay cao.
-test: brew dew crew cue ; plew snue
+test: brew dew crew cue ; plew snue ; frew
 film: Manh mối màu xanh
 library meg@25 footprints@55,85 :: meg: Look! A clue! It's blue!
 meg@25>45 magnifying-glass-tilted-left@52,60 ~hmm :: meg: And a new one. And one by the tree!
@@ -458,7 +458,7 @@ en:What do the goats want? | *to eat grass | to eat cake | to sleep
 en:How does the troll speak? | *He is mad. | He is shy. | He is sad.
 Dê bé nói gì để được qua? | *Đợi chị lớn của tôi | Tôi sẽ húc ông | Tôi có bánh
 write: Hooray! It is snowing! = Hoan hô! Tuyết rơi rồi!
-test: greed soak pool ; draim gook
+test: greed soak pool ; draim gook ; doam
 film: Buổi thử vai
 stage pip@30 quill@80 :: quill: Say it like you are sad, Pip.
 pip!sad :: pip: My ice cream... it fell.
@@ -497,7 +497,7 @@ en:What did Gus spell? | *rain | play | bee
 en:Who could not spell bee? | *the bee | Pat | Gus
 Vì sao truyện này buồn cười? | *Ong không đánh vần được tên mình | Ong bay nhanh | Gus ngủ gật
 write: The snail waits in the rain. = Ốc sên đợi trong mưa.
-test: trail stain beast roast ; snaid fote
+test: trail stain beast roast ; snaid fote ; meab
 film: Vụ án chữ biến mất
 city W:r__n@50,30!pop meg@25 ~hmm :: vi: Tấm biển bị mất hai chữ. Thám tử Meg vào cuộc!
 meg!shock cloud-with-rain@80,18!pop ~rain :: meg: Drip, drip. I see! It's rain!
@@ -552,7 +552,7 @@ en:When was it? | *in spring | at night | in the snow
 en:Why did Bear go to the stream? | *to scrub his feet | to get fish | to sleep
 Lúc cuối hai bạn thế nào? | *Té nước chơi vui | Cãi nhau | Bỏ chạy
 write: We splash in the stream. = Chúng mình té nước dưới suối.
-test: strap sprain scroll thrill ; strem splote
+test: strap sprain scroll thrill ; strem splote ; strob
 film: Siêu nhân sọc
 street superhero@50!pop ~boom :: man: I am Strong Stripe!
 cat@80 deciduous-tree@80^1.6 cat@80,30 cat!sad ~meow :: vi: Có con mèo mắc kẹt trên cây.
@@ -591,7 +591,7 @@ en:Why was there no light? | *He had a cold. | He was mad. | He was asleep.
 en:What did Pip make? | *bean stew | a coat | a cake
 Vì sao cuối truyện bầu trời sáng bừng? | *Rồng hắt hơi ra lửa | Mặt trời mọc | Có pháo hoa
 write: We're going to swim in the lake. = Chúng mình sẽ đi bơi ở hồ.
-test: loaf scrape wheel bride bloom ; crove plight gleem
+test: loaf scrape wheel bride bloom ; crove plight gleem ; smeet
 film: Vũ hội dưới trăng
 night full-moon-face@80,15 meg@20 gus@40 rex@60 dragon@82 ~music :: vi: Cả khu rừng tụ họp dưới trăng.
 gus!hop :: gus: Three, two, one... dance!

@@ -16,7 +16,7 @@ ask:
 Pat là ai? | *#cat | #dog | #pig
 Pat nghe thấy tiếng gì? | *Tap, tap | Tiếng chuông | Tiếng mưa
 write: Pat sat. = Pat đã ngồi.
-test: sap ; tas
+test: sap ; tas ; pas
 film: Pat và cái vòi nước
 kitchen pat@30 potable-water@70,55 ~drip :: vi: Tí tách. Vòi nước nhỏ giọt.
 pat@30>58 ~tap :: pat: Tap, tap!
@@ -44,7 +44,7 @@ Bố muốn Pip làm gì? | *Đi ngủ | Ăn cơm | Đi học
 Cuối cùng ai ngủ? | *Bố | Pip | Không ai
 Pip ngồi vào đâu? | *#world-map | #bed | #basket
 write: Dad did nap. = Bố đã ngủ thật.
-test: tip nit dip ; mip dat
+test: tip nit dip ; mip dat ; nid
 film: Tấm bản đồ kho báu
 room pip@30 world-map@45,55 :: vi: Pip tìm thấy một tấm bản đồ!
 pip!hop ~ding :: pip: A map!
@@ -73,7 +73,7 @@ Mẹ mua cái gì? | *Một cái giường xếp | Một cái mũ | Một con ch
 Ai leo lên cuối cùng? | *#dog | #cat | #pig
 Vì sao giường kêu bốp? | *Nhiều bạn leo lên quá | Trời mưa | Mẹ gõ vào
 write: The cat got on. = Con mèo leo lên.
-test: cod mop gap ; kig gom
+test: cod mop gap ; kig gom ; dop
 film: Đào được gì thế?
 garden dog@30 hole@45,88 :: The dog can dig.
 dog!shake ~dig :: Dig, dig, dig!
@@ -107,7 +107,7 @@ ask:
 Bố muốn lấy gì? | *Tấm thảm | Bản đồ | Cái ghim
 Vì sao mẹ lấy nhầm? | *Bố không nói rõ âm cuối | Mẹ giận | Trời tối
 write: The cat is on the mat. = Con mèo ở trên tấm thảm.
-test: nod cog pod ; gat pid
+test: nod cog pod ; gat pid ; nop
 film: Cửa hàng nhầm lẫn
 shop pip@25 dad@75 :: vi: Pip đi mua đồ, nhưng quên nói âm cuối.
 pip!happy :: vi: Pip nói: Con mua một cái ca...
@@ -136,7 +136,7 @@ Mũ của Meg màu gì? | *Đỏ | Xanh | Vàng
 Mũ rơi trúng ai? | *#chicken | #frog | #cat
 Trong mũ có gì? | *#egg | #red-apple | #mouse
 write: The hen sat in the hat. = Gà mái ngồi trong mũ.
-test: hum rot nun ; het rud
+test: hum rot nun ; het rud ; mep
 film: Cuộc đua ra tổ trứng
 farm meg@15 gus@15 hen@85 :: vi: Ai chạy tới chỗ gà mái trước nào?
 meg@15>50 gus@15>40 ~run :: Run, Meg, run! Run, Gus, run!
@@ -173,7 +173,7 @@ ask:
 Bố cần cái gì? | *#pen | #cooking | #chicken
 Pip nghe nhầm thành những gì? | *Cái chảo và con gà | Cái mũ và quả trứng | Con chó
 write: The pen is in the pan. = Cây bút ở trong cái chảo.
-test: peg mod tug rim ; hig ped
+test: peg mod tug rim ; hig ped ; tep
 film: Thám tử tai thính
 city pip@25 meg@70 :: vi: Có người nhờ thám tử Pip tìm một món đồ.
 meg!sad :: meg: I can not get to the... hut!
@@ -204,7 +204,7 @@ Xe buýt màu gì? | *Đỏ | Xanh | Tím
 Ai muốn chui vào túi cá? | *#cat | #frog | #dog
 Cuối cùng con cá ở đâu? | *Trong cái bình | Trong bụng mèo | Dưới biển
 write: Pat got on the big bus. = Pat lên chiếc xe buýt to.
-test: lap bid jut fig ; lob jid
+test: lap bid jut fig ; lob jid ; bef
 film: Bánh mì và mứt
 kitchen dad@30 jar@60,58 bread@75,58 :: Dad got a lot. Jam! A bun!
 bee@110,30>62,35!fly ~buzz :: vi: Ong bay vào. Ong cũng thích mứt!
@@ -234,7 +234,7 @@ Rex là con gì? | *#dog | #fox | #cat
 Mẹ chở Rex đi bằng gì? | *#delivery-truck | #bus | #bicycle
 Bác sĩ có gì trong hộp? | *Đồ ăn cho Rex | Một cái mũ | Một con cáo
 write: We can fix the van. = Chúng mình sửa được xe.
-test: wed vex zag yap ; wux yob
+test: wed vex zag yap ; wux yob ; vad
 film: Con cáo trong hộp
 forest wrapped-gift@50^1.5 pip@25 meg@75 :: vi: Một chiếc hộp nằm giữa rừng.
 wrapped-gift!shake ~rattle pip!shock :: pip: Is it a yak?
@@ -272,7 +272,7 @@ Bố muốn làm gì? | *Tắm | Ngủ | Ăn
 Có mấy con bọ trong bồn? | *Sáu | Hai | Mười
 Pip dùng gì để đưa bọ đi? | *Cái cốc | Cái mũ | Cái lưới
 write: The bugs sat in his cup. = Mấy con bọ ngồi trong cốc của bạn ấy.
-test: hums beds nets rods ; zabs lops
+test: hums beds nets rods ; zabs lops ; mups
 film: Đếm vịt
 pond mom@20 duck@50!pop :: vi: Mẹ đếm vịt trên hồ. Một con.
 baby-chick@60!pop baby-chick!hop ~pop :: vi: Hai con!
@@ -305,7 +305,7 @@ Mẹ và các bạn làm gì? | *Trộn bột làm bánh | Rửa bát | Đi ch�
 Ai làm rơi xúc xích vào chảo? | *Rex | Gus | Mẹ
 Bánh có ngon không? | *Ngon, ai cũng ăn | Dở, đổ đi | Cháy mất
 write: Mom has a big pan. = Mẹ có một cái chảo to.
-test: hem cob rig nab wag jot ; fep vun kib
+test: hem cob rig nab wag jot ; fep vun kib ; zeg
 film: Đêm nhạc nhà Pip
 stage pip@30 meg@50 gus@70 :: vi: Cả nhóm lập ban nhạc!
 drum@30,60 pip!hop ~drum :: pip: Tap, tap, tap!

@@ -22,7 +22,7 @@ en:Where was Pip? | *in the park | at the store | in the sea
 en:What did he see in the grass? | *a sharp fin | a fork | a star
 en:What was it? | *a kite | a shark | a car
 write: The car is in the dark park. = Chiếc xe ở trong công viên tối.
-test: harp torch scarf thorn ; darp vorn
+test: harp torch scarf thorn ; darp vorn ; zark
 film: Bãi đỗ xe của bò
 farm cow@30 automobile@110>70 ~honk :: man: Good! I can park my car in the barn.
 cow!shake ~moo :: cow: No car in my barn!
@@ -53,7 +53,7 @@ en:Where did the girl see the bird? | *in the dirt | in church | in a nest
 en:Who fixed the wing? | *the nurse | the girl | the king
 en:When did the bird fly off? | *on the third day | at night | on the first day
 write: The girl has a purple shirt. = Bạn gái có chiếc áo tím.
-test: stir twirl clerk birch ; blirt murb
+test: stir twirl clerk birch ; blirt murb ; merb
 film: Tiệm giặt áo
 shop pat@25 shirt@60,50 :: pat: This is my first purple shirt!
 shirt!shake ~splash :: pat: Turn, turn, turn! Get rid of the dirt!
@@ -83,7 +83,7 @@ en:Where was the thump? | *near the stairs | in the sea | on the farm
 en:What did the bear want? | *to fix his chair | to eat Pip | to get a pear
 en:How did Pip feel at first? | *full of fear | glad | mad
 write: The bear sat on the chair. = Con gấu ngồi lên ghế.
-test: flair spare gear dairy ; plair spear
+test: flair spare gear dairy ; plair spear ; glair
 film: Tiệm cắt tóc của Gus
 shop gus@25 chair@60 :: gus: Hair! Hair! I cut hair!
 pat@110>60 :: pat: Just a bit off my ear, please.
@@ -115,7 +115,7 @@ en:What was the toy? | *a robot | a car | a bear
 en:Why was the boy sad? | *The toy was noisy. | The toy was lost. | He had no coin.
 en:What did the boy get for the toy? | *oil | soil | corn
 write: The boy has a new toy. = Bạn trai có đồ chơi mới.
-test: hoist coil moist joint ; groib ploy
+test: hoist coil moist joint ; groib ploy ; foin
 film: Đồng xu may mắn
 beach pip@25 coin@50,80 :: pip: A coin! What a joy!
 pip@25>45 coin!hop ~ding pip!shock :: vi: Đồng xu tự nhảy đi mất!
@@ -148,7 +148,7 @@ en:Where did the cow go? | *to town | to the south | to the farm
 en:What did she want? | *a crown | a house | a cloud
 en:What made her horns shine? | *the rain and the sun | a lamp | the owl
 write: The brown cow is in town. = Con bò nâu ở trong phố.
-test: scout sprout growl snout ; droud plown
+test: scout sprout growl snout ; droud plown ; tround
 film: Tiếng la trong đám mây
 hill mouse-face@25 cloud@70,25 :: vi: Chuột nhỏ leo lên đồi và hét thật to.
 mouse-face!hop :: boy: How are you now?
@@ -180,7 +180,7 @@ en:When did Hawk see the straw? | *at dawn | at night | at noon
 en:What was the straw? | *hair | a nest | grass
 en:How did the farmer feel at the end? | *He was kind. | He was mad. | He was sad.
 write: I saw a hawk at dawn. = Mình thấy con diều hâu lúc bình minh.
-test: crawl sprawl thaw haunt ; plaw vaub
+test: crawl sprawl thaw haunt ; plaw vaub ; zawn
 film: Cuộc thi ngáp
 night cat@25 cat!sad ~yawn :: vi: Mèo ngáp một cái thật dài.
 dog@50 dog!hop ~yawn :: vi: Chó nhìn thấy, cũng ngáp theo.
@@ -251,7 +251,7 @@ en:Who baked the muffin? | *the robot | the tiger | the spider
 en:Who was the muffin for? | *the rabbit | the baby | the robot
 en:What did the tiger give the rabbit? | *his music box | a helmet | a paper hat
 write: The robot baked a muffin. = Người máy nướng bánh.
-test: velvet hotel unit tennis ; robbit ziben
+test: velvet hotel unit tennis ; robbit ziben ; vandip
 film: Robot học cười
 space robot@30 rabbit@70 :: robot: Hello. I am a robot. I do not laugh.
 rabbit!hop basket@50,70!pop ~pop :: girl: Put this basket on your head!
@@ -286,7 +286,7 @@ en:What did the turtle want? | *a purple apple | a bubble | a table
 en:Why did the apples fall? | *The rabbit ran into a table. | The turtle ate them. | It rained.
 en:What did the turtle do at the end? | *He shared his apple. | He ran home. | He hid.
 write: The little turtle ate an apple. = Chú rùa nhỏ ăn một quả táo.
-test: candle marble sturdy jungle ; bortle fimble
+test: candle marble sturdy jungle ; bortle fimble ; simble
 film: Bong bóng tím
 garden gus@25 bubbles@50,50 :: gus: Look at my little bubble!
 bubbles@50,50^1>50,50^2 ~magic gus!shock :: gus: It's bigger. It's a purple bubble!
@@ -322,7 +322,7 @@ en:Where was the monster? | *under the bed | in the river | on a mountain
 en:What was the monster afraid of? | *girls | the sun | pillows
 en:How big was the monster? | *as big as a pillow | as big as a house | as big as Dad
 write: The monster hid under my bed. = Quái vật trốn dưới gầm giường.
-test: mustard cartoon outside bedroom ; plamper zoncart
+test: mustard cartoon outside bedroom ; plamper zoncart ; bonter
 film: Siêu thị quái vật
 market ogre@25 ogre!hop :: vi: Quái vật nhỏ lần đầu đi siêu thị.
 ogre shopping-cart@45 :: boy: I need yellow jam, yellow socks, and a pillow!
@@ -429,7 +429,7 @@ en:What did Gus drum on? | *a table | a car | a chair
 en:What made the street gold? | *fireflies | fireworks | the sun
 en:What does the town do once a year? | *It turns its lights out. | It has a storm. | It eats corn.
 write: The storm went away and we danced. = Cơn bão qua đi và chúng mình nhảy múa.
-test: garlic thirsty powder oyster squirt airport ; glarp snoy crurb
+test: garlic thirsty powder oyster squirt airport ; glarp snoy crurb ; sploin
 film: Chuyến xe đêm
 street bus@20^1.8 pip@80 :: pip: Is this the bus to the stars?
 owl@20,35 owl!hop :: owl: First stop, the moon! Sit down, little sir!
