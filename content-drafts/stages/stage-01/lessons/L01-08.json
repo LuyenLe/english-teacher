@@ -2,7 +2,7 @@
   "lesson_id": "L01-08",
   "stage_id": "S01",
   "title": "Stage 01 review and exit check",
-  "order": 17,
+  "order": 21,
   "objectives": [
     {
       "objective_id": "L01-08.O1",
@@ -33,6 +33,11 @@
       "objective_id": "L01-08.O6",
       "text": "Write words and sentences from dictation, and a sentence of your own.",
       "x_text_vi": "Nghe và viết từ, câu; tự viết một câu."
+    },
+    {
+      "objective_id": "L01-08.O7",
+      "text": "Read a word you have not seen before.",
+      "x_text_vi": "Tự đọc được một từ chưa gặp bao giờ."
     }
   ],
   "x_title_vi": "Ôn tập và kiểm tra cuối Stage 01",
@@ -259,9 +264,115 @@
       }
     },
     {
+      "block_id": "BL-L01-08-12",
+      "type": "example",
+      "order": 5,
+      "body": "First join the vowel and the end. Then add the first sound. Read the word.",
+      "examples": [
+        "bat",
+        "rat",
+        "jet",
+        "let",
+        "bit",
+        "kit",
+        "hot",
+        "lot",
+        "cut",
+        "nut"
+      ],
+      "asset_refs": [
+        "AUD-WD-at",
+        "AUD-PH-b",
+        "AUD-PH-a",
+        "AUD-PH-t",
+        "AUD-PH-r",
+        "AUD-WD-bat",
+        "AUD-WD-rat",
+        "AUD-RM-et",
+        "AUD-PH-j",
+        "AUD-PH-e",
+        "AUD-PH-l",
+        "AUD-WD-jet",
+        "AUD-WD-let",
+        "AUD-WD-it",
+        "AUD-PH-i",
+        "AUD-PH-k",
+        "AUD-WD-bit",
+        "AUD-WD-kit",
+        "AUD-RM-ot",
+        "AUD-PH-h",
+        "AUD-PH-o",
+        "AUD-WD-hot",
+        "AUD-WD-lot",
+        "AUD-RM-ut",
+        "AUD-PH-u",
+        "AUD-PH-n",
+        "AUD-WD-cut",
+        "AUD-WD-nut"
+      ],
+      "metadata": {
+        "title": "Join: the end first, then the first sound",
+        "title_vi": "Đánh vần: ghép vần trước, rồi thêm âm đầu",
+        "x_phase": "worked_example",
+        "families": [
+          {
+            "text": "at",
+            "audio": "aud-wd-at",
+            "words": [
+              "bat",
+              "rat"
+            ]
+          },
+          {
+            "text": "et",
+            "audio": "aud-rm-et",
+            "words": [
+              "jet",
+              "let"
+            ]
+          },
+          {
+            "text": "it",
+            "audio": "aud-wd-it",
+            "words": [
+              "bit",
+              "kit"
+            ]
+          },
+          {
+            "text": "ot",
+            "audio": "aud-rm-ot",
+            "words": [
+              "hot",
+              "lot"
+            ]
+          },
+          {
+            "text": "ut",
+            "audio": "aud-rm-ut",
+            "words": [
+              "cut",
+              "nut"
+            ]
+          }
+        ],
+        "say": {
+          "text": "First join the vowel and the end. Then add the first sound. Read the word.",
+          "vi": "Ghép vần trước. Rồi thêm âm đầu. Đọc cả từ.",
+          "audio": "AUD-SY-842d084c77"
+        },
+        "play": [],
+        "view": "onset_rime",
+        "adult": {
+          "en": "Two steps: a, t, at. Then b, at, bat. Say the sounds, not the letter names. Then change only the first letter: the end stays the same.",
+          "vi": "Đánh vần hai bước: “a – t – at”, rồi “b – at – bat”. Đọc ÂM, không đọc tên chữ. Sau đó chỉ đổi chữ đầu, phần vần giữ nguyên."
+        }
+      }
+    },
+    {
       "block_id": "BL-L01-08-05",
       "type": "exercise",
-      "order": 5,
+      "order": 6,
       "body": "Try these together. Listen, look and say the sounds.",
       "examples": [],
       "asset_refs": [],
@@ -281,7 +392,7 @@
     {
       "block_id": "BL-L01-08-06",
       "type": "exercise",
-      "order": 6,
+      "order": 7,
       "body": "Now try these by yourself.",
       "examples": [],
       "asset_refs": [],
@@ -304,9 +415,97 @@
       }
     },
     {
+      "block_id": "BL-L01-08-13",
+      "type": "exercise",
+      "order": 8,
+      "body": "Read the word first. Then choose.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Read the word you see",
+        "title_vi": "Nhìn từ và đọc",
+        "x_phase": "independent",
+        "exercise_ids": [
+          "EX-L01-08-31",
+          "EX-L01-08-32"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L01-08-14",
+      "type": "example",
+      "order": 9,
+      "body": "Read each word by yourself. Then tap to check.",
+      "examples": [
+        "set",
+        "rip",
+        "gum",
+        "rod"
+      ],
+      "asset_refs": [
+        "AUD-WD-set",
+        "AUD-RM-et",
+        "AUD-PH-s",
+        "AUD-PH-e",
+        "AUD-PH-t",
+        "AUD-WD-rip",
+        "AUD-RM-ip",
+        "AUD-PH-r",
+        "AUD-PH-i",
+        "AUD-PH-p",
+        "AUD-WD-gum",
+        "AUD-RM-um",
+        "AUD-PH-g",
+        "AUD-PH-u",
+        "AUD-PH-m",
+        "AUD-WD-rod",
+        "AUD-RM-od",
+        "AUD-PH-o",
+        "AUD-PH-d"
+      ],
+      "metadata": {
+        "title": "Read new words by yourself",
+        "title_vi": "Tự đọc từ mới",
+        "x_phase": "reading",
+        "cards": [
+          {
+            "word": "set",
+            "rime": "et",
+            "rime_audio": "aud-rm-et"
+          },
+          {
+            "word": "rip",
+            "rime": "ip",
+            "rime_audio": "aud-rm-ip"
+          },
+          {
+            "word": "gum",
+            "rime": "um",
+            "rime_audio": "aud-rm-um"
+          },
+          {
+            "word": "rod",
+            "rime": "od",
+            "rime_audio": "aud-rm-od"
+          }
+        ],
+        "say": {
+          "text": "Read each word by yourself. Then tap to check.",
+          "vi": "Con tự đọc từng từ. Rồi chạm để nghe kiểm tra.",
+          "audio": "AUD-SY-5c029df05c"
+        },
+        "play": [],
+        "view": "read_cards",
+        "adult": {
+          "en": "These words are new. Wait: count to five in your head before you help. If the word is hard, open “Help me join” and let the learner read it again.",
+          "vi": "Đây là những từ con chưa gặp. Hãy chờ: đếm thầm đến năm rồi mới giúp. Nếu khó, bấm “Giúp con ghép” rồi để con tự đọc lại cả từ."
+        }
+      }
+    },
+    {
       "block_id": "BL-L01-08-07",
       "type": "example",
-      "order": 7,
+      "order": 10,
       "body": "Read the passage aloud, then check the words you found hard.",
       "examples": [
         "Jim and Dad got on the bus. The bus was big and red. Jim had a bag. A ham bun was in the bag. Dad had a nap. A man and his pup sat on the bus. The pup ran to the bag. The pup got the bun! Jim was sad. The man had a jam bun. Jim had a bit, and the pup had a bit."
@@ -379,7 +578,7 @@
     {
       "block_id": "BL-L01-08-08",
       "type": "exercise",
-      "order": 8,
+      "order": 11,
       "body": "Read, then answer.",
       "examples": [],
       "asset_refs": [],
@@ -396,7 +595,7 @@
     {
       "block_id": "BL-L01-08-09",
       "type": "exercise",
-      "order": 9,
+      "order": 12,
       "body": "Listen, then write.",
       "examples": [],
       "asset_refs": [],
@@ -414,7 +613,7 @@
     {
       "block_id": "BL-L01-08-10",
       "type": "exercise",
-      "order": 10,
+      "order": 13,
       "body": "Eight questions. Show what you know.",
       "examples": [],
       "asset_refs": [],
@@ -435,9 +634,25 @@
       }
     },
     {
+      "block_id": "BL-L01-08-15",
+      "type": "exercise",
+      "order": 14,
+      "body": "One word to read by yourself.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Read a new word",
+        "title_vi": "Đọc một từ mới",
+        "x_phase": "assessment",
+        "exercise_ids": [
+          "EX-L01-08-33"
+        ]
+      }
+    },
+    {
       "block_id": "BL-L01-08-11",
       "type": "summary",
-      "order": 11,
+      "order": 15,
       "body": "You can read and spell words with all the single letters, read tricky words, and read a story. Next, in Stage 02: two letters that make one sound.",
       "examples": [],
       "asset_refs": [],
@@ -472,16 +687,17 @@
       "EX-L01-08-27",
       "EX-L01-08-28",
       "EX-L01-08-29",
-      "EX-L01-08-30"
+      "EX-L01-08-30",
+      "EX-L01-08-33"
     ],
-    "pass": "6 of 8",
+    "pass": "7 of 9",
     "status": "PROPOSAL - mastery thresholds are an open PO decision"
   },
   "x_remediation_recommendation": "Vowels mixed up: repeat 'Five vowels in the middle' and build pan, pen, pin with letter cards. Spelling: go back to the lesson where the missing letter was taught. Tricky words: practise the missed ones only.",
   "x_known_gaps": [
     "Reading speed is not measured: the app has no timer for children and no approved speed target. The adult can listen to the story a second time.",
     "The exit check is a sample (8 questions), not a test of every Stage 01 code.",
-    "Missing files: 7 audio, 1 image.",
+    "Missing files: 0 audio, 1 image.",
     "0 of 23 listening exercises need an adult to read aloud because the sound file is missing.",
     "Every sound file that exists is a DRAFT machine voice; no person has listened to and approved it."
   ],
@@ -560,6 +776,9 @@
     "EX-L01-08-27",
     "EX-L01-08-28",
     "EX-L01-08-29",
-    "EX-L01-08-30"
+    "EX-L01-08-30",
+    "EX-L01-08-31",
+    "EX-L01-08-32",
+    "EX-L01-08-33"
   ]
 }

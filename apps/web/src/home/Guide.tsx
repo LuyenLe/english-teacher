@@ -8,6 +8,19 @@ const text: Record<Locale, { title: string; lead: string; parts: Part[] }> = {
     title: "Dành cho người lớn đi kèm",
     lead: "Con nghe và đọc bằng tiếng Anh. Lời tiếng Việt trên màn hình là để anh chị hiểu bài đang yêu cầu gì.",
     parts: [
+      ["Con học đọc theo đường nào", [
+        "Bước 1: đọc tên 26 chữ cái, mỗi lần ba hoặc bốn chữ.",
+        "Bước 2: học ÂM của chữ. Tên chữ để gọi, âm để đọc từ.",
+        "Bước 3: đánh vần. Ghép phần vần trước: a, t, at. Rồi thêm âm đầu: s, at, sat. Giống cách đánh vần tiếng Việt, nhưng dùng âm tiếng Anh.",
+        "Bước 4: đổi chữ đầu, giữ nguyên vần: sat, pat. Con nhận ra cả nhóm từ.",
+        "Bước 5: tự đọc từ chưa gặp bao giờ, rồi mới nghe để kiểm tra. Sau đó đọc câu và đoạn ngắn.",
+      ]],
+      ["Học bao lâu thì vừa", [
+        "Con nhỏ nên học ngắn và đều: khoảng 8 đến 10 phút mỗi lần, ngày nào cũng được. Ở trang đầu, anh chị chọn tuổi để ứng dụng mời con nghỉ đúng lúc.",
+        "“Ôn nhanh hôm nay” đưa lại vài câu cũ, câu lâu chưa gặp thì lên trước. Gặp lại cách ngày giúp nhớ lâu hơn học dồn.",
+        "Hãy khen việc con vừa làm được: “Con tự ghép được từ sat rồi”. Ứng dụng không thưởng điểm hay quà, để con thích đọc vì đọc được.",
+        "Cho con đọc to và viết tay ngay sau khi học chữ mới. Khi con mệt thì dừng, chỗ học vẫn được giữ.",
+      ]],
       ["Một bài học đi như thế nào", [
         "Ôn bài cũ, học điều mới, làm cùng, tự làm, viết, rồi kiểm tra. Từ Stage 01 có thêm bài đọc.",
         "Con có thể nghỉ bất cứ lúc nào. Lần sau mở lại, bài học tiếp ở đúng bước đang dở.",
@@ -37,6 +50,19 @@ const text: Record<Locale, { title: string; lead: string; parts: Part[] }> = {
     title: "For the adult who helps",
     lead: "The learner hears and reads English. The other lines on the screen tell you what the lesson asks for.",
     parts: [
+      ["How the learner gets to reading", [
+        "Step 1: the names of the 26 letters, three or four at a time.",
+        "Step 2: the SOUND of each letter. Names are for talking about letters, sounds are for reading.",
+        "Step 3: joining. The end of the word first: a, t, at. Then the first sound: s, at, sat.",
+        "Step 4: change the first letter and keep the end: sat, pat. A whole group of words opens up.",
+        "Step 5: read a word nobody has read aloud before, then listen to check. After that come sentences and short texts.",
+      ]],
+      ["How long is enough", [
+        "Short and regular works best for young learners: about 8 to 10 minutes at a time. Choose the age on the first page and the app offers a rest at a good moment.",
+        "“Quick review” brings back a few old exercises, the longest rested first. Meeting them again on another day helps more than doing them all at once.",
+        "Praise what was done: “You joined the word sat by yourself.” There are no points or prizes, so that reading itself is the reward.",
+        "Let the learner say letters aloud and write them by hand right after learning them. When the learner is tired, stop: the place is kept.",
+      ]],
       ["How a lesson goes", [
         "Warm-up, something new, practice together, practice alone, writing, then a check. From Stage 01 there is also a text to read.",
         "The learner can stop at any time. The lesson opens again at the same step.",

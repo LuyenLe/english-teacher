@@ -74,6 +74,10 @@
         }
       ],
       "x_authored_lesson_ids": [
+        "L00-11",
+        "L00-12",
+        "L00-13",
+        "L00-14",
         "L00-01",
         "L00-02",
         "L00-03",
@@ -84,7 +88,7 @@
         "L00-09",
         "L00-10"
       ],
-      "x_planned_lesson_count": 10,
+      "x_planned_lesson_count": 14,
       "x_approval": {
         "state": "DRAFT",
         "approved_by": null,

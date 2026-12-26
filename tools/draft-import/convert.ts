@@ -71,11 +71,12 @@ function readAloud(assets: Raw[], lessons: Raw[]) {
     } else {
       const what: Record<string, [string, string]> = {
         word: ["Say the word", "Đọc từ"], letter_name: ["Say the NAME of the letter", "Đọc TÊN chữ cái"],
+        rime: ["Say as one piece, do not spell it", "Đọc liền một hơi phần vần, không đánh vần từng chữ"],
         sentence: ["Read the sentence", "Đọc câu"], passage_narration: ["Read the text", "Đọc đoạn"],
       };
       const w = what[a.x_kind];
       if (!w) throw new Error(`no adult line for ${a.asset_id} (${a.x_kind})`);
-      const text = a.x_kind === "word" || a.x_kind === "letter_name" ? a.target : /"([\s\S]+)"/.exec(a.x_script_or_description)![1];
+      const text = ["word", "letter_name", "rime"].includes(a.x_kind) ? a.target : /"([\s\S]+)"/.exec(a.x_script_or_description)![1];
       out[lc(a.asset_id)] = { en: `${w[0]}: “${text}”`, vi: `${w[1]}: “${text}”` };
     }
   }
@@ -180,7 +181,7 @@ export function convert(src: ReturnType<typeof readSource>) {
   }
   report.exercises = exercises.length;
 
-  const lessons = src.lessons.map((l) => {
+  const lessons = [...src.lessons].sort((a, b) => a.order - b.order).map((l) => {
     const blocks: Raw[] = [];
     for (const b of [...l.blocks].sort((a: Raw, c: Raw) => a.order - c.order)) {
       const type = BLOCK_TYPE[b.type];

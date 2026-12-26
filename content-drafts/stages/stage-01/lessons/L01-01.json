@@ -2,7 +2,7 @@
   "lesson_id": "L01-01",
   "stage_id": "S01",
   "title": "First sounds: s, a, t, p",
-  "order": 10,
+  "order": 14,
   "objectives": [
     {
       "objective_id": "L01-01.O1",
@@ -28,6 +28,11 @@
       "objective_id": "L01-01.O5",
       "text": "Form the letters s, a, t and p.",
       "x_text_vi": "Viết đúng nét các chữ s, a, t và p."
+    },
+    {
+      "objective_id": "L01-01.O6",
+      "text": "Read a word you have not seen before.",
+      "x_text_vi": "Tự đọc được một từ chưa gặp bao giờ."
     }
   ],
   "x_title_vi": "Những âm đầu tiên: s, a, t, p",
@@ -75,9 +80,62 @@
       }
     },
     {
-      "block_id": "BL-L01-01-03",
+      "block_id": "BL-L01-01-18",
       "type": "explanation",
       "order": 3,
+      "body": "Every letter has a name and a sound. We use the sounds to read words.",
+      "examples": [
+        "s",
+        "a",
+        "t",
+        "p"
+      ],
+      "asset_refs": [
+        "AUD-LN-s",
+        "AUD-PH-s",
+        "AUD-LN-a",
+        "AUD-PH-a",
+        "AUD-LN-t",
+        "AUD-PH-t",
+        "AUD-LN-p",
+        "AUD-PH-p"
+      ],
+      "metadata": {
+        "title": "A name and a sound",
+        "title_vi": "Tên chữ và âm của chữ",
+        "x_phase": "teach",
+        "letters": [
+          "s",
+          "a",
+          "t",
+          "p"
+        ],
+        "say": {
+          "text": "Every letter has a name and a sound. We use the sounds to read words.",
+          "vi": "Mỗi chữ có tên và có âm. Khi đọc từ, ta dùng âm.",
+          "audio": "AUD-SY-76e92fd852"
+        },
+        "play": [
+          "AUD-LN-s",
+          "AUD-PH-s",
+          "AUD-LN-a",
+          "AUD-PH-a",
+          "AUD-LN-t",
+          "AUD-PH-t",
+          "AUD-LN-p",
+          "AUD-PH-p"
+        ],
+        "view": "name_sound",
+        "adult": {
+          "en": "The name is for talking about the letter. The sound is for reading. When the learner reads a word, help with the sounds, never with the names.",
+          "vi": "Tên chữ dùng để gọi chữ đó. Âm dùng để đọc từ. Khi con đọc một từ, hãy nhắc bằng ÂM, không nhắc bằng tên chữ."
+        }
+      }
+    },
+    {
+      "block_id": "BL-L01-01-03",
+      "type": "explanation",
+      "order": 4,
       "body": "The letter s makes this sound. Listen. You can hear it in the word sat.",
       "examples": [
         "sat"
@@ -115,7 +173,7 @@
     {
       "block_id": "BL-L01-01-04",
       "type": "explanation",
-      "order": 4,
+      "order": 5,
       "body": "The letter a makes this sound. Listen. You can hear it in the word at.",
       "examples": [
         "at"
@@ -153,7 +211,7 @@
     {
       "block_id": "BL-L01-01-05",
       "type": "explanation",
-      "order": 5,
+      "order": 6,
       "body": "The letter t makes this sound. Listen. You can hear it in the word tap.",
       "examples": [
         "tap"
@@ -191,7 +249,7 @@
     {
       "block_id": "BL-L01-01-06",
       "type": "explanation",
-      "order": 6,
+      "order": 7,
       "body": "The letter p makes this sound. Listen. You can hear it in the word pat.",
       "examples": [
         "pat"
@@ -229,7 +287,7 @@
     {
       "block_id": "BL-L01-01-07",
       "type": "image",
-      "order": 7,
+      "order": 8,
       "body": "Say the cue while you write. Cues: s: Start on the right near the top. Curve to the left, slant down through the middle, curve to the right at the bottom, and finish by curling back to the left. / a: Start just below the top on the right. Go round to the left and down in a circle (anticlockwise) until it closes. Then draw a straight line down the right side. / t: Start at the top. Draw a straight line down. Lift your pencil. Draw a short line across. / p: Start just below the top. Draw a straight line down past the line. Go back up to the top of the line, make a round bump to the right and back to the line.",
       "examples": [],
       "asset_refs": [
@@ -264,7 +322,7 @@
     {
       "block_id": "BL-L01-01-08",
       "type": "audio",
-      "order": 8,
+      "order": 9,
       "body": "Listen to the sounds one by one. Then listen to the whole word.",
       "examples": [
         "at",
@@ -304,7 +362,7 @@
     {
       "block_id": "BL-L01-01-09",
       "type": "example",
-      "order": 9,
+      "order": 10,
       "body": "Touch each letter and say its sound. Then slide the sounds together and say the word.",
       "examples": [
         "a - t  ->  at",
@@ -373,9 +431,67 @@
       }
     },
     {
+      "block_id": "BL-L01-01-17",
+      "type": "example",
+      "order": 11,
+      "body": "First join the vowel and the end. Then add the first sound. Read the word.",
+      "examples": [
+        "sat",
+        "pat",
+        "tap",
+        "sap"
+      ],
+      "asset_refs": [
+        "AUD-WD-at",
+        "AUD-PH-s",
+        "AUD-PH-a",
+        "AUD-PH-t",
+        "AUD-PH-p",
+        "AUD-WD-sat",
+        "AUD-WD-pat",
+        "AUD-RM-ap",
+        "AUD-WD-tap",
+        "AUD-WD-sap"
+      ],
+      "metadata": {
+        "title": "Join: the end first, then the first sound",
+        "title_vi": "Đánh vần: ghép vần trước, rồi thêm âm đầu",
+        "x_phase": "worked_example",
+        "families": [
+          {
+            "text": "at",
+            "audio": "aud-wd-at",
+            "words": [
+              "sat",
+              "pat"
+            ]
+          },
+          {
+            "text": "ap",
+            "audio": "aud-rm-ap",
+            "words": [
+              "tap",
+              "sap"
+            ]
+          }
+        ],
+        "say": {
+          "text": "First join the vowel and the end. Then add the first sound. Read the word.",
+          "vi": "Ghép vần trước. Rồi thêm âm đầu. Đọc cả từ.",
+          "audio": "AUD-SY-842d084c77"
+        },
+        "play": [],
+        "view": "onset_rime",
+        "adult": {
+          "en": "Two steps: a, t, at. Then s, at, sat. Say the sounds, not the letter names. Then change only the first letter: the end stays the same.",
+          "vi": "Đánh vần hai bước: “a – t – at”, rồi “s – at – sat”. Đọc ÂM, không đọc tên chữ. Sau đó chỉ đổi chữ đầu, phần vần giữ nguyên."
+        }
+      }
+    },
+    {
       "block_id": "BL-L01-01-10",
       "type": "exercise",
-      "order": 10,
+      "order": 12,
       "body": "Try these together. Listen, look and say the sounds.",
       "examples": [],
       "asset_refs": [],
@@ -397,7 +513,7 @@
     {
       "block_id": "BL-L01-01-11",
       "type": "exercise",
-      "order": 11,
+      "order": 13,
       "body": "Now try these by yourself.",
       "examples": [],
       "asset_refs": [],
@@ -417,9 +533,81 @@
       }
     },
     {
+      "block_id": "BL-L01-01-19",
+      "type": "exercise",
+      "order": 14,
+      "body": "Read the word first. Then choose.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Read the word you see",
+        "title_vi": "Nhìn từ và đọc",
+        "x_phase": "independent",
+        "exercise_ids": [
+          "EX-L01-01-25",
+          "EX-L01-01-26"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L01-01-20",
+      "type": "example",
+      "order": 15,
+      "body": "Read each word by yourself. Then tap to check.",
+      "examples": [
+        "sat",
+        "tap",
+        "pat"
+      ],
+      "asset_refs": [
+        "AUD-WD-sat",
+        "AUD-WD-at",
+        "AUD-PH-s",
+        "AUD-PH-a",
+        "AUD-PH-t",
+        "AUD-WD-tap",
+        "AUD-RM-ap",
+        "AUD-PH-p",
+        "AUD-WD-pat"
+      ],
+      "metadata": {
+        "title": "Read words by yourself",
+        "title_vi": "Tự đọc từ",
+        "x_phase": "reading",
+        "cards": [
+          {
+            "word": "sat",
+            "rime": "at",
+            "rime_audio": "aud-wd-at"
+          },
+          {
+            "word": "tap",
+            "rime": "ap",
+            "rime_audio": "aud-rm-ap"
+          },
+          {
+            "word": "pat",
+            "rime": "at",
+            "rime_audio": "aud-wd-at"
+          }
+        ],
+        "say": {
+          "text": "Read each word by yourself. Then tap to check.",
+          "vi": "Con tự đọc từng từ. Rồi chạm để nghe kiểm tra.",
+          "audio": "AUD-SY-5c029df05c"
+        },
+        "play": [],
+        "view": "read_cards",
+        "adult": {
+          "en": "Now without help. Wait: count to five in your head before you help. If the word is hard, open “Help me join” and let the learner read it again.",
+          "vi": "Bây giờ con đọc không có trợ giúp. Hãy chờ: đếm thầm đến năm rồi mới giúp. Nếu khó, bấm “Giúp con ghép” rồi để con tự đọc lại cả từ."
+        }
+      }
+    },
+    {
       "block_id": "BL-L01-01-12",
       "type": "example",
-      "order": 12,
+      "order": 16,
       "body": "Read the passage aloud, then check the words you found hard.",
       "examples": [
         "Pat sat."
@@ -475,7 +663,7 @@
     {
       "block_id": "BL-L01-01-13",
       "type": "exercise",
-      "order": 13,
+      "order": 17,
       "body": "Read the sentence and answer.",
       "examples": [],
       "asset_refs": [],
@@ -491,7 +679,7 @@
     {
       "block_id": "BL-L01-01-14",
       "type": "exercise",
-      "order": 14,
+      "order": 18,
       "body": "Listen, then write.",
       "examples": [],
       "asset_refs": [],
@@ -508,7 +696,7 @@
     {
       "block_id": "BL-L01-01-15",
       "type": "exercise",
-      "order": 15,
+      "order": 19,
       "body": "Five questions. Show what you know.",
       "examples": [],
       "asset_refs": [],
@@ -526,9 +714,25 @@
       }
     },
     {
+      "block_id": "BL-L01-01-21",
+      "type": "exercise",
+      "order": 20,
+      "body": "One word to read by yourself.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Read one more word",
+        "title_vi": "Đọc thêm một từ",
+        "x_phase": "assessment",
+        "exercise_ids": [
+          "EX-L01-01-27"
+        ]
+      }
+    },
+    {
       "block_id": "BL-L01-01-16",
       "type": "summary",
-      "order": 16,
+      "order": 21,
       "body": "You know s, a, t, p and can read and spell at, sat, pat, tap, sap. Next: i, n, m, d.",
       "examples": [],
       "asset_refs": [],
@@ -560,9 +764,10 @@
       "EX-L01-01-21",
       "EX-L01-01-22",
       "EX-L01-01-23",
-      "EX-L01-01-24"
+      "EX-L01-01-24",
+      "EX-L01-01-27"
     ],
-    "pass": "4 of 5",
+    "pass": "5 of 6",
     "status": "PROPOSAL - mastery thresholds are an open PO decision"
   },
   "x_remediation_recommendation": "Wrong on sound-letter items: repeat the explanation blocks and the guided listening items. Wrong on blending: repeat the worked example with letter tiles.",
@@ -607,6 +812,9 @@
     "EX-L01-01-21",
     "EX-L01-01-22",
     "EX-L01-01-23",
-    "EX-L01-01-24"
+    "EX-L01-01-24",
+    "EX-L01-01-25",
+    "EX-L01-01-26",
+    "EX-L01-01-27"
   ]
 }

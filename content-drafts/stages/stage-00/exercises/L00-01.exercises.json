@@ -1098,6 +1098,160 @@
           "big."
         ]
       ]
+    },
+    {
+      "exercise_id": "EX-L00-01-13",
+      "type": "listen_and_select",
+      "prompt": "Which letter is it?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "a"
+        },
+        {
+          "id": "o2",
+          "text": "e"
+        },
+        {
+          "id": "o3",
+          "text": "i"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o2",
+      "feedback": {
+        "correct": "Yes! This is the letter e.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "This is the letter e.",
+        "hint": "Look at the shape of each letter."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "alphabet.letter_names"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L00-01",
+      "x_phase": "review",
+      "x_objective_ids": [
+        "L00-01.O4"
+      ],
+      "x_instructions": "Listen. Tap the letter you hear.",
+      "x_say": "Listen. Tap the letter you hear.",
+      "x_say_vi": "Nghe tên chữ rồi chạm vào chữ đó.",
+      "x_hint_vi": "Nhìn hình dáng từng chữ.",
+      "x_explanation_vi": "Đây là chữ e.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-678073eeae",
+        "stimulus": [
+          "AUD-LN-e"
+        ],
+        "explanation": "AUD-SY-82eeff6d08",
+        "hint": "AUD-SY-f6b25cefd3"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L00-01",
+        "texts": []
+      },
+      "x_asset_refs": [
+        "AUD-LN-e"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L00-11",
+        "block_id": "BL-L00-11-04",
+        "note": ""
+      }
+    },
+    {
+      "exercise_id": "EX-L00-01-14",
+      "type": "listen_and_select",
+      "prompt": "Which letter is it?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "u"
+        },
+        {
+          "id": "o2",
+          "text": "w"
+        },
+        {
+          "id": "o3",
+          "text": "v"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o2",
+      "feedback": {
+        "correct": "Yes! This is the letter w.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "This is the letter w.",
+        "hint": "Look at the shape of each letter."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "alphabet.letter_names"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L00-01",
+      "x_phase": "review",
+      "x_objective_ids": [
+        "L00-01.O4"
+      ],
+      "x_instructions": "Listen. Tap the letter you hear.",
+      "x_say": "Listen. Tap the letter you hear.",
+      "x_say_vi": "Nghe tên chữ rồi chạm vào chữ đó.",
+      "x_hint_vi": "Nhìn hình dáng từng chữ.",
+      "x_explanation_vi": "Đây là chữ w.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-678073eeae",
+        "stimulus": [
+          "AUD-LN-w"
+        ],
+        "explanation": "AUD-SY-2da26ba2c1",
+        "hint": "AUD-SY-f6b25cefd3"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L00-01",
+        "texts": []
+      },
+      "x_asset_refs": [
+        "AUD-LN-w"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L00-14",
+        "block_id": "BL-L00-14-03",
+        "note": ""
+      }
     }
   ]
 }

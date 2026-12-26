@@ -2,7 +2,7 @@
   "lesson_id": "L02-01",
   "stage_id": "S02",
   "title": "Two letters, one sound: sh and ch",
-  "order": 18,
+  "order": 22,
   "objectives": [
     {
       "objective_id": "L02-01.O1",
@@ -33,6 +33,11 @@
       "objective_id": "L02-01.O6",
       "text": "Write words with sh and ch and a dictated sentence.",
       "x_text_vi": "Viết từ có sh, ch và nghe viết một câu."
+    },
+    {
+      "objective_id": "L02-01.O7",
+      "text": "Read a word you have not seen before.",
+      "x_text_vi": "Tự đọc được một từ chưa gặp bao giờ."
     }
   ],
   "x_title_vi": "Hai chữ, một âm: sh và ch",
@@ -372,9 +377,97 @@
       }
     },
     {
+      "block_id": "BL-L02-01-16",
+      "type": "example",
+      "order": 9,
+      "body": "First join the vowel and the end. Then add the first sound. Read the word.",
+      "examples": [
+        "ship",
+        "chip",
+        "shop",
+        "chop",
+        "fish",
+        "dish",
+        "shin",
+        "chin"
+      ],
+      "asset_refs": [
+        "AUD-RM-ip",
+        "AUD-PH-sh",
+        "AUD-PH-i",
+        "AUD-PH-p",
+        "AUD-PH-ch",
+        "AUD-WD-ship",
+        "AUD-WD-chip",
+        "AUD-RM-op",
+        "AUD-PH-o",
+        "AUD-WD-shop",
+        "AUD-WD-chop",
+        "AUD-RM-ish",
+        "AUD-PH-f",
+        "AUD-PH-d",
+        "AUD-WD-fish",
+        "AUD-WD-dish",
+        "AUD-WD-in",
+        "AUD-PH-n",
+        "AUD-WD-shin",
+        "AUD-WD-chin"
+      ],
+      "metadata": {
+        "title": "Join: the end first, then the first sound",
+        "title_vi": "Đánh vần: ghép vần trước, rồi thêm âm đầu",
+        "x_phase": "worked_example",
+        "families": [
+          {
+            "text": "ip",
+            "audio": "aud-rm-ip",
+            "words": [
+              "ship",
+              "chip"
+            ]
+          },
+          {
+            "text": "op",
+            "audio": "aud-rm-op",
+            "words": [
+              "shop",
+              "chop"
+            ]
+          },
+          {
+            "text": "ish",
+            "audio": "aud-rm-ish",
+            "words": [
+              "fish",
+              "dish"
+            ]
+          },
+          {
+            "text": "in",
+            "audio": "aud-wd-in",
+            "words": [
+              "shin",
+              "chin"
+            ]
+          }
+        ],
+        "say": {
+          "text": "First join the vowel and the end. Then add the first sound. Read the word.",
+          "vi": "Ghép vần trước. Rồi thêm âm đầu. Đọc cả từ.",
+          "audio": "AUD-SY-842d084c77"
+        },
+        "play": [],
+        "view": "onset_rime",
+        "adult": {
+          "en": "Two steps: i, p, ip. Then sh, ip, ship. Say the sounds, not the letter names. Then change only the first letter: the end stays the same.",
+          "vi": "Đánh vần hai bước: “i – p – ip”, rồi “sh – ip – ship”. Đọc ÂM, không đọc tên chữ. Sau đó chỉ đổi chữ đầu, phần vần giữ nguyên."
+        }
+      }
+    },
+    {
       "block_id": "BL-L02-01-09",
       "type": "exercise",
-      "order": 9,
+      "order": 10,
       "body": "Try these together. Listen, look and say the sounds.",
       "examples": [],
       "asset_refs": [],
@@ -397,7 +490,7 @@
     {
       "block_id": "BL-L02-01-10",
       "type": "exercise",
-      "order": 10,
+      "order": 11,
       "body": "Now try these by yourself.",
       "examples": [],
       "asset_refs": [],
@@ -420,9 +513,86 @@
       }
     },
     {
+      "block_id": "BL-L02-01-17",
+      "type": "exercise",
+      "order": 12,
+      "body": "Read the word first. Then choose.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Read the word you see",
+        "title_vi": "Nhìn từ và đọc",
+        "x_phase": "independent",
+        "exercise_ids": [
+          "EX-L02-01-29",
+          "EX-L02-01-30"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L02-01-18",
+      "type": "example",
+      "order": 13,
+      "body": "Read each word by yourself. Then tap to check.",
+      "examples": [
+        "shot",
+        "cash",
+        "rich"
+      ],
+      "asset_refs": [
+        "AUD-WD-shot",
+        "AUD-RM-ot",
+        "AUD-PH-sh",
+        "AUD-PH-o",
+        "AUD-PH-t",
+        "AUD-WD-cash",
+        "AUD-RM-ash",
+        "AUD-PH-k",
+        "AUD-PH-a",
+        "AUD-WD-rich",
+        "AUD-RM-ich",
+        "AUD-PH-r",
+        "AUD-PH-i",
+        "AUD-PH-ch"
+      ],
+      "metadata": {
+        "title": "Read new words by yourself",
+        "title_vi": "Tự đọc từ mới",
+        "x_phase": "reading",
+        "cards": [
+          {
+            "word": "shot",
+            "rime": "ot",
+            "rime_audio": "aud-rm-ot"
+          },
+          {
+            "word": "cash",
+            "rime": "ash",
+            "rime_audio": "aud-rm-ash"
+          },
+          {
+            "word": "rich",
+            "rime": "ich",
+            "rime_audio": "aud-rm-ich"
+          }
+        ],
+        "say": {
+          "text": "Read each word by yourself. Then tap to check.",
+          "vi": "Con tự đọc từng từ. Rồi chạm để nghe kiểm tra.",
+          "audio": "AUD-SY-5c029df05c"
+        },
+        "play": [],
+        "view": "read_cards",
+        "adult": {
+          "en": "These words are new. Wait: count to five in your head before you help. If the word is hard, open “Help me join” and let the learner read it again.",
+          "vi": "Đây là những từ con chưa gặp. Hãy chờ: đếm thầm đến năm rồi mới giúp. Nếu khó, bấm “Giúp con ghép” rồi để con tự đọc lại cả từ."
+        }
+      }
+    },
+    {
       "block_id": "BL-L02-01-11",
       "type": "example",
-      "order": 11,
+      "order": 14,
       "body": "Read the passage aloud, then check the words you found hard.",
       "examples": [
         "Chad and Mom go to the shop. Chad got a pet fish. Mom got a big dish. She got the fish in the dish. Mom and Chad got in the van. Chad and Mom had a chat."
@@ -494,7 +664,7 @@
     {
       "block_id": "BL-L02-01-12",
       "type": "exercise",
-      "order": 12,
+      "order": 15,
       "body": "Read, then answer.",
       "examples": [],
       "asset_refs": [],
@@ -510,7 +680,7 @@
     {
       "block_id": "BL-L02-01-13",
       "type": "exercise",
-      "order": 13,
+      "order": 16,
       "body": "Listen, then write.",
       "examples": [],
       "asset_refs": [],
@@ -527,7 +697,7 @@
     {
       "block_id": "BL-L02-01-14",
       "type": "exercise",
-      "order": 14,
+      "order": 17,
       "body": "Five questions. Show what you know.",
       "examples": [],
       "asset_refs": [],
@@ -545,9 +715,25 @@
       }
     },
     {
+      "block_id": "BL-L02-01-19",
+      "type": "exercise",
+      "order": 18,
+      "body": "One word to read by yourself.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Read a new word",
+        "title_vi": "Đọc một từ mới",
+        "x_phase": "assessment",
+        "exercise_ids": [
+          "EX-L02-01-31"
+        ]
+      }
+    },
+    {
       "block_id": "BL-L02-01-15",
       "type": "summary",
-      "order": 15,
+      "order": 19,
       "body": "sh and ch are digraphs: two letters, one sound. You read a story and wrote a sentence. Next: ck, ff, ll, ss, zz.",
       "examples": [],
       "asset_refs": [],
@@ -579,16 +765,17 @@
       "EX-L02-01-25",
       "EX-L02-01-26",
       "EX-L02-01-27",
-      "EX-L02-01-28"
+      "EX-L02-01-28",
+      "EX-L02-01-31"
     ],
-    "pass": "4 of 5",
+    "pass": "5 of 6",
     "status": "PROPOSAL - mastery thresholds are an open PO decision"
   },
   "x_remediation_recommendation": "Wrong on sh vs ch: replay both new-code blocks and mouth images (sh: lips forward, air flows; ch: starts with a stop). Wrong on counting sounds: repeat the digraph explanation with tiles.",
   "x_known_gaps": [
     "Only sh and ch of the Stage 02 digraphs are taught here; th, qu, ng, nk and consonant blends are not authored.",
-    "Missing files: 7 audio, 3 image.",
-    "5 of 22 listening exercises need an adult to read aloud because the sound file is missing.",
+    "Missing files: 0 audio, 3 image.",
+    "0 of 22 listening exercises need an adult to read aloud because the sound file is missing.",
     "Every sound file that exists is a DRAFT machine voice; no person has listened to and approved it."
   ],
   "x_gpc_scope": {
@@ -669,6 +856,9 @@
     "EX-L02-01-25",
     "EX-L02-01-26",
     "EX-L02-01-27",
-    "EX-L02-01-28"
+    "EX-L02-01-28",
+    "EX-L02-01-29",
+    "EX-L02-01-30",
+    "EX-L02-01-31"
   ]
 }

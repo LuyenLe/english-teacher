@@ -2,7 +2,7 @@
   "lesson_id": "L02-02",
   "stage_id": "S02",
   "title": "Double letters at the end: ck, ff, ll, ss, zz",
-  "order": 19,
+  "order": 23,
   "objectives": [
     {
       "objective_id": "L02-02.O1",
@@ -28,6 +28,11 @@
       "objective_id": "L02-02.O5",
       "text": "Write words with these endings and a dictated sentence.",
       "x_text_vi": "Viết từ có các đuôi này và nghe viết một câu."
+    },
+    {
+      "objective_id": "L02-02.O6",
+      "text": "Read a word you have not seen before.",
+      "x_text_vi": "Tự đọc được một từ chưa gặp bao giờ."
     }
   ],
   "x_title_vi": "Hai chữ ở cuối từ: ck, ff, ll, ss, zz",
@@ -483,9 +488,101 @@
       }
     },
     {
+      "block_id": "BL-L02-02-18",
+      "type": "example",
+      "order": 11,
+      "body": "First join the vowel and the end. Then add the first sound. Read the word.",
+      "examples": [
+        "back",
+        "pack",
+        "rock",
+        "sock",
+        "bell",
+        "tell",
+        "duck",
+        "luck"
+      ],
+      "asset_refs": [
+        "AUD-RM-ack",
+        "AUD-PH-b",
+        "AUD-PH-a",
+        "AUD-PH-k",
+        "AUD-PH-p",
+        "AUD-WD-back",
+        "AUD-WD-pack",
+        "AUD-RM-ock",
+        "AUD-PH-r",
+        "AUD-PH-o",
+        "AUD-PH-s",
+        "AUD-WD-rock",
+        "AUD-WD-sock",
+        "AUD-RM-ell",
+        "AUD-PH-e",
+        "AUD-PH-l",
+        "AUD-PH-t",
+        "AUD-WD-bell",
+        "AUD-WD-tell",
+        "AUD-RM-uck",
+        "AUD-PH-d",
+        "AUD-PH-u",
+        "AUD-WD-duck",
+        "AUD-WD-luck"
+      ],
+      "metadata": {
+        "title": "Join: the end first, then the first sound",
+        "title_vi": "Đánh vần: ghép vần trước, rồi thêm âm đầu",
+        "x_phase": "worked_example",
+        "families": [
+          {
+            "text": "ack",
+            "audio": "aud-rm-ack",
+            "words": [
+              "back",
+              "pack"
+            ]
+          },
+          {
+            "text": "ock",
+            "audio": "aud-rm-ock",
+            "words": [
+              "rock",
+              "sock"
+            ]
+          },
+          {
+            "text": "ell",
+            "audio": "aud-rm-ell",
+            "words": [
+              "bell",
+              "tell"
+            ]
+          },
+          {
+            "text": "uck",
+            "audio": "aud-rm-uck",
+            "words": [
+              "duck",
+              "luck"
+            ]
+          }
+        ],
+        "say": {
+          "text": "First join the vowel and the end. Then add the first sound. Read the word.",
+          "vi": "Ghép vần trước. Rồi thêm âm đầu. Đọc cả từ.",
+          "audio": "AUD-SY-842d084c77"
+        },
+        "play": [],
+        "view": "onset_rime",
+        "adult": {
+          "en": "Two steps: a, ck, ack. Then b, ack, back. Say the sounds, not the letter names. Then change only the first letter: the end stays the same.",
+          "vi": "Đánh vần hai bước: “a – ck – ack”, rồi “b – ack – back”. Đọc ÂM, không đọc tên chữ. Sau đó chỉ đổi chữ đầu, phần vần giữ nguyên."
+        }
+      }
+    },
+    {
       "block_id": "BL-L02-02-11",
       "type": "exercise",
-      "order": 11,
+      "order": 12,
       "body": "Try these together. Listen, look and say the sounds.",
       "examples": [],
       "asset_refs": [],
@@ -506,7 +603,7 @@
     {
       "block_id": "BL-L02-02-12",
       "type": "exercise",
-      "order": 12,
+      "order": 13,
       "body": "Now try these by yourself.",
       "examples": [],
       "asset_refs": [],
@@ -527,9 +624,85 @@
       }
     },
     {
+      "block_id": "BL-L02-02-19",
+      "type": "exercise",
+      "order": 14,
+      "body": "Read the word first. Then choose.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Read the word you see",
+        "title_vi": "Nhìn từ và đọc",
+        "x_phase": "independent",
+        "exercise_ids": [
+          "EX-L02-02-25",
+          "EX-L02-02-26"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L02-02-20",
+      "type": "example",
+      "order": 15,
+      "body": "Read each word by yourself. Then tap to check.",
+      "examples": [
+        "kick",
+        "mess",
+        "pill"
+      ],
+      "asset_refs": [
+        "AUD-WD-kick",
+        "AUD-RM-ick",
+        "AUD-PH-k",
+        "AUD-PH-i",
+        "AUD-WD-mess",
+        "AUD-RM-ess",
+        "AUD-PH-m",
+        "AUD-PH-e",
+        "AUD-PH-s",
+        "AUD-WD-pill",
+        "AUD-RM-ill",
+        "AUD-PH-p",
+        "AUD-PH-l"
+      ],
+      "metadata": {
+        "title": "Read new words by yourself",
+        "title_vi": "Tự đọc từ mới",
+        "x_phase": "reading",
+        "cards": [
+          {
+            "word": "kick",
+            "rime": "ick",
+            "rime_audio": "aud-rm-ick"
+          },
+          {
+            "word": "mess",
+            "rime": "ess",
+            "rime_audio": "aud-rm-ess"
+          },
+          {
+            "word": "pill",
+            "rime": "ill",
+            "rime_audio": "aud-rm-ill"
+          }
+        ],
+        "say": {
+          "text": "Read each word by yourself. Then tap to check.",
+          "vi": "Con tự đọc từng từ. Rồi chạm để nghe kiểm tra.",
+          "audio": "AUD-SY-5c029df05c"
+        },
+        "play": [],
+        "view": "read_cards",
+        "adult": {
+          "en": "These words are new. Wait: count to five in your head before you help. If the word is hard, open “Help me join” and let the learner read it again.",
+          "vi": "Đây là những từ con chưa gặp. Hãy chờ: đếm thầm đến năm rồi mới giúp. Nếu khó, bấm “Giúp con ghép” rồi để con tự đọc lại cả từ."
+        }
+      }
+    },
+    {
       "block_id": "BL-L02-02-13",
       "type": "example",
-      "order": 13,
+      "order": 16,
       "body": "Read the passage aloud, then check the words you found hard.",
       "examples": [
         "Jack has a pet duck. The duck sat on a rock. Jack got a bell. The bell is on the duck! The duck can hop on the dock. Tick, tock, tick, tock. Jack and the duck did hop, hop, hop."
@@ -601,7 +774,7 @@
     {
       "block_id": "BL-L02-02-14",
       "type": "exercise",
-      "order": 14,
+      "order": 17,
       "body": "Read, then answer.",
       "examples": [],
       "asset_refs": [],
@@ -617,7 +790,7 @@
     {
       "block_id": "BL-L02-02-15",
       "type": "exercise",
-      "order": 15,
+      "order": 18,
       "body": "Listen, then write.",
       "examples": [],
       "asset_refs": [],
@@ -634,7 +807,7 @@
     {
       "block_id": "BL-L02-02-16",
       "type": "exercise",
-      "order": 16,
+      "order": 19,
       "body": "Five questions. Show what you know.",
       "examples": [],
       "asset_refs": [],
@@ -652,9 +825,25 @@
       }
     },
     {
+      "block_id": "BL-L02-02-21",
+      "type": "exercise",
+      "order": 20,
+      "body": "One word to read by yourself.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Read a new word",
+        "title_vi": "Đọc một từ mới",
+        "x_phase": "assessment",
+        "exercise_ids": [
+          "EX-L02-02-27"
+        ]
+      }
+    },
+    {
       "block_id": "BL-L02-02-17",
       "type": "summary",
-      "order": 17,
+      "order": 21,
       "body": "ck, ff, ll, ss and zz are digraphs at the end of short words. Next (not yet authored): consonant blends and more digraphs.",
       "examples": [],
       "asset_refs": [],
@@ -686,16 +875,17 @@
       "EX-L02-02-21",
       "EX-L02-02-22",
       "EX-L02-02-23",
-      "EX-L02-02-24"
+      "EX-L02-02-24",
+      "EX-L02-02-27"
     ],
-    "pass": "4 of 5",
+    "pass": "5 of 6",
     "status": "PROPOSAL - mastery thresholds are an open PO decision"
   },
   "x_remediation_recommendation": "Wrong on choosing the ending: replay the end-of-word pattern block and compare duck/dug, bell/bed, miss/mix. Wrong on counting sounds: repeat the sound-counting work from L02-01.",
   "x_known_gaps": [
     "The pattern is explained as a tendency ('often'); the full rules (e.g. when -ck is used, exceptions such as 'bus', 'yes', 'if') are not authored.",
     "Consonant blends, th, qu, ng, nk are not authored (rest of Stage 02).",
-    "Missing files: 5 audio, 6 image.",
+    "Missing files: 0 audio, 6 image.",
     "0 of 19 listening exercises need an adult to read aloud because the sound file is missing.",
     "Every sound file that exists is a DRAFT machine voice; no person has listened to and approved it."
   ],
@@ -777,6 +967,9 @@
     "EX-L02-02-21",
     "EX-L02-02-22",
     "EX-L02-02-23",
-    "EX-L02-02-24"
+    "EX-L02-02-24",
+    "EX-L02-02-25",
+    "EX-L02-02-26",
+    "EX-L02-02-27"
   ]
 }

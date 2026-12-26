@@ -7,6 +7,7 @@ import { href, useRoute } from "./router";
 import { ExerciseListPage, ExercisePage, knownExerciseIds } from "./exercises/ExercisePages";
 import { Guide } from "./home/Guide";
 import { Home, StageInfo } from "./home/Pages";
+import { DailyReview } from "./learn/DailyReview";
 import { LessonFlow } from "./lesson/LessonFlow";
 import { isTeachingLesson } from "./lesson/steps";
 import { AudioProvider } from "./media/audio";
@@ -253,6 +254,7 @@ export function App({ load }: { load: LoadResult }) {
   else if (route.name === "lesson") body = <LessonPage b={bundle} id={route.id} only={route.only} />;
   else if (route.name === "search") body = <SearchPage b={bundle} q={route.q} />;
   else if (route.name === "review") body = <ReviewPage b={bundle} knownExercises={knownExerciseIds} />;
+  else if (route.name === "today" && bundle.lessons.some(isTeachingLesson)) body = <DailyReview b={bundle} />;
   else if (route.name === "guide") body = <Guide />;
   else if (route.name === "exercise" && teacherOf(bundle, route.id)) body = <LessonPage b={bundle} id={teacherOf(bundle, route.id)!} only={route.id} />;
   else if (route.name === "exercises" && !bundle.lessons.some(isTeachingLesson)) body = <ExerciseListPage />;

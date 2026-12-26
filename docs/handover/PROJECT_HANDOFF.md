@@ -4,7 +4,7 @@ Updated 24/12/2026. Numbers come from `docs/qa/validation_report.json`; run the 
 
 ## State
 - All content is `draft`. Nothing is approved or published. Authorization to write drafts: DR-001.
-- Authored: 19 lessons. Stage 00 has 9 of 10, Stage 01 has 8 of 8, Stage 02 has 2 of 11. Stages 03 to 07 exist only as a map.
+- Authored: 23 lessons. Stage 00 has 13 of 14 (the first four teach the alphabet, DR-003), Stage 01 has 8 of 8, Stage 02 has 2 of 11. Stages 03 to 07 exist only as a map.
 - Automatic checks A to E pass for all 19. Gate F, the human review, is open for all 19.
 - The app teaches every draft lesson in the internal preview. The official app shows only published lessons, so it shows none of these.
 - Sound: draft machine voice for the preview only. Official sound is recorded by a person (DR-002, `docs/audio/README.md`).

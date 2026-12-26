@@ -48,10 +48,10 @@ def spoken(text):
 
 def norm(t):
     t = t.lower().replace("'s", "s")
-    for a, b in (("1", "one"), ("2", "two"), ("3", "three"), ("4", "four")):
+    for a, b in (("1", "one"), ("2", "two"), ("3", "three"), ("4", "four"), ("10", "ten")):
         t = re.sub(rf"\b{a}\b", b, t)
     # Same sound, other spelling: the listener model cannot know which one was meant.
-    same = {"tea": "t", "you": "u", "son": "sun", "doug": "dug", "soc": "sock", "be": "b", "see": "c", "pee": "p", "are": "r"}
+    same = {"tea": "t", "you": "u", "son": "sun", "doug": "dug", "soc": "sock", "be": "b", "see": "c", "pee": "p", "are": "r", "matte": "mat", "why": "y"}
     return [same.get(w, w) for w in re.sub(r"[^a-z ]+", " ", t).split()]
 
 

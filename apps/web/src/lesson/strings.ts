@@ -22,6 +22,10 @@ const en = {
   learned: "In this lesson", complete: "Finish the lesson", completed: "Lesson finished", saveFail: "Could not save. Please try again.", redo: "Skipped or worth another try", nextLesson: "Next lesson", nextStage: "Go on to", stageEnd: "Every lesson of this stage that is ready has been finished.", toStage: "Back to the stage",
   resume: "Continue from step", restart: "Start from the beginning", saveError: "Your answer was not saved on this device.", count: "Tap once for each sound", countBeats: "Tap once for each beat", firstSound: "First sound", soundThenWord: "Sound, then word", together: "Listen to all",
   "stroke.down": "down", "stroke.across": "across", "stroke.circle": "circle", "stroke.slant": "slant", "mark..": "telling", "mark.?": "asking", "mark.!": "strong feeling",
+  hearNameFirst: "Listen to the name.", sayNameNow: "Now say it out loud.", sayNameFirst: "Say the name first.", checkedName: "Did you say the same?", iSaidIt: "I said it. Check.", nextLetter: "Next letter", cardsAgain: "Look again",
+  letterName: "Its name", letterSound: "Its sound", endings: "Endings", joinEndHow: "First join these two.", joinWordHow: "Now put the first sound in front.", joinEnd: "Join the end", joinWord: "Read the word", joinAgain: "Hear it again", changeFirst: "Change the first letter:",
+  readAlone: "Read this word by yourself.", iReadWord: "I read it. Check.", helpJoin: "Help me join", joinParts: "Hear the parts", pickSoundHow: "Tap to listen. Leave the right one chosen.", voice: "Voice",
+  breakTitle: "Good work! Time for a short rest?", breakBody: "Stand up, look far away, have some water. Your place is kept.", breakStop: "Rest now", breakGo: "Keep going",
 };
 export type LKey = keyof typeof en;
 const vi: Record<LKey, string> = {
@@ -46,5 +50,9 @@ const vi: Record<LKey, string> = {
   learned: "Trong bài này", complete: "Hoàn thành bài", completed: "Đã học xong bài này", saveFail: "Chưa lưu được. Con thử lại nhé.", redo: "Bỏ qua hoặc nên làm lại", nextLesson: "Bài tiếp theo", nextStage: "Sang", stageEnd: "Con đã đi hết các bài đang có của chặng này.", toStage: "Về chặng học",
   resume: "Học tiếp từ bước", restart: "Học lại từ đầu", saveError: "Câu trả lời chưa lưu được trên máy này.", count: "Chạm một lần cho mỗi âm", countBeats: "Chạm một lần cho mỗi nhịp", firstSound: "Âm đầu", soundThenWord: "Âm rồi cả từ", together: "Nghe cả nhóm",
   "stroke.down": "nét đứng", "stroke.across": "nét ngang", "stroke.circle": "vòng tròn", "stroke.slant": "nét xiên", "mark..": "để kể", "mark.?": "để hỏi", "mark.!": "để nói mạnh",
+  hearNameFirst: "Nghe tên chữ.", sayNameNow: "Con đọc to lên nào.", sayNameFirst: "Con đọc tên chữ trước.", checkedName: "Con đọc có giống không?", iSaidIt: "Con đọc rồi. Nghe thử", nextLetter: "Chữ tiếp theo", cardsAgain: "Xem lại",
+  letterName: "Tên chữ", letterSound: "Âm của chữ", endings: "Các vần", joinEndHow: "Ghép hai phần này thành vần trước.", joinWordHow: "Thêm âm đầu vào trước vần.", joinEnd: "Ghép vần", joinWord: "Ghép thành từ", joinAgain: "Nghe lại cách ghép", changeFirst: "Đổi chữ đầu:",
+  readAlone: "Con tự đọc từ này.", iReadWord: "Con đọc rồi. Nghe thử", helpJoin: "Giúp con ghép", joinParts: "Nghe từng phần", pickSoundHow: "Chạm để nghe. Để lại tiếng đúng.", voice: "Tiếng",
+  breakTitle: "Con làm tốt lắm! Nghỉ một chút nhé?", breakBody: "Đứng dậy, nhìn ra xa, uống nước. Chỗ học của con vẫn được giữ.", breakStop: "Nghỉ bây giờ", breakGo: "Học tiếp",
 };
 export const lessonStrings: Record<Locale, Record<LKey, string>> = { en, vi };

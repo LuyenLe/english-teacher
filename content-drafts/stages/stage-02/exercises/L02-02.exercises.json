@@ -2192,6 +2192,274 @@
           "hill"
         ]
       }
+    },
+    {
+      "exercise_id": "EX-L02-02-25",
+      "type": "single_choice",
+      "prompt": "Read this word. Then tap its picture.",
+      "options": [
+        {
+          "id": "o1",
+          "text": "rock"
+        },
+        {
+          "id": "o2",
+          "text": "sock"
+        },
+        {
+          "id": "o3",
+          "text": "sun"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o2",
+      "feedback": {
+        "correct": "Yes! The word is sock.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The word is sock.",
+        "hint": "Join the vowel and the end first. Then add the first sound."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "decoding.word_reading",
+        "phonics.blending"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L02-02",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L02-02.O6"
+      ],
+      "x_instructions": "Read this word. Then tap its picture.",
+      "x_say": "Read this word. Then tap its picture.",
+      "x_say_vi": "Con đọc từ này. Rồi chạm vào hình đúng.",
+      "x_hint_vi": "Ghép phần vần trước. Rồi thêm âm đầu.",
+      "x_explanation_vi": "Từ đó là sock.",
+      "x_interaction": "pick",
+      "x_target": {
+        "kind": "word",
+        "text": "sock"
+      },
+      "x_answer_word": "sock",
+      "x_audio": {
+        "say": "AUD-SY-11b20f510b",
+        "stimulus": [],
+        "explanation": "AUD-SY-68c0629e4e",
+        "hint": "AUD-SY-dc5a952c12"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L02-02",
+        "texts": [
+          "sock"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-WD-rock",
+        "AUD-WD-sock",
+        "AUD-WD-sun"
+      ],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L02-02",
+        "block_id": "BL-L02-02-18",
+        "note": "Joining sounds"
+      },
+      "x_option_media": {
+        "o1": {
+          "image": "IMG-OBJ-rock",
+          "alt": "a picture of a rock"
+        },
+        "o2": {
+          "image": "IMG-OBJ-sock",
+          "alt": "a picture of a sock"
+        },
+        "o3": {
+          "image": "IMG-OBJ-sun",
+          "alt": "a picture of a sun"
+        }
+      }
+    },
+    {
+      "exercise_id": "EX-L02-02-26",
+      "type": "single_choice",
+      "prompt": "Read this word by yourself. Then listen and tap the one that matches.",
+      "options": [
+        {
+          "id": "o1",
+          "text": "luck"
+        },
+        {
+          "id": "o2",
+          "text": "rock"
+        },
+        {
+          "id": "o3",
+          "text": "lock"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o3",
+      "feedback": {
+        "correct": "Yes! The word is lock.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The word is lock.",
+        "hint": "Join the vowel and the end first. Then add the first sound."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "decoding.word_reading",
+        "phonics.blending"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L02-02",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L02-02.O6"
+      ],
+      "x_instructions": "Read this word by yourself. Then listen and tap the one that matches.",
+      "x_say": "Read this word by yourself. Then listen and tap the one that matches.",
+      "x_say_vi": "Con tự đọc từ này. Rồi nghe và chọn tiếng đúng.",
+      "x_hint_vi": "Ghép phần vần trước. Rồi thêm âm đầu.",
+      "x_explanation_vi": "Từ đó là lock.",
+      "x_interaction": "pick_sound",
+      "x_target": {
+        "kind": "word",
+        "text": "lock"
+      },
+      "x_answer_word": "lock",
+      "x_audio": {
+        "say": "AUD-SY-26f57bdd63",
+        "stimulus": [],
+        "explanation": "AUD-SY-62fcad589d",
+        "hint": "AUD-SY-dc5a952c12"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L02-02",
+        "texts": [
+          "luck",
+          "rock",
+          "lock"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-WD-luck",
+        "AUD-WD-rock",
+        "AUD-WD-lock"
+      ],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L02-02",
+        "block_id": "BL-L02-02-18",
+        "note": "Joining sounds"
+      }
+    },
+    {
+      "exercise_id": "EX-L02-02-27",
+      "type": "single_choice",
+      "prompt": "Read this word by yourself. Then listen and tap the one that matches.",
+      "options": [
+        {
+          "id": "o1",
+          "text": "deck"
+        },
+        {
+          "id": "o2",
+          "text": "neck"
+        },
+        {
+          "id": "o3",
+          "text": "net"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o2",
+      "feedback": {
+        "correct": "Yes! The word is neck.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The word is neck.",
+        "hint": "Join the vowel and the end first. Then add the first sound."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "decoding.word_reading",
+        "phonics.blending"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L02-02",
+      "x_phase": "assessment",
+      "x_objective_ids": [
+        "L02-02.O6"
+      ],
+      "x_instructions": "Read this word by yourself. Then listen and tap the one that matches.",
+      "x_say": "Read this word by yourself. Then listen and tap the one that matches.",
+      "x_say_vi": "Con tự đọc từ này. Rồi nghe và chọn tiếng đúng.",
+      "x_hint_vi": "Ghép phần vần trước. Rồi thêm âm đầu.",
+      "x_explanation_vi": "Từ đó là neck.",
+      "x_interaction": "pick_sound",
+      "x_target": {
+        "kind": "word",
+        "text": "neck"
+      },
+      "x_answer_word": "neck",
+      "x_audio": {
+        "say": "AUD-SY-26f57bdd63",
+        "stimulus": [],
+        "explanation": "AUD-SY-3611115989",
+        "hint": "AUD-SY-dc5a952c12"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L02-02",
+        "texts": [
+          "deck",
+          "neck",
+          "net"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-WD-deck",
+        "AUD-WD-neck",
+        "AUD-WD-net"
+      ],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L02-02",
+        "block_id": "BL-L02-02-18",
+        "note": "Joining sounds"
+      },
+      "x_unseen_word": "neck"
     }
   ]
 }

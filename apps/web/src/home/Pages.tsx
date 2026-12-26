@@ -1,6 +1,7 @@
 import type { ContentBundle, Lesson, Stage } from "../../../../packages/content-schema/src/schemas";
 import { useI18n } from "../i18n/I18nContext";
 import { CONTENT_LANG } from "../i18n/strings";
+import { AgeChoice, TodayCard, WordShelf } from "../learn/DailyReview";
 import { lessonPlace } from "../lesson/LessonFlow";
 import { isTeachingLesson } from "../lesson/steps";
 import { findStage, isLearnable, lessonsOfStage, orderedStages } from "../pathway/model";
@@ -65,6 +66,7 @@ export function Home({ b }: { b: ContentBundle }) {
           <><p role="status">{h(f.progress.size ? "allDone" : "none")}</p>{f.progress.size > 0 && <a className="secondary" href={href.review()}>{h("redoAll")}</a>}</>
         )}
       </section>
+      {teaching && <><TodayCard b={b} /><WordShelf b={b} /></>}
       {stages.length === 0 ? (
         <p role="status">{t("pathway.empty")}</p>
       ) : (
@@ -103,6 +105,7 @@ export function Home({ b }: { b: ContentBundle }) {
         <p className="muted">{h("counts")} {h("mastery")}</p>
         <LocalOnlyNotice warned />
       </section>
+      {teaching && <AgeChoice />}
     </div>
   );
 }

@@ -107,7 +107,7 @@ export const UnknownRule = z.union([z.null(), z.literal("UNKNOWN")]);
 export const Phase = z.enum(["review", "guided", "independent", "reading", "writing", "assessment"]);
 export const Interaction = z.enum([
   "pick", "pick_many", "match", "build", "build_sentence", "tap_order", "tap_word", "tap_spot",
-  "spell", "write_sentence", "count_sounds", "count_beats", "passage", "write",
+  "spell", "write_sentence", "count_sounds", "count_beats", "pick_sound", "passage", "write",
 ]);
 export const WriteMode = z.enum(["strokes", "letters", "direction", "dictate_words", "dictate_sentence", "own_sentence"]);
 const Layout = z.array(z.array(NonEmpty));
@@ -172,7 +172,7 @@ export const Asset = z.strictObject({
   version: Version,
   qa_status: QaStatus,
   transcript_match: z.boolean().nullable(),
-  audio_kind: z.enum(["phoneme", "letter_name", "word", "sentence", "passage_narration", "instruction"]).optional(), // 1.1
+  audio_kind: z.enum(["phoneme", "letter_name", "rime", "word", "sentence", "passage_narration", "instruction"]).optional(), // 1.1
   provenance: Provenance.optional(), // 1.1
 });
 

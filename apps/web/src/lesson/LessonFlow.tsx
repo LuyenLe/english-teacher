@@ -12,6 +12,7 @@ import { BundleCtx, useL } from "./context";
 import { Print } from "./Print";
 import { AdultNote, BrokenSound, SayBar } from "./Say";
 import { BlockView, type ViewMeta } from "./Views";
+import { rhythm } from "../learn/rhythm";
 import { lessonSteps, phaseRuns } from "./steps";
 import type { LKey } from "./strings";
 
@@ -63,6 +64,8 @@ function Flow({ b, lesson, completed, onComplete, next, only }: FlowProps) {
   const [fail, setFail] = useState(false);
   const box = useRef<HTMLDivElement>(null);
   const moved = useRef(false);
+  const since = useRef(Date.now()); // when this sitting began; a rest is offered after a while, never forced
+  const [rest, setRest] = useState<number | null>(null);
   const retry = useRef(false); // opened from the last screen to try one step again: return there after it
 
   useEffect(() => {
@@ -85,7 +88,16 @@ function Flow({ b, lesson, completed, onComplete, next, only }: FlowProps) {
     setAt(n);
     setMax((m) => Math.max(m, n));
   };
-  const begin = (n: number) => { setOpen(true); go(n); };
+  /** Forward. When the learner has been at it for a while, a rest is offered between two steps, best where one part ends. */
+  const forward = (n: number) => {
+    const minutes = (Date.now() - since.current) / 60000;
+    const due = rhythm().minutes;
+    if (n < steps.length - 1 && steps[n] && (minutes >= due + 3 || (minutes >= due && steps[n].phase !== steps[at].phase))) {
+      audio.stop();
+      setRest(n);
+    } else go(n);
+  };
+  const begin = (n: number) => { since.current = Date.now(); setOpen(true); go(n); };
   const title = (locale === "vi" && lesson.title_vi) || lesson.title;
 
   if (!open)
@@ -109,6 +121,18 @@ function Flow({ b, lesson, completed, onComplete, next, only }: FlowProps) {
       </section>
     );
 
+  if (rest !== null)
+    return (
+      <section className="cover restcard" data-testid="rest">
+        <h1 lang={locale}>{t("breakTitle")}</h1>
+        <p>{t("breakBody")}</p>
+        <div className="row">
+          <button type="button" className="primary" autoFocus onClick={() => { place.write(lesson, { at: rest, max: Math.max(max, rest) }); window.location.hash = href.home().slice(1); }}>{t("breakStop")}</button>
+          <button type="button" className="ghostbtn" onClick={() => { since.current = Date.now(); setRest(null); go(rest); }}>{t("breakGo")}</button>
+        </div>
+      </section>
+    );
+
   const s = steps[at];
   const m = s.block.metadata as unknown as ViewMeta;
   const run = runs.findIndex((r) => at >= r.from && at <= r.to);
@@ -122,7 +146,7 @@ function Flow({ b, lesson, completed, onComplete, next, only }: FlowProps) {
   const leave = (id: string) => {
     if (!answered.current.has(id)) again(id); // skipped: offered once more on the last screen
     if (alone >= 0) window.location.hash = href.review().slice(1);
-    else go(retry.current ? steps.length - 1 : at + 1);
+    else { if (retry.current) go(steps.length - 1); else forward(at + 1); }
   };
 
   return (
@@ -169,7 +193,7 @@ function Flow({ b, lesson, completed, onComplete, next, only }: FlowProps) {
           <>
             <div className="teachbody"><BlockView k={s.block} /></div>
             <AdultNote note={m.adult} />
-            <Footer><span className="feedback" /><button type="button" className="primary" onClick={() => go(at + 1)}>{t("next")}</button>{at > 0 && <button type="button" className="ghostbtn" onClick={() => go(at - 1)}>{t("back")}</button>}</Footer>
+            <Footer><span className="feedback" /><button type="button" className="primary" onClick={() => forward(at + 1)}>{t("next")}</button>{at > 0 && <button type="button" className="ghostbtn" onClick={() => go(at - 1)}>{t("back")}</button>}</Footer>
           </>
         )}
       </div>

@@ -5,7 +5,7 @@ English Teacher – A structured literacy learning platform for children, from a
 | | Official app | Internal draft preview |
 |---|---|---|
 | Run | `npm run build`, `npm run preview` | `npm run draft:build`, `npm run draft:preview` |
-| Content | synthetic test fixtures only | 19 AI-written draft lessons (Stage 00–02), **not approved, not for children** |
+| Content | synthetic test fixtures only | 23 AI-written draft lessons (Stage 00–02), **not approved, not for children** |
 | Sound and pictures | approved files only (none yet) | draft machine voice and own drawings |
 
 The two differ in one file: `apps/web/src/content/source.ts`.

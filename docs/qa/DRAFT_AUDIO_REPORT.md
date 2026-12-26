@@ -1,6 +1,6 @@
 # Âm thanh nháp: có gì, thiếu gì, tin được đến đâu
 
-Ngày 24/12/2026. **Chưa có người nào nghe các tệp này. Không tệp nào được duyệt. Không dùng cho trẻ.**
+Cập nhật 26/12/2026. **CEO đã nghe thử bản ngày 24/12 và thấy khá ổn. Các tệp thêm ngày 26/12 chưa ai nghe. Chưa chuyên gia nào kiểm tra, không tệp nào được duyệt, không dùng cho trẻ.**
 
 ## Nguồn
 
@@ -10,20 +10,27 @@ Giọng máy Kokoro-82M v1.0 (giấy phép Apache-2.0), tạo ngoại tuyến, k
 
 | Loại | Có tệp | Cần |
 |---|---|---|
-| Lời dẫn và phản hồi | 580 | 586 |
-| Từ | 103 | 114 |
-| Tên chữ cái | 24 | 26 |
-| **Âm của chữ** | **18** | **26** |
+| Lời dẫn và phản hồi | 651 | 658 |
+| Từ | 176 | 181 |
+| Vần (at, an, op ...) | 33 | 33 |
+| Tên chữ cái | 26 | 26 |
+| **Âm của chữ** | 26 | 26 |
 | Câu | 18 | 18 |
 | Đoạn đọc | 10 | 10 |
-| **Tổng** | **753** | **780** |
+| **Tổng** | **940** | **952** |
 
 Còn thiếu:
 
-- Âm: i, e, u, m, n, f, h, ch.
-- Tên chữ: O, Q.
-- Từ: a, chip, cup, dip, zip; và sáu từ nghe nhịp: banana, pencil, robot, rocket, tomato, umbrella.
-- 6 câu dẫn hoặc phản hồi (danh sách trong mục `failed` của `index.json`).
+- Từ: a, banana, pencil, robot, umbrella.
+- 7 câu dẫn hoặc phản hồi (danh sách trong mục `failed` của `index.json`).
+
+## Cần nghe kỹ trước tiên (thêm ngày 26/12)
+
+- Âm i, e, u: cắt phần nguyên âm từ một từ đọc rõ (bid, hed, hud) rồi kéo dài. Máy nhận âm không nhận ra nguyên âm ngắn đứng một mình, nên chỉ kiểm bằng cách đo giọng. **Độ tin thấp hơn các âm khác.**
+- Âm ch: rất ngắn, kiểm khi ghép vào một vần. Âm h: máy nghe ra với độ chắc vừa phải (0,52).
+- Vần máy nghe lệch một bậc hoặc hơn: ap, ich, ick, ig, im, ip, ish, ob, op, um, un, ut.
+- Tên chữ O và Q: kiểm bằng cách đo giọng và bằng máy nhận lời.
+- 10 từ qua lượt kiểm thứ hai, lỏng hơn: chip, cup, deck, dip, hip, mop, nip, rocket, tomato, zip.
 
 Chỗ nào thiếu, ứng dụng không hiện nút nghe mà hiện lời để người lớn đọc. Nếu một từ thiếu một âm, người lớn đọc cả chuỗi, không ghép nửa máy nửa người.
 

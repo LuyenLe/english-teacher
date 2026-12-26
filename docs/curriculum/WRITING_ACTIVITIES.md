@@ -6,6 +6,10 @@ All writing activities are `short_written_response` exercises scored with a stag
 
 | Exercise | Lesson | Stage | Rubric | Task | Mode |
 |---|---|---|---|---|---|
+| EX-L00-11-13 | L00-11 | S00 | RUB-S00-LETTER-COPY | Copy each small letter three times on the line: c, a. Say its name as you write. | on_paper_then_self_check |
+| EX-L00-12-16 | L00-12 | S00 | RUB-S00-LETTER-COPY | Copy each small letter three times on the line: l, i. Say its name as you write. | on_paper_then_self_check |
+| EX-L00-13-17 | L00-13 | S00 | RUB-S00-LETTER-COPY | Copy each small letter three times on the line: o, t. Say its name as you write. | on_paper_then_self_check |
+| EX-L00-14-18 | L00-14 | S00 | RUB-S00-LETTER-COPY | Copy each small letter three times on the line: v, z. Say its name as you write. | on_paper_then_self_check |
 | EX-L00-01-08 | L00-01 | S00 | RUB-S00-DIRECTION | Draw a line under each line of print. Start on the left, go to the right, then start the next line on the left. | on_paper_then_self_check |
 | EX-L00-02-11 | L00-02 | S00 | RUB-S00-PREWRITE | Draw each stroke five times on a lined page: a line down, a line across, a circle, a slanted line. | on_paper_then_self_check |
 | EX-L00-03-12 | L00-03 | S00 | RUB-S00-LETTER-COPY | Copy each lower-case letter three times on the line: a, b, c, d. Say the cue as you write. | on_paper_then_self_check |

@@ -2,7 +2,7 @@
   "lesson_id": "L00-05",
   "stage_id": "S00",
   "title": "Writing round letters",
-  "order": 5,
+  "order": 9,
   "objectives": [
     {
       "objective_id": "L00-05.O1",
@@ -288,8 +288,8 @@
   "x_remediation_recommendation": "If 2 or fewer are correct: trace c, then a, then d with a finger in sand or on the table before using a pencil again.",
   "x_known_gaps": [
     "The app cannot judge handwriting: an adult or the learner checks it with the list.",
-    "Missing files: 1 audio, 0 image.",
-    "1 of 4 listening exercises need an adult to read aloud because the sound file is missing.",
+    "Missing files: 0 audio, 0 image.",
+    "0 of 4 listening exercises need an adult to read aloud because the sound file is missing.",
     "Every sound file that exists is a DRAFT machine voice; no person has listened to and approved it."
   ],
   "x_gpc_scope": {

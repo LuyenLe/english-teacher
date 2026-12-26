@@ -101,7 +101,8 @@ main { max-width: 64rem; margin: 0 auto; padding: var(--gap); }
 @media (min-width: 60rem) {
   .home { grid-template-columns: 1fr 1fr; align-items: start; column-gap: 56px; }
   .home h1 { grid-column: 1 / -1; }
-  .home .continue { grid-column: 1; } .home .journey { grid-column: 2; grid-row: 2 / span 3; } .home .skillsec { grid-column: 1; }
+  .home .continue { grid-column: 1; } .home .journey { grid-column: 2; grid-row: 2 / span 6; } .home .skillsec { grid-column: 1; }
+  .home .todaycard, .home .shelf, .home .agechoice { grid-column: 1; }
 }
 summary { cursor: pointer; font-weight: 700; padding: 10px 0; }
 
@@ -262,7 +263,7 @@ body:has(.flow) main { padding-top: 6px; max-width: 58rem; }
 @keyframes arm { from, to { pointer-events: none; } }
 .stepfoot button, .finish a.primary { animation: arm .45s !important; }
 /* A phone with the browser bars showing: the writing area must be in full view above the buttons, so the model letter and its button share one row. */
-@media (max-width: 46rem) and (min-height: 30.01rem) and (max-height: 50rem) {
+@media (max-width: 46rem) and (min-height: 30.01rem) and (max-height: 60rem) {
   .practice { gap: 6px; } .practice .model { grid-auto-flow: column; align-items: center; gap: 14px; } .model .strokes { height: 96px; }
   .step:has(.practice) { gap: 6px; padding-top: 2px; } .step:has(.practice) .say h1 { font-size: 1.1rem; } .step:has(.practice) .say .gloss { font-size: .92rem; line-height: 1.3; } .teachbody:has(.practice), .teachbody:has(.practice) > * { gap: 6px; }
   .step:has(.practice) .tabs { gap: 4px; } .step:has(.practice) .tabs button { min-width: min(46px, 12vw); padding-inline: 2px; }
@@ -272,3 +273,16 @@ body:has(.flow) main { padding-top: 6px; max-width: 58rem; }
 @media (max-width: 46rem) and (min-height: 30.01rem) and (max-height: 38rem) {
   .model .strokes { height: 72px; } .step:has(.practice) .tabs button { min-height: 44px; } .step:has(.practice) .say h1 { font-size: 1.1rem; } .step:has(.pad) { gap: 6px; padding-top: 2px; } .teachbody:has(.pad), .activity:has(.pad), .activity .work:has(.pad) { gap: 6px; } .activity:has(.pad) .speaker.big { min-height: 48px; padding-block: 4px; }
 }
+
+/* letter cards, joining, reading alone (DR-003) */
+.dots { display: flex; flex-wrap: wrap; gap: 2px; justify-content: center; } .dots button { width: 30px; height: 44px; padding: 0; border: 0; background: none; display: grid; place-items: center; } .dots button::before { content: ""; width: 14px; height: 14px; border-radius: 50%; border: 2px solid var(--edge); background: #fff; } .dots [aria-pressed="true"]::before { background: var(--ink); border-color: var(--ink); }
+.lettercard { display: flex; gap: .24em; align-items: baseline; justify-content: center; font-size: clamp(6rem, 27vw, 10rem); line-height: 1; padding: .16em .3em .26em; border: 4px solid currentColor; border-radius: 30px; background: #fff; color: var(--consonant); } .lettercard.vowel { color: var(--vowel); }
+.row.family { align-items: center; } .onset { min-width: 60px; min-height: 60px; border: 3px solid var(--consonant); color: var(--consonant); border-radius: 14px; background: #fff; font-size: 2.2rem; line-height: 1; padding: 4px 10px 10px; } .onset[aria-pressed="true"] { background: #fff4cf; box-shadow: 0 0 0 2px var(--consonant); }
+.box.rimebox { color: var(--vowel); border-color: var(--vowel); min-width: 2.1em; } .joincard .join { transition: gap .35s ease; } .joincard .join.s2 { gap: 0; } .joincard .reveal { min-height: 96px; } .stage-card > .row { justify-content: center; }
+@media (prefers-reduced-motion: reduce) { .joincard .join { transition: none; } }
+.voice { display: grid; gap: 4px; justify-items: center; align-content: center; min-width: 96px; min-height: 104px; color: var(--consonant); } .voice svg { width: 44px; height: 44px; } .voice span:not(.print) { font: 700 1.1rem/1.2 system-ui, sans-serif; color: var(--ink); } .voice .print { font-size: 1.9rem; } .voice.playing { outline: 4px solid #a9c8f7; }
+/* rest, daily review, words read, age */
+.restcard { text-align: center; justify-items: center; } .restcard .row { justify-content: center; }
+.todaycard, .shelf, .agechoice { display: grid; gap: 10px; justify-items: start; } .todaycard { padding: 18px 22px; border-radius: 20px; background: #fff8e2; } .todaycard h2, .shelf h2, .agechoice h2 { font-size: 1.15rem; }
+.shelf ul { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; } .shelfword { min-height: 48px; border: 2px solid var(--line); border-radius: 12px; background: #fff; font-size: 1.7rem; line-height: 1; padding: 6px 14px 12px; } .shelfword.on { border-color: var(--consonant); background: var(--sky); }
+.agechoice .tabs { justify-content: flex-start; } .agechoice .tabs button { padding: 0 16px; }

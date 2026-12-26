@@ -2,7 +2,7 @@
   "lesson_id": "L01-07",
   "stage_id": "S01",
   "title": "The second sound of s; reading sentences and a story (Stage 01 checkpoint)",
-  "order": 16,
+  "order": 20,
   "objectives": [
     {
       "objective_id": "L01-07.O1",
@@ -28,6 +28,11 @@
       "objective_id": "L01-07.O5",
       "text": "Show Stage 01 skills in a mixed checkpoint (CVC reading, spelling, tricky words).",
       "x_text_vi": "Kiểm tra tổng hợp kỹ năng Stage 01 (đọc từ, đánh vần, từ đặc biệt)."
+    },
+    {
+      "objective_id": "L01-07.O6",
+      "text": "Read a word you have not seen before.",
+      "x_text_vi": "Tự đọc được một từ chưa gặp bao giờ."
     }
   ],
   "x_title_vi": "Âm thứ hai của s; đọc câu và truyện (chốt Stage 01)",
@@ -277,9 +282,74 @@
       }
     },
     {
+      "block_id": "BL-L01-07-14",
+      "type": "example",
+      "order": 7,
+      "body": "First join the vowel and the end. Then add the first sound. Read the word.",
+      "examples": [
+        "his",
+        "has",
+        "bus"
+      ],
+      "asset_refs": [
+        "AUD-WD-is",
+        "AUD-PH-h",
+        "AUD-PH-i",
+        "AUD-PH-z",
+        "AUD-WD-his",
+        "AUD-WD-as",
+        "AUD-PH-a",
+        "AUD-WD-has",
+        "AUD-WD-us",
+        "AUD-PH-b",
+        "AUD-PH-u",
+        "AUD-PH-s",
+        "AUD-WD-bus"
+      ],
+      "metadata": {
+        "title": "Join: the end first, then the first sound",
+        "title_vi": "Đánh vần: ghép vần trước, rồi thêm âm đầu",
+        "x_phase": "worked_example",
+        "families": [
+          {
+            "text": "is",
+            "audio": "aud-wd-is",
+            "words": [
+              "his"
+            ]
+          },
+          {
+            "text": "as",
+            "audio": "aud-wd-as",
+            "words": [
+              "has"
+            ]
+          },
+          {
+            "text": "us",
+            "audio": "aud-wd-us",
+            "words": [
+              "bus"
+            ]
+          }
+        ],
+        "say": {
+          "text": "First join the vowel and the end. Then add the first sound. Read the word.",
+          "vi": "Ghép vần trước. Rồi thêm âm đầu. Đọc cả từ.",
+          "audio": "AUD-SY-842d084c77"
+        },
+        "play": [],
+        "view": "onset_rime",
+        "adult": {
+          "en": "Two steps: i, s, is. Then h, is, his. Say the sounds, not the letter names. Then change only the first letter: the end stays the same.",
+          "vi": "Đánh vần hai bước: “i – s – is”, rồi “h – is – his”. Đọc ÂM, không đọc tên chữ. Sau đó chỉ đổi chữ đầu, phần vần giữ nguyên."
+        }
+      }
+    },
+    {
       "block_id": "BL-L01-07-07",
       "type": "exercise",
-      "order": 7,
+      "order": 8,
       "body": "Try these together. Listen, look and say the sounds.",
       "examples": [],
       "asset_refs": [],
@@ -299,7 +369,7 @@
     {
       "block_id": "BL-L01-07-08",
       "type": "exercise",
-      "order": 8,
+      "order": 9,
       "body": "Now try these by yourself.",
       "examples": [],
       "asset_refs": [],
@@ -319,9 +389,86 @@
       }
     },
     {
+      "block_id": "BL-L01-07-15",
+      "type": "exercise",
+      "order": 10,
+      "body": "Read the word first. Then choose.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Read the word you see",
+        "title_vi": "Nhìn từ và đọc",
+        "x_phase": "independent",
+        "exercise_ids": [
+          "EX-L01-07-25",
+          "EX-L01-07-26"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L01-07-16",
+      "type": "example",
+      "order": 11,
+      "body": "Read each word by yourself. Then tap to check.",
+      "examples": [
+        "hid",
+        "cut",
+        "fat"
+      ],
+      "asset_refs": [
+        "AUD-WD-hid",
+        "AUD-RM-id",
+        "AUD-PH-h",
+        "AUD-PH-i",
+        "AUD-PH-d",
+        "AUD-WD-cut",
+        "AUD-RM-ut",
+        "AUD-PH-k",
+        "AUD-PH-u",
+        "AUD-PH-t",
+        "AUD-WD-fat",
+        "AUD-WD-at",
+        "AUD-PH-f",
+        "AUD-PH-a"
+      ],
+      "metadata": {
+        "title": "Read new words by yourself",
+        "title_vi": "Tự đọc từ mới",
+        "x_phase": "reading",
+        "cards": [
+          {
+            "word": "hid",
+            "rime": "id",
+            "rime_audio": "aud-rm-id"
+          },
+          {
+            "word": "cut",
+            "rime": "ut",
+            "rime_audio": "aud-rm-ut"
+          },
+          {
+            "word": "fat",
+            "rime": "at",
+            "rime_audio": "aud-wd-at"
+          }
+        ],
+        "say": {
+          "text": "Read each word by yourself. Then tap to check.",
+          "vi": "Con tự đọc từng từ. Rồi chạm để nghe kiểm tra.",
+          "audio": "AUD-SY-5c029df05c"
+        },
+        "play": [],
+        "view": "read_cards",
+        "adult": {
+          "en": "These words are new. Wait: count to five in your head before you help. If the word is hard, open “Help me join” and let the learner read it again.",
+          "vi": "Đây là những từ con chưa gặp. Hãy chờ: đếm thầm đến năm rồi mới giúp. Nếu khó, bấm “Giúp con ghép” rồi để con tự đọc lại cả từ."
+        }
+      }
+    },
+    {
       "block_id": "BL-L01-07-09",
       "type": "example",
-      "order": 9,
+      "order": 12,
       "body": "Read the passage aloud, then check the words you found hard.",
       "examples": [
         "Tom has a pet dog. The dog is Rex. Rex can dig in the mud. Rex dug and dug. The mud is on Rex. Tom is mad. No, no, no! Tom got Rex in the tub. Rex is wet. Tom is not mad. Tom and Rex sat on the rug."
@@ -397,7 +544,7 @@
     {
       "block_id": "BL-L01-07-10",
       "type": "exercise",
-      "order": 10,
+      "order": 13,
       "body": "Read, then answer.",
       "examples": [],
       "asset_refs": [],
@@ -414,7 +561,7 @@
     {
       "block_id": "BL-L01-07-11",
       "type": "exercise",
-      "order": 11,
+      "order": 14,
       "body": "Listen, then write.",
       "examples": [],
       "asset_refs": [],
@@ -431,7 +578,7 @@
     {
       "block_id": "BL-L01-07-12",
       "type": "exercise",
-      "order": 12,
+      "order": 15,
       "body": "Six questions. Show what you know.",
       "examples": [],
       "asset_refs": [],
@@ -450,9 +597,25 @@
       }
     },
     {
+      "block_id": "BL-L01-07-17",
+      "type": "exercise",
+      "order": 16,
+      "body": "One word to read by yourself.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Read a new word",
+        "title_vi": "Đọc một từ mới",
+        "x_phase": "assessment",
+        "exercise_ids": [
+          "EX-L01-07-27"
+        ]
+      }
+    },
+    {
       "block_id": "BL-L01-07-13",
       "type": "summary",
-      "order": 13,
+      "order": 17,
       "body": "You can read and spell CVC words with all single-letter codes, read tricky words, read a story and write sentences. Next: a review of all of Stage 01.",
       "examples": [],
       "asset_refs": [],
@@ -485,15 +648,16 @@
       "EX-L01-07-21",
       "EX-L01-07-22",
       "EX-L01-07-23",
-      "EX-L01-07-24"
+      "EX-L01-07-24",
+      "EX-L01-07-27"
     ],
-    "pass": "5 of 6",
+    "pass": "6 of 7",
     "status": "PROPOSAL - mastery thresholds are an open PO decision"
   },
   "x_remediation_recommendation": "Wrong on /z/ words: replay the new-code block; contrast is/his/has with us/bus/yes. Wrong on spelling: go back to the L01-xx lesson where the code was taught (see x_remediation per exercise).",
   "x_known_gaps": [
     "Stage 01 exit criteria are only partly covered: no whole-stage assessment across L01-01..L01-07 beyond this checkpoint; word-reading fluency (speed) is not assessed.",
-    "Missing files: 4 audio, 2 image.",
+    "Missing files: 0 audio, 2 image.",
     "0 of 16 listening exercises need an adult to read aloud because the sound file is missing.",
     "Every sound file that exists is a DRAFT machine voice; no person has listened to and approved it."
   ],
@@ -568,6 +732,9 @@
     "EX-L01-07-21",
     "EX-L01-07-22",
     "EX-L01-07-23",
-    "EX-L01-07-24"
+    "EX-L01-07-24",
+    "EX-L01-07-25",
+    "EX-L01-07-26",
+    "EX-L01-07-27"
   ]
 }

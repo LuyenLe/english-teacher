@@ -7,16 +7,16 @@ import { isLearnable, lessonsOfStage, orderedStages } from "../pathway/model";
 export type LessonState = "done" | "doing" | "new";
 /** "sofar": every lesson that is ready is finished, but the stage has more lessons to come. Never called finished. */
 export type StageState = "done" | "sofar" | "current" | "open" | "closed";
-export interface Facts { progress: Map<string, LearnerProgress>; tried: Set<string>; solved: Set<string>; last: LearnerProgress | null }
+export interface Facts { progress: Map<string, LearnerProgress>; tried: Set<string>; solved: Set<string>; last: LearnerProgress | null; /** last try of each exercise */ when: Map<string, string>; rows: Attempt[] }
 
 export function useFacts(): Facts | null {
   const [f, setF] = useState<Facts | null>(null);
   useEffect(() => {
     let live = true;
-    const empty = { progress: new Map(), tried: new Set<string>(), solved: new Set<string>(), last: null };
+    const empty = { progress: new Map(), tried: new Set<string>(), solved: new Set<string>(), last: null, when: new Map<string, string>(), rows: [] };
     Promise.all([store.service.listProgress(), store.attempts.listByLearner(store.service.learnerId), store.service.lastActiveLesson()]).then(
       ([p, a, last]: [LearnerProgress[], Attempt[], LearnerProgress | null]) =>
-        live && setF({ progress: new Map(p.map((x) => [x.lesson_id, x])), tried: new Set(a.map((x) => x.exercise_id)), solved: new Set(a.filter((x) => x.is_correct !== false).map((x) => x.exercise_id)), last }),
+        live && setF({ progress: new Map(p.map((x) => [x.lesson_id, x])), tried: new Set(a.map((x) => x.exercise_id)), solved: new Set(a.filter((x) => x.is_correct !== false).map((x) => x.exercise_id)), last, rows: a, when: a.reduce((m, x) => m.set(x.exercise_id, [m.get(x.exercise_id) ?? "", x.created_at].sort()[1]), new Map<string, string>()) }),
       () => live && setF(empty),
     );
     return () => {

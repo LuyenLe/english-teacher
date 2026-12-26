@@ -15,10 +15,10 @@ const contains = (hay: string, needle: string) => ` ${words(hay).join(" ")} `.in
 describe("draft import: nothing can look approved", () => {
   it("passes the app validator", () => expect(validateBundle(bundle)).toEqual([]));
 
-  it("is an AI draft: 19 lessons, 8 stages, all draft, nothing approved", () => {
+  it("is an AI draft: 23 lessons, 8 stages, all draft, nothing approved", () => {
     expect(parsed.data_class).toBe("ai_draft");
     expect(parsed.label).toBe(DRAFT_LABEL);
-    expect(parsed.lessons).toHaveLength(19);
+    expect(parsed.lessons).toHaveLength(23);
     expect(parsed.stages).toHaveLength(8);
     for (const x of [...parsed.lessons, ...parsed.stages]) expect(x.status).toBe("draft");
     expect(parsed.qa_approved_lessons).toEqual([]);

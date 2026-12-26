@@ -65,6 +65,35 @@ function Pick(face: Face & { many?: boolean }) {
   );
 }
 
+/** The question is print, the answers are voices: tap one to hear it and to choose it. The words stay hidden until the answer is known. */
+function PickSound(face: Face) {
+  const { ex, round } = face;
+  const t = useL();
+  const audio = useAudio();
+  const list = useMemo(() => shuffled(ex.options!, `${ex.exercise_id}/${round}`), [ex, round]);
+  const id = (o: { text: string }) => `aud-${ex.target?.kind === "grapheme" ? "ln" : "wd"}-${o.text.toLowerCase()}`;
+  return (
+    <>
+      <Target ex={ex} />
+      <p className="gloss">{t("pickSoundHow")}</p>
+      <div className="choices sounds" role="radiogroup" aria-label={ex.say!.text}>
+        {list.map((o, i) => {
+          const right = face.solved && ex.answer_key!.includes(o.id);
+          const out = face.tried.includes(o.id);
+          return (
+            <button type="button" key={o.id} role="radio" data-option={o.id} aria-checked={face.ans === o.id} aria-label={`${t("voice")} ${i + 1}${face.solved ? `: ${o.text}` : ""}`} disabled={face.locked || out}
+              className={`choice voice${face.ans === o.id ? " on" : ""}${right ? " right" : ""}${out && !right ? " out" : ""}${audio.playing === id(o) ? " playing" : ""}`} onClick={() => { face.set(o.id); if (audio.has(id(o))) audio.play([id(o)]); }}>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor" /><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" /></svg>
+              {face.solved ? <Print>{o.text}</Print> : <span aria-hidden="true">{i + 1}</span>}
+            </button>
+          );
+        })}
+      </div>
+      <AdultReads ids={list.map(id)} />
+    </>
+  );
+}
+
 function CountSounds(face: Face & { beats?: boolean }) {
   const t = useL();
   const [n, setN] = useState(0);
@@ -236,7 +265,7 @@ function WriteSentence(face: Face) {
 }
 
 const FACES: Record<string, (f: Face) => ReactNode> = {
-  pick: (f) => <Pick {...f} />, pick_many: (f) => <Pick {...f} many />, count_sounds: (f) => <CountSounds {...f} />, count_beats: (f) => <CountSounds {...f} beats />, tap_word: (f) => <TapWord {...f} />, tap_spot: (f) => <TapSpot {...f} />,
+  pick: (f) => <Pick {...f} />, pick_many: (f) => <Pick {...f} many />, count_sounds: (f) => <CountSounds {...f} />, count_beats: (f) => <CountSounds {...f} beats />, pick_sound: (f) => <PickSound {...f} />, tap_word: (f) => <TapWord {...f} />, tap_spot: (f) => <TapSpot {...f} />,
   tap_order: (f) => <TapOrder {...f} />, build: (f) => <Build {...f} />, build_sentence: (f) => <Build {...f} />, match: (f) => <Match {...f} />, spell: (f) => <Spell {...f} />, write_sentence: (f) => <WriteSentence {...f} />,
 };
 export const knownInteractions = [...Object.keys(FACES), "write"];
@@ -320,7 +349,7 @@ function Checked({ ex, round, onDone, onNext }: { ex: Exercise; round: number; o
   const Shown = FACES[ex.interaction ?? "pick"] ?? FACES.pick;
 
   return (
-    <div className={`activity do-${ex.interaction}`} onKeyDown={(e) => { if (e.key === "Enter" && !e.repeat && e.target instanceof HTMLInputElement && !solved && ready(ex, ans)) { e.preventDefault(); check(); } }}>
+    <div className={`activity do-${ex.interaction}`} data-exercise={ex.exercise_id} onKeyDown={(e) => { if (e.key === "Enter" && !e.repeat && e.target instanceof HTMLInputElement && !solved && ready(ex, ans)) { e.preventDefault(); check(); } }}>
       <SayBar say={ex.say!} then={ex.audio!.stimulus} />
       <div className={text ? "withtext" : undefined}>
         {text && <section className="passage" aria-label={text.title}>{text.title !== text.text && <Print className="ptitle">{text.title}</Print>}<ReadingText text={text.text} /></section>}
@@ -367,8 +396,8 @@ function Help({ ex, last }: { ex: Exercise; last: Ans | null }) {
     if (n?.kind === "end_mark") lines.push(t("note.end_mark"));
   } else if (typeof last === "string" && ex.options) {
     const text = ex.options.find((o) => o.id === last)?.text ?? "";
-    mine = [`aud-wd-${text.toLowerCase()}`, ...(ex.audio!.stimulus[0]?.startsWith("aud-ln-") ? [`aud-ln-${text}`] : [`aud-ph-${text}`])].filter(audio.has).slice(0, 1);
-    if (ex.interaction !== "tap_spot" && !ex.option_images) lines.push(<>{t("yourChoice")}: <Print>{text}</Print></>);
+    mine = [...(ex.target?.kind === "grapheme" && ex.interaction === "pick_sound" ? [] : [`aud-wd-${text.toLowerCase()}`]), ...(ex.interaction === "pick_sound" || ex.audio!.stimulus[0]?.startsWith("aud-ln-") ? [`aud-ln-${text}`] : [`aud-ph-${text}`])].filter(audio.has).slice(0, 1);
+    if (ex.interaction !== "tap_spot" && ex.interaction !== "pick_sound" && !ex.option_images) lines.push(<>{t("yourChoice")}: <Print>{text}</Print></>);
   }
   return (
     <div className="no">

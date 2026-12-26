@@ -142,7 +142,7 @@
         "letter-name recall",
         "fine-motor control for strokes"
       ],
-      "teaching_sequence": "Print concepts -> letter/word/sentence -> letter names in groups -> alphabet order -> pre-writing strokes -> lower-case formation by movement family -> oral sound play.",
+      "teaching_sequence": "Letter names A-Z in small groups -> print concepts -> letter/word/sentence -> capital and small pairs -> alphabet order -> pre-writing strokes -> lower-case formation by movement family -> oral sound play.",
       "knowledge_introduced": [
         "print concepts",
         "letter names A-Z",
@@ -166,6 +166,30 @@
       "relation_to_next": "Stage 01 uses letter shapes and names, left-to-right tracking (blending) and pencil control (letter formation with sounds).",
       "lessons": [
         {
+          "lesson_id": "L00-11",
+          "title": "The alphabet: read A to G",
+          "focus": "letter names A-G, three or four at a time; copy c a",
+          "status": "AUTHORED_DRAFT"
+        },
+        {
+          "lesson_id": "L00-12",
+          "title": "The alphabet: read H to N",
+          "focus": "letter names H-N; copy l i",
+          "status": "AUTHORED_DRAFT"
+        },
+        {
+          "lesson_id": "L00-13",
+          "title": "The alphabet: read O to U",
+          "focus": "letter names O-U; copy o t",
+          "status": "AUTHORED_DRAFT"
+        },
+        {
+          "lesson_id": "L00-14",
+          "title": "The alphabet: read V to Z",
+          "focus": "letter names V-Z, then all 26 in and out of order; copy v z",
+          "status": "AUTHORED_DRAFT"
+        },
+        {
           "lesson_id": "L00-01",
           "title": "Print: pictures, words, and where to start",
           "focus": "print concepts, direction, return sweep",
@@ -179,13 +203,13 @@
         },
         {
           "lesson_id": "L00-03",
-          "title": "Letter names and shapes: A to M",
+          "title": "Capital and small letters: A to M",
           "focus": "names, case matching, b/d, copy a b c d",
           "status": "AUTHORED_DRAFT"
         },
         {
           "lesson_id": "L00-04",
-          "title": "Letter names and shapes: N to Z, and alphabet order",
+          "title": "Capital and small letters: N to Z, and alphabet order",
           "focus": "names, case matching, alphabet order, copy s t p n",
           "status": "AUTHORED_DRAFT"
         },
@@ -251,7 +275,7 @@
         "decoding accuracy",
         "dictation"
       ],
-      "teaching_sequence": "Letter-sounds in groups of 4-5 (s a t p / i n m d / g o c k / e u r h / b f l j / v w y z x) -> blend and segment -> read decodable text -> spell -> sentence writing. s=/z/ taught last.",
+      "teaching_sequence": "Letter-sounds in groups of 4-5 (s a t p / i n m d / g o c k / e u r h / b f l j / v w y z x) -> blend sound by sound -> join vowel + ending, then first sound + ending -> read new words alone -> segment -> read decodable text -> spell -> sentence writing. s=/z/ taught last.",
       "knowledge_introduced": [
         "25 single-letter GPCs",
         "s as /z/",

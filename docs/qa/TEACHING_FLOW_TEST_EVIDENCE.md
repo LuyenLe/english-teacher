@@ -2,6 +2,27 @@
 
 Ngày 24/12/2026. Môi trường: Chromium không giao diện, máy chủ nội bộ 127.0.0.1. **Chưa thử với trẻ, chưa thử trên điện thoại thật, chưa có người nghe âm thanh.**
 
+## Cập nhật 26/12/2026: bảng chữ cái trước và đường đi tới đọc từ lạ (DR-003)
+
+Các bảng phía dưới là kết quả của bản 19 bài. Bản 23 bài (528 bài tập) đã chạy lại như sau.
+
+| Kiểm tra | Kết quả |
+|---|---|
+| `validate.py` | 0 lỗi, 0 cảnh báo |
+| Kiểm thử đơn vị và giao diện | 225 đạt |
+| Kiểm thử trình duyệt (e2e) | 27 đạt |
+| Trẻ mới đi hết 23 bài (`journey.mjs`) | 0 lỗi |
+| Làm đủ từng bài (`walk.mjs`), 390×844 hoặc 390×664 | 23 bài, 0 lỗi sau khi sửa |
+| Sai hai lần trước mỗi bài | l00-11, l00-14 ở 320×568; l01-01, l02-02 ở 390×844; l01-02, l02-01 ở 820×1180: 0 lỗi |
+| Máy tính 1280×860 | l00-13, l01-05: 0 lỗi |
+| Màn ngang 844×390 | l01-03: 0 lỗi |
+| “Ôn nhanh hôm nay” | nằm trong mọi lượt `walk.mjs`: 5 câu, xong thì báo xong |
+| Yêu cầu ra ngoài mạng | 0 |
+
+Lỗi tìm thấy và đã sửa: trên điện thoại cao 800 đến 960 px, thanh nút che 48 đến 62 px phần viết chữ ở L00-03 và L00-06.
+
+Chưa chạy lại trên bản 23 bài: ma trận đầy đủ 23 bài ở mọi cỡ màn hình, câu trả lời sai ở mọi bài.
+
 ## Kết quả
 
 | Kiểm tra | Kết quả |

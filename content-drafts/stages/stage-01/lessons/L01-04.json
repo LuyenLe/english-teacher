@@ -2,7 +2,7 @@
   "lesson_id": "L01-04",
   "stage_id": "S01",
   "title": "More sounds: e, u, r, h",
-  "order": 13,
+  "order": 17,
   "objectives": [
     {
       "objective_id": "L01-04.O1",
@@ -33,6 +33,11 @@
       "objective_id": "L01-04.O6",
       "text": "Form the letters e, u, r and h.",
       "x_text_vi": "Viết đúng nét các chữ e, u, r và h."
+    },
+    {
+      "objective_id": "L01-04.O7",
+      "text": "Read a word you have not seen before.",
+      "x_text_vi": "Tự đọc được một từ chưa gặp bao giờ."
     }
   ],
   "x_title_vi": "Thêm âm mới: e, u, r, h",
@@ -432,9 +437,105 @@
       }
     },
     {
+      "block_id": "BL-L01-04-18",
+      "type": "example",
+      "order": 11,
+      "body": "First join the vowel and the end. Then add the first sound. Read the word.",
+      "examples": [
+        "hen",
+        "pen",
+        "ten",
+        "pet",
+        "get",
+        "sun",
+        "run",
+        "hug",
+        "rug",
+        "mug"
+      ],
+      "asset_refs": [
+        "AUD-RM-en",
+        "AUD-PH-h",
+        "AUD-PH-e",
+        "AUD-PH-n",
+        "AUD-PH-p",
+        "AUD-PH-t",
+        "AUD-WD-hen",
+        "AUD-WD-pen",
+        "AUD-WD-ten",
+        "AUD-RM-et",
+        "AUD-PH-g",
+        "AUD-WD-pet",
+        "AUD-WD-get",
+        "AUD-RM-un",
+        "AUD-PH-s",
+        "AUD-PH-u",
+        "AUD-PH-r",
+        "AUD-WD-sun",
+        "AUD-WD-run",
+        "AUD-RM-ug",
+        "AUD-PH-m",
+        "AUD-WD-hug",
+        "AUD-WD-rug",
+        "AUD-WD-mug"
+      ],
+      "metadata": {
+        "title": "Join: the end first, then the first sound",
+        "title_vi": "Đánh vần: ghép vần trước, rồi thêm âm đầu",
+        "x_phase": "worked_example",
+        "families": [
+          {
+            "text": "en",
+            "audio": "aud-rm-en",
+            "words": [
+              "hen",
+              "pen",
+              "ten"
+            ]
+          },
+          {
+            "text": "et",
+            "audio": "aud-rm-et",
+            "words": [
+              "pet",
+              "get"
+            ]
+          },
+          {
+            "text": "un",
+            "audio": "aud-rm-un",
+            "words": [
+              "sun",
+              "run"
+            ]
+          },
+          {
+            "text": "ug",
+            "audio": "aud-rm-ug",
+            "words": [
+              "hug",
+              "rug",
+              "mug"
+            ]
+          }
+        ],
+        "say": {
+          "text": "First join the vowel and the end. Then add the first sound. Read the word.",
+          "vi": "Ghép vần trước. Rồi thêm âm đầu. Đọc cả từ.",
+          "audio": "AUD-SY-842d084c77"
+        },
+        "play": [],
+        "view": "onset_rime",
+        "adult": {
+          "en": "Two steps: e, n, en. Then h, en, hen. Say the sounds, not the letter names. Then change only the first letter: the end stays the same.",
+          "vi": "Đánh vần hai bước: “e – n – en”, rồi “h – en – hen”. Đọc ÂM, không đọc tên chữ. Sau đó chỉ đổi chữ đầu, phần vần giữ nguyên."
+        }
+      }
+    },
+    {
       "block_id": "BL-L01-04-11",
       "type": "exercise",
-      "order": 11,
+      "order": 12,
       "body": "Try these together. Listen, look and say the sounds.",
       "examples": [],
       "asset_refs": [],
@@ -457,7 +558,7 @@
     {
       "block_id": "BL-L01-04-12",
       "type": "exercise",
-      "order": 12,
+      "order": 13,
       "body": "Now try these by yourself.",
       "examples": [],
       "asset_refs": [],
@@ -479,9 +580,85 @@
       }
     },
     {
+      "block_id": "BL-L01-04-19",
+      "type": "exercise",
+      "order": 14,
+      "body": "Read the word first. Then choose.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Read the word you see",
+        "title_vi": "Nhìn từ và đọc",
+        "x_phase": "independent",
+        "exercise_ids": [
+          "EX-L01-04-29",
+          "EX-L01-04-30"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L01-04-20",
+      "type": "example",
+      "order": 15,
+      "body": "Read each word by yourself. Then tap to check.",
+      "examples": [
+        "hot",
+        "nut",
+        "hip"
+      ],
+      "asset_refs": [
+        "AUD-WD-hot",
+        "AUD-RM-ot",
+        "AUD-PH-h",
+        "AUD-PH-o",
+        "AUD-PH-t",
+        "AUD-WD-nut",
+        "AUD-RM-ut",
+        "AUD-PH-n",
+        "AUD-PH-u",
+        "AUD-WD-hip",
+        "AUD-RM-ip",
+        "AUD-PH-i",
+        "AUD-PH-p"
+      ],
+      "metadata": {
+        "title": "Read new words by yourself",
+        "title_vi": "Tự đọc từ mới",
+        "x_phase": "reading",
+        "cards": [
+          {
+            "word": "hot",
+            "rime": "ot",
+            "rime_audio": "aud-rm-ot"
+          },
+          {
+            "word": "nut",
+            "rime": "ut",
+            "rime_audio": "aud-rm-ut"
+          },
+          {
+            "word": "hip",
+            "rime": "ip",
+            "rime_audio": "aud-rm-ip"
+          }
+        ],
+        "say": {
+          "text": "Read each word by yourself. Then tap to check.",
+          "vi": "Con tự đọc từng từ. Rồi chạm để nghe kiểm tra.",
+          "audio": "AUD-SY-5c029df05c"
+        },
+        "play": [],
+        "view": "read_cards",
+        "adult": {
+          "en": "These words are new. Wait: count to five in your head before you help. If the word is hard, open “Help me join” and let the learner read it again.",
+          "vi": "Đây là những từ con chưa gặp. Hãy chờ: đếm thầm đến năm rồi mới giúp. Nếu khó, bấm “Giúp con ghép” rồi để con tự đọc lại cả từ."
+        }
+      }
+    },
+    {
       "block_id": "BL-L01-04-13",
       "type": "example",
-      "order": 13,
+      "order": 16,
       "body": "Read the passage aloud, then check the words you found hard.",
       "examples": [
         "Ted got a pet hen. The hen can run. Ted ran to the hen. Ted and the hen sat on a rug."
@@ -554,7 +731,7 @@
     {
       "block_id": "BL-L01-04-14",
       "type": "exercise",
-      "order": 14,
+      "order": 17,
       "body": "Read, then answer.",
       "examples": [],
       "asset_refs": [],
@@ -570,7 +747,7 @@
     {
       "block_id": "BL-L01-04-15",
       "type": "exercise",
-      "order": 15,
+      "order": 18,
       "body": "Listen, then write.",
       "examples": [],
       "asset_refs": [],
@@ -588,7 +765,7 @@
     {
       "block_id": "BL-L01-04-16",
       "type": "exercise",
-      "order": 16,
+      "order": 19,
       "body": "Five questions. Show what you know.",
       "examples": [],
       "asset_refs": [],
@@ -606,9 +783,25 @@
       }
     },
     {
+      "block_id": "BL-L01-04-21",
+      "type": "exercise",
+      "order": 20,
+      "body": "One word to read by yourself.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Read a new word",
+        "title_vi": "Đọc một từ mới",
+        "x_phase": "assessment",
+        "exercise_ids": [
+          "EX-L01-04-31"
+        ]
+      }
+    },
+    {
       "block_id": "BL-L01-04-17",
       "type": "summary",
-      "order": 17,
+      "order": 21,
       "body": "You know e, u, r, h and the tricky word 'to'. Next: b, f, l, j and the tricky words 'no' and 'go'.",
       "examples": [],
       "asset_refs": [],
@@ -640,15 +833,16 @@
       "EX-L01-04-25",
       "EX-L01-04-26",
       "EX-L01-04-27",
-      "EX-L01-04-28"
+      "EX-L01-04-28",
+      "EX-L01-04-31"
     ],
-    "pass": "4 of 5",
+    "pass": "5 of 6",
     "status": "PROPOSAL - mastery thresholds are an open PO decision"
   },
   "x_remediation_recommendation": "Wrong on vowel items (e, u): replay the new-code blocks and contrast with i/a/o using word pairs (pin/pen, pan/pun). Wrong on 'to': repeat the tricky-word block.",
   "x_known_gaps": [
-    "Missing files: 4 audio, 5 image.",
-    "7 of 21 listening exercises need an adult to read aloud because the sound file is missing.",
+    "Missing files: 0 audio, 5 image.",
+    "0 of 21 listening exercises need an adult to read aloud because the sound file is missing.",
     "Every sound file that exists is a DRAFT machine voice; no person has listened to and approved it."
   ],
   "x_gpc_scope": {
@@ -709,6 +903,9 @@
     "EX-L01-04-25",
     "EX-L01-04-26",
     "EX-L01-04-27",
-    "EX-L01-04-28"
+    "EX-L01-04-28",
+    "EX-L01-04-29",
+    "EX-L01-04-30",
+    "EX-L01-04-31"
   ]
 }

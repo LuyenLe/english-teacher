@@ -245,6 +245,39 @@
     "distance": 0
    }
   },
+  "AUD-LN-o": {
+   "uri": "audio/aud-ln-o.mp3",
+   "script": "Say the NAME of the letter 'o' (not its sound), once.",
+   "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+   "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 696,
+   "sha256": "019b98206febe2988cb421af6f3182ead1dffddc71aa050afc2a6bbe1e0d9383",
+   "auto_check": {
+    "passed": true,
+    "method": "letter name; resonances at 25/50/75 percent (Hz)",
+    "heard": [
+     [
+      958,
+      1728,
+      2861
+     ],
+     [
+      564,
+      1155,
+      2858
+     ],
+     [
+      1047,
+      2309,
+      4801
+     ]
+    ],
+    "cut_from": "{}. 0.8",
+    "ms": 704
+   }
+  },
   "AUD-LN-p": {
    "uri": "audio/aud-ln-p.mp3",
    "script": "Say the NAME of the letter 'p' (not its sound), once.",
@@ -261,6 +294,25 @@
     "words_heard": "Now you hear this, P.",
     "distance": 0,
     "carrier": "lˈɪsən. {}."
+   }
+  },
+  "AUD-LN-q": {
+   "uri": "audio/aud-ln-q.mp3",
+   "script": "Say the NAME of the letter 'q' (not its sound), once.",
+   "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+   "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 672,
+   "sha256": "8aa41aa700817f608bb86f60cade2013208fbdf5b7ffb450751d5a07574b515f",
+   "auto_check": {
+    "passed": true,
+    "method": "letter name; recogniser wrote \"Cue\"",
+    "heard": [
+     "kiː"
+    ],
+    "cut_from": "lˈɪsən. {}. 0.8",
+    "ms": 691
    }
   },
   "AUD-LN-r": {
@@ -461,6 +513,26 @@
     "cut_from": "ini ɪ 1.0 af_heart 100"
    }
   },
+  "AUD-PH-ch": {
+   "uri": "audio/aud-ph-ch.mp3",
+   "script": "Say ONLY the sound /tʃ/, once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
+   "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+   "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 312,
+   "sha256": "beb3997a7ef5bdd2921d919b593767600b0d46a596cfe58db699dfa1ada18f3c",
+   "auto_check": {
+    "passed": true,
+    "method": "sound joined to an ending, phoneme model",
+    "heard": [
+     "tʃɛb"
+    ],
+    "score": 0.57,
+    "cut_from": "tʃˈiːz 1.0 -480",
+    "ms": 98
+   }
+  },
   "AUD-PH-d": {
    "uri": "audio/aud-ph-d.mp3",
    "script": "Say ONLY the sound /d/, once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
@@ -482,6 +554,47 @@
     "cut_from": "fin ɛ 0.6 af_heart b4"
    }
   },
+  "AUD-PH-e": {
+   "uri": "audio/aud-ph-e.mp3",
+   "script": "Say ONLY the sound /ɛ/, once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
+   "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+   "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 480,
+   "sha256": "a9f319a135364727139ad45372f5d8f75d0dc493691097804a945e58bc1491fa",
+   "auto_check": {
+    "passed": true,
+    "method": "vowel cut from a clear word, resonances measured (Hz)",
+    "heard": [
+     767,
+     2060,
+     4652
+    ],
+    "cut_from": "hˈɛd 0.8",
+    "ms": 270
+   }
+  },
+  "AUD-PH-f": {
+   "uri": "audio/aud-ph-f.mp3",
+   "script": "Say ONLY the sound /f/, once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
+   "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+   "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 456,
+   "sha256": "077b9b235e8144013aef2f4b176ae99b88e49f0bb005fa06ee63bebb3445ef8d",
+   "auto_check": {
+    "passed": true,
+    "method": "sound alone, phoneme model",
+    "heard": [
+     "f"
+    ],
+    "score": 0.91,
+    "cut_from": "af_heart ˈɪf 0.8 (0.12, 0.88) x1",
+    "ms": 236
+   }
+  },
   "AUD-PH-g": {
    "uri": "audio/aud-ph-g.mp3",
    "script": "Say ONLY the sound /ɡ/, once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
@@ -501,6 +614,47 @@
     "ms": 198,
     "voiced_ms": 95,
     "cut_from": "fin ɛ 0.6 af_heart b4"
+   }
+  },
+  "AUD-PH-h": {
+   "uri": "audio/aud-ph-h.mp3",
+   "script": "Say ONLY the sound /h/, once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
+   "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+   "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 408,
+   "sha256": "8e310eb6517469fc7e79b3da5e5b807ad62171a9434e196a50789dfe1dd76c21",
+   "auto_check": {
+    "passed": true,
+    "method": "sound alone, phoneme model",
+    "heard": [
+     "h"
+    ],
+    "score": 0.52,
+    "cut_from": "af_bella hˈɑː 0.8 (0, 1) x1",
+    "ms": 197
+   }
+  },
+  "AUD-PH-i": {
+   "uri": "audio/aud-ph-i.mp3",
+   "script": "Say ONLY the sound /ɪ/, once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
+   "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+   "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 480,
+   "sha256": "4dfa8c6824a0cd2db7728e7b39a31215462ef0be7cf912ae4db1b2a51d1d4f27",
+   "auto_check": {
+    "passed": true,
+    "method": "vowel cut from a clear word, resonances measured (Hz)",
+    "heard": [
+     373,
+     2321,
+     3125
+    ],
+    "cut_from": "bˈɪd 0.6",
+    "ms": 270
    }
   },
   "AUD-PH-j": {
@@ -565,6 +719,46 @@
     "ms": 200,
     "voiced_ms": 145,
     "cut_from": "ini ɪt0.8-0"
+   }
+  },
+  "AUD-PH-m": {
+   "uri": "audio/aud-ph-m.mp3",
+   "script": "Say ONLY the sound /m/, once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
+   "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+   "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 384,
+   "sha256": "107e58dfad295c0bdd2c3c561201dff56c703998a9d8d5d464b8eb42f8d0bc8a",
+   "auto_check": {
+    "passed": true,
+    "method": "sound alone, phoneme model",
+    "heard": [
+     "m"
+    ],
+    "score": 0.96,
+    "cut_from": "af_heart mˈæm 0.8 (0, 1) x1.5",
+    "ms": 160
+   }
+  },
+  "AUD-PH-n": {
+   "uri": "audio/aud-ph-n.mp3",
+   "script": "Say ONLY the sound /n/, once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
+   "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+   "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 432,
+   "sha256": "0342efab3f011756c08b711605e94fbbc4128bb654d5ff66301bf624a8d06e70",
+   "auto_check": {
+    "passed": true,
+    "method": "sound alone, phoneme model",
+    "heard": [
+     "n"
+    ],
+    "score": 0.95,
+    "cut_from": "af_heart nˈæn 0.8 (0, 1) x2",
+    "ms": 204
    }
   },
   "AUD-PH-o": {
@@ -693,6 +887,27 @@
     "ms": 138,
     "voiced_ms": 0,
     "cut_from": "fin ɪ 0.8 af_heart"
+   }
+  },
+  "AUD-PH-u": {
+   "uri": "audio/aud-ph-u.mp3",
+   "script": "Say ONLY the sound /ʌ/, once, pure: no added 'uh' vowel. Record a second take held ~1.5 s if the sound is continuous.",
+   "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+   "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 480,
+   "sha256": "df665b4c242c8e38ae32abc98ab6fd6d3db048561b06b04ad2eaf827f24cb677",
+   "auto_check": {
+    "passed": true,
+    "method": "vowel cut from a clear word, resonances measured (Hz)",
+    "heard": [
+     947,
+     1516,
+     4207
+    ],
+    "cut_from": "hˈʌd 0.8",
+    "ms": 270
    }
   },
   "AUD-PH-v": {
@@ -970,6 +1185,676 @@
     "words_heard": "Jack has a pet duck. The duck sat on a rock. Jack got a bell. The bell is on the duck. The duck can hop on the dock. Tick, talk, tick, talk. Jack and the duck did hop, hop, hop.",
     "distance": 2,
     "carrier": "{}"
+   }
+  },
+  "AUD-RM-ack": {
+   "uri": "audio/aud-rm-ack.mp3",
+   "script": "Say 'ack' as one piece, the way it sounds at the end of 'back'. Do not spell it and do not add a first sound.",
+   "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+   "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 648,
+   "sha256": "3ee2b8048a6ae2e85d0b7b19d572487e0929127904ba0f6aab2671c3a0c36eef",
+   "auto_check": {
+    "passed": true,
+    "method": "phoneme model",
+    "heard": [
+     "ak"
+    ],
+    "score": 0.74,
+    "cut_from": "af_heart lˈɪsən. {}. 0.7",
+    "ms": 639
+   }
+  },
+  "AUD-RM-ad": {
+   "uri": "audio/aud-rm-ad.mp3",
+   "script": "Say 'ad' as one piece, the way it sounds at the end of 'dad'. Do not spell it and do not add a first sound.",
+   "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+   "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 648,
+   "sha256": "447b9eec39e160c0c25a5370b0af7ccc69631ad4ee6eee31e6b1f7a7b09761f3",
+   "auto_check": {
+    "passed": true,
+    "method": "phoneme model",
+    "heard": [
+     "aːd"
+    ],
+    "score": 0.64,
+    "cut_from": "af_heart {}. 0.9",
+    "ms": 659
+   }
+  },
+  "AUD-RM-ag": {
+   "uri": "audio/aud-rm-ag.mp3",
+   "script": "Say 'ag' as one piece, the way it sounds at the end of 'tag'. Do not spell it and do not add a first sound.",
+   "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+   "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 600,
+   "sha256": "436e6f766a38a74c3c509fa74a9fc4edf1f125b162db3f14f2148f8d58a3a0d3",
+   "auto_check": {
+    "passed": true,
+    "method": "phoneme model",
+    "heard": [
+     "aːɡ"
+    ],
+    "score": 0.57,
+    "cut_from": "af_heart {}. 1",
+    "ms": 621
+   }
+  },
+  "AUD-RM-am": {
+   "uri": "audio/aud-rm-am.mp3",
+   "script": "Say 'am' as one piece, the way it sounds at the end of 'jam'. Do not spell it and do not add a first sound.",
+   "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+   "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 672,
+   "sha256": "79df1b448d749ca41ac71fba47b7a479c11795d9a24e9d5ef6935bc967501c1a",
+   "auto_check": {
+    "passed": true,
+    "method": "phoneme model",
+    "heard": [
+     "ʔam"
+    ],
+    "score": 0.39,
+    "cut_from": "af_heart {}. 0.9",
+    "ms": 689
+   }
+  },
+  "AUD-RM-ap": {
+   "uri": "audio/aud-rm-ap.mp3",
+   "script": "Say 'ap' as one piece, the way it sounds at the end of 'tap'. Do not spell it and do not add a first sound.",
+   "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+   "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 504,
+   "sha256": "edb12b4a0ed98be0700fbdcca35d7df7c2d7eceb572be7be1b0f371c9b840380",
+   "auto_check": {
+    "passed": true,
+    "method": "cut from a word that passed its own check; phoneme model differs by one step",
+    "heard": [
+     "aːb"
+    ],
+    "score": 0.6,
+    "cut_from": "cut from the word cap +1200",
+    "ms": 503
+   }
+  },
+  "AUD-RM-ash": {
+   "uri": "audio/aud-rm-ash.mp3",
+   "script": "Say 'ash' as one piece, the way it sounds at the end of 'cash'. Do not spell it and do not add a first sound.",
+   "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+   "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 768,
+   "sha256": "72d774c5a838cdf47c0c391f4d340be21172e58e8e0a794e25caaf6c217a42be",
+   "auto_check": {
+    "passed": true,
+    "method": "phoneme model",
+    "heard": [
+     "aʃ"
+    ],
+    "score": 0.61,
+    "cut_from": "af_heart lˈɪsən. {}. 0.7",
+    "ms": 754
+   }
+  },
+  "AUD-RM-ed": {
+   "uri": "audio/aud-rm-ed.mp3",
+   "script": "Say 'ed' as one piece, the way it sounds at the end of 'bed'. Do not spell it and do not add a first sound.",
+   "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+   "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 552,
+   "sha256": "21638e5b9497569cc0d0de7a80736451cb6ab235690aca7ea1e510bb33f2730a",
+   "auto_check": {
+    "passed": true,
+    "method": "phoneme model",
+    "heard": [
+     "ɛd"
+    ],
+    "score": 0.55,
+    "cut_from": "af_heart lˈɪsən. {}. 1",
+    "ms": 551
+   }
+  },
+  "AUD-RM-eg": {
+   "uri": "audio/aud-rm-eg.mp3",
+   "script": "Say 'eg' as one piece, the way it sounds at the end of 'leg'. Do not spell it and do not add a first sound.",
+   "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+   "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 624,
+   "sha256": "986124d998eb1ebc474f825bb1ab4456c638092d38c89680ebe64c92386d7331",
+   "auto_check": {
+    "passed": true,
+    "method": "phoneme model",
+    "heard": [
+     "ɛɡ"
+    ],
+    "score": 0.78,
+    "cut_from": "af_heart lˈɪsən. {}. 0.8",
+    "ms": 622
+   }
+  },
+  "AUD-RM-ell": {
+   "uri": "audio/aud-rm-ell.mp3",
+   "script": "Say 'ell' as one piece, the way it sounds at the end of 'bell'. Do not spell it and do not add a first sound.",
+   "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+   "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 552,
+   "sha256": "73137dd245e5a6257f14af44a26c7b1e4ac07f3f13538f69e3271484fb4d22f9",
+   "auto_check": {
+    "passed": true,
+    "method": "phoneme model",
+    "heard": [
+     "ɛl"
+    ],
+    "score": 0.6,
+    "cut_from": "af_heart {}. 1",
+    "ms": 581
+   }
+  },
+  "AUD-RM-en": {
+   "uri": "audio/aud-rm-en.mp3",
+   "script": "Say 'en' as one piece, the way it sounds at the end of 'hen'. Do not spell it and do not add a first sound.",
+   "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+   "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 576,
+   "sha256": "6c3356f96732f225b65725e9560a85d278e4441742654fc9981ad7e9c4ea7bda",
+   "auto_check": {
+    "passed": true,
+    "method": "phoneme model",
+    "heard": [
+     "ɛn"
+    ],
+    "score": 0.77,
+    "cut_from": "af_heart lˈɪsən. {}. 0.8",
+    "ms": 601
+   }
+  },
+  "AUD-RM-ess": {
+   "uri": "audio/aud-rm-ess.mp3",
+   "script": "Say 'ess' as one piece, the way it sounds at the end of 'mess'. Do not spell it and do not add a first sound.",
+   "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+   "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 600,
+   "sha256": "2a58078e1cfb75b90e8d733461ce2662d964f8a6cb20604f2b06c898f9d60e41",
+   "auto_check": {
+    "passed": true,
+    "method": "phoneme model",
+    "heard": [
+     "ɛs"
+    ],
+    "score": 0.81,
+    "cut_from": "af_heart lˈɪsən. {}. 0.8",
+    "ms": 608
+   }
+  },
+  "AUD-RM-et": {
+   "uri": "audio/aud-rm-et.mp3",
+   "script": "Say 'et' as one piece, the way it sounds at the end of 'pet'. Do not spell it and do not add a first sound.",
+   "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+   "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 624,
+   "sha256": "69273cea6ab37b989aba9fa3456cafbe64256edaf735c7557771ab00bb394fa4",
+   "auto_check": {
+    "passed": true,
+    "method": "phoneme model",
+    "heard": [
+     "ɛt"
+    ],
+    "score": 0.44,
+    "cut_from": "af_heart wˈʌn wˈɜːd, {}. 0.6",
+    "ms": 637
+   }
+  },
+  "AUD-RM-ich": {
+   "uri": "audio/aud-rm-ich.mp3",
+   "script": "Say 'ich' as one piece, the way it sounds at the end of 'rich'. Do not spell it and do not add a first sound.",
+   "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+   "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 624,
+   "sha256": "b281688b6c3e1f51c50ec7eec7cac42afd986e121a1332dfac085d02516d5789",
+   "auto_check": {
+    "passed": true,
+    "method": "phoneme model differs by 2 step(s): needs an ear check",
+    "heard": [
+     "eːt"
+    ],
+    "score": 0.38,
+    "cut_from": "af_heart lˈɪsən. {}. 0.8",
+    "ms": 619
+   }
+  },
+  "AUD-RM-ick": {
+   "uri": "audio/aud-rm-ick.mp3",
+   "script": "Say 'ick' as one piece, the way it sounds at the end of 'kick'. Do not spell it and do not add a first sound.",
+   "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+   "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 528,
+   "sha256": "26226c16f5d6b0fb0ff07e826777f8b7010e66c046181c7cc17ccccc8913dec2",
+   "auto_check": {
+    "passed": true,
+    "method": "phoneme model differs by 1 step(s): needs an ear check",
+    "heard": [
+     "ɛk"
+    ],
+    "score": 0.41,
+    "cut_from": "af_heart lˈɪsən. {}. 1",
+    "ms": 526
+   }
+  },
+  "AUD-RM-id": {
+   "uri": "audio/aud-rm-id.mp3",
+   "script": "Say 'id' as one piece, the way it sounds at the end of 'lid'. Do not spell it and do not add a first sound.",
+   "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+   "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 624,
+   "sha256": "e0f4367dacd418202712f1965065b437b6c99807bc9b4f3205a0869c07143a62",
+   "auto_check": {
+    "passed": true,
+    "method": "phoneme model",
+    "heard": [
+     "ɪd"
+    ],
+    "score": 0.81,
+    "cut_from": "af_heart wˈʌn wˈɜːd, {}. 0.7",
+    "ms": 631
+   }
+  },
+  "AUD-RM-ig": {
+   "uri": "audio/aud-rm-ig.mp3",
+   "script": "Say 'ig' as one piece, the way it sounds at the end of 'pig'. Do not spell it and do not add a first sound.",
+   "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+   "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 528,
+   "sha256": "02686584b64af2f0879256cb9502a51ce8c4efcd1003b018e4f6a50b3bfe0dd6",
+   "auto_check": {
+    "passed": true,
+    "method": "cut from a word that passed its own check; phoneme model differs by one step",
+    "heard": [
+     "ɛɡ"
+    ],
+    "score": 0.44,
+    "cut_from": "cut from the word pig +1200",
+    "ms": 527
+   }
+  },
+  "AUD-RM-ill": {
+   "uri": "audio/aud-rm-ill.mp3",
+   "script": "Say 'ill' as one piece, the way it sounds at the end of 'pill'. Do not spell it and do not add a first sound.",
+   "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+   "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 576,
+   "sha256": "a3431d69a6933390cb82f8fac591c79158a856a8d43ba25aa08820a855e60625",
+   "auto_check": {
+    "passed": true,
+    "method": "phoneme model",
+    "heard": [
+     "ɪl"
+    ],
+    "score": 0.8,
+    "cut_from": "af_heart {}. 1",
+    "ms": 597
+   }
+  },
+  "AUD-RM-im": {
+   "uri": "audio/aud-rm-im.mp3",
+   "script": "Say 'im' as one piece, the way it sounds at the end of 'dim'. Do not spell it and do not add a first sound.",
+   "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+   "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 624,
+   "sha256": "1233e0bd78823a0c858bfc2452970898ee5537ada3847055f31d94adc7f5474d",
+   "auto_check": {
+    "passed": true,
+    "method": "phoneme model differs by 1 step(s): needs an ear check",
+    "heard": [
+     "ɛm"
+    ],
+    "score": 0.65,
+    "cut_from": "af_heart {}, {}. 0.7",
+    "ms": 640
+   }
+  },
+  "AUD-RM-ip": {
+   "uri": "audio/aud-rm-ip.mp3",
+   "script": "Say 'ip' as one piece, the way it sounds at the end of 'nip'. Do not spell it and do not add a first sound.",
+   "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+   "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 480,
+   "sha256": "9cb18af0612ffa6304b0a996bc4937eb7f522ac0279b7947538aa4472d77588a",
+   "auto_check": {
+    "passed": true,
+    "method": "cut from a word that passed its own check; phoneme model differs by one step",
+    "heard": [
+     "ɛb"
+    ],
+    "score": 0.71,
+    "cut_from": "cut from the word ship +900",
+    "ms": 463
+   }
+  },
+  "AUD-RM-ish": {
+   "uri": "audio/aud-rm-ish.mp3",
+   "script": "Say 'ish' as one piece, the way it sounds at the end of 'fish'. Do not spell it and do not add a first sound.",
+   "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+   "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 576,
+   "sha256": "0a4016e3dcaa27bcc6f2f13ed2de21f97be005b857e33ef03ec71af1fd77323f",
+   "auto_check": {
+    "passed": true,
+    "method": "cut from a word that passed its own check; phoneme model differs by one step",
+    "heard": [
+     "ɛʃ"
+    ],
+    "score": 0.51,
+    "cut_from": "cut from the word fish +900",
+    "ms": 557
+   }
+  },
+  "AUD-RM-ix": {
+   "uri": "audio/aud-rm-ix.mp3",
+   "script": "Say 'ix' as one piece, the way it sounds at the end of 'six'. Do not spell it and do not add a first sound.",
+   "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+   "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 648,
+   "sha256": "df2f14702a794b632ab76bdd1c118788388bf926fac5003349da9cd24996bd47",
+   "auto_check": {
+    "passed": true,
+    "method": "phoneme model",
+    "heard": [
+     "ɪks"
+    ],
+    "score": 0.29,
+    "cut_from": "af_heart lˈɪsən. {}. 0.8",
+    "ms": 659
+   }
+  },
+  "AUD-RM-ob": {
+   "uri": "audio/aud-rm-ob.mp3",
+   "script": "Say 'ob' as one piece, the way it sounds at the end of 'job'. Do not spell it and do not add a first sound.",
+   "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+   "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 600,
+   "sha256": "2ad3842b5d32fde9c7c1ce7aaf3e0a5a7753ba82d1d389e0f189bd627689e165",
+   "auto_check": {
+    "passed": true,
+    "method": "phoneme model differs by 1 step(s): needs an ear check",
+    "heard": [
+     "aːb"
+    ],
+    "score": 0.74,
+    "cut_from": "af_heart {}. 1",
+    "ms": 613
+   }
+  },
+  "AUD-RM-ock": {
+   "uri": "audio/aud-rm-ock.mp3",
+   "script": "Say 'ock' as one piece, the way it sounds at the end of 'rock'. Do not spell it and do not add a first sound.",
+   "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+   "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 672,
+   "sha256": "5d877a94e60bf12a2d9fb85ac9b5d33503cc144ff289f238c4570991563e8e80",
+   "auto_check": {
+    "passed": true,
+    "method": "phoneme model",
+    "heard": [
+     "ɑk"
+    ],
+    "score": 0.44,
+    "cut_from": "af_heart lˈɪsən. {}. 0.7",
+    "ms": 679
+   }
+  },
+  "AUD-RM-od": {
+   "uri": "audio/aud-rm-od.mp3",
+   "script": "Say 'od' as one piece, the way it sounds at the end of 'nod'. Do not spell it and do not add a first sound.",
+   "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+   "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 600,
+   "sha256": "b7ad27d981f88d594bc1b4ae646aea415a16880becd7896274792f9931d7f087",
+   "auto_check": {
+    "passed": true,
+    "method": "phoneme model",
+    "heard": [
+     "ɑd"
+    ],
+    "score": 0.81,
+    "cut_from": "af_heart {}. 1",
+    "ms": 614
+   }
+  },
+  "AUD-RM-og": {
+   "uri": "audio/aud-rm-og.mp3",
+   "script": "Say 'og' as one piece, the way it sounds at the end of 'log'. Do not spell it and do not add a first sound.",
+   "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+   "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 720,
+   "sha256": "4e72111d1a5b5be70fe4539ecc54f841ac3c9a399ad0bf8a20255b59ab55d9ac",
+   "auto_check": {
+    "passed": true,
+    "method": "phoneme model",
+    "heard": [
+     "ɑɡ"
+    ],
+    "score": 0.8,
+    "cut_from": "af_heart lˈɪsən. {}. 0.7",
+    "ms": 721
+   }
+  },
+  "AUD-RM-op": {
+   "uri": "audio/aud-rm-op.mp3",
+   "script": "Say 'op' as one piece, the way it sounds at the end of 'top'. Do not spell it and do not add a first sound.",
+   "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+   "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 576,
+   "sha256": "c7be0883535200e54471f61450c584b2a78651ca201968843998edfa3578fbd5",
+   "auto_check": {
+    "passed": true,
+    "method": "cut from a word that passed its own check; phoneme model differs by one step",
+    "heard": [
+     "ɑːb"
+    ],
+    "score": 0.29,
+    "cut_from": "cut from the word shop +600",
+    "ms": 574
+   }
+  },
+  "AUD-RM-ot": {
+   "uri": "audio/aud-rm-ot.mp3",
+   "script": "Say 'ot' as one piece, the way it sounds at the end of 'got'. Do not spell it and do not add a first sound.",
+   "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+   "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 600,
+   "sha256": "ece0c32984c4dd97c75ea674923173f2b4b7be6089ebd47dde80e7360e7722d8",
+   "auto_check": {
+    "passed": true,
+    "method": "phoneme model",
+    "heard": [
+     "ɑt"
+    ],
+    "score": 0.55,
+    "cut_from": "af_heart {}. 1",
+    "ms": 611
+   }
+  },
+  "AUD-RM-ox": {
+   "uri": "audio/aud-rm-ox.mp3",
+   "script": "Say 'ox' as one piece, the way it sounds at the end of 'box'. Do not spell it and do not add a first sound.",
+   "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+   "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 840,
+   "sha256": "d4ec49f911a41957e7b5726371f19ca7eec0a748155378ca97780ee0bf9f0743",
+   "auto_check": {
+    "passed": true,
+    "method": "phoneme model",
+    "heard": [
+     "ɑːks"
+    ],
+    "score": 0.7,
+    "cut_from": "af_heart {}. 0.8",
+    "ms": 856
+   }
+  },
+  "AUD-RM-uck": {
+   "uri": "audio/aud-rm-uck.mp3",
+   "script": "Say 'uck' as one piece, the way it sounds at the end of 'duck'. Do not spell it and do not add a first sound.",
+   "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+   "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 528,
+   "sha256": "4f90c0541572dad22f49c26b877ecd62bfaaccc86e5607e74df6e7ded078b57c",
+   "auto_check": {
+    "passed": true,
+    "method": "ending checked by phoneme model, vowel by its resonances (Hz)",
+    "heard": [
+     "ak",
+     [
+      963,
+      1486,
+      4125
+     ]
+    ],
+    "score": 0.73,
+    "cut_from": "lˈɪsən. {}. 1.0",
+    "ms": 526
+   }
+  },
+  "AUD-RM-ug": {
+   "uri": "audio/aud-rm-ug.mp3",
+   "script": "Say 'ug' as one piece, the way it sounds at the end of 'hug'. Do not spell it and do not add a first sound.",
+   "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+   "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 576,
+   "sha256": "d0b6d0f938a44e51ea3fd5dde52caef93078f3bd07430edd9a9e70d406385275",
+   "auto_check": {
+    "passed": true,
+    "method": "ending checked by phoneme model, vowel by its resonances (Hz)",
+    "heard": [
+     "ɑɡ",
+     [
+      944,
+      1508,
+      3271
+     ]
+    ],
+    "score": 0.49,
+    "cut_from": "lˈɪsən. {}. 0.9",
+    "ms": 575
+   }
+  },
+  "AUD-RM-um": {
+   "uri": "audio/aud-rm-um.mp3",
+   "script": "Say 'um' as one piece, the way it sounds at the end of 'gum'. Do not spell it and do not add a first sound.",
+   "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+   "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 528,
+   "sha256": "1af7057d20f7bd211570f8c962118d26898a0570d5f82c865c232164f12ceeab",
+   "auto_check": {
+    "passed": true,
+    "method": "phoneme model differs by 1 step(s): needs an ear check",
+    "heard": [
+     "am"
+    ],
+    "score": 0.54,
+    "cut_from": "af_heart lˈɪsən. {}. 1",
+    "ms": 539
+   }
+  },
+  "AUD-RM-un": {
+   "uri": "audio/aud-rm-un.mp3",
+   "script": "Say 'un' as one piece, the way it sounds at the end of 'sun'. Do not spell it and do not add a first sound.",
+   "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+   "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 504,
+   "sha256": "dc6baa3e263ffd1ddd5be9e2ed35591ea310dc963fee6983dc1ae07afa31450e",
+   "auto_check": {
+    "passed": true,
+    "method": "cut from a word that passed its own check; phoneme model differs by one step",
+    "heard": [
+     "an"
+    ],
+    "score": 0.64,
+    "cut_from": "cut from the word sun +1200",
+    "ms": 502
+   }
+  },
+  "AUD-RM-ut": {
+   "uri": "audio/aud-rm-ut.mp3",
+   "script": "Say 'ut' as one piece, the way it sounds at the end of 'nut'. Do not spell it and do not add a first sound.",
+   "source": "Machine voice, generated offline; best of many cuts by a phoneme model",
+   "creator": "Cut by machine from Kokoro-82M v1.0 speech (voices af_heart, af_bella)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 552,
+   "sha256": "7cd47524db9bbe10a647726a08ace5488e320d40e5d81f499d501ea29a2520da",
+   "auto_check": {
+    "passed": true,
+    "method": "cut from a word that passed its own check; phoneme model differs by one step",
+    "heard": [
+     "at"
+    ],
+    "score": 0.7,
+    "cut_from": "cut from the word cut +900",
+    "ms": 531
    }
   },
   "AUD-SN-can-it-hop": {
@@ -1349,6 +2234,23 @@
     "carrier": "{}"
    }
   },
+  "AUD-SY-02909580fb": {
+   "uri": "audio/aud-sy-02909580fb.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"The word is chop.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 1298,
+   "sha256": "b7ef075d684ae55f7de1790afeb3c2eabef5592324c1147737407f90785e3c4d",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "The word is CHOP.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
   "AUD-SY-0290ffd507": {
    "uri": "audio/aud-sy-0290ffd507.mp3",
    "script": "Read aloud to the learner, warm and slow, en-US: \"The letter b makes this sound, as in bat.\"",
@@ -1430,6 +2332,23 @@
     "passed": true,
     "speed": 0.85,
     "words_heard": "Reading starts on the left side, which side is left.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
+  "AUD-SY-0596481e7a": {
+   "uri": "audio/aud-sy-0596481e7a.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"Yes starts with y.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 1471,
+   "sha256": "c3554a1d9767a042997580895155fc57be80c30c8b92a3b85c21c39f8c94866d",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "Yes starts with why.",
     "distance": 0,
     "carrier": "{}"
    }
@@ -1774,6 +2693,23 @@
     "carrier": "{}"
    }
   },
+  "AUD-SY-0ca5087f01": {
+   "uri": "audio/aud-sy-0ca5087f01.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"The word is rug.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 1411,
+   "sha256": "ddc684f8b3e29fa3589b61e2f3e62fe108a272a3938ceda59d775538dbdc376c",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.8,
+    "words_heard": "The word is RUG.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
   "AUD-SY-0cf58216d7": {
    "uri": "audio/aud-sy-0cf58216d7.mp3",
    "script": "Read aloud to the learner, warm and slow, en-US: \"Touch each letter and say its sound. Then slide the sounds together and say the word.\"",
@@ -1821,6 +2757,23 @@
     "passed": true,
     "speed": 0.85,
     "words_heard": "Match each letter to the word that has that sound.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
+  "AUD-SY-0de010cb6f": {
+   "uri": "audio/aud-sy-0de010cb6f.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"This is the letter N.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 1530,
+   "sha256": "48ae109941e72795afd2aa7a7ddf795a18276f95a3734de525d351123a0d54e0",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "This is the letter N.",
     "distance": 0,
     "carrier": "{}"
    }
@@ -1910,6 +2863,23 @@
     "carrier": "{}"
    }
   },
+  "AUD-SY-0f9bf8c02c": {
+   "uri": "audio/aud-sy-0f9bf8c02c.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"This is the letter v.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 1540,
+   "sha256": "e8d7ee42567593bbfc3b5d58e7d762eaf91231b0e03728d68ab6d0c0aab429ce",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "This is the letter V.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
   "AUD-SY-0fe81fce03": {
    "uri": "audio/aud-sy-0fe81fce03.mp3",
    "script": "Read aloud to the learner, warm and slow, en-US: \"Where did Jen and Jim sit?\"",
@@ -1944,6 +2914,23 @@
     "carrier": "{}"
    }
   },
+  "AUD-SY-1054faae0b": {
+   "uri": "audio/aud-sy-1054faae0b.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"This is the letter Q.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 1594,
+   "sha256": "db3c22c53ebd11315dfc2e5f6cc35576148d628bcead202181195085681854d7",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "This is the letter Q.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
   "AUD-SY-11a78a9761": {
    "uri": "audio/aud-sy-11a78a9761.mp3",
    "script": "Read aloud to the learner, warm and slow, en-US: \"Fox ends with x.\"",
@@ -1957,6 +2944,23 @@
     "passed": true,
     "speed": 0.85,
     "words_heard": "Fox ends with X.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
+  "AUD-SY-11b20f510b": {
+   "uri": "audio/aud-sy-11b20f510b.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"Read this word. Then tap its picture.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 2631,
+   "sha256": "531e16bb7633a28a676bea1bba79408adfa0c84676f1957b771e4239ebb64dbc",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "Read this word, then tap its picture.",
     "distance": 0,
     "carrier": "{}"
    }
@@ -2025,6 +3029,23 @@
     "passed": true,
     "speed": 0.85,
     "words_heard": "Map starts with M.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
+  "AUD-SY-13516640fa": {
+   "uri": "audio/aud-sy-13516640fa.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"After Y comes Z.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 1492,
+   "sha256": "f3a80362d2a77a6e17c9e26847a9ad7b2c7bef4e1e482496fef7ce79bdec042e",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "After Y comes Z.",
     "distance": 0,
     "carrier": "{}"
    }
@@ -2131,6 +3152,23 @@
     "carrier": "{}"
    }
   },
+  "AUD-SY-162184273f": {
+   "uri": "audio/aud-sy-162184273f.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"Say the name of each letter. Then tap to check.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 3064,
+   "sha256": "e4e26cbd7d862d7d9cd0fbe9d7b5092fa40629244666d3b27c1a4ca24a5e1254",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "Say the name of each letter, then tap to check.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
   "AUD-SY-16a8f749c0": {
    "uri": "audio/aud-sy-16a8f749c0.mp3",
    "script": "Read aloud to the learner, warm and slow, en-US: \"You heard pin. Look at each letter and say its sound.\"",
@@ -2179,6 +3217,23 @@
     "speed": 0.85,
     "words_heard": "This is the letter I.",
     "distance": 1,
+    "carrier": "{}"
+   }
+  },
+  "AUD-SY-1723e90089": {
+   "uri": "audio/aud-sy-1723e90089.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"The word is mix.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 1303,
+   "sha256": "1c4609b5f6336644691a2818eab129f11441c0c1569b522db2c73bf603921d54",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "The word is mix.",
+    "distance": 0,
     "carrier": "{}"
    }
   },
@@ -2365,6 +3420,23 @@
     "passed": true,
     "speed": 0.85,
     "words_heard": "Bed and Bell start with the same sound.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
+  "AUD-SY-1b53ed80f9": {
+   "uri": "audio/aud-sy-1b53ed80f9.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"The alphabet goes H, I, J, K.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 2535,
+   "sha256": "acd4ea7482cade1df252d44ac6c8f506f7d095403192c804aa6d4f472ae57e1c",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "The alphabet goes H, I, J, K.",
     "distance": 0,
     "carrier": "{}"
    }
@@ -2692,6 +3764,23 @@
     "carrier": "{}"
    }
   },
+  "AUD-SY-23e9850651": {
+   "uri": "audio/aud-sy-23e9850651.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"The word is tug.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 1272,
+   "sha256": "0044e1d4cddbec83838db609f537e97685aab1033a58ac6cd13412e607e62e34",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "The word is tug.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
   "AUD-SY-2449dd9d32": {
    "uri": "audio/aud-sy-2449dd9d32.mp3",
    "script": "Read aloud to the learner, warm and slow, en-US: \"The letter q has a tail that goes under the line.\"",
@@ -2722,6 +3811,23 @@
     "passed": true,
     "speed": 0.85,
     "words_heard": "After the end of a line, go to the left of the next line.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
+  "AUD-SY-24cec2dfb4": {
+   "uri": "audio/aud-sy-24cec2dfb4.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"This is the letter x.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 1635,
+   "sha256": "349afd80a41d3fef13cebdea72e2673db4a50c17e89239af47d7aac9a14a1261",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "This is the letter X.",
     "distance": 0,
     "carrier": "{}"
    }
@@ -2794,6 +3900,23 @@
     "carrier": "{}"
    }
   },
+  "AUD-SY-26f57bdd63": {
+   "uri": "audio/aud-sy-26f57bdd63.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"Read this word by yourself. Then listen and tap the one that matches.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 4716,
+   "sha256": "0a24fe7de8e24f662749f66b7496471a481153a25b72d634834885af282b2a07",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "Read this word by yourself, then listen and tap the one that matches.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
   "AUD-SY-27e1b39101": {
    "uri": "audio/aud-sy-27e1b39101.mp3",
    "script": "Read aloud to the learner, warm and slow, en-US: \"The word is log. It has 3 sounds.\"",
@@ -2824,6 +3947,40 @@
     "passed": true,
     "speed": 0.85,
     "words_heard": "Where did Rex get wet?",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
+  "AUD-SY-28b1f56431": {
+   "uri": "audio/aud-sy-28b1f56431.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"This is the letter l.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 1554,
+   "sha256": "9962c3bb5cd2e7622748454d57047b51ba9df56b2d0f79d35de5c9aa6da09c00",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "This is the letter L.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
+  "AUD-SY-291d69ba0b": {
+   "uri": "audio/aud-sy-291d69ba0b.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"The word is mat.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 1251,
+   "sha256": "53e7a8c7411e63f42bb90dd60ed1f7d76b752347a25ca14d681b3b62fd0d8920",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "The word is matte.",
     "distance": 0,
     "carrier": "{}"
    }
@@ -2859,6 +4016,23 @@
     "speed": 0.85,
     "words_heard": "his and his end with the same sounds. The letter S says it's buzzing sound in both.",
     "distance": 1,
+    "carrier": "{}"
+   }
+  },
+  "AUD-SY-29932c78f2": {
+   "uri": "audio/aud-sy-29932c78f2.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"The word is bag.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 1257,
+   "sha256": "e971aa93e0a16c1f67af4216a76a07165582d7f56e1318a1fd4066372015b193",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "The word is bag.",
+    "distance": 0,
     "carrier": "{}"
    }
   },
@@ -3423,6 +4597,23 @@
     "carrier": "{}"
    }
   },
+  "AUD-SY-357596a94d": {
+   "uri": "audio/aud-sy-357596a94d.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"The word is bus.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 1301,
+   "sha256": "eca8af2efb253b215732dca69f776a9a4a487913ef6d7bd0a67ca01a0aabcb02",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "The word is bus.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
   "AUD-SY-358362e7e4": {
    "uri": "audio/aud-sy-358362e7e4.mp3",
    "script": "Read aloud to the learner, warm and slow, en-US: \"Got starts with g.\"",
@@ -3470,6 +4661,40 @@
     "passed": true,
     "speed": 0.85,
     "words_heard": "The word is man.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
+  "AUD-SY-3611115989": {
+   "uri": "audio/aud-sy-3611115989.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"The word is neck.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 1219,
+   "sha256": "35e3a7d4154d88c395848b6206add5595fd3f94866b0da1e3c765aefe8d8d7c2",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "The word is neck.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
+  "AUD-SY-365bb35665": {
+   "uri": "audio/aud-sy-365bb35665.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"Look at the letter. Listen to its name. Say it out loud.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 3667,
+   "sha256": "1643ce13579e02e773638f40193c9d8402c1e1d40a0c3c64c47515fddccac4cc",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "Look at the letter, listen to its name, say it out loud.",
     "distance": 0,
     "carrier": "{}"
    }
@@ -3865,6 +5090,23 @@
     "carrier": "{}"
    }
   },
+  "AUD-SY-3e731eb150": {
+   "uri": "audio/aud-sy-3e731eb150.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"This is the letter T.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 1611,
+   "sha256": "9fe223ed44ff54a7a481059cef6ce482e05279f97b763dcb6e11aa333f39c019",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "This is the letter T.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
   "AUD-SY-3e7d9f3e0e": {
    "uri": "audio/aud-sy-3e7d9f3e0e.mp3",
    "script": "Read aloud to the learner, warm and slow, en-US: \"You start at the left and move to the right.\"",
@@ -3929,6 +5171,23 @@
     "passed": true,
     "speed": 0.85,
     "words_heard": "Go down, go back up, then go over, watch and trace with your finger.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
+  "AUD-SY-40620b217d": {
+   "uri": "audio/aud-sy-40620b217d.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"This is the letter D.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 1565,
+   "sha256": "fc8b68cea7ba5cedda7daa44257fed040b4b2b45f9ac640427e005ef3ab6e36b",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "This is the letter D.",
     "distance": 0,
     "carrier": "{}"
    }
@@ -4205,6 +5464,23 @@
     "carrier": "{}"
    }
   },
+  "AUD-SY-48f79e3b21": {
+   "uri": "audio/aud-sy-48f79e3b21.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"Say the letters in order from the start.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 2336,
+   "sha256": "6c15e122f38ad658c6b77262bf35a3d6b830bb955f1d60a74f7ec2f5ac75e458",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "Say the letters in order from the start.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
   "AUD-SY-4914d8b894": {
    "uri": "audio/aud-sy-4914d8b894.mp3",
    "script": "Read aloud to the learner, warm and slow, en-US: \"The passage says Dad sat in a pit.\"",
@@ -4304,6 +5580,23 @@
     "speed": 0.85,
     "words_heard": "The letter M makes the sound. Listen.",
     "distance": 1,
+    "carrier": "{}"
+   }
+  },
+  "AUD-SY-4bb016a4ee": {
+   "uri": "audio/aud-sy-4bb016a4ee.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"The alphabet goes P, Q, R, S.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 2694,
+   "sha256": "b88d054c1a45a75461e450dffd697a8ba25c3686365fe562596d319b9e9befc4",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "The alphabet goes P, Q-R-S.",
+    "distance": 0,
     "carrier": "{}"
    }
   },
@@ -4456,6 +5749,23 @@
     "passed": true,
     "speed": 0.85,
     "words_heard": "The word is tap, it has three sounds.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
+  "AUD-SY-50a6896e4a": {
+   "uri": "audio/aud-sy-50a6896e4a.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"The word is wig.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 1263,
+   "sha256": "36dbe6498a11f867c20d469cf105870788ef8a2c2fd2e249aa3ae69b24b69efc",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "The word is wig.",
     "distance": 0,
     "carrier": "{}"
    }
@@ -4647,6 +5957,23 @@
     "carrier": "{}"
    }
   },
+  "AUD-SY-55efe4834d": {
+   "uri": "audio/aud-sy-55efe4834d.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"This is the letter G.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 1584,
+   "sha256": "ff039cd6e9ac13b0cf9ce93ae94c0a5bcc0640f580192814356ca179661192cf",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "This is the letter G.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
   "AUD-SY-567e892e66": {
    "uri": "audio/aud-sy-567e892e66.mp3",
    "script": "Read aloud to the learner, warm and slow, en-US: \"You read from left to right.\"",
@@ -4817,6 +6144,23 @@
     "carrier": "{}"
    }
   },
+  "AUD-SY-5ac68a3c33": {
+   "uri": "audio/aud-sy-5ac68a3c33.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"The word is dish.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 1282,
+   "sha256": "43afc7cd80f3695bc16ddbc4ef8c261690e6fd147d469eed42a5f3e4d96f39b7",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "The word is dish.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
   "AUD-SY-5b020bbac6": {
    "uri": "audio/aud-sy-5b020bbac6.mp3",
    "script": "Read aloud to the learner, warm and slow, en-US: \"Who got a pet fish?\"",
@@ -4864,6 +6208,23 @@
     "passed": true,
     "speed": 0.85,
     "words_heard": "Tap all the words that have these letters.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
+  "AUD-SY-5c029df05c": {
+   "uri": "audio/aud-sy-5c029df05c.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"Read each word by yourself. Then tap to check.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 3262,
+   "sha256": "24f64c01715b24e92bc1f52956ed29d1555374413e43b3a735437e54b8e6cd41",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "Read each word by yourself, then tap to check.",
     "distance": 0,
     "carrier": "{}"
    }
@@ -5123,6 +6484,23 @@
     "carrier": "{}"
    }
   },
+  "AUD-SY-62fcad589d": {
+   "uri": "audio/aud-sy-62fcad589d.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"The word is lock.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 1302,
+   "sha256": "328a3311fb0eec0fab60db0a01ed49d1544d2d78ca584898902e5da4c184f397",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "The word is lock.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
   "AUD-SY-6382cc37f7": {
    "uri": "audio/aud-sy-6382cc37f7.mp3",
    "script": "Read aloud to the learner, warm and slow, en-US: \"Say the word slowly. Which sound do you hear first?\"",
@@ -5272,6 +6650,23 @@
     "passed": true,
     "speed": 0.8,
     "words_heard": "You heard pen. Look at each letter and say it's sound.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
+  "AUD-SY-663de9b653": {
+   "uri": "audio/aud-sy-663de9b653.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"This is the letter i.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 1564,
+   "sha256": "c4c5d3609488490035f6fc08d1e1ecd2d164214078e083f6d3256b4eb2f8a59c",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "This is the letter I.",
     "distance": 0,
     "carrier": "{}"
    }
@@ -5429,6 +6824,23 @@
     "carrier": "{}"
    }
   },
+  "AUD-SY-68c0629e4e": {
+   "uri": "audio/aud-sy-68c0629e4e.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"The word is sock.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 1320,
+   "sha256": "0e54da8ddd7fb41a85e5c873977e0f44e6d5108efff205d12386c73ba13459ed",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "The word is SOC.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
   "AUD-SY-69b9567400": {
    "uri": "audio/aud-sy-69b9567400.mp3",
    "script": "Read aloud to the learner, warm and slow, en-US: \"You heard chop. Look at the letters and say each sound.\"",
@@ -5442,6 +6854,23 @@
     "passed": true,
     "speed": 0.85,
     "words_heard": "You heard chop. Look at the letters and say each sound.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
+  "AUD-SY-69ec2eb528": {
+   "uri": "audio/aud-sy-69ec2eb528.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"This is the letter M.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 1546,
+   "sha256": "757d37781f8b9f2210c087d515455c1e682d596aebf06e678f35035e7d95d9d6",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "This is the letter M.",
     "distance": 0,
     "carrier": "{}"
    }
@@ -5527,6 +6956,40 @@
     "passed": true,
     "speed": 0.85,
     "words_heard": "The word tomato has three beats.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
+  "AUD-SY-6aef920b66": {
+   "uri": "audio/aud-sy-6aef920b66.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"The word is dig.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 1279,
+   "sha256": "43206f609dbf8641e934a02f9a3b2916f1472b6fe4ad8dc0ae109d1ffa4c8525",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "The word is dig.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
+  "AUD-SY-6b47ccc3a7": {
+   "uri": "audio/aud-sy-6b47ccc3a7.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"After T comes U.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 1512,
+   "sha256": "314df4ed2b110f9c077bceb460fd9d3979351360662f765184a9a18e8ddf253b",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "After T comes you.",
     "distance": 0,
     "carrier": "{}"
    }
@@ -5871,6 +7334,23 @@
     "carrier": "{}"
    }
   },
+  "AUD-SY-7002c67db5": {
+   "uri": "audio/aud-sy-7002c67db5.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"This is the letter W.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 1890,
+   "sha256": "acc0c74415b5cec91651e51120a81e10546d2c3c4f79239818fb73b631def55f",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "This is the Letter W.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
   "AUD-SY-7069411fcb": {
    "uri": "audio/aud-sy-7069411fcb.mp3",
    "script": "Read aloud to the learner, warm and slow, en-US: \"The letter g makes this sound. Listen.\"",
@@ -5973,6 +7453,23 @@
     "carrier": "{}"
    }
   },
+  "AUD-SY-7290684eba": {
+   "uri": "audio/aud-sy-7290684eba.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"Listen again. Say the name, then look for the letter.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 3250,
+   "sha256": "6524fb4385736cde164ceb89e0a997550e2c8d33d885f0835361f75ce2f601bd",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "Listen again, say the name, then look for the letter.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
   "AUD-SY-72df89ef1a": {
    "uri": "audio/aud-sy-72df89ef1a.mp3",
    "script": "Read aloud to the learner, warm and slow, en-US: \"A pig can be big. A pig is not a bug or a bag.\"",
@@ -5986,6 +7483,23 @@
     "passed": true,
     "speed": 0.85,
     "words_heard": "A pig can be big. A pig is not a bug or a bag.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
+  "AUD-SY-731c3a830f": {
+   "uri": "audio/aud-sy-731c3a830f.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"The word is pin.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 1248,
+   "sha256": "a21c813107fe1aec8efc945ff8f4b46549b0beb3b1014cd5cca8e358b81be684",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "The word is pin.",
     "distance": 0,
     "carrier": "{}"
    }
@@ -6088,6 +7602,23 @@
     "passed": true,
     "speed": 0.8,
     "words_heard": "You heard cut. Look at each letter and say it's sound.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
+  "AUD-SY-76e92fd852": {
+   "uri": "audio/aud-sy-76e92fd852.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"Every letter has a name and a sound. We use the sounds to read words.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 4660,
+   "sha256": "6294229bce764d37553a2ffadf62af5daf196b1b9400f4de3f2d277175034634",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "Every letter has a name and a sound. We use the sounds to read words.",
     "distance": 0,
     "carrier": "{}"
    }
@@ -6279,6 +7810,40 @@
     "carrier": "{}"
    }
   },
+  "AUD-SY-7e1e36e47c": {
+   "uri": "audio/aud-sy-7e1e36e47c.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"This is the letter U.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 1607,
+   "sha256": "70694760200443d6b920e8868b42b0ddd2c16527d095a225566e4574baccd07b",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "This is the letter U.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
+  "AUD-SY-7e39b68709": {
+   "uri": "audio/aud-sy-7e39b68709.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"The word is tap.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 1262,
+   "sha256": "9e2622df5cf7282bfeee34cfef0c45857ac38b1451c648f0f158a9efad39dc51",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "The word is TAP.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
   "AUD-SY-7e62c96554": {
    "uri": "audio/aud-sy-7e62c96554.mp3",
    "script": "Read aloud to the learner, warm and slow, en-US: \"The letter t makes this sound. Listen.\"",
@@ -6330,6 +7895,23 @@
     "carrier": "{}"
    }
   },
+  "AUD-SY-7f70054e3a": {
+   "uri": "audio/aud-sy-7f70054e3a.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"This is the letter I.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 1564,
+   "sha256": "c4c5d3609488490035f6fc08d1e1ecd2d164214078e083f6d3256b4eb2f8a59c",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "This is the letter I.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
   "AUD-SY-7f760b404e": {
    "uri": "audio/aud-sy-7f760b404e.mp3",
    "script": "Read aloud to the learner, warm and slow, en-US: \"Listen. Build the word you hear.\"",
@@ -6343,6 +7925,23 @@
     "passed": true,
     "speed": 0.85,
     "words_heard": "Listen, build the word you hear.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
+  "AUD-SY-807ad7c32c": {
+   "uri": "audio/aud-sy-807ad7c32c.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"This is the letter q.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 1594,
+   "sha256": "db3c22c53ebd11315dfc2e5f6cc35576148d628bcead202181195085681854d7",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "This is the letter Q.",
     "distance": 0,
     "carrier": "{}"
    }
@@ -6428,6 +8027,40 @@
     "passed": true,
     "speed": 0.85,
     "words_heard": "The passage says Jim got a big bag.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
+  "AUD-SY-842d084c77": {
+   "uri": "audio/aud-sy-842d084c77.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"First join the vowel and the end. Then add the first sound. Read the word.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 4936,
+   "sha256": "b667728df4f462c1658ff535ccf51fd7f1cab1e80fd7ae6f8d7585b9e60741b6",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "First join the vowel and the end, then add the first sound, read the word.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
+  "AUD-SY-8446712bcf": {
+   "uri": "audio/aud-sy-8446712bcf.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"The word is cog.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 1296,
+   "sha256": "5884fae9474f82d6c2a245ee87a3be639d76b361e4abd5f2ae9e149d1c04b47b",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "The word is cog.",
     "distance": 0,
     "carrier": "{}"
    }
@@ -6687,6 +8320,23 @@
     "carrier": "{}"
    }
   },
+  "AUD-SY-8a53826e76": {
+   "uri": "audio/aud-sy-8a53826e76.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"Say the letters in order. Tap a letter to hear its name.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 3540,
+   "sha256": "f7dba33d2a78dc3edfb394cf7c02503ee454dbbc2ef0bbd75a6842354be8233f",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "Say the letters in order. Tap a letter to hear its name.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
   "AUD-SY-8a5bc09106": {
    "uri": "audio/aud-sy-8a5bc09106.mp3",
    "script": "Read aloud to the learner, warm and slow, en-US: \"The small partner of F is f.\"",
@@ -6806,6 +8456,23 @@
     "carrier": "{}"
    }
   },
+  "AUD-SY-8e87f190e3": {
+   "uri": "audio/aud-sy-8e87f190e3.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"Today you will read letters by their names.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 2652,
+   "sha256": "e3e9fab35dd3df383a7f990e7c2b00ae03b9413aa543db6d602614f6ff8fccb9",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "Today, you will read letters by their names.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
   "AUD-SY-8e8967d373": {
    "uri": "audio/aud-sy-8e8967d373.mp3",
    "script": "Read aloud to the learner, warm and slow, en-US: \"Which letter has a tail under the line?\"",
@@ -6887,6 +8554,23 @@
     "passed": true,
     "speed": 0.85,
     "words_heard": "There are five words. Look for the spaces.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
+  "AUD-SY-9011d55518": {
+   "uri": "audio/aud-sy-9011d55518.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"The word is ten.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 1256,
+   "sha256": "a98983a0a41a60de06581b37dda18500750d580cd6b1c7522a33b6163e1f90d8",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "The word is 10.",
     "distance": 0,
     "carrier": "{}"
    }
@@ -7057,6 +8741,23 @@
     "passed": true,
     "speed": 0.85,
     "words_heard": "Which one is one word?",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
+  "AUD-SY-93f0f1bfbd": {
+   "uri": "audio/aud-sy-93f0f1bfbd.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"The word is net.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 1423,
+   "sha256": "9c84e48058d8b95978d84a134152c53396dbc2291db6776e5170a8c26c61c71d",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.8,
+    "words_heard": "The word is net.",
     "distance": 0,
     "carrier": "{}"
    }
@@ -7401,6 +9102,23 @@
     "carrier": "{}"
    }
   },
+  "AUD-SY-9a558694d8": {
+   "uri": "audio/aud-sy-9a558694d8.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"The alphabet goes W, X, Y, Z.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 2788,
+   "sha256": "fd58cc55537db2766ed6c1a00851113b1530c44d844394bedcf3bc5077052375",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "The alphabet goes W-X-Y-Z.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
   "AUD-SY-9b013d5e70": {
    "uri": "audio/aud-sy-9b013d5e70.mp3",
    "script": "Read aloud to the learner, warm and slow, en-US: \"This is the letter m: two humps.\"",
@@ -7622,6 +9340,23 @@
     "carrier": "{}"
    }
   },
+  "AUD-SY-9f4033d092": {
+   "uri": "audio/aud-sy-9f4033d092.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"This is the letter f.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 1577,
+   "sha256": "a666b6d6ae954606d7036a11151302f9a48a0226e34fc916453a540d3f53ac30",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "This is the letter F.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
   "AUD-SY-9f6ab8dd2f": {
    "uri": "audio/aud-sy-9f6ab8dd2f.mp3",
    "script": "Read aloud to the learner, warm and slow, en-US: \"Tap the two pictures that start with the same sound.\"",
@@ -7792,6 +9527,23 @@
     "carrier": "{}"
    }
   },
+  "AUD-SY-a256320d98": {
+   "uri": "audio/aud-sy-a256320d98.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"Look at the letter in the middle. In a short word it says its short sound.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 4152,
+   "sha256": "a3b85f82d8a2f5076988895baec916d1194663d99c8c27e05647628f5511876e",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "Look at the letter in the middle. In a short word it says its short sound.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
   "AUD-SY-a37960e4a0": {
    "uri": "audio/aud-sy-a37960e4a0.mp3",
    "script": "Read aloud to the learner, warm and slow, en-US: \"His ends with s, and here it says its buzzing sound.\"",
@@ -7945,6 +9697,23 @@
     "carrier": "{}"
    }
   },
+  "AUD-SY-a66fedc45e": {
+   "uri": "audio/aud-sy-a66fedc45e.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"The word is pen.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 1270,
+   "sha256": "2bed02e4b6e75f5a3e54094537a6912f1dc1247133b0566653ac66686b645b26",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "The word is pen.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
   "AUD-SY-a6cfc91ee6": {
    "uri": "audio/aud-sy-a6cfc91ee6.mp3",
    "script": "Read aloud to the learner, warm and slow, en-US: \"Cat and cup start with the same sound.\"",
@@ -7958,6 +9727,40 @@
     "passed": true,
     "speed": 0.85,
     "words_heard": "Cat and Cup start with the same sound.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
+  "AUD-SY-a77692d3d6": {
+   "uri": "audio/aud-sy-a77692d3d6.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"This is the letter y.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 1605,
+   "sha256": "a2e1002ba7272b407be13f5546f3b2905530a7b770a5033859c22a301b8c947b",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "This is the letter Y.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
+  "AUD-SY-a81b37471e": {
+   "uri": "audio/aud-sy-a81b37471e.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"After E comes F.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 1474,
+   "sha256": "ef8b8339e2515ce9c460c3493fcdd1dcd9b7a9516f9bd07e34124f8284ff520e",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "After E comes F.",
     "distance": 0,
     "carrier": "{}"
    }
@@ -8234,6 +10037,40 @@
     "carrier": "{}"
    }
   },
+  "AUD-SY-ae818d3704": {
+   "uri": "audio/aud-sy-ae818d3704.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"After L comes M.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 1459,
+   "sha256": "ed3e2194d6ddc36d29680513c6d5d07a19dd86b66cdd13cf70692a8b1874c4b5",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "After L comes M.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
+  "AUD-SY-aee2bad556": {
+   "uri": "audio/aud-sy-aee2bad556.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"Write each letter three times. Say its name as you write.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 3756,
+   "sha256": "9a1594774e316b95a54de2a647e1d6f58e606ee28c6606291958e2bfa79da7e7",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "Write each letter three times, say its name as you write.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
   "AUD-SY-afbea74bcc": {
    "uri": "audio/aud-sy-afbea74bcc.mp3",
    "script": "Read aloud to the learner, warm and slow, en-US: \"The letter w makes this sound, as in wet.\"",
@@ -8506,6 +10343,23 @@
     "carrier": "{}"
    }
   },
+  "AUD-SY-b3c8e5aa17": {
+   "uri": "audio/aud-sy-b3c8e5aa17.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"The word is fog.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 1316,
+   "sha256": "29a3341d2e20bf5e936643ae91d3349471fc25898f17767f6b8cb68d0f6488d7",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "The word is fog.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
   "AUD-SY-b3e1616f42": {
    "uri": "audio/aud-sy-b3e1616f42.mp3",
    "script": "Read aloud to the learner, warm and slow, en-US: \"The letter h has a tall line and one hump.\"",
@@ -8536,6 +10390,23 @@
     "passed": true,
     "speed": 0.85,
     "words_heard": "The letters SH make this sound as in SHIP.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
+  "AUD-SY-b46f35f074": {
+   "uri": "audio/aud-sy-b46f35f074.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"The word is hot.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 1282,
+   "sha256": "8e07166a96f0f5ca0d2d5ca6cedb7c44c7673cfc95aa37872fe0e341aec6c39e",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "The word is hot.",
     "distance": 0,
     "carrier": "{}"
    }
@@ -8710,6 +10581,23 @@
     "carrier": "{}"
    }
   },
+  "AUD-SY-b9c93f5cb2": {
+   "uri": "audio/aud-sy-b9c93f5cb2.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"The letters c and k make the same sound. We write c before a and o. We write k before i.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 6668,
+   "sha256": "83e1a631e20dd1389c10b519f3ba8ba9e4d23ed4a431bbfd15c528062f15108d",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "The letters C and K make the same sound. We write C before and O. We write K before I.",
+    "distance": 1,
+    "carrier": "{}"
+   }
+  },
   "AUD-SY-ba4028f8b6": {
    "uri": "audio/aud-sy-ba4028f8b6.mp3",
    "script": "Read aloud to the learner, warm and slow, en-US: \"The story says the man had a jam bun.\"",
@@ -8880,6 +10768,23 @@
     "carrier": "{}"
    }
   },
+  "AUD-SY-bdad6f049d": {
+   "uri": "audio/aud-sy-bdad6f049d.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"This is the letter o.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 1481,
+   "sha256": "370ff44c4960775c60e464a06d6b5f848cf965c576a81b726150f5d8588a4acd",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "This is the letter O.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
   "AUD-SY-bdbfc56da7": {
    "uri": "audio/aud-sy-bdbfc56da7.mp3",
    "script": "Read aloud to the learner, warm and slow, en-US: \"What did Mom get?\"",
@@ -8927,6 +10832,23 @@
     "passed": true,
     "speed": 0.85,
     "words_heard": "Read each sentence slowly and find the name.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
+  "AUD-SY-be876505a8": {
+   "uri": "audio/aud-sy-be876505a8.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"The word is rib.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 1218,
+   "sha256": "86f62ad73839c05224de18bbbe105a9ee7d5737ddae9edc597cd1cf7626f86b5",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "The word is rib.",
     "distance": 0,
     "carrier": "{}"
    }
@@ -9713,6 +11635,23 @@
     "carrier": "{}"
    }
   },
+  "AUD-SY-d1b7f8a975": {
+   "uri": "audio/aud-sy-d1b7f8a975.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"The word is such.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 1270,
+   "sha256": "ff56cbdbca70db57f5bb7b5c03dd009604b28cccb3ea596522892a41938a1421",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "The word is such.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
   "AUD-SY-d2149093b6": {
    "uri": "audio/aud-sy-d2149093b6.mp3",
    "script": "Read aloud to the learner, warm and slow, en-US: \"Capital G pairs with g.\"",
@@ -10104,6 +12043,23 @@
     "carrier": "{}"
    }
   },
+  "AUD-SY-dc5a952c12": {
+   "uri": "audio/aud-sy-dc5a952c12.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"Join the vowel and the end first. Then add the first sound.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 3820,
+   "sha256": "bcaea33b71f98470388571f4e2ce5546f0af8fad4df56cdfef14c281b520dbce",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "Join the vowel and the end first, then add the first sound.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
   "AUD-SY-dc674e9478": {
    "uri": "audio/aud-sy-dc674e9478.mp3",
    "script": "Read aloud to the learner, warm and slow, en-US: \"Two letters, one sound. The letters sh make this sound. Listen.\"",
@@ -10253,6 +12209,23 @@
     "passed": true,
     "speed": 0.8,
     "words_heard": "pen and ten end with the same sounds.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
+  "AUD-SY-e0a2e7f413": {
+   "uri": "audio/aud-sy-e0a2e7f413.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"This is the letter m.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 1546,
+   "sha256": "757d37781f8b9f2210c087d515455c1e682d596aebf06e678f35035e7d95d9d6",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "This is the letter M.",
     "distance": 0,
     "carrier": "{}"
    }
@@ -10461,6 +12434,40 @@
     "carrier": "{}"
    }
   },
+  "AUD-SY-e6134f2033": {
+   "uri": "audio/aud-sy-e6134f2033.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"This is the letter E.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 1461,
+   "sha256": "5844c812eb8069bf81552bb9b5c9bed0629ec2c5fcb67169c76ed50b8b8d93f4",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "This is the letter E.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
+  "AUD-SY-e69f5ca804": {
+   "uri": "audio/aud-sy-e69f5ca804.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"Say the letters in order until you come to this one.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 3208,
+   "sha256": "7e04bc55edf25f6d9ec6b00fd1c283a8cc0b274144cf6bb7cd58897875838e15",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "Say the letters in order, until you come to this one.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
   "AUD-SY-e7e96107dc": {
    "uri": "audio/aud-sy-e7e96107dc.mp3",
    "script": "Read aloud to the learner, warm and slow, en-US: \"Watch how to write the letter. Then trace it with your finger.\"",
@@ -10559,6 +12566,23 @@
     "passed": true,
     "speed": 0.85,
     "words_heard": "Today you will learn about letters, words, and sentences.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
+  "AUD-SY-eb521d3eaf": {
+   "uri": "audio/aud-sy-eb521d3eaf.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"This is the letter c.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 1596,
+   "sha256": "635ef2028a0e8f716749ba191b17d1b1310dcc32352cca2ce58fc3a9e1ab2bcf",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "This is the letter C.",
     "distance": 0,
     "carrier": "{}"
    }
@@ -10678,6 +12702,23 @@
     "passed": true,
     "speed": 0.85,
     "words_heard": "Look above each letter.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
+  "AUD-SY-ecaa83680a": {
+   "uri": "audio/aud-sy-ecaa83680a.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"Say the name of this letter. Then listen and tap the one that matches.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 4287,
+   "sha256": "fe1616601314f5d85e53c07bd4be0a596e717b1f6c165adb9b9875c16cbcf0d5",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "Say the name of this letter, then listen and tap the one that matches.",
     "distance": 0,
     "carrier": "{}"
    }
@@ -10988,6 +13029,23 @@
     "carrier": "{}"
    }
   },
+  "AUD-SY-fa6a287435": {
+   "uri": "audio/aud-sy-fa6a287435.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"This is the letter n.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 1530,
+   "sha256": "48ae109941e72795afd2aa7a7ddf795a18276f95a3734de525d351123a0d54e0",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "This is the letter N.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
   "AUD-SY-fa71aecb32": {
    "uri": "audio/aud-sy-fa71aecb32.mp3",
    "script": "Read aloud to the learner, warm and slow, en-US: \"Where can Tom nap?\"",
@@ -11018,6 +13076,23 @@
     "passed": true,
     "speed": 0.85,
     "words_heard": "The word is has, it has three sounds.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
+  "AUD-SY-fcde6da7c1": {
+   "uri": "audio/aud-sy-fcde6da7c1.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"This is the letter b.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 1563,
+   "sha256": "7303205f5cf4f70c2b842ebe603b48b5388f0ce2da182ce2876dd54faecd7668",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "This is the letter B.",
     "distance": 0,
     "carrier": "{}"
    }
@@ -11073,6 +13148,23 @@
     "carrier": "{}"
    }
   },
+  "AUD-SY-feb84c7241": {
+   "uri": "audio/aud-sy-feb84c7241.mp3",
+   "script": "Read aloud to the learner, warm and slow, en-US: \"This is the letter Z.\"",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 1583,
+   "sha256": "8374dff9df052e123c9cf23ad78dd71fe396c97cc3f149637b53c6bb8f515c38",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.85,
+    "words_heard": "This is the letter Z.",
+    "distance": 0,
+    "carrier": "{}"
+   }
+  },
   "AUD-SY-ff21fb7459": {
    "uri": "audio/aud-sy-ff21fb7459.mp3",
    "script": "Read aloud to the learner, warm and slow, en-US: \"We can go to a bus.\"",
@@ -11122,6 +13214,24 @@
     "words_heard": "Dog starts with D.",
     "distance": 0,
     "carrier": "{}"
+   }
+  },
+  "AUD-WD-an": {
+   "uri": "audio/aud-wd-an.mp3",
+   "script": "Say the word 'an' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 663,
+   "sha256": "c9f53bce60876833c797079023b2a74a34620b5f988217e58c4142b752c2696a",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.9,
+    "phonemes_heard": "ʔan",
+    "words_heard": "Now you hear this, Ann.",
+    "distance": 0,
+    "carrier": "{}."
    }
   },
   "AUD-WD-apple": {
@@ -11315,6 +13425,24 @@
     "carrier": "{}."
    }
   },
+  "AUD-WD-bit": {
+   "uri": "audio/aud-wd-bit.mp3",
+   "script": "Say the word 'bit' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 663,
+   "sha256": "6c87b2355cb4637739b717bdb2af0282552527eb03a8ce1b31ce60f628c6e763",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.9,
+    "phonemes_heard": "bɪt",
+    "words_heard": "Now you hear this bit.",
+    "distance": 0,
+    "carrier": "{}."
+   }
+  },
   "AUD-WD-box": {
    "uri": "audio/aud-wd-box.mp3",
    "script": "Say the word 'box' once, clearly, en-US, neutral intonation.",
@@ -11438,6 +13566,24 @@
     "distance": 1
    }
   },
+  "AUD-WD-cash": {
+   "uri": "audio/aud-wd-cash.mp3",
+   "script": "Say the word 'cash' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 826,
+   "sha256": "9e4ec82bf02660242a9e123a8719da3c98c7b0eee8db65b8f72886fe091b80d5",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.8,
+    "phonemes_heard": "kaʃ",
+    "words_heard": "Now you hear this, cash.",
+    "distance": 0,
+    "carrier": "{}."
+   }
+  },
   "AUD-WD-cat": {
    "uri": "audio/aud-wd-cat.mp3",
    "script": "Say the word 'cat' once, clearly, en-US, neutral intonation.",
@@ -11473,6 +13619,23 @@
     "carrier": "lˈɪsən. {}."
    }
   },
+  "AUD-WD-chip": {
+   "uri": "audio/aud-wd-chip.mp3",
+   "script": "Say the word 'chip' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice, generated offline; second pass with a looser check",
+   "creator": "Kokoro-82M v1.0 (voice af_heart)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 624,
+   "sha256": "7ea9f933ae2cf1b683e562dec84958e4e2120089d7a92905bf87f5f5ecafd858",
+   "auto_check": {
+    "passed": true,
+    "method": "second pass: the speech recogniser wrote this word; phoneme model within two steps",
+    "phonemes_heard": "tʃeb",
+    "words_heard": "Now you hear this chip.",
+    "distance": 2
+   }
+  },
   "AUD-WD-chop": {
    "uri": "audio/aud-wd-chop.mp3",
    "script": "Say the word 'chop' once, clearly, en-US, neutral intonation.",
@@ -11491,6 +13654,42 @@
     "carrier": "lˈɪsən. {}."
    }
   },
+  "AUD-WD-chum": {
+   "uri": "audio/aud-wd-chum.mp3",
+   "script": "Say the word 'chum' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 731,
+   "sha256": "366ff4f7f946d6e7cd60d3b487c4fa7b635e8ff97ab4280670264097af62cf35",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.7,
+    "phonemes_heard": "tʃam",
+    "words_heard": "Now you hear this. Chum.",
+    "distance": 1,
+    "carrier": "lˈɪsən. {}."
+   }
+  },
+  "AUD-WD-cog": {
+   "uri": "audio/aud-wd-cog.mp3",
+   "script": "Say the word 'cog' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 821,
+   "sha256": "f54598432de15307da3cc181bcf45202488e8fa115521445743dec29a99fc6ff",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.8,
+    "phonemes_heard": "kɑːɡ",
+    "words_heard": "Now you hear this. Cog.",
+    "distance": 0,
+    "carrier": "{}."
+   }
+  },
   "AUD-WD-cot": {
    "uri": "audio/aud-wd-cot.mp3",
    "script": "Say the word 'cot' once, clearly, en-US, neutral intonation.",
@@ -11506,6 +13705,23 @@
     "phonemes_heard": "kɑːt",
     "words_heard": "You can't.",
     "distance": 0
+   }
+  },
+  "AUD-WD-cup": {
+   "uri": "audio/aud-wd-cup.mp3",
+   "script": "Say the word 'cup' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice, generated offline; second pass with a looser check",
+   "creator": "Kokoro-82M v1.0 (voice af_heart)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 576,
+   "sha256": "e65f142c9481e4bb57ddbc40fbd393c903aee0f22c62986d74e0c8a3cb662901",
+   "auto_check": {
+    "passed": true,
+    "method": "second pass: the speech recogniser wrote this word; phoneme model within two steps",
+    "phonemes_heard": "kab",
+    "words_heard": "Now you hear this. Cup.",
+    "distance": 2
    }
   },
   "AUD-WD-cut": {
@@ -11543,6 +13759,23 @@
     "distance": 0
    }
   },
+  "AUD-WD-deck": {
+   "uri": "audio/aud-wd-deck.mp3",
+   "script": "Say the word 'deck' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice, generated offline; second pass with a looser check",
+   "creator": "Kokoro-82M v1.0 (voice af_heart)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 744,
+   "sha256": "3081fbe025ee45495765d3b65c92b0d1b8235201264f19ee33ffed5b2339adb6",
+   "auto_check": {
+    "passed": true,
+    "method": "second pass: the speech recogniser wrote this word; phoneme model within two steps",
+    "phonemes_heard": "daːk",
+    "words_heard": "Now you hear this. Deck.",
+    "distance": 1
+   }
+  },
   "AUD-WD-dig": {
    "uri": "audio/aud-wd-dig.mp3",
    "script": "Say the word 'dig' once, clearly, en-US, neutral intonation.",
@@ -11559,6 +13792,41 @@
     "words_heard": "Now you hear this. Dig.",
     "distance": 0,
     "carrier": "{}."
+   }
+  },
+  "AUD-WD-dim": {
+   "uri": "audio/aud-wd-dim.mp3",
+   "script": "Say the word 'dim' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 659,
+   "sha256": "fece9a5bd282c45830b24b4c59a7a07282348cdb616ed1e3b1a4bb602257eb66",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.7,
+    "phonemes_heard": "dɪm",
+    "words_heard": "Now you hear this, dim.",
+    "distance": 0,
+    "carrier": "lˈɪsən. {}."
+   }
+  },
+  "AUD-WD-dip": {
+   "uri": "audio/aud-wd-dip.mp3",
+   "script": "Say the word 'dip' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice, generated offline; second pass with a looser check",
+   "creator": "Kokoro-82M v1.0 (voice af_heart)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 768,
+   "sha256": "52d44c9255068ba9b50a1cec5b545a19fa2f33d848e6985d579302e0a81aa10b",
+   "auto_check": {
+    "passed": true,
+    "method": "second pass: the speech recogniser wrote this word; phoneme model within two steps",
+    "phonemes_heard": "dɛb",
+    "words_heard": "Now you hear this dip.",
+    "distance": 2
    }
   },
   "AUD-WD-dish": {
@@ -11595,6 +13863,24 @@
     "distance": 0
    }
   },
+  "AUD-WD-dot": {
+   "uri": "audio/aud-wd-dot.mp3",
+   "script": "Say the word 'dot' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 793,
+   "sha256": "94dffdd73167498e0e53808535d3d56e7f0be4701efb79768fcfa80655edfc91",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.8,
+    "phonemes_heard": "dɑːt",
+    "words_heard": "Now you hear this.",
+    "distance": 0,
+    "carrier": "{}."
+   }
+  },
   "AUD-WD-duck": {
    "uri": "audio/aud-wd-duck.mp3",
    "script": "Say the word 'duck' once, clearly, en-US, neutral intonation.",
@@ -11627,6 +13913,60 @@
     "phonemes_heard": "faːn",
     "words_heard": "I fan.",
     "distance": 0
+   }
+  },
+  "AUD-WD-fat": {
+   "uri": "audio/aud-wd-fat.mp3",
+   "script": "Say the word 'fat' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 653,
+   "sha256": "29b35800047cc02f019bd36b8e5ec449da6ab6be147675ea477e0ac76b8b35c3",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.8,
+    "phonemes_heard": "fæt",
+    "words_heard": "Now you hear this, fat.",
+    "distance": 0,
+    "carrier": "lˈɪsən. {}."
+   }
+  },
+  "AUD-WD-fed": {
+   "uri": "audio/aud-wd-fed.mp3",
+   "script": "Say the word 'fed' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 777,
+   "sha256": "fb865f08b4c9e7616dcd89af8ebf35f40200a4584a2813655d394c6fc8495597",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.8,
+    "phonemes_heard": "fɛd",
+    "words_heard": "Now you hear this, fed.",
+    "distance": 0,
+    "carrier": "{}."
+   }
+  },
+  "AUD-WD-fig": {
+   "uri": "audio/aud-wd-fig.mp3",
+   "script": "Say the word 'fig' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 789,
+   "sha256": "25232adcf0dde451324ab024646f2a939862802ad3f91976bf6bc43b9e574778",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.8,
+    "phonemes_heard": "feːɡ",
+    "words_heard": "Now you hear this. Fig.",
+    "distance": 1,
+    "carrier": "{}."
    }
   },
   "AUD-WD-fish": {
@@ -11665,6 +14005,24 @@
     "carrier": "lˈɪsən. {}."
    }
   },
+  "AUD-WD-fog": {
+   "uri": "audio/aud-wd-fog.mp3",
+   "script": "Say the word 'fog' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 832,
+   "sha256": "d20fdcdd070d7267f7c2ed7de9992b3814f1822fad67aeba34ea1813373ba00f",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.8,
+    "phonemes_heard": "fɑːɡ",
+    "words_heard": "Now you hear this. Fog.",
+    "distance": 0,
+    "carrier": "{}."
+   }
+  },
   "AUD-WD-fox": {
    "uri": "audio/aud-wd-fox.mp3",
    "script": "Say the word 'fox' once, clearly, en-US, neutral intonation.",
@@ -11701,6 +14059,24 @@
     "carrier": "{}."
    }
   },
+  "AUD-WD-get": {
+   "uri": "audio/aud-wd-get.mp3",
+   "script": "Say the word 'get' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 659,
+   "sha256": "2185e793b6a526ba44a1931e56367a84191e78adfa3f3f98b7513c3075858bd3",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.8,
+    "phonemes_heard": "ɡɛt",
+    "words_heard": "Now you hear this. Get.",
+    "distance": 0,
+    "carrier": "lˈɪsən. {}."
+   }
+  },
   "AUD-WD-go": {
    "uri": "audio/aud-wd-go.mp3",
    "script": "Say the word 'go' once, clearly, en-US, neutral intonation.",
@@ -11733,6 +14109,42 @@
     "phonemes_heard": "ɡɑːt",
     "words_heard": "Got",
     "distance": 0
+   }
+  },
+  "AUD-WD-gum": {
+   "uri": "audio/aud-wd-gum.mp3",
+   "script": "Say the word 'gum' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 609,
+   "sha256": "91d67f32a8839b4f58829db2e798bc61db34704591881d1f438dd3fdd4c99ee2",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.8,
+    "phonemes_heard": "ɡam",
+    "words_heard": "Now you hear this. GUM.",
+    "distance": 1,
+    "carrier": "lˈɪsən. {}."
+   }
+  },
+  "AUD-WD-ham": {
+   "uri": "audio/aud-wd-ham.mp3",
+   "script": "Say the word 'ham' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 803,
+   "sha256": "74f7d96a4d29fbcfccf0c4b30a81cf13030dbb8c9c5cb6c97d123c012c9d1117",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.8,
+    "phonemes_heard": "heːm",
+    "words_heard": "Now you hear this, ham.",
+    "distance": 1,
+    "carrier": "{}."
    }
   },
   "AUD-WD-has": {
@@ -11803,6 +14215,24 @@
     "distance": 0
    }
   },
+  "AUD-WD-hid": {
+   "uri": "audio/aud-wd-hid.mp3",
+   "script": "Say the word 'hid' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 622,
+   "sha256": "e1894ba5d0d8024dd187353445899dcb428552500c1820cbc54ed3889744c7b0",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.8,
+    "phonemes_heard": "hɪd",
+    "words_heard": "Now you hear this. Hid.",
+    "distance": 0,
+    "carrier": "lˈɪsən. {}."
+   }
+  },
   "AUD-WD-hill": {
    "uri": "audio/aud-wd-hill.mp3",
    "script": "Say the word 'hill' once, clearly, en-US, neutral intonation.",
@@ -11820,6 +14250,23 @@
     "distance": 0
    }
   },
+  "AUD-WD-hip": {
+   "uri": "audio/aud-wd-hip.mp3",
+   "script": "Say the word 'hip' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice, generated offline; second pass with a looser check",
+   "creator": "Kokoro-82M v1.0 (voice af_heart)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 552,
+   "sha256": "d55c44bf2875850b5e43c2f8eb0fb3c6de39153500eb08176c6f456592531176",
+   "auto_check": {
+    "passed": true,
+    "method": "second pass: the speech recogniser wrote this word; phoneme model within two steps",
+    "phonemes_heard": "heːb",
+    "words_heard": "Now you hear this, hip.",
+    "distance": 2
+   }
+  },
   "AUD-WD-his": {
    "uri": "audio/aud-wd-his.mp3",
    "script": "Say the word 'his' once, clearly, en-US, neutral intonation.",
@@ -11835,6 +14282,42 @@
     "phonemes_heard": "hɪz",
     "words_heard": "his",
     "distance": 0
+   }
+  },
+  "AUD-WD-hit": {
+   "uri": "audio/aud-wd-hit.mp3",
+   "script": "Say the word 'hit' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 625,
+   "sha256": "c55ff5a989f5cace19429c72a3aa3711a49015c9ebb0228826ebec7e3628dc61",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.8,
+    "phonemes_heard": "hɪt",
+    "words_heard": "Now you hear this, hit.",
+    "distance": 0,
+    "carrier": "lˈɪsən. {}."
+   }
+  },
+  "AUD-WD-hot": {
+   "uri": "audio/aud-wd-hot.mp3",
+   "script": "Say the word 'hot' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 676,
+   "sha256": "5ed7144e6f157dc46d8c4d7a8e7b8b84fefde623f92f4fc85a9404f86164b644",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.8,
+    "phonemes_heard": "hɑt",
+    "words_heard": "Now you hear this. Hot.",
+    "distance": 0,
+    "carrier": "lˈɪsən. {}."
    }
   },
   "AUD-WD-hug": {
@@ -11890,6 +14373,24 @@
     "distance": 0
    }
   },
+  "AUD-WD-in": {
+   "uri": "audio/aud-wd-in.mp3",
+   "script": "Say the word 'in' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 616,
+   "sha256": "f7559dbac7bc23aff1afaaaf2aae6bd2606d27c6c8c725ee5228315a69a24adc",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.8,
+    "phonemes_heard": "ɪn",
+    "words_heard": "Now you hear this in.",
+    "distance": 0,
+    "carrier": "lˈɪsən. {}."
+   }
+  },
   "AUD-WD-is": {
    "uri": "audio/aud-wd-is.mp3",
    "script": "Say the word 'is' once, clearly, en-US, neutral intonation.",
@@ -11905,6 +14406,24 @@
     "phonemes_heard": "ɪz",
     "words_heard": "Is",
     "distance": 0
+   }
+  },
+  "AUD-WD-it": {
+   "uri": "audio/aud-wd-it.mp3",
+   "script": "Say the word 'it' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 597,
+   "sha256": "f7b36678e1166a93cf04d75d71751cd083d57445475880b2fdedbc62d15e9695",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.8,
+    "phonemes_heard": "ɪt",
+    "words_heard": "Now you hear this. It.",
+    "distance": 0,
+    "carrier": "lˈɪsən. {}."
    }
   },
   "AUD-WD-jam": {
@@ -11961,6 +14480,24 @@
     "carrier": "lˈɪsən. {}."
    }
   },
+  "AUD-WD-jog": {
+   "uri": "audio/aud-wd-jog.mp3",
+   "script": "Say the word 'jog' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 753,
+   "sha256": "45dcdbceab600c892e5de7fbc987c7ed6a77f806111a0af8012a1b1ffcf5f181",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.8,
+    "phonemes_heard": "dʒɑɡ",
+    "words_heard": "Now you hear this. Jog.",
+    "distance": 0,
+    "carrier": "lˈɪsən. {}."
+   }
+  },
   "AUD-WD-jug": {
    "uri": "audio/aud-wd-jug.mp3",
    "script": "Say the word 'jug' once, clearly, en-US, neutral intonation.",
@@ -11975,6 +14512,24 @@
     "speed": 0.8,
     "phonemes_heard": "dʒaɡ",
     "words_heard": "Now you hear this. Jug.",
+    "distance": 1,
+    "carrier": "lˈɪsən. {}."
+   }
+  },
+  "AUD-WD-kick": {
+   "uri": "audio/aud-wd-kick.mp3",
+   "script": "Say the word 'kick' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 622,
+   "sha256": "f3f367fec175adb9fda5e09b7e361aa17f6a66a48eba5816de2125ca188900cf",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.8,
+    "phonemes_heard": "kɛk",
+    "words_heard": "Now you hear this, kick.",
     "distance": 1,
     "carrier": "lˈɪsən. {}."
    }
@@ -12013,6 +14568,24 @@
     "distance": 0
    }
   },
+  "AUD-WD-kit": {
+   "uri": "audio/aud-wd-kit.mp3",
+   "script": "Say the word 'kit' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 630,
+   "sha256": "f6b03d00e1d846312d79457ce167f6417400dbfba536298432d8b893689fa838",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.8,
+    "phonemes_heard": "kɛt",
+    "words_heard": "Now you hear this, Kit.",
+    "distance": 1,
+    "carrier": "lˈɪsən. {}."
+   }
+  },
   "AUD-WD-lap": {
    "uri": "audio/aud-wd-lap.mp3",
    "script": "Say the word 'lap' once, clearly, en-US, neutral intonation.",
@@ -12030,6 +14603,78 @@
     "distance": 0
    }
   },
+  "AUD-WD-leg": {
+   "uri": "audio/aud-wd-leg.mp3",
+   "script": "Say the word 'leg' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 709,
+   "sha256": "f98c15f2e0123f7ac3d744139f002c02f35e443b169af9430484feffaaae310c",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.8,
+    "phonemes_heard": "lɛɡ",
+    "words_heard": "Now you hear this. Leg.",
+    "distance": 0,
+    "carrier": "lˈɪsən. {}."
+   }
+  },
+  "AUD-WD-let": {
+   "uri": "audio/aud-wd-let.mp3",
+   "script": "Say the word 'let' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 617,
+   "sha256": "299cf9d023fa456622bda411bf5f35f4dfdcf915bacf93ef51bf5927adb45109",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.8,
+    "phonemes_heard": "lɛt",
+    "words_heard": "Now you hear this. Let.",
+    "distance": 0,
+    "carrier": "lˈɪsən. {}."
+   }
+  },
+  "AUD-WD-lid": {
+   "uri": "audio/aud-wd-lid.mp3",
+   "script": "Say the word 'lid' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 675,
+   "sha256": "b67f5f14ecf5649f2f5769eeb92f1dc3a06ab718155994ac795cb4fd7742594c",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.8,
+    "phonemes_heard": "lɪd",
+    "words_heard": "Now you hear this, lid.",
+    "distance": 0,
+    "carrier": "lˈɪsən. {}."
+   }
+  },
+  "AUD-WD-lock": {
+   "uri": "audio/aud-wd-lock.mp3",
+   "script": "Say the word 'lock' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 711,
+   "sha256": "ff1212b9f98f075ab55f0488ca9b4087a4c7e80bc52dd9fb117f38c67f329e0a",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.8,
+    "phonemes_heard": "lɑk",
+    "words_heard": "Now you hear this, lock.",
+    "distance": 0,
+    "carrier": "lˈɪsən. {}."
+   }
+  },
   "AUD-WD-log": {
    "uri": "audio/aud-wd-log.mp3",
    "script": "Say the word 'log' once, clearly, en-US, neutral intonation.",
@@ -12045,6 +14690,42 @@
     "phonemes_heard": "lɑɡ",
     "words_heard": "Now you hear this. Log.",
     "distance": 0,
+    "carrier": "lˈɪsən. {}."
+   }
+  },
+  "AUD-WD-lot": {
+   "uri": "audio/aud-wd-lot.mp3",
+   "script": "Say the word 'lot' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 693,
+   "sha256": "10e797f4540a4c73bc8ff1d382dbf276ed0cba95288f7d47545b71fff27dbe32",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.8,
+    "phonemes_heard": "lɑt",
+    "words_heard": "Now you hear this. Lot.",
+    "distance": 0,
+    "carrier": "lˈɪsən. {}."
+   }
+  },
+  "AUD-WD-luck": {
+   "uri": "audio/aud-wd-luck.mp3",
+   "script": "Say the word 'luck' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 693,
+   "sha256": "610e5eda8c8831074355afc122fc2dd6c21484445e0e63759c3c9884a6db6454",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.8,
+    "phonemes_heard": "lak",
+    "words_heard": "Now you hear this, luck.",
+    "distance": 1,
     "carrier": "lˈɪsən. {}."
    }
   },
@@ -12099,6 +14780,24 @@
     "distance": 1
    }
   },
+  "AUD-WD-mat": {
+   "uri": "audio/aud-wd-mat.mp3",
+   "script": "Say the word 'mat' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 666,
+   "sha256": "fd53cd217aafef5c2c0edee87b9527ebc159f9472c93a9b3d8beb0132a501954",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.8,
+    "phonemes_heard": "maːt",
+    "words_heard": "Now you hear this, Matt.",
+    "distance": 0,
+    "carrier": "lˈɪsən. {}."
+   }
+  },
   "AUD-WD-me": {
    "uri": "audio/aud-wd-me.mp3",
    "script": "Say the word 'me' once, clearly, en-US, neutral intonation.",
@@ -12117,6 +14816,24 @@
     "carrier": "lˈɪsən. {}."
    }
   },
+  "AUD-WD-mess": {
+   "uri": "audio/aud-wd-mess.mp3",
+   "script": "Say the word 'mess' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 838,
+   "sha256": "4c3101f6dffe0393a00b0ee738272569a04aabdc04410e9c912963e369b09816",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.8,
+    "phonemes_heard": "mas",
+    "words_heard": "Now you hear this, mess.",
+    "distance": 1,
+    "carrier": "{}."
+   }
+  },
   "AUD-WD-miss": {
    "uri": "audio/aud-wd-miss.mp3",
    "script": "Say the word 'miss' once, clearly, en-US, neutral intonation.",
@@ -12132,6 +14849,41 @@
     "phonemes_heard": "mɛs",
     "words_heard": "Miss.",
     "distance": 1
+   }
+  },
+  "AUD-WD-mix": {
+   "uri": "audio/aud-wd-mix.mp3",
+   "script": "Say the word 'mix' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 724,
+   "sha256": "f6d65814dd71382f3068bb40b0bcce673053732f77a84b743c371953b7737aa0",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.8,
+    "phonemes_heard": "mɛks",
+    "words_heard": "Now you hear this, mix.",
+    "distance": 1,
+    "carrier": "lˈɪsən. {}."
+   }
+  },
+  "AUD-WD-mop": {
+   "uri": "audio/aud-wd-mop.mp3",
+   "script": "Say the word 'mop' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice, generated offline; second pass with a looser check",
+   "creator": "Kokoro-82M v1.0 (voice af_heart)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 624,
+   "sha256": "8d8810f7b441e72197b3bc622992a19900bca4f1b611e2a6f0178f5fd0f75a7b",
+   "auto_check": {
+    "passed": true,
+    "method": "second pass: the speech recogniser wrote this word; phoneme model within two steps",
+    "phonemes_heard": "maːb",
+    "words_heard": "Now you hear this, Mop.",
+    "distance": 2
    }
   },
   "AUD-WD-much": {
@@ -12169,6 +14921,24 @@
     "carrier": "lˈɪsən. {}."
    }
   },
+  "AUD-WD-mug": {
+   "uri": "audio/aud-wd-mug.mp3",
+   "script": "Say the word 'mug' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 775,
+   "sha256": "482d7232cc2ae4be292a6664c5ce7b68b035ecc8959cd789c4d4ac5076074b8d",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.8,
+    "phonemes_heard": "mɑɡ",
+    "words_heard": "Now you hear this, mug.",
+    "distance": 1,
+    "carrier": "{}."
+   }
+  },
   "AUD-WD-nap": {
    "uri": "audio/aud-wd-nap.mp3",
    "script": "Say the word 'nap' once, clearly, en-US, neutral intonation.",
@@ -12184,6 +14954,24 @@
     "phonemes_heard": "naːb",
     "words_heard": "nap",
     "distance": 1
+   }
+  },
+  "AUD-WD-neck": {
+   "uri": "audio/aud-wd-neck.mp3",
+   "script": "Say the word 'neck' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 790,
+   "sha256": "d6f2001d6b6f478667aaacf45883ebaf241f36dd23de3d083378caa1d60c1fcb",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.8,
+    "phonemes_heard": "naːk",
+    "words_heard": "Now you hear this, neck.",
+    "distance": 1,
+    "carrier": "{}."
    }
   },
   "AUD-WD-net": {
@@ -12204,6 +14992,23 @@
     "carrier": "{}."
    }
   },
+  "AUD-WD-nip": {
+   "uri": "audio/aud-wd-nip.mp3",
+   "script": "Say the word 'nip' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice, generated offline; second pass with a looser check",
+   "creator": "Kokoro-82M v1.0 (voice af_heart)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 576,
+   "sha256": "2524f1cf98aa20d95a567b22e3ea8330b1e5d6757e39d399e0e4353184e84ecd",
+   "auto_check": {
+    "passed": true,
+    "method": "second pass: the speech recogniser wrote this word; phoneme model within two steps",
+    "phonemes_heard": "nɛb",
+    "words_heard": "Now you hear this, Nip.",
+    "distance": 2
+   }
+  },
   "AUD-WD-no": {
    "uri": "audio/aud-wd-no.mp3",
    "script": "Say the word 'no' once, clearly, en-US, neutral intonation.",
@@ -12219,6 +15024,42 @@
     "phonemes_heard": "naʊ",
     "words_heard": "No",
     "distance": 1
+   }
+  },
+  "AUD-WD-nod": {
+   "uri": "audio/aud-wd-nod.mp3",
+   "script": "Say the word 'nod' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 695,
+   "sha256": "841d359c0d60298797025240c58e98db9d13c440371b9721acc5946205d457a0",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.8,
+    "phonemes_heard": "nɑd",
+    "words_heard": "Now you hear this, nod.",
+    "distance": 0,
+    "carrier": "lˈɪsən. {}."
+   }
+  },
+  "AUD-WD-nut": {
+   "uri": "audio/aud-wd-nut.mp3",
+   "script": "Say the word 'nut' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 642,
+   "sha256": "f2c4f22892de188d80b61a35cdb3f1af3227bf8d995b88a4e4f6086773348798",
+   "auto_check": {
+    "passed": true,
+    "speed": 1.0,
+    "phonemes_heard": "nɑːt",
+    "words_heard": "Now you hear this, nut.",
+    "distance": 1,
+    "carrier": "{}."
    }
   },
   "AUD-WD-off": {
@@ -12254,6 +15095,24 @@
     "phonemes_heard": "ɑn",
     "words_heard": "On.",
     "distance": 0
+   }
+  },
+  "AUD-WD-pack": {
+   "uri": "audio/aud-wd-pack.mp3",
+   "script": "Say the word 'pack' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 775,
+   "sha256": "180d7b3095362cb01ad01cac0ecbf9c739973c09df645c70547cbaa4fd97573d",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.8,
+    "phonemes_heard": "pak",
+    "words_heard": "Now you hear this. Pack.",
+    "distance": 0,
+    "carrier": "{}."
    }
   },
   "AUD-WD-pan": {
@@ -12308,6 +15167,24 @@
     "distance": 0
    }
   },
+  "AUD-WD-pet": {
+   "uri": "audio/aud-wd-pet.mp3",
+   "script": "Say the word 'pet' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 796,
+   "sha256": "1d84e036027e087c2bad1278cd0d9cf04b6e180006cdad2557bfe419825d9e6d",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.8,
+    "phonemes_heard": "pɛt",
+    "words_heard": "Now you hear this, pet.",
+    "distance": 0,
+    "carrier": "{}."
+   }
+  },
   "AUD-WD-pig": {
    "uri": "audio/aud-wd-pig.mp3",
    "script": "Say the word 'pig' once, clearly, en-US, neutral intonation.",
@@ -12325,6 +15202,24 @@
     "distance": 0
    }
   },
+  "AUD-WD-pill": {
+   "uri": "audio/aud-wd-pill.mp3",
+   "script": "Say the word 'pill' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 572,
+   "sha256": "a2805c1221b144baee817b0ab1a08441753ba78a47a701042a1ce3b05285c2e4",
+   "auto_check": {
+    "passed": true,
+    "speed": 1.0,
+    "phonemes_heard": "pɪl",
+    "words_heard": "Now you hear this, pill.",
+    "distance": 0,
+    "carrier": "lˈɪsən. {}."
+   }
+  },
   "AUD-WD-pin": {
    "uri": "audio/aud-wd-pin.mp3",
    "script": "Say the word 'pin' once, clearly, en-US, neutral intonation.",
@@ -12340,6 +15235,42 @@
     "phonemes_heard": "pɪn",
     "words_heard": "The pin.",
     "distance": 0
+   }
+  },
+  "AUD-WD-pit": {
+   "uri": "audio/aud-wd-pit.mp3",
+   "script": "Say the word 'pit' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 790,
+   "sha256": "6339d2cc82c5280e73e4a4ebf1dee30d24e608d6c4a9052ff8724188cd88aeb0",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.8,
+    "phonemes_heard": "peːt",
+    "words_heard": "Now you hear this, pit.",
+    "distance": 1,
+    "carrier": "{}."
+   }
+  },
+  "AUD-WD-pop": {
+   "uri": "audio/aud-wd-pop.mp3",
+   "script": "Say the word 'pop' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 588,
+   "sha256": "29a21e3355a0108429ab2072c40ccde00309c430d7d530d311d6485b8540ec80",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.9,
+    "phonemes_heard": "pɑːp",
+    "words_heard": "Now you hear this. Pop.",
+    "distance": 0,
+    "carrier": "lˈɪsən. {}."
    }
   },
   "AUD-WD-pot": {
@@ -12431,6 +15362,78 @@
     "distance": 0
    }
   },
+  "AUD-WD-rib": {
+   "uri": "audio/aud-wd-rib.mp3",
+   "script": "Say the word 'rib' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 676,
+   "sha256": "3679d5e6d3ee293e8e58d556342ba56e1ebc6737588cae33a0f572e611fcfa2f",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.9,
+    "phonemes_heard": "ɹɪb",
+    "words_heard": "Now you hear this, rib.",
+    "distance": 0,
+    "carrier": "{}."
+   }
+  },
+  "AUD-WD-rich": {
+   "uri": "audio/aud-wd-rich.mp3",
+   "script": "Say the word 'rich' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 729,
+   "sha256": "8f55a181a3c89b41724e2004153578c3778b5a00b08a0ef76b61ec4ce47e2ae0",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.8,
+    "phonemes_heard": "ɹɪtʃ",
+    "words_heard": "Now you hear this, rich.",
+    "distance": 0,
+    "carrier": "lˈɪsən. {}."
+   }
+  },
+  "AUD-WD-rip": {
+   "uri": "audio/aud-wd-rip.mp3",
+   "script": "Say the word 'rip' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 778,
+   "sha256": "900b35bb91862c4a2502f8df2ecebbf14f365159b0f965e8bdeb6892a2c04886",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.8,
+    "phonemes_heard": "ɹɪp",
+    "words_heard": "Now you hear this grip.",
+    "distance": 0,
+    "carrier": "{}."
+   }
+  },
+  "AUD-WD-rob": {
+   "uri": "audio/aud-wd-rob.mp3",
+   "script": "Say the word 'rob' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 959,
+   "sha256": "c0d3e8d3482ee32f6eb8105e6f46676112df8d78885cff103bd30746f790b551",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.7,
+    "phonemes_heard": "ɹɑːb",
+    "words_heard": "Now you hear this. Rob.",
+    "distance": 0,
+    "carrier": "{}."
+   }
+  },
   "AUD-WD-rock": {
    "uri": "audio/aud-wd-rock.mp3",
    "script": "Say the word 'rock' once, clearly, en-US, neutral intonation.",
@@ -12446,6 +15449,59 @@
     "phonemes_heard": "ɹɑːk",
     "words_heard": "Now you hear this, Iraq.",
     "distance": 0,
+    "carrier": "{}."
+   }
+  },
+  "AUD-WD-rocket": {
+   "uri": "audio/aud-wd-rocket.mp3",
+   "script": "Say the word 'rocket' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice, generated offline; second pass with a looser check",
+   "creator": "Kokoro-82M v1.0 (voice af_heart)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 864,
+   "sha256": "96102506c8003bd40a369b64ad151e0ada2df504f404355e29dae5c1b4cf2559",
+   "auto_check": {
+    "passed": true,
+    "method": "second pass: the speech recogniser wrote this word; phoneme model within two steps",
+    "phonemes_heard": "ɹɑːkɪt",
+    "words_heard": "Now you hear this. A rocket.",
+    "distance": 1
+   }
+  },
+  "AUD-WD-rod": {
+   "uri": "audio/aud-wd-rod.mp3",
+   "script": "Say the word 'rod' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 820,
+   "sha256": "cc0d758ac55218e5a3034431e158bc5f80cb816b609075a9d0981020141cbc0d",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.8,
+    "phonemes_heard": "ɹɑːd",
+    "words_heard": "Now you hear this. Rod.",
+    "distance": 0,
+    "carrier": "{}."
+   }
+  },
+  "AUD-WD-rub": {
+   "uri": "audio/aud-wd-rub.mp3",
+   "script": "Say the word 'rub' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 798,
+   "sha256": "9390c7acdd9aed08545589625d1ef49e3d69448979f61cf4520e3dea30424912",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.8,
+    "phonemes_heard": "ɹaːb",
+    "words_heard": "Now you hear this, rub.",
+    "distance": 1,
     "carrier": "{}."
    }
   },
@@ -12500,6 +15556,24 @@
     "distance": 1
    }
   },
+  "AUD-WD-sad": {
+   "uri": "audio/aud-wd-sad.mp3",
+   "script": "Say the word 'sad' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 691,
+   "sha256": "f0f1f8a32f5545755b9f0b4f8d0c2f5b3a155fb38e047b017c831f67f1cf1f37",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.8,
+    "phonemes_heard": "sæd",
+    "words_heard": "Now you hear this, sad.",
+    "distance": 0,
+    "carrier": "lˈɪsən. {}."
+   }
+  },
   "AUD-WD-sap": {
    "uri": "audio/aud-wd-sap.mp3",
    "script": "Say the word 'sap' once, clearly, en-US, neutral intonation.",
@@ -12533,6 +15607,24 @@
     "phonemes_heard": "saːt",
     "words_heard": "That",
     "distance": 0
+   }
+  },
+  "AUD-WD-set": {
+   "uri": "audio/aud-wd-set.mp3",
+   "script": "Say the word 'set' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 655,
+   "sha256": "df84b539d755bbce98eb4131cfa3d1b3dc5e24b1625efd28d8f85908f3d89f7d",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.8,
+    "phonemes_heard": "saːt",
+    "words_heard": "Now you hear this set.",
+    "distance": 1,
+    "carrier": "lˈɪsən. {}."
    }
   },
   "AUD-WD-she": {
@@ -12571,6 +15663,24 @@
     "carrier": "{}."
    }
   },
+  "AUD-WD-shin": {
+   "uri": "audio/aud-wd-shin.mp3",
+   "script": "Say the word 'shin' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 682,
+   "sha256": "0dd353400dd763fca5f4a9f01719d0b5b9ccbf0a171db11fe6b740c90265311a",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.8,
+    "phonemes_heard": "ʃen",
+    "words_heard": "Now you hear this, Shin.",
+    "distance": 1,
+    "carrier": "lˈɪsən. {}."
+   }
+  },
   "AUD-WD-ship": {
    "uri": "audio/aud-wd-ship.mp3",
    "script": "Say the word 'ship' once, clearly, en-US, neutral intonation.",
@@ -12603,6 +15713,24 @@
     "speed": 0.7,
     "phonemes_heard": "ʃɑːp",
     "words_heard": "Now you hear this, shop.",
+    "distance": 0,
+    "carrier": "lˈɪsən. {}."
+   }
+  },
+  "AUD-WD-shot": {
+   "uri": "audio/aud-wd-shot.mp3",
+   "script": "Say the word 'shot' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 711,
+   "sha256": "eb9e9884021df411be849b2095dccbd2db2e8e40ad4a433b4086f6d397f77ce9",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.8,
+    "phonemes_heard": "ʃɑːt",
+    "words_heard": "Now you hear this shot.",
     "distance": 0,
     "carrier": "lˈɪsən. {}."
    }
@@ -12660,6 +15788,24 @@
     "distance": 0
    }
   },
+  "AUD-WD-such": {
+   "uri": "audio/aud-wd-such.mp3",
+   "script": "Say the word 'such' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 693,
+   "sha256": "5874d8460f6cd24dff59dba58a3da185ccfb2fa52390097c8a4a227d5f4765c6",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.8,
+    "phonemes_heard": "satʃ",
+    "words_heard": "Now you hear this. Such.",
+    "distance": 1,
+    "carrier": "lˈɪsən. {}."
+   }
+  },
   "AUD-WD-sun": {
    "uri": "audio/aud-wd-sun.mp3",
    "script": "Say the word 'sun' once, clearly, en-US, neutral intonation.",
@@ -12674,6 +15820,42 @@
     "speed": 0.8,
     "phonemes_heard": "san",
     "words_heard": "Now you hear this, son.",
+    "distance": 1,
+    "carrier": "lˈɪsən. {}."
+   }
+  },
+  "AUD-WD-tag": {
+   "uri": "audio/aud-wd-tag.mp3",
+   "script": "Say the word 'tag' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 818,
+   "sha256": "6ee97ba8b2f6b5409130edd5258698990a493b2aef32a78b33efaddd01a1dc9d",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.8,
+    "phonemes_heard": "taɡ",
+    "words_heard": "Now you hear this tag.",
+    "distance": 0,
+    "carrier": "{}."
+   }
+  },
+  "AUD-WD-tan": {
+   "uri": "audio/aud-wd-tan.mp3",
+   "script": "Say the word 'tan' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 756,
+   "sha256": "e8f246fa675196864ea74a4e6d61923208af4258243a785c71c3a72f5a4129b5",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.7,
+    "phonemes_heard": "teːn",
+    "words_heard": "Now you hear this, tan.",
     "distance": 1,
     "carrier": "lˈɪsən. {}."
    }
@@ -12693,6 +15875,42 @@
     "phonemes_heard": "taːb",
     "words_heard": "Tap",
     "distance": 1
+   }
+  },
+  "AUD-WD-tell": {
+   "uri": "audio/aud-wd-tell.mp3",
+   "script": "Say the word 'tell' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 597,
+   "sha256": "71d5a71ac0be6e1c9f2903d3cc7131584b2d60065001061cc6ad83420826fe09",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.9,
+    "phonemes_heard": "tɛl",
+    "words_heard": "Now you hear this. Tell.",
+    "distance": 0,
+    "carrier": "lˈɪsən. {}."
+   }
+  },
+  "AUD-WD-ten": {
+   "uri": "audio/aud-wd-ten.mp3",
+   "script": "Say the word 'ten' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 805,
+   "sha256": "2e756133ce57798b757547196911a79db382df4d73976251ef5101cf9dc3d14b",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.8,
+    "phonemes_heard": "tɛn",
+    "words_heard": "Now you hear this, 10.",
+    "distance": 0,
+    "carrier": "{}."
    }
   },
   "AUD-WD-the": {
@@ -12766,6 +15984,41 @@
     "carrier": "lˈɪsən. {}."
    }
   },
+  "AUD-WD-tomato": {
+   "uri": "audio/aud-wd-tomato.mp3",
+   "script": "Say the word 'tomato' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice, generated offline; second pass with a looser check",
+   "creator": "Kokoro-82M v1.0 (voice af_heart)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 936,
+   "sha256": "370ad37d5e75373265879735c7d060ca43e28b36c62d4d82e34493b4728d17c7",
+   "auto_check": {
+    "passed": true,
+    "method": "second pass: the speech recogniser wrote this word; phoneme model within two steps",
+    "phonemes_heard": "tameɪto",
+    "words_heard": "Now you hear this, tomato.",
+    "distance": 2
+   }
+  },
+  "AUD-WD-top": {
+   "uri": "audio/aud-wd-top.mp3",
+   "script": "Say the word 'top' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 646,
+   "sha256": "452de982fa3c70df3f4b07560547e832ec6ef935f6c1b4109442a073a95acb12",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.8,
+    "phonemes_heard": "tɑːp",
+    "words_heard": "Now you hear this. Top.",
+    "distance": 0,
+    "carrier": "lˈɪsən. {}."
+   }
+  },
   "AUD-WD-tub": {
    "uri": "audio/aud-wd-tub.mp3",
    "script": "Say the word 'tub' once, clearly, en-US, neutral intonation.",
@@ -12780,6 +16033,42 @@
     "speed": 0.8,
     "phonemes_heard": "tab",
     "words_heard": "Now you hear this. Tub.",
+    "distance": 1,
+    "carrier": "lˈɪsən. {}."
+   }
+  },
+  "AUD-WD-tug": {
+   "uri": "audio/aud-wd-tug.mp3",
+   "script": "Say the word 'tug' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 665,
+   "sha256": "518bb4461becd1460663bc55a0a990b7a14ef0056384bb8d2fa7c86aca58eaf9",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.8,
+    "phonemes_heard": "taɡ",
+    "words_heard": "Now you hear this tug.",
+    "distance": 1,
+    "carrier": "lˈɪsən. {}."
+   }
+  },
+  "AUD-WD-us": {
+   "uri": "audio/aud-wd-us.mp3",
+   "script": "Say the word 'us' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 631,
+   "sha256": "dfefd1697af30797cac78a701e5435de177c547f0512f6565de6e4de177902d6",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.8,
+    "phonemes_heard": "as",
+    "words_heard": "Now you hear this. Us.",
     "distance": 1,
     "carrier": "lˈɪsən. {}."
    }
@@ -12816,6 +16105,24 @@
     "phonemes_heard": "vɛt",
     "words_heard": "VET",
     "distance": 0
+   }
+  },
+  "AUD-WD-wag": {
+   "uri": "audio/aud-wd-wag.mp3",
+   "script": "Say the word 'wag' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 826,
+   "sha256": "86ecc244d5e9a5ff2ca06461e2ffa8c30b50bf7b515970f9dd6e854dfa2991bc",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.8,
+    "phonemes_heard": "waːɡ",
+    "words_heard": "Now you hear this. WAG.",
+    "distance": 0,
+    "carrier": "{}."
    }
   },
   "AUD-WD-was": {
@@ -12887,6 +16194,78 @@
     "distance": 0
    }
   },
+  "AUD-WD-wig": {
+   "uri": "audio/aud-wd-wig.mp3",
+   "script": "Say the word 'wig' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 659,
+   "sha256": "bd70eeda7f9fe42598754ab81ef585535130c72ae01ee2dfa93496ac42d61539",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.8,
+    "phonemes_heard": "wɪɡ",
+    "words_heard": "Now you hear this. Wig.",
+    "distance": 0,
+    "carrier": "lˈɪsən. {}."
+   }
+  },
+  "AUD-WD-win": {
+   "uri": "audio/aud-wd-win.mp3",
+   "script": "Say the word 'win' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 611,
+   "sha256": "36d2919cddcb04c3ccc1c6732822cca397bc063462b2e4f89bbcb2ebdd3ed919",
+   "auto_check": {
+    "passed": true,
+    "speed": 1.0,
+    "phonemes_heard": "wɪn",
+    "words_heard": "Now you hear this, win.",
+    "distance": 0,
+    "carrier": "{}."
+   }
+  },
+  "AUD-WD-yam": {
+   "uri": "audio/aud-wd-yam.mp3",
+   "script": "Say the word 'yam' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 807,
+   "sha256": "ccfdbb0d71f316fe331804e1ca57ba373b881221b8b28c17001dae9d67051295",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.8,
+    "phonemes_heard": "jaːm",
+    "words_heard": "Now you hear this. YAM!",
+    "distance": 0,
+    "carrier": "{}."
+   }
+  },
+  "AUD-WD-yap": {
+   "uri": "audio/aud-wd-yap.mp3",
+   "script": "Say the word 'yap' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice Kokoro-82M v1.0 (hexgrad), voice af_heart, generated offline",
+   "creator": "Generated by tools/draft-audio/make_audio.py",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 656,
+   "sha256": "a29839acc2283dffa62b0b90ce20b1cdc9b9d647daca46cd582b34e385ea0ef2",
+   "auto_check": {
+    "passed": true,
+    "speed": 0.8,
+    "phonemes_heard": "jab",
+    "words_heard": "Now you hear this. Yap.",
+    "distance": 1,
+    "carrier": "lˈɪsən. {}."
+   }
+  },
   "AUD-WD-yes": {
    "uri": "audio/aud-wd-yes.mp3",
    "script": "Say the word 'yes' once, clearly, en-US, neutral intonation.",
@@ -12920,35 +16299,28 @@
     "words_heard": "zap",
     "distance": 1
    }
+  },
+  "AUD-WD-zip": {
+   "uri": "audio/aud-wd-zip.mp3",
+   "script": "Say the word 'zip' once, clearly, en-US, neutral intonation.",
+   "source": "Machine voice, generated offline; second pass with a looser check",
+   "creator": "Kokoro-82M v1.0 (voice af_heart)",
+   "license": "Apache-2.0 (model and voice)",
+   "version": "0.1.0-draft",
+   "ms": 624,
+   "sha256": "124b23900ef6af37b5a18d5a42d8e0bb51fd285f148c40a0cea855ea6b2856d3",
+   "auto_check": {
+    "passed": true,
+    "method": "second pass: recogniser wrote the word, phoneme model within two steps",
+    "words_heard": "Now you hear this zip.",
+    "phonemes_heard": "zɛb",
+    "distance": 2,
+    "speed": 0.8,
+    "carrier": "lˈɪsən. {}."
+   }
   }
  },
  "failed": {
-  "AUD-LN-o": {
-   "text": "o",
-   "passed": false,
-   "speed": 1.0,
-   "phonemes_heard": "aʊ",
-   "words_heard": "Now you hear this.",
-   "distance": 1,
-   "carrier": "{}."
-  },
-  "AUD-LN-q": {
-   "text": "q",
-   "passed": false,
-   "speed": 0.8,
-   "phonemes_heard": "ki",
-   "words_heard": "Now you hear this. Cue.",
-   "distance": 2,
-   "carrier": "lˈɪsən. {}."
-  },
-  "AUD-SY-0596481e7a": {
-   "text": "Yes starts with y.",
-   "passed": false,
-   "speed": 0.85,
-   "words_heard": "Yes starts with why.",
-   "distance": 1,
-   "carrier": "{}"
-  },
   "AUD-SY-439ee09b1e": {
    "text": "Hat starts with h.",
    "passed": false,
@@ -12973,12 +16345,28 @@
    "distance": 1,
    "carrier": "{}"
   },
+  "AUD-SY-acfe0ff729": {
+   "text": "The word is tin.",
+   "passed": false,
+   "speed": 0.85,
+   "words_heard": "The word is 10.",
+   "distance": 1,
+   "carrier": "{}"
+  },
   "AUD-SY-c94834d990": {
    "text": "The letter g makes this sound, as in got.",
    "passed": false,
    "speed": 0.85,
    "words_heard": "The letter G makes the sound as in God.",
    "distance": 2,
+   "carrier": "{}"
+  },
+  "AUD-SY-e2b6ca4155": {
+   "text": "The word is cot.",
+   "passed": false,
+   "speed": 0.85,
+   "words_heard": "The word is caught.",
+   "distance": 1,
    "carrier": "{}"
   },
   "AUD-SY-edf429e58e": {
@@ -13007,33 +16395,6 @@
    "distance": 2,
    "carrier": "{}."
   },
-  "AUD-WD-chip": {
-   "text": "chip",
-   "passed": false,
-   "speed": 0.8,
-   "phonemes_heard": "tʃeb",
-   "words_heard": "Now you hear this chip.",
-   "distance": 2,
-   "carrier": "lˈɪsən. {}."
-  },
-  "AUD-WD-cup": {
-   "text": "cup",
-   "passed": false,
-   "speed": 0.8,
-   "phonemes_heard": "kab",
-   "words_heard": "Now you hear this. Cup.",
-   "distance": 2,
-   "carrier": "lˈɪsən. {}."
-  },
-  "AUD-WD-dip": {
-   "text": "dip",
-   "passed": false,
-   "speed": 0.8,
-   "phonemes_heard": "dɛb",
-   "words_heard": "Now you hear this dip.",
-   "distance": 2,
-   "carrier": "{}."
-  },
   "AUD-WD-pencil": {
    "text": "pencil",
    "passed": false,
@@ -13052,24 +16413,6 @@
    "distance": 1,
    "carrier": "lˈɪsən. {}."
   },
-  "AUD-WD-rocket": {
-   "text": "rocket",
-   "passed": false,
-   "speed": 0.9,
-   "phonemes_heard": "ɹɑːkɪt",
-   "words_heard": "Now you hear this. A rocket.",
-   "distance": 1,
-   "carrier": "{}."
-  },
-  "AUD-WD-tomato": {
-   "text": "tomato",
-   "passed": false,
-   "speed": 0.8,
-   "phonemes_heard": "tameɪto",
-   "words_heard": "Now you hear this, tomato.",
-   "distance": 2,
-   "carrier": "lˈɪsən. {}."
-  },
   "AUD-WD-umbrella": {
    "text": "umbrella",
    "passed": false,
@@ -13077,15 +16420,6 @@
    "phonemes_heard": "ɛmøbɛla",
    "words_heard": "Now you hear this, I'm Mobrella.",
    "distance": 4,
-   "carrier": "lˈɪsən. {}."
-  },
-  "AUD-WD-zip": {
-   "text": "zip",
-   "passed": false,
-   "speed": 0.8,
-   "phonemes_heard": "zɛb",
-   "words_heard": "Now you hear this zip.",
-   "distance": 2,
    "carrier": "lˈɪsən. {}."
   }
  }

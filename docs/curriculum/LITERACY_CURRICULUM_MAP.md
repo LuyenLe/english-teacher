@@ -8,7 +8,7 @@
 
 | Stage | SPEC description (verbatim) | English working title (PROPOSAL) | Planned lessons | Authored draft lessons |
 |---|---|---|---|---|
-| S00 | print awareness và nền tảng bảng chữ cái. | Print awareness and alphabet foundations | 10 | 9 |
+| S00 | print awareness và nền tảng bảng chữ cái. | Print awareness and alphabet foundations | 14 | 13 |
 | S01 | phonics cơ bản và giải mã CVC. | Basic phonics and CVC decoding | 8 | 8 |
 | S02 | digraphs và consonant blends. | Digraphs and consonant blends | 11 | 2 |
 | S03 | long vowels, silent-e và vowel teams. | Long vowels, silent-e and vowel teams | 12 | 0 |
@@ -17,7 +17,7 @@
 | S06 | reading fluency, vocabulary và comprehension. | Reading fluency, vocabulary and comprehension | 12 | 0 |
 | S07 | independent writing, organization và editing. | Independent writing, organization and editing | 12 | 0 |
 
-Totals: 91 planned lessons (PROPOSAL), 19 authored as drafts. **Stages 00-07 are NOT complete**; only a pilot slice exists.
+Totals: 95 planned lessons (PROPOSAL), 23 authored as drafts. **Stages 00-07 are NOT complete**; only a pilot slice exists.
 
 ## Literacy domains by stage (PROPOSAL)
 
@@ -35,15 +35,19 @@ Not every domain is in every stage. Phonological/phonemic awareness work needs a
 
 ## S00 - Print awareness and alphabet foundations
 
-- **Teaching sequence (PROPOSAL):** Print concepts -> letter/word/sentence -> letter names in groups -> alphabet order -> pre-writing strokes -> lower-case formation by movement family -> oral sound play.
+- **Teaching sequence (PROPOSAL):** Letter names A-Z in small groups -> print concepts -> letter/word/sentence -> capital and small pairs -> alphabet order -> pre-writing strokes -> lower-case formation by movement family -> oral sound play.
 - **Relation to next stage:** Stage 01 uses letter shapes and names, left-to-right tracking (blending) and pencil control (letter formation with sounds).
 
 | Lesson | Title | Focus | Status |
 |---|---|---|---|
+| L00-11 | The alphabet: read A to G | letter names A-G, three or four at a time; copy c a | AUTHORED_DRAFT |
+| L00-12 | The alphabet: read H to N | letter names H-N; copy l i | AUTHORED_DRAFT |
+| L00-13 | The alphabet: read O to U | letter names O-U; copy o t | AUTHORED_DRAFT |
+| L00-14 | The alphabet: read V to Z | letter names V-Z, then all 26 in and out of order; copy v z | AUTHORED_DRAFT |
 | L00-01 | Print: pictures, words, and where to start | print concepts, direction, return sweep | AUTHORED_DRAFT |
 | L00-02 | Letters, words and sentences | letter/word/sentence, end marks, counting words, pre-writing strokes | AUTHORED_DRAFT |
-| L00-03 | Letter names and shapes: A to M | names, case matching, b/d, copy a b c d | AUTHORED_DRAFT |
-| L00-04 | Letter names and shapes: N to Z, and alphabet order | names, case matching, alphabet order, copy s t p n | AUTHORED_DRAFT |
+| L00-03 | Capital and small letters: A to M | names, case matching, b/d, copy a b c d | AUTHORED_DRAFT |
+| L00-04 | Capital and small letters: N to Z, and alphabet order | names, case matching, alphabet order, copy s t p n | AUTHORED_DRAFT |
 | L00-05 | Lower-case formation: round letters | formation family c o a d g q e | AUTHORED_DRAFT |
 | L00-06 | Lower-case formation: line, hump and slant letters | formation families l t i j u y / h b n m r p k / v w x z | AUTHORED_DRAFT |
 | L00-07 | Capital-letter formation | capital letters (style decision needed) | PLANNED_NOT_AUTHORED |
@@ -53,7 +57,7 @@ Not every domain is in every stage. Phonological/phonemic awareness work needs a
 
 ## S01 - Basic phonics and CVC decoding
 
-- **Teaching sequence (PROPOSAL):** Letter-sounds in groups of 4-5 (s a t p / i n m d / g o c k / e u r h / b f l j / v w y z x) -> blend and segment -> read decodable text -> spell -> sentence writing. s=/z/ taught last.
+- **Teaching sequence (PROPOSAL):** Letter-sounds in groups of 4-5 (s a t p / i n m d / g o c k / e u r h / b f l j / v w y z x) -> blend sound by sound -> join vowel + ending, then first sound + ending -> read new words alone -> segment -> read decodable text -> spell -> sentence writing. s=/z/ taught last.
 - **Relation to next stage:** Stage 02 builds on single-letter codes: two letters for one sound (digraphs) and adjacent consonants (blends), reading longer words.
 
 | Lesson | Title | Focus | Status |

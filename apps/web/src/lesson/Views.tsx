@@ -3,6 +3,7 @@ import { useEffect, useState, type ReactNode } from "react";
 import type { ContentBlock } from "../../../../packages/content-schema/src/schemas";
 import { useAudio, mediaUrl } from "../media/audio";
 import { useBundle, useL, useWords } from "./context";
+import { LetterCards, NameSound, OnsetRime, ReadCards } from "./JoinViews";
 import { LetterPractice, Pad, StrokeModel, useShape } from "./Pen";
 import { Print, ReadingText, SoundBoxes, Speaker, WordPicture, kindOf } from "./Print";
 import { AdultReads, SayBar, type SayLine } from "./Say";
@@ -29,6 +30,9 @@ export interface ViewMeta {
   ordered?: boolean;
   groups?: { words: string[]; sound?: string }[];
   beats?: { word: string; n: number }[];
+  mixed?: boolean;
+  families?: { text: string; audio: string; words: string[] }[];
+  cards?: { word: string; rime: string; rime_audio: string }[];
 }
 type V = { k: ContentBlock; m: ViewMeta };
 
@@ -387,6 +391,7 @@ const VIEWS: Record<string, (v: V) => ReactNode> = {
   intro: Intro, picture_print: PicturePrint, path: ({ m }) => <PathLines layout={m.layout!} />, read_along: ReadAlong, path_try: PathTry, units: Units, end_marks: EndMarks,
   count_words: CountWords, strokes: BasicStrokes, letter_names: LetterNames, formation: Formation, sound: Sound, listen_blend: ListenBlend, blend: Blend, tricky: Tricky,
   digraph: Digraph, picture_words: PictureWords, beats: Beats, comma: Comma, passage: Passage,
+  letter_cards: LetterCards, name_sound: NameSound, onset_rime: OnsetRime, read_cards: ReadCards,
 };
 export const knownViews = Object.keys(VIEWS);
 

@@ -2,7 +2,7 @@
   "lesson_id": "L00-09",
   "stage_id": "S00",
   "title": "Sound play: the first sound in a word",
-  "order": 8,
+  "order": 12,
   "objectives": [
     {
       "objective_id": "L00-09.O1",
@@ -292,7 +292,7 @@
   "x_remediation_recommendation": "If 2 or fewer are correct: use the learner's own name and things in the room. Say the first sound, hold it, and let the learner finish the word.",
   "x_known_gaps": [
     "The writing task keeps the hand in practice; it is not about first sounds.",
-    "Missing files: 1 audio, 0 image.",
+    "Missing files: 0 audio, 0 image.",
     "0 of 13 listening exercises need an adult to read aloud because the sound file is missing.",
     "Every sound file that exists is a DRAFT machine voice; no person has listened to and approved it."
   ],

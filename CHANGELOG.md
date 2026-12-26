@@ -2,6 +2,10 @@
 
 ## [Unreleased] - Teaching experience rebuilt (internal, DRAFT content)
 ### Added
+- The alphabet comes first: four short lessons (L00-11 to L00-14) teach the 26 letter names, three or four at a time (CEO direction, DR-003). Older lessons keep their ids and saved progress.
+- A reading path in every phonics lesson: name and sound of a letter, joining the ending and then the first sound (a, t, at; s, at, sat), changing the first letter, reading new words alone, and a new word in the check at the end. The order of the sounds is unchanged.
+- Questions whose answers are voices: the learner reads the letter or word first, then finds the voice that matches.
+- Quick review of the day (old exercises, longest rested first, mixed), the words the learner has read, a rest offered after a while, an optional age that only sets the length of a sitting. No points, no streaks.
 - Home page as a map of the pathway: where the learner is, the next lesson, stages 00-07, counts for four skills. Stage page with goals, ordered lessons, exit criteria.
 - Teaching lesson flow: review, teach, guided, independent, reading, writing, check. Sound boxes, blending slider, letter tiles, spelling from hearing, handwriting on ruled lines, comparison with a model.
 - Six more draft lessons, all from the approved map and without new letter-sound codes: L00-05, L00-06, L00-08, L00-09, L00-10, L01-08. 19 lessons, 414 exercises.

@@ -1,8 +1,8 @@
 {
   "lesson_id": "L00-04",
   "stage_id": "S00",
-  "title": "Letter names and shapes: N to Z, and the alphabet in order",
-  "order": 4,
+  "title": "Capital and small letters: N to Z, and the alphabet in order",
+  "order": 8,
   "objectives": [
     {
       "objective_id": "L00-04.O1",
@@ -25,7 +25,7 @@
       "x_text_vi": "Chép chữ thường s, t, p và n, đúng điểm bắt đầu và hướng nét."
     }
   ],
-  "x_title_vi": "Tên và hình chữ cái: N đến Z, và thứ tự bảng chữ cái",
+  "x_title_vi": "Chữ hoa và chữ thường: N đến Z, và thứ tự bảng chữ cái",
   "status": "draft",
   "content_version": "0.2.0-draft",
   "prerequisites": [
@@ -370,8 +370,8 @@
     "tricky_words_new": []
   },
   "x_known_gaps": [
-    "Missing files: 2 audio, 0 image.",
-    "1 of 4 listening exercises need an adult to read aloud because the sound file is missing.",
+    "Missing files: 0 audio, 0 image.",
+    "0 of 4 listening exercises need an adult to read aloud because the sound file is missing.",
     "Every sound file that exists is a DRAFT machine voice; no person has listened to and approved it."
   ],
   "x_exercise_ids": [

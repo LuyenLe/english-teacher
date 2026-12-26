@@ -2,7 +2,7 @@
   "lesson_id": "L01-03",
   "stage_id": "S01",
   "title": "More sounds: g, o, c, k",
-  "order": 12,
+  "order": 16,
   "objectives": [
     {
       "objective_id": "L01-03.O1",
@@ -33,6 +33,11 @@
       "objective_id": "L01-03.O6",
       "text": "Form the letters g, o, c and k.",
       "x_text_vi": "Viết đúng nét các chữ g, o, c và k."
+    },
+    {
+      "objective_id": "L01-03.O7",
+      "text": "Read a word you have not seen before.",
+      "x_text_vi": "Tự đọc được một từ chưa gặp bao giờ."
     }
   ],
   "x_title_vi": "Thêm âm mới: g, o, c, k",
@@ -321,9 +326,63 @@
       }
     },
     {
+      "block_id": "BL-L01-03-19",
+      "type": "explanation",
+      "order": 9,
+      "body": "The letters c and k make the same sound. We write c before a and o. We write k before i.",
+      "examples": [
+        "cat",
+        "cot",
+        "kid",
+        "kit"
+      ],
+      "asset_refs": [
+        "AUD-WD-cat",
+        "AUD-WD-cot",
+        "AUD-WD-kid",
+        "AUD-WD-kit",
+        "AUD-PH-k",
+        "AUD-PH-a",
+        "AUD-PH-t",
+        "AUD-PH-o",
+        "AUD-PH-i",
+        "AUD-PH-d"
+      ],
+      "metadata": {
+        "title": "One sound, two letters: c or k",
+        "title_vi": "Một âm, hai cách viết: c hay k",
+        "x_phase": "teach",
+        "words": [
+          {
+            "word": "cat"
+          },
+          {
+            "word": "cot"
+          },
+          {
+            "word": "kid"
+          },
+          {
+            "word": "kit"
+          }
+        ],
+        "say": {
+          "text": "The letters c and k make the same sound. We write c before a and o. We write k before i.",
+          "vi": "Chữ c và k đọc cùng một âm. Viết c trước a và o. Viết k trước i.",
+          "audio": "AUD-SY-b9c93f5cb2"
+        },
+        "play": [],
+        "view": "digraph",
+        "adult": {
+          "en": "Reading is easy here: both say the same sound. The rule helps with writing. At the start of a word: c before a, o, u; k before e, i.",
+          "vi": "Khi đọc thì hai chữ này giống nhau. Quy tắc giúp khi viết: ở đầu từ, c đứng trước a, o, u; k đứng trước e, i."
+        }
+      }
+    },
+    {
       "block_id": "BL-L01-03-09",
       "type": "audio",
-      "order": 9,
+      "order": 10,
       "body": "Listen to the sounds one by one. Then listen to the whole word.",
       "examples": [
         "got",
@@ -369,7 +428,7 @@
     {
       "block_id": "BL-L01-03-10",
       "type": "example",
-      "order": 10,
+      "order": 11,
       "body": "Touch each letter and say its sound. Then slide the sounds together and say the word.",
       "examples": [
         "d - o - g  ->  dog",
@@ -442,9 +501,101 @@
       }
     },
     {
+      "block_id": "BL-L01-03-18",
+      "type": "example",
+      "order": 12,
+      "body": "First join the vowel and the end. Then add the first sound. Read the word.",
+      "examples": [
+        "got",
+        "dot",
+        "pot",
+        "top",
+        "pop",
+        "pig",
+        "dig",
+        "cat",
+        "mat"
+      ],
+      "asset_refs": [
+        "AUD-RM-ot",
+        "AUD-PH-g",
+        "AUD-PH-o",
+        "AUD-PH-t",
+        "AUD-PH-d",
+        "AUD-PH-p",
+        "AUD-WD-got",
+        "AUD-WD-dot",
+        "AUD-WD-pot",
+        "AUD-RM-op",
+        "AUD-WD-top",
+        "AUD-WD-pop",
+        "AUD-RM-ig",
+        "AUD-PH-i",
+        "AUD-WD-pig",
+        "AUD-WD-dig",
+        "AUD-WD-at",
+        "AUD-PH-k",
+        "AUD-PH-a",
+        "AUD-PH-m",
+        "AUD-WD-cat",
+        "AUD-WD-mat"
+      ],
+      "metadata": {
+        "title": "Join: the end first, then the first sound",
+        "title_vi": "Đánh vần: ghép vần trước, rồi thêm âm đầu",
+        "x_phase": "worked_example",
+        "families": [
+          {
+            "text": "ot",
+            "audio": "aud-rm-ot",
+            "words": [
+              "got",
+              "dot",
+              "pot"
+            ]
+          },
+          {
+            "text": "op",
+            "audio": "aud-rm-op",
+            "words": [
+              "top",
+              "pop"
+            ]
+          },
+          {
+            "text": "ig",
+            "audio": "aud-rm-ig",
+            "words": [
+              "pig",
+              "dig"
+            ]
+          },
+          {
+            "text": "at",
+            "audio": "aud-wd-at",
+            "words": [
+              "cat",
+              "mat"
+            ]
+          }
+        ],
+        "say": {
+          "text": "First join the vowel and the end. Then add the first sound. Read the word.",
+          "vi": "Ghép vần trước. Rồi thêm âm đầu. Đọc cả từ.",
+          "audio": "AUD-SY-842d084c77"
+        },
+        "play": [],
+        "view": "onset_rime",
+        "adult": {
+          "en": "Two steps: o, t, ot. Then g, ot, got. Say the sounds, not the letter names. Then change only the first letter: the end stays the same.",
+          "vi": "Đánh vần hai bước: “o – t – ot”, rồi “g – ot – got”. Đọc ÂM, không đọc tên chữ. Sau đó chỉ đổi chữ đầu, phần vần giữ nguyên."
+        }
+      }
+    },
+    {
       "block_id": "BL-L01-03-11",
       "type": "exercise",
-      "order": 11,
+      "order": 13,
       "body": "Try these together. Listen, look and say the sounds.",
       "examples": [],
       "asset_refs": [],
@@ -466,7 +617,7 @@
     {
       "block_id": "BL-L01-03-12",
       "type": "exercise",
-      "order": 12,
+      "order": 14,
       "body": "Now try these by yourself.",
       "examples": [],
       "asset_refs": [],
@@ -489,9 +640,86 @@
       }
     },
     {
+      "block_id": "BL-L01-03-20",
+      "type": "exercise",
+      "order": 15,
+      "body": "Read the word first. Then choose.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Read the word you see",
+        "title_vi": "Nhìn từ và đọc",
+        "x_phase": "independent",
+        "exercise_ids": [
+          "EX-L01-03-29",
+          "EX-L01-03-30"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L01-03-21",
+      "type": "example",
+      "order": 16,
+      "body": "Read each word by yourself. Then tap to check.",
+      "examples": [
+        "mop",
+        "tag",
+        "nod"
+      ],
+      "asset_refs": [
+        "AUD-WD-mop",
+        "AUD-RM-op",
+        "AUD-PH-m",
+        "AUD-PH-o",
+        "AUD-PH-p",
+        "AUD-WD-tag",
+        "AUD-RM-ag",
+        "AUD-PH-t",
+        "AUD-PH-a",
+        "AUD-PH-g",
+        "AUD-WD-nod",
+        "AUD-RM-od",
+        "AUD-PH-n",
+        "AUD-PH-d"
+      ],
+      "metadata": {
+        "title": "Read new words by yourself",
+        "title_vi": "Tự đọc từ mới",
+        "x_phase": "reading",
+        "cards": [
+          {
+            "word": "mop",
+            "rime": "op",
+            "rime_audio": "aud-rm-op"
+          },
+          {
+            "word": "tag",
+            "rime": "ag",
+            "rime_audio": "aud-rm-ag"
+          },
+          {
+            "word": "nod",
+            "rime": "od",
+            "rime_audio": "aud-rm-od"
+          }
+        ],
+        "say": {
+          "text": "Read each word by yourself. Then tap to check.",
+          "vi": "Con tự đọc từng từ. Rồi chạm để nghe kiểm tra.",
+          "audio": "AUD-SY-5c029df05c"
+        },
+        "play": [],
+        "view": "read_cards",
+        "adult": {
+          "en": "These words are new. Wait: count to five in your head before you help. If the word is hard, open “Help me join” and let the learner read it again.",
+          "vi": "Đây là những từ con chưa gặp. Hãy chờ: đếm thầm đến năm rồi mới giúp. Nếu khó, bấm “Giúp con ghép” rồi để con tự đọc lại cả từ."
+        }
+      }
+    },
+    {
       "block_id": "BL-L01-03-13",
       "type": "example",
-      "order": 13,
+      "order": 17,
       "body": "Read the passage aloud, then check the words you found hard.",
       "examples": [
         "Tom got a cat and a dog. The cat sat on a mat. The dog can dig. Tom can nap on a cot."
@@ -560,7 +788,7 @@
     {
       "block_id": "BL-L01-03-14",
       "type": "exercise",
-      "order": 14,
+      "order": 18,
       "body": "Read, then answer.",
       "examples": [],
       "asset_refs": [],
@@ -576,7 +804,7 @@
     {
       "block_id": "BL-L01-03-15",
       "type": "exercise",
-      "order": 15,
+      "order": 19,
       "body": "Listen, then write.",
       "examples": [],
       "asset_refs": [],
@@ -594,7 +822,7 @@
     {
       "block_id": "BL-L01-03-16",
       "type": "exercise",
-      "order": 16,
+      "order": 20,
       "body": "Five questions. Show what you know.",
       "examples": [],
       "asset_refs": [],
@@ -612,9 +840,25 @@
       }
     },
     {
+      "block_id": "BL-L01-03-22",
+      "type": "exercise",
+      "order": 21,
+      "body": "One word to read by yourself.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Read a new word",
+        "title_vi": "Đọc một từ mới",
+        "x_phase": "assessment",
+        "exercise_ids": [
+          "EX-L01-03-31"
+        ]
+      }
+    },
+    {
       "block_id": "BL-L01-03-17",
       "type": "summary",
-      "order": 17,
+      "order": 22,
       "body": "You know g, o, c, k, and the tricky words I and the. You wrote a sentence. Next: e, u, r, h.",
       "examples": [],
       "asset_refs": [],
@@ -646,9 +890,10 @@
       "EX-L01-03-25",
       "EX-L01-03-26",
       "EX-L01-03-27",
-      "EX-L01-03-28"
+      "EX-L01-03-28",
+      "EX-L01-03-31"
     ],
-    "pass": "4 of 5",
+    "pass": "5 of 6",
     "status": "PROPOSAL - mastery thresholds are an open PO decision"
   },
   "x_remediation_recommendation": "Wrong on c/k choice: replay the new-code blocks for c and k and show words side by side (cat, can / kid, kit). Wrong on blending: repeat the worked example.",
@@ -656,8 +901,8 @@
     "Which letter (c or k) spells /k/ in a word is not taught as a rule yet; dictation accepts only the standard spelling. Proposal: teach 'c before a/o/u, k before i/e' in a later lesson.",
     "Audio and images MISSING.",
     "Accent: o may be [ɔ] in dog (accepted variant).",
-    "Missing files: 2 audio, 5 image.",
-    "2 of 21 listening exercises need an adult to read aloud because the sound file is missing.",
+    "Missing files: 0 audio, 5 image.",
+    "0 of 21 listening exercises need an adult to read aloud because the sound file is missing.",
     "Every sound file that exists is a DRAFT machine voice; no person has listened to and approved it."
   ],
   "x_gpc_scope": {
@@ -713,6 +958,9 @@
     "EX-L01-03-25",
     "EX-L01-03-26",
     "EX-L01-03-27",
-    "EX-L01-03-28"
+    "EX-L01-03-28",
+    "EX-L01-03-29",
+    "EX-L01-03-30",
+    "EX-L01-03-31"
   ]
 }

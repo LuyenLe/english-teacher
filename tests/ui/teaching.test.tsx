@@ -363,12 +363,12 @@ describe("the map of the pathway", () => {
     const p = (id: string, status: "completed" | "in_progress") => ({ lesson_id: id, status, attempts: 0 }) as never;
     const progress = new Map(done.map((d) => [d, p(d, "completed")]));
     if (last && !progress.has(last)) progress.set(last, p(last, "in_progress"));
-    return { progress, tried: new Set(), solved: new Set(), last: last ? progress.get(last)! : null };
+    return { progress, tried: new Set(), solved: new Set(), last: last ? progress.get(last)! : null, when: new Map(), rows: [] };
   };
   it("starts with the first lesson, resumes the open one, then moves on in order", () => {
-    expect(nextLesson(live, facts([]))!.lesson_id).toBe("l00-01");
+    expect(nextLesson(live, facts([]))!.lesson_id).toBe("l00-11");
     expect(nextLesson(live, facts(["l00-01"], "l01-02"))!.lesson_id).toBe("l01-02");
-    const order = nextLesson(live, facts(["l00-01"], "l00-01"))!;
+    const order = nextLesson(live, facts(["l00-11"], "l00-11"))!;
     expect(order.lesson_id).toBe(live.lessons.filter((l) => l.stage_id === "s00").sort((x, y) => x.order - y.order)[1].lesson_id);
     expect(nextLesson(live, facts(live.lessons.map((l) => l.lesson_id)))).toBeNull();
   });

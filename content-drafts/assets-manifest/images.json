@@ -18,6 +18,7 @@
       "x_script_or_description": "Static stroke-order diagram for lower-case 'a' with numbered arrows and start dot.",
       "x_notes": "Alt text = the formation cue in letter_formation.json.",
       "x_used_by": [
+        "L00-11",
         "L00-03",
         "L00-05",
         "L00-10",
@@ -64,6 +65,7 @@
       "x_script_or_description": "Static stroke-order diagram for lower-case 'c' with numbered arrows and start dot.",
       "x_notes": "Alt text = the formation cue in letter_formation.json.",
       "x_used_by": [
+        "L00-11",
         "L00-03",
         "L00-05",
         "L01-03"
@@ -192,6 +194,7 @@
       "x_script_or_description": "Static stroke-order diagram for lower-case 'i' with numbered arrows and start dot.",
       "x_notes": "Alt text = the formation cue in letter_formation.json.",
       "x_used_by": [
+        "L00-12",
         "L00-06",
         "L01-02"
       ]
@@ -255,6 +258,7 @@
       "x_script_or_description": "Static stroke-order diagram for lower-case 'l' with numbered arrows and start dot.",
       "x_notes": "Alt text = the formation cue in letter_formation.json.",
       "x_used_by": [
+        "L00-12",
         "L00-06",
         "L01-05"
       ]
@@ -321,6 +325,7 @@
       "x_script_or_description": "Static stroke-order diagram for lower-case 'o' with numbered arrows and start dot.",
       "x_notes": "Alt text = the formation cue in letter_formation.json.",
       "x_used_by": [
+        "L00-13",
         "L00-05",
         "L01-03"
       ]
@@ -430,6 +435,7 @@
       "x_script_or_description": "Static stroke-order diagram for lower-case 't' with numbered arrows and start dot.",
       "x_notes": "Alt text = the formation cue in letter_formation.json.",
       "x_used_by": [
+        "L00-13",
         "L00-04",
         "L00-06",
         "L00-10",
@@ -474,6 +480,7 @@
       "x_script_or_description": "Static stroke-order diagram for lower-case 'v' with numbered arrows and start dot.",
       "x_notes": "Alt text = the formation cue in letter_formation.json.",
       "x_used_by": [
+        "L00-14",
         "L00-06",
         "L01-06"
       ]
@@ -558,6 +565,7 @@
       "x_script_or_description": "Static stroke-order diagram for lower-case 'z' with numbered arrows and start dot.",
       "x_notes": "Alt text = the formation cue in letter_formation.json.",
       "x_used_by": [
+        "L00-14",
         "L00-06",
         "L01-06"
       ]

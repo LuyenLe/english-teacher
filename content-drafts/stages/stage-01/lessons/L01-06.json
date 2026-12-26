@@ -2,7 +2,7 @@
   "lesson_id": "L01-06",
   "stage_id": "S01",
   "title": "More sounds: v, w, y, z, x",
-  "order": 15,
+  "order": 19,
   "objectives": [
     {
       "objective_id": "L01-06.O1",
@@ -33,6 +33,11 @@
       "objective_id": "L01-06.O6",
       "text": "Form the letters v, w, y, z and x.",
       "x_text_vi": "Viết đúng nét các chữ v, w, y, z và x."
+    },
+    {
+      "objective_id": "L01-06.O7",
+      "text": "Read a word you have not seen before.",
+      "x_text_vi": "Tự đọc được một từ chưa gặp bao giờ."
     }
   ],
   "x_title_vi": "Thêm âm mới: v, w, y, z, x",
@@ -521,9 +526,105 @@
       }
     },
     {
+      "block_id": "BL-L01-06-19",
+      "type": "example",
+      "order": 12,
+      "body": "First join the vowel and the end. Then add the first sound. Read the word.",
+      "examples": [
+        "six",
+        "mix",
+        "fix",
+        "box",
+        "fox",
+        "wet",
+        "vet",
+        "van",
+        "fan"
+      ],
+      "asset_refs": [
+        "AUD-RM-ix",
+        "AUD-PH-s",
+        "AUD-PH-i",
+        "AUD-PH-x",
+        "AUD-PH-m",
+        "AUD-PH-f",
+        "AUD-WD-six",
+        "AUD-WD-mix",
+        "AUD-WD-fix",
+        "AUD-RM-ox",
+        "AUD-PH-b",
+        "AUD-PH-o",
+        "AUD-WD-box",
+        "AUD-WD-fox",
+        "AUD-RM-et",
+        "AUD-PH-w",
+        "AUD-PH-e",
+        "AUD-PH-t",
+        "AUD-PH-v",
+        "AUD-WD-wet",
+        "AUD-WD-vet",
+        "AUD-WD-an",
+        "AUD-PH-a",
+        "AUD-PH-n",
+        "AUD-WD-van",
+        "AUD-WD-fan"
+      ],
+      "metadata": {
+        "title": "Join: the end first, then the first sound",
+        "title_vi": "Đánh vần: ghép vần trước, rồi thêm âm đầu",
+        "x_phase": "worked_example",
+        "families": [
+          {
+            "text": "ix",
+            "audio": "aud-rm-ix",
+            "words": [
+              "six",
+              "mix",
+              "fix"
+            ]
+          },
+          {
+            "text": "ox",
+            "audio": "aud-rm-ox",
+            "words": [
+              "box",
+              "fox"
+            ]
+          },
+          {
+            "text": "et",
+            "audio": "aud-rm-et",
+            "words": [
+              "wet",
+              "vet"
+            ]
+          },
+          {
+            "text": "an",
+            "audio": "aud-wd-an",
+            "words": [
+              "van",
+              "fan"
+            ]
+          }
+        ],
+        "say": {
+          "text": "First join the vowel and the end. Then add the first sound. Read the word.",
+          "vi": "Ghép vần trước. Rồi thêm âm đầu. Đọc cả từ.",
+          "audio": "AUD-SY-842d084c77"
+        },
+        "play": [],
+        "view": "onset_rime",
+        "adult": {
+          "en": "Two steps: i, x, ix. Then s, ix, six. Say the sounds, not the letter names. Then change only the first letter: the end stays the same.",
+          "vi": "Đánh vần hai bước: “i – x – ix”, rồi “s – ix – six”. Đọc ÂM, không đọc tên chữ. Sau đó chỉ đổi chữ đầu, phần vần giữ nguyên."
+        }
+      }
+    },
+    {
       "block_id": "BL-L01-06-12",
       "type": "exercise",
-      "order": 12,
+      "order": 13,
       "body": "Try these together. Listen, look and say the sounds.",
       "examples": [],
       "asset_refs": [],
@@ -546,7 +647,7 @@
     {
       "block_id": "BL-L01-06-13",
       "type": "exercise",
-      "order": 13,
+      "order": 14,
       "body": "Now try these by yourself.",
       "examples": [],
       "asset_refs": [],
@@ -569,9 +670,85 @@
       }
     },
     {
+      "block_id": "BL-L01-06-20",
+      "type": "exercise",
+      "order": 15,
+      "body": "Read the word first. Then choose.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Read the word you see",
+        "title_vi": "Nhìn từ và đọc",
+        "x_phase": "independent",
+        "exercise_ids": [
+          "EX-L01-06-30",
+          "EX-L01-06-31"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L01-06-21",
+      "type": "example",
+      "order": 16,
+      "body": "Read each word by yourself. Then tap to check.",
+      "examples": [
+        "win",
+        "yam",
+        "yap"
+      ],
+      "asset_refs": [
+        "AUD-WD-win",
+        "AUD-WD-in",
+        "AUD-PH-w",
+        "AUD-PH-i",
+        "AUD-PH-n",
+        "AUD-WD-yam",
+        "AUD-RM-am",
+        "AUD-PH-y",
+        "AUD-PH-a",
+        "AUD-PH-m",
+        "AUD-WD-yap",
+        "AUD-RM-ap",
+        "AUD-PH-p"
+      ],
+      "metadata": {
+        "title": "Read new words by yourself",
+        "title_vi": "Tự đọc từ mới",
+        "x_phase": "reading",
+        "cards": [
+          {
+            "word": "win",
+            "rime": "in",
+            "rime_audio": "aud-wd-in"
+          },
+          {
+            "word": "yam",
+            "rime": "am",
+            "rime_audio": "aud-rm-am"
+          },
+          {
+            "word": "yap",
+            "rime": "ap",
+            "rime_audio": "aud-rm-ap"
+          }
+        ],
+        "say": {
+          "text": "Read each word by yourself. Then tap to check.",
+          "vi": "Con tự đọc từng từ. Rồi chạm để nghe kiểm tra.",
+          "audio": "AUD-SY-5c029df05c"
+        },
+        "play": [],
+        "view": "read_cards",
+        "adult": {
+          "en": "These words are new. Wait: count to five in your head before you help. If the word is hard, open “Help me join” and let the learner read it again.",
+          "vi": "Đây là những từ con chưa gặp. Hãy chờ: đếm thầm đến năm rồi mới giúp. Nếu khó, bấm “Giúp con ghép” rồi để con tự đọc lại cả từ."
+        }
+      }
+    },
+    {
       "block_id": "BL-L01-06-14",
       "type": "example",
-      "order": 14,
+      "order": 17,
       "body": "Read the passage aloud, then check the words you found hard.",
       "examples": [
         "Wes and Zed got a pet fox. The fox ran to a box. He got in the box. Wes, Zed, and the fox got in the van. Yes! Go, van, go!"
@@ -652,7 +829,7 @@
     {
       "block_id": "BL-L01-06-15",
       "type": "exercise",
-      "order": 15,
+      "order": 18,
       "body": "Read, then answer.",
       "examples": [],
       "asset_refs": [],
@@ -668,7 +845,7 @@
     {
       "block_id": "BL-L01-06-16",
       "type": "exercise",
-      "order": 16,
+      "order": 19,
       "body": "Listen, then write.",
       "examples": [],
       "asset_refs": [],
@@ -686,7 +863,7 @@
     {
       "block_id": "BL-L01-06-17",
       "type": "exercise",
-      "order": 17,
+      "order": 20,
       "body": "Five questions. Show what you know.",
       "examples": [],
       "asset_refs": [],
@@ -704,9 +881,25 @@
       }
     },
     {
+      "block_id": "BL-L01-06-22",
+      "type": "exercise",
+      "order": 21,
+      "body": "One word to read by yourself.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Read a new word",
+        "title_vi": "Đọc một từ mới",
+        "x_phase": "assessment",
+        "exercise_ids": [
+          "EX-L01-06-32"
+        ]
+      }
+    },
+    {
       "block_id": "BL-L01-06-18",
       "type": "summary",
-      "order": 18,
+      "order": 22,
       "body": "You now know one sound for every letter of the alphabet except q. Next: the second sound of the letter s.",
       "examples": [],
       "asset_refs": [],
@@ -738,16 +931,17 @@
       "EX-L01-06-26",
       "EX-L01-06-27",
       "EX-L01-06-28",
-      "EX-L01-06-29"
+      "EX-L01-06-29",
+      "EX-L01-06-32"
     ],
-    "pass": "4 of 5",
+    "pass": "5 of 6",
     "status": "PROPOSAL - mastery thresholds are an open PO decision"
   },
   "x_remediation_recommendation": "Wrong on x: replay the new-code block for x (/k/ then /s/). Wrong on y: remind that y says /j/ at the start of a word here. Wrong on tricky words: repeat the tricky-word block.",
   "x_known_gaps": [
     "Letter q is deliberately not taught here ('qu' is a later digraph).",
-    "Missing files: 5 audio, 6 image.",
-    "1 of 24 listening exercises need an adult to read aloud because the sound file is missing.",
+    "Missing files: 0 audio, 6 image.",
+    "0 of 24 listening exercises need an adult to read aloud because the sound file is missing.",
     "Every sound file that exists is a DRAFT machine voice; no person has listened to and approved it."
   ],
   "x_gpc_scope": {
@@ -824,6 +1018,9 @@
     "EX-L01-06-26",
     "EX-L01-06-27",
     "EX-L01-06-28",
-    "EX-L01-06-29"
+    "EX-L01-06-29",
+    "EX-L01-06-30",
+    "EX-L01-06-31",
+    "EX-L01-06-32"
   ]
 }

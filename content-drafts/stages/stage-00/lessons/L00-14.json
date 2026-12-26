@@ -1,0 +1,543 @@
+{
+  "lesson_id": "L00-14",
+  "stage_id": "S00",
+  "title": "The alphabet: read V to Z",
+  "order": 4,
+  "objectives": [
+    {
+      "objective_id": "L00-14.O1",
+      "text": "Tap the right letter from V to Z when you hear its name.",
+      "x_text_vi": "Nghe tên chữ và chọn đúng chữ từ V đến Z."
+    },
+    {
+      "objective_id": "L00-14.O2",
+      "text": "See a letter from V to Z and say its name.",
+      "x_text_vi": "Nhìn chữ từ V đến Z và đọc đúng tên."
+    },
+    {
+      "objective_id": "L00-14.O3",
+      "text": "Say the letters V to Z in order.",
+      "x_text_vi": "Đọc các chữ từ V đến Z theo đúng thứ tự."
+    },
+    {
+      "objective_id": "L00-14.O4",
+      "text": "Copy the small letters v and z.",
+      "x_text_vi": "Viết được chữ thường v và z."
+    }
+  ],
+  "x_title_vi": "Bảng chữ cái: đọc từ V đến Z",
+  "status": "draft",
+  "content_version": "0.2.0-draft",
+  "prerequisites": [
+    "L00-13"
+  ],
+  "blocks": [
+    {
+      "block_id": "BL-L00-14-01",
+      "type": "intro",
+      "order": 1,
+      "body": "Today you will read letters by their names.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "What you will learn",
+        "title_vi": "Hôm nay học gì",
+        "x_phase": "intro",
+        "letters": [
+          "v",
+          "w",
+          "x",
+          "y",
+          "z"
+        ],
+        "say": {
+          "text": "Today you will read letters by their names.",
+          "vi": "Hôm nay con đọc tên các chữ cái.",
+          "audio": "AUD-SY-8e87f190e3"
+        },
+        "play": [],
+        "view": "intro"
+      }
+    },
+    {
+      "block_id": "BL-L00-14-02",
+      "type": "exercise",
+      "order": 2,
+      "body": "Remember what you learned before.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Warm-up",
+        "title_vi": "Khởi động: ôn bài cũ",
+        "x_phase": "review",
+        "exercise_ids": [
+          "EX-L00-14-01",
+          "EX-L00-14-02",
+          "EX-L00-14-03",
+          "EX-L00-14-04"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L00-14-03",
+      "type": "explanation",
+      "order": 3,
+      "body": "Look at the letter. Listen to its name. Say it out loud.",
+      "examples": [
+        "Vv",
+        "Ww",
+        "Xx"
+      ],
+      "asset_refs": [
+        "AUD-LN-v",
+        "AUD-LN-w",
+        "AUD-LN-x"
+      ],
+      "metadata": {
+        "title": "Read V, W, X",
+        "title_vi": "Đọc chữ V, W, X",
+        "x_phase": "teach",
+        "letters": [
+          "v",
+          "w",
+          "x"
+        ],
+        "mixed": false,
+        "say": {
+          "text": "Look at the letter. Listen to its name. Say it out loud.",
+          "vi": "Nhìn chữ. Nghe tên chữ. Đọc to lên.",
+          "audio": "AUD-SY-365bb35665"
+        },
+        "play": [],
+        "view": "letter_cards",
+        "adult": {
+          "en": "For V the top teeth touch the lip. W is a long name: “double you”. X ends with “ks”.",
+          "vi": "V: răng trên chạm môi dưới, không đọc “vờ”. W có tên dài: “double you”. X đọc “éc” rồi thêm “x” ở cuối."
+        }
+      }
+    },
+    {
+      "block_id": "BL-L00-14-04",
+      "type": "exercise",
+      "order": 4,
+      "body": "Listen and look.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Try these letters",
+        "title_vi": "Thử ngay với các chữ này",
+        "x_phase": "teach",
+        "exercise_ids": [
+          "EX-L00-14-05",
+          "EX-L00-14-06",
+          "EX-L00-14-07"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L00-14-05",
+      "type": "explanation",
+      "order": 5,
+      "body": "Look at the letter. Listen to its name. Say it out loud.",
+      "examples": [
+        "Yy",
+        "Zz"
+      ],
+      "asset_refs": [
+        "AUD-LN-y",
+        "AUD-LN-z"
+      ],
+      "metadata": {
+        "title": "Read Y, Z",
+        "title_vi": "Đọc chữ Y, Z",
+        "x_phase": "teach",
+        "letters": [
+          "y",
+          "z"
+        ],
+        "mixed": false,
+        "say": {
+          "text": "Look at the letter. Listen to its name. Say it out loud.",
+          "vi": "Nhìn chữ. Nghe tên chữ. Đọc to lên.",
+          "audio": "AUD-SY-365bb35665"
+        },
+        "play": [],
+        "view": "letter_cards",
+        "adult": {
+          "en": "Y says “why”. In American English Z says “zee”.",
+          "vi": "Y đọc như từ “why”. Trong tiếng Anh Mỹ, Z đọc “zi”, có rung cổ họng."
+        }
+      }
+    },
+    {
+      "block_id": "BL-L00-14-06",
+      "type": "exercise",
+      "order": 6,
+      "body": "Listen and look.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Try these letters",
+        "title_vi": "Thử ngay với các chữ này",
+        "x_phase": "teach",
+        "exercise_ids": [
+          "EX-L00-14-08",
+          "EX-L00-14-09"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L00-14-07",
+      "type": "explanation",
+      "order": 7,
+      "body": "Say the letters in order. Tap a letter to hear its name.",
+      "examples": [
+        "Aa",
+        "Bb",
+        "Cc",
+        "Dd",
+        "Ee",
+        "Ff",
+        "Gg",
+        "Hh",
+        "Ii",
+        "Jj",
+        "Kk",
+        "Ll",
+        "Mm",
+        "Nn",
+        "Oo",
+        "Pp",
+        "Qq",
+        "Rr",
+        "Ss",
+        "Tt",
+        "Uu",
+        "Vv",
+        "Ww",
+        "Xx",
+        "Yy",
+        "Zz"
+      ],
+      "asset_refs": [
+        "AUD-LN-a",
+        "AUD-LN-b",
+        "AUD-LN-c",
+        "AUD-LN-d",
+        "AUD-LN-e",
+        "AUD-LN-f",
+        "AUD-LN-g",
+        "AUD-LN-h",
+        "AUD-LN-i",
+        "AUD-LN-j",
+        "AUD-LN-k",
+        "AUD-LN-l",
+        "AUD-LN-m",
+        "AUD-LN-n",
+        "AUD-LN-o",
+        "AUD-LN-p",
+        "AUD-LN-q",
+        "AUD-LN-r",
+        "AUD-LN-s",
+        "AUD-LN-t",
+        "AUD-LN-u",
+        "AUD-LN-v",
+        "AUD-LN-w",
+        "AUD-LN-x",
+        "AUD-LN-y",
+        "AUD-LN-z"
+      ],
+      "metadata": {
+        "title": "All the letters A to Z",
+        "title_vi": "Các chữ từ A đến Z",
+        "x_phase": "worked_example",
+        "letters": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l",
+          "m",
+          "n",
+          "o",
+          "p",
+          "q",
+          "r",
+          "s",
+          "t",
+          "u",
+          "v",
+          "w",
+          "x",
+          "y",
+          "z"
+        ],
+        "ordered": true,
+        "say": {
+          "text": "Say the letters in order. Tap a letter to hear its name.",
+          "vi": "Đọc các chữ theo thứ tự. Chạm vào chữ để nghe tên.",
+          "audio": "AUD-SY-8a53826e76"
+        },
+        "play": [],
+        "view": "letter_names",
+        "adult": {
+          "en": "Say them together first, touching each letter. Then let the learner say them alone. A song is fine, but touch the letter while you sing it.",
+          "vi": "Lần đầu đọc cùng con, vừa đọc vừa chỉ. Sau đó để con đọc một mình. Hát bài chữ cái cũng được, nhưng phải chỉ đúng chữ khi hát."
+        }
+      }
+    },
+    {
+      "block_id": "BL-L00-14-08",
+      "type": "explanation",
+      "order": 8,
+      "body": "Say the name of each letter. Then tap to check.",
+      "examples": [
+        "Gg",
+        "Zz",
+        "Bb",
+        "Ww",
+        "Yy",
+        "Ee",
+        "Ii",
+        "Xx",
+        "Vv",
+        "Jj",
+        "Qq"
+      ],
+      "asset_refs": [
+        "AUD-LN-g",
+        "AUD-LN-z",
+        "AUD-LN-b",
+        "AUD-LN-w",
+        "AUD-LN-y",
+        "AUD-LN-e",
+        "AUD-LN-i",
+        "AUD-LN-x",
+        "AUD-LN-v",
+        "AUD-LN-j",
+        "AUD-LN-q"
+      ],
+      "metadata": {
+        "title": "Letters out of order",
+        "title_vi": "Đọc chữ không theo thứ tự",
+        "x_phase": "worked_example",
+        "letters": [
+          "g",
+          "z",
+          "b",
+          "w",
+          "y",
+          "e",
+          "i",
+          "x",
+          "v",
+          "j",
+          "q"
+        ],
+        "mixed": true,
+        "say": {
+          "text": "Say the name of each letter. Then tap to check.",
+          "vi": "Con đọc tên từng chữ. Rồi chạm để nghe kiểm tra.",
+          "audio": "AUD-SY-162184273f"
+        },
+        "play": [],
+        "view": "letter_cards",
+        "adult": {
+          "en": "Hide nothing and do not hurry. If a name is hard, listen once more and say it together.",
+          "vi": "Không cần vội. Chữ nào khó thì nghe lại một lần rồi cùng đọc với con."
+        }
+      }
+    },
+    {
+      "block_id": "BL-L00-14-09",
+      "type": "exercise",
+      "order": 9,
+      "body": "Say the letters, then choose.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Letters in order",
+        "title_vi": "Chữ cái theo thứ tự",
+        "x_phase": "guided",
+        "exercise_ids": [
+          "EX-L00-14-10",
+          "EX-L00-14-11"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L00-14-10",
+      "type": "exercise",
+      "order": 10,
+      "body": "Now try these by yourself.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Read the letters by yourself",
+        "title_vi": "Con tự đọc chữ",
+        "x_phase": "independent",
+        "exercise_ids": [
+          "EX-L00-14-12",
+          "EX-L00-14-13",
+          "EX-L00-14-14",
+          "EX-L00-14-15",
+          "EX-L00-14-16",
+          "EX-L00-14-17"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L00-14-11",
+      "type": "image",
+      "order": 11,
+      "body": "Cues: v: Start at the top left. Slant down to the point on the line. Then slant up to the top right. / z: Draw a line across the top to the right. Slant down to the left. Draw a line across the bottom to the right.",
+      "examples": [],
+      "asset_refs": [
+        "IMG-FORM-v",
+        "IMG-FORM-z"
+      ],
+      "metadata": {
+        "title": "How to write v and z",
+        "title_vi": "Cách viết chữ v và z",
+        "x_phase": "writing",
+        "letters": [
+          "v",
+          "z"
+        ],
+        "say": {
+          "text": "Watch how to write the letter. Then trace it with your finger.",
+          "vi": "Xem cách viết chữ, rồi tô theo bằng ngón tay.",
+          "audio": "AUD-SY-e7e96107dc"
+        },
+        "play": [],
+        "view": "formation",
+        "adult": {
+          "en": "Writing the letter by hand helps the learner remember it. Say the name of the letter each time it is written.",
+          "vi": "Tự tay viết giúp con nhớ mặt chữ lâu hơn. Mỗi lần viết xong một chữ, cho con đọc to tên chữ."
+        }
+      }
+    },
+    {
+      "block_id": "BL-L00-14-12",
+      "type": "exercise",
+      "order": 12,
+      "body": "Copy the letters.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Write the letters",
+        "title_vi": "Viết chữ",
+        "x_phase": "writing",
+        "exercise_ids": [
+          "EX-L00-14-18"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L00-14-13",
+      "type": "exercise",
+      "order": 13,
+      "body": "Six questions. Show what you know.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Check what you learned",
+        "title_vi": "Kiểm tra lại",
+        "x_phase": "assessment",
+        "exercise_ids": [
+          "EX-L00-14-19",
+          "EX-L00-14-20",
+          "EX-L00-14-21",
+          "EX-L00-14-22",
+          "EX-L00-14-23",
+          "EX-L00-14-24"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L00-14-14",
+      "type": "summary",
+      "order": 14,
+      "body": "You can read the letters V to Z. You read the whole alphabet! Next: how books and pages work.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Summary and next step",
+        "title_vi": "Tổng kết",
+        "x_phase": "summary",
+        "say": {
+          "text": "Well done! You finished this lesson.",
+          "vi": "Giỏi lắm! Con đã học xong bài này.",
+          "audio": "AUD-SY-75a45ea519"
+        },
+        "play": [],
+        "view": "summary"
+      }
+    }
+  ],
+  "x_prerequisite_knowledge": "L00-13: the letters before V.",
+  "x_new_knowledge": "Names of the letters V to Z, capital and small together.",
+  "x_review_knowledge": "L00-13: letter names learned so far.",
+  "x_approval": {
+    "state": "DRAFT",
+    "approved_by": null,
+    "origin": "AUTHORED_BY_CLAUDE_UNDER_PO_AUTHORIZATION (DR-001); not reviewed by a literacy expert"
+  },
+  "x_assessment_threshold_proposal": {
+    "exercise_ids": [
+      "EX-L00-14-19",
+      "EX-L00-14-20",
+      "EX-L00-14-21",
+      "EX-L00-14-22",
+      "EX-L00-14-23",
+      "EX-L00-14-24"
+    ],
+    "pass": "5 of 6",
+    "status": "PROPOSAL - mastery thresholds are an open PO decision"
+  },
+  "x_remediation_recommendation": "Open the letter cards again for the letters that were missed. Come back tomorrow for a short review instead of repeating the whole lesson now.",
+  "x_gpc_scope": {
+    "taught_before": [],
+    "new_in_this_lesson": [],
+    "tricky_words_taught_before": [],
+    "tricky_words_new": []
+  },
+  "x_known_gaps": [
+    "Missing files: 0 audio, 0 image.",
+    "0 of 12 listening exercises need an adult to read aloud because the sound file is missing.",
+    "Every sound file that exists is a DRAFT machine voice; no person has listened to and approved it."
+  ],
+  "x_exercise_ids": [
+    "EX-L00-14-01",
+    "EX-L00-14-02",
+    "EX-L00-14-03",
+    "EX-L00-14-04",
+    "EX-L00-14-05",
+    "EX-L00-14-06",
+    "EX-L00-14-07",
+    "EX-L00-14-08",
+    "EX-L00-14-09",
+    "EX-L00-14-10",
+    "EX-L00-14-11",
+    "EX-L00-14-12",
+    "EX-L00-14-13",
+    "EX-L00-14-14",
+    "EX-L00-14-15",
+    "EX-L00-14-16",
+    "EX-L00-14-17",
+    "EX-L00-14-18",
+    "EX-L00-14-19",
+    "EX-L00-14-20",
+    "EX-L00-14-21",
+    "EX-L00-14-22",
+    "EX-L00-14-23",
+    "EX-L00-14-24"
+  ]
+}

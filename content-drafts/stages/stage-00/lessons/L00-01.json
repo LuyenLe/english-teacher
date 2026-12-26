@@ -2,7 +2,7 @@
   "lesson_id": "L00-01",
   "stage_id": "S00",
   "title": "Print: pictures, words, and where to start",
-  "order": 1,
+  "order": 5,
   "objectives": [
     {
       "objective_id": "L00-01.O1",
@@ -28,7 +28,9 @@
   "x_title_vi": "Chữ in: hình, từ và chỗ bắt đầu đọc",
   "status": "draft",
   "content_version": "0.2.0-draft",
-  "prerequisites": [],
+  "prerequisites": [
+    "L00-14"
+  ],
   "blocks": [
     {
       "block_id": "BL-L00-01-01",
@@ -51,9 +53,26 @@
       }
     },
     {
+      "block_id": "BL-L00-01-11",
+      "type": "exercise",
+      "order": 2,
+      "body": "Remember what you learned before.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Warm-up",
+        "title_vi": "Khởi động: ôn bài cũ",
+        "x_phase": "review",
+        "exercise_ids": [
+          "EX-L00-01-13",
+          "EX-L00-01-14"
+        ]
+      }
+    },
+    {
       "block_id": "BL-L00-01-02",
       "type": "explanation",
-      "order": 2,
+      "order": 3,
       "body": "This is a picture. This is print. Print is made of letters.",
       "examples": [
         "dog"
@@ -83,7 +102,7 @@
     {
       "block_id": "BL-L00-01-03",
       "type": "image",
-      "order": 3,
+      "order": 4,
       "body": "Start at the green dot on the left. Go to the right. At the end of the line, go down to the next line and start on the left again.",
       "examples": [],
       "asset_refs": [],
@@ -119,7 +138,7 @@
     {
       "block_id": "BL-L00-01-04",
       "type": "audio",
-      "order": 4,
+      "order": 5,
       "body": "Listen, and watch the words.",
       "examples": [],
       "asset_refs": [
@@ -159,7 +178,7 @@
     {
       "block_id": "BL-L00-01-05",
       "type": "example",
-      "order": 5,
+      "order": 6,
       "body": "Touch each word. Start at the green dot.",
       "examples": [
         "The dog sat",
@@ -194,7 +213,7 @@
     {
       "block_id": "BL-L00-01-06",
       "type": "exercise",
-      "order": 6,
+      "order": 7,
       "body": "Try these together.",
       "examples": [],
       "asset_refs": [],
@@ -213,7 +232,7 @@
     {
       "block_id": "BL-L00-01-07",
       "type": "exercise",
-      "order": 7,
+      "order": 8,
       "body": "Now try these by yourself.",
       "examples": [],
       "asset_refs": [],
@@ -231,7 +250,7 @@
     {
       "block_id": "BL-L00-01-08",
       "type": "exercise",
-      "order": 8,
+      "order": 9,
       "body": "Show the reading path with your finger or a pencil.",
       "examples": [],
       "asset_refs": [],
@@ -247,7 +266,7 @@
     {
       "block_id": "BL-L00-01-09",
       "type": "exercise",
-      "order": 9,
+      "order": 10,
       "body": "Four questions. Show what you know.",
       "examples": [],
       "asset_refs": [],
@@ -266,7 +285,7 @@
     {
       "block_id": "BL-L00-01-10",
       "type": "summary",
-      "order": 10,
+      "order": 11,
       "body": "Print is writing. We start at the left, move to the right, and go to the start of the next line. Next: letters, words and sentences.",
       "examples": [],
       "asset_refs": [],
@@ -284,9 +303,9 @@
       }
     }
   ],
-  "x_prerequisite_knowledge": "None. The learner can look at a screen and tap or click.",
+  "x_prerequisite_knowledge": "The names of the letters (L00-11 to L00-14).",
   "x_new_knowledge": "Print carries a message. Reading goes left to right, then to the next line down. Words are the separate pieces on a line.",
-  "x_review_knowledge": "None (first lesson).",
+  "x_review_knowledge": "L00-11 to L00-14: letter names.",
   "x_approval": {
     "state": "DRAFT",
     "approved_by": null,
@@ -311,7 +330,7 @@
   },
   "x_known_gaps": [
     "Missing files: 0 audio, 0 image.",
-    "0 of 0 listening exercises need an adult to read aloud because the sound file is missing.",
+    "0 of 2 listening exercises need an adult to read aloud because the sound file is missing.",
     "Every sound file that exists is a DRAFT machine voice; no person has listened to and approved it."
   ],
   "x_exercise_ids": [
@@ -326,6 +345,8 @@
     "EX-L00-01-09",
     "EX-L00-01-10",
     "EX-L00-01-11",
-    "EX-L00-01-12"
+    "EX-L00-01-12",
+    "EX-L00-01-13",
+    "EX-L00-01-14"
   ]
 }

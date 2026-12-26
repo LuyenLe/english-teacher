@@ -6,7 +6,11 @@ Full items, answer keys, feedback and remediation mapping are in the lesson revi
 
 | Lesson | single_choice | multiple_select | matching | ordering | fill_in | listen_and_select | read_passage_answer | short_written_response | Total |
 |---|---|---|---|---|---|---|---|---|---|
-| L00-01 | 8 | 0 | 0 | 3 | 0 | 0 | 0 | 1 | 12 |
+| L00-11 | 7 | 0 | 0 | 1 | 0 | 8 | 0 | 1 | 17 |
+| L00-12 | 8 | 0 | 0 | 1 | 0 | 10 | 0 | 1 | 20 |
+| L00-13 | 8 | 0 | 0 | 1 | 0 | 11 | 0 | 1 | 21 |
+| L00-14 | 10 | 0 | 0 | 1 | 0 | 12 | 0 | 1 | 24 |
+| L00-01 | 8 | 0 | 0 | 3 | 0 | 2 | 0 | 1 | 14 |
 | L00-02 | 12 | 1 | 1 | 0 | 0 | 0 | 0 | 1 | 15 |
 | L00-03 | 7 | 0 | 3 | 1 | 0 | 4 | 0 | 1 | 16 |
 | L00-04 | 6 | 0 | 2 | 2 | 0 | 4 | 0 | 1 | 15 |
@@ -15,23 +19,23 @@ Full items, answer keys, feedback and remediation mapping are in the lesson revi
 | L00-08 | 13 | 2 | 0 | 0 | 0 | 1 | 0 | 1 | 17 |
 | L00-09 | 13 | 2 | 0 | 0 | 0 | 0 | 0 | 1 | 16 |
 | L00-10 | 12 | 1 | 1 | 2 | 0 | 5 | 0 | 1 | 22 |
-| L01-01 | 6 | 1 | 1 | 2 | 3 | 8 | 1 | 2 | 24 |
-| L01-02 | 6 | 1 | 1 | 2 | 3 | 9 | 1 | 2 | 25 |
-| L01-03 | 8 | 2 | 1 | 3 | 3 | 7 | 1 | 3 | 28 |
-| L01-04 | 8 | 1 | 1 | 3 | 3 | 8 | 1 | 3 | 28 |
-| L01-05 | 7 | 1 | 1 | 2 | 3 | 10 | 1 | 3 | 28 |
-| L01-06 | 6 | 1 | 1 | 2 | 3 | 12 | 1 | 3 | 29 |
-| L01-07 | 5 | 3 | 0 | 4 | 5 | 4 | 1 | 2 | 24 |
-| L01-08 | 8 | 0 | 0 | 4 | 6 | 8 | 1 | 3 | 30 |
-| L02-01 | 9 | 1 | 1 | 4 | 3 | 7 | 1 | 2 | 28 |
-| L02-02 | 6 | 3 | 1 | 3 | 4 | 4 | 1 | 2 | 24 |
-| **All** | **154** | **24** | **17** | **37** | **36** | **99** | **10** | **37** | **414** |
+| L01-01 | 9 | 1 | 1 | 2 | 3 | 8 | 1 | 2 | 27 |
+| L01-02 | 9 | 1 | 1 | 2 | 3 | 9 | 1 | 2 | 28 |
+| L01-03 | 11 | 2 | 1 | 3 | 3 | 7 | 1 | 3 | 31 |
+| L01-04 | 11 | 1 | 1 | 3 | 3 | 8 | 1 | 3 | 31 |
+| L01-05 | 10 | 1 | 1 | 2 | 3 | 10 | 1 | 3 | 31 |
+| L01-06 | 9 | 1 | 1 | 2 | 3 | 12 | 1 | 3 | 32 |
+| L01-07 | 8 | 3 | 0 | 4 | 5 | 4 | 1 | 2 | 27 |
+| L01-08 | 11 | 0 | 0 | 4 | 6 | 8 | 1 | 3 | 33 |
+| L02-01 | 12 | 1 | 1 | 4 | 3 | 7 | 1 | 2 | 31 |
+| L02-02 | 9 | 3 | 1 | 3 | 4 | 4 | 1 | 2 | 27 |
+| **All** | **217** | **24** | **17** | **41** | **36** | **142** | **10** | **41** | **528** |
 
 ## By phase
-assessment: 94, guided: 105, independent: 137, reading: 12, review: 29, writing: 37
+assessment: 122, guided: 137, independent: 175, reading: 12, review: 41, writing: 41
 
 ## Testability without assets
-- Exercises that need audio (cannot run until audio exists and passes QA): **267**
-- Text-only auto-checkable exercises (can be used to test the loop now): **120**
-- Writing activities (rubric, not auto-checked): **37**
+- Exercises that need audio (cannot run until audio exists and passes QA): **310**
+- Text-only auto-checkable exercises (can be used to test the loop now): **128**
+- Writing activities (rubric, not auto-checked): **41**
 

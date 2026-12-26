@@ -4,6 +4,7 @@ Consonant blends (e.g. st, bl, nd) and the rest of Stage 02 are NOT authored in 
 Pilot words are 3-sound words (CVC with a digraph) so that no blend is needed.
 """
 from lib import *
+from reading_path import add_path
 from phonics_helpers import *
 from stage01 import ph
 
@@ -202,4 +203,4 @@ def l02_02():
 
 def build():
     build_rubrics()
-    return [l02_01(), l02_02()]
+    return [add_path(f()) for f in (l02_01, l02_02)]

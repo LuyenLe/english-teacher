@@ -7,6 +7,7 @@ synthetic phonics practice; it is not copied from any one programme.
 """
 
 LESSON_ORDER = [
+    "L00-11", "L00-12", "L00-13", "L00-14",   # the alphabet comes first (DR-003); new ids, so the older lessons keep theirs
     "L00-01", "L00-02", "L00-03", "L00-04", "L00-05", "L00-06", "L00-08", "L00-09", "L00-10",   # L00-07 (capital letters) waits for the handwriting-style decision
     "L01-01", "L01-02", "L01-03", "L01-04", "L01-05", "L01-06", "L01-07", "L01-08",
     "L02-01", "L02-02",

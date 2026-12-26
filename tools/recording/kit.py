@@ -78,7 +78,7 @@ def files():
             continue
         m = re.search(r'"(.+)"', x["x_script_or_description"], re.S)
         lines.append([x["asset_id"].lower(), x["x_kind"], m[1] if m else x["target"], "" if m else x["x_script_or_description"], " ".join(x["x_used_by"])])
-    order = ["letter_name", "word", "sentence", "passage_narration", "instruction"]
+    order = ["letter_name", "rime", "word", "sentence", "passage_narration", "instruction"]
     lines.sort(key=lambda r: (order.index(r[1]), r[4], r[0]))
     return {
         "RECORDING_SCRIPT_26_SOUNDS.md": script(rows),

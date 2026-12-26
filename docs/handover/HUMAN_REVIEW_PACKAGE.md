@@ -1,6 +1,6 @@
 # Human Review Package
 
-Everything is DRAFT. Claude-authored content is not expert approval. Gate F is PENDING_HUMAN_REVIEW for all 19 lessons.
+Everything is DRAFT. Claude-authored content is not expert approval. Gate F is PENDING_HUMAN_REVIEW for all 23 lessons.
 
 ## Reviewer roles needed
 1. **Reading/phonics specialist** — GPC order, pace, blending/segmenting method, tricky words.

@@ -2,6 +2,15 @@
 
 Hiệu lực: đến 07:00 ngày 25/12/2026 (giờ Việt Nam). Cập nhật mỗi giờ. Mục mới nhất nằm trên cùng.
 
+## Mốc 21 – 26/12/2026
+
+- **CEO yêu cầu:** bảng chữ cái trước, rồi quy tắc phát âm; lộ trình ghép âm, vần, từ; cách dạy của trường bản ngữ; hợp với não bộ và tâm lý theo tuổi. Ghi ở `docs/decisions/DR-003-alphabet-first-and-reading-path.md`.
+- **Đã làm:** 4 bài bảng chữ cái đứng đầu (23 bài, 528 bài tập). Mỗi bài âm có thêm: ghép vần, đổi âm đầu, tự đọc từ mới, một từ mới ở phần kiểm tra. Trang đầu có “Ôn nhanh hôm nay”, “Từ con đã đọc được”, chọn tuổi. Trong bài có lời mời nghỉ.
+- **Giữ nguyên:** thứ tự âm, mã bài cũ, tiến độ đã lưu, trạng thái NHÁP.
+- **Kiểm tra:** 225 kiểm thử tự động đạt, 27 kiểm thử trình duyệt đạt, nội dung 0 lỗi. Đi hết 23 bài như một trẻ mới, không lỗi. Mỗi bài được làm đủ ở ít nhất một cỡ màn hình; một số bài làm thêm với câu trả lời sai và ở 320, 820, 1280 và màn ngang. Tìm thấy và sửa một lỗi cũ: trên điện thoại cao, nút che mất phần viết chữ.
+- **Âm thanh nháp:** 940/952 tệp, có đủ mọi âm, tên chữ và vần. Các tệp mới chưa ai nghe.
+- **Chưa kiểm:** thiết bị thật, Safari, Firefox, trình đọc màn hình, trẻ em, chuyên gia.
+
 ## Kết thúc chế độ tự chủ – 07:40, 25/12/2026 (giờ Việt Nam)
 
 - **Bản cuối của mã và nội dung:** `15ed31c`. Commit ghi mục này chỉ đổi tài liệu.

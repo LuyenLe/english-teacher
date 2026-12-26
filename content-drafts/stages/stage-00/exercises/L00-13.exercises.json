@@ -1,0 +1,1652 @@
+{
+  "lesson_id": "L00-13",
+  "content_version": "0.2.0-draft",
+  "exercises": [
+    {
+      "exercise_id": "EX-L00-13-01",
+      "type": "listen_and_select",
+      "prompt": "Which letter is it?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "g"
+        },
+        {
+          "id": "o2",
+          "text": "j"
+        },
+        {
+          "id": "o3",
+          "text": "a"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o2",
+      "feedback": {
+        "correct": "Yes! This is the letter j.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "This is the letter j.",
+        "hint": "Listen again. Say the name, then look for the letter."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "alphabet.letter_names"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L00-13",
+      "x_phase": "review",
+      "x_objective_ids": [
+        "L00-13.O1"
+      ],
+      "x_instructions": "Listen. Tap the letter you hear.",
+      "x_say": "Listen. Tap the letter you hear.",
+      "x_say_vi": "Nghe tên chữ rồi chạm vào chữ đó.",
+      "x_hint_vi": "Nghe lại lần nữa. Đọc tên chữ, rồi tìm chữ đó.",
+      "x_explanation_vi": "Đây là chữ j.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-678073eeae",
+        "stimulus": [
+          "AUD-LN-j"
+        ],
+        "explanation": "AUD-SY-6fe3a77115",
+        "hint": "AUD-SY-7290684eba"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L00-13",
+        "texts": []
+      },
+      "x_asset_refs": [
+        "AUD-LN-j"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L00-12",
+        "block_id": "BL-L00-12-03",
+        "note": ""
+      }
+    },
+    {
+      "exercise_id": "EX-L00-13-02",
+      "type": "single_choice",
+      "prompt": "Say the name of this letter. Then listen and tap the one that matches.",
+      "options": [
+        {
+          "id": "o1",
+          "text": "n"
+        },
+        {
+          "id": "o2",
+          "text": "m"
+        },
+        {
+          "id": "o3",
+          "text": "w"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o2",
+      "feedback": {
+        "correct": "Yes! This is the letter m.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "This is the letter m.",
+        "hint": "Say the letters in order until you come to this one."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "alphabet.letter_names"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L00-13",
+      "x_phase": "review",
+      "x_objective_ids": [
+        "L00-13.O2"
+      ],
+      "x_instructions": "Say the name of this letter. Then listen and tap the one that matches.",
+      "x_say": "Say the name of this letter. Then listen and tap the one that matches.",
+      "x_say_vi": "Con đọc tên chữ này. Rồi nghe và chọn tiếng đúng.",
+      "x_hint_vi": "Đọc các chữ theo thứ tự cho tới chữ này.",
+      "x_explanation_vi": "Đây là chữ m.",
+      "x_interaction": "pick_sound",
+      "x_target": {
+        "kind": "grapheme",
+        "text": "m"
+      },
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-ecaa83680a",
+        "stimulus": [],
+        "explanation": "AUD-SY-e0a2e7f413",
+        "hint": "AUD-SY-e69f5ca804"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L00-13",
+        "texts": []
+      },
+      "x_asset_refs": [
+        "AUD-LN-n",
+        "AUD-LN-m",
+        "AUD-LN-w"
+      ],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L00-12",
+        "block_id": "BL-L00-12-05",
+        "note": "Joining sounds"
+      }
+    },
+    {
+      "exercise_id": "EX-L00-13-03",
+      "type": "listen_and_select",
+      "prompt": "Which letter is it?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "i"
+        },
+        {
+          "id": "o2",
+          "text": "e"
+        },
+        {
+          "id": "o3",
+          "text": "y"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o1",
+      "feedback": {
+        "correct": "Yes! This is the letter i.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "This is the letter i.",
+        "hint": "Listen again. Say the name, then look for the letter."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "alphabet.letter_names"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L00-13",
+      "x_phase": "review",
+      "x_objective_ids": [
+        "L00-13.O1"
+      ],
+      "x_instructions": "Listen. Tap the letter you hear.",
+      "x_say": "Listen. Tap the letter you hear.",
+      "x_say_vi": "Nghe tên chữ rồi chạm vào chữ đó.",
+      "x_hint_vi": "Nghe lại lần nữa. Đọc tên chữ, rồi tìm chữ đó.",
+      "x_explanation_vi": "Đây là chữ i.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-678073eeae",
+        "stimulus": [
+          "AUD-LN-i"
+        ],
+        "explanation": "AUD-SY-663de9b653",
+        "hint": "AUD-SY-7290684eba"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L00-13",
+        "texts": []
+      },
+      "x_asset_refs": [
+        "AUD-LN-i"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L00-12",
+        "block_id": "BL-L00-12-03",
+        "note": ""
+      }
+    },
+    {
+      "exercise_id": "EX-L00-13-04",
+      "type": "listen_and_select",
+      "prompt": "Which letter is it?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "q"
+        },
+        {
+          "id": "o2",
+          "text": "u"
+        },
+        {
+          "id": "o3",
+          "text": "p"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o1",
+      "feedback": {
+        "correct": "Yes! This is the letter q.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "This is the letter q.",
+        "hint": "Listen again. Say the name, then look for the letter."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "alphabet.letter_names"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L00-13",
+      "x_phase": "guided",
+      "x_objective_ids": [
+        "L00-13.O1"
+      ],
+      "x_instructions": "Listen. Tap the letter you hear.",
+      "x_say": "Listen. Tap the letter you hear.",
+      "x_say_vi": "Nghe tên chữ rồi chạm vào chữ đó.",
+      "x_hint_vi": "Nghe lại lần nữa. Đọc tên chữ, rồi tìm chữ đó.",
+      "x_explanation_vi": "Đây là chữ q.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-678073eeae",
+        "stimulus": [
+          "AUD-LN-q"
+        ],
+        "explanation": "AUD-SY-807ad7c32c",
+        "hint": "AUD-SY-7290684eba"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L00-13",
+        "texts": []
+      },
+      "x_asset_refs": [
+        "AUD-LN-q"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L00-13",
+        "block_id": "BL-L00-13-03",
+        "note": ""
+      }
+    },
+    {
+      "exercise_id": "EX-L00-13-05",
+      "type": "single_choice",
+      "prompt": "Say the name of this letter. Then listen and tap the one that matches.",
+      "options": [
+        {
+          "id": "o1",
+          "text": "b"
+        },
+        {
+          "id": "o2",
+          "text": "p"
+        },
+        {
+          "id": "o3",
+          "text": "d"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o2",
+      "feedback": {
+        "correct": "Yes! This is the letter p.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "This is the letter p.",
+        "hint": "Say the letters in order until you come to this one."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "alphabet.letter_names"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L00-13",
+      "x_phase": "guided",
+      "x_objective_ids": [
+        "L00-13.O2"
+      ],
+      "x_instructions": "Say the name of this letter. Then listen and tap the one that matches.",
+      "x_say": "Say the name of this letter. Then listen and tap the one that matches.",
+      "x_say_vi": "Con đọc tên chữ này. Rồi nghe và chọn tiếng đúng.",
+      "x_hint_vi": "Đọc các chữ theo thứ tự cho tới chữ này.",
+      "x_explanation_vi": "Đây là chữ p.",
+      "x_interaction": "pick_sound",
+      "x_target": {
+        "kind": "grapheme",
+        "text": "p"
+      },
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-ecaa83680a",
+        "stimulus": [],
+        "explanation": "AUD-SY-e4e5b44e2c",
+        "hint": "AUD-SY-e69f5ca804"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L00-13",
+        "texts": []
+      },
+      "x_asset_refs": [
+        "AUD-LN-b",
+        "AUD-LN-p",
+        "AUD-LN-d"
+      ],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L00-13",
+        "block_id": "BL-L00-13-03",
+        "note": "Joining sounds"
+      }
+    },
+    {
+      "exercise_id": "EX-L00-13-06",
+      "type": "listen_and_select",
+      "prompt": "Which letter is it?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "a"
+        },
+        {
+          "id": "o2",
+          "text": "q"
+        },
+        {
+          "id": "o3",
+          "text": "o"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o3",
+      "feedback": {
+        "correct": "Yes! This is the letter o.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "This is the letter o.",
+        "hint": "Listen again. Say the name, then look for the letter."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "alphabet.letter_names"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L00-13",
+      "x_phase": "guided",
+      "x_objective_ids": [
+        "L00-13.O1"
+      ],
+      "x_instructions": "Listen. Tap the letter you hear.",
+      "x_say": "Listen. Tap the letter you hear.",
+      "x_say_vi": "Nghe tên chữ rồi chạm vào chữ đó.",
+      "x_hint_vi": "Nghe lại lần nữa. Đọc tên chữ, rồi tìm chữ đó.",
+      "x_explanation_vi": "Đây là chữ o.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-678073eeae",
+        "stimulus": [
+          "AUD-LN-o"
+        ],
+        "explanation": "AUD-SY-bdad6f049d",
+        "hint": "AUD-SY-7290684eba"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L00-13",
+        "texts": []
+      },
+      "x_asset_refs": [
+        "AUD-LN-o"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L00-13",
+        "block_id": "BL-L00-13-03",
+        "note": ""
+      }
+    },
+    {
+      "exercise_id": "EX-L00-13-07",
+      "type": "listen_and_select",
+      "prompt": "Which letter is it?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "a"
+        },
+        {
+          "id": "o2",
+          "text": "r"
+        },
+        {
+          "id": "o3",
+          "text": "i"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o2",
+      "feedback": {
+        "correct": "Yes! This is the letter r.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "This is the letter r.",
+        "hint": "Listen again. Say the name, then look for the letter."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "alphabet.letter_names"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L00-13",
+      "x_phase": "guided",
+      "x_objective_ids": [
+        "L00-13.O1"
+      ],
+      "x_instructions": "Listen. Tap the letter you hear.",
+      "x_say": "Listen. Tap the letter you hear.",
+      "x_say_vi": "Nghe tên chữ rồi chạm vào chữ đó.",
+      "x_hint_vi": "Nghe lại lần nữa. Đọc tên chữ, rồi tìm chữ đó.",
+      "x_explanation_vi": "Đây là chữ r.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-678073eeae",
+        "stimulus": [
+          "AUD-LN-r"
+        ],
+        "explanation": "AUD-SY-6a9d69478c",
+        "hint": "AUD-SY-7290684eba"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L00-13",
+        "texts": []
+      },
+      "x_asset_refs": [
+        "AUD-LN-r"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L00-13",
+        "block_id": "BL-L00-13-05",
+        "note": ""
+      }
+    },
+    {
+      "exercise_id": "EX-L00-13-08",
+      "type": "single_choice",
+      "prompt": "Say the name of this letter. Then listen and tap the one that matches.",
+      "options": [
+        {
+          "id": "o1",
+          "text": "f"
+        },
+        {
+          "id": "o2",
+          "text": "x"
+        },
+        {
+          "id": "o3",
+          "text": "s"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o3",
+      "feedback": {
+        "correct": "Yes! This is the letter s.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "This is the letter s.",
+        "hint": "Say the letters in order until you come to this one."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "alphabet.letter_names"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L00-13",
+      "x_phase": "guided",
+      "x_objective_ids": [
+        "L00-13.O2"
+      ],
+      "x_instructions": "Say the name of this letter. Then listen and tap the one that matches.",
+      "x_say": "Say the name of this letter. Then listen and tap the one that matches.",
+      "x_say_vi": "Con đọc tên chữ này. Rồi nghe và chọn tiếng đúng.",
+      "x_hint_vi": "Đọc các chữ theo thứ tự cho tới chữ này.",
+      "x_explanation_vi": "Đây là chữ s.",
+      "x_interaction": "pick_sound",
+      "x_target": {
+        "kind": "grapheme",
+        "text": "s"
+      },
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-ecaa83680a",
+        "stimulus": [],
+        "explanation": "AUD-SY-abafb18f8f",
+        "hint": "AUD-SY-e69f5ca804"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L00-13",
+        "texts": []
+      },
+      "x_asset_refs": [
+        "AUD-LN-f",
+        "AUD-LN-x",
+        "AUD-LN-s"
+      ],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L00-13",
+        "block_id": "BL-L00-13-05",
+        "note": "Joining sounds"
+      }
+    },
+    {
+      "exercise_id": "EX-L00-13-09",
+      "type": "listen_and_select",
+      "prompt": "Which letter is it?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "u"
+        },
+        {
+          "id": "o2",
+          "text": "q"
+        },
+        {
+          "id": "o3",
+          "text": "w"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o1",
+      "feedback": {
+        "correct": "Yes! This is the letter u.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "This is the letter u.",
+        "hint": "Listen again. Say the name, then look for the letter."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "alphabet.letter_names"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L00-13",
+      "x_phase": "guided",
+      "x_objective_ids": [
+        "L00-13.O1"
+      ],
+      "x_instructions": "Listen. Tap the letter you hear.",
+      "x_say": "Listen. Tap the letter you hear.",
+      "x_say_vi": "Nghe tên chữ rồi chạm vào chữ đó.",
+      "x_hint_vi": "Nghe lại lần nữa. Đọc tên chữ, rồi tìm chữ đó.",
+      "x_explanation_vi": "Đây là chữ u.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-678073eeae",
+        "stimulus": [
+          "AUD-LN-u"
+        ],
+        "explanation": "AUD-SY-572ba90b1f",
+        "hint": "AUD-SY-7290684eba"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L00-13",
+        "texts": []
+      },
+      "x_asset_refs": [
+        "AUD-LN-u"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L00-13",
+        "block_id": "BL-L00-13-05",
+        "note": ""
+      }
+    },
+    {
+      "exercise_id": "EX-L00-13-10",
+      "type": "listen_and_select",
+      "prompt": "Which letter is it?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "P"
+        },
+        {
+          "id": "o2",
+          "text": "T"
+        },
+        {
+          "id": "o3",
+          "text": "D"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o2",
+      "feedback": {
+        "correct": "Yes! This is the letter T.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "This is the letter T.",
+        "hint": "Listen again. Say the name, then look for the letter."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "alphabet.letter_names"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L00-13",
+      "x_phase": "guided",
+      "x_objective_ids": [
+        "L00-13.O1"
+      ],
+      "x_instructions": "Listen. Tap the letter you hear.",
+      "x_say": "Listen. Tap the letter you hear.",
+      "x_say_vi": "Nghe tên chữ rồi chạm vào chữ đó.",
+      "x_hint_vi": "Nghe lại lần nữa. Đọc tên chữ, rồi tìm chữ đó.",
+      "x_explanation_vi": "Đây là chữ T.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-678073eeae",
+        "stimulus": [
+          "AUD-LN-t"
+        ],
+        "explanation": "AUD-SY-3e731eb150",
+        "hint": "AUD-SY-7290684eba"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L00-13",
+        "texts": []
+      },
+      "x_asset_refs": [
+        "AUD-LN-t"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L00-13",
+        "block_id": "BL-L00-13-05",
+        "note": ""
+      }
+    },
+    {
+      "exercise_id": "EX-L00-13-11",
+      "type": "ordering",
+      "prompt": "Put them in order.",
+      "options": null,
+      "items": [
+        {
+          "id": "i1",
+          "text": "S"
+        },
+        {
+          "id": "i2",
+          "text": "P"
+        },
+        {
+          "id": "i3",
+          "text": "Q"
+        },
+        {
+          "id": "i4",
+          "text": "R"
+        }
+      ],
+      "accepted_answers": null,
+      "answer_key": [
+        "i2",
+        "i3",
+        "i4",
+        "i1"
+      ],
+      "feedback": {
+        "correct": "Yes! The alphabet goes P, Q, R, S.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The alphabet goes P, Q, R, S."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "alphabet.order"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L00-13",
+      "x_phase": "guided",
+      "x_objective_ids": [
+        "L00-13.O3"
+      ],
+      "x_instructions": "Put the letters in alphabet order.",
+      "x_say": "Put the letters in alphabet order.",
+      "x_say_vi": "Xếp các chữ theo thứ tự bảng chữ cái.",
+      "x_hint_vi": null,
+      "x_explanation_vi": "Thứ tự bảng chữ cái là P, Q, R, S.",
+      "x_interaction": "build",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-84d9602daa",
+        "stimulus": [],
+        "explanation": "AUD-SY-4bb016a4ee",
+        "hint": null
+      },
+      "x_decodable_check": {
+        "lesson_id": "L00-13",
+        "texts": []
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L00-13",
+        "block_id": "BL-L00-13-07",
+        "note": ""
+      }
+    },
+    {
+      "exercise_id": "EX-L00-13-12",
+      "type": "single_choice",
+      "prompt": "Which letter comes next?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "V"
+        },
+        {
+          "id": "o2",
+          "text": "U"
+        },
+        {
+          "id": "o3",
+          "text": "Q"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o2",
+      "feedback": {
+        "correct": "Yes! After T comes U.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "After T comes U.",
+        "hint": "Say the letters in order from the start."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "alphabet.order"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L00-13",
+      "x_phase": "guided",
+      "x_objective_ids": [
+        "L00-13.O3"
+      ],
+      "x_instructions": "Tap one answer.",
+      "x_say": "Which letter comes next?",
+      "x_say_vi": "Chữ nào đến tiếp theo?",
+      "x_hint_vi": "Đọc lại các chữ từ đầu.",
+      "x_explanation_vi": "Sau T là U.",
+      "x_interaction": "pick",
+      "x_target": {
+        "kind": "line",
+        "text": "R S T _"
+      },
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-ec19a3b129",
+        "stimulus": [],
+        "explanation": "AUD-SY-6b47ccc3a7",
+        "hint": "AUD-SY-48f79e3b21"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L00-13",
+        "texts": []
+      },
+      "x_asset_refs": [],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L00-13",
+        "block_id": "BL-L00-13-07",
+        "note": ""
+      }
+    },
+    {
+      "exercise_id": "EX-L00-13-13",
+      "type": "single_choice",
+      "prompt": "Say the name of this letter. Then listen and tap the one that matches.",
+      "options": [
+        {
+          "id": "o1",
+          "text": "q"
+        },
+        {
+          "id": "o2",
+          "text": "u"
+        },
+        {
+          "id": "o3",
+          "text": "w"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o2",
+      "feedback": {
+        "correct": "Yes! This is the letter u.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "This is the letter u.",
+        "hint": "Say the letters in order until you come to this one."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "alphabet.letter_names"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L00-13",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L00-13.O2"
+      ],
+      "x_instructions": "Say the name of this letter. Then listen and tap the one that matches.",
+      "x_say": "Say the name of this letter. Then listen and tap the one that matches.",
+      "x_say_vi": "Con đọc tên chữ này. Rồi nghe và chọn tiếng đúng.",
+      "x_hint_vi": "Đọc các chữ theo thứ tự cho tới chữ này.",
+      "x_explanation_vi": "Đây là chữ u.",
+      "x_interaction": "pick_sound",
+      "x_target": {
+        "kind": "grapheme",
+        "text": "u"
+      },
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-ecaa83680a",
+        "stimulus": [],
+        "explanation": "AUD-SY-572ba90b1f",
+        "hint": "AUD-SY-e69f5ca804"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L00-13",
+        "texts": []
+      },
+      "x_asset_refs": [
+        "AUD-LN-q",
+        "AUD-LN-u",
+        "AUD-LN-w"
+      ],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L00-13",
+        "block_id": "BL-L00-13-05",
+        "note": "Joining sounds"
+      }
+    },
+    {
+      "exercise_id": "EX-L00-13-14",
+      "type": "listen_and_select",
+      "prompt": "Which letter is it?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "p"
+        },
+        {
+          "id": "o2",
+          "text": "b"
+        },
+        {
+          "id": "o3",
+          "text": "d"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o1",
+      "feedback": {
+        "correct": "Yes! This is the letter p.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "This is the letter p.",
+        "hint": "Listen again. Say the name, then look for the letter."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "alphabet.letter_names"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L00-13",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L00-13.O1"
+      ],
+      "x_instructions": "Listen. Tap the letter you hear.",
+      "x_say": "Listen. Tap the letter you hear.",
+      "x_say_vi": "Nghe tên chữ rồi chạm vào chữ đó.",
+      "x_hint_vi": "Nghe lại lần nữa. Đọc tên chữ, rồi tìm chữ đó.",
+      "x_explanation_vi": "Đây là chữ p.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-678073eeae",
+        "stimulus": [
+          "AUD-LN-p"
+        ],
+        "explanation": "AUD-SY-e4e5b44e2c",
+        "hint": "AUD-SY-7290684eba"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L00-13",
+        "texts": []
+      },
+      "x_asset_refs": [
+        "AUD-LN-p"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L00-13",
+        "block_id": "BL-L00-13-03",
+        "note": ""
+      }
+    },
+    {
+      "exercise_id": "EX-L00-13-15",
+      "type": "single_choice",
+      "prompt": "Say the name of this letter. Then listen and tap the one that matches.",
+      "options": [
+        {
+          "id": "o1",
+          "text": "r"
+        },
+        {
+          "id": "o2",
+          "text": "a"
+        },
+        {
+          "id": "o3",
+          "text": "i"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o1",
+      "feedback": {
+        "correct": "Yes! This is the letter r.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "This is the letter r.",
+        "hint": "Say the letters in order until you come to this one."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "alphabet.letter_names"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L00-13",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L00-13.O2"
+      ],
+      "x_instructions": "Say the name of this letter. Then listen and tap the one that matches.",
+      "x_say": "Say the name of this letter. Then listen and tap the one that matches.",
+      "x_say_vi": "Con đọc tên chữ này. Rồi nghe và chọn tiếng đúng.",
+      "x_hint_vi": "Đọc các chữ theo thứ tự cho tới chữ này.",
+      "x_explanation_vi": "Đây là chữ r.",
+      "x_interaction": "pick_sound",
+      "x_target": {
+        "kind": "grapheme",
+        "text": "r"
+      },
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-ecaa83680a",
+        "stimulus": [],
+        "explanation": "AUD-SY-6a9d69478c",
+        "hint": "AUD-SY-e69f5ca804"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L00-13",
+        "texts": []
+      },
+      "x_asset_refs": [
+        "AUD-LN-r",
+        "AUD-LN-a",
+        "AUD-LN-i"
+      ],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L00-13",
+        "block_id": "BL-L00-13-05",
+        "note": "Joining sounds"
+      }
+    },
+    {
+      "exercise_id": "EX-L00-13-16",
+      "type": "listen_and_select",
+      "prompt": "Which letter is it?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "U"
+        },
+        {
+          "id": "o2",
+          "text": "P"
+        },
+        {
+          "id": "o3",
+          "text": "Q"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o3",
+      "feedback": {
+        "correct": "Yes! This is the letter Q.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "This is the letter Q.",
+        "hint": "Listen again. Say the name, then look for the letter."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "alphabet.letter_names"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L00-13",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L00-13.O1"
+      ],
+      "x_instructions": "Listen. Tap the letter you hear.",
+      "x_say": "Listen. Tap the letter you hear.",
+      "x_say_vi": "Nghe tên chữ rồi chạm vào chữ đó.",
+      "x_hint_vi": "Nghe lại lần nữa. Đọc tên chữ, rồi tìm chữ đó.",
+      "x_explanation_vi": "Đây là chữ Q.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-678073eeae",
+        "stimulus": [
+          "AUD-LN-q"
+        ],
+        "explanation": "AUD-SY-1054faae0b",
+        "hint": "AUD-SY-7290684eba"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L00-13",
+        "texts": []
+      },
+      "x_asset_refs": [
+        "AUD-LN-q"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L00-13",
+        "block_id": "BL-L00-13-03",
+        "note": ""
+      }
+    },
+    {
+      "exercise_id": "EX-L00-13-17",
+      "type": "short_written_response",
+      "prompt": "Copy each small letter three times on the line: o, t. Say its name as you write.",
+      "options": null,
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": {
+        "type": "rubric",
+        "rubric_id": "RUB-S00-LETTER-COPY"
+      },
+      "feedback": {
+        "correct": "Compare your writing with the checklist. Your letters have the right shape and start in the right place.",
+        "incorrect": "Check each line of the checklist. Look at the start dot. Trace the letter again and say the cue as you go."
+      },
+      "scoring": {
+        "method": "rubric",
+        "max_points": 7,
+        "rubric_id": "RUB-S00-LETTER-COPY",
+        "scored_by": "adult reviewer or learner self-check; AI may not assign the official score"
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "writing.letter_formation"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L00-13",
+      "x_phase": "writing",
+      "x_objective_ids": [
+        "L00-13.O4"
+      ],
+      "x_instructions": "Write each letter three times. Say its name as you write.",
+      "x_say": "Write each letter three times. Say its name as you write.",
+      "x_say_vi": "Viết mỗi chữ ba lần. Vừa viết vừa đọc tên chữ.",
+      "x_hint_vi": null,
+      "x_explanation_vi": null,
+      "x_interaction": "write",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-aee2bad556",
+        "stimulus": [],
+        "explanation": null,
+        "hint": null
+      },
+      "x_decodable_check": {
+        "lesson_id": "L00-13",
+        "texts": []
+      },
+      "x_asset_refs": [
+        "IMG-FORM-o",
+        "IMG-FORM-t"
+      ],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L00-13",
+        "block_id": "BL-L00-13-11",
+        "note": ""
+      },
+      "x_model_responses": [
+        "o o o   t t t"
+      ],
+      "x_common_errors": [
+        "Started at the wrong end",
+        "Letter not on the line"
+      ],
+      "x_correction_guidance": "Trace the model once more, then copy it once.",
+      "x_response_mode": "on_paper_then_self_check",
+      "x_write_mode": "letters",
+      "x_word_bank": null,
+      "x_engine_note": "recorded as an attempt without right/wrong or score; checked by an adult or by the learner with the rubric",
+      "x_letters": [
+        "o",
+        "t"
+      ]
+    },
+    {
+      "exercise_id": "EX-L00-13-18",
+      "type": "listen_and_select",
+      "prompt": "Which letter is it?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "f"
+        },
+        {
+          "id": "o2",
+          "text": "s"
+        },
+        {
+          "id": "o3",
+          "text": "x"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o2",
+      "feedback": {
+        "correct": "Yes! This is the letter s.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "This is the letter s.",
+        "hint": "Listen again. Say the name, then look for the letter."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "alphabet.letter_names"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L00-13",
+      "x_phase": "assessment",
+      "x_objective_ids": [
+        "L00-13.O1"
+      ],
+      "x_instructions": "Listen. Tap the letter you hear.",
+      "x_say": "Listen. Tap the letter you hear.",
+      "x_say_vi": "Nghe tên chữ rồi chạm vào chữ đó.",
+      "x_hint_vi": "Nghe lại lần nữa. Đọc tên chữ, rồi tìm chữ đó.",
+      "x_explanation_vi": "Đây là chữ s.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-678073eeae",
+        "stimulus": [
+          "AUD-LN-s"
+        ],
+        "explanation": "AUD-SY-abafb18f8f",
+        "hint": "AUD-SY-7290684eba"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L00-13",
+        "texts": []
+      },
+      "x_asset_refs": [
+        "AUD-LN-s"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L00-13",
+        "block_id": "BL-L00-13-05",
+        "note": ""
+      }
+    },
+    {
+      "exercise_id": "EX-L00-13-19",
+      "type": "single_choice",
+      "prompt": "Say the name of this letter. Then listen and tap the one that matches.",
+      "options": [
+        {
+          "id": "o1",
+          "text": "a"
+        },
+        {
+          "id": "o2",
+          "text": "o"
+        },
+        {
+          "id": "o3",
+          "text": "q"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o2",
+      "feedback": {
+        "correct": "Yes! This is the letter o.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "This is the letter o.",
+        "hint": "Say the letters in order until you come to this one."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "alphabet.letter_names"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L00-13",
+      "x_phase": "assessment",
+      "x_objective_ids": [
+        "L00-13.O2"
+      ],
+      "x_instructions": "Say the name of this letter. Then listen and tap the one that matches.",
+      "x_say": "Say the name of this letter. Then listen and tap the one that matches.",
+      "x_say_vi": "Con đọc tên chữ này. Rồi nghe và chọn tiếng đúng.",
+      "x_hint_vi": "Đọc các chữ theo thứ tự cho tới chữ này.",
+      "x_explanation_vi": "Đây là chữ o.",
+      "x_interaction": "pick_sound",
+      "x_target": {
+        "kind": "grapheme",
+        "text": "o"
+      },
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-ecaa83680a",
+        "stimulus": [],
+        "explanation": "AUD-SY-bdad6f049d",
+        "hint": "AUD-SY-e69f5ca804"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L00-13",
+        "texts": []
+      },
+      "x_asset_refs": [
+        "AUD-LN-a",
+        "AUD-LN-o",
+        "AUD-LN-q"
+      ],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L00-13",
+        "block_id": "BL-L00-13-03",
+        "note": "Joining sounds"
+      }
+    },
+    {
+      "exercise_id": "EX-L00-13-20",
+      "type": "single_choice",
+      "prompt": "Say the name of this letter. Then listen and tap the one that matches.",
+      "options": [
+        {
+          "id": "o1",
+          "text": "p"
+        },
+        {
+          "id": "o2",
+          "text": "d"
+        },
+        {
+          "id": "o3",
+          "text": "t"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o3",
+      "feedback": {
+        "correct": "Yes! This is the letter t.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "This is the letter t.",
+        "hint": "Say the letters in order until you come to this one."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "alphabet.letter_names"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L00-13",
+      "x_phase": "assessment",
+      "x_objective_ids": [
+        "L00-13.O2"
+      ],
+      "x_instructions": "Say the name of this letter. Then listen and tap the one that matches.",
+      "x_say": "Say the name of this letter. Then listen and tap the one that matches.",
+      "x_say_vi": "Con đọc tên chữ này. Rồi nghe và chọn tiếng đúng.",
+      "x_hint_vi": "Đọc các chữ theo thứ tự cho tới chữ này.",
+      "x_explanation_vi": "Đây là chữ t.",
+      "x_interaction": "pick_sound",
+      "x_target": {
+        "kind": "grapheme",
+        "text": "t"
+      },
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-ecaa83680a",
+        "stimulus": [],
+        "explanation": "AUD-SY-0e53faf691",
+        "hint": "AUD-SY-e69f5ca804"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L00-13",
+        "texts": []
+      },
+      "x_asset_refs": [
+        "AUD-LN-p",
+        "AUD-LN-d",
+        "AUD-LN-t"
+      ],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L00-13",
+        "block_id": "BL-L00-13-05",
+        "note": "Joining sounds"
+      }
+    },
+    {
+      "exercise_id": "EX-L00-13-21",
+      "type": "listen_and_select",
+      "prompt": "Which letter is it?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "Q"
+        },
+        {
+          "id": "o2",
+          "text": "U"
+        },
+        {
+          "id": "o3",
+          "text": "W"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o2",
+      "feedback": {
+        "correct": "Yes! This is the letter U.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "This is the letter U.",
+        "hint": "Listen again. Say the name, then look for the letter."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "alphabet.letter_names"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L00-13",
+      "x_phase": "assessment",
+      "x_objective_ids": [
+        "L00-13.O1"
+      ],
+      "x_instructions": "Listen. Tap the letter you hear.",
+      "x_say": "Listen. Tap the letter you hear.",
+      "x_say_vi": "Nghe tên chữ rồi chạm vào chữ đó.",
+      "x_hint_vi": "Nghe lại lần nữa. Đọc tên chữ, rồi tìm chữ đó.",
+      "x_explanation_vi": "Đây là chữ U.",
+      "x_interaction": "pick",
+      "x_target": null,
+      "x_answer_word": null,
+      "x_audio": {
+        "say": "AUD-SY-678073eeae",
+        "stimulus": [
+          "AUD-LN-u"
+        ],
+        "explanation": "AUD-SY-7e1e36e47c",
+        "hint": "AUD-SY-7290684eba"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L00-13",
+        "texts": []
+      },
+      "x_asset_refs": [
+        "AUD-LN-u"
+      ],
+      "x_requires_audio": true,
+      "x_remediation": {
+        "lesson_id": "L00-13",
+        "block_id": "BL-L00-13-05",
+        "note": ""
+      }
+    }
+  ]
+}

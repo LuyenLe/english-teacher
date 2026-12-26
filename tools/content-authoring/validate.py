@@ -39,6 +39,18 @@ def learner_strings(e):
     return out
 
 
+def print_of(e):
+    """Every word an exercise prints, before or after the answer."""
+    t = [o["text"] for o in e["options"] or []] + [(e["x_target"] or {}).get("text", ""), e.get("x_answer_word") or ""] + [x for l in e.get("x_layout") or [] for x in l]
+    it = e["items"] or []
+    for x in (it["left"] + it["right"] if isinstance(it, dict) else it):
+        t += [x.get("text") or ""] + [o["text"] for o in x.get("options") or []]
+    k = e["answer_key"]
+    t += [k] if isinstance(k, str) else []
+    t += (e.get("x_word_bank") or []) + (e.get("x_model_responses") or [])
+    return set(re.findall(r"[a-z]+", " ".join(map(str, t)).lower()))
+
+
 def before_answer(e):
     """What the learner can see or read BEFORE answering. The answer of a spelling or dictation task must not be here."""
     return " ".join([e["prompt"], e["x_say"], e["x_instructions"], e["feedback"].get("hint", ""), (e["x_target"] or {}).get("text", "")])
@@ -137,6 +149,10 @@ def main():
                "writing_activities": 0, "requires_audio": 0, "text_only_testable": 0,
                "assets_missing": sum(a["qa_status"] == "MISSING" for a in assets.values()), "assets_draft": sum(a["qa_status"] == "DRAFT" for a in assets.values())}
     seen_ids = set()
+    printed_before = set()
+    named = [x for lid in LESSON_ORDER[:4] if lid in lessons for b in lessons[lid]["blocks"] if b["metadata"].get("view") == "letter_cards" and not b["metadata"].get("mixed") for x in b["metadata"]["letters"]]
+    if named != list("abcdefghijklmnopqrstuvwxyz"):
+        r.err("GLOBAL", "A", f"the first lessons must teach the 26 letter names, each once and in order: {named}")
     for lid in LESSON_ORDER:
         if lid not in lessons:
             r.err("GLOBAL", "A", f"lesson {lid} in LESSON_ORDER has no file")
@@ -399,6 +415,30 @@ def main():
         for g in GPCS:
             if g["introduced_in"] == lid and (g["grapheme"], g["phoneme"]) not in spelled:
                 r.err(lid, "C", f"the learner never spells a word with the new letters '{g['grapheme']}' ({g['phoneme']})")
+        # reading path (DR-003): every phonics lesson joins an ending, then a first sound, and then has words nobody has read to the learner yet
+        if ORD[lid] >= ORD["L01-01"]:
+            views = [b["metadata"].get("view") for b in L["blocks"]]
+            for v in ("blend", "onset_rime", "read_cards"):
+                if v not in views:
+                    r.err(lid, "C", f"reading path: no '{v}' screen")
+            here = set()
+            for b in L["blocks"]:
+                m = b["metadata"]
+                if m.get("view") == "read_cards":
+                    for w in b["examples"]:
+                        if lid != "L01-01" and w in printed_before | here:   # the four letters of the first lesson leave no word over
+                            r.err(lid, "C", f"{b['block_id']} '{w}' is called new, but the learner has met it in print")
+                elif b["type"] != "exercise":
+                    here |= set(re.findall(r"[a-z]+", " ".join(b["examples"] + [(m.get("passage") or {}).get("text", "")]).lower()))
+                for eid in m.get("exercise_ids", []):
+                    e = next(x for x in EX if x["exercise_id"] == eid)
+                    w = e.get("x_unseen_word")
+                    if w and w in printed_before | here | {x for k in L["blocks"] if k["metadata"].get("view") == "read_cards" for x in k["examples"]}:
+                        r.err(lid, "C", f"{eid} '{w}' is called new, but the learner has met it in print")
+                    here |= print_of(e)
+            if lid != "L01-01" and not any(e.get("x_unseen_word") for e in EX):
+                r.err(lid, "C", "reading path: the check at the end has no new word to read")
+            printed_before |= here
         for o in objective_ids - covered:
             r.err(lid, "C", f"objective {o} has no exercise")
         # passages

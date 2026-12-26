@@ -72,6 +72,8 @@ async function answer(e, key) {
   } else if (e.type === "ordering") {
     while (await work.locator(".slots .tile").count()) await work.locator(".slots .tile").first().click();
     for (const w of key) await work.locator(".bank .tile:enabled").filter({ hasText: print(w) }).first().click();
+  } else if (i === "pick_sound") {
+    await work.locator(`.voice[data-option="${key[0]}"]`).click();
   } else if (i === "tap_spot") {
     await work.locator(`.spot[data-option="${key[0]}"]`).click();
   } else {
@@ -127,7 +129,12 @@ async function doExercise(e) {
   if (e.option_images && e.option_images.length === e.options.length) {
     const can = e.options.filter((o) => b.assets.some((a) => a.asset_id === `aud-wd-${o.text}`)).length;
     if ((await work.locator(".hearchoice .speaker").count()) !== can) bad(`${e.exercise_id} has pictures without a Listen button`);
-    for (const o of e.options) if (words(before).includes(words(o.text)) && !words(e.prompt ?? "").includes(words(o.text))) bad(`${e.exercise_id} prints the picture word "${o.text}"`);
+    for (const o of e.options) if (o.text !== e.target?.text && words(before).includes(words(o.text)) && !words(e.prompt ?? "").includes(words(o.text))) bad(`${e.exercise_id} prints the picture word "${o.text}"`);
+  }
+  if (e.interaction === "pick_sound") {
+    const asked = e.target.text.toLowerCase();
+    for (const v of await work.locator(".voice").all()) if (!/^\d$/.test((await v.innerText()).trim())) bad(`${e.exercise_id} prints its answers`);
+    if (!e.options.some((o) => o.text.toLowerCase() === asked)) bad(`${e.exercise_id} has no voice for ${asked}`);
   }
   const go = work.locator(".stepfoot .primary");
   if (wrongFirst) {
@@ -210,6 +217,21 @@ for (const l of b.lessons.filter((x) => !only.length || only.includes(x.lesson_i
     } else {
       await look();
       if (k.metadata.view === "blend") { await page.locator(".slider").focus(); for (let i = 0; i < 6; i++) await page.keyboard.press("ArrowRight"); await page.locator(".reveal.open").waitFor(); if (shots && fresh) await page.screenshot({ path: `${shots}/${l.lesson_id}-blend-after.png` }); }
+      if (k.metadata.view === "letter_cards") for (let i = 0; i < k.metadata.letters.length; i++) { await page.locator(".lettercards .speaker.big").click(); await look(); if (i < k.metadata.letters.length - 1) await page.locator(".lettercards .secondary").click(); }
+      if (k.metadata.view === "onset_rime") for (const [i] of k.metadata.families.entries()) {
+        if (k.metadata.families.length > 1) await page.locator(".joincard .tabs button").nth(i).click();
+        await page.locator(".joincard .speaker.big").click(); await look();
+        await page.locator(".joincard .speaker.big").click(); await page.locator(".joincard .reveal.open").waitFor(); await look();
+        if (fresh && !i) { await runAxe(); if (shots) await page.screenshot({ path: `${shots}/${l.lesson_id}-join.png` }); }
+        for (const o of await page.locator(".onset").all()) { await o.click(); await page.locator(".joincard .speaker.big").click(); }
+      }
+      if (k.metadata.view === "read_cards") for (const [i, c] of k.metadata.cards.entries()) {
+        await page.locator(".readcard .ghostbtn").click(); await look();
+        if (fresh && !i) { await runAxe(); if (shots) await page.screenshot({ path: `${shots}/${l.lesson_id}-alone.png` }); }
+        await page.locator(".readcard .speaker.big").click();
+        if (await page.locator(".readcard").getAttribute("data-word") !== c.word) bad("reading cards out of order");
+        if (i < k.metadata.cards.length - 1) await page.locator(".readcard .secondary").click();
+      }
       if (k.metadata.view === "passage") { await page.locator(".passage .secondary").click(); await page.locator(".tapword").first().click(); await look(); }
       if (["path_try", "count_words"].includes(k.metadata.view)) for (const w of await page.locator(".wordbtn").all()) await w.click();
       if (["strokes", "formation"].includes(k.metadata.view)) await scribble();
@@ -237,6 +259,25 @@ await page.locator(".flow .step").waitFor();
 await look();
 await page.locator(".flowbar .close").click();
 await page.locator(".practised").waitFor();
+// The short review of the day: old exercises only, mixed, then done for today.
+where = "today";
+await page.goto(`${base}/#/`);
+await page.reload();
+await page.locator(".todaycard .secondary").click();
+let again = 0;
+for (; await page.locator(".activity, .today-end").first().waitFor().then(() => work.count()); again++) {
+  const e = exOf.get(await work.getAttribute("data-exercise"));
+  await answer(e, e.answer_key);
+  await work.locator(".stepfoot .primary").click();
+  await work.locator(".feedback .ok").waitFor().catch(() => bad(`${e.exercise_id} rejects its own answer`));
+  await look();
+  await work.locator(".stepfoot .primary").click();
+  await page.waitForTimeout(80);
+}
+if (again !== 5) bad(`the review of the day has ${again} exercises`);
+await page.locator(".today-end .primary").click();
+await page.locator(".todaycard").waitFor();
+await look();
 const dbs = await page.evaluate(async () => (await indexedDB.databases()).map((d) => d.name));
 if (dbs.join() !== "english-teacher-draft-preview") bad(`unexpected databases ${dbs}`);
 if (external) bad(`${external} external requests`);

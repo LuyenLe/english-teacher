@@ -2,7 +2,7 @@
   "lesson_id": "L01-02",
   "stage_id": "S01",
   "title": "More sounds: i, n, m, d",
-  "order": 11,
+  "order": 15,
   "objectives": [
     {
       "objective_id": "L01-02.O1",
@@ -33,6 +33,11 @@
       "objective_id": "L01-02.O6",
       "text": "Form the letters i, n, m and d.",
       "x_text_vi": "Viết đúng nét các chữ i, n, m và d."
+    },
+    {
+      "objective_id": "L01-02.O7",
+      "text": "Read a word you have not seen before.",
+      "x_text_vi": "Tự đọc được một từ chưa gặp bao giờ."
     }
   ],
   "x_title_vi": "Thêm âm mới: i, n, m, d",
@@ -309,9 +314,51 @@
       }
     },
     {
+      "block_id": "BL-L01-02-19",
+      "type": "explanation",
+      "order": 9,
+      "body": "Look at the letter in the middle. In a short word it says its short sound.",
+      "examples": [
+        "sat",
+        "sit"
+      ],
+      "asset_refs": [
+        "AUD-WD-sat",
+        "AUD-WD-sit",
+        "AUD-PH-s",
+        "AUD-PH-a",
+        "AUD-PH-t",
+        "AUD-PH-i"
+      ],
+      "metadata": {
+        "title": "The vowel in the middle",
+        "title_vi": "Nguyên âm ở giữa",
+        "x_phase": "teach",
+        "words": [
+          {
+            "word": "sat"
+          },
+          {
+            "word": "sit"
+          }
+        ],
+        "say": {
+          "text": "Look at the letter in the middle. In a short word it says its short sound.",
+          "vi": "Nhìn chữ ở giữa. Trong từ ngắn, chữ này đọc âm ngắn.",
+          "audio": "AUD-SY-a256320d98"
+        },
+        "play": [],
+        "view": "digraph",
+        "adult": {
+          "en": "The rule for all short words in this stage: one vowel between two consonants says its short sound, never its name.",
+          "vi": "Quy tắc cho mọi từ ngắn ở chặng này: một nguyên âm đứng giữa hai phụ âm thì đọc âm ngắn, không đọc theo tên chữ."
+        }
+      }
+    },
+    {
       "block_id": "BL-L01-02-09",
       "type": "audio",
-      "order": 9,
+      "order": 10,
       "body": "Listen to the sounds one by one. Then listen to the whole word.",
       "examples": [
         "sit",
@@ -357,7 +404,7 @@
     {
       "block_id": "BL-L01-02-10",
       "type": "example",
-      "order": 10,
+      "order": 11,
       "body": "Touch each letter and say its sound. Then slide the sounds together and say the word.",
       "examples": [
         "s - i - t  ->  sit",
@@ -431,9 +478,100 @@
       }
     },
     {
+      "block_id": "BL-L01-02-18",
+      "type": "example",
+      "order": 12,
+      "body": "First join the vowel and the end. Then add the first sound. Read the word.",
+      "examples": [
+        "man",
+        "pan",
+        "tan",
+        "dad",
+        "mad",
+        "pin",
+        "tin",
+        "sit",
+        "pit"
+      ],
+      "asset_refs": [
+        "AUD-WD-an",
+        "AUD-PH-m",
+        "AUD-PH-a",
+        "AUD-PH-n",
+        "AUD-PH-p",
+        "AUD-PH-t",
+        "AUD-WD-man",
+        "AUD-WD-pan",
+        "AUD-WD-tan",
+        "AUD-RM-ad",
+        "AUD-PH-d",
+        "AUD-WD-dad",
+        "AUD-WD-mad",
+        "AUD-WD-in",
+        "AUD-PH-i",
+        "AUD-WD-pin",
+        "AUD-WD-tin",
+        "AUD-WD-it",
+        "AUD-PH-s",
+        "AUD-WD-sit",
+        "AUD-WD-pit"
+      ],
+      "metadata": {
+        "title": "Join: the end first, then the first sound",
+        "title_vi": "Đánh vần: ghép vần trước, rồi thêm âm đầu",
+        "x_phase": "worked_example",
+        "families": [
+          {
+            "text": "an",
+            "audio": "aud-wd-an",
+            "words": [
+              "man",
+              "pan",
+              "tan"
+            ]
+          },
+          {
+            "text": "ad",
+            "audio": "aud-rm-ad",
+            "words": [
+              "dad",
+              "mad"
+            ]
+          },
+          {
+            "text": "in",
+            "audio": "aud-wd-in",
+            "words": [
+              "pin",
+              "tin"
+            ]
+          },
+          {
+            "text": "it",
+            "audio": "aud-wd-it",
+            "words": [
+              "sit",
+              "pit"
+            ]
+          }
+        ],
+        "say": {
+          "text": "First join the vowel and the end. Then add the first sound. Read the word.",
+          "vi": "Ghép vần trước. Rồi thêm âm đầu. Đọc cả từ.",
+          "audio": "AUD-SY-842d084c77"
+        },
+        "play": [],
+        "view": "onset_rime",
+        "adult": {
+          "en": "Two steps: a, n, an. Then m, an, man. Say the sounds, not the letter names. Then change only the first letter: the end stays the same.",
+          "vi": "Đánh vần hai bước: “a – n – an”, rồi “m – an – man”. Đọc ÂM, không đọc tên chữ. Sau đó chỉ đổi chữ đầu, phần vần giữ nguyên."
+        }
+      }
+    },
+    {
       "block_id": "BL-L01-02-11",
       "type": "exercise",
-      "order": 11,
+      "order": 13,
       "body": "Try these together. Listen, look and say the sounds.",
       "examples": [],
       "asset_refs": [],
@@ -455,7 +593,7 @@
     {
       "block_id": "BL-L01-02-12",
       "type": "exercise",
-      "order": 12,
+      "order": 14,
       "body": "Now try these by yourself.",
       "examples": [],
       "asset_refs": [],
@@ -476,9 +614,85 @@
       }
     },
     {
+      "block_id": "BL-L01-02-20",
+      "type": "exercise",
+      "order": 15,
+      "body": "Read the word first. Then choose.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Read the word you see",
+        "title_vi": "Nhìn từ và đọc",
+        "x_phase": "independent",
+        "exercise_ids": [
+          "EX-L01-02-26",
+          "EX-L01-02-27"
+        ]
+      }
+    },
+    {
+      "block_id": "BL-L01-02-21",
+      "type": "example",
+      "order": 16,
+      "body": "Read each word by yourself. Then tap to check.",
+      "examples": [
+        "sad",
+        "nip",
+        "dim"
+      ],
+      "asset_refs": [
+        "AUD-WD-sad",
+        "AUD-RM-ad",
+        "AUD-PH-s",
+        "AUD-PH-a",
+        "AUD-PH-d",
+        "AUD-WD-nip",
+        "AUD-RM-ip",
+        "AUD-PH-n",
+        "AUD-PH-i",
+        "AUD-PH-p",
+        "AUD-WD-dim",
+        "AUD-RM-im",
+        "AUD-PH-m"
+      ],
+      "metadata": {
+        "title": "Read new words by yourself",
+        "title_vi": "Tự đọc từ mới",
+        "x_phase": "reading",
+        "cards": [
+          {
+            "word": "sad",
+            "rime": "ad",
+            "rime_audio": "aud-rm-ad"
+          },
+          {
+            "word": "nip",
+            "rime": "ip",
+            "rime_audio": "aud-rm-ip"
+          },
+          {
+            "word": "dim",
+            "rime": "im",
+            "rime_audio": "aud-rm-im"
+          }
+        ],
+        "say": {
+          "text": "Read each word by yourself. Then tap to check.",
+          "vi": "Con tự đọc từng từ. Rồi chạm để nghe kiểm tra.",
+          "audio": "AUD-SY-5c029df05c"
+        },
+        "play": [],
+        "view": "read_cards",
+        "adult": {
+          "en": "These words are new. Wait: count to five in your head before you help. If the word is hard, open “Help me join” and let the learner read it again.",
+          "vi": "Đây là những từ con chưa gặp. Hãy chờ: đếm thầm đến năm rồi mới giúp. Nếu khó, bấm “Giúp con ghép” rồi để con tự đọc lại cả từ."
+        }
+      }
+    },
+    {
       "block_id": "BL-L01-02-13",
       "type": "example",
-      "order": 13,
+      "order": 17,
       "body": "Read the passage aloud, then check the words you found hard.",
       "examples": [
         "Tim sat in a tin. Pam sat in a pan. Dad sat in a pit. Dan sat and sat."
@@ -544,7 +758,7 @@
     {
       "block_id": "BL-L01-02-14",
       "type": "exercise",
-      "order": 14,
+      "order": 18,
       "body": "Read, then answer.",
       "examples": [],
       "asset_refs": [],
@@ -560,7 +774,7 @@
     {
       "block_id": "BL-L01-02-15",
       "type": "exercise",
-      "order": 15,
+      "order": 19,
       "body": "Listen, then write.",
       "examples": [],
       "asset_refs": [],
@@ -577,7 +791,7 @@
     {
       "block_id": "BL-L01-02-16",
       "type": "exercise",
-      "order": 16,
+      "order": 20,
       "body": "Five questions. Show what you know.",
       "examples": [],
       "asset_refs": [],
@@ -595,9 +809,25 @@
       }
     },
     {
+      "block_id": "BL-L01-02-22",
+      "type": "exercise",
+      "order": 21,
+      "body": "One word to read by yourself.",
+      "examples": [],
+      "asset_refs": [],
+      "metadata": {
+        "title": "Read a new word",
+        "title_vi": "Đọc một từ mới",
+        "x_phase": "assessment",
+        "exercise_ids": [
+          "EX-L01-02-28"
+        ]
+      }
+    },
+    {
       "block_id": "BL-L01-02-17",
       "type": "summary",
-      "order": 17,
+      "order": 22,
       "body": "You know s a t p i n m d and the tricky word 'a'. You read your first passage. Next: g, o, c, k.",
       "examples": [],
       "asset_refs": [],
@@ -629,16 +859,17 @@
       "EX-L01-02-22",
       "EX-L01-02-23",
       "EX-L01-02-24",
-      "EX-L01-02-25"
+      "EX-L01-02-25",
+      "EX-L01-02-28"
     ],
-    "pass": "4 of 5",
+    "pass": "5 of 6",
     "status": "PROPOSAL - mastery thresholds are an open PO decision"
   },
   "x_remediation_recommendation": "Wrong on sound-letter items: repeat the new-code blocks. Wrong on reading words: replay the blending audio and repeat the worked example.",
   "x_known_gaps": [
     "Passage naturalness limited by the code set (needs human judgement).",
-    "Missing files: 5 audio, 5 image.",
-    "10 of 22 listening exercises need an adult to read aloud because the sound file is missing.",
+    "Missing files: 1 audio, 5 image.",
+    "1 of 22 listening exercises need an adult to read aloud because the sound file is missing.",
     "Every sound file that exists is a DRAFT machine voice; no person has listened to and approved it."
   ],
   "x_gpc_scope": {
@@ -684,6 +915,9 @@
     "EX-L01-02-22",
     "EX-L01-02-23",
     "EX-L01-02-24",
-    "EX-L01-02-25"
+    "EX-L01-02-25",
+    "EX-L01-02-26",
+    "EX-L01-02-27",
+    "EX-L01-02-28"
   ]
 }

@@ -8,6 +8,7 @@ from letters import FORMATION
 from gpc_data import GPCS, ORAL
 from gpc_check import LEX
 from phonics_helpers import rime
+import alphabet
 
 S = "S00"
 
@@ -50,9 +51,9 @@ def l00_01():
                 "Show where to start reading a line and which way to move: left to right.",
                 "Show the return sweep: at the end of a line, go to the left start of the next line.",
                 "Find the first and the last word of a line by their position."],
-               [], "None. The learner can look at a screen and tap or click.",
+               ["L00-14"], "The names of the letters (L00-11 to L00-14).",
                "Print carries a message. Reading goes left to right, then to the next line down. Words are the separate pieces on a line.",
-               "None (first lesson).")
+               "L00-11 to L00-14: letter names.")
     lines = [["The", "dog", "sat"], ["on", "a", "log."]]
     L.block("intro", "What you will learn", "Today you will learn where to start reading and which way to go.", "intro", view="intro")
     b1 = L.block("explanation", "Print and pictures", "This is a picture. This is print. Print is made of letters.",
@@ -134,6 +135,7 @@ def l00_01():
             "Print is writing. We start at the left, move to the right, and go to the start of the next line. Next: letters, words and sentences.",
             "summary")
     L.d["x_assessment_threshold_proposal"] = {"exercise_ids": a, "pass": "3 of 4", "status": "PROPOSAL - mastery thresholds are an open PO decision"}
+    L.exblock("review", [_heard(L, "review", 3, "e", ["a", "e", "i"], alphabet.HOME["e"]), _heard(L, "review", 3, "w", ["u", "w", "v"], alphabet.HOME["w"])], "Warm-up", "Remember what you learned before.")
     L.d["x_remediation_recommendation"] = "If 2 or fewer are correct: repeat the 'Which way do we go?' image block with a physical finger-tracking activity, then retry."
     return L
 
@@ -225,7 +227,7 @@ def _letter_audio(L, letters):
 
 
 def l00_03():
-    L = Lesson("L00-03", S, "Letter names and shapes: A to M",
+    L = Lesson("L00-03", S, "Capital and small letters: A to M",
                ["Say or choose the name of each letter from A to M when you hear it.",
                 "Match the capital and lower-case form of each letter from A to M.",
                 "Tell look-alike letters apart (b and d, and others).",
@@ -290,7 +292,7 @@ def l00_03():
 
 
 def l00_04():
-    L = Lesson("L00-04", S, "Letter names and shapes: N to Z, and the alphabet in order",
+    L = Lesson("L00-04", S, "Capital and small letters: N to Z, and the alphabet in order",
                ["Say or choose the name of each letter from N to Z when you hear it.",
                 "Match the capital and lower-case form of each letter from N to Z.",
                 "Put letters in alphabet order and say which letter comes before, after or between others.",
@@ -641,4 +643,4 @@ def l00_10():
 
 def build():
     build_rubrics()
-    return [l00_01(), l00_02(), l00_03(), l00_04(), l00_05(), l00_06(), l00_08(), l00_09(), l00_10()]
+    return alphabet.build() + [l00_01(), l00_02(), l00_03(), l00_04(), l00_05(), l00_06(), l00_08(), l00_09(), l00_10()]

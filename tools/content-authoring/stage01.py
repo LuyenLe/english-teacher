@@ -5,6 +5,7 @@ Order of codes (AUTHORING RECOMMENDATION, not a curriculum requirement):
   L01-06 v w y z x | L01-07 s as /z/.  Words are VC/CVC only.
 """
 from lib import *
+from reading_path import add_path
 from phonics_helpers import *
 
 S = "S01"
@@ -678,4 +679,4 @@ def l01_08():
 
 def build():
     build_rubrics()
-    return [l01_01(), l01_02(), l01_03(), l01_04(), l01_05(), l01_06(), l01_07(), l01_08()]
+    return [add_path(f()) for f in (l01_01, l01_02, l01_03, l01_04, l01_05, l01_06, l01_07, l01_08)]

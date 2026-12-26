@@ -2231,6 +2231,274 @@
           "sit"
         ]
       }
+    },
+    {
+      "exercise_id": "EX-L01-02-26",
+      "type": "single_choice",
+      "prompt": "Read this word. Then tap its picture.",
+      "options": [
+        {
+          "id": "o1",
+          "text": "pan"
+        },
+        {
+          "id": "o2",
+          "text": "pin"
+        },
+        {
+          "id": "o3",
+          "text": "pig"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o2",
+      "feedback": {
+        "correct": "Yes! The word is pin.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The word is pin.",
+        "hint": "Join the vowel and the end first. Then add the first sound."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "decoding.word_reading",
+        "phonics.blending"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L01-02",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L01-02.O7"
+      ],
+      "x_instructions": "Read this word. Then tap its picture.",
+      "x_say": "Read this word. Then tap its picture.",
+      "x_say_vi": "Con đọc từ này. Rồi chạm vào hình đúng.",
+      "x_hint_vi": "Ghép phần vần trước. Rồi thêm âm đầu.",
+      "x_explanation_vi": "Từ đó là pin.",
+      "x_interaction": "pick",
+      "x_target": {
+        "kind": "word",
+        "text": "pin"
+      },
+      "x_answer_word": "pin",
+      "x_audio": {
+        "say": "AUD-SY-11b20f510b",
+        "stimulus": [],
+        "explanation": "AUD-SY-731c3a830f",
+        "hint": "AUD-SY-dc5a952c12"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L01-02",
+        "texts": [
+          "pin"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-WD-pan",
+        "AUD-WD-pin",
+        "AUD-WD-pig"
+      ],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L01-02",
+        "block_id": "BL-L01-02-18",
+        "note": "Joining sounds"
+      },
+      "x_option_media": {
+        "o1": {
+          "image": "IMG-OBJ-pan",
+          "alt": "a picture of a pan"
+        },
+        "o2": {
+          "image": "IMG-OBJ-pin",
+          "alt": "a picture of a pin"
+        },
+        "o3": {
+          "image": "IMG-OBJ-pig",
+          "alt": "a picture of a pig"
+        }
+      }
+    },
+    {
+      "exercise_id": "EX-L01-02-27",
+      "type": "single_choice",
+      "prompt": "Read this word by yourself. Then listen and tap the one that matches.",
+      "options": [
+        {
+          "id": "o1",
+          "text": "pin"
+        },
+        {
+          "id": "o2",
+          "text": "tan"
+        },
+        {
+          "id": "o3",
+          "text": "tin"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o3",
+      "feedback": {
+        "correct": "Yes! The word is tin.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The word is tin.",
+        "hint": "Join the vowel and the end first. Then add the first sound."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "decoding.word_reading",
+        "phonics.blending"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L01-02",
+      "x_phase": "independent",
+      "x_objective_ids": [
+        "L01-02.O7"
+      ],
+      "x_instructions": "Read this word by yourself. Then listen and tap the one that matches.",
+      "x_say": "Read this word by yourself. Then listen and tap the one that matches.",
+      "x_say_vi": "Con tự đọc từ này. Rồi nghe và chọn tiếng đúng.",
+      "x_hint_vi": "Ghép phần vần trước. Rồi thêm âm đầu.",
+      "x_explanation_vi": "Từ đó là tin.",
+      "x_interaction": "pick_sound",
+      "x_target": {
+        "kind": "word",
+        "text": "tin"
+      },
+      "x_answer_word": "tin",
+      "x_audio": {
+        "say": "AUD-SY-26f57bdd63",
+        "stimulus": [],
+        "explanation": "AUD-SY-acfe0ff729",
+        "hint": "AUD-SY-dc5a952c12"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L01-02",
+        "texts": [
+          "pin",
+          "tan",
+          "tin"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-WD-pin",
+        "AUD-WD-tan",
+        "AUD-WD-tin"
+      ],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L01-02",
+        "block_id": "BL-L01-02-18",
+        "note": "Joining sounds"
+      }
+    },
+    {
+      "exercise_id": "EX-L01-02-28",
+      "type": "single_choice",
+      "prompt": "Read this word by yourself. Then listen and tap the one that matches.",
+      "options": [
+        {
+          "id": "o1",
+          "text": "map"
+        },
+        {
+          "id": "o2",
+          "text": "mat"
+        },
+        {
+          "id": "o3",
+          "text": "sat"
+        }
+      ],
+      "items": null,
+      "accepted_answers": null,
+      "answer_key": "o2",
+      "feedback": {
+        "correct": "Yes! The word is mat.",
+        "incorrect": "Not quite. Look again and try once more.",
+        "explanation": "The word is mat.",
+        "hint": "Join the vowel and the end first. Then add the first sound."
+      },
+      "scoring": {
+        "method": "all_or_nothing",
+        "max_points": 1
+      },
+      "retry_policy": {
+        "max_attempts": null,
+        "hint_after_wrong_attempts": 1,
+        "reveal_after_wrong_attempts": 2,
+        "x_status": "PROPOSAL - retry policy values are not decided in Spec v1.0"
+      },
+      "skill_tags": [
+        "decoding.word_reading",
+        "phonics.blending"
+      ],
+      "status": "draft",
+      "content_version": "0.2.0-draft",
+      "x_lesson_id": "L01-02",
+      "x_phase": "assessment",
+      "x_objective_ids": [
+        "L01-02.O7"
+      ],
+      "x_instructions": "Read this word by yourself. Then listen and tap the one that matches.",
+      "x_say": "Read this word by yourself. Then listen and tap the one that matches.",
+      "x_say_vi": "Con tự đọc từ này. Rồi nghe và chọn tiếng đúng.",
+      "x_hint_vi": "Ghép phần vần trước. Rồi thêm âm đầu.",
+      "x_explanation_vi": "Từ đó là mat.",
+      "x_interaction": "pick_sound",
+      "x_target": {
+        "kind": "word",
+        "text": "mat"
+      },
+      "x_answer_word": "mat",
+      "x_audio": {
+        "say": "AUD-SY-26f57bdd63",
+        "stimulus": [],
+        "explanation": "AUD-SY-291d69ba0b",
+        "hint": "AUD-SY-dc5a952c12"
+      },
+      "x_decodable_check": {
+        "lesson_id": "L01-02",
+        "texts": [
+          "map",
+          "mat",
+          "sat"
+        ]
+      },
+      "x_asset_refs": [
+        "AUD-WD-map",
+        "AUD-WD-mat",
+        "AUD-WD-sat"
+      ],
+      "x_requires_audio": false,
+      "x_remediation": {
+        "lesson_id": "L01-02",
+        "block_id": "BL-L01-02-18",
+        "note": "Joining sounds"
+      },
+      "x_unseen_word": "mat"
     }
   ]
 }
