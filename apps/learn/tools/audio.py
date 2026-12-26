@@ -18,7 +18,7 @@ V = {"": ("af_heart", 1, 1), "pip": ("af_sky", 1.02, 1.16), "pat": ("af_bella", 
      "dragon": ("am_fenrir", .95, .9), "snake": ("am_eric", .92, 1.05), "sheep": ("af_river", .98, 1.08), "mice": ("af_sky", 1.05, 1.28), "bee": ("af_nova", 1.05, 1.24), "owl": ("af_kore", .95, .95), "fox": ("am_eric", 1, 1.06), "snail": ("am_puck", .9, 1.12),
      "bear": ("am_onyx", .95, .94), "duck": ("am_puck", 1.05, 1.25), "cow": ("af_alloy", .92, .92), "monkey": ("am_liam", 1.06, 1.18), "horse": ("am_adam", 1, .95)}
 NAMES = {"Pip": "pˈɪp", "Pat": "pˈæt", "Meg": "mˈɛɡ", "Gus": "ɡˈʌs", "Rex": "ɹˈɛks", "Quill": "kwˈɪl", "tiger": "tˈaɪɡɚ", "robot": "ɹˈoʊbɑːt"}
-FIX = {"the": "ðə", "a": "ə", "z": "zː", "un": "ˈʌn", "re": "ɹˈiː", "dis": "dˈɪs", "ful": "fəl", "less": "lˈɛs", "ly": "li", "ness": "nˈɛs", "ment": "mənt", "of": "ˈʌv", "to": "tˈuː", "read": "ɹˈiːd", "live": "lˈɪv", "wind": "wˈɪnd", "use": "jˈuːz", "tears": "tˈɪɹz", "I'm": "ˈaɪm"}
+FIX = {"ing": "ˈɪŋ", "the": "ðə", "a": "ə", "z": "zː", "un": "ˈʌn", "re": "ɹˈiː", "dis": "dˈɪs", "ful": "fəl", "less": "lˈɛs", "ly": "li", "ness": "nˈɛs", "ment": "mənt", "of": "ˈʌv", "to": "tˈuː", "read": "ɹˈiːd", "live": "lˈɪv", "wind": "wˈɪnd", "use": "jˈuːz", "tears": "tˈɪɹz", "I'm": "ˈaɪm"}
 h = lambda k: hashlib.sha1(k.encode()).hexdigest()[:16]
 norm = lambda t: re.sub(r"[^a-z0-9' ]+", " ", t.lower().replace("’", "'")).split()
 NUM = dict(zip("0 1 2 3 4 5 6 7 8 9 10 12 15 20 24 90 100".split(), "zero one two three four five six seven eight nine ten twelve fifteen twenty twentyfour ninety hundred".split()))
@@ -35,6 +35,7 @@ def make(models, cache, part, kinds):
     for c in ["common"] + ORDER:
         for k in clips.get(c, []): first.setdefault(k, c)
     lv = {c: int(s["st"][1]) for c, s in ((x["id"], x) for x in json.load(open(ROOT + "/data/course.json"))["les"])}
+    SAY = json.load(open(ROOT + "/data/say.json"))
     i, n = map(int, part.split("/"))
     todo = [k for j, k in enumerate([k for k in first if k[0] in kinds]) if j % n == i - 1 and not os.path.exists(f"{cache}/{h(k)}.json")]
     so = ort.SessionOptions(); so.intra_op_num_threads = 1
@@ -111,6 +112,18 @@ def make(models, cache, part, kinds):
     def rd(f): return np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", f, "-f", "f32le", "-ac", "1", "-ar", str(SR), "-"], capture_output=True).stdout, "<f4").copy()
     def phoneme(p):
         if p in old: return rd(f"{REPO}/content-drafts/audio/aud-ph-{old[p]}.mp3"), True, "bản đã có"
+        if p == "TH":
+            for w, sp in (("θˈɪn", .7), ("θˈʌm", .7), ("θˈɪk", .6), ("bˈæθ", .7), ("tˈuːθ", .7), ("θˈɔː", .6)):
+                x = np.concatenate([pad, shape(kok(w + ".", speed=sp, ph=True)), pad]); fr = [vocab.get(v, "") for v in frames(x)]; ix = [q for q, v in enumerate(fr) if v == "θ"]
+                if not ix: continue
+                a, e = (6000, None) if w[0] == "θ" else (None, len(x) - 6000)
+                if a: nx = [q for q, v in enumerate(fr) if q > ix[0] and v and v not in "θ" and len(v) and v[0] not in "<["]; e = int((ix[-1] + (nx[0] if nx else ix[-1] + 1)) / 2 * 480)
+                else: pv0 = [q for q, v in enumerate(fr[:ix[0]]) if v and v[0] not in "<["]; a = int((pv0[-1] * .3 + ix[0] * .7) * 480) if pv0 else ix[0] * 480
+                y = x[a:e].copy()
+                if len(y) < 1500: continue
+                f = min(300, len(y) // 5); y[:f] *= np.linspace(0, 1, f); y[-f:] *= np.linspace(1, 0, f); y = np.concatenate([y, y[f:]]) if len(y) < 4000 else y
+                return shape(y, rms=.05), True, f"cắt từ {w}"
+            return np.zeros(2400, np.float32), False, "không cắt được"
         if p in cut:
             w, t = cut[p]
             for sp in (.6, .7, .8):
@@ -131,7 +144,7 @@ def make(models, cache, part, kinds):
             elif kind == "s": who, t = body.split(":", 1); x, tm, d, m, got = en(t, who, lv.get(first[k], 0)); ok = d <= m
             else:
                 xs, ok, got = [], True, []
-                for q in re.split(r"(\{[^}]*\})", body):
+                for q in re.split(r"(\{[^}]*\})", SAY.get(body, body)):
                     if q.startswith("{"): xs.append(q[1:-1])
                     elif re.search(r"\w", q): x, d, g = viet(q.strip(" ,:.") + ("." if len(q) > 3 else "")); xs.append(x); got.append(g); ok = ok and (d <= .67 or len(q.split()) < 4)
                 x = xs; got = " / ".join(got)
@@ -158,8 +171,9 @@ def pack(cache):
         for q in a[:-1]:
             if isinstance(q, str):
                 lo = q.lower(); c = [f"w:{q}", f"w:{lo}", f"s::{q}"]
-                if len(q) <= 2 and lo in G: c = ["p:" + " ".join(z.rstrip("012") for z in G[lo][0][0])] + c
-                y = next((flat(z)[0] for z in c if z[0] == "p" and z in common or os.path.exists(f"{cache}/{h(z)}.json")), None)
+                if q[0] == "=": c = ["n:" + q[1]]
+                elif (len(q) <= 2 or q in ("oo", "ing")) and lo in G: c = ["p:" + " ".join(z.rstrip("012") for z in G[lo][0][0])] + c
+                y = next((flat(z)[0] for z in c if z[0] in "pn" and z in common or os.path.exists(f"{cache}/{h(z)}.json")), None)
                 if y is None: return None, {"k": k, "heard": "thiếu tiếng Anh " + q}
                 o += [np.zeros(2600, np.float32), y, np.zeros(3600, np.float32)]
             else: o.append(q)

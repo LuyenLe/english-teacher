@@ -34,7 +34,7 @@ const A = {
     if (this.ctx) { this.ctx.resume(); return; }
     this.ctx = new (window.AudioContext || window.webkitAudioContext)(); try { if (navigator.audioSession) navigator.audioSession.type = "playback"; } catch { }
     const c = this.ctx, comp = c.createDynamicsCompressor(); comp.threshold.value = -14; comp.connect(c.destination);
-    this.voice = c.createGain(); this.voice.gain.value = 1.25; this.fx = c.createGain(); this.fx.gain.value = .34; this.mus = c.createGain(); this.mus.gain.value = 0; for (const g of [this.voice, this.fx, this.mus]) g.connect(comp);
+    this.voice = c.createGain(); this.voice.gain.value = 1.25; this.fx = c.createGain(); this.fx.gain.value = .5; this.mus = c.createGain(); this.mus.gain.value = 0; for (const g of [this.voice, this.fx, this.mus]) g.connect(comp);
     const n = c.createBuffer(1, c.sampleRate, c.sampleRate), d = n.getChannelData(0); for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1; this.noise = n;
     document.addEventListener("visibilitychange", () => document.hidden ? c.suspend() : c.resume());
   },

@@ -51,7 +51,7 @@ async function playS(code, k) {
     const [d] = await Promise.all([lesson(code), A.load("common"), A.load(code)]); run.chk(); run.L = d; const s = d.ses[k], fromAct = ST.cur && ST.cur.c === code && ST.cur.k === k ? ST.cur.i : 0; openPlay(s.a.length);
     if (!fromAct) { run.set(`<div class="show"><div class="ac kL dance big1">${buddy(l.gp[k]?.[0] || l.gp[0]?.[0] || "A")}</div></div><h2 class="sech">${esc(s.t)}</h2>`); fx("magic"); run.mood("happy"); if (k === 0) await run.vi(d.open); else await run.wait(900); }
     await runActs(run, s.a, fromAct, i => { ST.cur = { c: code, k, i }; Store.save(); });
-    ST.cur = null; const o = ST.l[code] ||= { s: [] }, first = !o.s.includes(k); o.s = [...new Set([...o.s, k])]; const all = o.s.length >= l.n; if (all && !o.done) { o.done = today(); o.rv = 0; o.due = addDays(today(), 1); } ST.min[today()] = (ST.min[today()] || 0) + Math.round((Date.now() - t0) / 60000); Store.save(); await reward(run, all && first ? "lesson" : "done", l); home("learn");
+    ST.cur = null; const o = ST.l[code] ||= { s: [] }, first = !o.s.includes(k); o.s = [...new Set([...o.s, k])]; const all = o.s.length >= l.n; if (all && !o.done) { o.done = today(); o.rv = 0; o.due = addDays(today(), 1); } ST.min[today()] = (ST.min[today()] || 0) + Math.round((Date.now() - t0) / 60000); Store.save(); await reward(run, all && first ? "lesson" : "done", l); if ((ST.min[today()] || 0) >= 25 && ST.rest !== today()) { ST.rest = today(); Store.save(); run.set(`<div class="show"><div class="ac kE">${pic("sleeping-face")}</div></div>`); await run.P("rest"); await run.next("Đồng ý"); } home("learn");
   } catch (e) { if (e !== STOP) fail(e); }
 }
 async function reward(run, key, l) {

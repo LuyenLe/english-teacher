@@ -1,0 +1,7 @@
+// node test/real.cjs URL lesson session outdir — one session at real speed with real sound files; prints pace and takes a picture every few seconds
+const { chromium } = require("playwright"); (async () => {
+  const [, , url, c, k, out] = process.argv; const b = await chromium.launch({ ...(process.env.CHROMIUM ? { executablePath: process.env.CHROMIUM } : {}), args: ["--autoplay-policy=no-user-gesture-required"] }), p = await b.newPage({ viewport: { width: 375, height: 667 } }); p.on("pageerror", e => console.log("PAGEERROR", e.message));
+  await p.goto(url); await p.evaluate(() => window.BOTSP = 1); await p.addScriptTag({ path: __dirname + "/bot.js" }); await p.waitForFunction(() => { try { return !!DB; } catch { return false; } }); await p.evaluate(() => { document.getElementById("start").remove(); ST.set.open = 1; home(); return botInit(); });
+  const t0 = Date.now(); let i = 0, run = true; const j = p.evaluate(([c, k]) => botPlay(c, [k]), [c, +k]).then(() => run = false); while (run) { await p.waitForTimeout(4000); if (out && run) await p.screenshot({ path: `${out}/${c}_${k}_${String(i++).padStart(3, "0")}.png` }); } await j;
+  const o = await p.evaluate(() => ({ LOG, MISS: [...MISS], H: HEARD })); console.log(c, k, Math.round((Date.now() - t0) / 1000) + " giây", o.H.length, "lượt tiếng"); o.LOG.forEach(x => console.log(x.join(" | "))); console.log("THIẾU", o.MISS.join(" ; ")); require("fs").writeFileSync(`${out || "."}/${c}_${k}.json`, JSON.stringify(o.H)); await b.close();
+})();

@@ -11,7 +11,20 @@ from course import ROOT, S, toks, CAST
 NAMES = {"pip": "pˈɪp", "pat": "pˈæt", "meg": "mˈɛɡ", "gus": "ɡˈʌs", "rex": "ɹˈɛks", "quill": "kwˈɪl"}
 VOW = "aeiou"
 
+EN = re.compile(r"\b(the|you|is|are|of|and|every|can|what|good|not|we|never|they|before|this)\b", re.I)
+def load_say(texts):
+    """Vietnamese lines that hold English: what the Vietnamese voice says, with {...} for the English voice and {=g} for a letter name."""
+    o = dict(x.split(" => ") for x in open(ROOT + "/content/say.txt", encoding="utf-8").read().strip().split("\n"))
+    for t in texts:
+        if t in o or "{" in t: continue
+        q = re.split(r"(?<=[.!?])\s+", t); r = [f"{{{x}}}" if len(x.split()) > 3 and not re.search(r"[^\x00-\x7f]", x) and EN.search(x) else x for x in q]
+        if r != q: o[t] = " ".join(r)
+    return o
+SAY = {}
+
 def main():
+    old = json.load(open(ROOT + "/data/clips.json")) if os.path.exists(ROOT + "/data/clips.json") else {}
+    SAY.update(load_say([k[2:] for v in old.values() for k in v if k[0] == "v"])); json.dump(SAY, open(ROOT + "/data/say.json", "w"), ensure_ascii=False, indent=0)
     phon.EXTRA.update({k: [v.split()] for k, v in json.load(open(ROOT + "/content/pron.json")).items()})
     stages, L = course.load(); W = words(); P = json.load(open(ROOT + "/content/prompts.json")); T = json.load(open(ROOT + "/content/tips.json"))
     bank, heart, clips = {}, {}, {}
@@ -52,6 +65,7 @@ def main():
         t = t.strip()
         if t:
             clip("v:" + t)
+            for x in re.findall(r"\{([^}]*)\}", SAY.get(t, "")): inline(x, cur[0] if cur[0] in ORD else "L07-12")
         return t
     def qz(a, code):
         q = a[0]; e = q.startswith("en:"); q = q[3:].strip() if e else q
@@ -148,6 +162,7 @@ def main():
         def inline(x, code):
             """{...} inside a Vietnamese line: a letter sound, a word, or a sentence."""
             low = x.lower()
+            if x[0] == "=": return
             if len(x) <= 2 and low in phon.G and low not in ("he", "go", "to", "be", "me", "we", "no", "so", "by", "my", "at", "an", "it", "in", "on", "is", "ed", "or", "re", "ly", "un"):
                 p = " ".join(q.rstrip("012") for q in phon.G[low][0][0]); c0 = cur[0]; cur[0] = "common"; clip("p:" + p); cur[0] = c0
             elif low in ("un", "re", "dis", "ful", "less", "ly", "ness", "ment"): clip("w:" + low)

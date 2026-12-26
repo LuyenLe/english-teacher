@@ -414,7 +414,7 @@
 "v:Ngày hội vườn chữ"
 ],
 "L01-01": [
-"v:Hai hàm răng khép hờ, thổi hơi ra như rắn: ssss.",
+"v:Hai hàm răng khép hờ, thổi hơi ra như rắn.",
 "w:snake",
 "v:Há miệng rộng, kéo môi sang hai bên như đang cười.",
 "w:ant :",
@@ -480,11 +480,11 @@
 "w:tin",
 "v:hộp thiếc",
 "w:pip",
-"v:Lưỡi chạm sau răng trên, ngân bằng mũi: nnnn.",
+"v:Lưỡi chạm sau răng trên, ngân bằng mũi.",
 "w:nose",
 "w:nap",
 "v:giấc ngủ ngắn",
-"v:Mím môi, ngân bằng mũi: mmmm.",
+"v:Mím môi, ngân bằng mũi.",
 "w:moon",
 "w:map",
 "v:bản đồ",
@@ -968,7 +968,7 @@
 "v:con dơi, gậy bóng chày",
 "w:bag",
 "v:cái túi",
-"v:Răng trên chạm môi dưới, thổi hơi: ffff.",
+"v:Răng trên chạm môi dưới, thổi hơi.",
 "w:fish",
 "w:fan",
 "v:cái quạt",
@@ -976,7 +976,7 @@
 "v:vui",
 "w:fit",
 "v:vừa vặn",
-"v:Đầu lưỡi chạm sau răng trên, ngân dài: llll.",
+"v:Đầu lưỡi chạm sau răng trên, ngân dài.",
 "w:lion",
 "w:leg",
 "v:cái chân",
@@ -1058,7 +1058,7 @@
 "v:Tập viết chữ hoa"
 ],
 "L01-06": [
-"v:Răng trên chạm môi dưới, thổi và rung: vvvv.",
+"v:Răng trên chạm môi dưới, thổi và rung.",
 "w:violin",
 "w:van",
 "v:xe tải nhỏ",
@@ -1081,7 +1081,7 @@
 "v:khoai lang",
 "w:yak",
 "v:bò Tây Tạng",
-"v:Giống âm s nhưng cổ họng rung như ong: zzzz.",
+"v:Giống âm s nhưng cổ họng rung như ong.",
 "w:zebra",
 "w:zip",
 "v:khóa kéo",
@@ -1149,7 +1149,7 @@
 "v:Âm v, w, y, z, x"
 ],
 "L01-07": [
-"v:Giống âm s nhưng cổ họng rung như ong: zzzz.",
+"v:Giống âm s nhưng cổ họng rung như ong.",
 "w:is",
 "v:là, thì",
 "w:his",
@@ -1352,7 +1352,7 @@
 "v:điều ước",
 "w:cash",
 "v:tiền mặt",
-"v:Môi tròn, bật hơi mạnh như tàu hỏa: ch, ch.",
+"v:Môi tròn, bật hơi mạnh như tàu hỏa.",
 "w:cheese",
 "w:chip",
 "v:khoai chiên",
@@ -1425,7 +1425,7 @@
 "v:ổ khóa",
 "w:rock",
 "v:hòn đá",
-"v:Đầu lưỡi chạm sau răng trên, ngân dài: llll.",
+"v:Đầu lưỡi chạm sau răng trên, ngân dài.",
 "w:bell",
 "v:cái chuông",
 "w:hill",
@@ -1436,14 +1436,14 @@
 "v:đã ngã",
 "w:will",
 "v:sẽ",
-"v:Răng trên chạm môi dưới, thổi hơi: ffff.",
+"v:Răng trên chạm môi dưới, thổi hơi.",
 "w:puff",
 "v:luồng hơi",
 "w:off",
 "v:tắt, rời khỏi",
 "w:cuff",
 "v:cổ tay áo",
-"v:Hai hàm răng khép hờ, thổi hơi ra như rắn: ssss.",
+"v:Hai hàm răng khép hờ, thổi hơi ra như rắn.",
 "w:kiss",
 "v:nụ hôn",
 "w:mess",
@@ -1454,7 +1454,7 @@
 "v:ông chủ",
 "w:less",
 "v:ít hơn",
-"v:Giống âm s nhưng cổ họng rung như ong: zzzz.",
+"v:Giống âm s nhưng cổ họng rung như ong.",
 "w:buzz",
 "v:tiếng vo ve",
 "w:fizz",
@@ -2541,7 +2541,7 @@
 "v:Hội thi trên bến cảng"
 ],
 "L03-09": [
-"v:Cười thật tươi, kéo dài: i i i.",
+"v:Cười thật tươi, kéo dài.",
 "w:he",
 "v:anh ấy",
 "w:she",
@@ -2877,7 +2877,7 @@
 "v:cây sáo",
 "w:tune",
 "v:giai điệu",
-"v:Cười thật tươi, kéo dài: i i i.",
+"v:Cười thật tươi, kéo dài.",
 "w:Pete",
 "w:these",
 "v:những cái này",
@@ -2941,10 +2941,11 @@
 "x:blute:B L UW1 T",
 "x:rupe:R UW1 P",
 "v:Còn hai bạn u và e nữa. Bạn u có khi nói là you, có khi nói là oo.",
+"w:you",
 "v:Chữ e phép thuật: u_e, e_e"
 ],
 "L05-04": [
-"v:Hai hàm răng khép hờ, thổi hơi ra như rắn: ssss.",
+"v:Hai hàm răng khép hờ, thổi hơi ra như rắn.",
 "w:ice",
 "w:face",
 "v:khuôn mặt",
@@ -3138,6 +3139,7 @@
 "v:đang rít",
 "x:plimmed:P L IH1 M T",
 "v:Muốn kể chuyện đã qua thì thêm ed. Muốn nói việc đang làm thì thêm ing.",
+"w:ing",
 "v:Đuôi ed và ing"
 ],
 "L03-04": [
@@ -3235,7 +3237,7 @@
 "v:ai và ay"
 ],
 "L03-05": [
-"v:Cười thật tươi, kéo dài: i i i.",
+"v:Cười thật tươi, kéo dài.",
 "w:bee",
 "v:con ong",
 "w:tree",
@@ -3630,7 +3632,7 @@
 "v:oa, ow, oe"
 ],
 "L03-08": [
-"v:Chu môi tròn nhỏ, kéo dài: u u u.",
+"v:Chu môi tròn nhỏ, kéo dài.",
 "w:moon",
 "v:mặt trăng",
 "w:spoon",
@@ -3724,7 +3726,7 @@
 "v:oo: hai âm"
 ],
 "M5": [
-"v:Chu môi tròn nhỏ, kéo dài: u u u.",
+"v:Chu môi tròn nhỏ, kéo dài.",
 "w:new",
 "v:mới",
 "w:chew",
@@ -4291,6 +4293,7 @@
 "w:spot",
 "v:đốm, chỗ",
 "v:ar hay or?",
+"w:or",
 "w:work",
 "w:saw",
 "v:cái cưa, đã thấy",
@@ -4524,7 +4527,8 @@
 "x:plair:P L EH1 R",
 "x:spear:S P IH1 R",
 "v:Bạn r lại làm phép với hai bạn nữa. Con nghe âm trong từ chair và từ ear nhé!",
-"v:air, are, ear"
+"v:air, are, ear",
+"w:air"
 ],
 "L04-04": [
 "v:Tròn môi nói o rồi trượt sang i.",
@@ -4820,6 +4824,7 @@
 "s::The girl smiled because she won.",
 "s::I am happy because it is my birthday.",
 "v:Viết tiếp: I am happy because",
+"s::I am happy because",
 "s::My cat is small, but he eats a lot.",
 "s::He hides because he hates baths.",
 "v:Viết hai câu, một câu có but, một câu có because.",
@@ -5423,6 +5428,7 @@
 "w:smile",
 "v:nụ cười",
 "v:Làm gì với từ này khi thêm ing?",
+"w:ing",
 "w:sitting",
 "v:đang ngồi",
 "w:hopped",
@@ -5478,7 +5484,7 @@
 "v:Khi nào gấp đôi chữ cuối"
 ],
 "L05-05": [
-"v:Môi tròn, bật hơi mạnh như tàu hỏa: ch, ch.",
+"v:Môi tròn, bật hơi mạnh như tàu hỏa.",
 "w:catch",
 "v:bắt lấy",
 "w:match",
@@ -5576,7 +5582,7 @@
 "v:tch và dge"
 ],
 "L05-06": [
-"v:Lưỡi chạm sau răng trên, ngân bằng mũi: nnnn.",
+"v:Lưỡi chạm sau răng trên, ngân bằng mũi.",
 "w:knife",
 "v:con dao",
 "w:knee",
@@ -5664,7 +5670,7 @@
 "v:Chữ im lặng: kn, wr, gn"
 ],
 "L05-07": [
-"v:Răng trên chạm môi dưới, thổi hơi: ffff.",
+"v:Răng trên chạm môi dưới, thổi hơi.",
 "w:phone",
 "v:điện thoại",
 "w:photo",
@@ -6133,6 +6139,10 @@
 "s::She bravely unlocked the door and gave him a warm hug.",
 "s::Now they are helpful friends.",
 "v:Kể về một người hùng, bốn câu trở lên. Dùng một từ có un hoặc re, và một từ có ful hoặc ly.",
+"w:un",
+"w:re",
+"w:ful",
+"w:ly",
 "w:key",
 "w:ready",
 "s::The castle of lost letters",
@@ -6231,14 +6241,18 @@
 "s::afraid",
 "s::It was so chilly that I put on two coats and a hat.",
 "v:Write one sentence with the word chilly. Cho manh mối để bạn đọc đoán được nghĩa.",
+"s::Write one sentence with the word chilly.",
 "v:Từ lạ hay chưa kìa",
 "s:meg:Hello, little squirrel. Are you cozy in there?",
 "s:boy:Very cozy! It is warm and soft, like a tiny bed.",
 "v:Cozy là gì nhỉ? Ấm, mềm, như chiếc giường nhỏ. À, là ấm cúng!",
+"w:cozy",
 "s:boy:But I am famished. I have not eaten since breakfast.",
 "s:meg:Here is a nut. It is enormous! It is bigger than your head!",
 "s:boy:Thank you! Enormous is my favorite size.",
 "v:Welcome aboard the flying library! From now on we read real books. Từ nay cô nói tiếng Anh nhiều hơn, con đoán theo hình và câu nhé!",
+"s::Welcome aboard the flying library!",
+"s::From now on we read real books.",
 "v:Đoán nghĩa từ mới từ câu"
 ],
 "L06-04": [
@@ -6310,6 +6324,7 @@
 "s:robot:Too many parts! It will not stop!",
 "s:robot:Joyful! What a beautiful mistake!",
 "v:Long words are made of small parts. Tháo từ ra từng mảnh, con sẽ thấy nghĩa của nó!",
+"s::Long words are made of small parts.",
 "v:Đoán nghĩa từ các mảnh ghép"
 ],
 "L06-05": [
@@ -6368,6 +6383,7 @@
 "v:Bóng bay tới. Dơi vung cánh... bốp!",
 "s:gus:Home run! That is the best bat ever!",
 "v:One word can have two jobs. Bat vừa là con dơi, vừa là cây gậy bóng chày!",
+"s::One word can have two jobs.",
 "v:Một từ, nhiều nghĩa"
 ],
 "L06-06": [
@@ -6422,6 +6438,7 @@
 "s:gran:But one day, he saw a bone, and he forgot the story.",
 "s:quill:Well! That is what I call an event!",
 "v:Every story has a who, a where, and a what happens. Hôm nay con làm nhà phê bình truyện!",
+"s::Every story has a who, a where, and a what happens.",
 "v:Nhân vật, bối cảnh, sự việc"
 ],
 "L06-07": [
@@ -6544,6 +6561,8 @@
 "s:bee:This is Bee News, flying away very, very fast!",
 "s:bear:What a sweet show!",
 "v:Not every book tells a story. Some books give facts. Mình xem sách thông tin khác truyện ở chỗ nào nhé!",
+"s::Not every book tells a story.",
+"s::Some books give facts.",
 "v:Bài thông tin có gì đặc biệt"
 ],
 "L06-09": [
@@ -6595,6 +6614,7 @@
 "s:boy:I am sorry. I thought it was an egg. I was keeping it warm!",
 "s:girl:The main idea is this: Turtle is not a thief. Turtle is a very kind mom!",
 "v:What is it mostly about? Ý chính là cái ô lớn, chi tiết là những nan ô chống đỡ.",
+"s::What is it mostly about?",
 "v:Ý chính và chi tiết"
 ],
 "L06-10": [
@@ -6656,6 +6676,7 @@
 "s:pip:Um... it is a very sweet story?",
 "s:gran:Next time just ask, and I will make the pancakes!",
 "v:Good readers are detectives. Tác giả không nói hết đâu, con phải tự suy ra!",
+"s::Good readers are detectives.",
 "v:Đọc điều tác giả không nói ra"
 ],
 "L06-11": [
@@ -6710,6 +6731,7 @@
 "s:pat:Gus wanted a snack, but it was gone, so he ate a bug. The end!",
 "s:gus:That IS my life story!",
 "v:Tell me the story in three sentences! Tóm tắt là giữ xương sống, bỏ bớt lông vũ.",
+"s::Tell me the story in three sentences!",
 "v:Kể tóm tắt"
 ],
 "L06-12": [
@@ -6781,6 +6803,7 @@
 "s:pip:Who will write them?",
 "s:quill:You will!",
 "v:This is your big reading day. Con sẽ đọc một bài thông tin và một câu chuyện như các bạn bản ngữ!",
+"s::This is your big reading day.",
 "v:Kỳ thi trên thư viện bay"
 ],
 "L07-04": [
@@ -6814,6 +6837,7 @@
 "s:gus:Last, the bottom bread. That is my closing sentence.",
 "s:rex:Best paragraph I ever ate!",
 "v:A paragraph is like a sandwich! Miếng bánh trên là câu mở đầu, nhân là chi tiết, miếng bánh dưới là câu kết.",
+"s::A paragraph is like a sandwich!",
 "v:Đoạn văn"
 ],
 "L07-05": [
@@ -6853,6 +6877,7 @@
 "v:Rầm! Cả ngôi nhà đổ sụp.",
 "s:pip:Fine! This time, I plan first!",
 "v:Builders draw a plan before they build. Nhà văn cũng vậy: nghĩ trước, viết sau.",
+"s::Builders draw a plan before they build.",
 "v:Lập dàn ý trước khi viết"
 ],
 "L07-06": [
@@ -6895,6 +6920,7 @@
 "s:gus:Not THAT big a problem!",
 "s:pip:But the frog gave him cake, and they were friends. Now that is the end!",
 "v:Today you are a storyteller! Truyện có ba phần: mở đầu, giữa truyện có rắc rối, và kết thúc.",
+"s::Today you are a storyteller!",
 "v:Viết một câu chuyện"
 ],
 "L07-07": [
@@ -6941,6 +6967,7 @@
 "s:man:That is an opinion. But watch this!",
 "s:pip:Fact! It is a fact!",
 "v:Now you are the expert! Hôm nay con viết để người khác học được điều mới.",
+"s::Now you are the expert!",
 "v:Viết bài thông tin"
 ],
 "L07-08": [
@@ -6977,6 +7004,7 @@
 "s:pip:But it is a very good reason.",
 "s:girl:In my opinion, you need one of each!",
 "v:What do you think, and why? Ý kiến hay phải có lý do thật thuyết phục.",
+"s::What do you think, and why?",
 "v:Viết ý kiến có lý do"
 ],
 "L07-09": [
@@ -7014,6 +7042,7 @@
 "s:girl:And who left this boring word here?",
 "s:snail:A magnificent snail! That is me!",
 "v:Great writers never stop at the first draft! Sửa bài là làm cho ý rõ hơn, hay hơn.",
+"s::Great writers never stop at the first draft!",
 "v:Sửa cho bài hay hơn"
 ],
 "L07-10": [
@@ -7050,6 +7079,7 @@
 "s:meg:Rex, that is not a mistake.",
 "s:meg:But all right. For today only!",
 "v:Editors hunt for tiny mistakes. Đeo kính lúp vào, mình đi săn lỗi!",
+"s::Editors hunt for tiny mistakes.",
 "v:Soát lỗi"
 ],
 "L07-12": [
@@ -7123,6 +7153,7 @@
 "s:rex:And you can write about ME!",
 "s:gran:The end? No. It is only the beginning.",
 "v:This is the day you become an author! Hôm nay con tự viết trọn một bài, từ dàn ý đến bản cuối cùng.",
+"s::This is the day you become an author!",
 "v:Cuốn sách đầu tay của con"
 ]
 }
