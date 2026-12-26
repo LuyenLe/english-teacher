@@ -1,0 +1,316 @@
+@@ S01 | Nhà chuột Pip | Âm của từng chữ, ghép ba âm thành từ | house
+
+== L01-01 | First sounds: s, a, t, p | Âm s, a, t, p
+open: Chào con! Hôm nay các bạn chữ sẽ nói âm của mình. Ghép âm lại là con đọc được từ đầu tiên!
+- s=snake:snake a=ant:ant :
+- t=tiger:tiger p=pig:pig : at sat pat tap
++ fam | -at | s p
+sents: Pat sat. / Pat, tap!
+story: Tap, tap!
+room pat@50!sleep :: vi: Mèo Pat đang ngủ.
+pat ~tap :: Tap, tap.
+pat!shock :: Pat sat.
+pat@50>20 ~tap :: Tap, tap, tap.
+rat@85!hop pat!happy :: vi: À, hóa ra là chú chuột cống!
+ask:
+Pat là ai? | *#cat | #dog | #pig
+Pat nghe thấy tiếng gì? | *Tap, tap | Tiếng chuông | Tiếng mưa
+write: Pat sat. = Pat đã ngồi.
+test: sap ; tas
+film: Pat và cái vòi nước
+kitchen pat@30 potable-water@70,55 ~drip :: vi: Tí tách. Vòi nước nhỏ giọt.
+pat@30>58 ~tap :: pat: Tap, tap!
+droplet@70,40!pop pat!shock ~splash :: vi: Nước phun lên đầu Pat!
+pat!shake :: pat: Tap! Tap! Tap!
+-droplet pat!happy ~ding :: vi: Pat vặn chặt lại. Hết nước rồi!
+pat!sleep :: Pat sat.
+
+== L01-02 | More sounds: i, n, m, d | Âm i, n, m, d
+open: Hôm nay con sẽ đọc được tên của mình đấy! À quên, tên của chuột Pip!
+- i=lady-beetle:insect n=nose:nose : it in pin sit nap tin Pip
+- m=full-moon-face:moon d=dog:dog : map mat man mad dad dim
++ fam | -ap | m n t
+heart: a
+sents: Dad sat. / Pip sat in it. / Dad, tap it.
+story: Nap, Pip!
+room dad@25 pip@65 :: Dad sat. Pip sat.
+dad!happy :: dad: Nap, Pip.
+pip!shake :: Pip did a tap, tap.
+dad!mad ~tap :: dad: Pip! Nap!
+pip@65>78 world-map@84,45 :: Pip sat in a map.
+dad!sleep pip!happy ~snore :: Dad did nap!
+ask:
+Bố muốn Pip làm gì? | *Đi ngủ | Ăn cơm | Đi học
+Cuối cùng ai ngủ? | *Bố | Pip | Không ai
+Pip ngồi vào đâu? | *#world-map | #bed | #basket
+write: Dad did nap. = Bố đã ngủ thật.
+test: tip nit dip ; mip dat
+film: Tấm bản đồ kho báu
+room pip@30 world-map@45,55 :: vi: Pip tìm thấy một tấm bản đồ!
+pip!hop ~ding :: pip: A map!
+dad@110>70 :: dad: Tap it, Pip.
+W:tap@45,25!pop ~tap :: pip: Tap, tap, tap.
+wrapped-gift@50!pop -world-map ~boing :: vi: Bụp! Một chiếc hộp hiện ra.
+-wrapped-gift pushpin@50,55!pop pip!shock ~pop :: pip: A pin?
+dad!happy pip!dance ~cheer :: dad: Dad did it!
+
+== L01-03 | More sounds: g, o, c, k | Âm g, o, c, k
+open: Hôm nay mèo Pat và chuột Pip đi cắm trại. Con đi cùng nhé!
+- g=goat:goat o=octopus:octopus : got dog dig pig on mom top
+- c=cat:cat k=kite:kite : cat can cot kid cap kit
++ fam | -ot | g p c d
+heart: I the
+sents: I can dig. / The cat got on the cot. / Mom got a cap.
+story: The cot
+forest camping@75^1.6 mom@30 pip@50 :: Mom got a cot.
+pip@50>62 pip!hop :: Pip got on the cot.
+pat@110>74 :: Pat got on the cot.
+dog@110>86 ~stomp :: The dog got on the cot!
+pip!shock pat!shock dog!shake ~crash :: Pop! Pop! Pop!
+mom!happy pip!sad :: mom: Not a cot. A mat!
+ask:
+Mẹ mua cái gì? | *Một cái giường xếp | Một cái mũ | Một con chó
+Ai leo lên cuối cùng? | *#dog | #cat | #pig
+Vì sao giường kêu bốp? | *Nhiều bạn leo lên quá | Trời mưa | Mẹ gõ vào
+write: The cat got on. = Con mèo leo lên.
+test: cod mop gap ; kig gom
+film: Đào được gì thế?
+garden dog@30 hole@45,88 :: The dog can dig.
+dog!shake ~dig :: Dig, dig, dig!
+pip@110>70 :: pip: A cap?
+billed-cap@45,60!pop ~pop pip!hop :: It got a cap!
+dog!shake ~dig pat@110>85 :: Dig, dig!
+bone@45,60!pop dog!happy ~ding :: vi: Lần này là một khúc xương. Chó vui quá!
+billed-cap@45,60>70,42 pip!dance dog!dance ~cheer :: Pip got the cap. The dog got it!
+
+== M1 | Final sounds: map, mat, man, mad | Âm cuối nghe cho rõ
+open: Tiếng Anh nói rõ cả âm cuối. Nếu bỏ mất âm cuối, bạn sẽ hiểu nhầm đấy!
+- Âm cuối p, t, n, d
++ t | map | {map}. Con nghe âm cuối: {p}.
++ t | mat | {mat}. Âm cuối bây giờ là {t}.
++ t | mad | {mad}. Âm cuối là {d}.
++ hear | map mat mad man / cap cat can / tip tin tim
++ last | cap=p cat=t can=n dad=d mop=p
+- Đổi âm cuối, đổi nghĩa
++ swap | map mat man mad | cap cat can | dip did dig
++ hear | pin pig pit / dog dot don / mom mop
+heart: is
+sents: The cat is on the mat. / The map is on the cap. / Mom is not mad.
+story: Mat, map, man
+room dad@25 mom@75 :: vi: Bố ngậm bánh, nói không rõ âm cuối: Cho bố mượn cái ma...
+mom!hop world-map@60,55!pop :: mom: A map?
+dad!shake -world-map ~wrong :: dad: Not a map!
+mom!hop pushpin@60,55!pop :: mom: A pin?
+dad!mad -pushpin :: dad: Not a pin! A mat!
+mom!happy dad!happy cat@50 ~ding :: The cat is on the mat.
+ask:
+Bố muốn lấy gì? | *Tấm thảm | Bản đồ | Cái ghim
+Vì sao mẹ lấy nhầm? | *Bố không nói rõ âm cuối | Mẹ giận | Trời tối
+write: The cat is on the mat. = Con mèo ở trên tấm thảm.
+test: nod cog pod ; gat pid
+film: Cửa hàng nhầm lẫn
+shop pip@25 dad@75 :: vi: Pip đi mua đồ, nhưng quên nói âm cuối.
+pip!happy :: vi: Pip nói: Con mua một cái ca...
+cat@50!pop dad!happy ~meow :: dad: A cat!
+pip!shake ~wrong -cat :: pip: Not a cat!
+can@50!pop ~pop canned-food@50 -can :: dad: A can!
+pip!mad -canned-food :: pip: A cap! Cap! Cap!
+billed-cap@50,55!pop pip!dance ~cheer :: vi: Nói rõ âm cuối, mua đúng ngay!
+
+== L01-04 | More sounds: e, u, r, h | Âm e, u, r, h
+open: Hôm nay có bạn mới: thỏ Meg và ếch Gus. Con chào các bạn nhé!
+- e=egg:egg u=umbrella:umbrella : get ten pen men net cup up nut mug Meg
+- r=rabbit:rabbit h=house:house : red run hat hot hen hug hit rug
++ fam | -un | r s
+heart: to egg
+sents: Meg can run. / The hen sat on the egg. / Gus got a red hat.
+story: The red hat
+park meg@25 top-hat@45 :: Meg got a red hat.
+top-hat@45>80,20 ~whoosh meg!shock :: The hat is up, up, up!
+meg@25>60 gus@110>85 :: Meg ran. Gus ran.
+hen@70 top-hat@80,20>70,45 :: The hat hit a hen!
+hen!happy meg!shock :: The hen sat in the hat.
+egg@70,70!pop ~pop meg!happy gus!hop :: An egg! An egg in the hat!
+ask:
+Mũ của Meg màu gì? | *Đỏ | Xanh | Vàng
+Mũ rơi trúng ai? | *#chicken | #frog | #cat
+Trong mũ có gì? | *#egg | #red-apple | #mouse
+write: The hen sat in the hat. = Gà mái ngồi trong mũ.
+test: hum rot nun ; het rud
+film: Cuộc đua ra tổ trứng
+farm meg@15 gus@15 hen@85 :: vi: Ai chạy tới chỗ gà mái trước nào?
+meg@15>50 gus@15>40 ~run :: Run, Meg, run! Run, Gus, run!
+meg@50>45 meg!sleep ~snore :: vi: Meg mệt quá, ngủ một giấc.
+gus@40>70 gus!hop ~boing :: Hop, Gus, hop!
+hen!mad ~cluck gus!shock :: vi: Gà mái không cho ai lấy trứng đâu nhé!
+gus@70>45 meg!shock ~run :: Run! Run! Run!
+meg!dance gus!dance ~cheer :: gus: Run, run, run!
+
+== M2 | Short vowels: pan, pen, pin, pun | Nguyên âm ngắn dễ lẫn
+open: Năm nguyên âm nghe rất giống nhau. Hôm nay mình làm thám tử tai thính nhé!
+- a và e
++ t | pan | {pan}. Miệng mở rộng: {a}.
++ t | pen | {pen}. Miệng mở vừa: {e}.
++ hear | pan pen / man men / tan ten / pat pet
++ sort | Nghe rồi thả vào đúng giỏ. | a: pan man cat hat | e: pen men net ten
+- i, o, u
++ t | pin | {pin}. Miệng hơi cười: {i}.
++ t | hot | {hot}. Miệng tròn, mở to: {o}.
++ t | hut | {hut}. Miệng thả lỏng: {u}.
++ hear | pin pen pan / hot hut hat / cup cap cop / dig dog dug
++ swap | pan pen pin pun | hat hot hut hit | cat cot cut
++ sort | Từ nào có âm i, từ nào có âm u? | i: pin sit dig hit | u: cup run mug hut
+sents: The pen is in the pan. / The hen hit the pot. / Ten men sat in a hut.
+story: Get the pen!
+kitchen dad@30 cooking@70 :: Dad got a pan.
+pip@110>55 :: dad: Pip! Get the pen!
+pip!hop :: pip: The pan?
+dad!shake ~wrong :: dad: The pen! P, e, n!
+hen@110>85 pip!shock :: pip: The hen?
+dad!mad ~crash :: dad: Not the hen! The pen!
+pen@55,50!pop pip!happy dad!happy ~cheer :: Pip got the pen.
+ask:
+Bố cần cái gì? | *#pen | #cooking | #chicken
+Pip nghe nhầm thành những gì? | *Cái chảo và con gà | Cái mũ và quả trứng | Con chó
+write: The pen is in the pan. = Cây bút ở trong cái chảo.
+test: peg mod tug rim ; hig ped
+film: Thám tử tai thính
+city pip@25 meg@70 :: vi: Có người nhờ thám tử Pip tìm một món đồ.
+meg!sad :: meg: I can not get to the... hut!
+top-hat@50,55!pop pip!happy :: pip: The hat?
+meg!shake -top-hat ~wrong :: meg: The hut!
+fire@50,60!pop pip!shock :: pip: Hot?
+meg!mad -fire ~wrong :: meg: Hut! H, u, t!
+hut@50!pop ~ding pip!hop :: pip: The hut!
+meg!dance pip!dance ~cheer :: vi: Tai thính thật! Tìm đúng rồi.
+
+== L01-05 | More sounds: b, f, l, j | Âm b, f, l, j
+open: Hôm nay nhà Pip đi xe buýt ra chợ. Con lên xe nào!
+- b=bear:bear f=fish:fish : bus bed big bat bag fan fun fit
+- l=lion:lion j=jar:jam : leg lip log lot jam jog jet job
++ fam | -ig | b p d f
+heart: no go and
+sents: The bus is big. / The jam is in the jug. / Go, Gus, go!
+story: The big red bus
+city bus@30^2 :: The big red bus is in the sun.
+pip@110>60 pat@110>75 :: Pip got on. Pat got on.
+gus@110>85 fish@92,50 :: Gus got on. Gus had a big bag.
+pat!shock ~sniff :: pat: Can I get in the bag?
+fish@92,50>75,30!hop gus!shock :: No, Pat, no! Not in the bag!
+bus!shake fish@75,30>10,60 ~splash fish!hop :: It is in a jug!
+gus!happy bus@30>60 ~honk :: Go, bus, go!
+ask:
+Xe buýt màu gì? | *Đỏ | Xanh | Tím
+Ai muốn chui vào túi cá? | *#cat | #frog | #dog
+Cuối cùng con cá ở đâu? | *Trong cái bình | Trong bụng mèo | Dưới biển
+write: Pat got on the big bus. = Pat lên chiếc xe buýt to.
+test: lap bid jut fig ; lob jid
+film: Bánh mì và mứt
+kitchen dad@30 jar@60,58 bread@75,58 :: Dad got a lot. Jam! A bun!
+bee@110,30>62,35!fly ~buzz :: vi: Ong bay vào. Ong cũng thích mứt!
+dad!shock :: dad: No, bug, no!
+dad@30>45 jar@60,58>45,20 ~crash :: vi: Ối! Hũ mứt bay lên trời.
+pip@110>45 jar@45,20>45,45 dad!shock ~plop :: vi: Rơi trúng đầu Pip!
+pip!happy ~yum :: pip: Jam! Jam! Jam!
+dad!dance pip!dance bee!dance ~cheer :: vi: Pip thành chuột mứt rồi!
+
+== L01-06 | More sounds: v, w, y, z, x | Âm v, w, y, z, x
+open: Hôm nay có chú chó Rex rất to và rất vui. Con sẵn sàng chưa?
+- v=violin:violin w=spider-web:web : van vet wet win wig web
+- y=yarn:yarn z=zebra:zebra : yes yam yak zip zap
+- x=wrapped-gift:box : box fox six mix fix wax Rex
++ fam | -ix | f m s
+heart: he we me be
+sents: Rex is wet. / We can fix the van. / He had a yam.
+story: Rex at the vet
+city rex@30 :: Rex is a big dog. He is sad.
+delivery-truck@75^1.6 mom@55 :: Mom got him in the van.
+school health-worker@70 rex@35 :: The vet sat Rex on a mat.
+rex!shake health-worker!hop :: The vet can tap, tap, tap.
+wrapped-gift@50!pop ~pop :: The vet had a box.
+bone@50,55!pop -wrapped-gift rex!happy ~bark :: Yes! A big bun for Rex!
+ask:
+Rex là con gì? | *#dog | #fox | #cat
+Mẹ chở Rex đi bằng gì? | *#delivery-truck | #bus | #bicycle
+Bác sĩ có gì trong hộp? | *Đồ ăn cho Rex | Một cái mũ | Một con cáo
+write: We can fix the van. = Chúng mình sửa được xe.
+test: wed vex zag yap ; wux yob
+film: Con cáo trong hộp
+forest wrapped-gift@50^1.5 pip@25 meg@75 :: vi: Một chiếc hộp nằm giữa rừng.
+wrapped-gift!shake ~rattle pip!shock :: pip: Is it a yak?
+wrapped-gift!shake ~rattle meg!hop :: meg: Is it a dog?
+rex@110>88 rex!hop ~bark :: vi: Rex ngửi ngửi rồi vẫy đuôi.
+-wrapped-gift fox@50!pop ~boing :: It is a fox!
+fox!sad :: vi: Cáo con kẹt trong hộp từ sáng.
+pip!happy meg!happy :: pip: We can get him a bun!
+hamburger@50,50!pop fox!dance rex!dance ~cheer :: Yes! Yum, yum, yum!
+
+== L01-07 | s can say /z/; reading a story | s cũng nói z; đọc câu và truyện
+open: Bạn chữ s có hai giọng. Khi thì xì như rắn, khi thì rung như ong. Con nghe nhé!
+- s=honeybee:z : is his has dogs pens bugs
++ t | cats | {cats}. Chữ s ở cuối nói {s}.
++ t | dogs | {dogs}. Chữ s ở cuối nói {z}, rung cổ họng.
++ sort | Chữ s cuối từ nói s hay z? | s: cats cups hats maps | z: dogs pens bugs legs
+- Một và nhiều
++ t | #dog | Một con chó: {dog}.
++ t | #dog #dog #dog | Nhiều con chó: {dogs}. Thêm chữ s.
++ quiz | en:six cats | *#cat #cat #cat #cat #cat #cat | #cat | #dog #dog
++ quiz | en:a big bug | *#lady-beetle | #lady-beetle #lady-beetle #lady-beetle | #cat #cat
++ cloze | Six {pigs/pig} sat in the mud. / A {hen/hens} sat on it.
+heart: was his has of
+sents: The dogs run in the sun. / Pip has six pens. / His cap was wet.
+story: Bugs in the tub
+room bathtub@50^1.6 dad@20 :: Dad was hot. Dad has a tub.
+lady-beetle@45,50!pop dad!shock :: Is it a bug in the tub?
+lady-beetle@45,50 beetle@55,50!pop honeybee@62,45!pop ~pop :: Six bugs sat in the tub!
+dad!mad ~stomp :: dad: Bugs! Get up! Get up!
+pip@110>80 :: Pip has a big cup.
+lady-beetle!fly beetle!fly honeybee!fly ~buzz :: The bugs sat in his cup.
+-lady-beetle -beetle -honeybee pip@80>120 dad!happy ~splash :: Dad was in the tub. It was fun!
+ask:
+Bố muốn làm gì? | *Tắm | Ngủ | Ăn
+Có mấy con bọ trong bồn? | *Sáu | Hai | Mười
+Pip dùng gì để đưa bọ đi? | *Cái cốc | Cái mũ | Cái lưới
+write: The bugs sat in his cup. = Mấy con bọ ngồi trong cốc của bạn ấy.
+test: hums beds nets rods ; zabs lops
+film: Đếm vịt
+pond mom@20 duck@50!pop :: vi: Mẹ đếm vịt trên hồ. Một con.
+baby-chick@60!pop baby-chick!hop ~pop :: vi: Hai con!
+gus@85!hop ~ribbit :: mom: Is it Gus?
+gus!shake :: gus: I am Gus!
+mom!shock :: mom: Gus is wet!
+duck!dance gus!dance baby-chick!dance ~cheer :: vi: Hôm nay Gus được làm vịt một ngày.
+
+== L01-08 | Stage 01 check | Bữa tiệc nhà Pip
+open: Hôm nay nhà Pip mở tiệc. Con đã đọc được rất nhiều từ rồi, mình khoe nhé!
+- Ôn âm và từ
++ blend | map pen fox jug van zip yes hug bed lot
++ hear | bed bad bid / fan van pan / lip rip dip
++ fam | -en | t p h m
+- Viết và ghép câu
++ spell | jam web red box cup
++ order | The fox is in the box. / Mom has a big red hat.
++ cloze | The cat sat on the {mat/map/man}. / Dad can {fix/six/box} the bus.
+sents: Rex has a bun and Gus has jam. / We had fun in the sun.
+story: The big mix
+kitchen mom@25 pip@50 :: Mom has a big pan. We can mix!
+egg@60,55!pop ~pop :: Pip got an egg. Mix, mix, mix!
+gus@110>75 jar@70,55!pop :: Gus got jam. Mix, mix, mix!
+rex@110>90 ~bark :: Rex has a hot dog. No, Rex! Not in the pan!
+pip!hop ~plop mom!shock :: No, no, no! The hot dog is in the mix.
+birthday-cake@50,50!pop ~ding mom!happy :: It is hot. It is big. Is it bad?
+pip!happy gus!dance rex!dance mom!dance ~cheer :: Yum! We get six cups of it!
+ask:
+Mẹ và các bạn làm gì? | *Trộn bột làm bánh | Rửa bát | Đi chợ
+Ai làm rơi xúc xích vào chảo? | *Rex | Gus | Mẹ
+Bánh có ngon không? | *Ngon, ai cũng ăn | Dở, đổ đi | Cháy mất
+write: Mom has a big pan. = Mẹ có một cái chảo to.
+test: hem cob rig nab wag jot ; fep vun kib
+film: Đêm nhạc nhà Pip
+stage pip@30 meg@50 gus@70 :: vi: Cả nhóm lập ban nhạc!
+drum@30,60 pip!hop ~drum :: pip: Tap, tap, tap!
+guitar@50,60 meg!hop ~music :: meg: Zip, zap, zip!
+gus!hop ~ribbit :: gus: Hum, hum, hum!
+rex@110>88 rex!hop ~bark :: rex: Yap, yap, yap!
+dad@12 dad!mad :: dad: Is it a big, big bug?
+dad!happy dad!dance pip!dance meg!dance gus!dance rex!dance ~cheer :: dad: No! It is fun!

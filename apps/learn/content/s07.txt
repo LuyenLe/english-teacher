@@ -1,0 +1,175 @@
+@@ S07 | Xưởng làm sách của con | Tự viết: câu chuyện, bài thông tin, ý kiến | market
+
+== L07-04 | The paragraph | Đoạn văn
+open: A paragraph is like a sandwich! Miếng bánh trên là câu mở đầu, nhân là chi tiết, miếng bánh dưới là câu kết.
+- Đoạn văn như bánh kẹp
++ t | #sandwich | Đoạn văn có ba phần: câu chủ đề, các câu chi tiết, và câu kết.
++ t | My dog is the best pet. | Câu chủ đề: cho biết đoạn văn nói về điều gì.
++ t | He wakes me up every day. He plays ball with me. He keeps my feet warm. | Các câu chi tiết: giải thích, thêm ví dụ.
++ t | I would not swap him for any pet in the world. | Câu kết: nói lại ý chính theo cách khác.
++ seq | Winter is my favorite season. / I can slide down the hill on my sled. / Mom makes hot chocolate after we play. / That is why I wish winter would never end.
++ quiz | en:Which is the best topic sentence? | *Frogs are amazing animals. | It was green. | Then it jumped.
++ quiz | en:Topic: My room is cozy. Which detail does NOT fit? | *Fish live in water. | I have a soft bed. | A warm lamp glows at night.
+- Con viết đoạn văn
++ compose | Write a paragraph about your favorite animal: one topic sentence, three details, one closing sentence. | #dog #cat #dolphin | Dolphins are my favorite animals. They are very smart and can learn tricks. They talk to each other with clicks. They also help their friends when they are hurt. I hope I can swim with a dolphin one day. | My favorite animal is | cap,end,space,para | 35
+film: Đoạn văn kẹp thịt
+kitchen gus@25 bread@60,75 :: gus: I am making a paragraph. First, the top bread. That is my topic!
+sandwich@60,60!pop gus!hop ~pop :: gus: Next, the filling. One detail, two details, three details!
+socks@80,60!pop pat@85 pat!hop :: pat: Can I add my socks?
+gus!shock -socks ~wrong :: gus: No! Socks do not fit the topic!
+gus!happy ~ding :: gus: Last, the bottom bread. That is my closing sentence.
+rex@110>70 -sandwich ~crunch rex!happy gus!shock rex!dance ~cheer :: rex: Best paragraph I ever ate!
+
+== L07-05 | Planning | Lập dàn ý trước khi viết
+open: Builders draw a plan before they build. Nhà văn cũng vậy: nghĩ trước, viết sau.
+- Vẽ bản đồ ý tưởng
++ t | #spider-web | Viết chủ đề ở giữa. Vẽ các nhánh ra xung quanh, mỗi nhánh một ý.
++ t | beach: sand, waves, crab, ice cream | Ví dụ chủ đề là {the beach}. Các nhánh: {sand}, {waves}, {crab}, {ice cream}.
++ t | 1 sand 2 waves 3 crab 4 ice cream | Rồi đánh số xem ý nào viết trước, ý nào viết sau.
++ quiz | en:Your topic is a trip to the zoo. Which idea does NOT belong? | *how to bake bread | the tall giraffe | the noisy monkeys
++ quiz | en:What do you do first? | *think and plan | check the spelling | draw the cover
++ seq | Think of a topic. / Write down ideas. / Put the ideas in order. / Start to write.
+- Con lập dàn ý rồi viết
++ plan | Plan a paragraph about a place you love. | Topic: Where is it? | Detail 1: What can you see? | Detail 2: What can you hear or smell? | Detail 3: What do you do there? | Ending: How do you feel?
++ compose | Now use your plan. Write your paragraph. | #beach-with-umbrella #house-with-garden | My favorite place is the beach. I can see blue waves and tiny crabs. I can hear the birds and smell the salty air. I like to build castles in the sand with my sister. The beach always makes me feel calm. | My favorite place is | cap,end,space,para | 35
+film: Ngôi nhà không bản vẽ
+hill pip@20 house@65^1.5 :: pip: I built a house! I did not need a plan.
+house!shake pat@40 pat!shock ~rattle :: pat: Pip, where is the door?
+pip!shock ~hmm :: pip: Oh. I forgot the door.
+house!shake :: pat: And why is the bathtub on the roof?
+bathtub@65,25!pop ~crash house!shake pip!sad :: vi: Rầm! Cả ngôi nhà đổ sụp.
+scroll@30,45!pop house@65^1.7!pop pip!happy pip!dance pat!dance ~cheer :: pip: Fine! This time, I plan first!
+
+== L07-06 | Writing a narrative | Viết một câu chuyện
+open: Today you are a storyteller! Truyện có ba phần: mở đầu, giữa truyện có rắc rối, và kết thúc.
+- Ba phần của truyện
++ t | Beginning | Mở đầu: giới thiệu nhân vật và nơi chốn. {Once, a tiny snail lived under a leaf.}
++ t | Middle | Giữa truyện: có rắc rối. {One day, the leaf blew away!}
++ t | End | Kết thúc: rắc rối được giải quyết. {A bird carried the snail to a bigger leaf.}
++ t | "Help!" cried the snail. | Lời nói nằm trong dấu ngoặc kép.
++ seq | Once, a tiny snail lived under a leaf. / One day, a strong wind blew the leaf away. / "Help!" cried the snail. / A kind bird carried him to a bigger leaf. / They were friends from that day on.
++ quiz | en:Which is the best beginning? | *Long ago, in a deep forest, lived a brave mouse. | They were happy. | Then it fell down.
++ quiz | en:Which sentence shows a problem? | *The bridge broke with a loud crack. | It was a sunny day. | They all went home.
++ quiz | en:Which one is written correctly? | *"Come here!" said Pip. | Come here said Pip. | "Come here said Pip.
+- Con viết truyện
++ plan | Plan your story. | Who is in it? | Where and when? | What is the problem? | What happens next? | How does it end?
++ compose | Write your story. Include a problem, and words that someone says. | #mouse-face #castle #dragon #key | Once, a mouse called Dot lived in a castle. One night, she heard someone crying. It was a dragon! "I lost my key," he said. Dot crept into a tiny hole and found it. "Thank you!" said the dragon. After that, he gave her rides over the hills every night. | Once, | cap,end,space,quote | 50
+film: Câu chuyện không có rắc rối
+library quill@20 pip@50 :: pip: Once, there was a frog. He was happy. The end!
+quill!shake ~hmm :: quill: But what happened, Pip? A story needs a problem.
+gus@80 gus!hop :: gus: I am the frog! Give me a problem!
+dragon@110>95 dragon!hop ~roar gus!shock :: pip: One day, a hungry dragon came!
+gus!shock gus!hop :: gus: Not THAT big a problem!
+birthday-cake@88,60!pop dragon!happy gus!dance dragon!dance pip!dance quill!dance ~cheer :: pip: But the frog gave him cake, and they were friends. Now that is the end!
+
+== L07-07 | Writing information | Viết bài thông tin
+open: Now you are the expert! Hôm nay con viết để người khác học được điều mới.
+- Sự thật và ý kiến
++ t | Ants have six legs. | Sự thật: kiểm tra được, đúng với mọi người.
++ t | Ants are cute. | Ý kiến: mỗi người nghĩ một khác. Bài thông tin dùng sự thật.
++ sort | Sự thật hay ý kiến? | fact: Fish_live_in_water The_sun_is_hot A_week_has_seven_days | opinion: Fish_are_boring Blue_is_the_best Soup_is_yummy
++ t | also, for example, because | Từ nối giúp bài mạch lạc: {also}, {for example}, {because}.
++ cloze | Penguins cannot fly, {but/for} they swim very well. / They {also/because} have thick feathers to keep warm.
++ seq | Penguins are birds that live in cold places. / They cannot fly, but they are fast swimmers. / They also huddle together to keep warm. / Penguins are perfectly made for the ice.
+- Con viết bài thông tin
++ read | Penguins | # What are penguins? // Penguins are birds, but they cannot fly. They use their wings to swim. // # How do they stay warm? // They have thick feathers and a layer of fat. They also stand close together in a big group. // # What do they eat? // Penguins dive to catch fish. Some can stay under water for twenty minutes! | penguin
++ plan | Choose something you know a lot about. | Topic | Fact 1 | Fact 2 | Fact 3 | A closing sentence
++ compose | Write your information text. Use at least three facts and one linking word. | #penguin #bicycle #rice-ball | Bikes are a great way to travel. They have two wheels and do not need gas. Riding a bike also makes your legs and heart strong. You should always wear a helmet, because it protects your head. Bikes are good for you and good for the planet. | | cap,end,space,para | 45
+film: Chim cánh cụt nói thật
+snow penguin@35 microphone@50,55 :: man: Hello. I am a penguin. Ask me anything!
+pip@80 pip!hop :: pip: Is it true that you can fly?
+penguin!shake :: man: No, I cannot fly. That is a fact.
+pip :: pip: Is it true that you are the best dancer on the ice?
+penguin!happy penguin!hop ~music :: man: That is an opinion. But watch this!
+penguin!dance pip!dance ~cheer :: pip: Fact! It is a fact!
+
+== L07-08 | Writing an opinion | Viết ý kiến có lý do
+open: What do you think, and why? Ý kiến hay phải có lý do thật thuyết phục.
+- Ý kiến và lý do
++ t | I think every school should have a garden. | Ý kiến: {I think}, {I believe}, {In my opinion}.
++ t | First, children can learn how plants grow. | Lý do thứ nhất, kèm ví dụ.
++ t | Also, fresh food is good for us. | Lý do thứ hai.
++ t | That is why every school needs a garden. | Câu kết: nhắc lại ý kiến.
++ quiz | en:I think dogs are great pets. Which is the best reason? | *They love you and keep you safe. | I saw a cat. | Dogs is a word.
++ quiz | en:Which sentence is an opinion? | *Summer is the best season. | Summer comes after spring. | July is in summer.
++ seq | I think kids should read every day. / First, reading helps you learn new words. / Also, books take you to places you have never been. / That is why ten minutes a day is worth it.
+- Con viết ý kiến
++ plan | Should kids have a pet? What do you think? | My opinion | Reason 1 | An example | Reason 2 | My closing sentence
++ compose | Write your opinion. Give two reasons. | #dog #cat #hamster | I think every kid should have a pet. First, a pet teaches you to care for someone. For example, I feed my cat every morning before school. Also, a pet can cheer you up on a bad day. That is why a pet is the best friend a kid can have. | I think | cap,end,space,para | 45
+film: Mèo hay chó
+park cat@25 dog@75 pip@50 :: pip: Who makes the best pet? Tell me why!
+cat!hop :: girl: Cats do! First, we are clean. Also, we are quiet.
+dog!hop ~bark :: rex: Dogs do! First, we love you. Also, we love you. And we love you!
+cat!mad :: girl: That is the same reason three times!
+dog!sad pip!happy ~hmm :: pip: But it is a very good reason.
+cat!happy dog!happy cat!dance dog!dance pip!dance ~cheer :: girl: In my opinion, you need one of each!
+
+== L07-09 | Revising | Sửa cho bài hay hơn
+open: Great writers never stop at the first draft! Sửa bài là làm cho ý rõ hơn, hay hơn.
+- Bốn cách sửa
++ t | Add, Cut, Move, Swap | Thêm chi tiết. Cắt câu thừa. Đổi chỗ câu. Thay từ hay hơn.
++ t | The dog went home. | Bản đầu: đúng, nhưng chưa sinh động.
++ t | The muddy dog raced home. | Thay {went} bằng {raced}, thêm {muddy}. Con thấy hình ảnh chưa?
++ quiz | en:Which sentence is stronger? | *The wind howled all night. | The wind was there. | It was wind.
++ quiz | en:Which word is stronger than big? | *enormous | nice | okay
++ quiz | en:My cat is funny. She chases her tail. My bike is red. She sleeps in a hat. Which one should you cut? | *My bike is red. | My cat is funny. | She sleeps in a hat.
++ fixit | The boy went up the hill. = The tired boy climbed up the steep hill. / I ate a good cake. = I ate a warm, sticky chocolate cake.
+- Con sửa bài
++ compose | Make this better: It was a nice day. We went to the park. It was good. Then we went home. | #sun-with-face #kite #ice-cream | It was a bright, windy day. We raced to the park with our new kite. It soared over the trees and almost touched the clouds! When the sky turned pink, we strolled home with sticky ice cream on our hands. | It was a | cap,end,space | 35
+film: Phù thủy đổi chữ
+castle witch@25 W:walked@65,40!pop :: girl: This word is so sleepy. Let me swap it!
+-W:walked W:zoomed@65,40!pop ~magic snail@50>90 snail!shock ~whoosh :: The snail zoomed home!
+snail@90>20 snail!spin :: snail: Aaah! Change it back! I am a snail!
+W:zoomed!shake -W:zoomed W:crept@65,40!pop ~magic snail!happy :: The snail crept home. Ah, much better.
+witch!hop W:nice@30,20!pop :: girl: And who left this boring word here?
+-W:nice W:magnificent@50,20^1.2!pop witch!dance snail!dance ~cheer :: snail: A magnificent snail! That is me!
+
+== L07-10 | Editing | Soát lỗi
+open: Editors hunt for tiny mistakes. Đeo kính lúp vào, mình đi săn lỗi!
+- Danh sách soát lỗi
++ t | C O P S | {Capitals}: chữ hoa. {Order}: đủ từ, đúng thứ tự. {Punctuation}: dấu câu. {Spelling}: chính tả.
++ fixit | my dog like to swim = My dog likes to swim. / where is pip going. = Where is Pip going? / we seen too bears at the zoo = We saw two bears at the zoo.
++ fixit | come here said mom = "Come here!" said Mom. / their going to there house = They're going to their house. / i cant find my gloves = I can't find my gloves.
++ quiz | en:Which one is correct? | *She has three boxes. | She have three boxs. | she has three boxes
++ quiz | en:Which one is correct? | *The children were playing. | The childs was playing. | The children was playing
++ cloze | Yesterday we {went/go} to the lake. / There {were/was} six ducks. / Mom {bought/buyed} us ice cream.
+- Con soát bài
++ compose | Fix every mistake: last week me and dad goed to the see. we seen a crab it was funy | #crab #water-wave | Last week, Dad and I went to the sea. We saw a crab. It was funny! | Last week, | cap,end,space | 14
+film: Đi săn lỗi chính tả
+library meg@25 magnifying-glass-tilted-left@35,50 W:becuase@65,40!pop :: meg: Shh. I see a wild mistake. It is hiding in this word.
+W:becuase!shake ~hmm :: meg: The u is in the wrong place. Come out, little u!
+-W:becuase W:because@65,40!pop ~ding meg!happy :: Because!
+rex@110>80 rex!hop :: rex: I found one too! It says dog. It should say KING.
+meg!shake :: meg: Rex, that is not a mistake.
+crown@80,30!pop rex!dance meg!dance ~cheer :: meg: But all right. For today only!
+
+== L07-12 | Independent writing capstone | Cuốn sách đầu tay của con
+open: This is the day you become an author! Hôm nay con tự viết trọn một bài, từ dàn ý đến bản cuối cùng.
+- Chọn đề và lập dàn ý
++ t | Plan, Draft, Revise, Edit, Share | Năm bước của nhà văn: lập dàn ý, viết nháp, sửa ý, soát lỗi, rồi chia sẻ.
++ read | The Night the Library Flew | On my eighth birthday, I found a small gold key inside a book. It was warm, and it hummed like a bee. // That night, I crept to the library and turned the key in the old clock. The floor began to shake. The windows rattled. Then the whole library rose into the sky! // "Hold on!" cried a voice. It was Mr. Reed, the librarian, in his pajamas. "She only flies for someone who loves stories." // We sailed over the sleeping town and past the moon. I read aloud, and with every page we flew a little higher. When I yawned, the library floated down as softly as a leaf. // I still have the key. I am saving it for you. | key
++ quiz | en:What made the library fly? | *the gold key | a storm | a bird
++ quiz | en:What does Mr. Reed mean by: She only flies for someone who loves stories? | *The library flies when a reader is there. | He is a pilot. | The clock is broken.
++ quiz | en:Which words tell you the library came down gently? | *as softly as a leaf | the floor began to shake | the windows rattled
++ plan | Choose: a story, an information text, or an opinion. | What will you write? | Beginning | Middle 1 | Middle 2 | Middle 3 | Ending
+- Viết nháp và sửa
++ compose | Write your own piece. Take your time. Then revise and edit it. | #books #pencil #glowing-star | My grandmother has a garden on her roof. When I was little, I thought it was a jungle. There were tomatoes as big as my hand and beans that climbed up to the clouds. One summer, a storm broke all the pots. Grandma did not cry. "Roots remember," she said, and she handed me a shovel. We planted everything again, one seed at a time. Now I have a small pot by my own window. When it rains, I smile, because I know that roots remember. | | cap,end,space,para | 70
+story: The author at the end of the road
+street gran@20 books@75,65 :: There was once a shop that sold only empty books.
+boy@50 boy!shock :: boy: Who would buy a book with nothing in it?
+gran!happy :: gran: People who have something to say.
+boy pencil@60,50!pop :: The boy turned the smooth, white pages. He thought about his dog, and the storm, and the day he learned to read.
+boy!happy glowing-star@50,25!pop ~magic :: He bought the smallest book. On the first page he wrote his own name, and under it, one word: by.
+night boy@50 full-moon-face@80,15 fireworks@20,20!pop boy!dance ~cheer :: And that is how every book in the world begins.
+ask:
+en:What did the shop sell? | *empty books | pencils | dogs
+en:Why would someone buy an empty book? | *to write their own story | to sell it | to draw a map
+en:What did he write first? | *his name | a map | a poem
+en:What does the last line mean? | *Every book starts with a person who dares to write. | Books are cheap. | The shop was closed.
+film: Lễ tốt nghiệp
+stage pip@12 pat@28 meg@44 gus@60 rex@76 quill@90 :: quill: Dear reader, dear writer, this party is for you!
+pip!hop :: pip: When we first met, you learned the sound of s.
+meg!hop :: meg: Then you read your first word. Then your first story.
+gus!hop :: gus: Now you can read about bees, and kings, and kites!
+rex!hop ~bark :: rex: And you can write about ME!
+trophy@50,35^1.5!pop fireworks@20,15!pop fireworks@80,15!pop pip!dance pat!dance meg!dance gus!dance rex!dance quill!dance ~cheer :: gran: The end? No. It is only the beginning.

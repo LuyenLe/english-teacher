@@ -1,0 +1,439 @@
+@@ S04 | Thành phố những âm mới | Âm r, âm trượt và từ hai nhịp | city
+
+== L04-01 | ar and or | ar và or
+open: Bạn r thích đứng sau nguyên âm và làm nguyên âm đổi giọng. Mình vào thành phố nghe thử nhé!
+- ar=automobile:car : car star park farm dark shark barn start
+- or=ear-of-corn:corn ore=convenience-store:store : corn fork horse storm short store more sport
++ hear | cat cart / pot port / star store / spot sport
++ sort | ar hay or? | ar: car farm shark park | or: corn fork storm short
++ spell | car park corn short
+heart: work saw
+sents: The car is parked by the barn. / A storm hit the farm. / I need a fork for the corn.
+story: The shark in the park
+park pip@20 deciduous-tree@85^1.6 :: It was dark in the park. Pip had to go home.
+shark@60,82!pop pip!shock ~hmm :: He saw a sharp fin in the grass. A shark!
+pip!hop :: pip: Help! A shark! A shark in the park!
+rex@110>80 rex!hop ~bark :: Rex ran up. He barked and barked at the fin.
+shark!shake ~rattle :: The fin did not start to swim. It did not bite.
+gus@60,70!pop -shark kite@60,40!pop pip!shock :: gus: Stop it, Rex! That's my new shark kite!
+pip!happy gus!dance rex!dance ~cheer :: They all went to the store for corn.
+ask:
+en:Where was Pip? | *in the park | at the store | in the sea
+en:What did he see in the grass? | *a sharp fin | a fork | a star
+en:What was it? | *a kite | a shark | a car
+write: The car is in the dark park. = Chiếc xe ở trong công viên tối.
+test: harp torch scarf thorn ; darp vorn
+film: Bãi đỗ xe của bò
+farm cow@30 automobile@110>70 ~honk :: man: Good! I can park my car in the barn.
+cow!shake ~moo :: cow: No car in my barn!
+automobile!hop :: man: Just for a short time? I have corn!
+ear-of-corn@50,60!pop cow!happy :: cow: Corn? More corn, please!
+cow!dance ~crunch :: vi: Bò ăn hết bắp, rồi leo lên xe ngồi.
+automobile@70>30 cow@30>30,45 ~honk cow!happy :: cow: Start the car! Let's go to the store for more!
+ear-of-corn!dance cow!dance ~cheer :: man: This cow is a star!
+
+== L04-02 | er, ir, ur | er, ir, ur
+open: Ba cách viết, nhưng chỉ một âm. Con cong lưỡi lại và nói cùng mình nhé.
+- er=potted-plant:fern ir=bird:bird : her fern herd term bird girl shirt first
+- ur=health-worker:nurse : turn burn hurt surf nurse church curl fur
++ hear | bun burn / bed bird / hut hurt / shut shirt
++ sort | Cách viết nào? | er: her fern herd term | ir: bird girl shirt first | ur: burn turn hurt surf
++ spell | her girl bird turn
+heart: word world were purple
+sents: The girl has a purple shirt. / Her cat has soft fur. / The bird is first in line.
+story: The girl and the bird
+street girl@25 bird@70,82 bird!sad :: A girl saw a bird in the dirt. It was hurt.
+girl@25>55 :: She put the bird in her purple shirt and ran to the nurse.
+hospital@85^1.6!pop health-worker@72 health-worker!hop :: The nurse gave the bird a drink. Then she fixed its wing.
+bird!happy bird@70,82>55,50 ~chirp :: girl: Will it surf the wind again?
+health-worker!happy :: girl: She says yes!
+bird@55,50>30,20!fly girl!dance health-worker!dance ~cheer :: On the third day, the bird turned, chirped, and flew off.
+ask:
+en:Where did the girl see the bird? | *in the dirt | in church | in a nest
+en:Who fixed the wing? | *the nurse | the girl | the king
+en:When did the bird fly off? | *on the third day | at night | on the first day
+write: The girl has a purple shirt. = Bạn gái có chiếc áo tím.
+test: stir twirl clerk birch ; blirt murb
+film: Tiệm giặt áo
+shop pat@25 shirt@60,50 :: pat: This is my first purple shirt!
+shirt!shake ~splash :: pat: Turn, turn, turn! Get rid of the dirt!
+shirt@60,50^1>60,50^0.4 ~magic pat!shock :: pat: Oh no! It's short! It's too small for me!
+bird@110,30>75,30!fly bird!hop ~chirp :: vi: Chim nhỏ bay tới, mặc thử. Vừa như in!
+pat!happy bird!dance pat!dance ~cheer :: pat: It's your shirt, Bird! Go surf the wind!
+
+== L04-03 | air, are, ear | air, are, ear
+open: Bạn r lại làm phép với hai bạn nữa. Con nghe âm trong từ chair và từ ear nhé!
+- air=chair:chair are=ticket:fare : hair chair fair pair stairs care share square
+- ear=ear:ear : ear hear near dear year fear clear tears
++ hear | her hair / fur fear / chair cheer / bed bear
++ sort | Âm nào? | chair: hair pair stairs share | ear: hear near year clear
++ spell | hair chair hear year
+heart: where's wear eye
+sents: Sit on the chair and brush your hair. / I can hear a bear near the stairs. / Let's share the pears.
+story: The bear on the stairs
+night house@60^2 pip@25 :: It was late. Pip could hear a thump near the stairs.
+pip!shock ~stomp :: pip: What is there? Is it a bear?
+bear@80!pop ~stomp :: Thump, thump! It was a bear! It had a red chair on its back.
+pip!sad :: Pip was full of fear. He had tears in his eyes.
+bear!hop :: bear: Do not fear, dear Pip. I just want to fix this chair.
+pip!happy chair@55!pop -bear bear@80 ~tap :: They fixed the chair as a pair. Tap, tap, tap!
+bear!happy pip!dance bear!dance ~cheer :: bear: Now I can sit here and brush my hair!
+ask:
+en:Where was the thump? | *near the stairs | in the sea | on the farm
+en:What did the bear want? | *to fix his chair | to eat Pip | to get a pear
+en:How did Pip feel at first? | *full of fear | glad | mad
+write: The bear sat on the chair. = Con gấu ngồi lên ghế.
+test: flair spare gear dairy ; plair spear
+film: Tiệm cắt tóc của Gus
+shop gus@25 chair@60 :: gus: Hair! Hair! I cut hair!
+pat@110>60 :: pat: Just a bit off my ear, please.
+gus!hop ~snap pat!shock :: Snip, snip, snip! Hair is in the air!
+gus!shock ~hmm :: gus: Oh dear. This side is too short.
+lion@110>85 lion!hop ~roar pat!shock :: vi: Sư tử bước vào, bờm rối như tổ quạ.
+lion!happy ~snap :: man: Cut my hair like that! It is so cool!
+pat!happy lion!dance pat!dance gus!dance ~cheer :: vi: Kiểu tóc lệch thành mốt của cả thành phố!
+
+== L04-04 | oi and oy | oi và oy
+open: Miệng tròn rồi mở sang ngang. Bạn oi đứng giữa từ, bạn oy đứng cuối từ.
+- oi=coin:coin : coin oil boil soil join point noise voice
+- oy=boy:boy : boy toy joy enjoy
++ sort | oi ở giữa, oy ở cuối. | oi: coin boil soil noise | oy: boy toy joy enjoy
++ hear | all oil / bowl boil / corn coin / tore toy
++ spell | coin boy toy point
+heart: only bowl
+sents: The boy has a new toy. / Boil the corn in the pot. / I can hear a noise in the soil.
+story: The noisy toy
+room boy@25 robot@60 :: The boy had a new toy. It was a robot.
+robot!hop ~beep :: robot: Join me! Join me! Oil, please!
+boy!shock ~beep :: The noise did not stop. It went on all night!
+boy!sad :: boy: Your voice is too much. I can't sleep.
+robot!sad ~hmm :: The toy went off to the park in the dark.
+park robot@60 boy@20 coin@75,80!pop :: boy: Come back! I will get you oil with my coin.
+robot!happy boy!happy robot!dance boy!dance ~cheer :: robot: Joy! I will use my soft voice now.
+ask:
+en:What was the toy? | *a robot | a car | a bear
+en:Why was the boy sad? | *The toy was noisy. | The toy was lost. | He had no coin.
+en:What did the boy get for the toy? | *oil | soil | corn
+write: The boy has a new toy. = Bạn trai có đồ chơi mới.
+test: hoist coil moist joint ; groib ploy
+film: Đồng xu may mắn
+beach pip@25 coin@50,80 :: pip: A coin! What a joy!
+pip@25>45 coin!hop ~ding pip!shock :: vi: Đồng xu tự nhảy đi mất!
+coin@50,80>75,80 pip!hop :: pip: Stop, coin! Join me!
+crab@75!pop ~snap :: vi: Có bạn cua kéo sợi dây ở đầu bên kia.
+crab!happy :: boy: Oi oi! I enjoy this!
+pip!happy pip!hop ~cheer :: pip: Good one, Crab! Let's join up and trick Dad!
+dad@110>85 dad!hop pip!dance crab!dance ~cheer :: dad: Oh! A coin! Come back, coin!
+
+== L04-05 | ou and ow | ou và ow
+open: Khi con bị đau, con kêu thế nào? Âm hôm nay nghe y như vậy đấy!
+- ou=house:house : out loud cloud mouth round found shout south
+- ow=cow:cow : cow now how down town brown owl crown
++ hear | shot shout / den down / cot cow / fond found
++ sort | ow nói kiểu cow hay kiểu snow? | cow: cow now town brown | snow: snow slow grow show
++ sort | Cách viết nào? | ou: out loud cloud mouth | ow: down town crown owl
++ spell | cow out loud down
+heart: house mouse our about
+sents: The brown cow is in town. / Shout out loud! / An owl sat on the clouds.
+story: The cow in town
+city cow@15 :: A brown cow came down to town. How big it was!
+cow@15>40 ~moo :: cow: Moo! How do I get a crown in this town?
+owl@75,30 owl!hop :: owl: Crowns are for the king. How about a flower?
+cow!sad :: The cow frowned. She sat down on the ground and let out a loud moo.
+cloud-with-rain@50,12 ~rain cow!shock :: Just then, a cloud came by. Rain fell on the town.
+cow!hop crown@40,25!pop -cloud-with-rain ~ding :: The rain ran down her horns, and the sun made them shine like gold.
+owl!happy cow!dance owl!dance ~cheer :: owl: Look at you now! You have found your crown!
+ask:
+en:Where did the cow go? | *to town | to the south | to the farm
+en:What did she want? | *a crown | a house | a cloud
+en:What made her horns shine? | *the rain and the sun | a lamp | the owl
+write: The brown cow is in town. = Con bò nâu ở trong phố.
+test: scout sprout growl snout ; droud plown
+film: Tiếng la trong đám mây
+hill mouse-face@25 cloud@70,25 :: vi: Chuột nhỏ leo lên đồi và hét thật to.
+mouse-face!hop :: boy: How are you now?
+cloud!shake ~boom mouse-face!shock :: man: How are you now?
+mouse-face!mad :: boy: Who are you? Come out!
+cloud!shake ~boom :: man: Who are you? Come out!
+owl@80,40!pop owl!hop :: owl: Don't shout. It's just your own sound!
+mouse-face!happy mouse-face!dance owl!dance ~cheer :: vi: Chuột vui quá, hát song ca với tiếng vọng của mình.
+
+== L04-06 | au and aw | au và aw
+open: Miệng mở, tròn và sâu. Con quạ kêu thế nào nhỉ? Âm hôm nay giống tiếng quạ!
+- aw=paw-prints:paw : paw saw draw claw straw lawn yawn hawk
+- au=rocket:launch : haul launch fault
++ hear | low law / down dawn / hook hawk / pie paw
++ sort | Cách viết nào? | aw: paw saw draw yawn | au: haul launch fault
++ spell | paw saw draw yawn
+heart: because heart pull hair
+sents: The cat has a cut on its paw. / I saw a hawk at dawn. / Paul can draw a claw.
+story: The hawk and the straw
+farm eagle@80,25 :: At dawn, Hawk saw a big pile of straw on the lawn.
+eagle@80,25>50,55 ~whoosh :: She wanted the straw for her nest.
+person-in-bed@50,75 ~yawn eagle!shock :: She put out a claw. The straw let out a yawn!
+farmer@55!pop -person-in-bed farmer!hop :: man: Aw! Who is pulling my hair?
+eagle!sad :: Hawk was shocked. It was not straw. It was the farmer's hair!
+farmer!happy :: man: It's not your fault. Here, take some real straw.
+eagle!happy farmer!dance eagle!dance ~cheer :: Hawk hauled it off, and she drew a big heart in the sky.
+ask:
+en:When did Hawk see the straw? | *at dawn | at night | at noon
+en:What was the straw? | *hair | a nest | grass
+en:How did the farmer feel at the end? | *He was kind. | He was mad. | He was sad.
+write: I saw a hawk at dawn. = Mình thấy con diều hâu lúc bình minh.
+test: crawl sprawl thaw haunt ; plaw vaub
+film: Cuộc thi ngáp
+night cat@25 cat!sad ~yawn :: vi: Mèo ngáp một cái thật dài.
+dog@50 dog!hop ~yawn :: vi: Chó nhìn thấy, cũng ngáp theo.
+owl@75,35 owl!shake :: owl: I will not yawn. Owls are up at night!
+cat!sad dog!sad ~yawn :: vi: Mèo và chó cùng ngáp, há miệng to như cái hang.
+owl!shock ~yawn :: owl: No! No! Aw...
+owl!sleep cat!sleep dog!sleep ~snore :: vi: Cú ngủ trước tiên!
+full-moon-face@50,15 ~yawn :: vi: Mặt trăng cũng ngáp. Còn con, con có ngáp không?
+
+== L07-03 | Joining sentences | Nối câu: and, but, because
+open: Hai câu ngắn có thể nối thành một câu dài, nhờ những từ làm cầu nối.
+- and, but, because
++ t | and | {and} nghĩa là và. Thêm một điều nữa. {I ran and I fell.}
++ t | but | {but} nghĩa là nhưng. Hai điều trái nhau. {I ran, but I did not fall.}
++ t | because | {because} nghĩa là vì. Cho biết lý do. {I ran because I was late.}
++ quiz | en:I like tea, ___ I don't like milk. | *but | because | and
++ quiz | en:Gus is wet ___ it is raining. | *because | but | or
++ quiz | en:We sang ___ we danced. | *and | but | because
++ cloze | The dog barked {because/but} he saw a cat. / I'm small, {but/because} I'm strong.
+- Con viết
++ order | I like snow, but it is too cold. / The girl smiled because she won.
++ compose | Viết tiếp: I am happy because | #star-struck #birthday-cake | I am happy because it is my birthday. | I am happy because | cap,end,space | 6
++ compose | Viết hai câu, một câu có but, một câu có because. | #cat #bathtub | My cat is small, but he eats a lot. He hides because he hates baths. | My | cap,end,space | 10
+heart: birthday broken
+sents: The dog barked because he saw a cat. / I'm small, but I'm strong.
+story: Because, because, because
+kitchen mom@25 pip@70 broken-heart@50,80 :: Mom's best cup was on the floor. It was broken.
+mom!mad :: mom: Pip, why is my cup broken?
+pip!shake :: pip: Because it fell down.
+mom :: mom: But why did it fall?
+pip :: pip: Because I bumped it, and I bumped it because I was dancing.
+mom!shock :: mom: But why were you dancing?
+pip!happy birthday-cake@50,60!pop -broken-heart mom!happy pip!dance mom!dance ~cheer :: pip: Because it's your birthday, Mom, and I made a cake!
+ask:
+en:Why did the cup fall? | *because Pip bumped it | because it rained | because Mom was mad
+en:Why was Pip dancing? | *because it was Mom's birthday | because he was cold | because he was late
+write: I ran because I was late. = Mình chạy vì mình bị muộn.
+film: Cây cầu chữ
+river L:a@15 L:b@85 :: vi: Hai câu đứng hai bên sông, buồn vì không gặp được nhau.
+W:and@50,60!pop ~boing :: girl: I can hop and I can run!
+-W:and W:but@50,60!pop ~boing :: boy: I can run, but I can't fly!
+-W:but W:because@50,60!pop ~boing :: girl: I can't fly because I have no wings!
+L:a@15>42 L:b@85>58 L:a!dance L:b!dance ~cheer :: vi: Nhờ cây cầu chữ, hai câu đã nắm tay nhau.
+
+== L04-07 | Syllables: closed and open | Từ hai nhịp: nhịp đóng và nhịp mở
+open: Từ dài chia thành từng nhịp. Nhịp đóng thì nguyên âm nói ngắn, nhịp mở thì nói tên mình.
+- Nhịp đóng
++ t | rab bit | {rabbit}. Nhịp đầu có b chặn lại, nên a nói ngắn.
++ syl | rab-bit bas-ket hel-met muf-fin hap-pen pup-pet
+- Nhịp mở
++ t | ti ger | {tiger}. Nhịp đầu không ai chặn, nên i nói tên mình.
++ syl | ti-ger pa-per ro-bot mu-sic ba-by spi-der
++ sort | Nhịp đầu đóng hay mở? | rabbit: rabbit basket muffin helmet | tiger: tiger paper robot music
++ hear | dinner diner / hoping hopping / taping tapping
++ spell | rabbit robot paper baby
+heart: every
+sents: The robot baked a muffin. / A tiger hid in the paper basket. / The spider likes music.
+story: The tiger and the muffin
+zoo tiger@30 cupcake@60,75 :: A baby tiger woke up. He could smell a muffin.
+tiger@30>50 tiger!hop :: It was in a basket. A robot had baked it.
+robot@110>80 robot!shake ~beep :: robot: Stop! It is for the rabbit!
+tiger!sad ~hmm :: The tiger felt bad. He had taken a big bite.
+rabbit@110>65 rabbit!shock :: The rabbit came in. She saw the paper cup. It had no muffin in it.
+tiger :: Then the tiger did a kind thing. He gave her his music box.
+rabbit!happy robot!dance tiger!dance rabbit!dance ~music :: robot: I will bake ten more muffins! Let's have music!
+ask:
+en:Who baked the muffin? | *the robot | the tiger | the spider
+en:Who was the muffin for? | *the rabbit | the baby | the robot
+en:What did the tiger give the rabbit? | *his music box | a helmet | a paper hat
+write: The robot baked a muffin. = Người máy nướng bánh.
+test: velvet hotel unit tennis ; robbit ziben
+film: Robot học cười
+space robot@30 rabbit@70 :: robot: Hello. I am a robot. I do not laugh.
+rabbit!hop basket@50,70!pop ~pop :: girl: Put this basket on your head!
+basket@50,70>30,35 robot!shake ~beep :: robot: It is dark. Is it bedtime?
+tiger@110>85 tiger!hop ~roar :: vi: Hổ con nhảy vào, trượt chân trên chiếc bánh.
+tiger!spin ~whoosh ~crash :: vi: Vèo... bịch!
+robot!shock robot!hop ~beep :: robot: Ha! Ha! Ha! What is this? My tummy is hopping!
+robot!dance rabbit!dance tiger!dance ~cheer :: vi: Chúc mừng robot đã biết cười!
+
+== L04-09 | Syllables: r-controlled and -le | Nhịp có r và nhịp cuối le
+open: Nhịp cuối le rất hay gặp. Đếm ngược ba chữ từ cuối lên là biết chỗ cắt.
+- Nhịp cuối le
++ t | ta ble | {table}. Đếm ngược ba chữ: b, l, e. Cắt ở trước b.
++ syl | ta-ble lit-tle ap-ple tur-tle bub-ble pur-ple ti-tle puz-zle
++ hear | table tablet / little litter / bubble bumble
+- Nhịp có r
++ syl | tur-nip mar-ket gar-den per-fect cor-ner sur-prise
++ spell | table apple turtle garden
++ cloze | The turtle ate an {apple/ankle}. / We sat at the {table/tablet} to eat.
+heart: does pretty into
+sents: The little turtle ate a purple apple. / Blow a big bubble! / The market is on the corner.
+story: The little turtle at the market
+market turtle@20 red-apple@70,70 :: A little turtle went to the market. He was after a purple apple.
+rabbit@110>80 rabbit!hop ~run :: girl: Out of my way! I need to get apples first!
+rabbit!spin ~crash :: She ran into a table. Apples fell in every corner of the market.
+turtle@20>45 turtle!hop :: The turtle did not run. He put the apples back, one by one.
+farmer@30!pop farmer!happy :: man: Thank you, little one! This purple apple is for you.
+rabbit!sad :: The rabbit sat in a puddle. She had no apple at all.
+turtle!happy rabbit!happy turtle!dance rabbit!dance ~cheer :: The turtle cut his apple in the middle. It was the perfect lunch!
+ask:
+en:What did the turtle want? | *a purple apple | a bubble | a table
+en:Why did the apples fall? | *The rabbit ran into a table. | The turtle ate them. | It rained.
+en:What did the turtle do at the end? | *He shared his apple. | He ran home. | He hid.
+write: The little turtle ate an apple. = Chú rùa nhỏ ăn một quả táo.
+test: candle marble sturdy jungle ; bortle fimble
+film: Bong bóng tím
+garden gus@25 bubbles@50,50 :: gus: Look at my little bubble!
+bubbles@50,50^1>50,50^2 ~magic gus!shock :: gus: It's bigger. It's a purple bubble!
+turtle@50,80 bubbles!fly turtle@50,80>50,45 ~whoosh :: vi: Bong bóng nhấc bổng chú rùa lên trời!
+turtle!happy :: boy: I'm a turtle in the sky! This is perfect!
+bird@110,30>62,40!fly ~chirp :: vi: Chim nhỏ bay tới, mỏ nhọn hoắt...
+-bubbles ~pop turtle@50,45>50,85!spin gus!shock :: Pop!
+turtle!happy gus!dance turtle!dance ~cheer :: boy: Again! Blow a big one again!
+
+== L04-10 | Reading two-syllable words | Đọc từ hai nhịp
+open: Hôm nay mình luyện đọc từ hai nhịp thật nhanh. Tìm chỗ cắt, đọc từng nhịp, rồi nối lại.
+- Tìm chỗ cắt
++ t | pic nic | Hai phụ âm ở giữa: cắt giữa hai chữ. {picnic}.
++ t | ri ver | Một phụ âm ở giữa: thử cắt trước. Nghe không giống từ nào, thì cắt sau: {river}.
++ syl | win-ter mon-ster pan-da ze-ro moun-tain
++ syl | rain-bow cow-boy snow-man star-fish air-plane tooth-brush
+- Đọc trong câu
++ blend | winter monster rainbow airplane yellow pillow
++ phrase | The yellow monster / hid under my pillow. ; After the rain, / we saw a rainbow / over the river.
++ spell | winter rainbow monster yellow
+heart: under after river mountain heard afraid until panda
+sents: The yellow monster hid under my pillow. / After the rain, we saw a rainbow.
+story: The monster under the bed
+bed meg@50!sleep :: Meg was in bed. Then she heard a tiny voice under it.
+meg!shock ogre@75,90 ~hmm :: boy: Please turn on the light. I don't like the dark!
+meg :: meg: Who are you?
+ogre@75,90>75 ogre!sad :: It was a yellow monster. He was no bigger than a pillow.
+ogre :: boy: I'm afraid of girls. Do girls bite?
+meg!happy ogre!shock :: meg: Never! And do monsters bite?
+teddy-bear@60,70!pop ogre!happy meg!dance ogre!dance ~cheer :: boy: Only on Sundays! They giggled until sunrise, and nobody was afraid after that.
+ask:
+en:Where was the monster? | *under the bed | in the river | on a mountain
+en:What was the monster afraid of? | *girls | the sun | pillows
+en:How big was the monster? | *as big as a pillow | as big as a house | as big as Dad
+write: The monster hid under my bed. = Quái vật trốn dưới gầm giường.
+test: mustard cartoon outside bedroom ; plamper zoncart
+film: Siêu thị quái vật
+market ogre@25 ogre!hop :: vi: Quái vật nhỏ lần đầu đi siêu thị.
+ogre shopping-cart@45 :: boy: I need yellow jam, yellow socks, and a pillow!
+dad@110>80 dad!shock ~crash :: dad: A monster!
+ogre!shock ogre!hop :: boy: Where? Where? Help me!
+dad!happy ~hmm :: dad: He is afraid too. Hop in the cart, little one!
+shopping-cart@45>70 ogre@25>70,45 ~whoosh ogre!happy :: boy: Faster! Faster!
+ogre!dance dad!dance ~cheer :: vi: Bố và quái vật thành bạn đi chợ mỗi tuần.
+
+== M6 | The weak sound in long words | Âm lướt trong từ dài
+open: Trong từ dài, có nhịp nói to và có nhịp nói thật nhẹ, gần như ơ. Con nghe nhé!
+- Nhịp mạnh và nhịp lướt
++ t | ba na na | {banana}. Nhịp giữa nói to. Hai nhịp kia chỉ lướt nhẹ.
++ t | a bout | {about}. Chữ a ở đầu chỉ nói ơ thật nhẹ.
++ syl | a-way a-bout ba-na-na pan-da so-fa sev-en
++ beat | ba-na-na=2 a-bout=2 pan-da=1 so-fa=1 a-way=2 lem-on=1 bal-loon=2
+- Đọc và viết
++ blend | about away banana panda lemon balloon dragon animal
++ cloze | The panda sat on the {sofa/lemon}. / The balloon flew {away/about}.
++ spell | away panda lemon about
+heart: animal monkey wonderful
+sents: The panda ate seven bananas. / My balloon flew away. / Tell me about the dragon.
+story: Panda and the seven bananas
+forest panda@30 banana@60,72 banana@75,72 :: Panda had seven bananas. He put them on the sofa and took a nap.
+panda!sleep monkey@110>80 monkey!hop :: Along came a monkey. She looked about. No one was awake.
+-banana banana@75,72!pop ~crunch :: One banana, then two, then five! She was about to take the last one.
+panda!shock :: man: Hello? Where are my bananas?
+monkey!shock :: monkey: What bananas? I'm just a sofa!
+panda!happy ~hmm :: man: A sofa with a tail? How wonderful!
+panda!hop monkey!sad :: So Panda sat on her. Panda is very, very big.
+monkey!happy panda!dance monkey!dance ~cheer :: monkey: Okay, okay! I'm not a sofa! Let's share the last banana.
+ask:
+en:How many bananas did Panda have? | *seven | five | two
+en:What did the monkey pretend to be? | *a sofa | a dragon | a lemon
+en:What did Panda do then? | *He sat on her. | He ran away. | He cried.
+write: The panda ate seven bananas. = Gấu trúc ăn bảy quả chuối.
+test: salad cabin ribbon ago ; balanda somat
+film: Quả bóng bay của gấu trúc
+city panda@30 balloon@38,40 :: man: I love my balloon. I'll never let it go.
+balloon!shake ~whoosh panda@30>30,40 balloon@38,40>38,10 panda!shock :: man: Oh! I'm going away!
+monkey@70 monkey!hop :: monkey: Let go, Panda! Let go!
+panda!shake :: man: But I said never!
+bird@110,20>45,15!fly ~chirp :: vi: Một chú chim bay ngang, tò mò gõ mỏ.
+-balloon ~pop panda@30,40>65,80!spin monkey!shock :: Pop!
+panda!happy monkey!dance panda!dance ~cheer :: monkey: Ouch. Now I really am a sofa!
+
+== L04-11 | Spelling two-syllable words | Viết từ hai nhịp
+open: Viết từ dài cũng dễ thôi: nói to, vỗ nhịp, viết từng nhịp một.
+- Viết từng nhịp
++ t | nap kin | Vỗ tay hai nhịp: {napkin}. Viết nhịp đầu, rồi viết nhịp sau.
++ sylspell | nap-kin win-ter ta-ble gar-den rain-bow ti-ger mon-ster pup-py
+- Gấp đôi hay không
++ t | rabbit | Nguyên âm ngắn: phụ âm giữa viết hai lần. {rabbit}.
++ t | robot | Nguyên âm nói tên: chỉ viết một lần. {robot}.
++ pick | ra__it=bb/b | ro_ot=b/bb | ha__y=pp/p | pa_er=p/pp | su__er=mm/m | ti_er=g/gg
++ compose | Viết hai câu có ít nhất hai từ hai nhịp. | #rabbit #red-apple #potted-plant | The happy rabbit sat in the garden. It ate a purple apple. | The | cap,end,space | 10
+heart: summer
+sents: The happy puppy sleeps under the table. / In winter, the garden is yellow.
+story: The spelling robot
+school robot@30 pat@75 :: Pat had a robot. It could draw any word, if you spelled it well.
+pat!hop :: pat: Robot! P, u, p, p, y!
+dog@50!pop ~pop pat!happy :: Pop! A little puppy sat on the table.
+pat :: pat: Now draw my dinner. D, i, n, e, r!
+convenience-store@50^1.8!pop -dog ~crash pat!shock :: Bam! A big diner fell from the sky.
+robot!shake ~beep :: robot: Diner is a shop. Dinner has n two times.
+pat!happy hamburger@30,60!pop pat!dance robot!dance ~cheer :: pat: Well, now I have a diner AND a dinner!
+ask:
+en:What could the robot do? | *draw words | eat dinner | fly
+en:What happened with one n? | *A diner came. | A puppy came. | Nothing came.
+en:In dinner, n comes... | *two times | one time | ten times
+write: The happy puppy sat under the table. = Chú chó con vui vẻ ngồi dưới bàn.
+film: Con hổ thừa chữ g
+zoo quill@20 W:tigger@60,30!pop :: vi: Cô Quill viết nhầm: tiger mà có tận hai chữ g!
+tiger@60!pop tiger!hop ~boing :: boy: I can't stop hopping! Why?
+quill!shock :: quill: Oh no! I made you with one g too many!
+-W:tigger W:tiger@60,30!pop ~ding :: quill: Let me fix that. One g!
+tiger!happy ~roar :: boy: Aah. Now I'm a real tiger.
+quill!dance tiger!dance ~cheer :: vi: Viết đúng chính tả, hổ mới ra hổ!
+
+== L04-12 | Stage 04 check | Đêm hội thành phố
+open: Thành phố lên đèn mở hội! Con đọc được từ hai nhịp rồi, giỏi quá!
+- Ôn âm và từ
++ blend | shark thunder perfect noise crown lawn chair clear purple surprise
++ sort | Âm nào? | car: shark farm start | corn: storm short fork | bird: her turn first
++ hear | cow coy caw / bear beer / store star stir
+- Viết
++ spell | girl corn town chair boy paw
++ sylspell | gar-den tur-tle win-ter pa-per
++ order | The little turtle won because he did not stop.
++ compose | Kể một chuyện vui ở thành phố, ba câu trở lên. | #ferris-wheel #balloon #hot-dog | We went to town at night. I ate a hot dog and I got a red balloon. It flew away, but I was still happy. | We | cap,end,space | 18
+heart: fair thunder isn't there's fire
+sents: The brown bear at the fair won a purple balloon because he was first.
+story: The night the lights went out
+city meg@20 gus@40 rex@60 :: The town was full of light and music. It was the night of the fair.
+~boom meg!shock gus!shock rex!shock high-voltage@75,20!pop :: Boom! Thunder! All the lights went out.
+night gran@80 gran!sad :: gran: Oh dear! The little ones are afraid. The party is over.
+meg@30 meg!hop :: meg: No, it isn't! Look up. The storm is going away, and there are stars.
+gus@50 drum@50,60 ~drum :: Gus started to drum on a table. Rex found a bell. Dad got out his horn.
+lady-beetle@70,40!fly glowing-star@30,30!fly glowing-star@60,20!fly ~magic :: Then hundreds of tiny fireflies came down from the hill. They turned the dark street gold.
+meg!dance gus!dance gran!dance rex@65 rex!dance ~cheer :: gran: This is better than lights! And from then on, once a year, the town turns its lights out.
+ask:
+en:Why did the lights go out? | *There was a storm. | It was sunrise. | Rex ate them.
+en:What did Gus drum on? | *a table | a car | a chair
+en:What made the street gold? | *fireflies | fireworks | the sun
+en:What does the town do once a year? | *It turns its lights out. | It has a storm. | It eats corn.
+write: The storm went away and we danced. = Cơn bão qua đi và chúng mình nhảy múa.
+test: garlic thirsty powder oyster squirt airport ; glarp snoy crurb
+film: Chuyến xe đêm
+street bus@20^1.8 pip@80 :: pip: Is this the bus to the stars?
+owl@20,35 owl!hop :: owl: First stop, the moon! Sit down, little sir!
+bus@20^1.8>50,40^1.8 pip@80>50,35 ~whoosh pip!happy :: pip: We're higher than the towers!
+space bus@50,50^1.8!fly pip@50,40 full-moon-face@80,30 ~music :: vi: Xe buýt lướt qua các vì sao, êm như ru.
+alien@20 alien!hop ~beep :: vi: Có bạn nhỏ xanh lè đứng đón xe ở bến Mặt Trăng.
+alien!happy pip!dance alien!dance ~cheer :: pip: Hop in! There's always room for one more!

@@ -1,0 +1,488 @@
+@@ S02 | Bến cảng vui vẻ | Hai chữ một âm, cụm phụ âm | sea
+
+== L02-01 | sh and ch | sh và ch
+open: Có những bạn chữ nắm tay nhau, rồi cùng nói một âm mới. Hôm nay mình gặp hai đôi bạn!
+- sh=ship:ship : ship shop shed shut fish dish wish cash
+- ch=cheese-wedge:cheese : chip chop chin chat rich much Chip
++ sort | Từ nào có sh, từ nào có ch? | sh: ship fish shop wish | ch: chip rich chat chin
+heart: she you
+sents: She has a big fish. / Chip is on the ship. / You can chop it.
+story: Chip on the ship
+sea ship@50^2 chip@20 :: Chip had a job on a ship.
+fish@70,80!hop :: He had to get fish.
+pat@110>80 pat!happy :: Pat got on. She had a wish.
+pat :: pat: I wish I had a fish!
+chip!happy :: chip: You can get six!
+fish@70,80>50,40!hop fish@50,40>85,50 ~splash :: A big fish hit the ship!
+pat!shock chip!dance ~cheer :: Fish, fish, fish! Pat has a rich dish!
+ask:
+en:Is Chip on a ship? | *Yes | No
+en:Pat has a wish. She can get... | *#fish | #dog | #bus
+Pat ước điều gì? | *Có một con cá | Có một con tàu | Được về nhà
+write: She has a big fish. = Bạn ấy có một con cá to.
+test: mash chug shin chap ; shob cheb
+film: Suỵt! Em bé ngủ
+bed baby@50!sleep pip@15 :: vi: Em bé đang ngủ. Pip đi rón rén.
+pip@15>35 ~pop pip!shock :: pip: Shh! Shh!
+chip@110>75 ~crunch :: chip: Chip, chop! Chip, chop!
+pip!mad :: pip: Shh, Chip! Shut it!
+baby!shock ~cry :: vi: Oa! Em bé thức dậy mất rồi.
+chip!sad french-fries@60,45!pop :: chip: A chip?
+baby!happy baby!dance ~cheer :: vi: Em bé cười toe, thế là hết khóc!
+
+== L02-02 | ck, ff, ll, ss, zz | Hai chữ giống nhau ở cuối từ
+open: Ở cuối từ ngắn, có khi phải đứng hai chữ mới nói được một âm. Mình xem nhé!
+- ck=duck:duck ll=bell:bell : duck sock back neck lock rock bell hill doll fell will
+- ff=dashing-away:puff ss=kiss-mark:kiss : puff off cuff kiss mess miss boss less
+- zz=honeybee:buzz : buzz fizz fuzz jazz
++ fam | -ell | b f s t
++ spell | sock bell miss puff buzz
+heart: all are
+sents: The duck is on the hill. / I will kiss the doll. / Miss Bell has a red sock.
+story: The duck and the bell
+hill duck@25 bell@75,45 :: A duck sat on a hill. A bell was up on top.
+duck@25>62 ~pop :: Peck, peck, peck!
+bell!shake ~ding duck!shock :: Tap! The bell fell!
+bell@75,45>30,80 ~bell :: Off the hill it fell. Bam, bam, bam!
+rex@30 rex!shock ~crash :: It hit Rex on the neck. It is a big mess!
+duck@62>45 duck!sad ~quack :: The duck fell on his back.
+ask:
+en:The duck is on a... | *#mountain | #ship | #bed
+en:The bell hit... | *Rex | Gus | Dad
+Vì sao chuông rơi? | *Vịt mổ vào chuông | Gió thổi | Rex kéo chuông
+write: The bell fell off the hill. = Cái chuông rơi khỏi đồi.
+test: tuck dull hiss huff ; vack toff
+film: Chiếc tất biến mất
+room dad@30 socks@60,70 :: dad: I had a red sock and a red sock!
+-socks dad!shock ~hmm :: dad: I miss a sock!
+rex@80 rex!shake ~bark :: vi: Rex lắc đầu. Không phải em!
+duck@110>75 duck!hop ~quack :: vi: Ơ, sao cổ vịt lại đỏ thế kia?
+dad!shock :: dad: The sock is on the duck!
+duck!happy ~buzz :: vi: Vịt lấy tất làm khăn quàng cổ!
+dad!happy dad!dance duck!dance ~cheer :: dad: Kiss, kiss! You can get it, Duck!
+
+== L05-02 | Plurals: -es | Thêm es
+open: Một cái hộp, nhiều cái hộp. Khi từ kết thúc bằng âm xì, mình thêm es cho dễ nói.
+- Khi nào thêm es
++ t | box | Một cái hộp: {box}.
++ t | boxes | Nhiều cái hộp: {boxes}. Thêm es, đọc thêm một nhịp.
++ t | cats | Còn {cats} thì chỉ thêm s.
++ blend | boxes foxes dishes buses kisses wishes
++ sort | Thêm s hay thêm es? | s: cat dog bell duck | es: box fish kiss bus
+- Dùng trong câu
++ cloze | Six {boxes/box} are on the bus. / I got two {dishes/dish}. / The {fox/foxes} is red.
++ spell | boxes foxes wishes
++ quiz | en:six foxes | *#fox #fox #fox #fox #fox #fox | #fox | #dog #dog
+heart: two
+sents: Two foxes sat on the boxes. / Mom has ten dishes. / I had six wishes.
+story: Two foxes, ten boxes
+shop fox@25 fox-face@45,72 :: Two foxes had a shop.
+package@60 package@70,60!pop package@80 ~pop :: It had ten boxes and ten dishes.
+gus@110>88 :: gus: Can I get a dish?
+fox!hop :: The fox got up on the boxes.
+fox@25>70,35 package!shake ~crash :: Bam! The boxes fell. The dishes fell!
+gus!shock fox!sad :: The fox sat in the mess.
+gus!happy fox!happy ~cheer :: gus: I will fix it. Kisses for all!
+ask:
+en:The foxes had a... | *shop | ship | bus
+en:The dishes... | *fell | ran | sat
+Vì sao hộp đổ? | *Cáo trèo lên | Gus đẩy | Gió thổi
+write: The boxes fell on the dishes. = Những chiếc hộp rơi vào đĩa.
+test: gases mixes lashes ; gop fush
+film: Ba điều ước
+beach pip@25 crystal-ball@55,70 :: vi: Pip nhặt được quả cầu ước trên bãi biển.
+pip!happy ~magic :: pip: I get wishes!
+fish@70,75!pop fish@80,75 ~pop :: pip: Fishes! No, no. Dishes!
+fork-and-knife-with-plate@70,75!pop -fish ~pop :: vi: Ôi, chỉ có đĩa, chẳng có gì để ăn.
+pip!sad :: pip: I wish I had Mom and Dad.
+mom@110>70 dad@110>88 -fork-and-knife-with-plate ~magic :: vi: Vụt! Mẹ và bố hiện ra.
+mom!happy pip!dance ~kiss :: mom: Kisses and kisses!
+
+== L02-03 | th: two sounds | th: hai âm
+open: Âm này phải thè nhẹ lưỡi ra giữa hai hàm răng. Con nhìn gương và thử cùng mình nhé!
+- th=keycap-3:three : thin thick bath path moth math with
+- th=index-pointing-up:this : this that them then
++ t | thin | {thin}. Lưỡi giữa răng, chỉ có hơi thổi ra.
++ t | this | {this}. Lưỡi giữa răng, cổ họng rung.
++ hear | thin tin fin / then ten den / thick sick tick
++ sort | th thổi hơi, hay th rung cổ họng? | thin: thin bath moth math | this: this that them then
+heart: they there what
+sents: This is a thick log. / That moth is thin. / They sat in the bath.
+story: This and that
+room bathtub@35^1.6 pip@35,58 :: Pip is in the bath.
+mom@80 :: mom: Is this a mess?
+pip!shake :: pip: This is not a mess. This is math!
+mom!shock lady-beetle@55,70!pop :: mom: Then is that math?
+moth ~hmm butterfly@65,40!fly :: pip: That is a moth. It is thin.
+pip!hop ~splash mom!shock :: Bam! That was a big bath!
+mom!mad mom!happy ~cheer :: mom: Then I am in the bath with you!
+ask:
+en:Pip is in the... | *bath | bus | bed
+en:The moth is... | *thin | big | red
+Cuối cùng mẹ bị làm sao? | *Bị ướt | Bị ngã | Bị lạc
+write: They sat in the bath. = Họ ngồi trong bồn tắm.
+test: thud thug moss ; thep thob
+film: Dày hay mỏng?
+library quill@25 open-book@60,60 :: vi: Cô cú Quill đố cả lớp.
+quill!hop blue-book@60,60!pop -open-book :: quill: Is this thick?
+gus@80 gus!hop :: gus: That is thick!
+memo@60,60!pop -blue-book ~pop :: quill: Is this thick?
+gus!shake :: gus: This is thin!
+sandwich@60,60!pop -memo rex@110>88 ~bark :: quill: Is this thick?
+rex!hop -sandwich ~crunch gus!shock :: gus: It was thick. Then Rex got it!
+
+== L02-04 | qu | qu
+open: Chữ q không bao giờ đi một mình. Lúc nào bạn u cũng đi cùng!
+- qu=crown:queen : quack quick quit quiz quill
++ hear | quick kick wick / quack back pack
++ spell | quick quiz quack
+sents: The duck can quack. / Be quick, Rex! / Miss Quill has a quiz.
+story: The quick quiz
+school quill@25 :: Miss Quill has a quiz.
+quill gus@55 duck@80 :: quill: Is this a rock or a sock?
+rock@50,40!pop gus!hop :: gus: Quick! A rock!
+duck ~quack :: Quack!
+quill!shake -rock socks@50,40!pop :: quill: Then is this a dish?
+duck!hop ~quack gus!shock :: Quack, quack! The duck is quick!
+quill!happy duck!dance ~cheer :: quill: Yes! That duck is quick!
+ask:
+en:Who has a quiz? | *Miss Quill | Gus | Mom
+en:The duck is... | *quick | sick | sad
+write: The duck is quick. = Con vịt rất nhanh.
+test: quid quell ; quib quosh
+film: Nữ hoàng vịt
+castle duck@50 crown@50,30!pop :: vi: Hôm nay vịt được làm nữ hoàng.
+duck!hop ~quack :: vi: Nữ hoàng ra lệnh... quác quác!
+pip@20 pip!shake :: pip: Quick! What is it?
+gus@80 bread@80,50!pop :: gus: A bun?
+duck!shake ~quack -bread :: vi: Không phải bánh!
+person-in-bed@20,50!pop pip!happy ~ding :: pip: A nap!
+duck!sleep ~snore :: Shh! Quit it, Gus. She has a nap.
+
+== M3 | ng and nk | ng và nk
+open: Âm này phát ra bằng mũi, giống chữ ng trong tiếng Việt. Con làm được ngay!
+- ng=ring:ring : ring king sing song long hang wing bang
+- nk=bank:bank : bank pink wink think sank junk
++ hear | win wing wink / thin thing think / ban bang bank
++ fam | -ing | k r s w
+heart: do one
+sents: The king can sing a long song. / I think it is pink. / What do you think?
+story: The king can not sing
+castle prince@50 :: The king has a pink ring.
+prince!hop ~music :: He sang a long, long song.
+pip@15 pip!shock pat@88 pat!shock ~wrong :: Bang! Bang! It was bad.
+prince!sad :: king: Am I that bad?
+pip@15>32 pip!happy :: pip: Hum, King. Hum with me.
+prince!happy ~music :: He hums. Hum, hum, hum.
+pip!dance pat!dance prince!dance ~cheer :: The song is a hit! He is the king of songs!
+ask:
+en:The ring is... | *pink | red | wet
+en:The king can... | *hum | run | dig
+Pip khuyên vua làm gì? | *Ngân nga thay vì hát to | Đi ngủ | Đổi nhẫn
+write: The king has a pink ring. = Nhà vua có chiếc nhẫn hồng.
+test: gang fang rink hunk ; zunk jing
+film: Ban nhạc bến cảng
+sea ship@50^2 rex@30 :: vi: Trên tàu, Rex tập hát.
+rex!hop ~bark :: rex: Sing, sing, sing!
+gus@70 bell@70,40!pop gus!hop ~bell :: gus: Ding, dang, dong!
+ship!shake ~horn :: vi: Tàu cũng muốn hát: Bim!
+rex!shock gus!shock ~splash :: Bang! The bell sank.
+whale@80,80!pop bell@80,50!pop ~ding :: vi: Cá voi đội chuông lên trả lại.
+rex!dance gus!dance whale!dance ~cheer :: rex: Think big! Sing a song!
+
+== M4 | wh and question words | wh và từ để hỏi
+open: Hôm nay con học cách hỏi bằng tiếng Anh. Muốn biết gì cứ hỏi!
+- wh=wheel:wheel : when which whip whiz
++ t | #world-map | {where} nghĩa là ở đâu.
++ t | #alarm-clock | {when} nghĩa là khi nào.
++ t | #red-question-mark | {what} nghĩa là cái gì.
++ t | #bust-in-silhouette | {who} nghĩa là ai.
+- Hỏi và trả lời
++ quiz | en:Who is this? | *#mouse-face Pip | #ship a ship | #bed in bed
++ quiz | en:Where is the fish? | *in the dish | Dad | at ten
++ quiz | en:When do you nap? | *at ten | Rex | a sock
++ quiz | en:What is this? | *#ring a ring | in the shed | Mom
++ order | What is in the box? / Where is the king?
+heart: who where why my
+sents: What is that? / Where is the ship? / When will Dad get back?
+story: Who has the ring?
+beach pip@25 ring@60,75 :: What is this? It is a ring!
+pip@25>50 -ring :: pip: Who had this ring?
+chip@80 chip!shake :: chip: Not me! Get the fish!
+fish@80,80!pop fish!hop :: The fish did not. It has no wings, no legs!
+prince@110>75 -chip prince!sad :: king: Where is it? Where is my ring?
+pip!happy ring@60,45!pop :: pip: Is this it?
+prince!happy pip!dance ~cheer :: king: Yes! You are such a rich kid, Pip!
+ask:
+en:What did Pip get? | *#ring | #fish | #ship
+en:Who had the ring? | *the king | the fish | Chip
+write: Where is the ship? = Con tàu ở đâu?
+test: whim wham ; wheb whup
+film: Phóng viên Pip
+city pip@25 microphone@38,55 :: vi: Pip làm phóng viên, đi hỏi mọi người.
+gus@110>65 :: pip: Who are you?
+gus!hop ~ribbit :: gus: I am Gus!
+pip!hop :: pip: What do you wish?
+gus!happy lady-beetle@80,40!pop :: gus: A big bug!
+pip!hop :: pip: When?
+gus!hop -lady-beetle ~crunch pip!shock :: gus: When it is on my dish!
+
+== L06-01 | Reading with phrasing | Đọc thành cụm, ngắt nghỉ
+open: Đọc hay là đọc như đang nói chuyện. Con để ý dấu phẩy và dấu chấm nhé!
+- Gộp từ thành cụm
++ t | The big dog | Đừng đọc rời từng từ. Đọc liền một cụm: {The big dog}
++ phrase | The big dog / ran up the hill. ; The king / has a ring / and a ship. ; Pat and Pip / sat in the shed.
+- Dấu câu
++ t | . , | Dấu phẩy: nghỉ ngắn. Dấu chấm: nghỉ dài hơn.
++ t | ? ! | Dấu hỏi: lên giọng. Dấu chấm than: thật hào hứng!
++ phrase | Is this / a fish? ; Yes, / it is a fish! ; Run, Gus, / run!
++ quiz | en:Is this a ship? | *Câu hỏi | Câu kể | Câu reo vui
++ quiz | en:That is a big fish! | *Câu reo vui | Câu hỏi | Câu kể
+heart: said
+sents: In the shed, Pip had a nap. / Quick, get the net!
+story: Where is my ship?
+sea ship@75^1.6 chip@30 :: chip: Where is my ship?
+chip!shock :: I sat on this rock. My ship was there!
+rock@30,82 pat@15 :: pat: Is that it?
+chip!shake :: chip: No, that is a tub.
+bathtub@55,75 whale@88,80!pop ~splash :: Then a big, big thing got up. It was wet!
+ship@75>50 whale!happy :: The ship was on its back!
+chip!dance pat!dance ~cheer :: chip: Yes! My ship! That is a whiz of a fish!
+ask:
+en:Chip wants his... | *his ship | his hat | his dog
+en:The ship was on a... | *big wet thing | hill | bed
+write: Where is my ship? = Tàu của mình đâu?
+test: posh sung mock ; lish chuv
+film: Robot tập kể chuyện
+stage robot@30 pip@70 :: vi: Bạn người máy đọc từng từ, đều đều.
+robot!shake ~beep :: robot: The. Dog. Ran. Up. The. Hill.
+pip!sleep ~snore :: vi: Nghe buồn ngủ quá!
+pip!hop :: pip: The big dog... ran up the hill!
+robot!hop ~beep :: vi: À! Người máy hiểu rồi.
+robot!happy robot!dance :: gran: The big dog ran up the hill!
+pip!dance rex@50 rex!hop ~cheer :: vi: Rex nghe hay quá, chạy lên đồi thật!
+
+== L02-05 | Final blends | Cụm phụ âm cuối từ
+open: Từ hôm nay, cuối từ có hai bạn chữ đứng cạnh nhau, mỗi bạn vẫn nói âm của mình.
+- Cuối từ: nd, nt, mp, st
++ blend | hand sand tent went jump lamp nest best
++ hear | wet went west / net next nest / lap lamp land
+- Cuối từ: lk, ft, lt, sk
++ blend | milk gift left help desk mask belt melt
++ spell | hand jump milk nest gift
++ hear | bet belt best / men mend melt
++ fam | -est | n b r v
+heart: put love
+sents: The lamp is on the desk. / I went to the tent. / Rex can jump and help.
+story: Camp at the pond
+pond camping@75^1.6 pip@30 gus@50 :: Pip and Gus went to camp.
+gus!hop :: Gus set up the tent on soft sand.
+cloud@15,30 ~whoosh camping!shake :: Then the wind was bad. Bang, bang!
+camping@75>90,15 pip!shock gus!shock :: Up, up went the tent!
+duck@70 camping@90,15>70,40 :: It fell on a duck nest.
+duck!happy duck!hop ~quack :: gus: It thinks this is a gift!
+gus!happy pip!happy duck!dance ~cheer :: The best camp has a duck in it!
+ask:
+en:Gus set up the... | *tent | lamp | desk
+en:The tent fell on a... | *duck nest | big ship | bus
+Vịt nghĩ cái lều là gì? | *Một món quà | Một con cáo | Đám mây
+write: The tent fell on the nest. = Cái lều rơi lên tổ.
+test: dust limp tusk felt ; femp lund
+film: Bữa sáng của Rex
+kitchen rex@25 glass-of-milk@55,58 :: rex: Milk! I went to get milk.
+rex@25>45 glass-of-milk!shake ~bark :: Bump! The milk is on the desk.
+glass-of-milk@55,58>60,85!spin rex!shock ~splash :: Then the milk is on the rug.
+rex!happy ~lick :: Then the milk is in Rex!
+mom@110>80 mom!shock :: mom: Who had the milk?
+rex!shake :: vi: Rex lắc đầu, nhưng ria mép trắng xóa.
+mom!happy mom!dance rex!dance ~cheer :: mom: You are such a pest! I love you.
+
+== L07-01 | Writing a complete sentence | Viết một câu đủ
+open: Hôm nay con làm nhà văn! Một câu đủ có ai, và làm gì.
+- Ai làm gì
++ t | The duck | Ai đây? {The duck}. Nhưng con vịt làm gì? Chưa đủ câu.
++ t | The duck jumps. | {The duck jumps.} Có ai, có làm gì. Đủ câu rồi!
++ quiz | Câu nào đủ? | *The dog ran. | The dog. | ran up
++ quiz | Câu nào đủ? | *Pip has a gift. | a big gift | has a
++ order | The dog went to bed. / Mom has a red lamp.
+- Câu của con
++ t | The dog ran. | Kiểm tra ba điều: chữ hoa đầu câu, khoảng trống giữa các từ, dấu chấm cuối câu.
++ fixit | the dog ran. = The dog ran. / Pip sat = Pip sat. / mom has a hat = Mom has a hat.
++ compose | Con nhìn tranh, viết một câu. | #dog #bone | The dog has a bun. | The dog | cap,end,space | 3
++ compose | Viết một câu về bạn con thích. | #mouse-face #cat #frog | Pip can jump. | I | cap,end,space | 3
+sents: The duck can jump.
+write: The dog has a bun. = Con chó có một cái bánh.
+film: Câu bị mất đuôi
+school quill@20 pat@60 :: quill: Tell me what you did, Pat.
+pat!happy :: pat: The big red fish...
+gus@85 gus!shock :: gus: What? What did it do?
+pat!shake ~hmm :: vi: Pat quên mất phần sau. Cả lớp hồi hộp.
+quill!hop :: quill: What did the fish do, Pat?
+fish@60,30!pop fish!hop pat!hop :: pat: The big red fish had a hat!
+top-hat@60,18!pop gus!dance quill!dance ~cheer :: gus: Yes! That is the end!
+
+== L02-06 | Initial l-blends | Cụm đầu từ có l
+open: Hai bạn chữ đứng đầu từ, nói thật nhanh nối vào nhau. Mình làm chậm trước nhé!
+- bl, cl, fl
++ blend | black block clap clock flag flat flip
++ hear | back black / cap clap / fat flat
+- gl, pl, sl
++ blend | glad glass plan plum sled slip slam
++ spell | clap flag plum sled
++ sort | Từ này bắt đầu bằng gì? | bl: black block blob | cl: clap clock club | fl: flag flat flip
+heart: out come
+sents: The flag is black. / Clap and come in!/ I slip on the sled.
+story: The sled
+snow sled@25 pip@25,62 :: Pip has a black sled.
+pat@60 :: pat: Is this the best plan?
+sled@25>70 pip@25,62>70,62 ~whoosh :: pip: Yes! Flip, flop, off we go!
+pat!shock sled!shake :: The sled hit a big black rock!
+pip@70,62>85,30 ~boing :: Up went Pip!
+snowman@85!pop pip!hop ~plop :: Plop! He fell on a big soft man!
+pat!dance pip!dance ~cheer :: pat: Clap, clap! I am glad you did not slip!
+ask:
+en:The sled is... | *black | pink | red
+en:Pip went... | *up | to bed | in a ship
+write: Pip has a black sled. = Pip có xe trượt màu đen.
+test: slug clip flop blink ; glab plim
+film: Đồng hồ hỏng
+room mantelpiece-clock@70,50 dad@25 :: The clock went tick, tock.
+mantelpiece-clock!shake ~clock :: Tick, tock, flip, flop!
+dad!shock :: dad: What a clock!
+dad@25>50 ~clock :: Tap. Clip. Slam!
+mantelpiece-clock!spin ~boing dad!shock :: The clock is mad!
+bird@70,30!pop ~chirp :: vi: Một chú chim nhảy ra khỏi đồng hồ!
+bird!fly dad!happy dad!dance ~cheer :: dad: What a glad clock!
+
+== L02-07 | Initial r-blends | Cụm đầu từ có r
+open: Âm r của tiếng Anh, lưỡi không chạm đâu cả. Con cong lưỡi lên và thử nhé!
+- br, cr, dr
++ blend | brick brush crab cross crash drum drop dress
+- fr, gr, pr, tr
++ blend | frog from grab grin press trip truck trash
++ hear | tuck truck / fog frog / dip drip / cash crash
++ spell | crab drum frog trip
+heart: have from down by
+sents: The frog can jump on the drum. / Gran has a red truck. / I love that dress.
+story: Gran and the crab
+beach gran@25 pickup-truck@75^1.6 :: Gran went on a trip. She has a red truck.
+crab@55 crab!hop :: A crab was on the sand.
+crab ~snap gran!shock :: Bang! It got Gran by the dress.
+gran!mad :: gran: Drop my dress, crab!
+drum@40,60!pop ~drum crab!happy :: Gran got a drum. Drum, drum, drum!
+crab!dance ~drum :: The crab let go. Tap, clap, tap, clap!
+gran!dance crab!dance ~cheer :: gran: I love this crab!
+ask:
+en:Gran has a... | *red truck | black sled | pink ring
+en:The crab got the... | *dress | frog | milk
+write: The crab is on the drum. = Con cua ở trên trống.
+test: grip brag crust trend ; drig frob
+film: Ếch đi xe tải
+city pickup-truck@25^1.8 gus@25,45 :: gus: Trip! Trip! I am on a trip!
+pickup-truck@25>45 gus@25,45>45,45 ~honk :: gus: Brum, brum, brum!
+cow@80 gus!shock ~moo :: vi: Két! Bò đứng giữa đường.
+gus :: gus: Can you get off the track?
+cow!shake ~moo :: vi: Bò không chịu tránh.
+gus!hop ~drum drum@60,55!pop :: gus: Drum, drum, drum!
+cow!dance gus!dance ~cheer :: vi: Bò mê tiếng trống, nhảy sang bên đường. Đi thôi!
+
+== L02-08 | Initial s-blends | Cụm đầu từ có s
+open: Rắn s thích đứng đầu hàng. Ssss, rồi nói tiếp thật nhanh nhé!
+- st, sp, sn, sk
++ blend | stop step stem spin spot snack snap skip skin
+- sm, sw, sc, tw
++ blend | smell swim swam scan twin twig twist
++ hear | top stop / pin spin / kin skin / wing swing
++ spell | stop swim snack spin
+heart: some want
+sents: Stop and smell this! / The twins can swim. / I want some snacks.
+story: Stop that snack!
+park pip@25 sandwich@50,70 :: Pip has a snack.
+sandwich!hop pip!shock ~boing :: The snack can skip!
+sandwich@50,70>75,70 pip@25>50 :: pip: Stop, snack, stop!
+sandwich!spin ~whoosh :: It can spin. It can swim. It can jump up a step!
+rex@110>90 rex!hop :: rex: Sniff, sniff! I smell a snack.
+-sandwich ant@80,80!pop ant@88,80!pop :: Then Pip got down. Who is in the snack?
+pip!happy rex!dance ant!dance ~cheer :: Ten ants! Pip can not stop ten ants.
+ask:
+en:Pip has a... | *snack | swing | twig
+en:The snack can... | *skip and spin | sleep | sing
+write: The snack can spin. = Món ăn biết xoay tròn.
+test: stun snip swift spud ; stob smed
+film: Sao biển đi lạc
+sea starfish@30,75 pat@70 fishing-pole@80,40 :: vi: Pat câu cá, nhưng lại câu được...
+star@50,60!pop pat!shock ~pop :: pat: A star?
+star!shake :: vi: Ngôi sao rơi từ trên trời xuống biển.
+pat!hop :: pat: Can you swim? Swim, star, swim!
+star!sad ~hmm :: vi: Sao không biết bơi.
+star@50,60>50,15!spin ~whoosh pat!happy :: pat: Spin! Spin and jump!
+star!happy glowing-star@30,15!pop pat!dance ~cheer :: vi: Sao đã về trời. Tối nay sao sáng nhất cho Pat!
+
+== L02-10 | Longer words and sentences | Từ dài hơn, câu dài hơn
+open: Từ dài không đáng sợ. Mình cắt đôi ra, đọc từng khúc, rồi ghép lại.
+- Cắt từ làm hai
++ syl | sun-set pic-nic nap-kin sand-box lunch-box bath-tub
++ blend | sunset picnic napkin upset
+- Câu dài
++ phrase | When the sun sets, / the frogs jump in the pond. ; The twins had a picnic / on top of the hill.
++ cloze | Mom put the snack in the {lunchbox/sunset/sandbox}. / We sat on the hill at {sunset/napkin/bathtub}.
++ spell | sunset picnic lunchbox
+heart: here one small
+sents: We had a picnic at sunset. / The napkin is in my lunchbox.
+story: The picnic
+hill pip@20 pat@40 basket@60 :: Pip and Pat had a picnic on the hill.
+sandwich@60,60!pop glass-of-milk@72,65!pop :: They had buns, plums and milk in a big lunchbox.
+ant@95,82 ant@95,82>70,82 :: One ant went up the hill. Then six. Then ten!
+pat!shock pip!shock :: pat: Get off my lunch, ants!
+cloud-with-rain@60,15 ~rain :: Then it was wet. Drip, drop, drip!
+umbrella@60,45!pop ant!happy :: The ants are wet and sad. Pip held up a napkin.
+pip!happy pat!happy ant!dance ~cheer :: They all had lunch at sunset. It was the best picnic!
+ask:
+en:Where was the picnic? | *on the hill | in the bathtub | at the shop
+en:Who went up the hill? | *ants | ducks | Gran
+en:When did they have lunch? | *at sunset | in bed | at ten
+write: We had a picnic at sunset. = Chúng mình đi dã ngoại lúc hoàng hôn.
+test: hotdog hilltop catnip ; wimbat
+film: Bồn tắm bay
+bed pip@50,60 bathtub@50^1.6 :: vi: Pip mơ thấy bồn tắm biết bay.
+night bathtub@50,55!fly pip@50,40!fly ~whoosh :: pip: Up, up, up! This is a bathtub jet!
+rooster@20,60!pop ~cluck :: pip: Get off, hen! No, get in!
+cow@80,30!fly ~moo :: pip: A cow? In the sunset?
+bathtub!spin pip!shock ~whoosh :: pip: Help! It spins!
+bed pip@50 pip!shock mom@75 ~crash -bathtub :: mom: Pip! Get up. It is not a jet, it is a bed!
+pip!happy mom!dance ~cheer :: vi: Giấc mơ vui quá!
+
+== L02-11 | Stage 02 check | Hội thi trên bến cảng
+open: Hôm nay bến cảng mở hội thi đọc và viết. Con đã sẵn sàng rồi!
+- Ôn âm và từ
++ blend | chick thick quack king wink block crust shelf think stand
++ hear | ship chip sip / thin tin fin / ring rink rim
++ sort | Từ này kết thúc bằng gì? | ng: king song wing | nk: pink think bank | nd: hand sand land
+- Viết
++ spell | shelf quick thing milk frog
++ order | The frog went back to the pond. / When will the ship get here?
++ compose | Viết hai câu về bức tranh. | #ship #fish #cat | The ship is big. A cat is on the ship. | The | cap,end,space | 6
+sents: The king and the frog sang a song on the ship.
+story: The big ship and the small ship
+sea ship@25^2 sailboat@70^1.2 :: The big ship and the small ship had a contest.
+ship@25>45 ~horn :: The big ship was quick. Swish, swish, swish!
+gus@70,58 sailboat!shake :: The small ship had Gus. He held on to the mast.
+ship!shake rock@52,82!pop ~crash :: Crunch! The big ship hit a rock and got stuck.
+gus!shock sailboat@70>62 :: gus: Can we go and win? No! We must help.
+sailboat@62>58 ship@45>40 ~ding :: Gus went back. He had a long, thick belt.
+ship!hop :: Gus and all his men got the big ship off the rock.
+gus!happy ship!dance sailboat!dance ~cheer :: They went in at sunset. Who was the best? All of them!
+ask:
+en:Why did the big ship stop? | *It hit a rock. | It was sunset. | Gus had a nap.
+en:What did Gus do? | *He went back to help. | He went to win. | He sat on a rock.
+en:Who is on the small ship? | *#frog | #cat | #dog
+write: The frog went to the pond. = Con ếch đi tới cái ao.
+test: chest thump swift plank grand ; shunk threck blosh
+film: Lễ hội bến cảng
+sea ship@50^2 pip@30 pat@70 :: vi: Lễ hội bến cảng bắt đầu!
+fireworks@30,20!pop fireworks@70,20!pop ~boom :: Bang! Pop! Crash!
+gus@15 gus!hop gran@88 :: gran: What a big bang!
+rex@50 rex!shock :: rex: Stop! I want my mom!
+gus@15>42 ~hmm :: gus: Here is my hand, Rex.
+rex!happy ~music :: vi: Có bạn bên cạnh, Rex hết sợ rồi.
+pip!dance pat!dance gus!dance rex!dance gran!dance ~cheer :: gran: Clap, clap! I love this!

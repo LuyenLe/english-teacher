@@ -1,0 +1,184 @@
+"""DRAFT machine voices for every clip in data/clips.json, checked by machine listeners. No clip here is approved for teaching.
+
+English: Kokoro-82M (Apache-2.0). Vietnamese: Piper voice vais1000 (data CC BY 4.0). Listeners: faster-whisper (MIT), wav2vec2 phoneme model (Apache-2.0).
+audio.py make MODELS CACHE i/n [kinds]   then   audio.py pack CACHE
+"""
+import sys, os, json, re, hashlib, wave, io, subprocess, glob, time
+import numpy as np
+sys.path.insert(0, os.path.dirname(__file__))
+from phon import ipa, CMU, EXTRA, prons, ORDER
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..")); REPO = os.path.abspath(ROOT + "/../.."); SR = 24000
+src = open(REPO + "/tools/draft-audio/make_audio.py").read()
+sys.path.insert(0, REPO + "/tools/content-authoring")
+H = {"__name__": "h", "__file__": REPO + "/tools/draft-audio/make_audio.py"}; exec(compile(src, "h", "exec"), H)
+shape, last_word, simple, distance = H["shape"], H["last_word"], H["simple"], H["distance"]
+# who: (voice, speed, pitch)
+V = {"": ("af_heart", 1, 1), "pip": ("af_sky", 1.02, 1.16), "pat": ("af_bella", 1, 1.08), "meg": ("af_jessica", 1, 1.12), "gus": ("am_puck", 1, 1.16), "rex": ("am_fenrir", 1.02, 1.04), "dad": ("am_michael", 1, 1), "mom": ("af_sarah", 1, 1),
+     "gran": ("af_aoede", .94, .96), "quill": ("af_kore", 1, 1), "chip": ("am_liam", 1.02, 1.2), "king": ("am_onyx", .96, 1), "robot": ("am_echo", .95, 1.03), "girl": ("af_nova", 1, 1.12), "boy": ("am_liam", 1, 1.22), "man": ("am_adam", 1, 1),
+     "dragon": ("am_fenrir", .95, .9), "snake": ("am_eric", .92, 1.05), "sheep": ("af_river", .98, 1.08), "mice": ("af_sky", 1.05, 1.28), "bee": ("af_nova", 1.05, 1.24), "owl": ("af_kore", .95, .95), "fox": ("am_eric", 1, 1.06), "snail": ("am_puck", .9, 1.12),
+     "bear": ("am_onyx", .95, .94), "duck": ("am_puck", 1.05, 1.25), "cow": ("af_alloy", .92, .92), "monkey": ("am_liam", 1.06, 1.18), "horse": ("am_adam", 1, .95)}
+NAMES = {"Pip": "pˈɪp", "Pat": "pˈæt", "Meg": "mˈɛɡ", "Gus": "ɡˈʌs", "Rex": "ɹˈɛks", "Quill": "kwˈɪl", "tiger": "tˈaɪɡɚ", "robot": "ɹˈoʊbɑːt"}
+FIX = {"the": "ðə", "a": "ə", "z": "zː", "un": "ˈʌn", "re": "ɹˈiː", "dis": "dˈɪs", "ful": "fəl", "less": "lˈɛs", "ly": "li", "ness": "nˈɛs", "ment": "mənt", "of": "ˈʌv", "to": "tˈuː", "read": "ɹˈiːd", "live": "lˈɪv", "wind": "wˈɪnd", "use": "jˈuːz", "tears": "tˈɪɹz", "I'm": "ˈaɪm"}
+h = lambda k: hashlib.sha1(k.encode()).hexdigest()[:16]
+norm = lambda t: re.sub(r"[^a-z0-9' ]+", " ", t.lower().replace("’", "'")).split()
+NUM = dict(zip("0 1 2 3 4 5 6 7 8 9 10 12 15 20 24 90 100".split(), "zero one two three four five six seven eight nine ten twelve fifteen twenty twentyfour ninety hundred".split()))
+
+def make(models, cache, part, kinds):
+    import onnxruntime as ort
+    from faster_whisper import WhisperModel
+    from kokoro_onnx import Kokoro
+    from scipy.signal import resample_poly
+    from piper import PiperVoice, SynthesisConfig
+    os.makedirs(cache, exist_ok=True)
+    EXTRA.update({k: [v.split()] for k, v in json.load(open(ROOT + "/content/pron.json")).items()})
+    clips = json.load(open(ROOT + "/data/clips.json")); first = {}
+    for c in ["common"] + ORDER:
+        for k in clips.get(c, []): first.setdefault(k, c)
+    lv = {c: int(s["st"][1]) for c, s in ((x["id"], x) for x in json.load(open(ROOT + "/data/course.json"))["les"])}
+    i, n = map(int, part.split("/"))
+    todo = [k for j, k in enumerate([k for k in first if k[0] in kinds]) if j % n == i - 1 and not os.path.exists(f"{cache}/{h(k)}.json")]
+    so = ort.SessionOptions(); so.intra_op_num_threads = 1
+    K = Kokoro.from_session(ort.InferenceSession(f"{models}/km/kokoro-v1.0.onnx", so), f"{models}/km/voices-v1.0.bin")
+    w2v = ort.InferenceSession(f"{models}/w2v/m.onnx", so); vocab = {v: q for q, v in json.load(open(f"{models}/w2v/vocab.json")).items()}
+    wm = WhisperModel(f"{models}/wh", device="cpu", compute_type="int8", cpu_threads=1) if set(kinds) & set("swx") else None
+    wv = WhisperModel(f"{models}/whs", device="cpu", compute_type="int8", cpu_threads=1) if "v" in kinds else None
+    pv = PiperVoice.load(f"{models}/vi/vi_VN-vais1000-medium.onnx") if "v" in kinds else None
+    if pv: pv.session = ort.InferenceSession(f"{models}/vi/vi_VN-vais1000-medium.onnx", so)
+    pad = np.zeros(6000, np.float32); f16 = lambda a: resample_poly(a, 2, 3).astype(np.float32)
+    def frames(a):
+        x = f16(a); x = (x - x.mean()) / np.sqrt(x.var() + 1e-7); return w2v.run(None, {w2v.get_inputs()[0].name: x[None]})[0][0].argmax(-1)
+    def phones(a):
+        o, p = [], -1
+        for t in frames(a):
+            if t != p and t > 3: o.append(vocab[t])
+            p = t
+        return "".join(o)
+    def kok(t, voice="af_heart", speed=.85, ph=False): return np.asarray(K.create(t, voice=voice, speed=speed, lang="en-us", is_phonemes=ph)[0], np.float32)
+    def one(p, sp, car): x = kok(car.format(p), speed=sp, ph=True); return shape(last_word(x) if len(car) > 4 else x)
+    def say_ph(p, simple_ref=None):
+        best = None; ref = simple(simple_ref or p)
+        for sp in (.8, .9, .7, 1.0):
+            for car in ("{}.", "lˈɪsən. {}.", "wˈʌn wˈɜːd, {}."):
+                x = one(p, sp, car); g = simple(phones(np.concatenate([pad, x, pad]))); d = distance(ref, g)
+                if best is None or d < best[0]: best = (d, x, g)
+                if d == 0: return best
+        return best
+    def en(text, who, lev):
+        vo, sp, pi = V[who]; t = re.sub(r"[\"“”_]", "", text).replace("“", ""); t = re.sub(r"\b(THAT|IS|ME|KING|AND|FRIEND|COPS)\b", lambda m: m[0].lower(), t)
+        base = (.8, .8, .84, .88, .92, .95, .97, .97)[lev] * sp / pi; ref = norm(t); best = None
+        for f in (1, .93, 1.08, .86):
+            x = kok(t, vo, base * f); on = np.where(np.abs(x) > .01)[0]; x = x[max(0, on[0] - 400):on[-1] + 900] if len(on) else x
+            seg, _ = wm.transcribe(f16(np.concatenate([pad, x, pad])), language="en", beam_size=2, word_timestamps=True, condition_on_previous_text=False)
+            ws = [w for s in seg for w in s.words]; got = [NUM.get(q, q) for w in ws for q in norm(w.word)]
+            d = 0 if "".join(ref) == "".join(got) else distance([NUM.get(q, q) for q in ref], got)
+            if best is None or d < best[0]: best = (d, x, ws, " ".join(got))
+            if d == 0: break
+        d, x, ws, got = best; tk = text.split(); dur = len(x) / SR
+        ws2 = [w for w in ws if norm(w.word)]
+        if len(ws2) == len(tk): tm = [[max(0, w.start - .25), min(dur, w.end - .25)] for w in ws2]
+        else:
+            le = [len(w) + 1.5 + 3 * (w[-1] in ".,!?") for w in tk]; c = np.concatenate([[0], np.cumsum(le)]) / sum(le) * dur; tm = [[float(a), float(b)] for a, b in zip(c, c[1:])]
+        for q in range(1, len(tm)): tm[q][0] = max(tm[q][0], tm[q - 1][0] + .05)
+        if pi != 1: x = resample_poly(x, 100, int(round(100 * pi))).astype(np.float32); tm = [[a / pi, b / pi] for a, b in tm]
+        if who == "robot": tt = np.arange(len(x)) / SR; x = x * (.55 + .45 * np.sin(2 * np.pi * 70 * tt)).astype(np.float32)
+        x = x * (.09 / (np.sqrt((x[np.abs(x) > .02] ** 2).mean()) + 1e-6)); x = x * min(1, .89 / np.abs(x).max())
+        return x, tm, d, max(1, len(ref) // 6), got
+    def word(w):
+        lw = w.lower()
+        if " " in w: x, tm, d, m, got = en(w, "", 0) if wm else (shape(kok(w + ".", speed=.8)), 0, 0, 1, ""); return x, d <= m, got
+        p = FIX.get(w) or FIX.get(lw) or (ipa(prons(lw)[0]) if prons(lw) else None)
+        if not p: return shape(kok(w + ".", speed=.8)), True, "đọc theo chữ"
+        d, x, g = say_ph(p); ok = d <= (0 if len(simple(p)) < 4 else 1 if len(simple(p)) < 7 else 2)
+        if not ok:  # second listener: does the word model write the word itself?
+            for y in (x, shape(last_word(kok(f"lˈɪsən. {p}.", speed=.85, ph=True))), shape(kok(p + ".", "af_bella", .85, True)), shape(kok(p + ".", "af_sarah", .85, True))):
+                got = "".join(norm(" ".join(s.text for s in wm.transcribe(f16(np.concatenate([pad, y, pad])), language="en", beam_size=3, condition_on_previous_text=False)[0])))
+                if got == lw.replace("'", "'") or any(ipa(a) == p for a in prons(got) or []): return y, True, g + " / nghe chữ: " + got
+        return x, ok, g
+    def viet(t):
+        t = re.sub(r"\b(%s)\b" % "|".join(NAMES), lambda m: f"[[{NAMES[m[1]]}]]", t); best = None; t = t.replace("...", ",")
+        ref = re.sub(r"[^\w ]", "", re.sub(r"\[\[.*?\]\]", "", t).lower()).split()
+        for q, (ls, ns) in enumerate(((1.22, .5), (1.3, .4), (1.15, .55), (1.22, .6))):
+            b = io.BytesIO(); w = wave.open(b, "wb"); pv.synthesize_wav(t, w, syn_config=SynthesisConfig(length_scale=ls, noise_scale=ns)); w.close(); b.seek(0); w = wave.open(b)
+            x = resample_poly(np.frombuffer(w.readframes(9 ** 9), "<i2").astype(np.float32) / 32768, 160, 147).astype(np.float32)
+            on = np.where(np.abs(x) > .012)[0]; x = x[max(0, on[0] - 400):on[-1] + 900]
+            seg, _ = wv.transcribe(f16(x), language="vi", beam_size=1, condition_on_previous_text=False); got = re.sub(r"[^\w ]", "", " ".join(s.text for s in seg).lower()).split()
+            d = distance(ref, got) / max(1, len(ref))
+            if best is None or d < best[0]: best = (d, x, " ".join(got))
+            if d <= .25: break
+        d, x, got = best; return x * min(.085 / (np.sqrt((x[np.abs(x) > .02] ** 2).mean()) + 1e-6), .89 / np.abs(x).max()), d, got
+    old = {"S": "s", "AE": "a", "T": "t", "P": "p", "IH": "i", "N": "n", "M": "m", "D": "d", "G": "g", "AA": "o", "K": "k", "EH": "e", "AH": "u", "R": "r", "HH": "h", "B": "b", "F": "f", "L": "l", "JH": "j", "V": "v", "W": "w", "Y": "y", "Z": "z", "K S": "x", "SH": "sh", "CH": "ch"}
+    cut = {"TH": ("mˈæθ", "θ"), "DH": ("bɹˈiːð", "ð"), "NG": ("sˈɪŋ", "ŋ"), "NG K": ("θˈɪŋk", "ŋ")}
+    def rd(f): return np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", f, "-f", "f32le", "-ac", "1", "-ar", str(SR), "-"], capture_output=True).stdout, "<f4").copy()
+    def phoneme(p):
+        if p in old: return rd(f"{REPO}/content-drafts/audio/aud-ph-{old[p]}.mp3"), True, "bản đã có"
+        if p in cut:
+            w, t = cut[p]
+            for sp in (.6, .7, .8):
+                x = np.concatenate([pad, shape(kok(w + ".", speed=sp, ph=True)), pad]); fr = frames(x); ix = [q for q, v in enumerate(fr) if vocab.get(v) == t]
+                if ix:
+                    pv0 = [q for q, v in enumerate(fr[:ix[0]]) if v > 3][-1]; a = int((pv0 * .35 + ix[0] * .65) * 480 * 1.0); y = x[a:-6000]; f = min(400, len(y) // 5); y[:f] *= np.linspace(0, 1, f); return shape(y, rms=.06 if p != "NG" else .09), True, f"cắt từ {w}"
+            return np.zeros(2400, np.float32), False, "không cắt được"
+        if p == "K W": x = shape(kok("kwə.", speed=.8, ph=True)); return x, True, "kwə"
+        q = ipa([a + ("1" if a in ("EY", "AY", "OW", "UW", "UH", "IY", "AO", "AA", "ER", "EH", "IH", "OY", "AW") else "0" if a == "AH" else "") for a in p.split()]); d, x, g = say_ph(q); return x, d <= 1, g
+    t0 = time.time()
+    for c, k in enumerate(todo):
+        kind, body = k[0], k[2:]; tm = None
+        try:
+            if kind == "w": x, ok, got = word(body)
+            elif kind == "x": w, p = body.split(":"); q = ipa(p.split()); d, x, got = say_ph(q); ok = d == 0 or (d <= 1 and len(q) > 5)
+            elif kind == "n": x, ok, got = rd(f"{REPO}/content-drafts/audio/aud-ln-{body}.mp3"), True, "bản đã có"
+            elif kind == "p": x, ok, got = phoneme(body)
+            elif kind == "s": who, t = body.split(":", 1); x, tm, d, m, got = en(t, who, lv.get(first[k], 0)); ok = d <= m
+            else:
+                xs, ok, got = [], True, []
+                for q in re.split(r"(\{[^}]*\})", body):
+                    if q.startswith("{"): xs.append(q[1:-1])
+                    elif re.search(r"\w", q): x, d, g = viet(q.strip(" ,:.") + ("." if len(q) > 3 else "")); xs.append(x); got.append(g); ok = ok and (d <= .67 or len(q.split()) < 4)
+                x = xs; got = " / ".join(got)
+        except Exception as e: print("LỖI", k, repr(e)[:200], flush=True); continue
+        if kind == "v": a = [q if isinstance(q, str) else q.astype(np.float32) for q in x]; np.save(f"{cache}/{h(k)}.npy", np.array(a + [None], dtype=object), allow_pickle=True)
+        else: np.save(f"{cache}/{h(k)}.npy", x.astype(np.float16))
+        json.dump({"k": k, "ok": bool(ok), "heard": got, **({"tm": tm} if tm else {})}, open(f"{cache}/{h(k)}.json", "w"), ensure_ascii=False)
+        if c % 100 == 0: print(part, c, len(todo), round(time.time() - t0), flush=True)
+    print(part, "xong", len(todo), round(time.time() - t0), flush=True)
+
+def pack(cache):
+    """One mp3 per lesson; data/a-<lesson>.json gives [start, length, word times] of every clip."""
+    from phon import G
+    clips = json.load(open(ROOT + "/data/clips.json")); common = set(clips["common"]); bad = {}; tot = 0
+    def load(k):
+        f = f"{cache}/{h(k)}"
+        if not os.path.exists(f + ".json"): return None, None
+        m = json.load(open(f + ".json")); return np.load(f + ".npy", allow_pickle=k[0] == "v"), m
+    def flat(k):
+        a, m = load(k)
+        if a is None or not m["ok"]: return None, m
+        if k[0] != "v": return a.astype(np.float32), m
+        o = []
+        for q in a[:-1]:
+            if isinstance(q, str):
+                lo = q.lower(); c = [f"w:{q}", f"w:{lo}", f"s::{q}"]
+                if len(q) <= 2 and lo in G: c = ["p:" + " ".join(z.rstrip("012") for z in G[lo][0][0])] + c
+                y = next((flat(z)[0] for z in c if z[0] == "p" and z in common or os.path.exists(f"{cache}/{h(z)}.json")), None)
+                if y is None: return None, {"k": k, "heard": "thiếu tiếng Anh " + q}
+                o += [np.zeros(2600, np.float32), y, np.zeros(3600, np.float32)]
+            else: o.append(q)
+        return np.concatenate(o), m
+    os.makedirs(ROOT + "/audio", exist_ok=True)
+    for c, ks in clips.items():
+        pos, idx, buf = 0, {}, [np.zeros(3600, np.float32)]; pos = 3600
+        for k in ks:
+            if c != "common" and k in common: continue
+            a, m = flat(k)
+            if a is None: bad[k] = (m or {}).get("heard", "chưa làm"); continue
+            e = [round(pos / SR, 3), round(len(a) / SR, 3)]
+            if m.get("tm"): e.append([round(t[0], 2) for t in m["tm"]])
+            idx[k] = e; g = np.zeros(4800, np.float32); buf += [a, g]; pos += len(a) + len(g)
+        x = np.concatenate(buf); f = f"{ROOT}/audio/{c}.mp3"
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", "-b:a", "40k", "-map_metadata", "-1", f], input=x.astype("<f4").tobytes(), check=True)
+        json.dump(idx, open(f"{ROOT}/data/a-{c}.json", "w"), ensure_ascii=False, separators=(",", ":")); tot += os.path.getsize(f)
+    json.dump({"status": "machine voice, not approved", "failed": bad}, open(ROOT + "/data/audio-report.json", "w"), ensure_ascii=False, indent=1)
+    print("gói", len(clips), f"{tot / 1e6:.1f} MB", "không dùng được", len(bad))
+
+if __name__ == "__main__":
+    pack(sys.argv[2]) if sys.argv[1] == "pack" else make(sys.argv[2], sys.argv[3], sys.argv[4], sys.argv[5] if len(sys.argv) > 5 else "pnwxsv")

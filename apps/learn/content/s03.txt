@@ -1,0 +1,601 @@
+@@ S03 | Khu rừng phép thuật | Nguyên âm dài, chữ e phép thuật | forest
+
+== L03-09 | Open syllables and y | Nguyên âm nói tên mình; y ở cuối từ
+open: Khi không có ai đứng sau chặn lại, nguyên âm được nói to tên của mình. Mình nghe thử nhé!
+- e=person-gesturing-ok:he o=person-running:go : he she we me be go no so hi
+- y=cloud:sky : my by fly cry try dry sky shy
++ hear | he hen / go got / she shed / so sock
++ sort | Nguyên âm nói tên hay nói âm ngắn? | go: go no she we | got: got hen shed not
+heart: says goes fall dragon
+sents: The shy duck can fly. / Why is the sky so big? / We go by the pond.
+story: The shy dragon
+forest dragon@75 :: A shy dragon sat by a log.
+meg@25 meg!hop :: meg: Hi! Can you fly?
+dragon!sad :: dragon: No. I try and I try. I fall.
+dragon!hop ~crash :: He got up on the log. Flap, flap, flop!
+meg!shake :: meg: Do not cry. Dry off and try, try, try!
+dragon@75>50,25!fly ~whoosh meg!happy :: Flap, flap, flap! Up in the sky he went.
+meg!dance dragon!dance ~cheer :: dragon: I can fly! My, my, my!
+ask:
+en:The dragon is... | *shy | mad | wet
+en:Can the dragon fly at the end? | *Yes | No
+Meg khuyên rồng làm gì? | *Thử lại nhiều lần | Đi ngủ | Bỏ cuộc
+write: He can fly in the sky. = Bạn ấy bay được trên trời.
+test: pry sty spy ; bly fo
+film: Khóc nhè
+night baby@50!sleep hatching-chick@20,40 :: vi: Đêm ở rừng phép thuật, có tiếng ai khóc.
+baby!shock ~cry :: gran: Why do you cry?
+meg@15 meg!hop :: meg: Try a hug!
+baby!sad ~cry :: gran: No, no, no.
+dragon@110,25>75,25!fly baby!shock ~whoosh :: dragon: Hi! Hop on!
+baby!happy dragon!dance :: vi: Em bé cười khanh khách. Rồng cõng em bay một vòng.
+baby@50>50,25!fly dragon!fly ~cheer :: gran: Fly, fly, fly!
+
+== L03-01 | Split digraph a_e | Chữ e phép thuật: a_e
+open: Chữ e ở cuối từ có phép thuật! Bạn ấy im lặng, nhưng làm chữ a nói tên của mình.
+- a_e=birthday-cake:cake : cake lake name game gate wave cave plane
++ magic | cap=cape tap=tape man=mane plan=plane mad=made
++ hear | cap cape / tap tape / mad made / man mane
+- Đọc và viết
++ blend | snake shade grape plate brave shake make take
++ spell | cake gate name snake
++ fam | -ame | n g s t
+heart: today your
+sents: Jake has a cape. / We made a big cake. / The snake is in the shade.
+story: Kate and the cake
+forest girl@25 birthday-cake@55,60 :: Kate made a cake. It was a grape cake.
+snake@110>85 snake!hop :: A snake came by the gate.
+snake :: snake: What is that? I want it!
+girl!shake :: girl: No! You can not take it.
+snake!sad :: The snake went back to the cave. He was sad. No cake for him.
+girl@25>60 birthday-cake@55,60>75,60 ~hmm :: Then Kate came to the cave. She had the cake.
+birthday-cake!shake snake!happy girl!dance ~cheer :: girl: Wake up, Snake! I made this cake for you!
+ask:
+en:What did Kate make? | *a cake | a cape | a kite
+en:Who is the cake for? | *the snake | Dad | the king
+Vì sao lúc đầu Kate không cho rắn ăn? | *Muốn tạo bất ngờ | Bánh hỏng | Kate ghét rắn
+write: Kate made a cake for the snake. = Kate làm bánh cho rắn.
+test: vase crate scale flame ; plame zake
+film: Cây đũa của chữ e
+castle L:e@20 magic-wand@30,45 :: vi: Bạn chữ e cầm đũa thần đi dạo.
+W:cap@60,45!pop ~pop billed-cap@85,45!pop :: Cap!
+L:e!hop -W:cap -billed-cap W:cape@60,45!pop superhero@85,55!pop ~magic :: Cape!
+-W:cape -superhero W:can@60,45!pop canned-food@85,55!pop ~pop :: Can!
+L:e!hop -W:can -canned-food W:cane@60,45!pop probing-cane@85,55!pop ~magic :: Cane!
+pat@85 W:cane!shake L:e!dance pat!dance ~cheer :: pat: Shake it, brave E!
+
+== L03-02 | Split digraphs i_e, o_e | Chữ e phép thuật: i_e, o_e
+open: Hôm nay chữ e phép thuật giúp thêm hai bạn i và o.
+- i_e=kite:kite : kite bike time five smile slide ride hide
+- o_e=bone:bone : bone home nose rope stone hole joke smoke
++ magic | kit=kite pin=pine rid=ride hop=hope not=note rob=robe
++ hear | kit kite / hop hope / not note / rip ripe
++ spell | bike home five nose
++ sort | Từ này có nguyên âm nào nói tên mình? | a: cake game plane | i: bike smile five | o: home rope joke
+heart: gone done oh good
+sents: Mike can ride his bike home. / The stone fell in the hole. / I hope you like my joke.
+story: Five smiles
+forest bicycle@30 pip@30,60 :: Pip will ride his bike home. It is late.
+pip :: pip: One smile for the sun! That is one.
+rock@60,85!pop bicycle!shake ~crash pip!sad :: Bump! His bike hit a stone. No smile.
+gus@110>80 :: gus: Hold my hand. I will get you up.
+pip!happy :: Two smiles. One for Pip, one for Gus.
+gus!happy pip!hop :: gus: Here is a joke. Why did the bike nap?
+pip!shake :: pip: Why?
+gus!dance pip!dance ~cheer :: gus: It had to go home and hide!
+ask:
+en:What did the bike hit? | *a stone | a bone | a rose
+en:Who told a joke? | *Gus | Mom | the bike
+Vì sao Pip hết cười? | *Xe vấp phải đá | Trời mưa | Mất mũ
+write: I ride my bike home. = Mình đạp xe về nhà.
+test: vine globe mile stole dive ; spobe tibe
+film: Nụ cười bị giấu
+hill sun-behind-cloud@80,18 mom@30 mom!sad :: vi: Hôm nay mẹ không cười.
+pip@60 pip!hop :: pip: Where did it hide?
+rex@85 rex!shake ~sniff :: rex: Not in the hole!
+gus@15 gus!shake :: gus: Not on my nose!
+pip!hop kite@60,20!fly ~whoosh :: pip: I made a kite. It has a smile on it!
+mom!happy :: mom: It is the best time of my life!
+mom!dance pip!dance rex!dance gus!dance ~cheer :: vi: Nụ cười đã về nhà!
+
+== L03-03 | Split digraphs u_e, e_e | Chữ e phép thuật: u_e, e_e
+open: Còn hai bạn u và e nữa. Bạn u có khi nói là you, có khi nói là oo.
+- u_e=ice:cube : cube cute tube mule rule flute tune use
+- e_e=bust-in-silhouette:Pete : these Pete Eve
++ magic | cub=cube tub=tube cut=cute us=use pet=Pete
++ hear | cut cute / tub tube / us use
++ spell | cube cute tune use
++ cloze | Pete has a {mule/mole} and a flute. / The {cute/cut} cub is in the tube.
+heart: any many
+sents: The cute mule can hum a tune. / Pete will use these cubes. / June made a rule.
+story: The mule and the flute
+forest horse@60 boy@25 :: Pete has a mule. The name of the mule is Duke.
+horse!shake boy!sad :: Duke will not go. He will not take one step.
+boy :: boy: Go, Duke! It is hot, and I want to get home!
+boy!happy ~hmm :: Then Pete got his flute.
+boy!hop ~music horse!hop :: He made up a cute tune. Duke got up!
+horse@60>80 boy@25>50 ~music :: Step, step, step. Duke went to the tune.
+horse!dance boy!dance ~cheer :: Rule one: if you want a mule to go, use a flute!
+ask:
+en:Who is Duke? | *a mule | a cub | a man
+en:What did Pete use? | *a flute | a rope | a bike
+Vì sao Duke chịu đi? | *Nghe tiếng sáo | Được ăn | Bị đẩy
+write: Pete has a cute mule. = Pete có con la dễ thương.
+test: fuse mute dune ; blute rupe
+film: Gấu con và cục đá
+snow bear@30 ice@60,75 :: vi: Gấu con thấy một cục đá lấp lánh.
+bear!hop :: gus: A cube! A cute cube!
+bear@30>50 ~lick bear!shock :: vi: Ối! Lưỡi gấu dính chặt vào đá.
+pip@85 pip!shock :: pip: Rule one: do not lick a cube!
+pip@85>70 ~music :: vi: Pip thổi sáo cho ấm. Đá tan dần.
+-ice bear!happy droplet@60,75!pop ~pop :: pip: Use a cup, not a cube!
+bear!dance pip!dance ~cheer :: vi: Lần sau gấu nhớ rồi nhé!
+
+== L05-04 | Soft c and soft g | c và g nói âm mềm
+open: Gặp e, i hoặc y, chữ c và chữ g bỗng nói giọng khác. Con đoán xem?
+- c=ice:ice : ice nice rice mice face race place city cent
+- g=person-in-bed:cage : cage page stage huge gem
++ sort | Chữ c này nói k hay nói s? | k: cat cup cake crab | s: ice face mice city
++ sort | Chữ g này nói g hay nói j? | g: gum get gate game | j: cage page gem huge
++ spell | ice race page huge
+heart: only once cold
+sents: Six mice had a race on the ice. / The huge cage is on the stage. / Once, a gem fell in the rice.
+story: The mice on ice
+snow mouse@20 mouse-face@32,70 :: Five nice mice had a race on the ice.
+mouse@20>50 ~whoosh :: The mice went quick! Slip, slide, spin!
+hole@60,85!pop mouse!shock :: Stop! The ice has a huge hole.
+cat@85!pop cat!hop :: A cat came to the place. It had a big smile.
+mouse!hop :: mice: Can you help us?
+cat!happy ladder@60,60!pop :: The cat put a pole on the hole. The mice ran on the pole. Tap, tap, tap!
+mouse!dance cat!dance ~cheer :: The cat got a hug from five nice mice. What a race!
+ask:
+en:Where was the race? | *on the ice | on a stage | in a cage
+en:Who helped the mice? | *a cat | a king | a snake
+Con mèo trong truyện thế nào? | *Tốt bụng | Hung dữ | Buồn ngủ
+write: The mice had a race. = Lũ chuột chạy đua.
+test: spice trace gems lace ; vace gice
+film: Hạt gạo khổng lồ
+city cooked-rice@55 pip@20 :: vi: Pip nấu nồi cơm bé xíu.
+cooked-rice@55^1>55^2 ~magic pip!shock :: pip: Is it... huge?
+cooked-rice!shake ~boing :: vi: Hạt gạo cứ nở, nở mãi!
+mouse@85 mouse!hop :: Mice came from all the city!
+mouse!happy ~crunch :: Nice rice! Nice rice!
+cooked-rice@55^2>55^0.7 pip!happy ~yum :: pip: We had rice, and rice, and rice!
+pip!sleep mouse!sleep ~snore :: vi: Cả thành phố no căng bụng.
+
+== L05-03 | Endings -ed and -ing | Đuôi ed và ing
+open: Muốn kể chuyện đã qua thì thêm ed. Muốn nói việc đang làm thì thêm ing.
+- Đuôi ing
++ t | jump | {jump}. Nhảy.
++ t | jumping | {jumping}. Đang nhảy. Thêm ing.
++ blend | jumping singing fishing resting camping
++ t | hop hopping | Từ ngắn như {hop} thì nhân đôi chữ cuối: {hopping}.
++ blend | hopping running swimming sitting digging
+- Đuôi ed nói ba kiểu
++ t | jumped | {jumped}. Đuôi ed nói {t}.
++ t | hugged | {hugged}. Đuôi ed nói {d}.
++ t | rested | {rested}. Đuôi ed thành một nhịp nữa.
++ sort | Đuôi ed nói thế nào? | t: jumped kissed hopped | d: hugged filled smiled | id: rested landed lifted
++ cloze | The frog is {jumping/jumped} now. / We {jumped/jumping} on the bed and then it broke.
++ spell | jumping hopped running landed
+heart: now over
+sents: The frogs are hopping and singing. / Rex jumped up and licked my face. / We rested in the shade.
+story: The missing king
+castle prince@50 :: The king was napping. Then his bed was rocking.
+prince@50>50,20!fly ~whoosh :: The bed lifted up! It drifted off in the sky.
+hill prince@50,30!fly bed@50,45!fly :: king: Help! My bed is flying!
+pip@20 pip!hop :: pip: Stop kicking, King! Try singing!
+prince!hop ~music bed@50,45>50,80 :: The king hummed and the bed went down.
+~crash prince!shock :: It landed on a huge cake. Smash!
+pip@20>35 prince!happy pip!dance prince!dance ~cheer :: king: Yum! I love landing on a cake!
+ask:
+en:What lifted up? | *the bed | the cake | the ship
+en:Where did the bed land? | *on a cake | in the sea | on a rock
+en:How did the king stop the bed? | *He was singing. | He was kicking. | He was fishing.
+write: The bed landed on a cake. = Cái giường đáp xuống chiếc bánh.
+test: packed tugging blended hissing ; plimmed
+film: Bắt trộm bánh
+kitchen pie@60,60 pip@20 :: vi: Mẹ vừa nướng bánh. Ai đó đang đến gần.
+rex@110>80 rex!shake ~sniff :: gran: Who is sniffing?
+rex@80>70 ~lick :: gran: Who is licking?
+-pie ~crunch rex!happy :: gran: Who is munching?
+gran@40 gran!mad :: gran: Rex! Who grabbed my pie?
+rex!sad :: rex: I sniffed. I licked. I munched. It is gone!
+gran!happy rex!dance gran!dance ~cheer :: gran: Next time, stop at sniffing!
+
+== L03-04 | ai and ay | ai và ay
+open: Âm này có hai cách viết. ai thường ở giữa từ, ay thường ở cuối từ.
+- ai=cloud-with-rain:rain : rain train tail snail paint nail mail wait
+- ay=calendar:day : day play say stay clay tray way gray
++ sort | ai hay ay? Con nhớ: ay ở cuối từ. | ai: rain tail snail paint | ay: day play stay tray
++ spell | rain day train play
++ hear | pan pain / ran rain / man main / bran brain
+heart: again
+sents: The snail plays in the rain. / We will paint all day. / Wait for the train!
+story: Snail on a train
+forest snail@20 railway-track@60 locomotive@80^1.5 :: Snail wants to get on the train.
+snail@20>25 :: He is not quick. The train will not wait!
+locomotive!shake ~train snail!shock :: man: Get on, get on! We must not wait!
+cloud-with-rain@50,15 ~rain :: Then the rain came. Drip, drip. The track was a lake!
+locomotive!sad :: The train had to stay. It can not go in the rain.
+snail@25>70 snail!happy :: Snail likes rain! He slid and slid all the way.
+sun-with-face@80,15!pop -cloud-with-rain locomotive!walk snail!dance ~cheer :: snail: Hip, hip! It is my day!
+ask:
+en:Why did the train stay? | *It was raining. | It was sunset. | The snail was mad.
+en:Snail likes... | *rain | trains only | ice
+Nhờ đâu ốc sên kịp tàu? | *Trời mưa, tàu phải dừng | Ốc chạy nhanh | Bạn cõng
+write: The snail got on the train. = Ốc sên lên tàu.
+test: drain sway faint clay ; plaim dway
+film: Bức tranh ngày mưa
+room pip@25 pip!sad cloud-with-rain@85,18 ~rain :: pip: Rain, rain, go away!
+gran@60 artist-palette@75,60 gran!hop :: gran: Then we stay and paint!
+pip!happy framed-picture@45,40!pop ~pop :: pip: I will paint a train.
+rex@110>85 rex!hop ~splash :: gran: Wait, Rex! Not the paint!
+rex!shake ~splash pip!shock gran!shock :: vi: Rex vẫy đuôi. Sơn bắn khắp phòng!
+framed-picture!spin ~ding :: gran: It is the best paint day!
+gran!dance rex!dance pip!dance rainbow@85,18!pop -cloud-with-rain ~cheer :: pip: Your tail... it can paint!
+
+== L03-05 | ee and ea | ee và ea
+open: Hôm nay miệng con sẽ cười thật tươi khi nói âm này. Nói i i i kéo dài nào!
+- ee=honeybee:bee : bee tree see feet green sleep three sheep
+- ea=leafy-green:leaf : leaf sea eat read team dream beach clean
++ hear | ship sheep / sit seat / bit beat / fill feel
++ spell | tree sheep eat sea
++ sort | Âm ngắn hay âm dài? | sit: sit ship bit hill | seat: seat sheep beat heel
+heart: people been
+sents: Three sheep sleep by the tree. / I can see the green sea. / We eat a treat at the beach.
+story: The sheep who can not sleep
+night ewe@50 deciduous-tree@85 :: The sky is black, but Sheep can not sleep.
+bee@20,40!fly ~buzz :: bee: Sip this sweet tea.
+ewe!shake :: Sheep had three cups of tea. Still she did not sleep.
+gus@110>75 gus!hop :: gus: Feed me a bug, and I will sing for you!
+ewe!shock ~ribbit :: Gus sang. It was a bad dream!
+ewe@50>30 pig@15!sleep :: Then Sheep went to see Pig. Pig was deep in sleep.
+ewe!happy :: sheep: He is so neat and clean! And his bed is so soft.
+ewe!sleep ~snore :: Sheep sat down on his feet, and then... she sleeps!
+ask:
+en:Sheep can not... | *sleep | eat | see
+en:How many cups of tea did she have? | *three | ten | six
+en:Where did Sheep sleep at the end? | *on the feet of Pig | in the sea | in a tree
+write: Three sheep sleep by the tree. = Ba con cừu ngủ cạnh cái cây.
+test: creep steam bleed cheat ; steeb neab
+film: Ai ăn hết trà bánh?
+forest deciduous-tree@80^1.6 pip@25 teapot@45,68 :: pip: Tea time! Green tea and sweets!
+bee@110,30>60,40!fly ~buzz :: bee: I need a sip. A sweet, sweet sip!
+ewe@110>62 ewe!hop :: sheep: I will eat the leaf in it.
+teapot!shake ~rattle pip!shock :: pip: See? The pot is speaking!
+teapot!hop -teapot mouse@45,75!pop ~pop :: mice: Please! I need to sleep!
+pip!happy ewe!dance bee!dance mouse!dance ~cheer :: vi: Hóa ra ấm trà là nhà của chuột nhắt!
+
+== L03-06 | igh and ie | igh và ie
+open: Ba chữ i, g, h đứng cạnh nhau mà chỉ nói một âm thôi. Con xem nhé!
+- igh=light-bulb:light : light night high right bright fight tight flight
+- ie=pie:pie : pie tie lie cried tried
++ hear | lit light / fit fight / bit bite / rid ride
++ spell | night light high pie
++ sort | Cách viết nào của âm này? | igh: night light high | i_e: bike time five | y: fly sky my
+heart: could would her full
+sents: The light is bright at night. / He tried the pie. / The kite went high in the sky.
+story: The bright light
+night meg@25 deciduous-tree@85^1.5 :: It was night. Meg had to go home, but she had no light.
+meg!sad :: meg: It is not bright. I might fall!
+glowing-star@60,40!fly ~magic :: Then she could see a light. It was high up by the tree.
+meg@25>50 :: meg: Are you a bug?
+glowing-star!hop ~ding :: The light went left. The light went right. Meg went with it.
+house@20^1.5!pop meg@50>35 meg!happy :: There it was! Her home, and a hot pie.
+glowing-star@60,40>35,30 meg!dance ~cheer :: meg: Good night, my bright light!
+ask:
+en:It was... | *night | lunch time | the end of the race
+en:What helped Meg go home? | *a light | a kite | a bike
+Vì sao Meg sợ? | *Trời tối, sợ ngã | Có sói | Bị lạc bạn
+write: The night light is bright. = Đèn ngủ sáng.
+test: sight fright slight dried ; prigh vie
+film: Hiệp sĩ sợ tối
+castle prince@50 crescent-moon@80,15 :: king: Night is here. I need five lights!
+light-bulb@20,30!pop light-bulb@80,40 ~pop :: king: More light! Bright, bright light!
+pip@20 pip!shock :: pip: King, is it that you do not like the night?
+prince!sad :: king: I... I might have a bit of fright.
+pip!happy -light-bulb glowing-star@35,20!pop star@65,25!pop ~magic :: pip: Lie on your back. See the sky!
+prince!happy ~music :: king: My, oh my! The sky is full of light!
+prince!sleep pip!sleep ~snore :: vi: Từ đó nhà vua hết sợ bóng tối.
+
+== L05-09 | Contractions | Viết gọn: I'm, can't, it's
+open: Khi nói nhanh, hai từ dính lại thành một. Dấu phẩy trên cao đứng thay cho chữ bị bỏ đi.
+- Dính lại thành một
++ t | I am → I'm | {I am} thành {I'm}. Chữ a bị bỏ đi, dấu phẩy đứng thay.
++ t | can not → can't | {can not} thành {can't}.
++ t | it is → it's | {it is} thành {it's}.
++ join | I am=I'm / can not=can't / it is=it's / he is=he's / did not=didn't / we will=we'll / that is=that's / do not=don't
+- Dùng trong câu
++ cloze | {I'm/I'll} five today. / Rex {can't/can} fly, but he can run. / {It's/Is} time to go home.
++ hear | can can't / he he's / we we'll
++ quiz | en:He's at home. | *He is at home. | He will go home. | He has no home.
++ quiz | en:We don't like rain. | *We do not like rain. | We did like rain. | We like rain.
++ spell | can't didn't it's I'm
+heart: I'm I'll don't you're they're
+sents: I'm glad it's not raining. / We can't see the train. / Don't run on the ice!
+story: Don't press it!
+space robot@50 red-circle@75,60 :: robot: I'm Zip. Don't press the red thing!
+pat@20 pat!hop :: pat: Why can't I press it?
+robot!shake ~beep :: robot: It's not safe. That's why.
+pat@20>62 pat!happy :: Pat didn't stop. She went up to it.
+red-circle!hop ~beep robot!shock :: Beep! It's rocking! We'll go up!
+rocket@50!pop rocket@50>50,10 ~whoosh pat!shock :: pat: I didn't mean it!
+robot!happy pat!dance robot!dance ~cheer :: robot: It's fine. It's just time for lunch in the sky!
+ask:
+en:What did Zip say? | *Don't press it! | Let's run! | It's raining.
+en:Did Pat press the red thing? | *Yes, she did. | No, she didn't.
+Vì sao Pat bấm nút? | *Bạn ấy tò mò | Zip bảo bấm | Bấm nhầm vì ngủ gật
+write: Don't press the red thing! = Đừng bấm cái đỏ đỏ!
+test: he'll let's she's we'd
+film: Cuộc thi nói dài
+stage dad@30 gran@70 :: vi: Bố thi nói với bà. Ai nói nhanh hơn?
+dad!hop ~ding :: dad: I am glad. It is time. We will win.
+gran!hop ~ding :: gran: I'm glad. It's time. We'll win!
+dad!shock ~hmm :: dad: That is quick. I can not win.
+gran!happy :: gran: You can't? Don't cry!
+dad!happy trophy@50,50!pop :: dad: It's you, Mom. You're the best!
+gran!dance dad!dance ~cheer :: vi: Bà thắng vì biết nói gọn!
+
+== L03-07 | oa, ow, oe | oa, ow, oe
+open: Tròn môi lại nào. Âm này giống như tiếng reo ô, rồi khép môi lại.
+- oa=sailboat:boat : boat goat road coat soap toast float toad
+- ow=snowman:snow : snow slow grow show low blow yellow
++ blend | toe hoe Joe
++ hear | got goat / cot coat / hop hope / rod road
++ spell | boat goat snow slow
++ sort | Cách viết nào của âm này? | oa: boat goat road coat | ow: snow slow grow show | o_e: home bone rope nose
+heart: old told
+sents: The goat has a yellow coat. / Snow is on the road. / Row the boat to the show.
+story: The goat in the boat
+river goat@20 canoe@50,82^1.6 :: A goat had a boat. It was a slow boat.
+frog@85 frog!hop ~ribbit :: boy: Can I get in your boat?
+goat!happy frog@85>55,70 :: man: Yes. Hop in!
+snail@95 snail@95>60,72 :: Then Snail got in, with six coats.
+canoe!shake ~splash goat!shock :: The boat was low. It was so low that it did not float!
+goat!hop socks@50,30!pop :: man: Take off your coats! Let's throw them on the road!
+canoe!hop frog!dance snail!dance goat!dance ~cheer :: No coats! The boat can float. Row, row, row!
+ask:
+en:What did the goat have? | *a boat | a crown | a bike
+en:Why was the boat low? | *It had too many in it. | It was old. | It was snowing.
+write: The goat is in the boat. = Con dê ở trong thuyền.
+test: moan throat glow foam ; froab stow
+film: Người tuyết muốn tắm nắng
+snow snowman@50 pip@20 :: vi: Người tuyết ao ước được mặc áo tắm.
+snowman!hop :: man: I'm so cold! I want to go to the beach!
+pip!shock ~hmm :: pip: No, no! You'll go drip, drip, drip!
+beach snowman@50^0.8 sun-with-face@80,15 ~drip :: vi: Người tuyết cứ đi. Và rồi, tan dần.
+droplet@50,70!pop snowman@50^0.8>50^0.4 :: man: Oh no! My nose! My toes!
+snow snowman@50^1.4!pop pip@20 pip!happy ~magic :: pip: Home, sweet home! I fixed you with snow.
+snowman!dance pip!dance ~cheer :: man: I love you, snow!
+
+== L03-08 | oo: two sounds | oo: hai âm
+open: Hai bạn o đứng cạnh nhau có hai giọng: giọng dài như tiếng cú đêm, và giọng ngắn.
+- oo=full-moon-face:moon : moon spoon food zoo room boot cool tooth
+- oo=open-book:book : book look cook foot good wood hook took
++ sort | oo dài như moon, hay ngắn như book? | moon: moon food zoo boot | book: book look foot cook
++ hear | full fool / look luck / soon sun / foot food
++ spell | moon book food look
++ cloze | I can see the {moon/mood} at night. / Look at this {book/boot}! It has jokes.
+heart: water
+sents: Look at the moon! / The cook took my spoon. / It is cool in the wood.
+story: The spoon on the moon
+night gus@25 full-moon-face@75,20 :: Gus took a good look at the moon.
+gus!hop :: gus: Look! The moon is food. It's a big pancake!
+gus spoon@40,60!pop :: He took his spoon. He put on his boots.
+rocket@55!pop gus@25>55 rocket@55>70,30 ~whoosh :: Zoom! He shot up to the moon.
+space full-moon-face@60,45^2 gus@30 spoon@40,50 :: gus: Yum, yum! I'm going to eat it all!
+gus!shock ~crunch :: gus: Yuck! It's just a big, cold rock!
+gus!sad :: He took his spoon and went back home.
+kitchen gus@50 dad@80 pancakes@50,75!pop dad!happy gus!dance ~cheer :: Look! Dad has made a pancake. It looks just like the moon!
+ask:
+en:What did Gus think the moon was? | *a pancake | a boot | a book
+en:What did he take with him? | *a spoon | a hook | a broom
+en:Is the moon good food? | *No, it is a rock. | Yes, it is good.
+write: Look at the big moon. = Nhìn mặt trăng to kìa.
+test: scoop stood gloom brook ; foob vooch
+film: Con cú và cái chổi
+forest owl@30,40 broom@70 :: owl: Hoo, hoo! Who took my book?
+broom!shake ~rattle owl!shock :: owl: That broom is... looking at me!
+broom!hop ~boing :: vi: Cái chổi nhảy tưng tưng về phía cú.
+owl@30,40>20,25!fly ~whoosh :: owl: Shoo! Shoo!
+hedgehog@70!pop -broom ~pop :: vi: Không phải chổi. Là bạn nhím đang đội sách!
+hedgehog!happy owl!dance hedgehog!dance ~cheer :: owl: Good! Then let's look at the book!
+
+== M5 | ew and ue | ew và ue
+open: Hôm nay âm oo dài có thêm hai cách viết mới nữa.
+- ew=new-button:new : new few chew grew drew blew flew stew
+- ue=blue-circle:blue : blue true glue clue Sue
++ sort | Cách viết nào của âm này? | oo: moon food zoo | ew: new grew flew chew | ue: blue true glue
++ hear | blew blow / grew grow / few feet
++ spell | new flew blue glue
+heart: very who's shoe
+sents: The new glue is blue. / A few seeds grew in the pot. / The wind blew and the kite flew.
+story: The blue stew
+kitchen pat@30 pot-of-food@60,62 :: Pat made a stew. It was blue!
+pip@110>85 pip!shock :: pip: Is it glue?
+pat!mad :: pat: It is not glue. It is my new stew!
+pip@85>75 ~yum pip!hop :: Pip took a big spoon of it. He had to chew and chew.
+pip!shake ~wrong :: Then he could not speak. He had glue on his teeth!
+pat!shock blue-circle@50,30!pop :: pat: Oh no! It's true. I did put glue in it!
+pip!happy pat!dance ~cheer :: Mom got Pip some hot tea, and the glue was gone.
+ask:
+en:The stew was... | *blue | green | pink
+en:What did Pat put in the stew? | *glue | a shoe | a book
+Vì sao Pip không nói được? | *Răng bị dính keo | Pip giận | Miệng nóng
+write: The blue kite flew high. = Con diều xanh bay cao.
+test: brew dew crew cue ; plew snue
+film: Manh mối màu xanh
+library meg@25 footprints@55,85 :: meg: Look! A clue! It's blue!
+meg@25>45 magnifying-glass-tilted-left@52,60 ~hmm :: meg: And a new one. And one by the tree!
+gus@80 gus!shake :: gus: It's not me! I'm green!
+rex@110>85 rex!hop ~bark :: vi: Rex chạy vào, bốn chân xanh lè.
+meg!shock :: meg: It's true! The blue clues are from you!
+framed-picture@50,40!pop rex!dance meg!dance gus!dance ~cheer :: gus: Rex drew us! What a cool dog!
+
+== L06-02 | Reading with expression | Đọc có cảm xúc
+open: Giọng đọc biết vui, biết buồn, biết giận. Hôm nay con làm diễn viên nhé!
+- Giọng của nhân vật
++ t | #pouting-face | Giận: nói mạnh và ngắn. {Go home, now!}
++ t | #crying-face | Buồn: nói chậm và nhỏ. {I can't find my dog.}
++ t | #star-struck | Vui: nói cao và nhanh. {We won! We won!}
++ quiz | en:I can't find my dog. | *#crying-face Buồn | #star-struck Vui | #pouting-face Giận
++ quiz | en:We won! We won! | *#star-struck Vui | #crying-face Buồn | #pouting-face Giận
++ phrase | Stop! / That is my cake! ; Shh. / The baby is sleeping. ; Hooray! / It is snowing!
+heart: shh find baby won hooray
+sents: Stop! That is my cake! / Shh. The baby is sleeping.
+story: Three goats
+river ewe@12^0.7 goat@22 troll@60,85 :: Three goats go to eat the green grass on the hill.
+ewe@12>60,50 ~tap troll!mad :: man: Trip, trap! Who is that? I will eat you!
+ewe!shake :: sheep: Please, no! I'm so small. Wait for my big sis!
+ewe@60,50>90 goat@22>60,50 ~stomp :: Trip, trap, trip, trap!
+troll!hop :: man: Who is that? I will eat you!
+goat!mad ~crash :: sheep: Oh, will you? Come up here and try!
+troll@60,85>60,20!spin ~whoosh :: Bump! Up, up and up he went.
+goat@60,50>80 goat!dance ewe!dance ~cheer :: sheep: Yum! This grass is so good!
+ask:
+en:What do the goats want? | *to eat grass | to eat cake | to sleep
+en:How does the troll speak? | *He is mad. | He is shy. | He is sad.
+Dê bé nói gì để được qua? | *Đợi chị lớn của tôi | Tôi sẽ húc ông | Tôi có bánh
+write: Hooray! It is snowing! = Hoan hô! Tuyết rơi rồi!
+test: greed soak pool ; draim gook
+film: Buổi thử vai
+stage pip@30 quill@80 :: quill: Say it like you are sad, Pip.
+pip!sad :: pip: My ice cream... it fell.
+quill!shake :: quill: Good! Now say it like you are mad!
+pip!mad ~stomp :: pip: My ice cream! It fell!
+ice-cream@30,30>30,85 ~plop pip!shock :: pip: My ice cream! It fell!
+quill!dance ~cheer :: vi: Lần này là thật! Cả nhà hát vỗ tay rào rào.
+
+== L03-10 | Choosing between spellings | Chọn đúng cách viết
+open: Một âm có nhiều cách viết. Hôm nay con làm thám tử chính tả!
+- Âm a dài: ai, ay, a_e
++ t | rain | Ở giữa từ thường viết ai.
++ t | play | Ở cuối từ thường viết ay.
++ t | cake | Có e phép thuật ở cuối: a_e.
++ sort | Nghe và chọn cách viết. | ai: rain snail wait paint | ay: play day stay gray | a_e: cake name shade lake
++ pick | r_n=ai/ay/a | pl_=ay/ai/a | tr_n=ai/ay/a | d_=ay/ai/a
+- Âm i dài, âm o dài
++ sort | Nghe và chọn cách viết. | igh: night light bright | i_e: time bike slide | y: sky fly try
++ pick | n_t=igh/ie/y | sk_=y/igh/ie | l_t=igh/y/ie | p_=ie/igh/i
++ pick | b_t=oa/ow/o | sn_=ow/oa/oe | g_t=oa/ow/oe | sl_=ow/oa/oo
+- Âm e dài, âm oo dài
++ pick | tr_=ee/ea/e | b_ch=ea/ew/ai | m_n=oo/ew/ue | gr_=ew/oa/ai
++ spell | train play night boat sleep moon
+sents: The snail waits in the rain. / The goat stays in the boat. / A bright light is in the sky.
+story: The spelling bee
+school quill@50 honeybee@80,40!fly :: Miss Quill had a spelling bee.
+honeybee!hop ~buzz :: It was a real bee! He had a coat and a bow tie.
+gus@20 gus!hop :: quill: Can you spell rain, Gus?
+gus!happy W:rain@20,30!pop ~ding :: gus: Yes! With a and i.
+pat@110>35 pat!hop -W:rain W:play@35,30!pop ~ding :: Then Pat got to spell play. She did it!
+honeybee!dance -W:play W:bee@80,20!pop ~buzz :: quill: And can the bee spell bee?
+honeybee!shock ~hmm :: The bee went red. He could not do it!
+gus!dance pat!dance honeybee!dance quill!dance ~cheer :: gus: It is b, e, e! We will help you, Bee!
+ask:
+en:What did Gus spell? | *rain | play | bee
+en:Who could not spell bee? | *the bee | Pat | Gus
+Vì sao truyện này buồn cười? | *Ong không đánh vần được tên mình | Ong bay nhanh | Gus ngủ gật
+write: The snail waits in the rain. = Ốc sên đợi trong mưa.
+test: trail stain beast roast ; snaid fote
+film: Vụ án chữ biến mất
+city W:r__n@50,30!pop meg@25 ~hmm :: vi: Tấm biển bị mất hai chữ. Thám tử Meg vào cuộc!
+meg!shock cloud-with-rain@80,18!pop ~rain :: meg: Drip, drip. I see! It's rain!
+L:a@110>45 L:i@120>55 L:a!hop L:i!hop ~run :: vi: Hai bạn a và i chạy hớt hải: Bọn mình đi trú mưa!
+-W:r__n -L:a -L:i W:rain@50,30!pop ~ding :: meg: Good! Stay with r and n!
+umbrella@25,40!pop meg!dance ~cheer :: vi: Án đã phá xong!
+
+== L07-02 | Expanding sentences | Viết câu dài và hay hơn
+open: Câu ngắn như cây trơ cành. Mình treo thêm lá, thêm hoa cho câu nhé!
+- Thêm: như thế nào, ở đâu, khi nào
++ t | The dog ran. | Câu này đủ, nhưng hơi ngắn. {The dog ran.}
++ t | The big dog ran. | Thêm trông thế nào: {The big dog ran.}
++ t | The big dog ran home. | Thêm chạy đi đâu: {The big dog ran home.}
++ t | At night, the big dog ran home. | Thêm khi nào: {At night, the big dog ran home.}
++ quiz | Câu nào cho mình biết ở đâu? | *Pip sat by the lake. | Pip sat. | The shy cat sat.
++ quiz | Câu nào cho mình biết khi nào? | *At sunset, we eat. | We eat rice. | We eat a lot.
++ order | At night, the big dog ran home. / The shy snail hid by the green leaf.
+- Con viết
++ cloze | The {green/spoon} frog sat on a leaf. / We swim {in the lake/the lake is}. / {At night/A snake}, we look at the moon.
++ compose | Làm cho câu dài ra: The cat slept. | #cat #bed | At noon, the fat cat slept on my bed. | The | cap,end,space | 6
++ compose | Viết hai câu về con rồng. Rồng thế nào, ở đâu? | #dragon #castle | The green dragon sleeps in a cave. At night, he flies high in the sky. | The | cap,end,space | 10
+sents: At night, the big dog ran home.
+write: The shy cat slept on my bed. = Con mèo nhút nhát ngủ trên giường mình.
+film: Câu chuyện lớn dần
+stage pip@25 :: pip: The frog sat.
+gus@60 gus!sad :: gus: Is that it? It's so small!
+pip!hop :: pip: The green frog sat.
+gus!hop crown@60,30!pop ~pop :: pip: The green frog king sat on a red bus!
+bus@80^1.6!pop gus!happy ~honk :: pip: At night, the green frog king sat on a red bus and ate ten pies!
+pie@45,40!pop pie@30,30!pop gus!dance pip!dance ~cheer :: gus: Yes! That's me! That's my life!
+
+== L02-09 | Three-consonant blends | Ba phụ âm đứng liền
+open: Ba bạn phụ âm rủ nhau đứng đầu từ. Nói từng âm trước, rồi nhanh dần!
+- str, spr
++ blend | street string strong stream spring spray sprint stripe
++ hear | sing string / team steam stream / pay spray
+- spl, scr, thr
++ blend | splash split screen scream scrub three throw throne
++ spell | string spring splash three
++ sort | Từ này bắt đầu bằng gì? | str: string strong street | spl: splash split splint | thr: three throw throne
+heart: through bear
+sents: Three strong men split the log. / We splash in the stream in spring. / Don't scream! It's just a string.
+story: Splash in the stream
+river bear@25 ewe@70 :: In spring, Bear went to the stream.
+ewe!shock :: sheep: A bear! I will scream!
+bear!shake :: bear: Don't scream. I just need to scrub my feet.
+bear!hop ~splash ewe!hop :: Splash! Spray! Sheep got wet through and through.
+ewe!mad ~splash bear!shock :: Then Sheep gave him a strong, cold spray back!
+bear!happy ewe!happy bear!dance ewe!dance ~cheer :: Splish, splash! They had three splash fights that day.
+ask:
+en:When was it? | *in spring | at night | in the snow
+en:Why did Bear go to the stream? | *to scrub his feet | to get fish | to sleep
+Lúc cuối hai bạn thế nào? | *Té nước chơi vui | Cãi nhau | Bỏ chạy
+write: We splash in the stream. = Chúng mình té nước dưới suối.
+test: strap sprain scroll thrill ; strem splote
+film: Siêu nhân sọc
+street superhero@50!pop ~boom :: man: I am Strong Stripe!
+cat@80 deciduous-tree@80^1.6 cat@80,30 cat!sad ~meow :: vi: Có con mèo mắc kẹt trên cây.
+superhero@50>65 superhero!hop :: man: Three, two, one... spring!
+superhero@65>65,20 ~boing superhero!shock :: Up he went, too high, through the leaves!
+cat@80,30>60,80 cat!happy ~splash :: vi: Mèo tự nhảy xuống. Còn siêu nhân thì...
+superhero!shake :: man: Help! I'm stuck in the tree!
+cat!dance ~cheer :: vi: Lần này mèo đi cứu siêu nhân.
+
+== L03-12 | Stage 03 check | Lễ hội khu rừng phép thuật
+open: Khu rừng phép thuật mở hội! Con đọc được cả câu chuyện dài rồi đấy.
+- Ôn âm và từ
++ blend | bright throw queen shade cute float sweet chew pie spoon
++ sort | Nguyên âm nào nói tên mình? | a: play rain cake | e: green sea he | i: night pie fly | o: boat snow home
++ hear | bit bite bike / hop hope hoop / ran rain
+- Viết
++ spell | snake night green boat blue
++ pick | s_t=ea/ie/oo | fl_=y/ay/oa | c_t=oa/ay/ew
++ order | We're going to the lake to swim. / The three sheep slept by the tree at night.
++ compose | Viết hai hoặc ba câu về một ngày vui. | #beach-with-umbrella #kite #boy | We went to the beach. I had a green kite. It flew high in the sky! | We | cap,end,space | 12
+heart: we're tickle
+sents: The brave queen rode a white goat.
+story: The dragon who lost his light
+cave dragon@50 :: The dragon had a job. He made the light for the land at night.
+dragon!sad ~cough :: One day he had a bad cold. No light came out, just smoke.
+night meg@25 pip@50 rex@75 :: It was black as coal. The sheep could not go home.
+meg!hop :: meg: Let's go to the cave. He needs us!
+cave dragon@75 meg@20 pip@38 pot-of-food@50,70 :: Pip made hot bean stew. Meg got him a thick coat.
+dragon!happy :: The dragon ate it all. Then he felt a tickle in his nose.
+dragon!shock :: dragon: Oh! Oh no! Oh...
+fire@60,40!pop ~boom dragon!hop meg!shock pip!shock :: dragon: Choo! A huge bright light lit up the sky!
+night dragon@50 ewe@80 meg@20 pip@35 glowing-star@60,15 dragon!dance meg!dance pip!dance ewe!dance ~cheer :: The sheep went home, and the moon could rest that night.
+ask:
+en:What was the dragon's job? | *to make light | to eat sheep | to cook stew
+en:Why was there no light? | *He had a cold. | He was mad. | He was asleep.
+en:What did Pip make? | *bean stew | a coat | a cake
+Vì sao cuối truyện bầu trời sáng bừng? | *Rồng hắt hơi ra lửa | Mặt trời mọc | Có pháo hoa
+write: We're going to swim in the lake. = Chúng mình sẽ đi bơi ở hồ.
+test: loaf scrape wheel bride bloom ; crove plight gleem
+film: Vũ hội dưới trăng
+night full-moon-face@80,15 meg@20 gus@40 rex@60 dragon@82 ~music :: vi: Cả khu rừng tụ họp dưới trăng.
+gus!hop :: gus: Three, two, one... dance!
+snail@95 snail!sad :: snail: Wait for me! I'm too slow!
+dragon@82>90 dragon!happy :: dragon: Hop on! We'll fly to the dance.
+dragon@90>50,30!fly snail@95>50,18!fly ~whoosh :: snail: Whee! I'm not slow in the sky!
+fireworks@20,20!pop fireworks@75,30!pop meg!dance gus!dance rex!dance ~cheer :: vi: Hẹn gặp con ở thành phố của những âm mới!

@@ -1,0 +1,238 @@
+@@ S00 | Khu vườn chữ cái | Làm quen với chữ, tên chữ và âm nghe được | garden
+
+== L00-11 | The alphabet: A to G | Chữ A đến G
+open: Chào con! Mình là Pip, chuột con. Hôm nay mình cùng vào khu vườn chữ cái nhé.
+- Bạn chữ A, B, C
++ name | A=red-apple:apple B=bear:bear C=cat:cat
++ find | A B C
++ trace | C c
+- Bạn chữ D, E, F, G
++ name | D=dog:dog E=egg:egg F=fish:fish G=goat:goat
++ find | D E F G
++ match | A B C D E F G
+film: Ai ăn quả táo?
+garden pip@20 red-apple@75 :: vi: Pip thấy một quả táo thật to.
+pip@20>58 :: pip: Apple!
+bear@110>86 ~stomp :: vi: Ơ, có tiếng chân ai thế nhỉ?
+bear!hop pip!shock :: dad: A bear!
+bear!sad :: vi: Bạn gấu đói bụng quá.
+pip!happy red-apple@75>84 :: pip: Apple!
+bear!dance pip!dance ~cheer :: vi: Pip chia táo cho gấu. Cả hai cùng vui!
+
+== L00-12 | The alphabet: H to N | Chữ H đến N
+open: Hôm nay có bảy bạn chữ mới đang trốn trong vườn. Mình đi tìm nhé!
+- Bạn chữ H, I, J
++ name | H=house:house I=ice-cream:ice cream J=jar:jam
++ find | H I J
++ trace | I i
+- Bạn chữ K, L, M, N
++ name | K=kite:kite L=lion:lion M=full-moon-face:moon N=nose:nose
++ find | K L M N
++ match | H I J K L M N
+film: Con diều bay mất
+hill pip@25 kite@40,30!fly :: vi: Pip đang thả diều trên đồi.
+kite@40,30>85,12!fly ~whoosh pip!shock :: pip: My kite!
+forest lion@70 kite@72,22 pip@15 :: vi: Diều rơi xuống, đậu ngay trên đầu sư tử!
+lion!shake ~roar pip!shock :: dad: A lion!
+lion!happy kite@72,22>30,40 :: vi: Sư tử nhẹ nhàng trả diều cho Pip.
+night pip@30 lion@60 full-moon-face@80,18 :: pip: Good night, moon!
+
+== L00-13 | The alphabet: O to U | Chữ O đến U
+open: Vườn chữ có khách mới. Con nghe tên từng bạn chữ nhé.
+- Bạn chữ O, P, Q
++ name | O=orange-fruit:orange P=pig:pig Q=crown:queen
++ find | O P Q
++ trace | O o
+- Bạn chữ R, S, T, U
++ name | R=rabbit:rabbit S=sun-with-face:sun T=tiger:tiger U=umbrella:umbrella
++ find | R S T U
++ match | O P Q R S T U
+film: Chiếc ô đủ chỗ
+park rabbit@30 sun-with-face@80,18 :: vi: Trời đang nắng đẹp, thỏ đi dạo.
+-sun-with-face cloud-with-rain@55,18 rabbit!shock ~rain :: vi: Ào! Mưa rồi!
+pip@-10>40 umbrella@-10,48>40,48 :: pip: Umbrella!
+pig@110>54 ~oink :: vi: Lợn con cũng chạy tới trú mưa.
+tiger@110>68 pip!shock :: vi: Cả hổ nữa! Có đủ chỗ không?
+rabbit!hop pig!hop tiger!hop -cloud-with-rain sun-with-face@80,18 ~cheer :: vi: Đủ chứ! Đứng sát vào là đủ.
+
+== L00-14 | The alphabet: V to Z | Chữ V đến Z
+open: Chỉ còn năm bạn chữ nữa là con gặp đủ hai mươi sáu bạn rồi!
+- Bạn chữ V, W, X
++ name | V=violin:violin W=spouting-whale:whale X=wrapped-gift:box
++ find | V W X
++ trace | V v
+- Bạn chữ Y, Z và bài hát
++ name | Y=yarn:yarn Z=zebra:zebra
++ find | V W X Y Z
++ match | V W X Y Z
++ abc
+film: Buổi hòa nhạc của ngựa vằn
+stage zebra@50 :: vi: Tối nay ngựa vằn biểu diễn. Nhưng bạn ấy quên gì rồi?
+zebra!sad ~hmm :: vi: Đàn đâu mất rồi?
+wrapped-gift@15 pip@25 :: pip: A box!
+wrapped-gift!shake ~rattle :: vi: Trong hộp có gì nhỉ?
+-wrapped-gift violin@30,50!pop ~ding pip!happy :: pip: Violin!
+violin@30,50>58,50 zebra!dance pip!dance ~music :: vi: Tiếng đàn vang lên, cả vườn cùng nhảy!
+
+== L00-01 | Print: where to start | Chữ và tranh, đọc từ đâu
+open: Con biết khi đọc sách mình bắt đầu từ đâu không? Để Pip chỉ cho con nhé.
+- Tranh hay chữ
++ t | #cat | Đây là tranh con mèo. Tranh để nhìn.
++ t | cat | Đây là chữ. Chữ để đọc. Chữ này đọc là {cat}.
++ quiz | Con chạm vào chữ, không phải tranh. | *cat | #cat | #sun-with-face
++ quiz | Chỗ nào để đọc? | #dog | *dog | #fish
+- Đọc từ trái sang phải
++ track | The cat and the dog
++ track | I see the sun. / I see the moon.
++ quiz | Đọc xong hết dòng này, mắt mình đi đâu? | *Xuống đầu dòng dưới | Lên dòng trên | Dừng lại
+film: Pip đọc sách ngược
+bed pip@35 open-book@50,60 :: vi: Pip mở sách, bắt đầu đọc từ... bên phải!
+pip!shake ~wrong :: pip: Dog the and cat the?
+dad@110>70 :: vi: Bố cười. Mình đi từ trái sang phải con ạ.
+W:cat@40,28!pop pip!happy ~ding :: pip: The cat and the dog!
+dad!happy pip!hop ~cheer :: vi: Giờ thì ai cũng hiểu rồi!
+
+== L00-08 | Sound play 1: rhyme and syllables | Chơi với âm 1: vần và nhịp
+open: Hôm nay không cần nhìn chữ. Mình chỉ dùng đôi tai thật thính thôi!
+- Từ cùng vần
++ t | #cat #top-hat | Con nghe này: {cat}, {hat}. Hai từ có đuôi giống nhau. Mình gọi là cùng vần.
++ t | #cat #dog | Còn {cat}, {dog} thì đuôi khác nhau. Không cùng vần.
++ rhyme | cat hat dog / sun bun hen / bed red sock / pig wig cup / fox box fish
+- Vỗ tay theo nhịp
++ clap | dog=1 apple=2 rabbit=2 umbrella=3 cat=1 banana=3
++ rhyme | moon spoon kite / bee tree star / cake snake nose
+film: Mèo và chiếc mũ
+park cat@30 :: vi: Mèo đội mũ của ai thế nhỉ?
+top-hat@30,42!pop ~pop :: Cat! Hat!
+fox@110>70 wrapped-gift@82 :: vi: Cáo mang tới một chiếc hộp.
+fox!hop ~boing :: Fox! Box!
+bee@110,30>50,30!fly ~buzz :: vi: Rồi ong bay vào gốc cây.
+deciduous-tree@88 bee@50,30>86,40!fly :: Bee! Tree!
+cat!dance fox!dance ~cheer :: vi: Các từ cùng vần, cùng nhảy múa!
+
+== L00-09 | Sound play 2: first sounds | Chơi với âm 2: âm đầu
+open: Mỗi từ bắt đầu bằng một âm. Con giỏi nghe lắm, mình cùng tìm âm đầu nhé.
+- Âm đầu của từ
++ t | #sun-with-face | Con nghe này. {s} {sun}. Âm đầu của {sun} là {s}.
++ first | s: sun sock | moon / m: moon mouse | sun / t: tiger top | fish / p: pig pan | dog
++ first | n: nose nut | cat / d: dog duck | bed / b: bed bus | pig
+- Giống hay khác
++ t | #world-map #person-in-bed | {map}, {nap}. Hai từ khác nhau. Con nghe kỹ âm đầu nhé.
++ same | map nap | sun sun | pin bin | dog dog | cat hat | bed bed
++ robot | c-a-t s-u-n d-o-g p-i-g b-u-s
+film: Người máy đói bụng
+kitchen robot@30 pip@65 :: vi: Bạn người máy nói từng âm một. Con đoán xem bạn ấy muốn gì!
+robot!shake ~beep :: robot: {c} {a} {k} {e}
+birthday-cake@110>50 pip!hop :: pip: Cake!
+robot!happy birthday-cake!shrink ~crunch :: vi: Ngon quá! Người máy ăn hết cả bánh.
+robot!shake ~beep :: robot: {n} {a} {p}
+robot!sleep pip!happy ~snore :: pip: Nap!
+
+== L00-10 | Stage 00 check | Ngày hội vườn chữ
+open: Hôm nay là ngày hội của vườn chữ. Con đã quen hết hai mươi sáu bạn rồi đấy!
+- Ôn tên chữ
++ abc
++ find | A E I O U
++ find | B D P Q
++ find | M N W V
+- Thử tài
++ match | B D G H N Q R E
++ first | s: sun sock | cat / t: tiger top | nose / p: pig pan | bus
++ robot | t-o-p b-e-d h-a-t m-a-p
+film: Đoàn tàu chữ cái
+hill locomotive@15 L:a@30 L:b@42 L:c@54 :: vi: Tàu chữ cái sắp chạy. Các bạn chữ lên tàu nào!
+locomotive!walk L:a!hop L:b!hop L:c!hop ~train :: A, B, C!
+L:x@80 L:y@90 L:x!sad L:y!sad ~hmm :: vi: Ơ, còn bạn nào đến muộn kìa!
+pip@70 pip!wave :: pip: Come on, X! Come on, Y!
+L:x@80>64 L:y@90>76 L:x!happy L:y!happy ~ding :: vi: Kịp rồi! Đủ hai mươi sáu bạn rồi.
+locomotive@15>25 ~train pip!hop :: vi: Tàu chạy tới vùng đất mới, nơi các bạn chữ biết nói thành tiếng!
+
+== L00-05 | Letter formation: round letters | Tập viết nét tròn
+open: Các chữ này anh em với nhau. Chữ nào cũng bắt đầu bằng một nét cong tròn.
+- Chữ c, o, a
++ trace | c o a
++ find | c o a
+- Chữ d, g, q, e, s
++ trace | d g q e s
++ find | a d g q
+film: Vòng tròn biến hình
+stage L:o@50 :: vi: Bạn chữ o tròn như quả bóng.
+L:o!spin ~whoosh :: vi: Bạn ấy lăn, lăn, lăn...
+-L:o L:a@50!pop ~pop :: vi: Thêm một cái que bên phải, thành chữ a!
+-L:a L:d@50!pop ~pop :: vi: Que cao lên, thành chữ d!
+-L:d L:g@50!pop ~pop :: vi: Que cong xuống dưới, thành chữ g!
+L:o@20 L:a@35 L:d@65 L:g@80 L:o!dance L:a!dance L:d!dance L:g!dance ~music :: vi: Cả nhà nét tròn cùng nhảy.
+
+== L00-06 | Letter formation: lines, humps, slants | Tập viết nét thẳng, nét móc, nét xiên
+open: Hôm nay tay con sẽ đi đường thẳng, leo qua cầu, rồi trượt xuống dốc!
+- Nét thẳng: l, i, t, f, j
++ trace | l i t f j
+- Nét móc: r, n, m, h, b, p, u
++ trace | r n m h b p u
+- Nét xiên: v, w, y, k, x, z
++ trace | v w y k x z
++ find | b d p q
+film: Cầu của chữ n
+pond pip@12 :: vi: Pip muốn qua hồ, mà không có cầu.
+L:n@50^2!pop ~boing :: vi: Chữ n cong lưng làm cầu!
+pip@12>50,45 ~pop :: pip: One hump!
+pip@50,45>88 pip!hop ~boing :: vi: Hốp! Qua được rồi.
+L:n!happy pip!wave ~cheer :: pip: Thank you, N!
+
+== L00-02 | Letters, words and sentences | Chữ cái, từ và câu
+open: Chữ cái nắm tay nhau thành từ. Từ xếp hàng thành câu. Mình xem nhé!
+- Chữ cái và từ
++ t | c a t | Đây là ba chữ cái.
++ t | cat | Ba chữ đứng sát nhau thành một từ: {cat}.
++ quiz | Đâu là một từ? | *sun | s | #sun-with-face
++ quiz | Đâu là một chữ cái? | *m | map | dog
+- Câu và khoảng trống
++ t | Pat sat. | Đây là một câu. Câu có chữ hoa ở đầu và dấu chấm ở cuối.
++ quiz | Câu nào viết đúng? | *Pat sat. | pat sat. | Pat sat
++ quiz | Câu nào có khoảng trống giữa hai từ? | *Pip sat. | Pipsat.
++ track | Pat sat. Pip sat.
+film: Khoảng trống đi vắng
+school pat@30 pip@70 :: vi: Pat viết một câu lên bảng.
+W:Patsat@50,25!pop ~hmm :: pat: Patsat?
+pip!shake ~wrong :: vi: Đọc kiểu gì đây? Các từ dính vào nhau hết rồi!
+-W:Patsat W:Pat@38,25!pop W:sat.@62,25!pop ~pop :: vi: Pat dùng một ngón tay chừa khoảng trống.
+pat!happy pip!hop ~cheer :: pip: Pat sat!
+
+== L00-03 | Capital and small letters | Chữ hoa và chữ thường
+open: Mỗi chữ thường có một người anh lớn là chữ hoa. Mình giúp chúng tìm nhau nhé!
+- Từ A đến M
++ match | A B D E F G H
++ match | C I J K L M
+- Từ N đến Z
++ match | N Q R T U Y
++ match | O P S V W X Z
++ quiz | Tên người viết thế nào? | *Pip | pip | piP
+- Khi nào dùng chữ hoa
++ t | Pip | Tên người bắt đầu bằng chữ hoa.
++ t | Dad sat. | Từ đầu câu cũng bắt đầu bằng chữ hoa.
++ quiz | Câu nào viết đúng? | *Dad sat on it. | dad sat on it. | Dad Sat On It.
++ quiz | Tên nào viết đúng? | *Pat | pat | pAt
+film: Anh lớn tìm em nhỏ
+park L:G@25 L:Q@70 :: vi: Anh G và anh Q đang tìm em.
+L:q@50 L:G!shake ~hmm :: vi: Em ơi, em là em của anh à?
+L:q!shake ~wrong :: vi: Không phải đâu ạ!
+L:q@50>60 L:Q!happy L:q!happy ~ding :: vi: Em q đây rồi! Đuôi em quay sang phải.
+L:g@110>35 L:G!happy L:g!happy ~ding :: vi: Còn em g có cái móc cong sang trái.
+L:G!dance L:g!dance L:Q!dance L:q!dance ~cheer :: vi: Anh em đoàn tụ rồi!
+
+== L00-07 | Capital letter formation | Tập viết chữ hoa
+open: Chữ hoa cao bằng nhau hết. Bắt đầu từ trên đỉnh, rồi đi xuống nhé.
+- L, T, I, E, F, H
++ trace | L T I E F H
+- A, V, W, M, N, K
++ trace | A V W M N K
+- C, O, G, Q, S
++ trace | C O G Q S
+- D, P, B, R, U, J, X, Y, Z
++ trace | D P B R U J X Y Z
+film: Tấm biển của cửa hàng
+city pip@25 convenience-store@70^1.8 :: vi: Pip vẽ biển cho cửa hàng của bố.
+W:hats@70,18!pop ~hmm :: vi: Chữ nhỏ quá. Không ai thấy.
+-W:hats W:HATS@70,18^1.4!pop ~ding :: vi: Pip viết lại bằng chữ hoa, thật to!
+cat@110>60 dog@110>85 cat!hop dog!hop ~cheer :: dad: Hats! Hats! Hats!
+pip!dance ~music :: vi: Khách kéo đến đông nghịt!

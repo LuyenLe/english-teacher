@@ -1,0 +1,278 @@
+@@ S06 | Thư viện bay | Đọc trôi chảy, hiểu từ mới, hiểu bài | library
+
+== L06-03 | Words in context 1 | Đoán nghĩa từ mới từ câu
+open: Welcome aboard the flying library! From now on we read real books. Từ nay cô nói tiếng Anh nhiều hơn, con đoán theo hình và câu nhé!
+- Tìm manh mối trong câu
++ t | #magnifying-glass-tilted-left | Gặp từ lạ, đừng vội hỏi. Hãy tìm manh mối trong câu.
++ t | The cave was gloomy. It was dark, and there was no light at all. | {gloomy} là gì? Manh mối: {dark}, {no light}. Vậy {gloomy} là tối tăm.
++ t | Sam was famished. He had not eaten all day. | {famished} là gì? Manh mối: cả ngày chưa ăn. Vậy là rất đói.
++ quiz | en:The kitten was tiny. It could sit in a teacup. What does tiny mean? | *very small | very loud | very old
++ quiz | en:Dad was furious. His face was red and he shouted. What does furious mean? | *very angry | very sleepy | very happy
++ quiz | en:The path was slippery, so we walked slowly on the ice. What does slippery mean? | *easy to slide on | full of trees | very long
+- Đọc và đoán
++ read | The Lost Mitten | On a chilly morning, Meg went out in her coat and hat. The wind made her shiver, and her teeth went click, click, click. // She put her hand in her pocket, but one mitten had vanished. It was not there! She searched under the bench, behind the gate, and beside the frozen pond. // At last she spotted something red in a tree. A squirrel was napping inside her mitten! Meg giggled quietly and tiptoed home with one cold hand and one warm heart. | squirrel
++ quiz | en:What does chilly mean? | *cold | hot | noisy
++ quiz | en:The mitten had vanished. It was... | *gone | new | wet
++ quiz | en:Why did Meg tiptoe? | *so she would not wake the squirrel | because she was late | because her feet hurt
++ quiz | en:How did Meg feel at the end? | *kind and happy | angry | afraid
++ compose | Write one sentence with the word chilly. Cho manh mối để bạn đọc đoán được nghĩa. | #snowflake #coat | It was so chilly that I put on two coats and a hat. | It was | cap,end,space | 8
+film: Từ lạ hay chưa kìa
+snow squirrel@70 meg@20 :: meg: Hello, little squirrel. Are you cozy in there?
+squirrel!hop :: boy: Very cozy! It is warm and soft, like a tiny bed.
+meg!happy :: vi: Cozy là gì nhỉ? Ấm, mềm, như chiếc giường nhỏ. À, là ấm cúng!
+squirrel!sad :: boy: But I am famished. I have not eaten since breakfast.
+meg!hop chestnut@45,75!pop ~pop :: meg: Here is a nut. It is enormous! It is bigger than your head!
+squirrel!dance meg!dance ~cheer :: boy: Thank you! Enormous is my favorite size.
+
+== L06-04 | Words in context 2 | Đoán nghĩa từ các mảnh ghép
+open: Long words are made of small parts. Tháo từ ra từng mảnh, con sẽ thấy nghĩa của nó!
+- Tháo từ
++ t | un + break + able | {unbreakable}: không, vỡ, có thể. Vậy là không thể vỡ.
++ t | re + build + ing | {rebuilding}: đang xây lại.
++ join | un kind ness=unkindness / care less ly=carelessly / re pay ment=repayment / un help ful=unhelpful / friend less=friendless
++ quiz | en:What does unbreakable mean? | *It cannot be broken. | It is broken. | It breaks fast.
++ quiz | en:Someone who teaches is a... | *teacher | teaching | teachful
++ quiz | en:If a dog is harmless, it will... | *not hurt you | hurt you | run fast
++ sort | Phần nào cho biết không? | un-: unlock unkind unsafe | -less: hopeless harmless fearless
+- Đọc bài
++ read | The Toy Hospital | Miss Quill is a toy repairer. Broken toys come to her shop, and she makes them playable again. // On Monday she reattached a bear's ear. On Tuesday she refilled a flat ball with air. On Wednesday a robot came in. It was speechless, because its voice box was missing. // Miss Quill searched carefully and found an unused voice box in a drawer. She popped it in. "Thank you!" said the robot loudly. "I was voiceless, but now I am unstoppable!" | teddy-bear
++ quiz | en:What does a repairer do? | *fixes things | sells things | breaks things
++ quiz | en:The robot was speechless. It could not... | *talk | walk | see
++ quiz | en:An unused voice box is... | *new and never used | old and broken | too big
++ quiz | en:Which part of unstoppable means can? | *able | un | stop
++ compose | Make your own long word with un, re, ful or less. Then use it in a sentence. | #robot #teddy-bear | My unstoppable robot can rebuild a bridge in one day. | My | cap,end,space | 8
+film: Cỗ máy ghép từ
+space robot@30 wrapped-gift@60^1.6 :: robot: This is my word machine. Put a word in!
+W:happy@15,40!pop W:happy@15,40>60,55 ~whoosh wrapped-gift!shake :: robot: Happy goes in. Un goes in.
+W:unhappy@85,40!pop -W:happy ~ding robot!sad :: robot: Unhappy came out. Oh no, now I feel sad!
+wrapped-gift!shake ~rattle :: robot: Quick! Add ness. Add less. Add ful!
+W:unhappy!spin ~boing robot!shock :: robot: Too many parts! It will not stop!
+-W:unhappy -wrapped-gift ~boom W:joyful@60,45^1.4!pop robot!dance ~cheer :: robot: Joyful! What a beautiful mistake!
+
+== L06-05 | Words in context 3 | Một từ, nhiều nghĩa
+open: One word can have two jobs. Bat vừa là con dơi, vừa là cây gậy bóng chày!
+- Một từ, hai nghĩa
++ t | #bat | {A bat sleeps in the cave.} Ở đây {bat} là con dơi.
++ t | #baseball | {He hit the ball with a bat.} Ở đây {bat} là cây gậy.
++ quiz | en:The dog will bark at the cat. | *#dog a loud sound | #wood on a tree
++ quiz | en:Dad sat on the river bank. | *the side of a river | a place for money
++ quiz | en:Can you wave to Gran? | *move your hand | water in the sea
++ quiz | en:The bright light hurt my eyes. | *a lamp | not heavy
++ quiz | en:I will save a seat for you. | *keep | rescue
+- Đọc bài
++ read | A Funny Kind of Ring | Pip wanted to give Mom a ring. "I will give you a ring at noon," he told her, and he ran off to town. // Mom sat by the phone. She thought Pip would call her. But the phone did not ring. // At noon, Pip popped up at the door with a tiny box. Inside was a shiny ring! "I gave you a ring," said Pip. "Oh!" laughed Mom. "I waited for the wrong ring, but I love the right one." | ring
++ quiz | en:What did Mom think Pip would do? | *call her | give her a box | sing
++ quiz | en:What did Pip mean? | *a ring for her hand | a phone call | a bell
++ quiz | en:Right in the last line means... | *not wrong | not left | write
++ compose | Pick one word: bat, bark, wave or light. Write two sentences to show its two meanings. | #bat #baseball | A bat flew out of the cave. I hit the ball with my bat. | A | cap,end,space | 10
+film: Con dơi đi đánh bóng
+park gus@25 gus!hop :: gus: I need a bat for the game. Can you get me a bat, Pip?
+pip@70 pip!happy pip@70>110 ~run :: pip: Sure! I know a cave full of bats!
+pip@110>70 bat@55,30!fly ~whoosh gus!shock :: pip: Here is your bat!
+gus!shake :: gus: Not that kind of bat!
+baseball@10,40>55,35 bat!spin ~crash gus!shock :: vi: Bóng bay tới. Dơi vung cánh... bốp!
+baseball@55,35>95,5 gus!dance bat!dance pip!dance ~cheer :: gus: Home run! That is the best bat ever!
+
+== L06-06 | Characters, setting, events | Nhân vật, bối cảnh, sự việc
+open: Every story has a who, a where, and a what happens. Hôm nay con làm nhà phê bình truyện!
+- Ba câu hỏi của truyện
++ t | #busts-in-silhouette Who? | Nhân vật: truyện kể về ai?
++ t | #world-map Where? When? | Bối cảnh: chuyện xảy ra ở đâu, khi nào?
++ t | #clapper-board What happens? | Sự việc: chuyện gì xảy ra, và giải quyết thế nào?
++ t | Last winter, a shy fox lived near a frozen lake. | Mình làm mẫu nhé. Ai? {a shy fox}. Ở đâu? {near a frozen lake}. Khi nào? {last winter}.
++ quiz | en:At noon, two crabs were digging on the beach. Who? | *two crabs | the beach | noon
++ quiz | en:At noon, two crabs were digging on the beach. Where? | *on the beach | two crabs | digging
+story: The lighthouse keeper's cat
+beach cat@30 castle@75^1.6 :: Long ago, on a rocky island, there lived a cat called Pearl. She was small and gray, and she was afraid of the sea.
+farmer@60 farmer!happy :: Pearl lived with Old Ben. Every evening, Ben climbed the tall lighthouse and lit the lamp so that ships could find their way home.
+night castle@75^1.6 cat@30 cat!shock ~boom :: One stormy night, Ben slipped on the stairs and hurt his leg. The lamp was not lit. Far away, Pearl heard a ship's horn.
+sea ship@80 cat@20 cat!sad ~horn :: Pearl trembled. The waves were roaring. But she thought of the sailors, and she ran up the ninety steps.
+night light-bulb@50,30!pop cat@50,60 cat!hop ~ding :: She pushed the big switch with both paws. Click! A bright beam swept over the sea.
+beach ship@75 cat@30 farmer@45 cat!dance farmer!dance ~cheer :: In the morning, twelve sailors came to thank her. Pearl still did not like the sea, but now she knew that she was brave.
+ask:
+en:Who is the main character? | *Pearl the cat | the ship | a sailor
+en:Where does the story happen? | *on a rocky island | in a city | on a farm
+en:What was the problem? | *The lamp was not lit. | Pearl was lost. | The ship was too small.
+en:How was the problem solved? | *Pearl pushed the switch. | Ben swam to the ship. | The storm stopped.
+en:How did Pearl change? | *She learned that she was brave. | She became a sailor. | She began to love the sea.
+write: The brave cat lit the lamp. = Con mèo dũng cảm đã thắp đèn.
+film: Ai lấy mất nhân vật?
+library quill@25 open-book@60,65^1.5 :: quill: Once upon a time, there was a... Oh! Where is the hero?
+open-book!shake quill!shock ~hmm :: quill: The setting is here. The castle is here. But there is no one in it!
+rex@110>85 rex!hop ~bark :: rex: Pick me! Pick me! I can be a hero!
+castle rex@50 crown@50,30 ~magic :: gran: Once upon a time, a brave dog lived in a castle.
+bone@80,75!pop rex!shock rex@50>78 ~run :: gran: But one day, he saw a bone, and he forgot the story.
+library quill@25 rex@60 quill!happy rex!dance ~cheer :: quill: Well! That is what I call an event!
+
+== L06-07 | Sequence and cause | Thứ tự và nguyên nhân
+open: First, next, then, last. Và vì sao chuyện đó xảy ra? Mình cùng xếp lại nhé!
+- Thứ tự
++ t | First, Next, Then, Last | Bốn từ này giúp mình biết việc nào trước, việc nào sau.
++ seq | First, I put on my socks. / Next, I put on my boots. / Then, I ran out to play. / Last, I came home for tea.
++ seq | The egg cracked. / A chick peeped out. / The chick learned to walk. / The chick grew into a hen.
+- Nguyên nhân và kết quả
++ t | because, so | {because} chỉ nguyên nhân. {so} chỉ kết quả. {It rained, so we got wet.}
++ quiz | en:The ice melted because... | *the sun was hot | it was blue | the cup was new
++ quiz | en:Sam forgot his lunch, so... | *he was hungry | it was Monday | his bag was red
++ quiz | en:Why did the plant die? No one watered it. | *It had no water. | It was too green. | It was in a pot.
+story: The domino morning
+kitchen pip@30 alarm-clock@75,60 pip!sleep :: Pip forgot to set his clock, so he woke up late.
+pip!shock pip@30>50 ~run :: Because he was late, he ran down the stairs. Because he ran, he did not see the skateboard.
+skateboard@55,85 pip@50>85 ~whoosh :: Zoom! He rolled across the kitchen and bumped into the table.
+glass-of-milk@80,60 glass-of-milk!spin ~splash :: The table shook, so the milk fell over. The milk dripped onto the cat, so the cat jumped onto the lamp.
+cat@50,30!hop light-bulb@50,15 ~crash :: The lamp swung and hit the switch of the radio. Loud music filled the house!
+dad@20 mom@35 dad!dance mom!dance pip!dance ~music :: Mom and Dad woke up and began to dance. And that is why nobody was cross that Pip was late.
+ask:
+en:What happened first? | *Pip forgot to set his clock. | The milk fell over. | The music came on.
+en:Why did the milk fall over? | *The table shook. | The cat pushed it. | Mom was dancing.
+en:What made the cat jump? | *The milk dripped on it. | Loud music. | A dog.
+en:What happened last? | *Mom and Dad danced. | Pip woke up. | The cat jumped.
+write: It rained, so we got wet. = Trời mưa, nên chúng mình bị ướt.
+film: Quả trứng rơi
+farm hen@25 egg@32,80 :: vi: Quả trứng lăn khỏi ổ. Chuyện gì xảy ra tiếp theo?
+egg@32,80>55,85!spin ~whoosh cow@60 cow!shock :: First, it rolled under the cow. The cow jumped!
+cow@60>80 bucket@70,80!pop ~crash :: Next, the cow kicked the bucket. The bucket flew away!
+bucket@70,80>45,30 farmer@45 farmer!shock ~plop :: Then, the bucket landed on the farmer's head.
+farmer@45>55 farmer!spin ~crash :: He could not see, so he sat down on...
+-egg hatching-chick@55,85!pop farmer!happy hen!dance farmer!dance cow!dance ~cheer :: Last of all, crack! Out came a chick. What a morning!
+
+== L06-08 | Information text: features | Bài thông tin có gì đặc biệt
+open: Not every book tells a story. Some books give facts. Mình xem sách thông tin khác truyện ở chỗ nào nhé!
+- Các phần của bài thông tin
++ t | Bees at Work | Tên bài cho biết bài nói về cái gì.
++ t | What do bees eat? | Đề mục là tên của từng phần nhỏ. Muốn tìm nhanh, mình đọc đề mục.
++ t | #honeybee A bee on a flower | Chú thích nằm dưới hình, giải thích hình.
++ t | hive: a home for bees | Bảng từ giải nghĩa những từ khó.
++ quiz | en:Where do you look to find what a word means? | *the glossary | the title | the picture
++ quiz | en:What does a caption tell you about? | *a picture | the writer | the price
+- Đọc bài thông tin
++ read | Bees at Work | # What do bees do? // Bees fly from flower to flower. They drink a sweet juice called nectar. When a bee lands, yellow dust called pollen sticks to its legs. // ^ A bee on a flower // # How do bees make honey? // Bees carry the nectar home to the hive. They pass it from mouth to mouth and fan it with their wings. Slowly, it gets thick and turns into honey. // # Why do we need bees? // Bees take pollen from one plant to the next. This helps plants grow fruit and seeds. Without bees, we would have fewer apples, berries and nuts. // # Glossary // hive: a home for bees // nectar: sweet juice in a flower // pollen: yellow dust in a flower | honeybee
++ quiz | en:Which heading helps you find out how honey is made? | *How do bees make honey? | What do bees do? | Why do we need bees?
++ quiz | en:What is nectar? | *sweet juice in a flower | a home for bees | yellow dust
++ quiz | en:Why do plants need bees? | *Bees carry pollen. | Bees eat leaves. | Bees dig holes.
++ quiz | en:What sticks to a bee's legs? | *pollen | honey | wax
++ sort | Truyện hay bài thông tin? | story: Once_upon_a_time The_dragon_smiled | facts: Bees_have_six_legs How_plants_grow
++ compose | Write a caption for this picture. | #frog #lotus | A green frog rests on a leaf in the pond. | A | cap,end,space | 6
+film: Phóng viên ong
+garden honeybee@30,35!fly microphone@60,60 :: bee: Hello! This is Bee News, live from the garden!
+hibiscus@75 honeybee@30,35>72,45 ~buzz :: bee: I am landing on a flower now. It smells wonderful.
+honeybee!shake ~sniff :: bee: Look at my legs. They are full of pollen. I look like I am wearing yellow boots!
+bear@110>90 bear!happy honeybee!shock :: bear: Did someone say honey?
+honeybee@72,45>30,20 ~whoosh :: bee: This is Bee News, flying away very, very fast!
+honey-pot@60,75!pop bear!dance honeybee!dance ~cheer :: bear: What a sweet show!
+
+== L06-09 | Main idea and details | Ý chính và chi tiết
+open: What is it mostly about? Ý chính là cái ô lớn, chi tiết là những nan ô chống đỡ.
+- Ý chính là gì
++ t | #umbrella | Ý chính giống như chiếc ô. Các chi tiết đều nằm dưới ô.
++ t | Cats sleep a lot. They nap in the sun. They nap in boxes. They can sleep 15 hours a day. | Bài này chủ yếu nói gì? Mèo ngủ rất nhiều. Các câu sau đều là chi tiết.
++ quiz | en:Dogs can help people. Some dogs lead the blind. Some find lost hikers. What is the main idea? | *Dogs can help people. | Some hikers get lost. | Dogs are big.
++ quiz | en:Main idea: Rain is useful. Which detail fits? | *Rain helps plants grow. | I have a red coat. | Snow is cold.
+- Đọc bài
++ read | The Amazing Octopus | The octopus is one of the cleverest animals in the sea. // It can open a jar to get the food inside. It can find its way through a maze. Some octopuses have even learned to squirt water at a light to turn it off! // An octopus is also a master of hiding. It can change its color and its skin to look like a rock or a plant. Because it has no bones, it can squeeze through a hole as small as a coin. // Its eight arms are clever too. Each arm can taste and touch, and can even move on its own. // With all these tricks, it is no surprise that scientists love to study the octopus. | octopus
++ quiz | en:What is the main idea? | *The octopus is a very clever animal. | The sea is deep. | Jars are hard to open.
++ quiz | en:Which is a detail? | *It can open a jar. | The octopus is clever. | I like the sea.
++ quiz | en:Why can it squeeze through a tiny hole? | *It has no bones. | It has eight arms. | It is a rock.
++ quiz | en:How does an octopus hide? | *It changes its color. | It sleeps. | It jumps.
++ compose | Write the main idea in your own words. Then add one detail. | #octopus | The octopus is very smart. It can open jars and find its way through a maze. | The octopus | cap,end,space | 12
+film: Bạch tuộc thám tử
+sea octopus@50 lobster@80 :: girl: A thief took the pearl! I will find out who did it.
+lobster!hop :: man: It was not me. I was asleep on a rock.
+octopus!shake ~hmm fish@20,40!pop :: girl: Fact one: there are sandy marks. Fact two: the marks are round.
+turtle@110>70 turtle!hop octopus!happy :: girl: Fact three: Turtle has round, sandy feet!
+gem-stone@70,40!pop turtle!sad ~ding :: boy: I am sorry. I thought it was an egg. I was keeping it warm!
+octopus!dance turtle!dance lobster!dance ~cheer :: girl: The main idea is this: Turtle is not a thief. Turtle is a very kind mom!
+
+== L06-10 | Inference | Đọc điều tác giả không nói ra
+open: Good readers are detectives. Tác giả không nói hết đâu, con phải tự suy ra!
+- Manh mối cộng điều con biết
++ t | #magnifying-glass-tilted-left + #brain | Manh mối trong bài, cộng với điều con đã biết, thành điều con suy ra.
++ t | Dan came in. His hat was white and his nose was red. | Bài không nói thời tiết. Nhưng mũ trắng, mũi đỏ... Vậy ngoài trời đang có tuyết.
++ quiz | en:Mia blew out six candles. What day is it? | *her birthday | a school day | a rainy day
++ quiz | en:Leo's legs shook as he looked down from the high board. How does Leo feel? | *scared | bored | sleepy
++ quiz | en:The floor was wet and Rex hid under the bed. What happened? | *Rex made a mess. | Rex went shopping. | It was winter.
++ quiz | en:Ana put on her helmet and checked the tires. What will she do? | *ride her bike | take a bath | go to sleep
+story: The empty chair
+school girl@25 chair@50 boy@80 :: There was a new boy in class. He sat by himself and looked at his shoes.
+girl!hop :: At lunch, Lily saw that his lunchbox was still shut. He kept wiping his eyes with his sleeve.
+girl@25>40 sandwich@50,60!pop :: Lily did not say anything. She pulled up the empty chair and put half of her sandwich on his napkin.
+boy!happy :: The boy looked up. "At my old school," he said softly, "I had a friend called Ben. We always shared too."
+girl!happy soccer-ball@60,80!pop :: Lily tapped the ball under the table with her foot. "We need one more player," she said.
+park girl@30 boy@60 soccer-ball@45,82 girl!dance boy!dance ~cheer :: The next day there were two lunchboxes side by side, and no empty chair.
+ask:
+en:How did the new boy feel at first? | *lonely and sad | proud | angry
+en:How do you know? | *He sat alone and wiped his eyes. | He shouted. | He ate a lot.
+en:Why did Lily share her sandwich? | *She wanted to be kind. | She did not like it. | The teacher told her to.
+en:What did Lily mean by: We need one more player? | *Come and play with us. | We have too many. | Go away.
+en:What can you tell from the last line? | *They became friends. | They changed schools. | Lily lost her lunch.
+write: She put half of her sandwich on his napkin. = Bạn ấy đặt nửa chiếc bánh lên khăn của cậu.
++ compose | How do you think the boy felt the next day? Write two or three sentences. Use a clue. | #boy #girl #sandwich | I think he felt happy the next day. He had a new friend, and he did not have to eat alone. | I think | cap,end,space | 14
+film: Vụ án vết chân
+kitchen gran@25 gran!shock ~hmm :: gran: My jam is gone! And there are sticky footprints!
+footprints@50,85 pip@80 pip!shake :: pip: It wasn't me, Gran. I was reading.
+gran :: vi: Con nhìn kỹ xem. Trên mặt Pip có gì?
+pip!shock jar@85,75!pop ~ding :: gran: Pip, how did your book get red jam on it?
+pip!sad :: pip: Um... it is a very sweet story?
+gran!happy pancakes@50,60!pop gran!dance pip!dance ~cheer :: gran: Next time just ask, and I will make the pancakes!
+
+== L06-11 | Summarising | Kể tóm tắt
+open: Tell me the story in three sentences! Tóm tắt là giữ xương sống, bỏ bớt lông vũ.
+- Ai, muốn gì, nhưng, vì thế, cuối cùng
++ t | Somebody, Wanted, But, So, Then | Năm từ này giúp mình tóm tắt mọi câu chuyện.
++ t | Pip wanted cake, but it was gone, so he baked one. Then he shared it. | Đây là bản mẫu. Ngắn, đủ, và đúng thứ tự.
++ quiz | en:Which one is a good summary? | *Pearl was afraid, but she lit the lamp and saved the ship. | There were ninety steps. | Pearl was gray.
++ quiz | en:What should you leave out? | *tiny details | the main character | the ending
+story: The kite and the king
+hill girl@25 kite@30,25!fly :: Tam was the best kite maker on the mountain. The king heard about her and sent a letter.
+castle prince@50 prince!hop :: king: Make me a kite that can touch the clouds! If it falls, you must give me your workshop.
+girl@20 girl!sad ~hmm :: Tam worked for ten days. She used silk, and paper, and gold, but every kite was too heavy to fly.
+hill girl@30 fallen-leaf@60,40!fly ~whoosh :: Then she saw a dry leaf float by. It was light and plain, and it danced on the wind.
+kite@30,40>70,8!fly prince@80 prince!shock girl!happy :: So she made a kite as thin as a leaf, with no gold at all. Up it went, higher and higher, until it was lost in the clouds.
+prince!happy girl!dance prince!dance ~cheer :: "It is so simple!" said the king. "The best things often are," said Tam. She kept her workshop, and the king asked her to teach him.
+ask:
+en:Who is the story about? | *Tam, a kite maker | a leaf | a cloud
+en:What did the king want? | *a kite that can touch the clouds | gold | a letter
+en:What was the problem? | *Her kites were too heavy. | The wind stopped. | The king was lost.
+en:How did she solve it? | *She made a light, plain kite. | She used more gold. | She ran away.
+en:What is the lesson? | *Simple things can be the best. | Kings are always right. | Never fly kites.
+write: She made a kite as thin as a leaf. = Cô bé làm chiếc diều mỏng như chiếc lá.
++ compose | Write a summary of the story in three sentences: Tam wanted..., but..., so... | #kite #prince #fallen-leaf | Tam had to make a kite that could touch the clouds. Her kites were too heavy, but she saw a leaf dance on the wind. So she made a light kite, and it flew higher than any other. | Tam | cap,end,space | 25
+film: Kể chuyện trong mười giây
+stage gus@25 alarm-clock@75,40 quill@90 :: quill: Tell the story in ten seconds, Gus. Go!
+gus!hop ~clock :: gus: Well, it was a Tuesday, no, a Wednesday, and I had blue socks on, and...
+alarm-clock!shake ~ding :: quill: Time is up! What happened in the story?
+gus!shock ~hmm :: gus: I only got to my socks!
+pat@50!pop pat!hop :: pat: Gus wanted a snack, but it was gone, so he ate a bug. The end!
+gus!happy gus!dance pat!dance quill!dance ~cheer :: gus: That IS my life story!
+
+== L06-12 | Stage 06 check | Kỳ thi trên thư viện bay
+open: This is your big reading day. Con sẽ đọc một bài thông tin và một câu chuyện như các bạn bản ngữ!
+- Bài thông tin
++ read | Why Do Leaves Change Color? | In spring and summer, most leaves are green. They are green because of something called chlorophyll. It helps the leaf catch sunlight and make food for the tree. // In the fall, the days get shorter and colder. There is less light, so the tree stops making food. The green fades away. // Now other colors can be seen. Yellow and orange were hiding in the leaf all along! Some trees also make a red color when the nights are cool. // At last, the leaves dry up and drop to the ground. The tree rests until spring, when new green leaves begin to grow. | maple-leaf
++ quiz | en:What is this text mostly about? | *why leaves change color | how to plant a tree | what summer is like
++ quiz | en:Why does the tree stop making food? | *There is less light. | It is too hot. | It has too many leaves.
++ quiz | en:Where were yellow and orange before the fall? | *hidden in the leaf | in the ground | in the rain
++ quiz | en:What does fades mean here? | *slowly goes away | gets brighter | falls down
++ seq | Leaves are green in summer. / The days get shorter. / The green fades away. / The leaves drop to the ground.
+- Trả lời bằng câu viết
++ compose | Explain why leaves change color. Write three sentences. Use because or so. | #maple-leaf #evergreen-tree #sun-with-face | In the fall, there is less sunlight. The tree stops making food, so the green fades away. Then we can see the yellow and orange that were hiding. | In the fall | cap,end,space | 24
+story: The last page
+library quill@30 open-book@65,60^1.5 :: On the top shelf of the flying library was a book that nobody could finish. The last page was blank.
+gus@20 pat@80 gus!shake pat!shake ~hmm :: Many readers had tried to guess the ending. Kings had tried. Wizards had tried. The page stayed white.
+meg@45 meg!hop :: One rainy evening, Meg read the book from start to end. It was about a girl who was afraid of making mistakes.
+meg pencil@55,50!pop :: Meg felt her cheeks grow warm. She picked up a pencil. She made a spelling mistake, crossed it out, and kept on writing.
+open-book!shake ~magic glowing-star@60,25!pop :: The page began to glow. Words that Meg had written lifted off the paper like small gold birds.
+quill!happy meg!dance quill!dance gus!dance pat!dance ~cheer :: "So that was the secret," whispered Miss Quill. "The book was not waiting for the right ending. It was waiting for a writer."
+ask:
+en:What was strange about the book? | *Its last page was blank. | It could sing. | It was very small.
+en:Why did Meg's cheeks grow warm? | *The girl in the book was like her. | The room was hot. | She was angry.
+en:What did Meg do when she made a mistake? | *She kept on writing. | She stopped. | She cried.
+en:What is the message of the story? | *Be brave and write. | Never use a pencil. | Books are old.
+write: The book was waiting for a writer. = Cuốn sách đang chờ một người viết.
+film: Chuyến bay cuối của thư viện
+library quill@25 pip@50 rex@75 :: quill: We have read a hundred books together. Now look down!
+space pip@30 rex@60 globe-showing-asia-australia@50,80^1.6 ~whoosh :: pip: I can see the forest! And the castle! And my house!
+rex!hop :: rex: And my bone!
+books@50,30!pop W:write@50,55!pop ~ding :: quill: You can read any book now. But some stories are not written yet.
+pip!shock :: pip: Who will write them?
+fireworks@20,20!pop fireworks@80,20!pop pip!dance rex!dance ~cheer :: quill: You will!
