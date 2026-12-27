@@ -6,7 +6,7 @@ Hiệu lực: đến 07:00 ngày 25/12/2026 (giờ Việt Nam). Cập nhật m�
 
 - CEO yêu cầu đưa lên trang để dùng thử. `docs/index.html` là trang chung, năm app nằm trong `docs/app/`, tạo bằng `python3 apps/site.py`. Trang xem xét cũ chuyển sang `docs/review/`.
 - Trang ghi rõ là bản học thử, nội dung vẫn là NHÁP, và không cho máy tìm kiếm ghi nhận.
-- GitHub Pages đang lấy nội dung từ nhánh `claude/nice-heisenberg-hdewu2`, thư mục `docs/`. Cần đổi sang nhánh làm việc, hoặc đưa nhánh đó lên bản mới, thì trang mới hiện.
+- CEO đồng ý đẩy bản này lên nhánh `claude/nice-heisenberg-hdewu2` (nguồn của GitHub Pages). Trang đã hiện bản mới; đã kiểm tra đủ 947 tệp và mở cả năm app trên trang thật. Lần cập nhật sau vẫn cần CEO cho phép đẩy lên nhánh đó.
 
 ## Mốc 24 – 27/12/2026, 08:30 (giờ Việt Nam)
 
