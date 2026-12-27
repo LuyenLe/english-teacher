@@ -32,3 +32,4 @@
 .board.th .bank.all{flex:0 1 auto;min-height:90px;overflow-y:auto;align-content:start}.board.th .foot{position:static}
 @media(max-height:700px){.board.th:not(.lock) .scene{height:118px;min-height:100px}.cue{padding:6px 14px}.big3 .rig{width:min(30vw,17vh)}}
 .hero .btn.big{font-size:22px;min-height:58px;padding:6px 30px;border-radius:22px}
+.board.lock>.vn{display:none}@media(max-height:700px){.board.th .train,.board .train{row-gap:3px}}
