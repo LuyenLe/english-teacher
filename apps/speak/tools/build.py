@@ -25,7 +25,7 @@ def beat(l, w):
     if a and a[0] in BGS: bg = a.pop(0)
     for x in a:
         m = re.match(r"^-?((?:[LW]:[^@!^]+)|[a-z0-9-]+)", x)
-        if x[0] not in "~%" and m and m[1][1:2] != ":" and m[1] not in RIGS: use.add(m[1]); m[1] in PICS or bad(w, "hình phim", m[1])
+        if x[0] not in "~%&" and m and m[1][1:2] != ":" and m[1] not in RIGS: use.add(m[1]); m[1] in PICS or bad(w, "hình phim", m[1])
     o = {"a": a}
     if bg: o["bg"] = bg
     if len(parts) > 1:

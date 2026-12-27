@@ -46,3 +46,5 @@
 /* seen from behind, and the listener at the edge of the picture */
 .rear .face,.rear .faceD,.rear .mzA,.rear .mzB,.rear .belly,.rear .bow,.rear .hair,.rear .hairS,.bcap{display:none}.rear .bcap{display:inline}
 .stage>.fore{inset:auto;width:0;height:0;bottom:-24%;transform:scale(2.5);transform-origin:0 0;z-index:5;filter:brightness(.9)}.stage>.fore.l{left:13%}.stage>.fore.r{left:87%}.stage>.fore .shd{display:none}
+/* things that talk have eyes */
+.eyed{position:relative}.peep{position:absolute;left:50%;top:44%;translate:-50% 0;display:flex;gap:calc(var(--u)*.7);z-index:2}.peep b{width:calc(var(--u)*3.6);height:calc(var(--u)*4.2);border-radius:50%;background:radial-gradient(circle at 55% 60%,#2b2030 0 40%,#fff 43%);box-shadow:0 .02em .04em #0003;animation:blk 3.7s infinite}

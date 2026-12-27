@@ -22,18 +22,9 @@ V = {"": ("af_heart", 1, 1), "pip": ("af_sky", 1.02, 1.16), "pat": ("af_bella", 
      "octopus": ("am_michael", .98, 1.06), "dolphin": ("af_river", 1.03, 1.16), "whale": ("am_onyx", .88, .88), "lobster": ("am_adam", 1, 1.06), "fish": ("af_sky", 1, 1.2), "bat": ("am_liam", 1, 1.1), "bird": ("af_bella", 1.03, 1.2), "troll": ("am_onyx", .92, .86), "ogre": ("am_fenrir", .92, .86), "wizard": ("am_onyx", .95, 1.02), "witch": ("af_kore", .97, .97),
      "hero": ("am_michael", 1, .96), "hedgehog": ("am_puck", 1, 1.2), "squirrel": ("am_liam", 1.03, 1.24), "starfish": ("af_nova", .97, 1.2), "stone": ("am_onyx", .88, .84), "bug": ("af_bella", 1.02, 1.24), "chick": ("af_sky", 1.02, 1.3), "rooster": ("am_eric", 1, 1.02), "baby": ("af_sky", .95, 1.3), "dino": ("am_fenrir", .95, .88), "clock": ("am_echo", 1, 1.15),
      "lan": ("af_sky", 1, 1), "minh": ("am_puck", 1, 1), "emma": ("af_bella", 1, 1), "jack": ("am_fenrir", 1, 1.03), "sara": ("af_nova", 1, 1), "david": ("am_michael", 1, .97), "mia": ("af_jessica", 1, 1), "tom": ("am_echo", 1, .96), "grace": ("af_aoede", .96, .97), "ben": ("am_liam", 1, 1), "nora": ("af_kore", 1, 1), "coach": ("af_heart", 1, 1)}
-# Children (6 to 8 years): a women's voice made smaller (third number: size of the throat and pitch together) and then raised to a child's pitch.
-YOUNG = {"pip": ("af_heart", 1.04, 1.2, 285, 207), "gus": ("af_sarah", 1.02, 1.17, 262, 195), "rex": ("af_river", 1.02, 1.15, 252, 189), "chip": ("af_heart", 1.06, 1.24, 308, 207), "pat": ("af_bella", 1, 1.2, 290, 203), "meg": ("af_jessica", 1.02, 1.22, 315, 218),
-         "boy": ("af_river", 1.04, 1.18, 268, 189), "girl": ("af_bella", 1.02, 1.22, 305, 203), "mice": ("af_jessica", 1.06, 1.27, 340, 218), "bee": ("af_heart", 1.06, 1.27, 335, 207), "chick": ("af_jessica", 1.02, 1.3, 350, 218), "baby": ("af_jessica", .95, 1.3, 350, 218), "bug": ("af_bella", 1.02, 1.26, 330, 203),
-         "squirrel": ("af_sarah", 1.05, 1.26, 320, 195), "starfish": ("af_bella", .97, 1.23, 310, 203), "snail": ("af_river", .9, 1.16, 265, 189), "duck": ("af_sarah", 1.04, 1.22, 300, 195), "monkey": ("af_heart", 1.06, 1.2, 292, 207), "penguin": ("af_river", 1.02, 1.22, 290, 189), "fox": ("af_river", 1.02, 1.15, 260, 189),
-         "pig": ("af_sarah", .98, 1.2, 278, 195), "goat": ("af_river", 1.02, 1.17, 262, 189), "bird": ("af_jessica", 1.03, 1.25, 325, 218), "crab": ("af_sarah", 1.04, 1.2, 285, 195), "alien": ("af_aoede", 1.03, 1.24, 300, 182), "fish": ("af_bella", 1, 1.24, 312, 203), "bat": ("af_river", 1.02, 1.2, 288, 189),
-         "hedgehog": ("af_heart", 1.02, 1.23, 300, 207), "rabbit": ("af_bella", 1.03, 1.23, 308, 203), "zebra": ("af_sarah", 1.02, 1.19, 282, 195), "panda": ("af_river", 1, 1.16, 262, 189), "dolphin": ("af_bella", 1.02, 1.21, 298, 203)}
-LIFT = {}
-if not ROOT.endswith(("adults", "school", "cert")):
-    for k, (v, sp, size, want, base) in YOUNG.items(): V[k] = (v, sp, size); LIFT[k] = LIFT[k + "~"] = round(want / base / size, 3)
-def lift(x, k):
-    r = subprocess.run(["ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", "-af", f"rubberband=pitch={k}:formant=preserved:pitchq=quality", "-f", "f32le", "-"], input=x.astype("<f4").tobytes(), capture_output=True, check=True)
-    return np.frombuffer(r.stdout, "<f4").copy()
+# Animals and children speak with children's voices (kidvoice.py makes them, kidpick.py listens and times the words); grown-ups keep the voices above.
+import kidvoice
+KID = set() if ROOT.endswith(("adults", "school", "cert")) else {k + z for k in kidvoice.WHO for z in ("", "~")}
 V.update({k + "~": (v, s * .74, p) for k, (v, s, p) in list(V.items()) if k})  # the same person, slowly
 NAMES = {"Tim": "tˈɪm", "Pat": "pˈæt", "Dot": "dˈɑt", "Sam": "sˈæm", "Ben": "bˈɛn", "Kim": "kˈɪm", "Nan": "nˈæn", "tiger": "tˈaɪɡɚ", "robot": "ɹˈoʊbɑːt"}
 FIX = {"ing": "ˈɪŋ", "the": "ðə", "a": "ə", "z": "zː", "un": "ˈʌn", "re": "ɹˈiː", "dis": "dˈɪs", "ful": "fəl", "less": "lˈɛs", "ly": "li", "ness": "nˈɛs", "ment": "mənt", "of": "ˈʌv", "to": "tˈuː", "read": "ɹˈiːd", "live": "lˈɪv", "wind": "wˈɪnd", "use": "jˈuːz", "tears": "tˈɪɹz", "I'm": "ˈaɪm"}
@@ -48,7 +39,7 @@ def pieces(t):
     o = []
     for q in re.split(r"(\{[^}]*\})", t): o += re.split(r"(?<=[.!?])(?<!\.\.\.)\s+(?=\w)", q) if CHILD and q[:1] != "{" else [q]
     return o
-h = lambda k: hashlib.sha1((("V" if CHILD and k[0] == "v" and len(pieces(k[2:])) > len(re.split(r"(\{[^}]*\})", k[2:])) else "Y" if k[:2] == "s:" and k.split(":")[1] in LIFT else "") + k).encode()).hexdigest()[:16]
+h = lambda k: hashlib.sha1((("V" if CHILD and k[0] == "v" and len(pieces(k[2:])) > len(re.split(r"(\{[^}]*\})", k[2:])) else "Q" + kidvoice.WHO[k.split(":")[1].rstrip("~")] if k[:2] == "s:" and k.split(":")[1] in KID else "") + k).encode()).hexdigest()[:16]
 norm = lambda t: re.sub(r"[^a-z0-9' ]+", " ", t.lower().replace("’", "'")).split()
 NUM = dict(zip("0 1 2 3 4 5 6 7 8 9 10 12 15 20 24 90 100".split(), "zero one two three four five six seven eight nine ten twelve fifteen twenty twentyfour ninety hundred".split()))
 
@@ -88,7 +79,8 @@ def make(models, cache, part, kinds):
     SAY = json.load(open(ROOT + "/data/say.json"))
     i, n = map(int, part.split("/"))
     todo = [k for j, k in enumerate([k for k in first if k[0] in kinds]) if j % n == i - 1 and not os.path.exists(f"{cache}/{h(k)}.json")]
-    if FIXING: todo = [k for j, k in enumerate([k for k in first if k[0] in kinds and os.path.exists(f"{cache}/{h(k)}.json") and not json.load(open(f"{cache}/{h(k)}.json"))["ok"]]) if j % n == i - 1]
+    todo = [k for k in todo if not (k[:2] == "s:" and k.split(":")[1] in KID)]
+    if FIXING: todo = [k for j, k in enumerate([k for k in first if k[0] in kinds and not (k[:2] == "s:" and k.split(":")[1] in KID) and os.path.exists(f"{cache}/{h(k)}.json") and not json.load(open(f"{cache}/{h(k)}.json"))["ok"]]) if j % n == i - 1]
     so = ort.SessionOptions(); so.intra_op_num_threads = 1
     K = Kokoro.from_session(ort.InferenceSession(f"{models}/km/kokoro-v1.0.onnx", so), f"{models}/km/voices-v1.0.bin")
     w2v = ort.InferenceSession(f"{models}/w2v/m.onnx", so); vocab = {v: q for q, v in json.load(open(f"{models}/w2v/vocab.json")).items()}
@@ -136,7 +128,6 @@ def make(models, cache, part, kinds):
             le = [len(w) + 1.5 + 3 * (w[-1] in ".,!?") for w in tk]; c = np.concatenate([[0], np.cumsum(le)]) / sum(le) * dur; tm = [[float(a), float(b)] for a, b in zip(c, c[1:])]
         for q in range(1, len(tm)): tm[q][0] = max(tm[q][0], tm[q - 1][0] + .05)
         if pi != 1: x = resample_poly(x, 100, int(round(100 * pi))).astype(np.float32); tm = [[a / pi, b / pi] for a, b in tm]
-        if who in LIFT: x = lift(x, LIFT[who])
         if who == "robot": tt = np.arange(len(x)) / SR; x = x * (.55 + .45 * np.sin(2 * np.pi * 70 * tt)).astype(np.float32)
         x = x * (.09 / (np.sqrt((x[np.abs(x) > .02] ** 2).mean()) + 1e-6)); x = x * min(1, .89 / np.abs(x).max())
         return x, tm, d, max(1, len(ref) // 6), got
@@ -249,7 +240,6 @@ def make(models, cache, part, kinds):
             elif kind == "s":
                 who, t = body.split(":", 1); ref = [NUM.get(q, q) for q in norm(full(t) if ROOT.endswith(("adults", "school", "cert")) else t)]; calm = t.replace("!", ".").replace("...", "."); vo0, sp0, pi0 = V[who]; keep = V[who]
                 for txt, vo, f in ((t, vo0, 1), (calm, vo0, 1), (calm, vo0, .9), (calm, vo0, 1.1), (t, "af_heart", 1), (calm, "af_heart", .95), (calm, "am_michael", 1), (calm, "af_nova", 1), (calm, "am_puck", .95)):
-                    if who in LIFT and vo[0] == "a" and vo[1] == "m": continue  # a man's voice cannot be raised to a child's
                     V[who] = (vo, sp0, pi0); x = en_make(txt, who, lv.get(first[k], 0), f); seg, _ = wm.transcribe(f16(np.concatenate([pad, x, pad])), language="en", beam_size=3, word_timestamps=True, condition_on_previous_text=False, initial_prompt=names); ws = [w for q in seg for w in q.words]; got = [NUM.get(q, q) for w in ws for q in norm(w.word)]
                     if ROOT.endswith(("adults", "school", "cert")): got = norm(full(" ".join(got)))
                     d = 0 if "".join(ref) == "".join(got) or got[:len(ref)] == ref and len(got) == len(ref) + 1 else distance(ref, got); ws = ws[:len(ref)] if d == 0 and len(got) == len(ref) + 1 else ws
@@ -348,7 +338,7 @@ def pack(cache, cache2=None):
         print("câu hướng dẫn", len(V), "giọng thứ hai", sum(a for _, a in V), "phải dùng giọng đầu:", [k for c, v in clips.items() if c in two or c == "common2" for k in v if k[0] == "v" and (k, 1) not in V][:20])
     def flat(k, alt=0):
         alt = alt if (k, 1) in V else 0; a, m = load(k, alt)
-        if a is not None and not m["ok"] and k[:2] == "s:" and k.split(":")[1] in LIFT and m.get("tm"):  # a child's line that was heard nearly right keeps the child's voice
+        if a is not None and not m["ok"] and k[:2] == "s:" and k.split(":")[1] in KID and m.get("tm"):  # a child's line that was heard nearly right keeps the child's voice
             u, v = ("".join(norm(q)) for q in (k.split(":", 2)[2], m["heard"]))
             if difflib.SequenceMatcher(None, u, v).ratio() >= .5: m = {**m, "ok": True}
         if (a is None or not m["ok"]) and k[:2] == "s:":  # short lines the listener could not confirm: join words that passed on their own
