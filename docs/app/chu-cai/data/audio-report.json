@@ -3,6 +3,7 @@
  "failed": {
   "p:IH R": "dir",
   "p:NG G": "ænɡ",
+  "s::Timsat.": " It's  him,  Sat.",
   "x:rud:R AH1 D": "rɑd",
   "x:tep:T EH1 P": "tæp",
   "x:hig:HH IH1 G": "heɡ",
@@ -24,8 +25,6 @@
   "x:feep:F IY1 P": "fib",
   "w:moan": "mɑn",
   "x:boaf:B OW1 F": "boʊθ",
-  "s::Vui": " of  U .E.",
-  "s::Ong bay nhanh": " Song  Bay  and  Han",
   "x:fote:F OW1 T": "ɪvoʊt",
   "x:merb:M ER1 B": "mæb",
   "x:murb:M ER1 B": "mæb",
@@ -34,8 +33,6 @@
   "w:tore": "tɑ",
   "x:foin:F OY1 N": "fɑɨn",
   "x:stoy:S T OY1": "staɪ",
-  "x:snoy:S N OY1": "snaɪ",
-  "s:girl:Nnn!": " And  nine  nine",
-  "s::Splat!": " Is  Blat."
+  "x:snoy:S N OY1": "snaɪ"
  }
 }

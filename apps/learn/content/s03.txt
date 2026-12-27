@@ -19,7 +19,7 @@ meg!dance dragon!dance ~cheer :: dragon: I can fly! My, my, my!
 ask:
 en:The dragon is... | *shy | mad | wet
 en:Can the dragon fly at the end? | *Yes | No
-Dot khuyên rồng làm gì? | *Thử lại nhiều lần | Đi ngủ | Bỏ cuộc
+Dot bảo rồng làm gì? | *Thử lại nhiều lần | Đi ngủ | Bỏ cuộc
 write: He can fly in the sky. = Bạn ấy bay được trên trời.
 test: pry sty spy ; bly fo ; gly
 
@@ -345,14 +345,14 @@ open: Giọng đọc biết vui, biết buồn, biết giận. Hôm nay con làm
 heart: shh find baby won hooray
 sents: Stop! That is my cake! / Shh. The baby is sleeping.
 story: Three goats
-river ewe@12^0.7 goat@22 troll@80 :: Three goats go to eat the green grass on the hill.
-ewe@12>60,50 ~tap troll!mad :: man: Trip, trap! Who is that? I will eat you!
-ewe!shake :: sheep: Please, no! I'm so small. Wait for my big sis!
-ewe@60,50>90 goat@22>60,50 ~stomp :: Trip, trap, trip, trap!
+river goat~1@10^0.5 goat~2@22^0.65 goat@37^0.85 troll@82 :: Three goats go to eat the green grass on the hill.
+goat~1@10>55,52 ~tap troll!mad :: man: Trip, trap! Who is that? I will eat you!
+goat~1!shake :: sheep: Please, no! I'm so small. Wait for my big sis!
+goat~1@55,52>94 goat@37>55,52 ~stomp :: Trip, trap, trip, trap!
 troll!hop :: man: Who is that? I will eat you!
 goat!mad ~crash :: sheep: Oh, will you? Come up here and try!
-troll@80>92,34!spin ~whoosh :: Bump! Up, up and up he went.
-goat@60,50>80 goat!dance ewe!dance ~cheer :: sheep: Yum! This grass is so good!
+troll@82>92,34!spin ~whoosh :: Bump! Up, up and up he went.
+-troll goat@55,52>64 goat!dance goat~1!dance goat~2!dance ~cheer :: sheep: Yum! This grass is so good!
 ask:
 en:What do the goats want? | *to eat grass | to eat cake | to sleep
 en:How does the troll speak? | *He is mad. | He is shy. | He is sad.

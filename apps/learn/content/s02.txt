@@ -307,7 +307,7 @@ sandwich@50,70>75,70 pip@25>50 :: pip: Stop, snack, stop!
 sandwich!spin ~whoosh :: It can spin. It can swim. It can jump up a step!
 rex@110>90 rex!hop :: rex: Sniff, sniff! I smell a snack.
 -sandwich ant@80,80!pop ant@88,80!pop :: Then Tim got down. Who is in the snack?
-pip!happy rex!dance ant!dance ~cheer :: Ten ants! Tim can not stop ten ants.
+pip!happy rex!dance ant!dance ~cheer :: Ten ants run. Tim can not stop ten ants.
 ask:
 en:Tim has a... | *snack | swing | twig
 en:The snack can... | *skip and spin | sleep | sing

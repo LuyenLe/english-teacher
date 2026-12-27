@@ -11,8 +11,8 @@ Hiệu lực: đến 07:00 ngày 25/12/2026 (giờ Việt Nam). Cập nhật m�
   - Tên dễ đọc hơn: Tim, Dot, Sam, Ben, cô Kim, bà Nan; giữ Pat và Chip.
   - Menu ra trang chủ và chuyển giữa năm app (`apps/learn/js/menu.js`, chỉ có trên trang web).
   - Truyện và phim chưa mở: ghi rõ mở ở bài nào, bấm vào có lời giải thích và lối tới mục Phụ huynh.
-- **Lỗi tự tìm ra khi soát:** năm chặng đầu của Đoàn Tàu Nói không hiện bài nào vì tệp nội dung ghi tên chặng sai chỗ. Đã sửa; bản dựng giờ báo lỗi nếu có chặng trống.
-- **Kiểm tra:** xem hình từng cảnh của 96 phim, 40 phim và 69 truyện; người học tự động đi hết 96 bài chữ cái; mở menu ở cả năm app trên bản trang chạy tại chỗ.
+- **Lỗi tự tìm ra khi soát:** năm chặng đầu của Đoàn Tàu Nói không hiện bài nào vì tệp nội dung ghi tên chặng sai chỗ. Đã sửa; bản dựng giờ báo lỗi nếu có chặng trống. Bài 16 của app này bị dừng khi đoán bóng con vật; đã sửa.
+- **Kiểm tra:** xem hình từng cảnh của 96 phim, 40 phim và 69 truyện; người học tự động đi hết bài của cả năm app (96, 40, 30, 33, 28 bài và 4 đề); mở menu ở cả năm app trên bản trang chạy tại chỗ.
 - **Chưa kiểm tra:** như Mốc 24 (giọng thật qua micro, điện thoại thật, giáo viên, người học thật).
 - **Trạng thái nội dung:** vẫn là NHÁP. Không merge, không phát hành production.
 

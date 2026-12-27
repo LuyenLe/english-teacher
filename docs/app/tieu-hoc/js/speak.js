@@ -7,7 +7,7 @@ const pc = n => RIG[n] ? `<span class="pic rg">${rig(n)}</span>` : pic(n);
 
 /* ---------- acting out a sentence ---------- */
 const HB = { automobile: -10, balloon: -10, "billed-cap": 224, "t-shirt": 115 }, HT = { red: 0, blue: 215, green: 125, yellow: 48 };
-const tint = (a, h) => { const d = HT[h] - (HB[a.name] ?? 0), e = $(".pic", a.el); if (e && h) e.style.filter = `hue-rotate(${d}deg)${h === "yellow" ? " brightness(1.35) saturate(1.3)" : h === "green" ? " brightness(1.05)" : ""}`; };
+const tint = (a, h) => { const d = HT[h] - (HB[a.name] ?? 0), e = $(".pic,.rig", a.el); if (e && h) e.style.filter = `hue-rotate(${d}deg)${h === "yellow" ? " brightness(1.35) saturate(1.3)" : h === "green" ? " brightness(1.05)" : ""}`; };
 async function enact(r, sc, D, L) {
   const G = {}; for (const [k, v] of D) G[k] = v; const id = v => v === "me" ? KID : v; let bg = G.b || L.bg; if (G.v === "swim" && !/pond|sea|beach/.test(bg)) bg = "pond"; sc.bg(bg); $$(".tbub", sc.el).forEach(e => e.remove()); sc.beats = 1; sc.cam && (sc.cam.s.t = 1);
   const H = sc.el.clientHeight || 300, u = v => v * sc.U / H * 100, two = G.o || G.d || G.e || G.p || G.cmp, sx = two ? 29 : 50, put = (n, o, go) => sc.put(n, o, go), an = (a, n) => a && sc.anim(a, n), w = ms => r.wait(ms); let S, O, E2, truth = null;
@@ -28,7 +28,7 @@ async function enact(r, sc, D, L) {
   if (G.e) { E2 = put(G.e, { x: S ? 73 : 50, s: 1.15 }, 1); fx(FX[G.s] ? G.s : "pop"); if (G.f) an(E2, G.f); await w(350); } if (G.f && G.d) { an(E2, G.f); G.f === "sing" && notes(E2); fx("music"); }
   async function no(a) { const m = put("cross-mark", { x: a ? a.x : 50, y: 34, s: .85 }, 1); an(m, "pop"); fx("wrong"); a && an(a, "shake"); await w(700); }
   function notes(a) { const m = put("musical-notes", { x: a.x + 12, y: 34, s: .7 }, 1); an(m, "fly"); a.el.classList.add("talk"); setTimeout(() => a.el.classList.remove("talk"), 1900); }
-  const obj = async o => { const n = +G.n || 1; for (let i = 0; i < n; i++) { const a = put(G.o + (n > 1 ? "~" + i : ""), { x: (S ? 66 : 50) + (i - (n - 1) / 2) * 15, s: (+G.z || 1) * (n > 1 ? .8 : 1.15), ...o }, 1); if (G.h) tint(a, G.h); O = a; fx("pop"); if (n > 1) await w(260); } if (G.q && !G.c) { const e = $(".pic", O.el); e.style.filter = "brightness(0) opacity(.75)"; await w(1100); e.style.filter = ""; fx("ding"); sc.rm("red-question-mark"); } await w(300); return O; };
+  const obj = async o => { const n = +G.n || 1; for (let i = 0; i < n; i++) { const a = put(G.o + (n > 1 ? "~" + i : ""), { x: (S ? 66 : 50) + (i - (n - 1) / 2) * 15, s: (+G.z || 1) * (n > 1 ? .8 : 1.15), ...o }, 1); if (G.h) tint(a, G.h); O = a; fx("pop"); if (n > 1) await w(260); } if (G.q && !G.c) { const e = $(".pic,.rig", O.el); e.style.filter = "brightness(0) opacity(.75)"; await w(1100); e.style.filter = ""; fx("ding"); sc.rm("red-question-mark"); } await w(300); return O; };
   const V = {
     async run() { fx("run"); let t = sc.set(S, { x: 88 }, 1); if (S.mv) S.mv.T = t = t * .62; await w(t * 1000 + 80); fx("run"); t = sc.set(S, { x: sx }, 1); if (S.mv) S.mv.T = t = t * .62; await w(t * 1000 + 100); },
     async walk() { const t = sc.set(S, { x: E2 ? E2.x - 22 : 72 }, 1); await w(t * 1000 + 150); an(S, "hop"); }, async jump() { an(S, "hop"); fx("boing"); await w(850); an(S, "hop"); fx("boing"); await w(900); },

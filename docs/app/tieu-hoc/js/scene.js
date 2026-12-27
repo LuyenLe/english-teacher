@@ -1,8 +1,10 @@
 /* Scene engine: characters drawn in SVG, emoji actors, painted backgrounds, and the little stage language used by stories and films. */
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 /* Small pictures travel together in data/pics.json; U[name] is ready before the first lesson opens. */
-const U = {}, isrc = n => U[n] || `img/${n}.webp`;
-async function loadPics() { const d = await fetch("data/pics.json").then(r => r.json()); for (const [n, b] of d) U[n] = URL.createObjectURL(new Blob([Uint8Array.from(atob(b), c => c.charCodeAt(0))], { type: "image/webp" })); }
+const U = {}, isrc = n => U[n] || (n in RIG ? U[n] = still(n) : `img/${n}.webp`);
+/* A character that has a full body looks the same on a word card as in the films. */
+const TALL = new Set("rabbit meg man-mage woman-mage cook alien prince robot goat dragon elephant bee honeybee chicken rooster bird hedgehog".split(" ")), still = n => "data:image/svg+xml," + encodeURIComponent(rig(n).replace(/<svg class="rig" viewBox="[^"]*"/, `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${TALL.has(n) ? "-34 -44 188 204" : "-20 -14 160 174"}"`).replace(/<ellipse class="shd"[^>]*>/, "").replace("<defs>", "<style>.m-sad,.m-o,.m-open,.brow,.tear,.zz,.lid{display:none}</style><defs>"));
+async function loadPics() { const d = await fetch("data/pics.json").then(r => r.json()); for (const [n, b] of d) if (!(n in RIG)) U[n] = URL.createObjectURL(new Blob([Uint8Array.from(atob(b), c => c.charCodeAt(0))], { type: "image/webp" })); }
 const pic = (n, c = "") => `<img class="pic ${c}" src="${isrc(n)}" alt="" draggable="false">`;
 
 /* ---------- characters ---------- */

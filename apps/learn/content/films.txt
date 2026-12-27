@@ -39,7 +39,7 @@ pip@20 violin@32,60 pip!happy ~music :: pip: I have a violin! = Tớ có đàn v
 fox@82 fox!hop :: fox: I have a box. Boom, boom! = Tớ có cái hộp. Bùm, bùm!
 fox!dance ~drum :: zebra: Good! One, two, three, go! = Hay lắm! Một, hai, ba, chơi nào!
 cow@110>66 ~moo :: cow: Moo! Can I sing? = Ò! Tớ hát được không?
-zebra!shock cow!hop ~moo :: cow: Moo, moo, moo! = Ò, ò, ò!
+zebra!shock cow!hop ~moo :: cow: I can sing very loud! = Tớ hát to lắm đấy!
 fox!shock pip!shake :: fox: Oh! That is loud! = Ôi! To quá đi!
 zebra!happy cow!happy ~ding :: zebra: It's loud, and I love it! = To thật, mà tớ thích lắm!
 zebra!dance pip!dance fox!dance cow!dance ~cheer :: pip: Bye-bye! See you next time! = Tạm biệt! Hẹn gặp lần sau nhé!
@@ -147,7 +147,7 @@ droplet@62,50!pop pat!shock ~splash :: pat: Oh! Water! = Ôi! Nước!
 snake@88 snake!hop :: snake: Sss! I like water! = Xì! Tớ thích nước!
 pat!sad ~drip :: pat: I don't! I'm a cat! = Tớ thì không! Tớ là mèo mà!
 dad@42 dad!shock :: dad: Pat! Stop the tap! = Pat! Khóa vòi lại đi cháu!
--droplet potable-water!shake ~ding :: snake: Sss! I sat on it. It's off! = Xì! Tớ ngồi lên rồi. Tắt rồi đấy!
+-droplet potable-water!shake ~ding :: snake: I sat on it. Now it is off! = Tớ ngồi lên rồi. Giờ nó tắt rồi!
 dad!happy pat!happy :: pat: Thank you, Snake! = Cảm ơn Rắn nhé!
 pat!dance snake!dance dad!dance ~cheer :: dad: No more tapping, please! = Đừng gõ nữa nhé!
 
@@ -257,7 +257,7 @@ mom!shake :: mom: Shh, Chip! Shut the door. = Suỵt, Chip! Đóng cửa lại c
 chip!hop ~crunch :: chip: Can I have some chips? = Cháu ăn khoai lát được không ạ?
 baby!shake mom!shock ~crunch :: mom: Shh! Chips are loud! = Suỵt! Ăn khoai kêu to lắm!
 chip!sad fish@30!pop ~splash :: chip: Fish? Fish is not loud. = Thế ăn cá ạ? Cá thì không kêu.
-chip!shock ~sniff baby!shake :: chip: Ah... ah... choo! = Hắt... hắt... xì!
+chip!shock ~sniff baby!shake :: chip: Oh no! I have to sneeze! = Ôi! Tớ sắp hắt xì!
 baby!happy mom!shock ~boom :: mom: Oh! The baby is up! = Ôi! Em bé dậy rồi!
 baby!dance chip!dance mom!happy ~cheer :: chip: Look! She likes it! = Nhìn kìa! Em ấy thích đấy!
 
@@ -309,10 +309,10 @@ duck!dance gus!dance quill!dance ~cheer :: gus: King Sam! Ribbit! = Vua Sam! Ộ
 sea prince@20 whale@74,70 prince!sad :: king: I can't sing. My song is long. = Ta không hát được. Bài hát dài quá.
 whale!hop ~splash :: whale: I can sing a long song! = Tôi hát được bài dài đấy!
 prince!happy ~music :: king: Then sing with me! Ding, dong! = Vậy hát với ta nào! Đinh, đoong!
-whale!dance ~horn :: whale: Looong! = Ùuuu!
+whale!dance ~horn :: whale: This is my very long song! = Đây là bài hát rất dài của tôi!
 prince!shock ship@50!shake ~splash :: king: Stop! The ship will sink! = Dừng lại! Tàu chìm mất!
 pip@42 pip!hop :: pip: Don't sing. Hum! = Đừng hát to. Ngân nga thôi!
-whale!happy ~music :: whale: Hmm, hmm, hmm! = Hừm, hừm, hừm!
+whale!happy ~music :: whale: I can hum a soft song! = Tôi ngân nga nhè nhẹ được!
 prince!happy :: king: I think it's the best song! = Ta thấy đây là bài hát hay nhất!
 prince!dance whale!dance pip!dance ~cheer :: pip: Thank you, king! Thank you, Whale! = Cảm ơn nhà vua! Cảm ơn Cá Voi!
 
@@ -492,7 +492,7 @@ meg!happy :: meg: Stay! Let's paint again today! = Ở lại nhé! Hôm nay mìn
 meg!dance snail!dance ~cheer :: snail: Hooray for the rain! = Hoan hô trời mưa!
 
 == L03-05 | Ai ăn hết trà bánh?
-garden ewe@50 teapot@34 shortcake@66 ewe!happy :: sheep: Tea for three! Please sit! = Trà cho ba người! Mời ngồi!
+garden ewe@50 teapot@34 shortcake@66 ewe!happy :: sheep: Please sit and have some tea! = Mời ngồi uống trà nhé!
 mouse@16 honeybee@84,40 mouse!happy ~buzz :: bee: I need a seat, please! = Cho tớ một chỗ ngồi với!
 ewe!sleep mouse!hop :: mice: Oh! Sheep is asleep! = Ơ! Cừu ngủ mất rồi!
 honeybee!hop shortcake!shake ~crunch :: bee: One sweet treat for me! = Một miếng ngọt cho tớ!
@@ -539,7 +539,7 @@ snowman!dance goat!dance pip!dance ~cheer :: snowman: Snow and boats! I love bot
 forest owl@50,40 full-moon-face@84,14 owl!happy :: owl: Hoo! Look at the cool moon! = Hu! Nhìn mặt trăng mát dịu kìa!
 hedgehog@20 hedgehog!hop broom@34 :: hedgehog: I took a broom from the wood! = Tớ nhặt được cái chổi trong rừng!
 owl!shock :: owl: Is it a good broom? Can it zoom? = Chổi tốt không? Nó bay vèo được không?
-broom@34>34,40!fly hedgehog@20>34,30 hedgehog!shock ~whoosh :: hedgehog: It can zoom! Oooh! = Nó bay vèo thật! Úuuu!
+broom@34>34,40!fly hedgehog@20>34,30 hedgehog!shock ~whoosh :: hedgehog: Look! It can zoom so fast! = Nhìn kìa! Nó bay vèo nhanh quá!
 broom@34,40>80,30 hedgehog@34,30>80,20 ~whoosh :: hedgehog: I'm going to the moon! = Tớ bay lên mặt trăng đây!
 owl!hop :: owl: Look out! The tree! = Coi chừng! Cái cây!
 broom@66 hedgehog@66 hedgehog!shock ~crash :: hedgehog: Oof! My foot! = Ối! Chân tớ!
@@ -610,7 +610,7 @@ dragon!shock dragon!happy :: dragon: That's true! Will you teach me? = Đúng th
 snail!dance dragon!hop ~music :: snail: Slide left, slide right, and shake! = Trượt trái, trượt phải, rồi lắc!
 dragon!dance ~stomp :: dragon: Look! I can do it! = Nhìn này! Tớ làm được rồi!
 prince@50 prince!happy :: king: What a fine dance! The best tonight! = Điệu nhảy đẹp quá! Hay nhất đêm nay!
-dragon!dance snail!dance prince!dance ~cheer :: snail: Slow and sweet, that's the way! = Chậm mà hay, thế mới đúng!
+dragon!dance snail!dance prince!dance ~cheer :: snail: You can be slow and still be great! = Chậm mà vẫn tuyệt vời!
 
 == L04-01 | Bãi đỗ xe của bò
 farm cow@20 automobile@60^1.6 cow!mad ~honk :: cow: Who parked a car in my yard? = Ai đỗ xe trong sân của tôi?
@@ -627,7 +627,7 @@ cow!dance farmer!dance ~cheer :: cow: Deal! Get in the car! = Đồng ý! Lên x
 shop bird@25 bird!happy :: bird: Good morning! I wash shirts! = Chào buổi sáng! Tôi giặt áo đây!
 chip@78 t-shirt@64,60 chip!sad :: chip: My shirt fell in the dirt. = Áo của cháu rơi xuống đất bẩn.
 bucket@46!pop t-shirt@64,60>46,60 ~splash :: bird: In it goes! Turn, turn, swirl! = Cho vào nào! Quay, quay, xoáy tròn!
-t-shirt!spin bucket!shake ~splash :: chip: It's getting whiter! = Áo trắng hơn rồi!
+t-shirt!spin bucket!shake ~splash :: chip: Now the shirt is white again! = Giờ cái áo trắng lại rồi!
 t-shirt@46,60>64,60^.5 chip!shock ~pop :: chip: It's smaller, too! = Mà cũng nhỏ đi rồi!
 bird!shock :: bird: Oh, sir! The water was too hot! = Ôi! Nước nóng quá mất rồi!
 mouse@90 mouse!hop :: mice: That shirt is perfect for me! = Áo này vừa y cho tớ!
@@ -674,7 +674,7 @@ dog!shake ~yawn :: owl: I saw that! A big, big yawn! = Tôi thấy rồi! Một 
 pip@36 pip!hop :: pip: Is it because they are bored? = Có phải vì các bạn ấy chán không?
 owl!shake ~yawn :: owl: No... it's because it's... night... = Không... vì trời... tối... rồi...
 pip!shock :: pip: Oh no! Now I yawn, too! = Ôi không! Giờ tớ cũng ngáp!
-pip!sleep cat!sleep dog!sleep ~snore :: owl: Wake up! Who won? = Dậy đi! Ai thắng nào?
+pip!sleep cat!sleep dog!sleep ~snore :: owl: Please wake up! Who is the winner? = Dậy đi nào! Ai thắng đây?
 hill cat@20 dog@50 owl@82 pip@36 pip!shock ~chirp :: pip: It's dawn! Did we sleep on the lawn? = Bình minh rồi! Mình ngủ trên bãi cỏ à?
 pip!dance cat!dance dog!dance owl!sleep ~cheer :: pip: Look! The owl won! = Nhìn kìa! Cú thắng rồi!
 
@@ -761,7 +761,7 @@ quill!shake -W:run W:runing@55,40!pop ~wrong :: quill: Stop! The letter needs a 
 meg!shock :: meg: A twin? Why? = Sinh đôi ạ? Vì sao thế?
 quill!happy :: quill: The twin keeps the short sound safe. = Bạn sinh đôi giữ cho âm ngắn được an toàn.
 -W:runing W:running@55,40!pop meg!happy ~magic :: meg: Running! Now I'm really running! = Running! Giờ tớ chạy thật rồi!
-meg@20>70 ~run :: meg: Faster! Hopping! Skipping! = Nhanh hơn! Nhảy lò cò! Nhảy chân sáo!
+meg@20>70 ~run :: meg: I am hopping! I am skipping! = Tớ đang nhảy lò cò! Tớ đang nhảy chân sáo!
 gus@20 gus!hop ~boing :: gus: I'm hopping, too! Twins, twins! = Tớ cũng nhảy! Sinh đôi, sinh đôi!
 bathtub@44 gus>44 gus!shock ~splash :: gus: Oops! Now I'm swimming! = Ối! Giờ tớ đang bơi!
 meg!dance gus!dance quill!dance ~cheer :: quill: The biggest splash wins! = Ai làm nước bắn to nhất thì thắng!
@@ -790,7 +790,7 @@ prince!dance pip!dance L:k!dance L:w!dance ~cheer :: pip: Shh! It's a silent par
 
 == L05-07 | Alo, ai đấy?
 beach elephant@20 mobile-phone@38,60 elephant!hop ~ring :: elephant: Hello? This is Phil the elephant! = Alo? Voi Phil đây!
-dolphin@80,60 dolphin!happy ~splash :: dolphin: Hi, Phil! It's Sophie the dolphin! = Chào Phil! Cá heo Sophie đây!
+dolphin@80,60 dolphin!happy ~splash :: dolphin: Hello, Phil! I am Sophie the dolphin! = Chào Phil! Mình là cá heo Sophie!
 elephant!happy :: elephant: Can you send me a photo? = Cậu gửi ảnh cho tớ được không?
 dolphin!fly ~camera :: dolphin: Click! Here is my phone photo! = Tách! Ảnh chụp bằng điện thoại đây!
 framed-picture@50,40!pop elephant!shock ~hmm :: elephant: All I see is a big gray thing. = Tớ chỉ thấy một cục to màu xám.
@@ -816,7 +816,7 @@ prince@18!bare prince!sad :: king: I'm unhappy. My box is locked. = Ta không vu
 package@80!pop woman-mage!spin ~magic :: witch: Unlock! = Mở khóa!
 -package crown@80!pop prince!happy ~ding :: king: My crown! Now I'm happy! = Vương miện của ta! Giờ ta vui rồi!
 woman-mage!spin prince!sad ~magic :: witch: Unhappy! = Không vui!
-prince!shock :: king: Hey! Redo it! Make me happy again! = Này! Làm lại đi! Cho ta vui lại!
+prince!shock :: king: Please redo it! Make me happy again! = Làm lại đi nào! Cho ta vui lại!
 woman-mage!happy ~magic :: witch: Sorry! Reset! = Xin lỗi! Đặt lại nào!
 -crown woman-mage!shock ~pop :: witch: Oh no. The crown disappeared! = Ôi không. Vương miện biến mất rồi!
 crown+prince prince!dance woman-mage!dance ~cheer :: king: It's on my head! That was unkind, but fun! = Nó ở trên đầu ta! Trêu thế là không tốt, nhưng vui!
@@ -847,11 +847,11 @@ gus!dance rex!dance quill!dance ~cheer :: rex: Let's bake a bigger one together!
 castle prince@50 pip@18 meg@84 prince!wave :: king: Only a word knight can open this door! = Chỉ hiệp sĩ chữ mới mở được cửa này!
 door@50,40!pop W:knowledge@50,14!pop pip!shock :: pip: What a long word! = Từ dài quá!
 meg!happy :: meg: The first letter is silent. = Chữ đầu tiên im lặng nhé.
-pip!hop :: pip: Know... ledge! = Know... ledge!
+pip!hop :: pip: I can read it. Knowledge! = Tớ đọc được rồi. Knowledge, kiến thức!
 -door trophy@50!pop prince!happy ~magic :: king: Unlocked! You read it carefully! = Mở khóa rồi! Các cháu đọc thật cẩn thận!
 pip!happy :: pip: We did it because we are a team! = Bọn cháu làm được vì là một đội!
 prince!hop ~ding :: king: I name you Sir Tim and Lady Dot! = Ta phong cho hai cháu là Hiệp sĩ Tim và Quý cô Dot!
-meg!shock :: meg: A knight! I'm the happiest rabbit! = Hiệp sĩ! Cháu là chú thỏ vui nhất!
+meg!shock :: meg: I am a knight! I am so happy! = Cháu là hiệp sĩ rồi! Cháu vui quá!
 pip!dance meg!dance prince!dance ~cheer :: king: Now read me a story, brave knights! = Giờ đọc truyện cho ta nghe nhé, hai hiệp sĩ!
 
 == L06-03 | Từ lạ hay chưa kìa
@@ -877,11 +877,11 @@ pat!happy :: pat: It is! It means I am not full of cat! = Có chứ! Nghĩa là 
 pip!dance pat!dance robot!dance ~cheer :: pip: Pat, you are playful! = Pat ơi, cậu tinh nghịch quá!
 
 == L06-05 | Con dơi đi đánh bóng
-park boy@20 bat@78,30!fly boy!hop :: boy: I need a bat for the game! = Tớ cần một cái bat để chơi bóng!
+park boy@20 bat@78,30!fly boy!hop :: boy: We need a bat for our game! = Bọn tớ cần một cái bat để chơi bóng!
 bat@78,30>50,40 ~whoosh :: bat: I'm a bat! Here I am! = Tớ là bat đây! Tớ đến rồi!
 boy!shock :: boy: Not that bat! A bat to hit the ball! = Không phải bat đó! Cây gậy để đánh bóng cơ!
 bat!sad :: bat: Oh. I can't do that. = Ồ. Tớ không làm được việc đó.
-girl@86 girl!happy :: girl: One word, two meanings! = Một từ, hai nghĩa đấy!
+girl@86 girl!happy :: girl: The same word has two meanings! = Cùng một từ mà có hai nghĩa đấy!
 baseball@50,60!pop girl!hop ~ding :: girl: But you can fly and catch the ball! = Nhưng cậu có thể bay và bắt bóng!
 baseball@50,60>50,20 bat!hop ~whoosh :: bat: Up, up! I got it! = Lên, lên! Tớ bắt được rồi!
 boy!happy :: boy: A bat with a ball! You're on my team! = Dơi bắt bóng! Cậu vào đội của tớ nhé!
@@ -923,7 +923,7 @@ snail!dance honeybee!dance ~cheer :: snail: But it's a very good opinion! = Như
 == L06-09 | Bạch tuộc thám tử
 sea octopus@50 octopus!happy magnifying-glass-tilted-left@64,58 :: octopus: I am Detective Octopus. I find the main idea! = Tôi là thám tử Bạch Tuộc. Tôi tìm ý chính!
 lobster@16 lobster!hop ~snap :: lobster: Clue one! Someone cleaned my cave! = Manh mối một! Có người dọn hang cho tôi!
-turtle@86 turtle!hop :: turtle: Clue two! Someone fixed my bed! = Manh mối hai! Có người sửa giường cho tôi!
+turtle@86 turtle!hop :: turtle: Here is clue two. Someone fixed my bed! = Manh mối thứ hai đây. Có người sửa giường cho tôi!
 fish@32,60 fish!hop ~splash :: fish: Clue three! Someone found my ring! = Manh mối ba! Có người tìm thấy nhẫn của tôi!
 octopus!shake ~hmm :: octopus: Three details. What do they tell us? = Ba chi tiết. Chúng cho ta biết điều gì?
 turtle!happy :: turtle: Someone here is very kind! = Có ai đó ở đây rất tốt bụng!
@@ -1022,7 +1022,7 @@ pat!dance rex!dance quill!dance ~cheer :: rex: I think we are both the best! = T
 == L07-09 | Phù thủy đổi chữ
 castle woman-mage@22 snail@70 W:went@50,30 woman-mage!wave :: witch: Went is a tired word. Let me change it! = Went là một từ mệt mỏi. Để ta đổi nó!
 snail!happy :: snail: The snail went home. That's me! = Ốc sên đi về nhà. Là tớ đấy!
-woman-mage!spin -W:went W:raced@50,30!pop snail@70>112 snail!shock ~whoosh :: snail: Raced? Aaah! Too fast! = Phóng nhanh á? Aaa! Nhanh quá!
+woman-mage!spin -W:went W:raced@50,30!pop snail@70>112 snail!shock ~whoosh :: snail: Oh no! I raced too fast! = Ôi không! Tớ phóng nhanh quá!
 woman-mage!shock :: witch: Oops! Come back, little snail! = Ối! Quay lại đây, ốc sên nhỏ!
 -W:raced W:danced@50,30!pop snail@112>70 snail!dance ~magic :: snail: Danced? That is better! = Nhảy múa ư? Hay hơn đấy!
 woman-mage!hop :: witch: One more! What do you do best? = Thêm lần nữa! Cháu làm gì giỏi nhất?
@@ -1033,7 +1033,7 @@ snail!dance woman-mage!dance ~cheer :: snail: The right word feels like home! = 
 == L07-10 | Đi săn lỗi chính tả
 forest pip@18 meg@34 magnifying-glass-tilted-left@44,56 pip!happy :: pip: Let's hunt for mistakes! = Đi săn lỗi nào!
 W:the@52,30!pop W:frog@77,30!pop meg!shock ~wrong :: meg: Look! A small letter at the start! = Nhìn kìa! Chữ thường ở đầu câu!
--W:the W:The@52,30!pop pip!hop ~ding :: pip: Got it! Big letter in! = Bắt được rồi! Thay bằng chữ hoa!
+-W:the W:The@52,30!pop pip!hop ~ding :: pip: I got it! Now it has a big letter! = Tớ bắt được rồi! Giờ là chữ hoa nhé!
 gus@82 gus!hop ~ribbit :: gus: The frog is hapy! = The frog is hapy!
 W:hapy@64,46!pop meg!shake ~wrong :: meg: Sam, you lost a letter! = Sam ơi, cậu làm rơi một chữ cái rồi!
 gus!shock -W:hapy W:happy@64,46!pop gus!happy ~magic :: gus: Two of them! Now I'm really happy! = Phải có hai chữ! Giờ tớ vui thật rồi!
