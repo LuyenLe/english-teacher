@@ -2,6 +2,20 @@
 
 Hiệu lực: đến 07:00 ngày 25/12/2026 (giờ Việt Nam). Cập nhật mỗi giờ. Mục mới nhất nằm trên cùng.
 
+## Mốc 26 – 27/12/2026 (giờ Việt Nam)
+
+- **CEO góp ý sau khi dùng thử, đã làm:**
+  - Lời khen: vài chục đến hơn trăm câu mỗi app, chọn theo tình huống (nghe, đọc, viết, thử lại, xong bài), không lặp hai lần liền. Nội dung ở `apps/*/content/*praise.txt`.
+  - Phim: viết lại 96 phim của Xưởng chữ cái và bỏ lời dẫn trong 40 phim của Đoàn Tàu Nói. Nhân vật tự nói với nhau bằng tiếng Anh, có phụ đề tiếng Việt. Câu tiếng Anh chỉ hiện chữ khi con đã học đủ âm để đọc. Kịch bản ở `apps/learn/content/films.txt`.
+  - Nhân vật: 52 nhân vật vẽ đủ thân (`apps/learn/js/cast.js`), dùng chung cho phim, truyện và thẻ từ. Mũ đội trên đầu nhân vật chứ không lơ lửng.
+  - Tên dễ đọc hơn: Tim, Dot, Sam, Ben, cô Kim, bà Nan; giữ Pat và Chip.
+  - Menu ra trang chủ và chuyển giữa năm app (`apps/learn/js/menu.js`, chỉ có trên trang web).
+  - Truyện và phim chưa mở: ghi rõ mở ở bài nào, bấm vào có lời giải thích và lối tới mục Phụ huynh.
+- **Lỗi tự tìm ra khi soát:** năm chặng đầu của Đoàn Tàu Nói không hiện bài nào vì tệp nội dung ghi tên chặng sai chỗ. Đã sửa; bản dựng giờ báo lỗi nếu có chặng trống.
+- **Kiểm tra:** xem hình từng cảnh của 96 phim, 40 phim và 69 truyện; người học tự động đi hết 96 bài chữ cái; mở menu ở cả năm app trên bản trang chạy tại chỗ.
+- **Chưa kiểm tra:** như Mốc 24 (giọng thật qua micro, điện thoại thật, giáo viên, người học thật).
+- **Trạng thái nội dung:** vẫn là NHÁP. Không merge, không phát hành production.
+
 ## Mốc 25 – 27/12/2026 (giờ Việt Nam)
 
 - CEO yêu cầu đưa lên trang để dùng thử. `docs/index.html` là trang chung, năm app nằm trong `docs/app/`, tạo bằng `python3 apps/site.py`. Trang xem xét cũ chuyển sang `docs/review/`.

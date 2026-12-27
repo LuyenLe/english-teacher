@@ -77,7 +77,7 @@ def main():
             if t: vi(t) if isvi else en(t)
             o.append({"t": t, "i": im, "ok": ok, "v": int(isvi)})
         return {"q": q, "e": int(e), "o": o}
-    VIPLAIN = {"Trong hang", "Hai", "Con chuột", "Ben", "Sam", "Tim"}
+    VIPLAIN = {"Vui", "Ong bay nhanh", "Trong hang", "Hai", "Con chuột", "Ben", "Sam", "Tim"}
     gp_seen, out = [], {}
     cur[0] = "common"
     PR, SPOKEN = praise.load()
