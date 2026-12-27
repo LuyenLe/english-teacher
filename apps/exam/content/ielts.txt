@@ -1,0 +1,252 @@
+#S 1 | IELTS Nghe | Bốn phần, 40 câu, khoảng 30 phút
+== I01 | telephone-receiver | Phần 1: Điền phiếu thông tin | Tên, số, địa chỉ và bẫy sửa lại
+S: My number is oh seven seven, no, sorry, oh seven eight. = Số của mình là không bảy bảy, à không, xin lỗi, không bảy tám.
+R: Phần này có gì | hội thoại đời thường giữa hai người, thường là điền phiếu | Nghe một lần duy nhất.
+R: Trước khi nghe | đoán loại từ cần điền: tên, số, ngày, giá, đồ vật | Ghi N cho danh từ, số cho con số ngay cạnh ô trống.
+R: Giới hạn số từ | ONE WORD AND/OR A NUMBER nghĩa là nhiều nhất một từ và một số | Viết quá số từ là mất điểm.
+T: Người nói hay sửa lại: no, sorry, actually. Lấy thông tin sau cùng.
+T: Sai chính tả là mất điểm. Tập nghe đánh vần chữ cái, nhất là A, E, I và G, J.
+T: Nhớ số nhiều: nghe books thì viết books.
+LG: Good morning, Hillside Sports Center. How can I help? | Hi, I'd like to join the tennis course. | Sure. Can I take your name? | It's Anna Reeve. That's R, double E, V, E. | Thanks. The course starts on the fourth of May. No, sorry, that's the old date. It's the eleventh of May. | Great. And how much is it? | Ninety-five pounds for eight lessons.
+G: Course starts on: ___ May | 11th / 4th / 8th / 14th | No, sorry, that's the old date | Cần một ngày trong tháng. ; Nghe thấy "fourth" trước, nhưng sau đó là "No, sorry". ; Lấy thông tin sau: "the eleventh".
+F: Surname: ___ → Reeve | Đánh vần: R, double E, V, E.
+F: Price: £___ → 95 / ninety-five / ninety five | "Ninety-five pounds".
+F: Number of lessons: ___ → 8 / eight | "For eight lessons".
+L: Hello, I'm calling about the room you have to rent. | Yes, it's still free. It's on the second floor, near the park. | How much is the rent? | It's four hundred and twenty pounds a month, and that includes water but not electricity. | Is there any furniture? | There's a bed and a desk, but you'll need your own lamp. | Could I see it on Thursday? | I'm working on Thursday. How about Friday at half past five? | Perfect.
+F: Rent per month: £___ → 420 | "Four hundred and twenty pounds a month".
+F: Rent includes: ___ (ONE WORD) → water | "Includes water but not electricity".
+F: Bring your own: ___ (ONE WORD) → lamp / a lamp | "You'll need your own lamp".
+F: Visit on: ___ (ONE WORD) → Friday | Thứ Năm bận nên đổi sang thứ Sáu.
+P: Can I take your name? = Cho mình xin tên của bạn?
+P: How about Friday at half past five? = Thứ Sáu lúc năm rưỡi thì sao?
+
+== I02 | world-map | Phần 2: Bài nói hướng dẫn và bản đồ | Theo dõi vị trí, nghe từ chỉ hướng
+S: Go past the café, and the library is on your left. = Đi qua quán cà phê, thư viện ở bên trái bạn.
+R: Phần này có gì | một người nói về nơi chốn, dịch vụ hoặc sự kiện | Hay có bản đồ và câu chọn đáp án.
+R: Từ chỉ vị trí | next to, opposite, between, at the end of, past, on the corner |
+E: The shop is opposite the main entrance. = Cửa hàng đối diện cổng chính.
+T: Tìm chữ You are here hoặc entrance trên bản đồ trước khi nghe.
+T: Trong câu chọn đáp án, cả ba lựa chọn thường đều được nhắc tới. Chỉ một cái đúng với câu hỏi.
+MG: Welcome to Oakwood Farm. Before you start, a few words about the site. You're now at the main gate. If you walk straight ahead, you'll come to the café. The shop used to be next to the café, but we've moved it, and now it's opposite the main gate. The animals are at the far end, past the lake. Entry is free for children under five, but not for students, I'm afraid. On weekends you can also ride a pony, but you have to book that online the day before.
+G: Where is the shop now? | Opposite the main gate / Next to the café / Past the lake / Behind the farm | used to be ... but we've moved it | Nghe "used to be next to the café": đó là vị trí cũ. ; "But we've moved it" báo sắp có vị trí mới. ; "Now it's opposite the main gate".
+Q: What will you see at the far end? | The animals / The café / The shop / The main gate | "At the far end, past the lake."
+Q: Who can enter for free? | Children under five / Students / Everyone at weekends / Local people | Nói rõ sinh viên thì không.
+Q: To ride a pony, you must ___. | book in advance / pay at the café / come on Monday / bring a student card | "Book that online the day before."
+M: Good evening, and thank you for coming to our volunteer meeting. This year the town festival will be held in the sports hall, because the park is being repaired. We already have enough people to sell tickets. What we really need is help with cleaning up after the show. If you can give us two hours on Sunday morning, please sign the list by the door. Lunch will be provided, and everyone will get a free T-shirt.
+Q: Why is the festival not in the park this year? | The park is under repair. / The park is too small. / It might rain. / It costs too much. | "The park is being repaired."
+Q: What kind of help is needed? | Cleaning / Selling tickets / Cooking lunch / Making T-shirts | "Help with cleaning up after the show."
+Q: Volunteers should ___. | sign a list / send an email / call the town hall / buy a ticket | "Please sign the list by the door."
+P: The shop is opposite the main entrance. = Cửa hàng đối diện cổng chính.
+
+== I03 | graduation-cap | Phần 3 và 4: Thảo luận và bài giảng | Bám ý kiến từng người, điền ghi chú
+S: I see your point, but I think the first idea is better. = Mình hiểu ý bạn, nhưng mình nghĩ ý đầu tiên hay hơn.
+R: Phần 3 | hai tới bốn người bàn chuyện học. nghe ai đồng ý, ai không |
+E: I'm not sure about that. = Mình không chắc về điều đó.
+R: Phần 4 | bài giảng một người, không nghỉ giữa bài, thường là điền ghi chú |
+R: Từ báo đổi ý | First, Now let's turn to, However, The main reason, To sum up | Nghe các từ này để biết đang ở dòng ghi chú nào.
+T: Đọc hết ghi chú trước khi nghe. Tiêu đề nhỏ là bản đồ của bài giảng.
+T: Lỡ một câu thì bỏ qua ngay, sang câu sau.
+LG: So, for our presentation, shall we talk about water or food waste? | I like water, but the other group is doing that. | True. Food waste, then. We could interview students in the canteen. | Interviews take a long time. What about a short survey online? | Yes, that's much quicker. I'll write the questions. | And I'll look for some numbers in the library.
+G: How will the students collect information? | With an online survey / By interviewing students / From another group / By visiting farms | Interviews take a long time | Có hai cách được nhắc: phỏng vấn và khảo sát. ; Một bạn chê phỏng vấn mất thời gian. ; Bạn kia đồng ý "Yes, that's much quicker" với khảo sát.
+Q: Why don't they choose the topic of water? | Another group has chosen it. / It is too difficult. / There is no information. / The teacher dislikes it. | "The other group is doing that."
+Q: What will the second student do? | Look for figures / Write the questions / Talk to the canteen staff / Give the presentation alone | "I'll look for some numbers."
+M: Today I'd like to talk about how bees find their way home. First, bees use the sun. Even on a cloudy day, they can sense where it is. Second, they remember landmarks, such as a tall tree or a river. Young bees make short practice flights before they start working. Now, let's turn to a problem. In large fields with only one kind of plant, there are few landmarks, so bees get lost more often. One simple answer is for farmers to plant flowers along the edges of their fields.
+F: Bees can sense the ___ even when it is cloudy. (ONE WORD) → sun | "Bees use the sun. Even on a cloudy day".
+F: Landmarks: a tall tree or a ___ (ONE WORD) → river | "Such as a tall tree or a river".
+F: Young bees first make short ___ flights. (ONE WORD) → practice / practise | "Short practice flights".
+F: Solution: farmers plant ___ along field edges. (ONE WORD) → flowers | Số nhiều: flowers.
+P: I see your point, but I think the first idea is better. = Mình hiểu ý bạn, nhưng mình nghĩ ý đầu tiên hay hơn.
+
+#S 2 | IELTS Đọc | Ba bài đọc, 40 câu, 60 phút
+== I04 | compass | Đọc lướt và nối tiêu đề | Tìm ý chính từng đoạn, không sa vào chi tiết
+S: Read the first and last sentence of each paragraph. = Đọc câu đầu và câu cuối của mỗi đoạn.
+R: Skimming | đọc lướt lấy ý chung, chừng 2 phút cho cả bài |
+R: Scanning | dò tìm một chi tiết: tên, số, năm |
+R: Nối tiêu đề | 1 đọc đoạn, tự đặt tên bằng vài chữ, 2 so với danh sách, 3 loại tiêu đề chỉ nói một chi tiết |
+T: Làm đoạn ngắn và dễ trước. Tiêu đề đã dùng thì gạch đi.
+T: Tiêu đề có từ giống hệt trong bài thường là bẫy.
+A: Paragraph A | For centuries, people in dry regions have collected fog. They hang large nets on hillsides, and tiny drops of water gather on the threads and run down into tanks. The method needs no electricity and no pumps. A village with only a few dozen nets may collect enough water each day for cooking and drinking.
+G: Choose the best heading for Paragraph A. | A simple way to get water from the air / Why villages need electricity / The history of cooking / The dangers of fog | collected fog ... no electricity and no pumps | Đọc cả đoạn: dùng lưới lấy nước từ sương mù. ; "Electricity" và "cooking" chỉ là chi tiết trong bài. ; Tiêu đề bao trùm: cách đơn giản lấy nước từ không khí.
+A: Paragraph B | However, fog nets do not work everywhere. The hills must be high enough, and the wind must blow from the sea. The nets also tear in storms, and someone has to repair them. In several places, projects failed not because of the weather, but because nobody was responsible for looking after the nets.
+Q: Choose the best heading for Paragraph B. | The limits of the method / Storms at sea / How to repair a net / A project that succeeded | "However" mở ra các điểm hạn chế: địa hình, gió, sửa chữa.
+A: Paragraph C | Engineers are now testing new materials. One of them copies the back of a desert beetle, which has tiny bumps that attract water. In early tests, nets covered with this material collected several times more water than ordinary ones.
+Q: Choose the best heading for Paragraph C. | Learning from nature to improve the nets / A new kind of beetle / Life in the desert / The cost of new materials | Vật liệu mới bắt chước lưng bọ cánh cứng.
+A+: Cả ba đoạn
+Q: What is the topic of the whole passage? | Collecting water from fog / Farming in dry regions / Desert animals / Weather forecasting | Cả ba đoạn đều nói về lưới lấy nước từ sương mù.
+Q: Which paragraph mentions a reason why projects failed? | Paragraph B / Paragraph A / Paragraph C / None of them | "Nobody was responsible for looking after the nets."
+P: Read the first and last sentence of each paragraph. = Đọc câu đầu và câu cuối của mỗi đoạn.
+
+== I05 | balance-scale | True, False, Not Given | Phân biệt trái ngược và không nhắc tới
+S: False means the text says the opposite. Not Given means the text doesn't say. = False là bài nói ngược lại. Not Given là bài không nói tới.
+R: Ba câu hỏi tự kiểm tra | bài nói giống không? True. bài nói ngược không? False. không thấy nói? Not Given |
+R: Soi kỹ từ nhỏ | all, some, most, only, always, may, first | Đổi some thành all là đổi nghĩa.
+T: Các câu đi theo thứ tự trong bài. Tìm được câu 1 và câu 3 thì câu 2 nằm giữa.
+T: Không dùng hiểu biết riêng của bạn. Chỉ dựa vào bài.
+T: Tìm quá 1 phút mà không thấy thì nhiều khả năng là Not Given.
+A: THE STORY OF THE PENCIL | Many people believe that pencils contain lead, but in fact they are filled with graphite mixed with clay. Graphite was found in large amounts in northern England in the 1500s, and local farmers first used it to mark their sheep. The more clay a pencil contains, the harder it is, and the lighter the line it makes. Most pencils sold in the United States are yellow, while in many European countries green or blue are common. Erasers were not attached to pencils until the nineteenth century, and some teachers complained that they would make students careless.
+G: Pencils are made with lead. | False / True / Not Given | Many people believe ... but in fact | Tìm chữ "lead" trong bài. ; "Many people believe" là điều người ta tưởng, "but in fact" nói sự thật khác. ; Bài nói ngược lại nên là False.
+Q: Graphite was first used by farmers in northern England to mark animals. | True / False / Not Given | "Local farmers first used it to mark their sheep."
+Q: Pencils with more clay make darker lines. | False / True / Not Given | Nhiều đất sét thì nét nhạt hơn: "the lighter the line".
+Q: Yellow pencils are more expensive than green ones. | Not Given / True / False | Bài chỉ nói màu phổ biến, không nói giá.
+Q: All teachers were happy when erasers were added to pencils. | False / True / Not Given | "Some teachers complained."
+Q: Erasers were first attached to pencils before 1700. | False / True / Not Given | "Not ... until the nineteenth century", tức là từ những năm 1800.
+Q: The first erasers were made in England. | Not Given / True / False | Bài không nói tẩy đầu tiên làm ở đâu.
+P: Not Given means the text doesn't say. = Not Given là bài không nói tới.
+
+== I06 | puzzle-piece | Điền từ, nối thông tin và trắc nghiệm | Dò từ khóa cùng nghĩa, chép đúng từ trong bài
+S: Copy the word exactly as it is in the text. = Chép từ đúng y như trong bài.
+R: Điền tóm tắt | 1 đoán loại từ, 2 tìm đoạn chứa từ khóa cùng nghĩa, 3 chép đúng từ, đúng số ít số nhiều |
+R: Nối thông tin với đoạn | gạch chân ý chính của câu, lướt từng đoạn. một đoạn có thể dùng hai lần |
+R: Trắc nghiệm | đọc thân câu hỏi, tự trả lời theo bài, rồi mới nhìn bốn đáp án |
+T: Từ trong câu hỏi gần như luôn được đổi: rise thành increase, young people thành teenagers.
+A: WHY WE YAWN | Yawning is common to almost all animals with a backbone, from fish to humans. For a long time, scientists thought that a yawn brought extra oxygen into the blood. Experiments in the 1980s showed that this was not the case: breathing pure oxygen did not reduce yawning. A newer theory suggests that yawning cools the brain. When researchers put a cold pack on people's foreheads, the people yawned much less. Yawning is also catching. We yawn when we see, hear or even read about it. Children begin to catch yawns from others at around the age of four, about the same time as they learn to understand other people's feelings.
+G: Scientists once believed that yawning increased the amount of ___ in the blood. | oxygen / backbone / feelings / water | brought extra oxygen into the blood | "Once believed" ứng với "for a long time, scientists thought". ; "Increased the amount" ứng với "brought extra". ; Chép từ trong bài: "oxygen".
+F: A newer theory says that yawning cools the ___. (ONE WORD) → brain | "Yawning cools the brain."
+F: People yawned less when a cold pack was put on their ___. (ONE WORD) → foreheads | Chép đúng số nhiều: foreheads.
+F: Children start to catch yawns at about the age of ___. → four / 4 | "At around the age of four".
+Q: What did the experiments in the 1980s show? | The oxygen theory was wrong. / Fish do not yawn. / Yawning is bad for health. / People yawn more in cold weather. | "This was not the case."
+Q: What does the writer suggest about children and yawning? | It may be linked to understanding others. / Children yawn more than adults. / Children yawn because they are bored. / It stops at the age of four. | Cùng lúc với học hiểu cảm xúc người khác.
+Q: "Catching" in the passage is closest in meaning to ___. | passing easily between people / difficult to stop / slow / healthy | Thấy người khác ngáp thì mình ngáp theo.
+P: Copy the word exactly as it is in the text. = Chép từ đúng y như trong bài.
+
+#S 3 | IELTS Viết | Task 1 chừng 20 phút, Task 2 chừng 40 phút
+== I07 | chart-increasing | Task 1: Biểu đồ | Nêu xu hướng chính, có số liệu, không nêu ý kiến
+S: The number of visitors rose sharply between 2010 and 2015. = Số khách tăng mạnh từ 2010 tới 2015.
+R: Khung bốn đoạn | 1 viết lại đề, 2 tổng quan hai ý lớn nhất, 3 và 4 chi tiết có số liệu | Ít nhất 150 từ.
+R: Tả thay đổi | rose / increased / fell / dropped + sharply / steadily / slightly |
+E: Sales fell slightly in 2012. = Doanh số giảm nhẹ năm 2012.
+R: Đổi sang danh từ | there was a sharp rise in, a slight fall in |
+E: There was a steady rise in ticket sales. = Lượng vé bán ra tăng đều.
+R: Tổng quan | Overall, it is clear that ... | Đoạn này quan trọng nhất, không cần số liệu.
+T: Không nêu lý do hay ý kiến riêng. Chỉ tả điều nhìn thấy.
+T: Không liệt kê từng con số. Chọn cao nhất, thấp nhất, chỗ đổi chiều và so sánh.
+C: line | Visitors to two museums (thousands) | 2005,2010,2015,2020 | City Museum: 20,30,60,80 | Art Gallery: 50,45,40,35
+G: Which sentence is the best overview? | Overall, the City Museum became more popular, while the Art Gallery lost visitors. / In 2010 the City Museum had 30,000 visitors. / I think people like museums. / The Art Gallery had bad exhibitions. | Overall | Tổng quan nêu xu hướng lớn nhất, không cần số. ; Loại câu chỉ nêu một con số. ; Loại câu nêu ý kiến và câu tự đoán lý do.
+C: line | Visitors to two museums (thousands) | 2005,2010,2015,2020 | City Museum: 20,30,60,80 | Art Gallery: 50,45,40,35
+Q: Between 2010 and 2015, visitors to the City Museum ___. | doubled / fell slightly / stayed the same / rose slightly | Từ 30 lên 60 nghìn là gấp đôi.
+Q: There was a ___ in visitors to the Art Gallery. | steady fall / sharp rise / sudden drop / slight rise | 50, 45, 40, 35: giảm đều.
+Q: Câu nào đúng ngữ pháp? | The figure rose from 20,000 to 80,000. / The figure was rise from 20,000 to 80,000. / The figure rising 20,000 to 80,000. / The figure rose of 20,000 to 80,000. | "Rise from ... to ...".
+Q: Which sentence should NOT be in a Task 1 report? | In my opinion, museums should be free. / By 2020, the figure had reached 80,000. / In contrast, the Art Gallery lost visitors. / The two lines crossed between 2010 and 2015. | Task 1 không nêu ý kiến.
+C: bar | How students travel to school (%) | Bus,Bicycle,Car,On foot | 2010: 40,30,10,20 | 2020: 30,20,35,15
+W: Viết ít nhất 150 từ: The chart shows how students travelled to school in 2010 and 2020. Summarize the main features and make comparisons. | The bar chart compares the ways in which students travelled to school in 2010 and 2020. Overall, travelling by car became much more common, while all the other ways became less popular. The bus was the main way to get to school in the first year, but the car had taken its place ten years later. In 2010, the bus was used by 40 percent of students, which was the highest figure in the chart. Bicycles came second at 30 percent. One in five students walked, and only 10 percent went by car. By 2020, the figure for cars had more than tripled, to 35 percent. In contrast, the share of students who took the bus fell by ten points, to 30 percent. There was a similar drop in cycling, from 30 to 20 percent. Walking changed the least. It fell only slightly, from 20 to 15 percent, and it became the least common way to travel to school.
+P: Overall, it is clear that car use increased. = Nhìn chung, có thể thấy việc dùng ô tô tăng lên.
+
+== I08 | recycling-symbol | Task 1: Quy trình và bản đồ | Tả theo bước, dùng bị động và từ nối trình tự
+S: First, the leaves are picked. Then, they are dried in the sun. = Đầu tiên, lá được hái. Sau đó, lá được phơi khô dưới nắng.
+R: Quy trình | First, Next, After that, Once ..., Finally + bị động hiện tại |
+E: Once the tea has been dried, it is packed into boxes. = Khi trà đã khô, trà được đóng vào hộp.
+R: Tổng quan quy trình | There are ... main stages, beginning with ... and ending with ... |
+R: Bản đồ thay đổi | was replaced by, was turned into, has been built, to the north of |
+E: The factory was replaced by a shopping center. = Nhà máy đã được thay bằng trung tâm mua sắm.
+T: Tả hết các bước, không bỏ bước nào. Không cần số liệu.
+T: Hai bản đồ hai năm: dùng quá khứ đơn cho năm cũ, hiện tại hoàn thành cho thay đổi tới nay.
+G: Next, the bottles ___ into small pieces. | are broken / break / broke / are breaking | the bottles ___ | Quy trình làm chai thủy tinh: chai không tự vỡ. ; Cần bị động hiện tại: are + V3. ; V3 của "break" là "broken".
+Q: ___ the paper has been washed, it is dried on a flat surface. | Once / Finally / During / Next | "Once" + S + V hoàn thành.
+Q: The old school ___ a library in 2015. | was turned into / turned / is turning into / has turned | Bị động quá khứ: được biến thành.
+Q: Which is the best overview for a process? | There are five main stages, beginning with collection and ending with delivery. / First, the bottles are collected. / Recycling is good for the planet. / The process is very interesting. | Tổng quan nêu số bước, bước đầu và bước cuối.
+Q: A new road has been built ___ the north of the village. | to / in / at / by | "To the north of".
+F: The milk (heat) ___ to 72 degrees and then cooled quickly. → is heated | Bị động hiện tại đơn.
+F: Several houses (build) ___ near the river since 2000. → have been built | "Since 2000" và bị động.
+W: Viết ít nhất 100 từ tả quy trình làm trà: pick leaves, dry in the sun, roll, heat in an oven, pack, deliver. | The process of making tea has six main stages, beginning with picking the leaves and ending with delivery to shops. First, the leaves are picked by hand. They are then dried in the sun until they become soft. After that, the leaves are rolled, which gives them their thin shape. Next, they are heated in an oven. This step stops the leaves from changing and brings out the flavor. Once the tea has cooled, it is packed into boxes. Finally, the boxes are delivered to shops, where the tea is sold to customers.
+P: First, the leaves are picked. = Đầu tiên, lá được hái.
+P: The factory was replaced by a shopping center. = Nhà máy đã được thay bằng trung tâm mua sắm.
+
+== I09 | classical-building | Task 2: Khung bài luận | Hiểu đề, nêu quan điểm, mỗi đoạn một ý
+S: This essay agrees that public transport should be free. = Bài viết này đồng ý rằng giao thông công cộng nên miễn phí.
+R: Năm kiểu đề | agree or disagree, discuss both views, advantages and disadvantages, problems and solutions, two questions | Gạch chân việc đề yêu cầu trước khi viết.
+R: Khung bốn đoạn | mở: viết lại đề + quan điểm. thân 1, thân 2. kết: nhắc lại quan điểm | Ít nhất 250 từ.
+R: Khung một đoạn thân | câu chủ đề, giải thích, ví dụ, câu nối về đề |
+E: The main advantage of free buses is that fewer people would drive. = Lợi ích chính của xe buýt miễn phí là ít người lái xe hơn.
+T: Dành 5 phút lập dàn ý. Mỗi đoạn thân chỉ một ý lớn.
+T: Không học thuộc cả bài mẫu. Giám khảo nhận ra ngay và trừ điểm.
+G: Đề: "Children should learn to cook at school. To what extent do you agree?" Câu nào nêu quan điểm rõ nhất? | I strongly agree that cooking should be taught at school. / Cooking is an interesting topic. / Many children go to school. / There are many opinions. | To what extent do you agree | Đề hỏi mức độ đồng ý. ; Câu quan điểm phải trả lời đúng câu hỏi đó. ; Chỉ câu đầu nói rõ "strongly agree".
+Q: Which is the best topic sentence for a body paragraph? | One important benefit of learning to cook is better health. / For example, my brother cooks rice. / In conclusion, cooking is useful. / Vegetables are green. | Câu chủ đề nêu ý chính của đoạn.
+Q: "Discuss both views and give your own opinion." You must write about ___. | two views and your opinion / only your opinion / only one view / a problem and a solution | Thiếu một phần là chưa trả lời hết đề.
+Q: Which sentence is a good conclusion? | In conclusion, although there are some costs, I believe the benefits are greater. / In conclusion, I have a new idea about sports. / For example, in 2019 it was free. / First of all, let us begin. | Kết bài không đưa ý mới.
+Q: Which is the best paraphrase of "Many people think cars should be banned in city centers"? | It is often argued that cars should not be allowed in the middle of cities. / Many people think cars should be banned in city centers. / Cars are fast in cities. / City centers are banned. | Viết lại đề bằng từ khác, giữ nguyên nghĩa.
+W: Viết ít nhất 250 từ: Some people believe that public transport should be free for everyone. To what extent do you agree or disagree? | It is often argued that buses and trains should cost nothing to use. I largely agree with this view, because it would reduce traffic and help people with low incomes, although the money must come from somewhere. The main advantage of free public transport is that fewer people would drive. Many drivers use their cars simply because it is easier or not much more expensive than a bus ticket. If the bus were free, more of them would leave their cars at home. As a result, streets would be quieter and the air would be cleaner. In a busy city such as Hanoi, where traffic jams happen every day, even a small change would make a real difference. Another important reason is fairness. People who earn less often live far from the city center, where housing is cheaper, so they spend a larger part of their income on travel. Free transport would allow them to reach better jobs, schools and hospitals. For example, a student who saves money on bus fares every day could spend it on books instead. Some people say that free buses would be too expensive for the government. This is a fair point, and taxes might have to rise slightly. However, cities also pay a high price for traffic jams, accidents and pollution. If these problems became smaller, part of the cost would be covered. In conclusion, although free public transport would need careful planning, I believe its benefits for the environment and for people with low incomes are greater than its costs.
+P: In conclusion, I believe the benefits are greater than the costs. = Kết lại, tôi tin lợi ích lớn hơn chi phí.
+
+== I10 | link | Task 2: Từ nối, viết lại ý và lỗi hay mất điểm | Rõ ý trước, từ hay sau
+S: Although cars are convenient, they cause serious pollution. = Tuy ô tô tiện lợi, chúng gây ô nhiễm nghiêm trọng.
+R: Bốn tiêu chí chấm | trả lời đúng đề, mạch lạc, từ vựng, ngữ pháp | Mỗi tiêu chí một phần tư số điểm.
+R: Từ nối dùng vừa đủ | However, As a result, For instance, In addition, While | Mỗi câu một từ nối là quá nhiều.
+E: As a result, streets would be quieter. = Nhờ đó, đường phố sẽ yên tĩnh hơn.
+R: Nói giảm mức độ | may, might, tend to, many, in some cases | Tránh all, always, never khi không có bằng chứng.
+E: Young people tend to use their phones more. = Người trẻ thường dùng điện thoại nhiều hơn.
+T: Lỗi người Việt hay gặp: thiếu s, thiếu mạo từ, hai câu nối bằng dấu phẩy, thiếu động từ be.
+T: Không viết tắt trong bài luận: do not, không phải don't.
+G: Which sentence is correct? | Children who read every day learn more words. / Children who read everyday learns more words. / Children read every day, they learn more words. / Children who reading every day learn more word. | Children who read ... learn | Chủ ngữ số nhiều "children" nên động từ "learn". ; "Every day" là hai từ khi nghĩa là mỗi ngày. ; Loại câu nối hai câu bằng dấu phẩy và câu thiếu s.
+Q: Many people move to cities. ___, housing becomes more expensive. | As a result / For instance / However / In contrast | Nêu kết quả.
+Q: Which sentence is the most careful? | Social media may affect how well some teenagers sleep. / Social media always destroys sleep. / All teenagers sleep badly. / Nobody sleeps because of social media. | Dùng "may" và "some".
+Q: "Children" can be paraphrased as ___. | young people / childrens / kids stuff / the old | Giữ nghĩa, đúng ngữ pháp.
+Q: Which is correct? | The number of cars has increased. / The number of car has increased. / The number of cars have increased. / Number of cars increased has. | "The number of" + N số nhiều + V số ít.
+F: Technology has changed ___ way we learn. (điền mạo từ) → the | "The way" + mệnh đề.
+F: Many (student) ___ work part-time. → students | "Many" + số nhiều.
+F: It is important (learn) ___ a second language. → to learn | "It is + tính từ + to V".
+W: Viết một đoạn thân 80 đến 100 từ: Working from home has more advantages than disadvantages. | One clear advantage of working from home is that it saves time. In large cities, many employees spend two hours a day travelling to and from the office. When they work at home, they can use this time to rest, exercise or be with their families. As a result, they may feel less tired and do better work. For instance, a friend of mine now starts work at eight instead of leaving home at seven. Although some people miss talking to their coworkers, video calls can partly solve this problem.
+P: Although cars are convenient, they cause serious pollution. = Tuy ô tô tiện lợi, chúng gây ô nhiễm nghiêm trọng.
+
+#S 4 | IELTS Nói | Ba phần, 11 đến 14 phút, nói trực tiếp với giám khảo
+== I11 | waving-hand | Phần 1: Câu hỏi quen thuộc | Trả lời hai tới ba câu, tự nhiên
+S: I'm from Hue, a small city in central Vietnam. It's famous for its food. = Tôi quê ở Huế, một thành phố nhỏ ở miền Trung Việt Nam. Huế nổi tiếng về đồ ăn.
+R: Phần này có gì | 4 đến 5 phút, hỏi về bạn: quê, việc, học, sở thích |
+R: Khung trả lời | trả lời thẳng + lý do hoặc ví dụ + một chi tiết riêng |
+E: Yes, I do. I run in the park most mornings, because it wakes me up. = Có. Sáng nào tôi cũng chạy trong công viên, vì nó giúp tôi tỉnh táo.
+T: Không trả lời chỉ một từ, cũng không nói quá dài. Hai tới ba câu là đẹp.
+T: Không học thuộc cả câu trả lời. Chỉ nhớ ý.
+T: Không nghe rõ thì nói: Sorry, could you repeat that, please?
+K: Where are you from? | 3 | 25 | I'm from Hue, a small city in central Vietnam. It's famous for its food and its old buildings. I like it because life there is slow and quiet.
+K: Do you like to play sports? | 3 | 25 | Yes, I do. I run in the park most mornings, because it wakes me up. I used to play badminton too, but I don't have much time now.
+K: What do you usually do on weekends? | 3 | 25 | I usually meet my friends for coffee on Saturday. On Sunday, I stay at home and cook something special for my family. Last week I made a big pot of soup.
+K: Do you prefer reading books or watching films? | 3 | 25 | To be honest, I prefer watching films, because I'm usually tired after work. But I read a few pages before I go to bed. It helps me sleep.
+P: Sorry, could you repeat that, please? = Xin lỗi, nhắc lại giúp tôi được không?
+P: To be honest, I prefer watching films. = Thật ra, tôi thích xem phim hơn.
+
+== I12 | spiral-notepad | Phần 2: Nói một mình một tới hai phút | Ghi chú một phút, nói theo bốn ý
+S: I'd like to talk about a trip that I will never forget. = Tôi muốn kể về một chuyến đi mà tôi không bao giờ quên.
+R: Phần này có gì | 1 phút chuẩn bị, nói 1 đến 2 phút theo thẻ đề có 4 gợi ý |
+R: Ghi chú | mỗi gợi ý ghi 2 đến 3 từ khóa, không ghi cả câu |
+R: Khung nói | mở: I'd like to talk about. kể theo thứ tự. cảm xúc. kết: That's why |
+E: What I remember most is the sound of the sea. = Điều tôi nhớ nhất là tiếng sóng biển.
+E: That's why it means so much to me. = Vì vậy nó rất có ý nghĩa với tôi.
+T: Hết ý sớm thì thêm: so với trước đây, nếu được làm lại, người khác nghĩ gì.
+T: Nói quá khứ thì giữ đúng thì quá khứ từ đầu tới cuối.
+K: Describe a trip you enjoyed. You should say: where you went, who you went with, what you did, and explain why you enjoyed it. | 60 | 120 | I'd like to talk about a trip to Ly Son Island that I took with my two best friends last summer. We went there by boat, and it took about thirty minutes. We stayed in a small house near the beach. In the morning, we rented motorbikes and rode around the island. The people there grow garlic, so the whole island smells of it! In the afternoon, we swam and ate fresh fish. What I remember most is the last evening. The electricity went out, so we sat outside and looked at the stars. I had never seen so many. I enjoyed this trip because it was simple. We didn't use our phones much, and we talked for hours. That's why it means so much to me.
+K: Describe a person who has helped you. You should say: who this person is, how you know them, how they helped you, and explain how you felt about it. | 60 | 120 | I'd like to talk about my high school English teacher, Ms. Hoa. I met her when I was in grade ten. At that time, my English was very poor, and I was too shy to speak in class. She noticed this, and she asked me to stay for ten minutes after each lesson. We just talked about simple things, like food or music. She never laughed at my mistakes. After a few months, I started to raise my hand in class. At the end of the year, I even gave a short talk in front of the school. I felt very grateful, because she gave me her free time. If I hadn't met her, I wouldn't have been able to get the job I have now. We still send each other messages at New Year.
+P: I'd like to talk about a trip that I will never forget. = Tôi muốn kể về một chuyến đi mà tôi không bao giờ quên.
+P: What I remember most is the sound of the sea. = Điều tôi nhớ nhất là tiếng sóng biển.
+
+== I13 | globe-showing-asia-australia | Phần 3: Thảo luận sâu hơn | Nêu ý kiến chung về xã hội, có lý do và so sánh
+S: It depends. In big cities, people tend to be busier than in the past. = Còn tùy. Ở thành phố lớn, người ta thường bận hơn ngày trước.
+R: Phần này có gì | 4 đến 5 phút, câu hỏi trừu tượng nối với đề phần 2 |
+R: Khung trả lời | ý kiến + lý do + ví dụ chung + mặt khác | Nói về mọi người, không chỉ về bản thân.
+E: On the other hand, older people may find it difficult. = Mặt khác, người lớn tuổi có thể thấy khó.
+R: Mua thời gian lịch sự | That's a good question. Well, I suppose ... |
+E: Well, I suppose it's because technology changes quickly. = À, tôi nghĩ là vì công nghệ thay đổi nhanh.
+T: So sánh xưa và nay: used to, compared with the past, these days.
+T: Dự đoán: will probably, is likely to.
+K: Why do some people like to travel alone? | 5 | 45 | Well, I suppose it's because they feel free. When you travel alone, you can change your plans at any time. For example, you can stay in a museum all day if you want to. On the other hand, it may be less safe, and it is usually more expensive.
+K: How has tourism changed in your country compared with the past? | 5 | 45 | It has changed a lot. In the past, most people only travelled to visit their families. These days, many young people save money for holidays, and they book everything online. As a result, small towns have more hotels. However, some beaches have become too crowded.
+K: Do you think people will travel more or less in the future? | 5 | 45 | That's a good question. I think people will probably travel more, because flights are becoming cheaper and more people can work from anywhere. But it depends on the environment. If flying becomes a bigger problem for the climate, governments may limit it.
+P: On the other hand, older people may find it difficult. = Mặt khác, người lớn tuổi có thể thấy khó.
+P: Well, I suppose it's because technology changes quickly. = À, tôi nghĩ là vì công nghệ thay đổi nhanh.
+
+== I14 | musical-notes | Nói trôi chảy và phát âm rõ | Ngắt cụm, nhấn từ, giữ âm cuối
+S: I USED to live in the COUNTRY, but NOW I live in the CITY. = Trước đây tôi sống ở quê, nhưng giờ tôi sống ở thành phố.
+R: Bốn tiêu chí chấm nói | trôi chảy, từ vựng, ngữ pháp, phát âm | Không cần giọng Anh hay Mỹ, chỉ cần dễ hiểu.
+R: Nhấn từ mang nghĩa | danh từ, động từ chính, tính từ nói rõ. a, the, to, of nói lướt |
+E: I'm looking for a new job in the city. = Tôi đang tìm việc mới ở thành phố.
+R: Giữ âm cuối | worked, asked, next, months, books | Người Việt hay bỏ âm cuối nên người nghe hiểu nhầm.
+E: I worked there for six months. = Tôi làm ở đó sáu tháng.
+R: Ngắt theo cụm | nói một cụm, nghỉ rất ngắn, nói cụm tiếp |
+E: When I was young, my family lived near a river. = Hồi tôi còn nhỏ, nhà tôi sống gần một con sông.
+T: Ghi âm một phút, nghe lại, sửa đúng một điều rồi nói lại.
+T: Nói vấp thì sửa ngắn gọn rồi đi tiếp, không quay lại từ đầu.
+P: I worked there for six months. = Tôi làm ở đó sáu tháng.
+P: She asked me about my next project. = Cô ấy hỏi tôi về dự án tiếp theo.
+P: When I was young, my family lived near a river. = Hồi tôi còn nhỏ, nhà tôi sống gần một con sông.
+P: Most of my friends work in big cities. = Đa số bạn tôi làm việc ở thành phố lớn.
+P: I'm looking for a new job in the city. = Tôi đang tìm việc mới ở thành phố.
+P: The last three months have been really busy. = Ba tháng vừa rồi thật sự bận rộn.
+K: Talk about your hometown for one minute. | 20 | 60 | I grew up in a small town near a river. Most people there worked in the rice fields. When I was young, I used to swim in the river with my friends. These days, the town has changed a lot. There are more shops and more cars, but the people are still friendly. I go back twice a year, and I always feel at home.

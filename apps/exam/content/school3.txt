@@ -1,0 +1,168 @@
+#S 5 | Mẹo giải đề | Làm mẫu từng dạng bài trong đề thi
+== G25 | magnifying-glass-tilted-left | Dạng tìm và sửa lỗi | Soát theo thứ tự, không đoán mò
+S: Each student in the class have to hand in the essay on time. = Câu này có một lỗi. Bạn thấy ở đâu?
+R: Soát bốn chỗ theo thứ tự | 1 động từ, 2 danh từ và lượng từ, 3 từ loại, 4 giới từ và từ nối | Nhiều lỗi nằm ở động từ, nên xem động từ trước.
+E: Each student has to hand in the essay. = Each là số ít nên động từ là has.
+T: Đọc trọn câu một lượt để nắm nghĩa rồi mới nhìn các chỗ gạch chân.
+T: Chọn xong, tự nói câu sửa đúng. Không sửa được thì có thể chưa phải lỗi.
+G: Tìm lỗi: My sister (A) enjoys (B) to listen to music (C) while she is (D) doing her homework. | to listen / enjoys / while / doing | enjoys (B) to listen | Bước một: xem động từ. "Enjoys" đúng vì "my sister" số ít. ; Sau "enjoy" phải là V-ing. ; "To listen" sai, sửa thành "listening".
+Q: Tìm lỗi: The number of tourists (A) visiting Hoi An (B) have (C) increased (D) rapidly. | have / visiting / increased / rapidly | "The number of" đi với động từ số ít: has.
+Q: Tìm lỗi: She sings so (A) beautiful (B) that everyone (C) loves (D) her voice. | beautiful / that / loves / her | Bổ nghĩa cho "sings" cần trạng từ: beautifully.
+Q: Tìm lỗi: Although he was tired, (A) but he (B) kept (C) working (D) until midnight. | but / kept / working / until | Không dùng "although" cùng "but".
+Q: Tìm lỗi: He gave me many (A) useful (B) advices (C) before I (D) left. | advices / useful / before / left | "Advice" không đếm được.
+Q: Tìm lỗi: The book (A) whose I (B) borrowed from you (C) is very (D) interesting. | whose / borrowed / is / interesting | Thay cho vật và làm tân ngữ: which hoặc that.
+Q: Tìm lỗi: I (A) have seen (B) that film (C) last week (D) with my cousins. | have seen / that / last week / with | "Last week" dùng quá khứ đơn: saw.
+Q: Tìm lỗi: If I (A) will have time, I (B) will visit (C) you (D) tomorrow. | will have / will visit / you / tomorrow | Vế if loại 1 dùng hiện tại đơn: have.
+P: Each student has to hand in the essay. = Mỗi học sinh phải nộp bài luận.
+
+== G26 | counterclockwise-arrows-button | Dạng viết lại câu | Các cặp câu hay gặp trong đề vào lớp 10
+S: I last saw him two years ago. I haven't seen him for two years. = Hai câu này cùng một nghĩa.
+R: Bốn bước | 1 đọc nghĩa câu gốc, 2 nhận ra cấu trúc, 3 viết câu mới, 4 soát thì và nghĩa | Câu mới phải giữ đúng nghĩa và đúng thì.
+R: Lần cuối | S + last + V2 ... ago = S + haven't / hasn't + V3 + for ... |
+E: I haven't eaten sushi for a year. = Mình chưa ăn sushi một năm nay.
+R: Mất bao lâu | It takes + người + thời gian + to V = người + spend + thời gian + V-ing |
+E: It takes me an hour to cook dinner. = Mình mất một tiếng nấu bữa tối.
+R: Quá và đủ | so + tính từ + that + can't = too + tính từ + to V = not + trái nghĩa + enough + to V |
+E: He is too young to drive. = Cậu ấy còn quá nhỏ để lái xe.
+T: Gạch chân từ cho sẵn ở câu hai. Từ đó cho biết cấu trúc phải dùng.
+G: Cùng nghĩa với "He is so short that he can't reach the shelf." | He is too short to reach the shelf. / He is short enough to reach the shelf. / He is too short that he reaches the shelf. / He is so short to reach the shelf. | so short that he can't | Nghĩa gốc: thấp quá nên không với tới. ; "So ... that ... can't" đổi thành "too ... to V". ; Loại câu nghĩa ngược và câu sai cấu trúc.
+Q: Cùng nghĩa với "It took her two hours to finish the test." | She spent two hours finishing the test. / She spent two hours to finish the test. / She has spent two hours finish the test. / She finished the test two hours ago. | "Spend + thời gian + V-ing".
+Q: Cùng nghĩa với "We started living here in 2015." | We have lived here since 2015. / We lived here in 2015. / We have lived here for 2015. / We didn't live here since 2015. | "Started ... in" đổi thành "have V3 since".
+Q: Cùng nghĩa với "People say that he is a good doctor." | He is said to be a good doctor. / He says he is a good doctor. / He was said a good doctor. / People are said to be good doctors. | Bị động với "say": be said to V.
+Q: Cùng nghĩa với "Let's go to the cinema," Mai said. | Mai suggested going to the cinema. / Mai suggested to go to the cinema. / Mai told going to the cinema. / Mai asked to going to the cinema. | "Suggest + V-ing".
+Q: Cùng nghĩa với "I regret not studying harder." | I wish I had studied harder. / I wish I studied harder. / I wish I didn't study harder. / I wish I would study harder. | Tiếc chuyện đã qua: wish + had + V3.
+F: The coffee was too hot for me to drink. → The coffee was so hot that I ___ it. → couldn't drink / could not drink | Quá khứ nên "couldn't".
+F: Nam is the best player in the team. → No one in the team plays ___ than Nam. → better | So sánh nhất đổi sang so sánh hơn.
+F: "Why don't we play chess?" said Tom. → Tom suggested ___ chess. → playing | Suggest + V-ing.
+P: It takes me an hour to cook dinner. = Mình mất một tiếng nấu bữa tối.
+
+== G27 | megaphone | Dạng điền vào thông báo và tờ rơi | Đọc nhanh, bắt đúng loại từ
+S: Join our summer reading club! Free for all students. = Hãy tham gia câu lạc bộ đọc sách mùa hè! Miễn phí cho mọi học sinh.
+R: Hỏi trước khi chọn | 1 chỗ trống cần loại từ gì, 2 cụm cố định nào, 3 nghĩa có hợp không | Thông báo và quảng cáo hay hỏi từ loại, giới từ, lượng từ, trật tự từ.
+T: Đọc tiêu đề trước. Tiêu đề cho biết cả bài nói về gì.
+T: Trong thông báo hay bỏ bớt who, which: anyone interested in, students wishing to join.
+A: SCHOOL GREEN DAY | Join us (1) ___ Saturday, 12 October to make our school greener. Students (2) ___ to take part should sign up at the library before Friday. Please bring gloves and a bottle of water. We will also provide (3) ___ on how to plant trees safely. Every little (4) ___ can make a big difference!
+G: Chỗ (1): Join us ___ Saturday, 12 October | on / in / at / by | Saturday, 12 October | Sau chỗ trống là thứ và ngày. ; Thứ, ngày đi với "on". ; Vậy chọn "on".
+Q: Chỗ (2): Students ___ to take part | wishing / wish / wished / are wishing | Rút gọn "who wish": câu đã có động từ chính "should sign up".
+Q: Chỗ (3): provide ___ on how to plant trees | advice / advise / advisable / adviser | Sau "provide" cần danh từ không đếm được.
+Q: Chỗ (4): Every little ___ can make a big difference | action / actor / active / actively | Sau "little" cần danh từ.
+A: CITY LIBRARY CARD | A library card gives you access (1) ___ thousands of books, films and games. (2) ___ apply, fill in the form online and wait two days. (3) ___ cards can be replaced for a small fee. If you have any questions, please (4) ___ our staff at the front desk.
+Q: Chỗ (1): gives you access ___ thousands of books | to / for / with / at | "Access to" là cụm cố định.
+Q: Chỗ (2): ___ apply, fill in the form | To / For / By / With | To V chỉ mục đích.
+Q: Chỗ (3): ___ cards can be replaced | Lost / Losing / Loss / Lose | Thẻ bị mất: V3 làm tính từ.
+Q: Chỗ (4): please ___ our staff | contact / contact with / contacting / be contacted | Sau "please" là V nguyên mẫu, "contact" không cần giới từ.
+P: Join us on Saturday to make our school greener. = Hãy cùng bọn mình làm trường xanh hơn vào thứ Bảy.
+
+== G28 | envelope | Dạng sắp xếp câu | Lắp hội thoại, thư và đoạn văn
+S: First comes the greeting, then the news, then the goodbye. = Đầu tiên là lời chào, rồi tới tin chính, rồi lời tạm biệt.
+R: Tìm câu mở, câu kết trước | mở: chào, hỏi, giới thiệu đề tài. kết: cảm ơn, chúc, In short | Có hai đầu rồi thì phần giữa dễ xếp.
+R: Bám từ nối và đại từ | this, that, it, they, However, As a result, For example | Câu có it hoặc this phải đứng sau câu nhắc tới vật đó.
+T: Đối chiếu với đáp án: loại ngay các đáp án có câu mở sai.
+T: Hội thoại: câu hỏi phải đi liền câu trả lời hợp với nó.
+A: Sắp xếp hội thoại | a. Really? What did you do there?   b. Hi, Mai! How was your weekend?   c. We climbed a hill and had a picnic at the top.   d. It was great! I went to Ba Vi with my family.
+G: Thứ tự đúng là gì? | b, d, a, c / b, a, d, c / d, b, a, c / a, c, b, d | Hi, Mai! How was your weekend? | Câu b có lời chào và câu hỏi: đứng đầu. ; Câu d trả lời "It was great". ; Câu a hỏi tiếp "Really?", câu c trả lời làm gì ở đó.
+A: Sắp xếp hội thoại | a. Two, please. How much is that?   b. Good morning. Can I help you?   c. That's sixty thousand dong.   d. Yes, I'd like some mango juice.   e. Sure. How many bottles would you like?
+Q: Thứ tự đúng là gì? | b, d, e, a, c / b, e, d, a, c / d, b, a, e, c / b, d, a, e, c | Chào, gọi món, hỏi số lượng, trả lời, báo giá.
+A: Sắp xếp bức thư | Dear Peter,   a. I'm writing to thank you for the lovely book.   b. I hope to see you again soon.   c. I started it last night and I can't put it down.   d. If you visit Vietnam, I'll take you to my favorite bookshop.   Best wishes, Lan
+Q: Thứ tự đúng là gì? | a, c, d, b / c, a, d, b / b, a, c, d / a, d, c, b | Lý do viết thư đứng đầu. "It" ở câu c thay cho "book" ở câu a. Câu b chào kết.
+A: Sắp xếp đoạn văn | a. As a result, they sleep badly and feel tired at school.   b. Many teenagers look at their phones late at night.   c. A simple solution is to leave the phone outside the bedroom.   d. The light from the screen keeps the brain awake.
+Q: Thứ tự đúng là gì? | b, d, a, c / d, b, a, c / b, a, c, d / c, b, d, a | Nêu hiện tượng, nguyên nhân, kết quả, rồi giải pháp.
+-
+Q: Từ nối nào cho biết câu nêu kết quả? | As a result / For example / However / In addition | "As a result" là kết quả là.
+Q: Câu nào hợp để mở đầu một đoạn văn? | Living in a big city has both good and bad points. / However, it is also noisy. / For example, buses run late at night. / They also have many parks. | Câu mở giới thiệu đề tài, không có từ nối hay đại từ chưa rõ.
+P: Hi, Mai! How was your weekend? = Chào Mai! Cuối tuần của cậu thế nào?
+P: It was great! I went to Ba Vi with my family. = Vui lắm! Mình đi Ba Vì với gia đình.
+
+== G29 | open-book | Dạng điền từ vào đoạn văn | Đọc cả đoạn, rồi mới điền
+S: Read the whole text first. Then fill in the gaps. = Đọc cả đoạn trước. Rồi hãy điền chỗ trống.
+R: Hai lượt | lượt 1 đọc lấy ý, bỏ qua chỗ trống. lượt 2 điền, câu khó để sau |
+R: Năm kiểu chỗ trống | đại từ quan hệ, từ nối, lượng từ, từ loại, từ vựng theo nghĩa | Nhận ra kiểu nào thì dùng mẹo của kiểu đó.
+T: Đọc cả câu trước và câu sau chỗ trống. Từ nối phụ thuộc vào nghĩa hai câu.
+A: LEARNING TO COOK | Learning to cook is one of the most useful skills (1) ___ a teenager can have. Home-cooked food is usually cheaper and healthier (2) ___ fast food. (3) ___, cooking can help you relax after a long day. You don't need to start with difficult dishes. (4) ___ people begin with eggs or fried rice. Once you feel confident, you can try something new every week and (5) ___ your meals with friends.
+G: Chỗ (1): the most useful skills ___ a teenager can have | that / who / where / whose | skills ___ a teenager can have | Trước chỗ trống là vật: "skills". ; Sau chỗ trống có S + V, thiếu tân ngữ. ; Dùng "that".
+Q: Chỗ (2): cheaper and healthier ___ fast food | than / as / then / that | So sánh hơn đi với "than".
+Q: Chỗ (3): ___, cooking can help you relax | In addition / However / As a result / Instead | Thêm một lợi ích nữa.
+Q: Chỗ (4): ___ people begin with eggs | Many / Much / Every / Each | "People" số nhiều, đếm được.
+Q: Chỗ (5): ___ your meals with friends | share / divide / separate / join | "Share something with someone" là chia sẻ cùng ai.
+A: CITY BIRDS | Birds in cities sing louder than birds in the countryside. Scientists believe (1) ___ traffic noise is the reason. (2) ___ a bird sings too quietly, others cannot hear it. Some birds have even changed the time (3) ___ they sing. They start before sunrise, (4) ___ the streets are still quiet.
+Q: Chỗ (1): Scientists believe ___ traffic noise is the reason | that / which / what / who | "Believe that" + mệnh đề.
+Q: Chỗ (2): ___ a bird sings too quietly, others cannot hear it | If / Although / So / Despite | Quan hệ điều kiện.
+Q: Chỗ (4): before sunrise, ___ the streets are still quiet | when / where / which / what | Chỉ thời gian.
+P: Read the whole text first. = Đọc cả đoạn trước.
+
+== G33 | puzzle-piece | Dạng điền vế câu vào đoạn văn | Xét khung ngữ pháp trước, xét nghĩa sau
+S: The missing part must fit the grammar and the meaning. = Phần còn thiếu phải hợp cả ngữ pháp lẫn nghĩa.
+R: Tìm động từ chính | câu đã có S và V chưa? chưa có V thì phần thiếu phải có V chia thì |
+E: The city, which has two million people, needs more parks. = Thành phố có hai triệu dân này cần thêm công viên.
+R: Đã đủ S và V | phần thiếu là mệnh đề quan hệ, V-ing, V3 hoặc to V |
+E: Built in 1920, the bridge is still used today. = Được xây năm 1920, cây cầu vẫn còn dùng tới nay.
+T: Câu mở bằng V-ing hoặc V3: chủ ngữ ngay sau dấu phẩy phải là người hoặc vật làm việc đó.
+T: Loại đáp án làm câu có hai động từ chính mà không có từ nối.
+A: THE LITTLE FREE LIBRARY | In 2009, a man in Wisconsin built a small wooden box (1) ___. He put it in front of his house and invited his neighbors to take a book or leave one. The idea spread quickly. Today, similar boxes, (2) ___, can be found in more than one hundred countries. (3) ___, the boxes are open all day and all night. Some people worry that books will be stolen, but the owners say (4) ___.
+G: Chỗ (1): built a small wooden box ___ | that looked like a school / looked like a school / which it looked like a school / was looking like a school | a man in Wisconsin built | Câu đã có chủ ngữ "a man" và động từ "built". ; Phần thiếu tả "box": mệnh đề quan hệ. ; "Which it" thừa chủ ngữ, còn "that looked like a school".
+Q: Chỗ (2): similar boxes, ___, can be found | which are made by local people / are made by local people / that made by local people / they are made by local people | Giữa hai dấu phẩy là mệnh đề quan hệ, không dùng "that".
+Q: Chỗ (3): ___, the boxes are open all day and all night | Unlike ordinary libraries / They are ordinary libraries / Which are libraries / Ordinary libraries are | Đã có câu chính sau dấu phẩy, nên phần đầu chỉ là cụm từ.
+Q: Chỗ (4): the owners say ___ | that this rarely happens / which rarely happens / this rarely happening / to rarely happen it | "Say that" + S + V.
+-
+Q: ___, she decided to walk home. | Having missed the last bus / The last bus was missed / Missing by the last bus / She missed the last bus | Rút gọn: cô ấy lỡ xe trước rồi mới quyết định đi bộ.
+Q: The new park, ___, will open in May. | designed by a team of students / is designed by a team of students / which designed by students / it was designed by students | Rút gọn bị động giữa hai dấu phẩy.
+P: Built in 1920, the bridge is still used today. = Được xây năm 1920, cây cầu vẫn còn dùng tới nay.
+
+== G30 | light-bulb | Dạng đọc hiểu | Tìm ý chính, chi tiết, từ thay thế và suy luận
+S: Don't read every word. Look for the answer. = Đừng đọc từng từ. Hãy đi tìm câu trả lời.
+R: Thứ tự làm | 1 câu chi tiết theo thứ tự bài, 2 câu từ vựng, 3 câu ý chính làm cuối |
+R: Đáp án sai thường là | nói quá (all, never, only), lấy từ trong bài nhưng sai ý, không có trong bài |
+T: Gạch chân từ khóa trong câu hỏi: tên riêng, số, thời gian. Tìm lại từ đó hoặc từ cùng nghĩa trong bài.
+T: Câu hỏi NOT hoặc EXCEPT: tìm ba điều có trong bài rồi loại đi.
+A: THE FLOATING SCHOOL | In parts of Bangladesh, heavy rain floods the land for several months every year. Roads disappear and children cannot walk to school. In 2002, a young architect named Mohammed Rezwan had an idea: if children could not go to school, the school should go to them. He raised money and turned a wooden boat into a classroom. The boat picks up children from their villages, stops for a lesson of two to three hours, and then takes them home. Solar panels on the roof provide electricity for computers and lamps. Today there are many of these boats, and other countries have copied them.
+G: Why can't children walk to school? | Because floods cover the roads. / Because the school is too expensive. / Because there are no teachers. / Because they have to work. | heavy rain floods the land ... Roads disappear | Từ khóa: "walk to school". ; Tìm trong bài: "Roads disappear and children cannot walk to school". ; Câu ngay trước nói mưa lớn làm ngập, nên chọn câu nói về lũ.
+Q: What is the best title for the passage? | A school that comes to its students / How to build a wooden boat / The weather in Bangladesh / The life of an architect | Ý chính bao trùm cả bài. Các câu kia chỉ là chi tiết.
+Q: The word "them" in "the school should go to them" refers to ___. | children / roads / boats / villages | Đọc lại phần trước: "if children could not go to school".
+Q: What gives the boats electricity? | The sun / The river / The wind / The city | "Solar panels" là tấm pin mặt trời.
+Q: Which is NOT mentioned in the passage? | How much a student has to pay / How long a lesson lasts / When the idea began / What the boat is made of | Bài có nói thời lượng, năm và chất liệu gỗ, không nói học phí.
+Q: What can be inferred from the last sentence? | The idea has been successful. / The boats are old now. / Other countries dislike the boats. / The project will stop soon. | Nhiều nước làm theo cho thấy ý tưởng thành công.
+A: SLEEP AND MEMORY | Many students stay up late before an exam. However, research on sleep suggests that this may be a poor plan. While we sleep, the brain goes over what we learned during the day and stores it. Students who sleep after studying usually remember more than those who stay awake. A short nap can help too, but it cannot fully replace a good night's sleep.
+Q: What does the writer think about staying up late before an exam? | It is probably not a good idea. / It always works. / It is the only way to pass. / It helps the brain. | "This may be a poor plan".
+Q: The word "stores" is closest in meaning to ___. | keeps / sells / loses / buys | Não ghi và giữ lại.
+Q: According to the passage, a short nap ___. | is helpful but not enough / is better than sleeping at night / is useless / should replace night sleep | "Can help too, but cannot fully replace".
+P: Don't read every word. Look for the answer. = Đừng đọc từng từ. Hãy đi tìm câu trả lời.
+
+== G31 | speaker-high-volume | Dạng nghe và giao tiếp | Đoán trước khi nghe, chọn câu đáp hợp tình huống
+S: Thanks a lot for your help! You're welcome. = Cảm ơn cậu nhiều nhé! Không có gì đâu.
+R: Trước khi nghe | đọc câu hỏi, đoán loại thông tin: số, giờ, nơi, người |
+R: Câu đáp hợp | khen: Thank you. cảm ơn: You're welcome. xin lỗi: Never mind. rủ: I'd love to. xin phép: Go ahead. |
+E: Would you like to join us? I'd love to. = Bạn đi cùng bọn mình nhé? Mình rất muốn.
+T: Người nói hay đổi ý giữa chừng: Seven. No, wait, half past seven. Nghe hết rồi mới chọn.
+G: "I'm sorry I'm late." - "___" | Never mind. / You're welcome. / Congratulations! / Yes, please. | I'm sorry | Người kia xin lỗi. ; Đáp lại lời xin lỗi: không sao đâu. ; "You're welcome" dùng đáp lời cảm ơn.
+Q: "What a lovely dress!" - "___" | Thank you. It was a present. / Never mind. / Yes, I do. / I'm afraid so. | Đáp lại lời khen.
+Q: "Do you mind if I sit here?" - "___" | Not at all. / Yes, please sit. / You're welcome. / Congratulations! | "Do you mind" nghĩa là có phiền không, đồng ý thì "Not at all".
+Q: "I passed my driving test!" - "___" | Congratulations! / Good luck next time. / That's a pity. / Never mind. | Chúc mừng.
+L: Hi, Tom. Are we still meeting at seven? | Actually, can we make it half past seven? My bus is late. | Sure. See you outside the cinema.
+Q: What time will they meet? | 7:30 / 7:00 / 6:30 / 8:00 | Tom xin đổi sang bảy rưỡi và bạn đồng ý.
+Q: Where will they meet? | Outside the cinema / At the bus stop / At Tom's house / In a café | "See you outside the cinema".
+L: Excuse me, how much are these T-shirts? | They're twelve dollars each, or two for twenty. | Great, I'll take two.
+Q: How much will the customer pay? | Twenty dollars / Twelve dollars / Twenty-four dollars / Two dollars | Hai cái giá hai mươi.
+L: Did you enjoy the camping trip? | Well, the lake was beautiful, but it rained every night, so we hardly slept. | Oh no!
+Q: What was the problem? | The rain / The lake / The food / The price | Đêm nào cũng mưa nên khó ngủ.
+P: Would you like to join us? I'd love to. = Bạn đi cùng bọn mình nhé? Mình rất muốn.
+P: I'm sorry I'm late. Never mind. = Xin lỗi mình tới muộn. Không sao đâu.
+
+== G32 | memo | Dạng viết đoạn văn và nói trước lớp | Khung bốn câu, viết được, nói được
+S: In my opinion, students should learn to cook. There are two main reasons. = Theo mình, học sinh nên học nấu ăn. Có hai lý do chính.
+R: Khung đoạn nêu ý kiến | ý kiến, lý do 1 + ví dụ, lý do 2 + ví dụ, kết lại | Khoảng 100 đến 120 từ, sáu tới tám câu.
+E: First, it saves money. For example, a home-cooked meal costs half as much. = Một là tiết kiệm tiền. Ví dụ, một bữa tự nấu chỉ tốn một nửa.
+E: Second, it is healthier, because you know what is in your food. = Hai là tốt cho sức khỏe hơn, vì bạn biết trong món ăn có gì.
+E: For these reasons, I believe cooking is a useful skill. = Vì những lý do đó, mình tin nấu ăn là kỹ năng có ích.
+T: Viết xong soát ba lượt: động từ, danh từ số nhiều, dấu câu.
+T: Chỉ dùng cấu trúc bạn chắc. Câu đúng và rõ hơn câu dài mà sai.
+G: Câu nào hợp để mở đầu đoạn nêu ý kiến? | In my opinion, schools should have longer breaks. / For example, my school has a short break. / For these reasons, I agree. / Second, students can play. | In my opinion | Câu mở phải nói rõ ý kiến. ; "For example" là ví dụ, "For these reasons" là câu kết. ; Chọn câu có "In my opinion".
+Q: Câu nào nối thêm lý do thứ hai? | Another reason is that it helps students relax. / In short, breaks are useful. / I think so. / To begin with, I like school. | "Another reason is that" mở lý do tiếp theo.
+Q: Câu nào là ví dụ cho ý "Reading helps you learn new words"? | For instance, I learned fifty words from one novel. / Reading is a hobby. / In conclusion, read more. / Books are heavy. | "For instance" mở ví dụ và nói đúng ý.
+Q: Câu nào đúng ngữ pháp? | Students need time to rest. / Students needs time to rest. / Student need time rest. / Students need time resting to. | Chủ ngữ số nhiều, "time to V".
+Q: Câu nào hợp để kết đoạn? | For these reasons, I think every school needs a garden. / For example, we grow tomatoes. / First of all, gardens are green. / But I don't know. | Câu kết nhắc lại ý kiến.
+F: There are two main ___ (reason) why I like this city. → reasons | Hai lý do: số nhiều.
+F: ___ my opinion, everyone should learn to swim. → In | "In my opinion".
+W: Viết đoạn 100 đến 120 từ: Should students wear school uniforms? | In my opinion, students should wear school uniforms. There are two main reasons for this. First, uniforms save time in the morning. For example, I never have to think about what to wear, so I can sleep a little longer. Second, uniforms make students feel equal. When everyone wears the same clothes, nobody is judged by how expensive their clothes are. Some people say uniforms are boring. However, students can still show who they are through their ideas and hobbies. For these reasons, I believe school uniforms are a good idea.
+W: Viết đoạn 100 đến 120 từ: What is the best way to learn new words? | I think the best way to learn new words is to use them in real sentences. First, a sentence shows you how a word works. For example, I learned the word "borrow" by saying "Can I borrow your pen?" every day. Second, using words often helps you remember them. I write three new sentences each night, and I read them again the next morning. Lists of words can be useful, but I forget them quickly. In short, if you want to remember a word, make it part of your own life.
+P: In my opinion, students should learn to cook. = Theo mình, học sinh nên học nấu ăn.
+P: There are two main reasons. = Có hai lý do chính.

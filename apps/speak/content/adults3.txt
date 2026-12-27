@@ -17,8 +17,8 @@ ask: An cảm thấy thế nào? | Hồi hộp nhưng háo hức | Mệt và bu�
 gap: A little [nervous|service|serious], but excited.
 gap: He'll [train|trade|try] you this week.
 gap: Ask David [first|fast|for it], or send me a message.
-link: Let me show you around. ~ Lemme show you around. ~ Let me nói nhanh thành lemme.
-link: next to David ~ next to David ~ Hai âm t gặp nhau chỉ đọc một lần: neks-to.
+link: Let me show you around. ~ Lemme show you around. ~ Cụm {let me} nói nhanh thành {lemme}.
+link: next to David ~ next to David ~ Hai âm t gặp nhau chỉ đọc một lần: {next to}.
 1 Mong gì: working with you = được làm việc cùng bạn [] ; meeting the team = được gặp cả nhóm [] ; learning new things = được học điều mới []
 2 Khi nào: this week = tuần này [] ; next month = tháng sau [] ; at the new office = ở văn phòng mới []
 p: I'm looking forward to {1} {2}. = Tôi mong {1} {2}.
@@ -43,8 +43,8 @@ ask: Họ họp thế nào? | Gặp trực tiếp | Họp trên mạng | Qua đi
 gap: Are you available on [Tuesday|Thursday|today] morning?
 gap: The sales [report|record|resort].
 gap: I'll [book|look|cook] a room.
-link: What's it about? ~ What's it about? ~ What's it about nối một mạch: what-si-dabout.
-link: How about nine? ~ How 'bout nine? ~ About mất âm đầu, nghe như 'bout.
+link: What's it about? ~ What's it about? ~ Cụm {what's it about} nối một mạch, nghe như [what-si-dabout].
+link: How about nine? ~ How 'bout nine? ~ Từ {about} mất âm đầu, nghe như ['bout].
 1 Dời gì: the meeting = cuộc họp [] ; our call = cuộc gọi của chúng ta [] ; the interview = buổi phỏng vấn []
 2 Tới khi nào: to Thursday = sang thứ năm [] ; to the afternoon = sang buổi chiều [] ; to next week = sang tuần sau []
 p: Can we move {1} {2}? = Mình dời {1} {2} được không?
@@ -69,8 +69,8 @@ ask: An làm gì khi chưa nghe rõ? | Hỏi lại ngay | Đoán ý | Im lặng
 gap: Can you send the file to the [client|climate|clinic] by noon?
 gap: The price [list|least|lift], not the contract.
 gap: And [copy|coffee|call] me on the email.
-link: I didn't catch that. ~ I didn't catch that. ~ Didn't bỏ âm t cuối, nghe như di-dn.
-link: So you want me to send it? ~ So ya want me ta send it? ~ You và to đều đọc rất nhẹ.
+link: I didn't catch that. ~ I didn't catch that. ~ Từ {didn't} bỏ âm t cuối, nghe như [di-dn].
+link: So you want me to send it? ~ So ya want me ta send it? ~ Hai từ {you} và {to} đều đọc rất nhẹ.
 1 Mở lời: Just to be clear, = Cho rõ nhé, [] ; Let me check, = Để tôi xác nhận, []
 2 Việc gì: call the client = gọi cho khách [] ; finish the report = làm xong báo cáo [] ; book the tickets = đặt vé []
 3 Khi nào: today = hôm nay [] ; by Friday = trước thứ sáu []
@@ -96,8 +96,8 @@ ask: Vị khách giận dữ giờ ra sao? | Thành khách quen | Không quay l�
 gap: I have three years of [experience|experiment|expense] in customer service.
 gap: I stay [calm|come|cold] under pressure.
 gap: I helped an [angry|hungry|Andy] customer.
-link: Tell me about yourself. ~ Tell me 'bout yourself. ~ Tell me about nói liền một hơi.
-link: Can you give me an example? ~ C'n you gimme an example? ~ Give me nói nhanh thành gimme.
+link: Tell me about yourself. ~ Tell me 'bout yourself. ~ Cụm {tell me about} nói liền một hơi.
+link: Can you give me an example? ~ C'n you gimme an example? ~ Cụm {give me} nói nhanh thành {gimme}.
 1 Điểm mạnh: working with people = làm việc với mọi người [] ; solving problems = giải quyết vấn đề [] ; learning new things = học điều mới []
 2 Vì sao: I listen carefully = tôi lắng nghe kỹ [] ; I stay calm = tôi giữ bình tĩnh [] ; I ask a lot of questions = tôi hay đặt câu hỏi []
 p: I'm good at {1} because {2}. = Tôi giỏi {1} vì {2}.
@@ -122,8 +122,8 @@ ask: Emma nói gì về biểu đồ? | Quá nhỏ | Quá nhiều màu | Sai s�
 gap: You're [breaking|baking|breathing] up a little.
 gap: Let me turn [off|on|up] my camera.
 gap: I can see the [chart|charge|cart], but it's too small.
-link: Let me turn off my camera. ~ Lemme turn off my camera. ~ Turn off nối liền, nghe như tur-noff.
-link: Is it better now? ~ Is it better now? ~ Is it nối thành i-zit. Better: âm t đọc nhẹ như d.
+link: Let me turn off my camera. ~ Lemme turn off my camera. ~ Cụm {turn off} nối liền, nghe như [tur-noff].
+link: Is it better now? ~ Is it better now? ~ Cụm {is it} nối liền thành [i-zit]. Từ {better} có âm t đọc nhẹ như d.
 1 Nhờ gì: turn up your volume = tăng âm lượng [] ; share your screen = chia sẻ màn hình [] ; say that one more time = nói lại lần nữa []
 2 Vì sao: I can't hear you = tôi không nghe thấy bạn [] ; I missed the last part = tôi bị lỡ phần cuối []
 p: Could you {1}? {2}. = Bạn {1} được không? {2}.
@@ -149,8 +149,8 @@ ask: Họ trú ở đâu? | Căn nhà gỗ nhỏ | Trong xe | Khách sạn
 gap: First, we got [lost|last|locked].
 gap: We found a small [cabin|cousin|kitchen] and made hot soup.
 gap: We saw a beautiful [sunrise|surprise|sunset].
-link: What happened? ~ What happened? ~ Đuôi ed trong happened chỉ là âm d nhẹ, không thêm tiếng.
-link: We got lost. ~ We got lost. ~ Got lost: âm t thứ nhất gần như câm, chỉ ngắt rất ngắn.
+link: What happened? ~ What happened? ~ Đuôi của {happened} chỉ là âm d nhẹ, không thêm tiếng.
+link: We got lost. ~ We got lost. ~ Cụm {got lost} có âm t thứ nhất gần như câm, chỉ ngắt rất ngắn.
 1 Đầu tiên: we got lost = chúng tôi lạc đường [] ; we missed the bus = chúng tôi lỡ xe buýt [] ; it started raining = trời bắt đầu mưa []
 2 Cuối cùng: we had a great time = chúng tôi rất vui [] ; we got home safely = chúng tôi về nhà an toàn [] ; we laughed about it = chúng tôi cười về chuyện đó []
 p: First, {1}. In the end, {2}. = Đầu tiên, {1}. Cuối cùng, {2}.
@@ -175,8 +175,8 @@ ask: Vì sao đôi khi An cần điện thoại? | Trả lời các con | Xem ph
 gap: I see your [point|paint|pound], but it depends.
 gap: People should talk to [each other|another|their mother].
 gap: We have a [rule|room|roll] at home.
-link: What do you think? ~ Whaddaya think? ~ What do you dính thành một cụm rất ngắn.
-link: But it depends. ~ But it depends. ~ But it nối liền, nghe như bu-dit.
+link: What do you think? ~ Whaddaya think? ~ Cụm {What do you} dính thành một cụm rất ngắn.
+link: But it depends. ~ But it depends. ~ Cụm {but it} nối liền, nghe như [bu-dit].
 1 Mở lời: In my opinion, = Theo tôi, [] ; I'm not sure, but I think = Tôi không chắc, nhưng tôi nghĩ []
 2 Chủ đề: working from home = làm việc ở nhà [] ; learning online = học trên mạng [] ; living in a big city = sống ở thành phố lớn []
 3 Ý: is a good idea = là ý hay [] ; is not for everyone = không hợp với tất cả mọi người []
@@ -202,8 +202,8 @@ ask: Vì sao khách chọn máy đó? | Hay đi lại | Thích chơi trò chơi 
 gap: This one is [lighter|later|louder], but the other one is faster.
 gap: It [lasts|lists|costs] about ten hours.
 gap: I [travel|trouble|trade] a lot, so that's important to me.
-link: What's the difference between these two? ~ What's the diff'rence between these two? ~ Difference thường chỉ đọc hai tiếng: dif-rence.
-link: I'm trying to choose. ~ I'm tryin' ta choose. ~ Trying to nói nhanh, nghe như try-na.
+link: What's the difference between these two? ~ What's the diff'rence between these two? ~ Từ {difference} thường chỉ đọc hai tiếng, nghe như [dif-rence].
+link: I'm trying to choose. ~ I'm tryin' ta choose. ~ Cụm {trying to} nói nhanh, nghe như [try-na].
 1 Cái nào: This one = Cái này [] ; The blue one = Cái màu xanh [] ; The other one = Cái kia []
 2 Hơn gì: cheaper = rẻ hơn [] ; lighter = nhẹ hơn [] ; easier to use = dễ dùng hơn []
 3 Nhưng: it's not as fast = nó không nhanh bằng [] ; the battery is small = pin yếu []
@@ -229,8 +229,8 @@ ask: Vì sao phục vụ chưa tốt? | Thiếu nhân viên | Hết đồ ăn | 
 gap: I think there's a mistake on our [bill|bowl|bell].
 gap: It says two [desserts|deserts|dishes], but we only ordered one.
 gap: We were short on [staff|stuff|steps] tonight.
-link: What seems to be the problem? ~ What seems ta be the problem? ~ To be đọc lướt, nhấn ở problem.
-link: The dessert is on us. ~ The dessert's on us. ~ Dessert is dính lại, is on us nối thành i-zo-nus.
+link: What seems to be the problem? ~ What seems ta be the problem? ~ Cụm {to be} đọc lướt, nhấn ở {problem}.
+link: The dessert is on us. ~ The dessert's on us. ~ Cụm {dessert is} dính lại, {is on us} nối liền thành [i-zo-nus].
 1 Mở lời: Excuse me, = Xin lỗi, [] ; I'm sorry to bother you, = Xin lỗi đã làm phiền, []
 2 Chuyện gì: I think there's a mistake = tôi nghĩ có nhầm lẫn [] ; this isn't what I ordered = đây không phải món tôi gọi [] ; we've been waiting for an hour = chúng tôi đã đợi một tiếng []
 p: {1} but {2}. = {1} nhưng {2}.
@@ -255,8 +255,8 @@ ask: Năm sau An làm gì? | Đi thăm bạn ở Canada | Học đại học | M
 gap: You sound so [confident|continent|competent] now.
 gap: I used to be [shy|sure|sheep] about speaking.
 gap: Even when I [made|met|mailed] mistakes.
-link: I used to be shy. ~ I useta be shy. ~ Used to dính lại, nghe như yoosta.
-link: I'm going to visit my friend. ~ I'm gonna visit my friend. ~ Going to nói nhanh thành gonna.
+link: I used to be shy. ~ I useta be shy. ~ Cụm {used to} dính lại, nghe như [yoosta].
+link: I'm going to visit my friend. ~ I'm gonna visit my friend. ~ Cụm {going to} nói nhanh thành {gonna}.
 1 Trước đây: be shy = ngại ngùng [] ; work at night = làm ca đêm [] ; live alone = sống một mình []
 2 Bây giờ: I talk to everyone = tôi nói chuyện với mọi người [] ; I feel much better = tôi thấy khỏe hơn nhiều [] ; I have more free time = tôi có nhiều thời gian rảnh hơn []
 p: I used to {1}, but now {2}. = Trước đây tôi {1}, nhưng giờ {2}.

@@ -26,7 +26,7 @@ Object.assign(ACT, {
   },
   /** How natural speech joins words: careful, then fast, then the learner copies. */
   async link(r) {
-    await r.P("link"); let n = 0; for (const [a, b, v] of r.L.link) { r.phase("demo"); const same = a === b; r.set(`<div class="lnkc"><small>Từng từ rõ ràng</small><div class="en l1">${words(a)}</div><small>Khi nói tự nhiên</small><div class="en l2">${words(b)}</div><p>${esc(v)}</p></div>`); await r.wait(300); const L1 = $(".l1", r.b), L2 = $(".l2", r.b); if (same) { for (const x of $$(".wd", L1)) { x.classList.add("on"); await r.wait(260); x.classList.remove("on"); } } else await hostSay(r, a, L1); await r.wait(300); await hostSay(r, b, L2); await r.vi(v); await hostSay(r, b, L2); r.phase("tog"); if (!n++) await r.P("linkt"); await sayIt(r, b, { short: 1, quiet: 1, el: L2 }); await hostSay(r, b, L2); await r.yay(); }
+    await r.P("link"); let n = 0; for (const [a, b, v] of r.L.link) { r.phase("demo"); const same = a === b; r.set(`<div class="lnkc"><small>Từng từ rõ ràng</small><div class="en l1">${words(a)}</div><small>Khi nói tự nhiên</small><div class="en l2">${words(b)}</div><p>${tipH(v)}</p></div>`); await r.wait(300); const L1 = $(".l1", r.b), L2 = $(".l2", r.b); if (same) { for (const x of $$(".wd", L1)) { x.classList.add("on"); await r.wait(260); x.classList.remove("on"); } } else await hostSay(r, a, L1); await r.wait(300); await hostSay(r, b, L2); await r.vi(tipS(v)); await hostSay(r, b, L2); r.phase("tog"); if (!n++) await r.P("linkt"); await sayIt(r, b, { short: 1, quiet: 1, el: L2 }); await hostSay(r, b, L2); await r.yay(); }
   },
   /** Hear a sentence, pick the word that was really said. */
   async gap(r) {
@@ -68,3 +68,4 @@ async function freeSay(r) {
     await r.w(Promise.race([wait(D), new Promise(q => $("button", K).onclick = q)])); if (c) await r.wait(600); return txt;
   } finally { if (c) { try { c.stop(); } catch { } Mic.on = false; Mic.ses("playback"); } r.host.classList.remove("hear"); K.remove(); }
 }
+const tipH = v => esc(v).replace(/[{[]([^}\]]*)[}\]]/g, "<b>$1</b>"), tipS = v => v.replace(/,? (nghe như|thành|gần như|còn) \[[^\]]*\]/g, ""); // {} is spoken by the English voice, [] is only shown

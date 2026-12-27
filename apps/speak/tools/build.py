@@ -104,7 +104,7 @@ def adult(l):
     for a, o, b in l["gap"]: c.append("s::" + a + o[0] + b)
     for a, t, _ in l["dlg"]:
         for who in (["lan", "minh"] if a == "me" else [a]): c += [f"s:{who}:{t}", f"s:{who}~:{t}"]
-    for a, b, v in l["link"]: c += ["s::" + a, "s::" + b, "v:" + v]
+    for a, b, v in l["link"]: c += ["s::" + a, "s::" + b, "v:" + re.sub(r",? (nghe như|thành|gần như|còn) \[[^\]]*\]", "", v)]
     c += ["s::" + mk(l["p"], [l["sl"][i]["o"][j][0] for i, j in enumerate(q)]) for q in combos]
     for q, _, _, a, _ in l["free"]: c += ["s:coach:" + q, "s::" + a]
     l["rc"] = pick(l); clips[w] = list(dict.fromkeys(c)); return len(combos)

@@ -1,0 +1,253 @@
+#S 1 | TOEIC Nghe | Bốn phần nghe, 100 câu, khoảng 45 phút
+== T01 | camera | Part 1: Tả ảnh | Nhìn ảnh, đoán câu, rồi mới nghe
+S: The man is riding a bicycle. = Người đàn ông đang đi xe đạp.
+R: Phần này có gì | 6 ảnh, mỗi ảnh nghe 4 câu tả, chọn câu đúng nhất | Bốn câu không in ra giấy, chỉ nghe một lần.
+R: Trước khi nghe | tự hỏi: ai, đang làm gì, có vật gì, ở đâu |
+R: Mẫu câu hay gặp | am / is / are + V-ing, There is / are, bị động: have been + V3, are being + V3 |
+E: Some books have been placed on the shelf. = Vài cuốn sách đã được đặt trên kệ.
+T: Is being + V3 nghĩa là có người đang làm ngay lúc đó. Ảnh không có người thì thường là câu bẫy.
+T: Cẩn thận từ nghe gần giống: walking và working, copy và coffee.
+T: Không suy diễn. Chỉ chọn điều nhìn thấy được trong ảnh.
+IG: person-biking deciduous-tree | The man is riding a bicycle. / The man is fixing a bicycle. / The man is walking in the park. / The man is climbing a tree. | Trong ảnh có một người đang đạp xe. ; Loại "fixing": không ai sửa xe. ; Loại "walking" và "climbing": sai hành động. ; Còn "riding a bicycle".
+I: laptop hot-beverage | There is a cup next to the computer. / A man is typing on the computer. / The computer is being repaired. / Someone is pouring coffee. | Ảnh không có người, nên loại mọi câu có hành động đang làm.
+I: woman-cook pot-of-food | She is preparing some food. / She is washing the dishes. / She is ordering a meal. / She is leaving the kitchen. | Cô ấy đang nấu ăn.
+I: books desktop-computer | Some books have been left near a computer. / The books are being printed. / A woman is reading a book. / The computer has been turned over. | Bị động hoàn thành tả trạng thái của vật.
+I: bus bus-stop | A bus is at the bus stop. / People are getting off the bus. / The bus is being washed. / A driver is closing the door. | Chỉ thấy xe buýt và trạm, không thấy người.
+P: Some books have been placed on the shelf. = Vài cuốn sách đã được đặt trên kệ.
+
+== T02 | red-question-mark | Part 2: Câu hỏi có từ hỏi | Bắt đúng từ hỏi ở đầu câu
+S: Where is the meeting? In room five. = Cuộc họp ở đâu? Ở phòng năm.
+R: Phần này có gì | 25 câu, nghe một câu hỏi và ba câu đáp, không in ra giấy |
+R: Bắt từ đầu tiên | where thì nơi chốn. when thì thời gian. who thì người, phòng ban. why thì lý do. how thì cách, số lượng |
+E: When does the store open? At nine on weekdays. = Mấy giờ cửa hàng mở? Chín giờ các ngày trong tuần.
+T: Câu hỏi có từ hỏi không trả lời bằng Yes hoặc No. Nghe Yes, No thì loại ngay.
+T: Đáp án lặp lại một từ giống hệt trong câu hỏi thường là bẫy.
+T: I don't know, Ask Tom, It hasn't been decided thường là đáp án đúng.
+HG: Where can I park my car? | There's a garage behind the building. / Yes, I can drive. / At three o'clock. | Từ hỏi là "Where": cần nơi chốn. ; Loại câu có "Yes". ; Loại câu chỉ giờ. ; Còn "behind the building".
+H: Who is in charge of the new project? | Ms. Carter is. / It starts on Monday. / In the main office. | "Who" hỏi người.
+H: When will the report be ready? | By Friday afternoon. / It is on your desk. / Mr. Lee wrote it. | "When" hỏi thời gian.
+H: Why was the flight delayed? | Because of the bad weather. / At gate twelve. / About two hours. | "Why" hỏi lý do. "Two hours" trả lời "how long".
+H: How many people are coming to the workshop? | We're not sure yet. / In the training room. / They're coming by train. | Trả lời gián tiếp: chưa rõ.
+H: What time does the bank close? | Let me check online. / It's close to the station. / I have an account. | "Close" có hai cách đọc và hai nghĩa, dễ mắc bẫy.
+H: Where should I put these boxes? | Just leave them by the door. / They're quite heavy. / Yes, please. | "Where" hỏi nơi chốn.
+P: When does the store open? = Mấy giờ cửa hàng mở?
+P: Where can I park my car? = Mình đỗ xe ở đâu được?
+
+== T03 | thinking-face | Part 2: Yes hay No, lựa chọn, đề nghị và câu kể | Nghe ý, không nghe chữ
+S: Would you like tea or coffee? Either is fine. = Bạn dùng trà hay cà phê? Loại nào cũng được.
+R: Câu lựa chọn A or B | chọn A, chọn B, either, neither, both | Thường không trả lời Yes, No.
+R: Lời đề nghị, nhờ vả | Sure. / I'd be happy to. / Sorry, I'm busy. |
+E: Could you help me with this printer? Sure, what's wrong with it? = Bạn giúp mình cái máy in này được không? Được, nó bị sao thế?
+R: Câu kể | người đáp hỏi thêm, đồng cảm hoặc nêu cách xử lý |
+E: The elevator is out of order. I guess we'll take the stairs. = Thang máy hỏng rồi. Vậy mình đi thang bộ thôi.
+T: Câu hỏi đuôi: trả lời theo sự thật. Đúng thì Yes, sai thì No, bất kể đuôi thế nào.
+HG: The printer is out of paper again. | I'll get some from the storeroom. / Yes, I read the paper. / It's a color printer. | Đây là câu kể, nêu một vấn đề. ; "Read the paper" lặp từ "paper" nhưng nghĩa khác. ; Câu nêu cách xử lý là đáp án.
+H: Do you want to meet in the morning or the afternoon? | The afternoon works better for me. / Yes, I do. / I met him yesterday. | Câu lựa chọn không đáp bằng Yes.
+H: Didn't you order the office supplies? | Yes, they should arrive today. / The office is on the third floor. / I'd like the chicken, please. | "Order" ở đây là đặt hàng, không phải gọi món.
+H: Would you mind turning down the music? | Not at all. / Turn left at the corner. / I like that song. | "Would you mind" mà đồng ý thì nói "Not at all".
+H: You've met Mr. Brown, haven't you? | No, not yet. / Yes, it's brown. / The meeting is at ten. | "Brown" là tên người, không phải màu.
+H: Why don't we take a taxi to the airport? | Good idea. It's getting late. / Because it's expensive. / I took a photo. | "Why don't we" là lời rủ, không hỏi lý do.
+H: I can't find my access card. | Did you check your jacket? / The card was lovely. / Yes, I can. | Người đáp gợi ý cách tìm.
+P: Could you help me with this printer? = Bạn giúp mình cái máy in này được không?
+P: Either is fine. = Loại nào cũng được.
+
+== T04 | people-hugging | Part 3: Hội thoại | Đọc câu hỏi trước, nghe theo thứ tự câu
+S: Read the three questions before the conversation starts. = Đọc ba câu hỏi trước khi hội thoại bắt đầu.
+R: Phần này có gì | 13 đoạn, mỗi đoạn 3 câu, có đoạn ba người nói, có đoạn kèm hình |
+R: Ba câu hay hỏi | 1 nói về gì, ở đâu, là ai. 2 chi tiết, vấn đề. 3 sẽ làm gì tiếp | Thứ tự câu hỏi thường đi theo thứ tự hội thoại.
+T: Hỏi "What will the woman do next?" thì nghe kỹ câu cuối, có I'll, Let me, I'm going to.
+T: Đáp án thường diễn đạt lại bằng từ khác: call thành phone, two weeks thành fourteen days.
+T: Câu "What does the man mean when he says" thì xem câu nói ngay trước đó.
+LG: Hi, I bought this lamp here last week, but it doesn't turn on. | I'm sorry about that. Do you have the receipt? | Yes, right here. Can I get my money back? | Of course. Let me just call the manager.
+G: What is the woman's problem? | An item doesn't work. / She lost her receipt. / The store is closed. / The price was wrong. | it doesn't turn on | Câu hỏi hỏi về vấn đề, nghe câu đầu của người phụ nữ. ; "It doesn't turn on" nghĩa là đèn không sáng. ; Đáp án diễn đạt lại: "An item doesn't work".
+Q: What does the man ask for? | A receipt / A credit card / A phone number / A photo | "Do you have the receipt?"
+Q: What will the man probably do next? | Speak to the manager / Repair the lamp / Order a new lamp / Close the store | "Let me just call the manager."
+L: Did you book the hotel for the sales conference? | Not yet. The one near the station is full, so I'm looking at one by the airport. | That's far from the conference center. Could we rent a car? | Good idea. I'll compare some prices now.
+Q: What are the speakers discussing? | Travel arrangements / A new product / A job interview / A train delay | Đặt khách sạn, thuê xe: việc đi công tác.
+Q: Why can't they stay near the station? | The hotel is full. / It is too expensive. / It is too noisy. / It is being repaired. | "The one near the station is full."
+Q: What will the man do next? | Check car rental prices / Call the airport / Cancel the conference / Buy train tickets | "I'll compare some prices now."
+L: The client wants the design by Wednesday instead of Friday. | Wednesday? But Ana is on vacation until Thursday. | I know. Do you think you could finish it? | I'd have to skip the training session tomorrow. | I'll explain that to the training team.
+Q: What is the problem? | A deadline has been moved. / A client is unhappy with a design. / A training session was canceled. / An employee has resigned. | Hạn chuyển từ thứ Sáu lên thứ Tư.
+Q: What does the man offer to do? | Speak to the training team / Finish the design / Call the client / Join the training | "I'll explain that to the training team."
+P: I'm sorry about that. Do you have the receipt? = Xin lỗi về chuyện đó. Anh chị có hóa đơn không?
+
+== T05 | microphone | Part 4: Bài nói một người | Nhận ra loại bài nói ngay câu đầu
+S: Attention, passengers. The nine fifteen train to Boston will leave from platform four. = Xin quý khách chú ý. Chuyến tàu chín giờ mười lăm đi Boston sẽ khởi hành ở sân ga số bốn.
+R: Phần này có gì | 10 bài nói, mỗi bài 3 câu |
+R: Loại bài hay gặp | tin nhắn thoại, thông báo, quảng cáo, bản tin, hướng dẫn tham quan, lời giới thiệu |
+R: Khung thường gặp | chào, mục đích, chi tiết, việc cần làm |
+T: Tin nhắn thoại: câu đầu là ai gọi, câu giữa là vì sao, câu cuối là cần gọi lại lúc nào, số nào.
+T: Quảng cáo: nghe tên sản phẩm, ưu đãi và hạn cuối.
+MG: Hello, this is Kevin from Green Dental Clinic. I'm calling to let you know that Doctor Hill will be away next Tuesday, so we need to change your appointment. Please call us back before five today to choose a new time.
+G: Why is the speaker calling? | To change an appointment / To offer a discount / To ask for a payment / To introduce a doctor | we need to change your appointment | Tin nhắn thoại: câu đầu nói ai gọi. ; "I'm calling to let you know" mở lý do. ; Lý do: "we need to change your appointment".
+Q: Where does the speaker work? | At a dental clinic / At a travel agency / At a school / At a bank | "This is Kevin from Green Dental Clinic."
+Q: What is the listener asked to do? | Return the call / Visit on Tuesday / Send an email / Pay today | "Please call us back before five today."
+M: Good evening, shoppers. The store will be closing in twenty minutes. Please bring your items to the cash desks on the first floor. And don't forget, all winter jackets are half price until Sunday. Thank you for shopping at Larson's.
+Q: What is the main purpose of the announcement? | To say the store is closing soon / To open a new floor / To find a lost child / To hire new staff | "The store will be closing in twenty minutes."
+Q: What is on sale? | Jackets / Shoes / Lamps / Food | "All winter jackets are half price."
+Q: When does the sale end? | On Sunday / In twenty minutes / On Friday / Next month | "Until Sunday."
+M: Welcome to the Harbor Museum. My name is Ella, and I'll be your guide today. The tour lasts about an hour. We'll begin with the old ships, and then go up to the map room. Photos are fine, but please don't use a flash. Now, if you're ready, follow me to the first hall.
+Q: Who is the speaker? | A tour guide / A ship captain / A photographer / A teacher | "I'll be your guide today."
+Q: What are listeners asked not to do? | Use a flash / Take photos / Touch the maps / Speak loudly | "Please don't use a flash."
+Q: What will the listeners do next? | Go to the first hall / Buy tickets / Watch a film / Have lunch | "Follow me to the first hall."
+P: The store will be closing in twenty minutes. = Cửa hàng sẽ đóng cửa sau hai mươi phút nữa.
+
+#S 2 | TOEIC Đọc | Ba phần đọc, 100 câu trong 75 phút
+== T06 | gear | Part 5: Từ loại và thì động từ | Nhìn hai bên chỗ trống trước khi dịch
+S: Look at the words around the gap first. = Hãy nhìn các từ quanh chỗ trống trước.
+R: Phần này có gì | 30 câu điền từ, nên làm trong khoảng 10 phút, 20 giây một câu |
+R: Bốn đáp án cùng gốc từ | hỏi từ loại: danh, động, tính, trạng | Không cần dịch cả câu.
+E: The manager spoke clearly. = Người quản lý nói rõ ràng.
+R: Bốn đáp án cùng một động từ | hỏi thì, thể hoặc dạng | Tìm dấu hiệu thời gian, rồi xét chủ động hay bị động.
+E: All orders are shipped within two days. = Mọi đơn hàng được gửi trong vòng hai ngày.
+T: Giữa trợ động từ và động từ chính là trạng từ: has recently opened.
+T: Giữa mạo từ và danh từ là tính từ: a reliable supplier.
+G: The company has ___ increased its sales in Asia. | significantly / significant / significance / signify | has ___ increased | Bốn đáp án cùng gốc: hỏi từ loại. ; Chỗ trống nằm giữa "has" và "increased". ; Vị trí của trạng từ: "significantly".
+Q: Please read the safety ___ carefully before using the machine. | instructions / instruct / instructive / instructively | Sau "safety" cần danh từ.
+Q: Ms. Park is ___ for training new employees. | responsible / responsibility / responsibly / response | "Be responsible for".
+Q: The invoice ___ to your office yesterday. | was sent / sent / is sent / has sent | Bị động quá khứ.
+Q: Our prices are highly ___. | competitive / compete / competition / competitively | Trạng từ + tính từ.
+Q: All visitors ___ wear a badge at all times. | must / are / have / being | Sau đó là V nguyên mẫu nên cần động từ khuyết thiếu.
+Q: By the time the manager arrived, the team ___ the report. | had completed / has completed / completes / will complete | "By the time" + quá khứ đơn.
+Q: The new software is ___ easier to use than the old one. | considerably / considerable / consider / consideration | Trạng từ nhấn mạnh so sánh hơn.
+Q: The candidate ___ yesterday has five years of experience. | interviewed / interviewing / interviews / was interviewed | Rút gọn bị động, câu đã có động từ chính "has".
+P: All orders are shipped within two days. = Mọi đơn hàng được gửi trong vòng hai ngày.
+
+== T07 | puzzle-piece | Part 5: Giới từ, từ nối và đại từ | Phân biệt theo sau là câu hay cụm danh từ
+S: Although the hotel was full, they found us a room. = Dù khách sạn kín chỗ, họ vẫn tìm được phòng cho chúng tôi.
+R: Theo sau là S + V | because, although, while, once, unless, as soon as |
+R: Theo sau là cụm danh từ | because of, due to, despite, during, without, prior to |
+E: Due to heavy traffic, the delivery was late. = Do kẹt xe nặng, hàng tới muộn.
+R: Đại từ | chủ ngữ: he. tân ngữ: him. sở hữu + N: his. đứng một mình: his. nhấn mạnh: himself |
+E: The director wrote the letter himself. = Chính giám đốc tự viết lá thư.
+T: By nghĩa là chậm nhất vào lúc đó. Until nghĩa là kéo dài tới lúc đó.
+T: During + danh từ, while + câu.
+G: ___ the bad weather, the event was a success. | Despite / Although / Because / While | the bad weather, | Sau chỗ trống là cụm danh từ, tới dấu phẩy là hết. ; Loại "Although, Because, While" vì cần S + V. ; Còn "Despite".
+Q: Please submit the form ___ Friday at the latest. | by / until / during / while | Hạn chót dùng "by".
+Q: The office will remain closed ___ Monday. | until / by / while / during | "Remain" kéo dài nên dùng "until".
+Q: Employees may leave early ___ they have finished their work. | once / during / due to / despite | Sau đó là S + V.
+Q: Mr. Diaz prepared the entire presentation by ___. | himself / he / him / his | "By himself" là tự mình.
+Q: ___ the merger, the company had only two offices. | Prior to / Previously / Because / Once | "Prior to" + danh từ.
+Q: Customers can pay ___ cash or by card. | in / with / at / on | "In cash", "by card".
+Q: Neither the printer ___ the scanner is working. | nor / or / and / but | "Neither ... nor".
+Q: You will not receive a refund ___ you have a receipt. | unless / if / because / despite | Nghĩa: trừ khi có hóa đơn.
+P: Due to heavy traffic, the delivery was late. = Do kẹt xe nặng, hàng tới muộn.
+
+== T08 | briefcase | Part 5: Từ vựng công sở | Học theo cụm, theo tình huống làm việc
+S: We need to meet the deadline and stay within budget. = Chúng ta cần kịp hạn và không vượt ngân sách.
+R: Họp hành | attend a meeting, set an agenda, reach an agreement, postpone |
+E: The meeting has been postponed until Monday. = Cuộc họp đã hoãn tới thứ Hai.
+R: Mua bán | place an order, issue a refund, in stock, free of charge |
+E: This model is currently out of stock. = Mẫu này hiện đang hết hàng.
+R: Nhân sự | apply for a position, hire, promote, resign, replace |
+E: She was promoted to sales manager. = Cô ấy được thăng chức làm trưởng phòng bán hàng.
+T: Bốn đáp án cùng loại từ thì phải xét nghĩa. Nhìn từ đứng cạnh để chọn cụm hay đi với nhau.
+T: Ghi từ mới cùng một câu công việc thật của bạn.
+G: We would like to ___ an order for fifty chairs. | place / do / take / put | an order | Bốn đáp án đều là động từ: xét nghĩa và cụm từ. ; "Order" đi với "place". ; "Place an order" là đặt hàng.
+Q: The conference has been ___ until next month. | postponed / promoted / attended / replied | Hoãn.
+Q: The item is out of ___. We expect more next week. | stock / store / sale / shelf | "Out of stock" là hết hàng.
+Q: Delivery is free of ___ for orders over fifty dollars. | charge / price / cost / money | "Free of charge" là miễn phí.
+Q: Ten people have applied ___ the position. | for / to / on / at | "Apply for a position".
+Q: The two companies finally ___ an agreement. | reached / arrived / came / went | "Reach an agreement".
+Q: Mr. Kim will ___ Ms. Lee, who is retiring in June. | replace / remove / return / repeat | Thay vị trí.
+Q: Please ___ the attached document and reply by noon. | review / look / view / watch | "Review" là xem lại tài liệu.
+P: The meeting has been postponed until Monday. = Cuộc họp đã hoãn tới thứ Hai.
+P: This model is currently out of stock. = Mẫu này hiện đang hết hàng.
+
+== T09 | newspaper | Part 6: Điền vào đoạn văn | Có câu phải đọc cả đoạn mới chọn được
+S: Some gaps need the whole paragraph, not just one sentence. = Có chỗ trống cần đọc cả đoạn, không chỉ một câu.
+R: Phần này có gì | 4 đoạn, mỗi đoạn 4 chỗ trống, có một chỗ điền cả câu | Nên làm trong khoảng 8 phút.
+R: Câu hỏi thì của động từ | tìm ngày tháng trong đoạn, việc đã xong hay sắp tới |
+R: Câu điền cả câu | câu đúng phải nối ý với câu trước và câu sau |
+T: Để câu điền cả câu lại sau cùng, khi đã hiểu cả đoạn.
+A: To: All staff - Subject: New parking rules | Beginning on March 1, employees (1) ___ to park only in Area B. Area A will be reserved for visitors. (2) ___, anyone who arrives before 7 a.m. may still use Area A until the new signs are put up. Please pick up your new parking (3) ___ at the front desk this week. (4) ___ Thank you for your cooperation.
+G: Chỗ (1): employees ___ to park only in Area B | will be required / were required / require / have required | Beginning on March 1 | Đọc cả thông báo: quy định mới, sắp áp dụng. ; Nhân viên bị yêu cầu: bị động. ; Tương lai bị động: "will be required".
+Q: Chỗ (2): ___, anyone who arrives before 7 a.m. may still use Area A | However / Therefore / For example / Similarly | Ngoại lệ, trái với câu trước.
+Q: Chỗ (3): your new parking ___ | permit / permission / permitting / permitted | "Parking permit" là thẻ đỗ xe, đếm được.
+Q: Chỗ (4): câu nào hợp nhất? | You will need to show your employee card. / The restaurant is on the second floor. / Parking was free last year. / We hope you enjoyed the party. | Nối với câu đi nhận thẻ ở quầy lễ tân.
+A: Dear Ms. Alvarez, | Thank you for your recent order. Unfortunately, the blue sofa you (1) ___ is no longer available. We can offer you the same sofa in gray at a ten percent discount. (2) ___, we can return your payment in full. (3) ___ Please let us know your (4) ___ by June 5.
+Q: Chỗ (1): the blue sofa you ___ | selected / select / will select / are selecting | Đã chọn từ trước.
+Q: Chỗ (2): ___, we can return your payment in full | Alternatively / As a result / Meanwhile / In fact | Đưa ra lựa chọn khác.
+Q: Chỗ (3): câu nào hợp nhất? | We are sorry for the inconvenience. / Your sofa was delivered on Monday. / Gray is a popular color for cars. / Our store has moved. | Thư báo hết hàng, hợp với lời xin lỗi.
+Q: Chỗ (4): let us know your ___ | decision / decide / decisive / decided | Sau "your" cần danh từ.
+P: We are sorry for the inconvenience. = Chúng tôi xin lỗi vì sự bất tiện này.
+
+== T10 | envelope | Part 7: Đoạn đơn | Đọc câu hỏi trước, dò từ cùng nghĩa
+S: Scan for names, numbers and dates. = Hãy dò tên riêng, con số và ngày tháng.
+R: Phần này có gì | 54 câu: đoạn đơn, đoạn đôi, đoạn ba | Dành khoảng 55 phút cho cả phần 7.
+R: Bốn loại câu hỏi | mục đích, chi tiết, suy luận, từ gần nghĩa |
+R: Câu "chèn câu" | tìm this, it, also, however trong câu cần chèn để biết nó nối với câu nào |
+T: Đáp án đúng ít khi chép nguyên văn. Tìm ý được nói bằng từ khác.
+T: Câu nào quá 1 phút thì chọn tạm, đánh dấu, đi tiếp.
+A: Email from Riverside Gym | Dear members, From Monday, July 8, the swimming pool will be closed for ten days while we replace the water filters. All other areas, including the weight room and yoga studio, will stay open as usual. To thank you for your patience, we are giving every member two free guest passes. You can collect them at reception from July 1. If you have paid for swimming lessons during this period, your teacher will contact you to arrange new dates. Sam Ortiz, Manager
+G: What is the purpose of the email? | To announce a temporary closure / To advertise swimming lessons / To introduce a new manager / To raise membership fees | the swimming pool will be closed for ten days | Mục đích thường ở câu đầu. ; "Will be closed for ten days" là đóng cửa tạm thời. ; Đáp án: "announce a temporary closure".
+Q: Why will the pool be closed? | Some equipment is being replaced. / There are too few members. / A teacher is ill. / The building was sold. | "We replace the water filters."
+Q: What can members get from July 1? | Passes for guests / A free swimming lesson / A new membership card / A discount on yoga | "Two free guest passes."
+Q: What is suggested about people who paid for lessons? | Their lessons will be moved to other days. / They will lose their money. / They must call the manager. / They can use the yoga studio for free. | "Arrange new dates."
+A: Text message chain | Rosa (9:12): I'm at the client's office, but I left the product samples on my desk. Tim (9:13): Oh no. When is your meeting? Rosa (9:14): At 10. Could someone bring them over? Tim (9:15): I'm on it. I'll take a taxi. Rosa (9:15): You're a lifesaver!
+Q: What did Rosa forget? | Some samples / Her phone / A report / Her keys | "I left the product samples on my desk."
+Q: At 9:15, what does Tim mean when he says "I'm on it"? | He will bring the items. / He is on the bus. / He is at his desk. / He is busy. | Rosa vừa nhờ mang tới, Tim nhận lời.
+Q: What time does Rosa's meeting start? | 10:00 / 9:12 / 9:15 / 9:30 | "At 10."
+P: Could someone bring them over? = Có ai mang chúng tới giúp được không?
+
+== T11 | bookmark-tabs | Part 7: Đoạn đôi và đoạn ba | Ghép thông tin từ hai nơi
+S: The answer may need two texts, not one. = Câu trả lời có thể cần cả hai đoạn, không chỉ một.
+R: Nhận ra câu ghép | câu hỏi có một chi tiết ở đoạn này nhưng đáp án ở đoạn kia | Hay gặp với bảng giá, lịch trình, tên người.
+R: Ba bước | 1 tìm chi tiết trong đoạn một, 2 lấy nó dò ở đoạn hai, 3 đối chiếu đáp án |
+T: Lướt loại văn bản trước: thư, bảng, quảng cáo. Đừng đọc kỹ hết.
+A: Workshop schedule and an email | LAKESIDE WORKSHOPS: Photo Editing, Monday 6 p.m., $40. Public Speaking, Tuesday 7 p.m., $55. Business Writing, Thursday 6 p.m., $50. Members of the library pay $10 less. ----- From: Nina Holt. Hello, I would like to join a workshop, but I work until 6:30 every evening. I have been a library member for three years. Can I pay on the first day? Thank you, Nina
+G: Which workshop can Nina attend? | Public Speaking / Photo Editing / Business Writing / All of them | I work until 6:30 ... Tuesday 7 p.m. | Đoạn hai: Nina làm tới 6 giờ rưỡi mỗi tối. ; Đoạn một: chỉ có một lớp bắt đầu sau giờ đó. ; Đó là "Public Speaking", 7 giờ.
+Q: How much will Nina pay? | $45 / $55 / $40 / $50 | Lớp $55, là hội viên thư viện nên bớt $10.
+Q: What does Nina ask about? | When she can pay / Where the library is / Who the teacher is / How to become a member | "Can I pay on the first day?"
+A: Advertisement, review and reply | FRESHBOX: Healthy lunches delivered to your office! Orders placed before 9 a.m. arrive by noon. ----- Review by D. Moss: I ordered at 8:30, but my lunch came at 1:15. The food was good, though the salad was a little small. ----- Reply from FreshBox: Dear D. Moss, we are sorry. One of our drivers was ill that day. We have added a free lunch to your account.
+Q: What promise did FreshBox not keep? | Delivery by noon / Low prices / Large salads / Free drinks | Đặt trước 9 giờ thì giao trước 12 giờ, nhưng 1 giờ 15 mới tới.
+Q: Why was the order late? | A driver was sick. / The office was closed. / The order was too big. / The address was wrong. | "One of our drivers was ill that day."
+Q: What did D. Moss receive from FreshBox? | A free meal / A bigger salad / A refund in cash / A new driver | "We have added a free lunch to your account."
+P: Can I pay on the first day? = Mình trả tiền vào ngày đầu được không?
+
+#S 3 | TOEIC Nói và Viết | Hai bài thi riêng, luyện theo khung
+== T12 | studio-microphone | Nói: Đọc to và tả ảnh | Ngắt cụm, nhấn từ mang nghĩa, tả từ rộng tới hẹp
+S: Welcome to the Sunrise Hotel, where comfort meets nature. = Chào mừng tới khách sạn Sunrise, nơi tiện nghi gặp thiên nhiên.
+R: Đọc to | ngắt theo dấu câu, lên giọng khi liệt kê, xuống giọng ở từ cuối |
+E: We offer free parking, a swimming pool, and breakfast every morning. = Chúng tôi có chỗ đỗ xe miễn phí, hồ bơi và bữa sáng mỗi ngày.
+R: Khung tả ảnh | This is a picture of ..., In the middle ..., Next to ..., It looks like ... |
+E: This is a picture of a busy kitchen. In the middle, a woman is cooking. = Đây là ảnh một căn bếp bận rộn. Ở giữa, một người phụ nữ đang nấu ăn.
+T: Đọc to: dùng thời gian chuẩn bị để đọc thầm tên riêng và số.
+T: Tả ảnh: nói câu ngắn và đúng, không cần từ khó. Hết ý thì nói cảm nhận của bạn.
+P: Welcome to the Sunrise Hotel, where comfort meets nature. = Chào mừng tới khách sạn Sunrise, nơi tiện nghi gặp thiên nhiên.
+P: We offer free parking, a swimming pool, and breakfast every morning. = Chúng tôi có chỗ đỗ xe miễn phí, hồ bơi và bữa sáng mỗi ngày.
+P: Tonight's flight to Tokyo will board at gate twelve in fifteen minutes. = Chuyến bay tối nay đi Tokyo sẽ lên máy bay ở cửa mười hai sau mười lăm phút nữa.
+P: In the middle, a woman is cooking. = Ở giữa, một người phụ nữ đang nấu ăn.
+K: Describe the picture. | 20 | 40 | This is a picture of a park. In the middle, a man is riding a bicycle. He is wearing casual clothes. Behind him, there is a tall green tree. The weather looks nice. I think he is enjoying his weekend. | person-biking deciduous-tree
+K: Describe the picture. | 20 | 40 | This is a picture of a kitchen. A woman is cooking something in a big pot. She is wearing a white hat, so I think she is a chef. The food looks hot and fresh. It looks like she works in a restaurant. | woman-cook pot-of-food
+
+== T13 | speech-balloon | Nói: Trả lời câu hỏi và nêu ý kiến | Trả lời thẳng, thêm lý do, thêm ví dụ
+S: I agree, because it saves time. For example, I can work from home. = Mình đồng ý, vì nó tiết kiệm thời gian. Ví dụ, mình có thể làm việc ở nhà.
+R: Khung ba bước | trả lời, because ..., For example ... |
+E: I usually eat out twice a week, because I finish work late. = Mình thường ăn ngoài hai lần một tuần, vì mình tan làm muộn.
+R: Khung nêu ý kiến 60 giây | ý kiến, lý do 1, ví dụ, lý do 2, kết |
+E: There are two reasons why I think so. = Có hai lý do khiến mình nghĩ vậy.
+T: Dùng lại từ của câu hỏi trong câu đầu để có thời gian nghĩ.
+T: Bí ý thì nói: That's an interesting question. Let me think.
+K: How often do you eat out, and who do you go with? | 3 | 15 | I usually eat out twice a week, because I finish work late. I often go with two friends from my office.
+K: What kind of restaurant do you like best, and why? | 3 | 30 | I like small family restaurants best, because the food tastes homemade. For example, there is a noodle place near my house. The owner knows my name, and the soup is always hot and fresh.
+K: Do you agree that it is better to work in a team than alone? | 30 | 60 | I agree that it is better to work in a team. There are two reasons why I think so. First, people in a team have different skills. For example, my friend is good at design, and I am good at writing, so our work is better together. Second, a team can help you when you have a problem. Of course, working alone is quieter. But for these reasons, I prefer a team.
+P: There are two reasons why I think so. = Có hai lý do khiến mình nghĩ vậy.
+P: That's an interesting question. Let me think. = Câu hỏi hay đấy. Để mình nghĩ một chút.
+
+== T14 | writing-hand | Viết: Câu theo ảnh, email và bài luận | Đủ ý, đúng câu, rõ khung
+S: I am writing in response to your email. = Tôi viết thư này để trả lời email của anh chị.
+R: Câu theo ảnh | dùng đủ hai từ cho sẵn, một câu, đúng ngữ pháp |
+E: The man is riding a bicycle because the weather is nice. = Người đàn ông đang đi xe đạp vì thời tiết đẹp.
+R: Khung email trả lời | chào, lý do viết, trả lời từng yêu cầu, lời kết |
+E: Please let me know if you have any questions. = Nếu có câu hỏi, xin hãy cho tôi biết.
+R: Khung bài luận | mở: ý kiến. thân: hai lý do có ví dụ. kết: nhắc lại ý kiến |
+T: Đếm số yêu cầu trong đề email. Đề đòi hai câu hỏi và một gợi ý thì phải viết đủ ba.
+T: Dành 3 phút cuối soát động từ, số nhiều và dấu câu.
+G: Câu nào mở đầu email trả lời khách hàng hợp nhất? | Thank you for contacting us about your order. / Hey, what's up? / I want money. / Goodbye and thanks. | trả lời khách hàng | Email công việc cần lịch sự. ; Câu mở nên cảm ơn và nhắc lý do viết. ; Chọn "Thank you for contacting us about your order."
+Q: Câu nào dùng đúng cả hai từ "woman" và "because"? | The woman is smiling because she won. / The woman because smiling. / Because the woman smiling. / Woman is because happy she. | Câu đủ chủ ngữ và động từ ở cả hai vế.
+Q: Câu nào kết email lịch sự nhất? | I look forward to hearing from you. / Answer me now. / That's all. / Bye bye. | Lời kết chuẩn trong email công việc.
+W: Trả lời email: A customer says the shoes they ordered are too small. Explain how to exchange them, and ask one question. | Dear Ms. Reed, Thank you for contacting us about your order. I am sorry that the shoes do not fit. You can exchange them free of charge within thirty days. Please put the shoes back in the box and take them to any of our stores. Could you tell me which size you would like? I will make sure that we have it in stock. Please let me know if you have any other questions. Best regards, Linh
+W: Viết khoảng 150 từ: Some people like to have the same job all their life. Others like to change jobs. Which do you prefer? | I prefer to change jobs a few times in my life. First, a new job teaches you new skills. For example, my cousin worked in a hotel for three years and learned to talk to guests. Then she moved to a travel company, where she learned to plan tours. Now she can do both. Second, changing jobs helps you find what you really like. When we are young, we do not always know what suits us. Of course, staying in one company has advantages. You know your coworkers well, and you may be promoted. However, if you stop learning, the work can become boring. For these reasons, I think it is better to try different jobs, especially at the beginning of a career.
+P: Please let me know if you have any questions. = Nếu có câu hỏi, xin hãy cho tôi biết.
+P: I look forward to hearing from you. = Tôi mong nhận được hồi âm.

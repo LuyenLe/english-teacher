@@ -17,8 +17,8 @@ ask: Ra cổng số mấy? | 12 | 20 | 2
 gap: Are you [checking|chasing|choosing] any bags?
 gap: It's delayed by [thirty|thirteen|three] minutes.
 gap: You're at [gate|date|great] twelve.
-link: Got it. Thanks. ~ Got it. Thanks. ~ Got it nối liền, âm t ở giữa đọc nhẹ như d.
-link: Where are you flying today? ~ Where're you flying today? ~ Where are dính lại thành một tiếng.
+link: Got it. Thanks. ~ Got it. Thanks. ~ Cụm {got it} nối liền, âm t ở giữa đọc nhẹ như d.
+link: Where are you flying today? ~ Where're you flying today? ~ Cụm {where are} dính lại thành một tiếng.
 1 Chỗ nào: a window seat = ghế cạnh cửa sổ [] ; an aisle seat = ghế cạnh lối đi [] ; a seat near the front = ghế gần phía trước []
 2 Vì sao: I like the view = tôi thích ngắm cảnh [] ; My flight is long = chuyến bay của tôi dài [] ; I'm in a hurry = tôi đang vội []
 p: Can I have {1}? {2}. = Cho tôi {1} được không? {2}.
@@ -43,8 +43,8 @@ ask: Người này ở đâu? | Căn hộ của chị gái | Khách sạn | Nhà
 gap: What's the [purpose|purple|person] of your visit?
 gap: How [long|far|old] are you staying?
 gap: I fly home on the [twentieth|twelfth|tenth].
-link: What's the purpose of your visit? ~ What's the purpose of your visit? ~ Of đọc rất nhẹ, purpose of nghe như một từ.
-link: Here you are. ~ Here ya are. ~ You đọc lướt, nghe như ya.
+link: What's the purpose of your visit? ~ What's the purpose of your visit? ~ Từ {of} đọc rất nhẹ, {purpose of} nghe như một từ.
+link: Here you are. ~ Here ya are. ~ Từ {you} đọc lướt, nghe như [ya].
 1 Vì sao tới: on vacation = đi nghỉ [] ; on business = đi công tác [] ; to visit family = để thăm gia đình []
 2 Bao lâu: for a week = trong một tuần [] ; for ten days = trong mười ngày [] ; until Friday = đến thứ sáu []
 p: I'm here {1} {2}. = Tôi tới đây {1} {2}.
@@ -69,8 +69,8 @@ ask: Mật khẩu mạng ở đâu? | Trên thẻ phòng | Trên tường | Hỏ
 gap: I have a reservation for two [nights|lights|knives].
 gap: Is breakfast [included|excluded|in clothes]?
 gap: Breakfast is from [seven|eleven|six] to ten.
-link: What name is it under? ~ What name is it under? ~ Name is it under nối một mạch: nay-mi-zi-dunder.
-link: Enjoy your stay! ~ Enjoy yer stay! ~ Your đọc nhẹ, nghe như yer.
+link: What name is it under? ~ What name is it under? ~ Cụm {name is it under} nối một mạch, nghe như [nay-mi-zi-dunder].
+link: Enjoy your stay! ~ Enjoy yer stay! ~ Từ {your} đọc nhẹ, nghe như [yer].
 1 Đặt gì: a room = một phòng [] ; a double room = một phòng đôi [] ; a table = một bàn []
 2 Cho ai: for two nights = cho hai đêm [] ; for tonight = cho tối nay [] ; for this weekend = cho cuối tuần này []
 p: I'd like to book {1} {2}. = Tôi muốn đặt {1} {2}.
@@ -95,8 +95,8 @@ ask: I'm good ở cuối nghĩa là gì? | Tôi đủ rồi, không cần thêm 
 gap: It comes with [rice|rise|ice].
 gap: I'll have the [salmon|salad|sandwich], and a glass of water.
 gap: Anything to [start|stop|store]?
-link: What do you recommend? ~ Whaddaya recommend? ~ What do you dính lại thành một cụm ngắn.
-link: a glass of water ~ a glass of water ~ Glass of nối liền. Âm t trong water đọc nhẹ như d.
+link: What do you recommend? ~ Whaddaya recommend? ~ Cụm {What do you} dính lại thành một cụm ngắn.
+link: a glass of water ~ a glass of water ~ Cụm {glass of} nối liền. Âm t trong {water} đọc nhẹ như d.
 1 Món chính: the salmon = cá hồi [] ; the chicken soup = súp gà [] ; the beef noodles = mì bò []
 2 Thêm bớt: with no onions = không hành [] ; with extra vegetables = thêm rau [] ; and a glass of water = và một ly nước []
 p: I'll have {1} {2}, please. = Cho tôi {1} {2}.
@@ -121,8 +121,8 @@ ask: Phòng còn trống ở tầng mấy? | Tầng 4 | Tầng 5 | Tầng 14
 gap: The air conditioner isn't [working|walking|waking].
 gap: I'll [send|spend|sell] someone up right away.
 gap: We have a room on the [fourth|fourteenth|first] floor.
-link: What's going on? ~ What's goin' on? ~ Going on nói nhanh thành goin' on.
-link: Could I change rooms? ~ Could I change rooms? ~ Could I nối liền, nghe như cu-dai.
+link: What's going on? ~ What's goin' on? ~ Cụm {going on} nói nhanh thành [goin' on].
+link: Could I change rooms? ~ Could I change rooms? ~ Cụm {could I} nối liền, nghe như [cu-dai].
 1 Món gì: The shower = Vòi sen [] ; The TV = Ti vi [] ; The door lock = Khóa cửa []
 2 Bị sao: isn't working = không hoạt động [] ; is broken = bị hỏng [] ; is making a strange noise = kêu tiếng lạ []
 p: {1} {2}. Could you send someone up? = {1} {2}. Chị cho người lên được không?
@@ -148,8 +148,8 @@ ask: Bác sĩ dặn làm gì? | Uống nước ấm và nghỉ | Tập thể d�
 gap: I have a sore [throat|threat|coat] and a bad cough.
 gap: I had a [fever|favor|flavor] last night, too.
 gap: No, it's just a [cold|code|call].
-link: Let me take a look. ~ Lemme take a look. ~ Let me thành lemme. Take a nối thành tay-ka.
-link: When did it start? ~ When'd it start? ~ Did đọc rất ngắn, dính vào when.
+link: Let me take a look. ~ Lemme take a look. ~ Cụm {let me} thành {lemme}. Cụm {take a} nối liền thành [tay-ka].
+link: When did it start? ~ When'd it start? ~ Từ {did} đọc rất ngắn, dính vào {when}.
 1 Bị gì: a headache = đau đầu [] ; a fever = sốt [] ; a stomachache = đau bụng [] ; a bad cough = ho nhiều []
 2 Từ khi nào: for two days = hai ngày nay [] ; since last night = từ tối qua [] ; since Monday = từ thứ hai []
 p: I've had {1} {2}. = Tôi bị {1} {2}.
@@ -174,8 +174,8 @@ ask: Vì sao không nên lái xe? | Thuốc gây buồn ngủ | Trời tối | �
 gap: Take one after [dinner|Denver|lunch].
 gap: If you don't feel [better|bitter|bigger], see a doctor.
 gap: It may make you [sleepy|slippery|sloppy], so don't drive.
-link: If you don't feel better ~ If you don't feel better ~ Better kiểu Mỹ: âm t ở giữa đọc nhẹ như d.
-link: Is there anything I should know? ~ Is there anything I should know? ~ Is there nói lướt. Trọng âm ở anything và know.
+link: If you don't feel better ~ If you don't feel better ~ Từ {better} kiểu Mỹ: âm t ở giữa đọc nhẹ như d.
+link: Is there anything I should know? ~ Is there anything I should know? ~ Cụm {is there} nói lướt. Trọng âm ở {anything} và {know}.
 1 Tần suất: How often = Mấy lần một ngày [] ; How long = Trong bao lâu [] ; When = Khi nào []
 2 Làm gì: take this medicine = uống thuốc này [] ; use this cream = bôi kem này []
 p: {1} should I {2}? = {1} tôi nên {2}?
@@ -200,8 +200,8 @@ ask: Được nuôi con gì? | Mèo | Chó | Không con nào
 gap: It's twelve [hundred|hundreds|hunting] a month.
 gap: Water is [included|excluded|concluded], but not electricity.
 gap: Can I think about it and call you [tomorrow|tonight|today]?
-link: Come on in. ~ C'mon in. ~ Come on in nối một mạch, nghe như c'mon in.
-link: Can I think about it? ~ C'n I think about it? ~ About it nối liền, nghe như a-bou-dit.
+link: Come on in. ~ C'mon in. ~ Cụm {come on in} nối một mạch, nghe như [c'mon in].
+link: Can I think about it? ~ C'n I think about it? ~ Cụm {about it} nối liền, nghe như [a-bou-dit].
 1 Hỏi gì: How much is = Bao nhiêu tiền [] ; When can I see = Khi nào tôi xem được [] ; Can I see a photo of = Cho tôi xem ảnh []
 2 Cái gì: the apartment = căn hộ [] ; the bigger room = phòng lớn hơn [] ; the parking space = chỗ đậu xe []
 p: {1} {2}? = {1} {2}?
@@ -226,8 +226,8 @@ ask: Vì sao không đến lúc 2 giờ? | Có cuộc họp | Phải đón con |
 gap: Does Friday at two [work|walk|worth] for you?
 gap: Do you have anything [later|letter|lighter]?
 gap: Please come ten minutes [early|earlier|nearly].
-link: I'd like to make an appointment. ~ I'd like ta make an appointment. ~ Make an appointment nối liền, nghe như may-ka-nappointment.
-link: How can I help? ~ How c'n I help? ~ Can đọc lướt, nhấn ở help.
+link: I'd like to make an appointment. ~ I'd like ta make an appointment. ~ Cụm {make an appointment} nối liền, nghe như [may-ka-nappointment].
+link: How can I help? ~ How c'n I help? ~ Từ {can} đọc lướt, nhấn ở {help}.
 1 Hành động: make = đặt [] ; change = đổi [] ; cancel = hủy []
 2 Lịch gì: my appointment = lịch hẹn của tôi [] ; a dentist appointment = lịch khám răng []
 3 Ngày nào: for Friday = vào thứ sáu [] ; for next week = cho tuần sau []
@@ -253,8 +253,8 @@ ask: Gặp nhau ở đâu? | Công viên cạnh sông | Nhà Sara | Quán cà ph
 gap: Around [eleven|seven|a level], at the park by the river.
 gap: Maybe some [fruit|food|flute]?
 gap: David is [bringing|buying|bridging] sandwiches.
-link: Do you want to come? ~ D'you wanna come? ~ Want to nói nhanh thành wanna.
-link: What should I bring? ~ What should I bring? ~ Should I nối liền, nghe như shu-dai.
+link: Do you want to come? ~ D'you wanna come? ~ Cụm {want to} nói nhanh thành {wanna}.
+link: What should I bring? ~ What should I bring? ~ Cụm {should I} nối liền, nghe như [shu-dai].
 1 Lời mời: go for a walk = đi dạo [] ; see a movie = xem phim [] ; get some coffee = đi uống cà phê []
 2 Khi nào: tonight = tối nay [] ; this weekend = cuối tuần này [] ; after work = sau giờ làm []
 p: Do you want to {1} {2}? = Bạn có muốn {1} {2} không?

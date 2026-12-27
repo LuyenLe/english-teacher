@@ -44,7 +44,7 @@ def make(models, cache, part, kinds):
     clips = json.load(open(ROOT + "/data/clips.json")); first = {}
     for c in ["common"] + (ORDER if ROOT == LEARN else [c for c in clips if c != "common"]):
         for k in clips.get(c, []): first.setdefault(k, c)
-    lv = {c: int(s["st"][1]) for c, s in ((x["id"], x) for x in json.load(open(ROOT + "/data/course.json"))["les"])}
+    lv = {c: int(s["st"][1]) for c, s in ((x["id"], x) for x in json.load(open(ROOT + "/data/course.json"))["les"])} | {t["id"]: 5 for t in json.load(open(ROOT + "/data/course.json")).get("tests", [])}
     SAY = json.load(open(ROOT + "/data/say.json"))
     i, n = map(int, part.split("/"))
     todo = [k for j, k in enumerate([k for k in first if k[0] in kinds]) if j % n == i - 1 and not os.path.exists(f"{cache}/{h(k)}.json")]
@@ -76,16 +76,16 @@ def make(models, cache, part, kinds):
         return best
     def en_make(text, who, lev, f=1):
         vo, sp, pi = V[who]; t = re.sub(r"[\"“”_]", "", text).replace("“", ""); t = re.sub(r"\b(THAT|IS|ME|KING|AND|FRIEND|COPS)\b", lambda m: m[0].lower(), t)
-        base = ((.92, .92, .94, .96, .97, .98, 1) if ROOT.endswith("adults") else (.8, .8, .84, .88, .92, .95, .97, .97))[min(lev, 6 if ROOT.endswith("adults") else 7)] * sp / pi; x = kok("".join(FAST[q.lower()][0] if q.lower() in FAST else re.match(r"\s*", q)[0] + K.tokenizer.phonemize(q.strip(), "en-us") + re.search(r"\s*$", q)[0] if q.strip() else q for q in FRE.split(t)), vo, base * f, True) if ROOT.endswith("adults") and FRE.search(t) else kok(t, vo, base * f); on = np.where(np.abs(x) > .01)[0]
+        base = ((.92, .92, .94, .96, .97, .98, 1) if ROOT.endswith(("adults", "school", "cert")) else (.8, .8, .84, .88, .92, .95, .97, .97))[min(lev, 6 if ROOT.endswith(("adults", "school", "cert")) else 7)] * sp / pi; x = kok("".join(FAST[q.lower()][0] if q.lower() in FAST else re.match(r"\s*", q)[0] + K.tokenizer.phonemize(q.strip(), "en-us") + re.search(r"\s*$", q)[0] if q.strip() else q for q in FRE.split(t)), vo, base * f, True) if ROOT.endswith(("adults", "school", "cert")) and FRE.search(t) else kok(t, vo, base * f); on = np.where(np.abs(x) > .01)[0]
         return x[max(0, on[0] - 400):on[-1] + 900] if len(on) else x
     def en(text, who, lev, x=None, ws=None):
-        vo, sp, pi = V[who]; ref = norm(full(re.sub(r"[\"“”_]", "", text)) if ROOT.endswith("adults") else re.sub(r"[\"“”_]", "", text)); best = None
+        vo, sp, pi = V[who]; ref = norm(full(re.sub(r"[\"“”_]", "", text)) if ROOT.endswith(("adults", "school", "cert")) else re.sub(r"[\"“”_]", "", text)); best = None
         for f in (.97, .86):
             if ws is not None: best = (distance([NUM.get(q, q) for q in ref], [NUM.get(q, q) for w in ws for q in norm(w.word)]), x, ws, " ".join(w.word for w in ws)); break
             x = en_make(text, who, lev, f)
             seg, _ = wm.transcribe(f16(np.concatenate([pad, x, pad])), language="en", beam_size=2, word_timestamps=True, condition_on_previous_text=False)
             ws = [w for s in seg for w in s.words]; got = [NUM.get(q, q) for w in ws for q in norm(w.word)]
-            if ROOT.endswith("adults"): got = norm(full(" ".join(got)))
+            if ROOT.endswith(("adults", "school", "cert")): got = norm(full(" ".join(got)))
             d = 0 if "".join(ref) == "".join(got) else distance([NUM.get(q, q) for q in ref], got)
             if best is None or d < best[0]: best = (d, x, ws, " ".join(got))
             if d == 0: break
@@ -206,10 +206,10 @@ def make(models, cache, part, kinds):
                             if u - v2 > 1.5: best = (0, x, f"{g}, so với {r}: {u:.1f} và {v2:.1f}", vo); break
                 if best[0] <= lim: np.save(f"{cache}/{h(k)}.npy", best[1].astype(np.float16)); json.dump({"k": k, "ok": True, "heard": f"{best[2]} ({best[3]})"}, open(f"{cache}/{h(k)}.json", "w"), ensure_ascii=False)
             elif kind == "s":
-                who, t = body.split(":", 1); ref = [NUM.get(q, q) for q in norm(full(t) if ROOT.endswith("adults") else t)]; calm = t.replace("!", ".").replace("...", "."); vo0, sp0, pi0 = V[who]; keep = V[who]
+                who, t = body.split(":", 1); ref = [NUM.get(q, q) for q in norm(full(t) if ROOT.endswith(("adults", "school", "cert")) else t)]; calm = t.replace("!", ".").replace("...", "."); vo0, sp0, pi0 = V[who]; keep = V[who]
                 for txt, vo, f in ((t, vo0, 1), (calm, vo0, 1), (calm, vo0, .9), (calm, vo0, 1.1), (t, "af_heart", 1), (calm, "af_heart", .95), (calm, "am_michael", 1), (calm, "af_nova", 1), (calm, "am_puck", .95)):
                     V[who] = (vo, sp0, pi0); x = en_make(txt, who, lv.get(first[k], 0), f); seg, _ = wm.transcribe(f16(np.concatenate([pad, x, pad])), language="en", beam_size=3, word_timestamps=True, condition_on_previous_text=False, initial_prompt=names); ws = [w for q in seg for w in q.words]; got = [NUM.get(q, q) for w in ws for q in norm(w.word)]
-                    if ROOT.endswith("adults"): got = norm(full(" ".join(got)))
+                    if ROOT.endswith(("adults", "school", "cert")): got = norm(full(" ".join(got)))
                     d = 0 if "".join(ref) == "".join(got) or got[:len(ref)] == ref and len(got) == len(ref) + 1 else distance(ref, got); ws = ws[:len(ref)] if d == 0 and len(got) == len(ref) + 1 else ws
                     if best is None or d < best[0]: best = (d, x, ws, V[who])
                     if d == 0: break

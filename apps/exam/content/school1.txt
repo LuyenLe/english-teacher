@@ -1,0 +1,259 @@
+# NHÁP. S câu mở đầu, R quy tắc, E ví dụ, T mẹo, G câu làm mẫu, Q trắc nghiệm (đáp án đúng đứng đầu), F tự viết, P câu luyện nói
+#S 1 | Các thì | Chọn đúng thì nhờ dấu hiệu thời gian
+== G01 | calendar | Hiện tại đơn và hiện tại tiếp diễn | Phân biệt thói quen với việc đang diễn ra
+S: I usually walk to school, but today I'm taking the bus. = Mình thường đi bộ tới trường, nhưng hôm nay mình đi xe buýt.
+R: Thói quen, sự thật | S + V(s/es) | Việc lặp lại hoặc luôn đúng. Chủ ngữ he, she, it thì động từ thêm s hoặc es.
+E: She plays the piano every evening. = Tối nào bạn ấy cũng chơi đàn.
+E: Water boils at one hundred degrees. = Nước sôi ở một trăm độ.
+R: Đang diễn ra | S + am/is/are + V-ing | Việc đang xảy ra lúc nói, hoặc tạm thời trong giai đoạn này.
+E: Be quiet! The baby is sleeping. = Trật tự nào! Em bé đang ngủ.
+E: I'm reading a great book this week. = Tuần này mình đang đọc một cuốn sách rất hay.
+T: Thấy always, usually, every day thì nghĩ tới hiện tại đơn. Thấy now, at the moment, Look!, Listen! thì nghĩ tới tiếp diễn.
+T: Know, like, want, believe, need không chia tiếp diễn: I know, không nói I'm knowing.
+G: Listen! Someone ___ at the door. | is knocking / knocks / knock / knocked | Listen! | "Listen!" báo việc đang xảy ra ngay lúc này. ; Vậy cần am, is, are cộng V-ing. ; "Someone" là số ít nên chọn "is knocking".
+Q: My father ___ coffee every morning. | drinks / is drinking / drink / drank | "Every morning" là thói quen, chủ ngữ số ít nên thêm s.
+Q: Look! The children ___ in the rain. | are playing / play / plays / played | "Look!" báo việc đang diễn ra.
+Q: I ___ what you mean. | understand / am understanding / understands / understanding | "Understand" chỉ trạng thái, không chia tiếp diễn.
+Q: The train to Hue ___ at 7 a.m. every day. | leaves / is leaving / leave / left | Lịch trình cố định dùng hiện tại đơn.
+Q: She ___ with her aunt this month while her house is being repaired. | is staying / stays / stay / stayed | "This month" cho biết việc tạm thời.
+Q: ___ your brother often ___ late? | Does ... get up / Is ... getting up / Do ... gets up / Does ... gets up | Hỏi thói quen với chủ ngữ số ít: Does + S + V nguyên mẫu.
+F: He (not / like) ___ spicy food. → doesn't like / does not like | Phủ định hiện tại đơn với "he": doesn't + V nguyên mẫu.
+F: Please turn down the music. I (study) ___ for my exam. → am studying / 'm studying | Việc đang diễn ra lúc nói.
+P: I usually walk to school. = Mình thường đi bộ tới trường.
+P: The baby is sleeping now. = Em bé đang ngủ.
+
+== G02 | clapper-board | Quá khứ đơn và quá khứ tiếp diễn | Kể chuyện đã xảy ra và việc đang dở lúc đó
+S: I was having dinner when the lights went out. = Mình đang ăn tối thì mất điện.
+R: Việc đã xong | S + V2/ed | Xảy ra và kết thúc trong quá khứ, có thời điểm rõ.
+E: We visited Da Lat last summer. = Hè năm ngoái nhà mình đi Đà Lạt.
+R: Việc đang diễn ra trong quá khứ | S + was/were + V-ing | Việc đang dở tại một thời điểm, hoặc làm nền cho việc khác chen vào.
+E: At eight last night, I was doing my homework. = Tám giờ tối qua, mình đang làm bài tập.
+E: While she was cooking, the phone rang. = Khi cô ấy đang nấu ăn thì điện thoại reo.
+T: When thường đi với việc ngắn (quá khứ đơn). While thường đi với việc dài (quá khứ tiếp diễn).
+T: Sau did, didn't, động từ trở về nguyên mẫu: didn't go, không phải didn't went.
+G: While we ___ football, it started to rain. | were playing / played / are playing / play | While ... started | "Started" là việc ngắn chen vào ở quá khứ. ; "While" mở ra việc dài đang dở. ; Chủ ngữ "we" nên dùng "were playing".
+Q: They ___ to Hoi An two years ago. | moved / were moving / have moved / move | "Two years ago" là mốc đã xong, dùng quá khứ đơn.
+Q: I ___ a shower when you called me. | was taking / took / am taking / take | Việc đang dở thì có cuộc gọi chen vào.
+Q: What ___ at 9 p.m. yesterday? | were you doing / did you do / do you do / are you doing | Hỏi việc đang diễn ra tại một giờ cụ thể trong quá khứ.
+Q: She didn't ___ her keys on the table. | leave / left / leaving / leaves | Sau "didn't" là động từ nguyên mẫu.
+Q: He opened the door, ___ in and sat down. | walked / was walking / walks / walking | Chuỗi hành động nối tiếp trong quá khứ dùng quá khứ đơn.
+Q: While my mother was cooking, my father ___ the table. | was setting / sets / has set / is setting | Hai việc cùng kéo dài song song trong quá khứ.
+F: The sun (shine) ___ when I got up this morning. → was shining | Cảnh nền trong quá khứ dùng tiếp diễn.
+F: Where (you / buy) ___ this lovely bag last week? → did you buy | "Last week" nên hỏi bằng did.
+P: I was having dinner when the lights went out. = Mình đang ăn tối thì mất điện.
+P: We visited Da Lat last summer. = Hè năm ngoái nhà mình đi Đà Lạt.
+
+== G03 | hourglass-not-done | Hiện tại hoàn thành | Nối quá khứ với hiện tại, không nhầm với quá khứ đơn
+S: I've lost my key. I can't open the door. = Mình làm mất chìa khóa rồi. Mình không mở cửa được.
+R: Kết quả hoặc trải nghiệm | S + have/has + V3 | Việc đã xảy ra, không nói rõ lúc nào, còn liên quan tới bây giờ.
+E: She has visited Japan twice. = Cô ấy đã tới Nhật hai lần.
+E: We have just finished dinner. = Nhà mình vừa ăn tối xong.
+R: Kéo dài tới nay | have/has + V3 + for/since | For đi với khoảng thời gian. Since đi với mốc bắt đầu.
+E: I have lived here for ten years. = Mình sống ở đây được mười năm.
+E: He has worked there since 2020. = Anh ấy làm ở đó từ năm 2020.
+T: Có yesterday, last, ago, in 2019 thì dùng quá khứ đơn. Có just, already, yet, ever, never, so far thì nghĩ tới hoàn thành.
+T: This is the first time đi với hiện tại hoàn thành: This is the first time I have eaten sushi.
+G: I ___ him since we were in grade six. | have known / knew / know / am knowing | since we were in grade six | "Since" cộng mốc bắt đầu, việc kéo dài tới nay. ; Vậy dùng have cộng V3. ; V3 của "know" là "known".
+Q: We ___ each other for five years. | have known / know / knew / are knowing | "For five years" và vẫn còn đúng tới nay.
+Q: She ___ her homework an hour ago. | finished / has finished / finishes / have finished | "An hour ago" là mốc đã qua, dùng quá khứ đơn.
+Q: Have you ever ___ a horse? | ridden / rode / ride / riding | Hoàn thành cần V3: ride, rode, ridden.
+Q: He hasn't called me ___. | yet / already / just / since | "Yet" đứng cuối câu phủ định.
+Q: This is the first time I ___ on a plane. | have been / was / am / had been | Cấu trúc "This is the first time" + hiện tại hoàn thành.
+Q: My parents ___ married since 2005. | have been / were / are / had been | "Since 2005" kéo dài tới nay.
+F: I last saw him two years ago. → I haven't seen him ___ two years. → for | "Two years" là khoảng thời gian nên dùng for.
+F: She started learning English in 2018. → She (learn) ___ English since 2018. → has learned / has learnt / has been learning | Việc bắt đầu từ 2018 và còn tiếp.
+P: I have lived here for ten years. = Mình sống ở đây được mười năm.
+P: She has visited Japan twice. = Cô ấy đã tới Nhật hai lần.
+
+== G04 | crystal-ball | Nói về tương lai | Chọn will, be going to hay hiện tại tiếp diễn
+S: Look at those clouds! It's going to rain. = Nhìn mây kìa! Trời sắp mưa rồi.
+R: Quyết định ngay lúc nói, dự đoán, lời hứa | S + will + V | Vừa nghĩ ra, hoặc nghĩ rằng sẽ như vậy.
+E: The phone is ringing. I'll answer it. = Điện thoại reo kìa. Để mình nghe.
+R: Dự định từ trước, có dấu hiệu rõ | S + be going to + V | Đã tính trước, hoặc nhìn thấy dấu hiệu.
+E: I'm going to study medicine. = Mình định học ngành y.
+R: Lịch hẹn đã chốt | S + am/is/are + V-ing | Đã hẹn giờ, hẹn người.
+E: We're meeting Lan at six tonight. = Tối nay sáu giờ bọn mình gặp Lan.
+T: Sau when, before, after, until, as soon as nói về tương lai thì dùng hiện tại, không dùng will: I'll call you when I arrive.
+G: I'll text you as soon as I ___ home. | get / will get / got / am getting | as soon as | Mệnh đề chính có "will" nên đây là chuyện tương lai. ; Sau "as soon as" không dùng "will". ; Dùng hiện tại đơn: "get".
+Q: "I'm thirsty." - "I ___ you some water." | will get / am going to get / get / got | Quyết định ngay khi nghe bạn nói.
+Q: Look out! That vase ___! | is going to fall / will fall / falls / fell | Có dấu hiệu trước mắt.
+Q: She won't leave until her mother ___ back. | comes / will come / came / is coming | Sau "until" dùng hiện tại đơn cho tương lai.
+Q: I think Vietnam ___ the match tonight. | will win / wins / is winning / won | Dự đoán theo ý kiến với "I think".
+Q: We ___ to Nha Trang next Friday. The tickets are booked. | are flying / fly / flew / have flown | Kế hoạch đã chốt vé.
+Q: By this time next year, I ___ university. | will have finished / will finish / finish / finished | "By this time next year" là mốc trước đó việc đã xong: tương lai hoàn thành.
+F: At eight tomorrow evening, we (watch) ___ the final. → will be watching / 'll be watching | Đang diễn ra tại một giờ trong tương lai: will be + V-ing.
+F: He has bought a tent. He (go) ___ camping this weekend. → is going to go / 's going to go / is going / 's going | Đã chuẩn bị trước.
+P: I'll call you when I arrive. = Mình sẽ gọi khi mình tới nơi.
+P: It's going to rain. = Trời sắp mưa rồi.
+
+== G05 | footprints | Quá khứ hoàn thành | Nói rõ việc nào xảy ra trước
+S: When I got to the station, the train had left. = Khi mình tới ga thì tàu đã chạy mất rồi.
+R: Việc xảy ra trước trong hai việc quá khứ | S + had + V3 | Việc xong trước dùng had cộng V3, việc sau dùng quá khứ đơn.
+E: She had locked the door before she went out. = Cô ấy đã khóa cửa trước khi ra ngoài.
+E: After he had done his homework, he played chess. = Làm xong bài tập, cậu ấy chơi cờ.
+T: Before + việc sau, After + việc trước. By the time + quá khứ đơn, vế kia thường là had + V3.
+T: Nếu câu chỉ kể các việc nối tiếp nhau theo thứ tự thì quá khứ đơn là đủ.
+G: By the time the police arrived, the thief ___. | had escaped / escaped / has escaped / escapes | By the time ... arrived | Có hai việc quá khứ: cảnh sát tới và tên trộm trốn. ; "By the time" cho biết việc trốn xong trước. ; Việc xong trước dùng "had escaped".
+Q: They went home after they ___ their work. | had finished / have finished / finish / were finishing | Việc xong trước dùng quá khứ hoàn thành.
+Q: I was hungry because I ___ breakfast. | hadn't eaten / haven't eaten / don't eat / wasn't eating | Không ăn sáng xảy ra trước lúc đói.
+Q: The film ___ by the time we got there. | had already started / has already started / already starts / is starting | "By the time" + quá khứ đơn, vế kia dùng had + V3.
+Q: She told me she ___ that book before. | had read / has read / reads / is reading | Đọc sách xảy ra trước lúc kể.
+Q: Before he became a singer, he ___ as a teacher. | had worked / has worked / works / is working | Làm giáo viên trước khi thành ca sĩ.
+Q: It was the best cake I ___. | had ever eaten / have ever eaten / ever eat / was ever eating | "It was the best" + quá khứ hoàn thành.
+F: When I arrived, everyone (leave) ___, so the house was empty. → had left | Mọi người rời đi trước khi mình tới.
+F: He passed the test because he (study) ___ hard. → had studied / had been studying | Học chăm xảy ra trước khi đỗ.
+P: The train had left when I got there. = Khi mình tới thì tàu đã chạy.
+
+#S 2 | Khung câu | Chủ ngữ, danh từ, giới từ, so sánh
+== G06 | balance-scale | Hòa hợp chủ ngữ và động từ | Tìm đúng chủ ngữ thật để chia động từ
+S: The box of chocolates is on the table. = Hộp sô cô la ở trên bàn.
+R: Tìm chủ ngữ thật | S (of ...) + V theo S | Phần có of, with, along with chỉ là phần thêm. Động từ chia theo danh từ chính.
+E: The teacher, along with her students, is planting trees. = Cô giáo cùng học sinh đang trồng cây.
+R: Luôn số ít | Each / Every / Everyone / V-ing + V số ít | Từng người, mọi người, việc làm gì đó đều chia số ít.
+E: Everyone knows the answer. = Ai cũng biết câu trả lời.
+R: Theo danh từ gần nhất | Either A or B / Neither A nor B | Động từ chia theo B.
+E: Neither my parents nor my sister likes horror films. = Cả bố mẹ lẫn chị mình đều không thích phim kinh dị.
+T: Gạch bỏ phần nằm giữa hai dấu phẩy và phần sau of, rồi chia động từ.
+T: The number of + V số ít. A number of + V số nhiều.
+G: The number of students in this school ___ rising. | is / are / have / were | The number of | "The number of" nghĩa là con số, chỉ có một. ; Nên động từ số ít. ; Chọn "is".
+Q: Each of the boys ___ a bicycle. | has / have / are having / were having | "Each of" chia số ít.
+Q: A number of people ___ waiting outside. | are / is / was / has been | "A number of" nghĩa là nhiều người, chia số nhiều.
+Q: Swimming ___ good for your health. | is / are / were / have been | V-ing làm chủ ngữ chia số ít.
+Q: Neither the coach nor the players ___ happy with the result. | were / was / is / has been | Chia theo danh từ gần động từ: "the players".
+Q: Physics ___ my favorite subject. | is / are / were / have been | Tên môn học có s vẫn là số ít.
+Q: The girl who sits next to my friends ___ very funny. | is / are / were / have been | Chủ ngữ thật là "The girl".
+F: Ten dollars (be) ___ too much for this pen. → is | Một số tiền coi là một khối, chia số ít.
+F: Bread and butter (be) ___ his usual breakfast. → is | Một món ăn, chia số ít.
+P: Everyone knows the answer. = Ai cũng biết câu trả lời.
+
+== G07 | label | Mạo từ và lượng từ | a, an, the, some, many, much, few, little
+S: I saw a dog in the park. The dog was wearing a hat! = Mình thấy một con chó trong công viên. Con chó đó đội mũ!
+R: Nhắc lần đầu, nhắc lại | a/an + N lần đầu, the + N đã biết | An đứng trước âm nguyên âm: an hour, an umbrella. Nhưng a university vì đọc bằng âm y.
+E: She is an honest girl. = Bạn ấy là người thật thà.
+R: Đếm được và không đếm được | many, few, a few + N số nhiều. much, little, a little + N không đếm được | Few và little nghĩa là gần như không có. A few và a little nghĩa là có một ít.
+E: We have a little time, so let's have some tea. = Mình còn chút thời gian, uống trà nhé.
+E: He has few friends, so he feels lonely. = Cậu ấy có rất ít bạn nên thấy cô đơn.
+T: Information, advice, furniture, homework, news không đếm được: không thêm s, không dùng a.
+T: The đi với cái chỉ có một: the sun, the first, the best. Không dùng the với bữa ăn, môn học, môn thể thao.
+G: Could you give me ___ on choosing a school? | some advice / an advice / some advices / many advice | advice | "Advice" không đếm được. ; Loại "an advice" và "advices". ; "Many" đi với danh từ đếm được, nên còn "some advice".
+Q: It takes me ___ hour to get to school. | an / a / the / some | "Hour" đọc bắt đầu bằng nguyên âm.
+Q: There is ___ milk left. We need to buy more. | little / few / many / a few | "Milk" không đếm được, gần như hết.
+Q: ___ sun rises in the east. | The / A / An / Some | Vật chỉ có một.
+Q: How ___ homework do you have today? | much / many / few / a few | "Homework" không đếm được.
+Q: My brother wants to study at ___ university in Hue. | a / an / the / some | "University" đọc bằng âm y nên dùng "a".
+Q: We usually have ___ breakfast at 6:30. | (không cần từ nào) / a / the / an | Tên bữa ăn không dùng mạo từ.
+F: Only ___ (a few / a little) students passed the difficult test. → a few | "Students" đếm được.
+F: The news (be) ___ very surprising. → is / was | "News" là số ít.
+P: She is an honest girl. = Bạn ấy là người thật thà.
+
+== G08 | round-pushpin | Giới từ thời gian, nơi chốn và cụm cố định | in, on, at và các cụm hay gặp trong đề
+S: The party is on Saturday at seven in the evening. = Bữa tiệc vào thứ Bảy, lúc bảy giờ tối.
+R: Từ rộng tới hẹp | in + năm, tháng, mùa. on + ngày, thứ. at + giờ | In rộng nhất, on ở giữa, at chính xác nhất. Nơi chốn cũng vậy: in Hanoi, on the wall, at the bus stop.
+E: I was born in May, on a Monday, at noon. = Mình sinh vào tháng Năm, thứ Hai, lúc giữa trưa.
+R: Tính từ + giới từ | good at, interested in, afraid of, famous for, different from | Học cả cụm, không dịch từng từ.
+E: He is good at math but afraid of spiders. = Cậu ấy giỏi toán nhưng sợ nhện.
+R: Động từ + giới từ | depend on, listen to, apologize for, prevent from, look forward to + V-ing | To trong look forward to là giới từ nên theo sau là V-ing.
+E: I'm looking forward to seeing you. = Mình mong được gặp bạn.
+T: On the morning of May 1st nhưng in the morning. Có ngày cụ thể thì dùng on.
+G: She has been interested ___ painting since she was five. | in / on / at / of | interested | Từ khóa là "interested". ; Đây là cụm cố định. ; "Interested in" + N hoặc V-ing.
+Q: The meeting starts ___ 8 o'clock. | at / in / on / to | Giờ dùng "at".
+Q: We moved here ___ the summer of 2021. | in / on / at / by | Mùa dùng "in".
+Q: Vietnam is famous ___ its street food. | for / of / with / in | "Famous for" là nổi tiếng về điều gì.
+Q: It depends ___ the weather. | on / in / of / to | "Depend on" là tùy thuộc vào.
+Q: He apologized ___ being late. | for / of / to / with | "Apologize for + V-ing".
+Q: There is a picture ___ the wall. | on / in / to / of | Bề mặt dùng "on".
+F: I look forward to (hear) ___ from you soon. → hearing | "Look forward to" + V-ing.
+F: They arrived ___ the airport at noon. → at | "Arrive at" với địa điểm nhỏ, "arrive in" với thành phố.
+P: I'm looking forward to seeing you. = Mình mong được gặp bạn.
+P: He is good at math. = Cậu ấy giỏi toán.
+
+== G09 | trophy | So sánh | Hơn, nhất, bằng và càng càng
+S: My bag is heavier than yours, but his is the heaviest. = Cặp mình nặng hơn cặp bạn, nhưng cặp cậu ấy nặng nhất.
+R: So sánh hơn | tính từ ngắn + er / more + tính từ dài + than | Ngắn là một âm tiết, hoặc hai âm tiết tận cùng bằng y.
+E: This test is more difficult than the last one. = Bài kiểm tra này khó hơn bài trước.
+R: So sánh nhất | the + ngắn + est / the most + dài | Luôn có the.
+E: She is the most hard-working student in our class. = Bạn ấy chăm nhất lớp mình.
+R: Bằng nhau | as + tính từ gốc + as | Không bằng thì dùng not as ... as.
+E: Today isn't as hot as yesterday. = Hôm nay không nóng bằng hôm qua.
+R: Càng càng | The + so sánh hơn + S + V, the + so sánh hơn + S + V |
+E: The more you practice, the better you speak. = Càng luyện nhiều, bạn nói càng tốt.
+T: Bất quy tắc: good, better, best. bad, worse, worst. far, farther, farthest. Không nói more better.
+T: Muốn nhấn mạnh so sánh hơn thì thêm much, far, a lot, không dùng very.
+G: The harder you work, ___ you will get. | the better results / the best results / better results / the good results | The harder | Câu mở bằng "The + so sánh hơn". ; Vế sau cũng phải là "the + so sánh hơn". ; So sánh hơn của "good" là "better".
+Q: This road is ___ than that one. | narrower / more narrow as / narrowest / the narrower | Tính từ ngắn thêm er, theo sau là than.
+Q: It was ___ day of my life. | the happiest / happier / the most happy of / happiest | So sánh nhất phải có "the".
+Q: Your phone is ___ expensive than mine. | much more / very more / much / more much | Nhấn mạnh bằng "much" trước "more".
+Q: He doesn't run as ___ as his brother. | fast / faster / fastest / more fast | Giữa "as ... as" là dạng gốc.
+Q: Her English is getting ___. | better and better / good and good / more better / best and best | Ngày càng: so sánh hơn lặp lại.
+Q: Of the two sisters, Mai is ___. | the taller / the tallest / taller than / tall | Trong hai người dùng "the + so sánh hơn".
+F: No one in my class is taller than Nam. → Nam is ___ in my class. → the tallest / the tallest student / the tallest person | Không ai cao hơn nghĩa là cao nhất.
+F: My house is bigger than hers. → Her house isn't as ___ mine. → big as | Đổi so sánh hơn sang not as ... as.
+P: The more you practice, the better you speak. = Càng luyện nhiều, bạn nói càng tốt.
+P: Today isn't as hot as yesterday. = Hôm nay không nóng bằng hôm qua.
+
+== G10 | vertical-traffic-light | Động từ khuyết thiếu | can, must, should, may và must have V3
+S: You don't have to pay. It's free! But you mustn't touch the paintings. = Bạn không cần trả tiền, miễn phí mà! Nhưng không được chạm vào tranh.
+R: Dạng chung | modal + V nguyên mẫu | Không thêm s, không thêm to. Riêng have to và ought to có to.
+E: You should drink more water. = Bạn nên uống nhiều nước hơn.
+R: Cấm và không cần | mustn't = cấm. don't have to = không cần | Hai cụm này hay bị nhầm nhất.
+E: You mustn't use your phone in the exam. = Không được dùng điện thoại trong giờ thi.
+R: Suy đoán về quá khứ | must have + V3 / can't have + V3 / should have + V3 | Chắc đã, chắc không, đáng lẽ nên.
+E: The ground is wet. It must have rained last night. = Đất ướt. Chắc đêm qua đã mưa.
+E: I failed. I should have studied harder. = Mình trượt rồi. Đáng lẽ mình nên học chăm hơn.
+T: Có dấu hiệu chắc chắn thì must be hoặc must have V3. Không chắc thì may, might, could.
+G: He isn't answering. He ___ asleep. It's midnight. | must be / must have / should have / can't be | It's midnight | Có bằng chứng mạnh: nửa đêm. ; Suy đoán về hiện tại nên không cần V3. ; Chọn "must be".
+Q: You ___ wear a helmet when you ride a motorbike. It's the law. | must / may / might / could | Luật bắt buộc dùng "must".
+Q: Tomorrow is Sunday, so we ___ get up early. | don't have to / mustn't / must / should | Không cần thiết, không phải bị cấm.
+Q: She ___ swim when she was four. | could / can / may / must | Khả năng trong quá khứ dùng "could".
+Q: You look tired. You ___ go to bed earlier. | should / would / must have / can't | Lời khuyên dùng "should".
+Q: He ___ have stolen it. He was with me all day. | can't / must / should / needn't | Có bằng chứng là không thể.
+Q: I ___ have brought an umbrella. Now I'm soaked. | should / must / can / may | Đáng lẽ nên mà đã không làm.
+F: It isn't necessary for you to come. → You (not / have to) ___ come. → don't have to / do not have to | Không cần thiết.
+F: I'm sure she forgot the meeting. → She must (forget) ___ the meeting. → have forgotten | Suy đoán chắc chắn về quá khứ.
+P: You should drink more water. = Bạn nên uống nhiều nước hơn.
+P: It must have rained last night. = Chắc đêm qua đã mưa.
+
+== G11 | puzzle-piece | V-ing hay to V | Động từ nào đi với dạng nào
+S: I enjoy cooking, and I hope to open a café one day. = Mình thích nấu ăn, và mong một ngày mở quán cà phê.
+R: Theo sau là V-ing | enjoy, avoid, finish, mind, suggest, practice, give up, keep + V-ing | Sau mọi giới từ cũng là V-ing.
+E: Would you mind opening the window? = Bạn mở giúp cửa sổ được không?
+R: Theo sau là to V | want, hope, decide, plan, promise, refuse, agree, manage, would like + to V |
+E: They decided to stay at home. = Họ quyết định ở nhà.
+R: Có người ở giữa | ask, tell, want, advise, allow + someone + to V. make, let + someone + V | Make và let không có to.
+E: My parents let me choose my own clothes. = Bố mẹ cho mình tự chọn quần áo.
+R: Đổi nghĩa | stop V-ing = thôi làm. stop to V = dừng lại để làm. remember, forget cũng vậy | V-ing nói việc đã làm. To V nói việc cần làm.
+E: Remember to lock the door. = Nhớ khóa cửa nhé.
+E: I remember locking the door. = Mình nhớ là đã khóa cửa rồi.
+T: Used to V là đã từng. Be used to V-ing là quen với.
+G: He stopped ___ because his doctor told him it was dangerous. | smoking / to smoke / smoke / smoked | stopped ... dangerous | "Stop" có hai nghĩa. ; Bác sĩ nói nguy hiểm, vậy là bỏ hẳn. ; Bỏ hẳn thì dùng V-ing: "smoking".
+Q: She suggested ___ to the beach. | going / to go / go / went | "Suggest + V-ing".
+Q: I can't afford ___ a new laptop. | to buy / buying / buy / bought | "Afford + to V".
+Q: The teacher made us ___ the essay again. | write / to write / writing / written | "Make + người + V nguyên mẫu".
+Q: Don't forget ___ me when you arrive. | to call / calling / call / called | Việc cần làm dùng "to V".
+Q: He is used to ___ up early. | getting / get / got / gets | "Be used to + V-ing" là quen với.
+Q: They advised me ___ more vegetables. | to eat / eating / eat / ate | "Advise + người + to V".
+F: It's no use (cry) ___ over spilt milk. → crying | "It's no use + V-ing".
+F: My sister used to (live) ___ in Can Tho. → live | "Used to + V": đã từng.
+P: Would you mind opening the window? = Bạn mở giúp cửa sổ được không?
+P: They decided to stay at home. = Họ quyết định ở nhà.
+
+== G12 | red-question-mark | Câu hỏi và câu hỏi đuôi | Hỏi đúng trật tự, đuôi đúng thì
+S: You're from Hue, aren't you? = Bạn quê ở Huế, đúng không?
+R: Câu hỏi đuôi | vế chính khẳng định, đuôi phủ định và ngược lại | Đuôi dùng lại trợ động từ của vế chính và đại từ.
+E: She doesn't eat meat, does she? = Cô ấy không ăn thịt, đúng không?
+E: They went home, didn't they? = Họ về rồi, đúng không?
+R: Câu hỏi gián tiếp | Do you know + từ hỏi + S + V | Không đảo trợ động từ.
+E: Could you tell me where the station is? = Bạn chỉ giúp mình ga ở đâu được không?
+T: Đuôi đặc biệt: I am thì aren't I? Let's thì shall we? Câu mệnh lệnh thì will you?
+T: Never, hardly, seldom, no one đã mang nghĩa phủ định, nên đuôi là khẳng định.
+G: He hardly ever eats out, ___? | does he / doesn't he / is he / did he | hardly ever | "Hardly ever" mang nghĩa phủ định. ; Vế chính phủ định nên đuôi khẳng định. ; "Eats" ở hiện tại đơn, dùng "does he".
+Q: Let's go for a walk, ___? | shall we / will you / don't we / do we | Câu "Let's" có đuôi "shall we".
+Q: Your sister can drive, ___? | can't she / can she / doesn't she / isn't she | Khẳng định với "can" nên đuôi "can't".
+Q: Nobody called me, ___? | did they / didn't they / did he not / does he | "Nobody" phủ định, đại từ là "they".
+Q: Do you know what time ___? | the shop opens / does the shop open / opens the shop / the shop does open | Câu hỏi gián tiếp giữ trật tự S + V.
+Q: ___ have you been waiting? - About twenty minutes. | How long / How far / How often / How soon | Trả lời là khoảng thời gian.
+Q: I'm late, ___? | aren't I / am I / amn't I / don't I | "I am" có đuôi "aren't I".
+F: You haven't seen my keys, ___? → have you | Vế chính phủ định "haven't", đuôi khẳng định.
+F: Where does she live? → I wonder where ___. → she lives | Bỏ "does", động từ chia lại.
+P: She doesn't eat meat, does she? = Cô ấy không ăn thịt, đúng không?
+P: Could you tell me where the station is? = Bạn chỉ giúp mình ga ở đâu được không?

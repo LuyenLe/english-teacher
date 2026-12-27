@@ -17,8 +17,8 @@ ask: An thấy nơi này thế nào? | Rất thích, mọi người thân thiệ
 gap: I just moved here last [month|Monday|morning].
 gap: I'm from Chicago, but I [live|leave|left] here now.
 gap: People are so [friendly|family|finally].
-link: Nice to meet you. ~ Nice to meetcha. ~ Khi nói nhanh, meet you dính lại, nghe như meetcha.
-link: How about you? ~ How 'bout you? ~ About thường mất âm đầu, nghe như 'bout.
+link: Nice to meet you. ~ Nice to meetcha. ~ Khi nói nhanh, {meet you} dính lại, nghe như [meetcha].
+link: How about you? ~ How 'bout you? ~ Từ {about} thường mất âm đầu, nghe như ['bout].
 1 Từ đâu: Vietnam = Việt Nam [] ; Hanoi = Hà Nội [] ; a small town = một thị trấn nhỏ []
 2 Từ khi nào: last month = tháng trước [] ; two weeks ago = hai tuần trước [] ; in June = hồi tháng sáu []
 p: I'm from {1}, and I moved here {2}. = Tôi đến từ {1}, và tôi chuyển đến đây {2}.
@@ -43,8 +43,8 @@ ask: David dạy môn gì? | Toán | Nhạc | Tiếng Anh
 gap: We sell furniture, mostly [desks|discs|dishes] and chairs.
 gap: I like my [team|time|town].
 gap: I teach [math|match|music] at a high school.
-link: What do you do? ~ Whaddaya do? ~ What do you nói nhanh dính lại thành một cụm rất ngắn.
-link: I work in sales. ~ I work in sales. ~ Âm k cuối work nối sang in, nghe như wor-kin.
+link: What do you do? ~ Whaddaya do? ~ Cụm {What do you} nói nhanh dính lại thành một cụm rất ngắn.
+link: I work in sales. ~ I work in sales. ~ Âm cuối của {work} nối sang từ sau, nghe như [wor-kin].
 1 Làm gì: work in sales = làm bán hàng [] ; teach English = dạy tiếng Anh [] ; fix computers = sửa máy tính []
 2 Ở đâu: for a small company = cho một công ty nhỏ [] ; at a high school = ở một trường cấp ba [] ; near my house = gần nhà tôi []
 p: I {1} {2}. = Tôi {1} {2}.
@@ -69,8 +69,8 @@ ask: Khách uống ở đâu? | Mang đi | Ngồi tại quán | Giao đến nhà
 gap: Can I get a [medium|menu|minimum] latte, please?
 gap: With [oat|hot|old] milk, if you have it.
 gap: For here or to [go|grow|gold]?
-link: Can I get a latte? ~ C'n I geta latte? ~ Can đọc rất nhẹ, get a dính liền thành geta.
-link: What can I get for you? ~ What can I get for ya? ~ For you nói nhanh nghe như for ya.
+link: Can I get a latte? ~ C'n I geta latte? ~ Từ {can} đọc rất nhẹ, {get a} dính liền thành [geta].
+link: What can I get for you? ~ What can I get for ya? ~ Cụm {for you} nói nhanh chỉ còn {for ya}.
 1 Cỡ: a small = cỡ nhỏ [] ; a medium = cỡ vừa [] ; a large = cỡ lớn []
 2 Món: latte = latte [] ; iced tea = trà đá [] ; orange juice = nước cam []
 3 Thêm: with no sugar = không đường [] ; to go = mang đi []
@@ -96,8 +96,8 @@ ask: Họ của người gọi đánh vần thế nào? | T, R, A, N | T, R, I, 
 gap: Can you spell your [last|first|lost] name?
 gap: Let me read that [back|bag|bad].
 gap: It's five five five, zero one [four|five|oh] two.
-link: Can I have your name? ~ C'n I have your name? ~ Can chỉ đọc lướt. Từ được nhấn là name.
-link: Could you say that again? ~ Couldja say that again? ~ Could you dính lại, nghe như couldja.
+link: Can I have your name? ~ C'n I have your name? ~ Từ {can} chỉ đọc lướt. Từ được nhấn là {name}.
+link: Could you say that again? ~ Couldja say that again? ~ Cụm {could you} dính lại, nghe như [couldja].
 1 Mở lời: Sorry. = Xin lỗi. [] ; Excuse me. = Xin lỗi bạn. []
 2 Nhờ gì: spell that = đánh vần từ đó [] ; say that again = nói lại câu đó [] ; speak more slowly = nói chậm hơn [] ; write that down = viết điều đó ra []
 p: {1} Could you {2}? = {1} Bạn có thể {2} không?
@@ -122,8 +122,8 @@ ask: Họ gặp lúc mấy giờ? | Chín giờ | Tám giờ | Sáu giờ
 gap: It opens at six on [weekdays|weekends|Wednesdays].
 gap: It closes [early|only|nearly], at five.
 gap: Do you want to [meet|eat|need] at nine?
-link: Do you want to meet at nine? ~ D'you wanna meet at nine? ~ Want to nói nhanh thành wanna.
-link: What time does it open? ~ What time does it open? ~ Âm t cuối it nối sang open, nghe như i-dopen.
+link: Do you want to meet at nine? ~ D'you wanna meet at nine? ~ Cụm {want to} nói nhanh thành {wanna}.
+link: What time does it open? ~ What time does it open? ~ Âm cuối của {it} nối sang {open}, nghe như [i-dopen].
 1 Nơi nào: gym = phòng tập [] ; bank = ngân hàng [] ; museum = bảo tàng [] ; store = cửa hàng []
 2 Mở hay đóng: open = mở cửa [] ; close = đóng cửa []
 3 Ngày nào: today = hôm nay [] ; on Sunday = vào chủ nhật []
@@ -150,8 +150,8 @@ ask: Đi bộ mất bao lâu? | Khoảng 5 phút | Khoảng 15 phút | Khoảng 
 gap: Go straight for two [blocks|clocks|books].
 gap: Then turn left at the [light|right|lake].
 gap: It's next to the [bank|bench|bakery].
-link: Is it far from here? ~ Is it far from here? ~ Is it dính lại, nghe như i-zit.
-link: Not at all. ~ Not at all. ~ Ba từ nối liền. Âm t ở giữa đọc nhẹ, nghe như no-da-dall.
+link: Is it far from here? ~ Is it far from here? ~ Cụm {is it} dính lại thành một tiếng, nghe như [i-zit].
+link: Not at all. ~ Not at all. ~ Ba từ nối liền. Âm ở giữa đọc nhẹ, nghe như [no-da-dall].
 1 Đi đâu: station = nhà ga [] ; bank = ngân hàng [] ; nearest pharmacy = nhà thuốc gần nhất [] ; city museum = bảo tàng thành phố []
 2 Đi bằng gì: on foot = đi bộ [] ; by bus = bằng xe buýt [] ; from here = từ đây []
 p: How do I get to the {1} {2}? = Tới {1} {2} đi thế nào?
@@ -176,8 +176,8 @@ ask: Tài xế chọn đường nào? | Đường cao tốc | Đường ven bi�
 gap: About [forty|fourteen|four] minutes.
 gap: There's a lot of [traffic|tragic|graphics] today.
 gap: Let's take the [highway|hallway|subway].
-link: There's a lot of traffic. ~ There's a lotta traffic. ~ Lot of nói nhanh thành lotta.
-link: Where are you going? ~ Where ya goin'? ~ Đuôi ing trong lời nói thân mật thường thành in.
+link: There's a lot of traffic. ~ There's a lotta traffic. ~ Cụm {lot of} nói nhanh thành {lotta}.
+link: Where are you going? ~ Where ya goin'? ~ Trong lời nói thân mật, {going} đọc lướt đuôi, nghe như [goin'].
 1 Tới đâu: to the airport = tới sân bay [] ; to the city center = tới trung tâm thành phố [] ; to this address = tới địa chỉ này [] ; to the hospital = tới bệnh viện []
 2 Bằng gì: by taxi = bằng taxi [] ; by bus = bằng xe buýt [] ; by train = bằng tàu []
 p: How long does it take to get {1} {2}? = Đi {1} {2} mất bao lâu?
@@ -202,8 +202,8 @@ ask: Khách muốn màu gì? | Xanh | Đen | Đỏ
 gap: Do you have this [jacket|ticket|basket] in blue?
 gap: Hmm, it's a little [tight|light|late].
 gap: It [fits|fix|feet] really well.
-link: Can I try it on? ~ C'n I try it on? ~ Try it on nối thành một chuỗi, nghe như try-i-don.
-link: Let me check. ~ Lemme check. ~ Let me nói nhanh thành lemme.
+link: Can I try it on? ~ C'n I try it on? ~ Cụm {try it on} nối thành một chuỗi, nghe như [try-i-don].
+link: Let me check. ~ Lemme check. ~ Cụm {let me} nói nhanh thành {lemme}.
 1 Món gì: this shirt = áo sơ mi này [] ; this jacket = áo khoác này [] ; this dress = váy này []
 2 Màu hoặc cỡ: in black = màu đen [] ; in white = màu trắng [] ; in a larger size = cỡ lớn hơn [] ; in a smaller size = cỡ nhỏ hơn []
 p: Do you have {1} {2}? = {1} có {2} không?
@@ -228,8 +228,8 @@ ask: Bao lâu thì nhận lại tiền? | 3 đến 5 ngày | 3 đến 5 tuần |
 gap: The [left|lift|last] side doesn't work.
 gap: I [bought|brought|borrowed] them last week.
 gap: Would you like a [refund|reason|return] or an exchange?
-link: What's wrong with them? ~ What's wrong with 'em? ~ Them đứng cuối thường chỉ còn 'em.
-link: I'd like to return this. ~ I'd like ta return this. ~ To đọc rất nhẹ, gần như ta.
+link: What's wrong with them? ~ What's wrong with 'em? ~ Từ {them} đứng cuối thường mất âm đầu, nghe như ['em].
+link: I'd like to return this. ~ I'd like ta return this. ~ Từ {to} đọc rất nhẹ, gần như [ta].
 1 Làm gì: return = trả [] ; exchange = đổi []
 2 Món gì: this phone = chiếc điện thoại này [] ; this bag = chiếc túi này [] ; this lamp = cái đèn này []
 3 Vì sao: it's broken = nó bị hỏng [] ; it's too big = nó to quá []
@@ -255,8 +255,8 @@ ask: Khách có cần túi không? | Không, đã mang túi riêng | Có, cần 
 gap: They're in aisle [three|tree|free], next to the milk.
 gap: They're four dollars a [box|bag|bucket].
 gap: No, thanks. I [brought|bought|broke] my own.
-link: How much is this? ~ How much is this? ~ Much is nối liền, nghe như mu-chiz.
-link: Have a nice evening. ~ Have a nice evening. ~ Have a nối thành ha-va. Nice evening nối thành nigh-seevening.
+link: How much is this? ~ How much is this? ~ Cụm {much is} nối liền, nghe như [mu-chiz].
+link: Have a nice evening. ~ Have a nice evening. ~ Cụm {have a} nối liền thành [ha-va]. Cụm {nice evening} cũng nối liền.
 1 Món gì: fresh fruit = trái cây tươi [] ; some snacks = đồ ăn vặt [] ; bottled water = nước đóng chai []
 2 Loại nào: on sale = đang giảm giá [] ; for my kids = cho con tôi [] ; for a party = cho bữa tiệc []
 p: I'm looking for {1} {2}. = Tôi đang tìm {1} {2}.
