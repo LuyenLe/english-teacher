@@ -13,14 +13,17 @@ goat@98 goat!hop :: goat: Can I eat, too? = Cho tớ ăn cùng được không?
 pip!dance bear!dance goat!dance ~cheer :: pip: Yes! Let's eat, friends! = Được chứ! Cùng ăn nào các bạn!
 
 == L00-12 | Con diều bay mất
-hill lion@78 kite@66,30!fly lion!happy :: lion: Look at my kite! It can fly! = Nhìn diều của tớ này! Nó bay được đấy!
-pip@22 pip!hop :: pip: Wow! It's so high! = Ồ! Cao quá!
-kite@66,30>45,8 lion!shock ~whoosh :: lion: Oh no! My kite! = Ôi không! Diều của tớ!
-lion!sad kite!shake :: lion: It's on the house. I can't get it. = Nó mắc trên mái nhà rồi. Tớ không lấy được.
-monkey@50 monkey!hop ~boing :: monkey: I'm Monkey! I can jump! = Tớ là Khỉ! Tớ nhảy giỏi lắm!
-monkey@50>50,34!fly kite!shake ~whoosh :: monkey: Up, up, up! I have it! = Lên, lên, lên nào! Tớ lấy được rồi!
-monkey@50 kite@45,8>66,40 ~ding :: lion: My kite! Thank you, Monkey! = Diều của tớ! Cảm ơn Khỉ nhé!
-lion!dance monkey!dance pip!dance ~cheer :: monkey: Let's fly it again! = Mình thả diều tiếp nào!
+hill tall-tree@50^3.2 lion@80 kite@66,26!fly lion?kite lion!happy :: lion: Look at my kite! It can fly! = Nhìn diều của tớ này! Nó bay được đấy!
+pip@20 pip!hop pip?kite lion?kite :: pip: Wow! It's so high! = Ồ! Cao quá!
+kite@66,26>52,20 kite!shake lion!shock lion?kite pip?kite ~whoosh :: lion: Oh no! My kite! = Ôi không! Diều của tớ!
+&two:lion,kite lion!sad lion?kite kite!shake :: lion: It's up in the tree. I can't get it. = Nó mắc trên cây rồi. Tớ không lấy được.
+monkey@118>34 monkey!happy ~boing :: monkey: I'm Monkey! I can climb! = Tớ là Khỉ! Tớ leo trèo giỏi lắm!
+monkey@34>50 &wide
+monkey@50>50,42!climb &follow:monkey :: monkey: Up, up, up I go! = Lên, lên, lên nào!
+monkey!sit kite=monkey &two:monkey ~ding :: monkey: I have it! Look! = Tớ lấy được rồi! Nhìn này!
+monkey@50!climb &follow:monkey ~whoosh
+monkey>66 kite=lion lion!happy &two:lion,monkey :: lion: My kite! Thank you, Monkey! = Diều của tớ! Cảm ơn Khỉ nhé!
+kite@66,24!fly lion!dance monkey!dance pip!dance ~cheer :: monkey: Let's fly it again! = Mình thả diều tiếp nào!
 
 == L00-13 | Chiếc ô đủ chỗ
 park pig@22 umbrella@22,42^1.2 cloud-with-rain@80,16^1.3 pig!happy ~rain :: pig: It's raining. I have an umbrella! = Mưa rồi. Tớ có ô đây!

@@ -21,7 +21,7 @@ async function reel(r, F, { solo, recap, dub } = {}) {
   const S0 = items.length;
   items.push({ st: 1, async run(g) { sub.innerHTML = ""; const tt = h(`<div class="title">${poster(F)}${filmName(F)}</div>`); $(".scene", r.b).append(tt); try { await sayName(g, F); await g.wait(500); } finally { tt.remove(); } } });
   F.b.forEach((b, j) => items.push({ st: 1, j, async run(g) {
-    const mv = sc.beat(b, fx); await g.wait(b.t ? Math.min(mv, .7) * 1000 + 250 : Math.max(mv, 1.5) * 1000); if (!b.t) return; await sayBeat(g, sc, b, sub);
+    const mv = sc.beat(j === F.b.length - 1 ? { ...b, end: 1 } : b, fx); await g.wait(b.t ? Math.min(mv, .7) * 1000 + 250 : Math.max(mv, 1.5) * 1000); if (!b.t) return; await sayBeat(g, sc, b, sub);
     if (dub && b.w === dub) { sub.classList.add("mine"); A.mute = 1; await sayIt(g, b.t, { box, el: sub, quiet: 1, short: 1, who: b.w, start: () => sc.talk(b.w, true), stop: () => sc.talk(b.w, false) }); A.mute = 0; sub.classList.remove("mine"); fx("star"); }
     await g.wait(420);
   } }));

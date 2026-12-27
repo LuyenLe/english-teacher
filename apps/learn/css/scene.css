@@ -42,3 +42,7 @@
 @media(prefers-reduced-motion:reduce){.bg *,.rig *,.buddy *{animation:none!important}}
 
 .bare .crwn{display:none}
+
+/* seen from behind, and the listener at the edge of the picture */
+.rear .face,.rear .faceD,.rear .mzA,.rear .mzB,.rear .belly,.rear .bow,.rear .hair,.rear .hairS,.bcap{display:none}.rear .bcap{display:inline}
+.stage>.fore{inset:auto;width:0;height:0;bottom:-24%;transform:scale(2.5);transform-origin:0 0;z-index:5;filter:brightness(.9)}.stage>.fore.l{left:13%}.stage>.fore.r{left:87%}.stage>.fore .shd{display:none}

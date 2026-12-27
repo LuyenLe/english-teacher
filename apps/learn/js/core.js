@@ -104,7 +104,8 @@ const MU = {
   on: false, v: .5,
   styles: { home: { bpm: 104, ch: ["C", "G", "Am", "F"], sw: .1 }, film: { bpm: 122, ch: ["C", "F", "G", "C"], sw: .14 }, dance: { bpm: 132, ch: ["C", "Am", "F", "G"], sw: 0 }, story: { bpm: 88, ch: ["F", "C", "Dm", "G"], sw: .1 } },
   play(style, seed = 1) {
-    if (!A.ctx || !ST.set.music) return; if (this.style === style + seed && this.on) return; this.stop(); this.on = true; this.style = style + seed; this.v = style === "story" ? .26 : style === "home" ? .34 : .4;
+    if (!A.ctx || !ST.set.music) return; const id = style + seed; if (this.style === id && this.on) return; this.stop(); this.on = true; this.style = id; this.v = style === "story" ? .26 : style === "home" ? .34 : .4;
+    const f = typeof MUSIC === "undefined" ? 0 : MUSIC[style] ? style : MUSIC[style + seed % 3] ? style + seed % 3 : 0; if (f) { this.v = { home: .62, story: .5, dance: .7 }[style] || .55; this.tune(f).then(b => { if (this.style !== id) return; const s = A.ctx.createBufferSource(), g = A.ctx.createGain(), L = MUSIC[f][1]; s.buffer = b; s.loop = true; s.loopStart = L / 2; s.loopEnd = L * 1.5; s.connect(g).connect(A.mus); s.start(); this.src = [s, g]; A.mus.gain.setTargetAtTime(ducked ? this.v * .28 : this.v, A.ctx.currentTime, .2); }).catch(() => { }); return; }
     const C = { C: [48, 52, 55], G: [43, 47, 50], Am: [45, 48, 52], F: [41, 45, 48], Dm: [50, 53, 57] }, s = this.styles[style] || this.styles.home; let r = seed * 9301 + 49297; const rnd = () => (r = (r * 9301 + 49297) % 233280) / 233280;
     const key = [0, 2, 5, -2, 3][seed % 5], ch = seed % 3 === 1 ? ["C", "Am", "Dm", "G"] : seed % 3 === 2 ? ["F", "G", "C", "Am"] : s.ch, pen = [60, 62, 64, 67, 69, 72, 74, 76];
     const phrase = () => { let p = 2 + (rnd() * 4 | 0); return Array.from({ length: 16 }, (_, i) => { if (i % 2 && rnd() < .55) return null; if (rnd() < .12) return null; p = Math.max(0, Math.min(7, p + Math.round((rnd() - .5) * 4))); return pen[p]; }); };
@@ -121,5 +122,7 @@ const MU = {
     };
     tick(); this.t = setInterval(() => { if (A.ctx.state !== "running") { t = Math.max(t, A.ctx.currentTime + .05); return; } if (t < A.ctx.currentTime) t = A.ctx.currentTime + .05; tick(); }, 110);
   },
-  stop() { clearInterval(this.t); this.on = false; this.style = ""; if (A.ctx) A.mus.gain.setTargetAtTime(0, A.ctx.currentTime, .12); },
+  /** A recorded tune (js/hello.js lists them), fetched and decoded once. */
+  T: {}, tune(n) { return this.T[n] ||= fetch(`audio/music/${n}.mp3`).then(r => { if (!r.ok) throw Error("music " + r.status); return r.arrayBuffer(); }).then(b => new Promise((ok, no) => { const p = A.ctx.decodeAudioData(b, x => { this.D[n] = x; ok(x); }, no); p?.catch?.(no); })).catch(e => { delete this.T[n]; throw e; }); }, D: {},
+  stop() { clearInterval(this.t); this.on = false; this.style = ""; if (this.src) { const [s, g] = this.src; this.src = null; g.gain.setTargetAtTime(0, A.ctx.currentTime, .12); s.stop(A.ctx.currentTime + .7); } if (A.ctx) A.mus.gain.setTargetAtTime(0, A.ctx.currentTime, .12); },
 };

@@ -6,7 +6,7 @@ const lesson = async c => { const l = (await getJ("data/lessons.json"))[c]; l.gp
 const plan = k => [[{ k: "kfilm" }, { k: "words" }, { k: "frame" }], [{ k: "grow" }, { k: "swap" }, { k: "ear" }, { k: "theater" }], [{ k: "talk" }, { k: "qa" }, { k: "recall" }, { k: "kfilm", dub: 1 }]][k];
 const TABS = [["learn", "world-map", "Học"], ["review", "alarm-clock", "Ôn câu"], ["stage", "performing-arts", "Rạp của con"], ["films", "clapper-board", "Phim"], ["train", "locomotive", "Đoàn tàu"]];
 const dueS = () => Object.entries(ST.sr || {}).filter(([k, o]) => o.d <= today() && LI(k.split(":")[0]) >= 0).sort((a, b) => a[1].b - b[1].b).map(([k]) => k);
-function home(tab = TAB) {
+function home(tab = TAB) { Hi.now?.stop();
   TAB = tab; $("#home").hidden = false; $("#play").hidden = true; const due = dueS().length; $("#tabs").innerHTML = TABS.map(([k, i, t]) => `<button data-k="${k}" class="${k === tab ? "on" : ""}">${pic(PICS.has(i) ? i : "clapper-board")}${t}${k === "review" && due ? `<i>${due}</i>` : ""}</button>`).join(""); $$("#tabs button").forEach(b => b.onclick = () => { fx("card"); home(b.dataset.k); });
   $("#mbtn").innerHTML = ST.set.music ? ico("spk") : `<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9zM17 9.500l5 5M22 9.500l-5 5"/></svg>`; $("#mbtn").setAttribute("aria-pressed", !!ST.set.music);
   heroS?.destroy(); heroS = null; const v = $("#view"); v.innerHTML = `<div class="in"></div>`; ({ learn: vLearn, review: vReview, stage: vStage, films: vFilms, train: vTrain, parent: vParent })[tab](v.firstChild); if (tab !== "learn") v.scrollTop = 0; if (ST.set.music) MU.play("home", 3); else MU.stop();
@@ -36,7 +36,7 @@ async function runActs(run, acts, from = 0, onAt) {
 }
 function newRun(code) { CUR?.kill(); A.lesson(code, LI(code)); const l = DB.les[LI(code)], s = stg(l); $("#pbg").innerHTML = bgHTML(s.bg); $("#host").innerHTML = rig(s.host); return CUR = new Run($("#board"), $("#host"), code); }
 async function playS(code, k) {
-  const l = DB.les[LI(code)]; openPlay(1); loading(); const run = newRun(code), t0 = Date.now();
+  const l = DB.les[LI(code)]; openPlay(1); loading(); Hi.start(); const run = newRun(code), t0 = Date.now();
   try {
     const [d] = await Promise.all([lesson(code), A.load("common"), A.load(code)]); run.chk(); run.L = d; let acts = plan(k); const old = k ? await warmSet(code, 3) : []; run.chk(); if (old.length) acts = [{ k: "recall", it: old, warm: 1 }, ...acts]; const at = ST.cur && ST.cur.c === code && ST.cur.k === k && ST.cur.n === acts.length ? ST.cur.i : 0; openPlay(acts.length);
     const big = !at && !k, n0 = LI(code) + 1; await hello(run, { host: stg(l).host, bg: stg(l).bg, big, top: l.ic + "@50,27^0.8", n: `Bài ${n0}, phần ${k + 1}`, t: big ? l.t : PART[k], say: big ? [n0 === 1 && !sess(code).length ? DB.P.hello : line("welcome"), d.goal] : [line("onward")] });
@@ -61,7 +61,7 @@ function hero(v, bg, a) { v.insertAdjacentHTML("beforeend", `<div class="hero" s
 function vReview(v) {
   const d = dueS(), all = Object.keys(ST.sr || {}); v.innerHTML = `<h2 class="sech">Ôn câu cho nhớ lâu</h2><p class="note">${d.length ? `Hôm nay có ${d.length} câu tới lúc ôn. Con nhìn hình, tự nói, rồi nghe lại.` : all.length ? "Hôm nay không có câu nào cần ôn. Con vẫn ôn thêm được." : "Học xong một bài, hôm sau các câu của bài đó sẽ hiện ở đây."}</p>${all.length ? `<button class="btn go big" id="rv">Ôn ngay${ico("play")}</button>` : ""}`; hero(v, "park", ["quill@30!wave", "alarm-clock@70!dance"]); vJudge(v, l => sess(l.id).length > 0); const b = $("#rv"); if (b) b.onclick = () => { fx("pick"); playReview(); };
 }
-async function playReview() { const c = Object.keys(ST.sr)[0].split(":")[0]; openPlay(1); loading(); const run = newRun(c); try { await A.load("common"); const it = await warmSet("-", 6).catch(() => warmSet(c, 6)); run.chk(); run.L = it[0][0]; await hello(run, { host: "quill", bg: "park", big: false, top: "alarm-clock@50,27^0.8", n: "Ôn tập", t: "Ôn câu cho nhớ lâu", say: [DB.P.review] }); $("#bar i").className = "now"; run.arm(); await ACT.recall(run, { it, warm: 1 }); await cargo(run, "done", DB.les[LI(c)]); home("review"); } catch (e) { if (e !== STOP) fail(e); } }
+async function playReview() { const c = Object.keys(ST.sr)[0].split(":")[0]; openPlay(1); loading(); Hi.start(); const run = newRun(c); try { await A.load("common"); const it = await warmSet("-", 6).catch(() => warmSet(c, 6)); run.chk(); run.L = it[0][0]; await hello(run, { host: "quill", bg: "park", big: false, top: "alarm-clock@50,27^0.8", n: "Ôn tập", t: "Ôn câu cho nhớ lâu", say: [DB.P.review] }); $("#bar i").className = "now"; run.arm(); await ACT.recall(run, { it, warm: 1 }); await cargo(run, "done", DB.les[LI(c)]); home("review"); } catch (e) { if (e !== STOP) fail(e); } }
 const thumb = (l, w, i) => `<div class="th">${bgHTML(l.bg)}<div class="hp">${pic(l.ic)}</div><span class="pl">${ico(w ? "play" : "lock")}</span></div>`;
 /** A closed story or film says when it opens and how a grown-up can open everything. */
 function closed(i, what) { fx("wrong"); const e = sheet(`<div class="rowt">${pic("locked")}<div><h2>${what} này mở ở bài ${i + 1}</h2><p>Học tới bài đó là xem được. Người lớn có thể bật <b>Mở tất cả bài</b> trong mục Phụ huynh.</p></div></div><div class="foot"><button class="btn" id="gp">Mục Phụ huynh</button><button class="btn go" data-x>Đã hiểu</button></div>`); $("#gp", e).onclick = gate; }
@@ -94,5 +94,5 @@ async function cloud() {
 const joinSR = (a, b) => { const o = { ...a }; for (const k in b) if (!o[k] || b[k].b > o[k].b) o[k] = b[k]; return o; };
 {
   $("#quit").innerHTML = ico("x"); $("#model").innerHTML = ico("eye") + "Xem mẫu"; Store.load(); const ss = new Scene($("#sscene")); ss.el.style.borderRadius = 0; const boot = Promise.all([fetch("data/course.json").then(r => r.json()), loadPics()]).then(([d]) => { DB = d; PICS = new Set(d.pics); ss.beat({ bg: "hill", a: ["locomotive@50^2.2", "pip@16!wave", "gus@84!wave", "meg@33!happy"] }); }); ss.bg("hill"); boot.catch(() => { $(".stt p").textContent = "Chưa tải được. Kiểm tra mạng rồi mở lại trang nhé."; });
-  $("#go").onclick = async () => { $("#go").disabled = true; A.init(); fx("train"); try { await boot; A.load("common").catch(() => { }); await wait(350); $("#start").remove(); ss.destroy(); home("learn"); cloud(); } catch { $("#go").disabled = false; } };
+  $("#go").onclick = async () => { $("#go").disabled = true; A.init(); fx("train"); try { await boot; A.load("common").catch(() => { }); Hi.warm(); await wait(350); $("#start").remove(); ss.destroy(); home("learn"); cloud(); } catch { $("#go").disabled = false; } };
 }
