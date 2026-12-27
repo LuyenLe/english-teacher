@@ -74,8 +74,8 @@ if __name__ == "__main__":
     OUT = sys.argv[1]; SH = sys.argv[2:]; os.makedirs(OUT, exist_ok=True); info = {}
     for i, T in enumerate(HI):
         beat = 60 / T["bpm"]; bars = [0, 1, 0, 1, 2, 3]; hit = (5 * 4 + 2) * beat; secs = hit + 2.4
-        sh = [(SH[(i * 2 + j) % len(SH)], (4 * b + 3) * beat - .05, .5) for j, b in enumerate((1, 3))] if SH else []  # "Hey!" on the last beat of every second bar
-        if SH: sh.append((SH[-1 - i % 2], hit - .05, .8))
+        sh = [(SH[(i + j) % (len(SH) - 2)], (4 * b + 3) * beat - .05, .75) for j, b in enumerate((1, 3))] if SH else []  # "Hey!" on the last beat of every second bar
+        if SH: sh.append((SH[-1 - i % 2], hit + (.55 if i % 2 else .1), 2.0 if i % 2 else 1.1))
         render(T, arrange(T, bars, True, i), f"{OUT}/hi{i}.mp3", secs, 80, sh); info[f"hi{i}"] = [round(beat, 4), round(hit, 3), round(secs, 2)]
     for n, T in LOOP.items():
         L = len(T["m"].split()) // 8; beat = 60 / T["bpm"]; render(T, arrange(T, list(range(L)) * 2, False, 9), f"{OUT}/{n}.mp3", 2 * L * 4 * beat + .6, 56); info[n] = [round(beat, 4), round(L * 4 * beat, 4)]
