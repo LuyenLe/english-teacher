@@ -259,7 +259,7 @@ test: mustard cartoon outside bedroom ; plamper zoncart ; bonter
 == M6 | The weak sound in long words | Âm lướt trong từ dài
 open: Trong từ dài, có nhịp nói to và có nhịp nói thật nhẹ, gần như ơ. Con nghe nhé!
 - Nhịp mạnh và nhịp lướt
-+ t | ba na na | {banana}. Nhịp giữa nói to. Hai nhịp kia chỉ lướt nhẹ.
++ t | ba na na | {banana}. Nhịp ở giữa đọc to hơn. Hai nhịp còn lại đọc nhẹ thôi.
 + t | a bout | {about}. Chữ a ở đầu chỉ nói ơ thật nhẹ.
 + syl | a-way a-bout ba-na-na pan-da so-fa sev-en
 + beat | ba-na-na=2 a-bout=2 pan-da=1 so-fa=1 a-way=2 lem-on=1 bal-loon=2

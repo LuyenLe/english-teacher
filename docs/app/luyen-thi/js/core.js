@@ -41,17 +41,22 @@ const A = {
     const n = c.createBuffer(1, c.sampleRate, c.sampleRate), d = n.getChannelData(0); for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1; this.noise = n;
     document.addEventListener("visibilitychange", () => document.hidden ? c.suspend() : c.resume());
   },
+  /** The guide has two voices that take turns: every other lesson uses the second one. code: the lesson on screen. */
+  lesson(code, i) { this.code = code; this.two = i % 2 === 1; },
   async load(code) {
+    if (code === "common" && this.two) await this.load("common2").catch(() => { });
     if (this.buf[code]) return; this.p ||= {};
     return this.p[code] ||= (async () => {
-      const [i, b] = await Promise.all([getJ("data/audio.json").then(d => d[code]), fetch(`audio/${code}.mp3`).then(r => { if (!r.ok) throw Error("audio " + r.status); return r.arrayBuffer(); })]);
+      const [i, b] = await Promise.all([getJ("data/audio.json").then(d => d[code] || Promise.reject(Error("no pack " + code))), fetch(`audio/${code}.mp3`).then(r => { if (!r.ok) throw Error("audio " + r.status); return r.arrayBuffer(); })]);
       let ctx = this.ctx; try { ctx = new OfflineAudioContext(1, 1, 24000); } catch { }
       this.buf[code] = await new Promise((ok, no) => { const p = ctx.decodeAudioData(b, ok, no); p && p.then && p.then(ok, no); }); this.idx[code] = i;
-      const ks = Object.keys(this.buf).filter(k => k !== "common"); if (ks.length > 3) { delete this.buf[ks[0]]; delete this.idx[ks[0]]; }
+      const ks = Object.keys(this.buf).filter(k => !k.startsWith("common")); if (ks.length > 3) { delete this.buf[ks[0]]; delete this.idx[ks[0]]; }
     })().finally(() => delete this.p[code]);
   },
-  find(k) { for (const c in this.idx) if (this.idx[c][k]) return [this.buf[c], this.idx[c][k]]; return null; },
+  find(k) { for (const c of [this.two && k[0] === "v" && "common2", this.code, ...Object.keys(this.idx).filter(c => c !== "common2")]) if (this.idx[c]?.[k]) return [this.buf[c], this.idx[c][k]]; return null; },
   has(k) { return !!this.find(k); },
+  /** Milliseconds still missing to a full second of quiet after a sentence of one of these kinds ("v" guide, "s" English). */
+  gap(kinds) { return this.last && kinds.includes(this.last[0]) ? Math.max(0, 1000 - (performance.now() - this.last[1])) : 0; },
   stop() { if (this.cur) { const s = this.cur; this.cur = null; try { s.src.onended = null; s.src.stop(); } catch { } s.end(); } },
   /** Loudness of the voice right now, 0 to 1, for mouths. -1 when nothing is playing. */
   level() { if (!this.an || !this.cur) return -1; const n = performance.now(); if (n - (this.lt || 0) < 12) return this.lv; this.lt = n; this.an.getFloatTimeDomainData(this.wave); let e = 0; for (const x of this.wave) e += x * x; const v = Math.min(1, Math.sqrt(e / 512) * 6.5); return this.lv = v > (this.lv || 0) ? v : (this.lv || 0) * .72 + v * .28; },
@@ -60,9 +65,10 @@ const A = {
     this.stop(); const f = this.find(k); if (!f || !this.ctx) return Promise.resolve(false);
     const [b, [at, len, tm]] = f, s = this.ctx.createBufferSource(), r = opt.rate || 1; s.buffer = b; s.playbackRate.value = r; s.connect(this.voice); duck(1);
     return new Promise(res => {
-      const tim = [], me = { src: s, end() { tim.forEach(clearTimeout); duck(0); opt.word && opt.word(-1); res(true); } }; this.cur = me;
-      if (opt.word && tm) tm.forEach((t, i) => tim.push(setTimeout(() => opt.word(i), t * 1000 / r)));
-      const done = () => { if (this.cur === me) { this.cur = null; me.end(); } }; s.onended = done; tim.push(setTimeout(done, (len + .3) / r * 1000 + 400)); s.start(0, Math.max(0, at - .02), len + .08);
+      const c = this.ctx, t0 = c.currentTime, late = .04 + (c.outputLatency || c.baseLatency || 0), me = { src: s, end() { clearInterval(tm0); duck(0); opt.word && opt.word(-1); res(true); } }; this.cur = me;
+      /* The clock of the sound itself drives the words, so a paused film pauses them too, and a word lights up when it is heard, never before. */
+      let wi = -1; const done = () => { if (this.cur === me) { this.cur = null; this.last = [k[0], performance.now()]; me.end(); } }, tm0 = setInterval(() => { const t = (c.currentTime - t0 - late) * r; if (opt.word && tm) { let i = wi; while (i + 1 < tm.length && tm[i + 1] <= t) i++; if (i !== wi) opt.word(wi = i); } if (t > len + .3 + .4 * r) done(); }, 25);
+      s.onended = done; s.start(0, Math.max(0, at - .02), len + .08);
     });
   },
 };

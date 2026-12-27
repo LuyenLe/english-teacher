@@ -25,6 +25,8 @@ const VC = {
   /** The result on screen: verdict, share of words, each missed word with a tip; tap a word to hear it. */
   html(t, j) { const S = t.split(/\s+/).filter(x => /[a-z0-9]/i.test(x)); return `<div class="vj v${j.v}"><b>${ico(j.v === 2 ? "ok" : j.v ? "spk" : "redo")}${this.LB[j.v]}</b><em>${Math.round(j.sc * 100)}<small>%</small></em><p>${j.words.map((w, i) => `<button class="${w.ok ? "ok" : "miss"}" data-i="${i}">${esc((S[i] || w.want.join(" ")).replace(/[.,!?]+$/, ""))}</button>`).join(" ")}</p>${j.v < 2 ? `<ul>${j.words.map((w, i) => [w, i]).filter(x => !x[0].ok).slice(0, 3).map(([w, i]) => `<li><b>${esc((S[i] || "").replace(/[.,!?]+$/, ""))}</b> ${esc(this.tip(w))}</li>`).join("")}</ul>` : ""}</div>`; },
   /** Hear single words out of the sentence's own recording. */
+  /** Words that were missed: look at the mouth. */
+  mouths(el, t, j) { if (typeof mouthSheet === "undefined" || j.v === 2) return; const S = t.split(/\s+/).filter(x => /[a-z0-9]/i.test(x)).map(x => x.replace(/[^A-Za-z']/g, "")), bad = j.words.map((w, i) => w.ok ? -1 : i).filter(i => i >= 0); $$("li", el).forEach((li, n) => { const w = S[bad[n]], p = w && mouthOf(w), k = w && ["w:" + w, "w:" + w.toLowerCase(), "s::" + w].find(k => A.has(k)); if (!p || !k) return; li.append(h(mouthBtn("Xem miệng"))); $(".mobtn", li).onclick = () => { A.stop(); mouthSheet(p, k, w); }; }); },
   bind(el, key) { $$("[data-i]", el).forEach(b => b.onclick = () => { b.classList.add("hit"); setTimeout(() => b.classList.remove("hit"), 500); A.part(key, +b.dataset.i); }); },
   /** Listen once with the browser's recogniser. on(judgement) while speaking. Resolves a judgement, {v:-1} for silence, or {err}. */
   hear(t, on) {
@@ -50,7 +52,7 @@ const VC = {
         } else { K.innerHTML = this.kbHTML() + `<button class="lnk">Bỏ qua</button>`; j = await r.w(Promise.race([this.kb(K, t), new Promise(q => $(".lnk", K).onclick = () => q(null))])); if (!j) return best; }
         if (j.err) { K.innerHTML = `<p class="turn">Ở đây chưa dùng được micro.</p>`; await r.wait(2000); return best; }
         if (j.v < 0) { K.innerHTML = `<p class="turn">Máy chưa nghe thấy gì. Nói to hơn nhé.</p>`; await r.P("sayno"); if (tr > 1) return best; continue; }
-        best = Math.max(best || 0, j.sc); if (!tr) mark("mic", t, j.v === 2); K.className = "sayb res"; K.innerHTML = this.html(t, j); this.bind(K, o.key); if (j.v === 2) { fx("good"); burst(K, 10); await r.P("sayok"); return 1; }
+        best = Math.max(best || 0, j.sc); if (!tr) mark("mic", t, j.v === 2); K.className = "sayb res"; K.innerHTML = this.html(t, j); this.bind(K, o.key); this.mouths(K, t, j); if (j.v === 2) { fx("good"); burst(K, 10); await r.P("sayok"); return 1; }
         fx(j.v ? "star" : "wrong"); await r.P("sayno"); await o.model(); const F = h(`<div class="vja"><button class="btn sm" data-g="0">Tiếp${ico("next")}</button><button class="btn sm go" data-g="1">${ico("mic")}Nói lại</button></div>`); K.append(F); if ((await r.tap($$(".btn", F))).dataset.g === "0") return best;
       }
       return best;

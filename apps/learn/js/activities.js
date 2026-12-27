@@ -130,8 +130,8 @@ const ACT = {
       if (a.tip) { await r.P("sndm"); if (mo) { mb = mouthBox(a.p, "p:" + a.p, a.g); r.set(`<div class="mrow"><button class="ac kL" id="bud">${buddy(a.g)}</button></div>`, "wide"); r.b.firstChild.append(mb); await mb.say(r); await r.vi(a.tip); await mb.say(r); } else await r.vi(a.tip); } if (!mb) { r.host.classList.add("talk"); await r.ph(a.p); r.host.classList.remove("talk"); } await r.wait(300);
     }, async () => {
       let e = $("#bud", r.b) || face(); r.phase("tog"); await r.P("sndt"); for (let i = 0; i < 2; i++) { e.classList.add("pulse"); if (mb && mb.isConnected) await mb.say(r); else await r.ph(a.p); await r.wait(850); e.classList.remove("pulse"); await r.wait(120); }
-      if (mb) { e = face(); r.b.append(h(mouthBtn())); $(".mobtn", r.b).onclick = () => { if (!A.cur) { fx("pick"); mouthSheet(a.p, "p:" + a.p, a.g.replace("_e", "‑e")); } }; }
-      r.phase("you"); await r.P("sndy"); const ex = $$(".wbtn", r.b); let t = await r.tap([e, ...ex]); const go = h(`<button class="btn go">Tiếp${ico("next")}</button>`); r.b.append(h(`<div class="foot"></div>`)); $(".foot", r.b).append(go);
+      if (mb) { e = face(); r.b.append(h(`<div class="foot">${mouthBtn()}</div>`)); $(".mobtn", r.b).onclick = () => { if (!A.cur) { fx("pick"); mouthSheet(a.p, "p:" + a.p, a.g.replace("_e", "‑e")); } }; }
+      r.phase("you"); await r.P("sndy"); const ex = $$(".wbtn", r.b); let t = await r.tap([e, ...ex]); const go = h(`<button class="btn go">Tiếp${ico("next")}</button>`); $(".foot", r.b) || r.b.append(h(`<div class="foot"></div>`)); $(".foot", r.b).append(go);
       while (t !== go) { if (t === e) { e.classList.add("hop"); await r.ph(a.p); e.classList.remove("hop"); } else await r.word(t.dataset.w); t = await r.tap([e, ...ex, go]); }
     });
   },

@@ -77,7 +77,7 @@ en:How did Pearl change? | *She learned that she was brave. | She became a sailo
 write: The brave cat lit the lamp. = Con mèo dũng cảm đã thắp đèn.
 
 == L06-07 | Sequence and cause | Thứ tự và nguyên nhân
-open: First, next, then, last. Và vì sao chuyện đó xảy ra? Mình cùng xếp lại nhé!
+open: Chuyện gì xảy ra trước, chuyện gì xảy ra sau? Và vì sao lại như vậy? Mình cùng xếp lại nhé!
 - Thứ tự
 + t | First, Next, Then, Last | Bốn từ này giúp mình biết việc nào trước, việc nào sau.
 + seq | First, I put on my socks. / Next, I put on my boots. / Then, I ran out to play. / Last, I came home for tea.

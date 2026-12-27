@@ -14,6 +14,9 @@ Hiệu lực: đến 07:00 ngày 25/12/2026 (giờ Việt Nam). Cập nhật m�
   - Nhân vật xoay người theo hướng đi và quay mặt vào nhau khi nói chuyện.
 - **Phương án:** hình khẩu hình vẽ theo mô tả phổ biến về cách tạo âm tiếng Anh Mỹ. Đây là NHÁP, cần chuyên gia phát âm xem trước khi dùng chính thức.
 - **Âm thanh:** cả hai giọng hướng dẫn và giọng nhân vật đều là giọng máy, bản nháp. Giọng trẻ em làm bằng cách nâng cao độ và thu nhỏ giọng người lớn, không lấy giọng của trẻ thật.
+- **Đã kiểm tra:** người học tự động đi hết bài của cả năm app (96, 40, 30, 33, 28 bài và 4 đề), không lỗi trang, không thiếu tiếng; tua, nghe lại, dừng trong phim ở cỡ điện thoại và máy tính; hai giọng hướng dẫn đúng thứ tự bài và nghỉ hơn 1 giây giữa hai câu; xem hình khẩu hình của từng âm.
+- **Còn hạn chế:** máy nghe lại chưa nhận ra chắc chắn vài chục tiếng rất ngắn của hai giọng hướng dẫn và một số âm tiết ghép tự đặt; 31 âm tiết ghép chưa đạt nên không phát tiếng.
+- Trang đánh số phiên bản cho mỗi tệp để máy không trộn bản cũ và bản mới.
 - **Chưa kiểm tra:** giọng thật qua micro, điện thoại thật, giáo viên, người học thật.
 - **Trạng thái nội dung:** vẫn là NHÁP. Không merge, không phát hành production.
 

@@ -7,7 +7,7 @@ const pc = n => RIG[n] ? `<span class="pic rg">${rig(n)}</span>` : pic(n);
 
 /* ---------- acting out a sentence ---------- */
 const HB = { automobile: -10, balloon: -10, "billed-cap": 224, "t-shirt": 115 }, HT = { red: 0, blue: 215, green: 125, yellow: 48 };
-const tint = (a, h) => { const d = HT[h] - (HB[a.name] ?? 0), e = $(".pic", a.el); if (e && h) e.style.filter = `hue-rotate(${d}deg)${h === "yellow" ? " brightness(1.35) saturate(1.3)" : h === "green" ? " brightness(1.05)" : ""}`; };
+const tint = (a, h) => { const d = HT[h] - (HB[a.name] ?? 0), e = $(".pic,.rig", a.el); if (e && h) e.style.filter = `hue-rotate(${d}deg)${h === "yellow" ? " brightness(1.35) saturate(1.3)" : h === "green" ? " brightness(1.05)" : ""}`; };
 async function enact(r, sc, D, L) {
   const G = {}; for (const [k, v] of D) G[k] = v; const id = v => v === "me" ? KID : v; let bg = G.b || L.bg; if (G.v === "swim" && !/pond|sea|beach/.test(bg)) bg = "pond"; sc.bg(bg); $$(".tbub", sc.el).forEach(e => e.remove()); sc.beats = 1; sc.cam && (sc.cam.s.t = 1);
   const H = sc.el.clientHeight || 300, u = v => v * sc.U / H * 100, two = G.o || G.d || G.e || G.p || G.cmp, sx = two ? 29 : 50, put = (n, o, go) => sc.put(n, o, go), an = (a, n) => a && sc.anim(a, n), w = ms => r.wait(ms); let S, O, E2, truth = null;
@@ -28,7 +28,7 @@ async function enact(r, sc, D, L) {
   if (G.e) { E2 = put(G.e, { x: S ? 73 : 50, s: 1.15 }, 1); fx(FX[G.s] ? G.s : "pop"); if (G.f) an(E2, G.f); await w(350); } if (G.f && G.d) { an(E2, G.f); G.f === "sing" && notes(E2); fx("music"); }
   async function no(a) { const m = put("cross-mark", { x: a ? a.x : 50, y: 34, s: .85 }, 1); an(m, "pop"); fx("wrong"); a && an(a, "shake"); await w(700); }
   function notes(a) { const m = put("musical-notes", { x: a.x + 12, y: 34, s: .7 }, 1); an(m, "fly"); a.el.classList.add("talk"); setTimeout(() => a.el.classList.remove("talk"), 1900); }
-  const obj = async o => { const n = +G.n || 1; for (let i = 0; i < n; i++) { const a = put(G.o + (n > 1 ? "~" + i : ""), { x: (S ? 66 : 50) + (i - (n - 1) / 2) * 15, s: (+G.z || 1) * (n > 1 ? .8 : 1.15), ...o }, 1); if (G.h) tint(a, G.h); O = a; fx("pop"); if (n > 1) await w(260); } if (G.q && !G.c) { const e = $(".pic", O.el); e.style.filter = "brightness(0) opacity(.75)"; await w(1100); e.style.filter = ""; fx("ding"); sc.rm("red-question-mark"); } await w(300); return O; };
+  const obj = async o => { const n = +G.n || 1; for (let i = 0; i < n; i++) { const a = put(G.o + (n > 1 ? "~" + i : ""), { x: (S ? 66 : 50) + (i - (n - 1) / 2) * 15, s: (+G.z || 1) * (n > 1 ? .8 : 1.15), ...o }, 1); if (G.h) tint(a, G.h); O = a; fx("pop"); if (n > 1) await w(260); } if (G.q && !G.c) { const e = $(".pic,.rig", O.el); e.style.filter = "brightness(0) opacity(.75)"; await w(1100); e.style.filter = ""; fx("ding"); sc.rm("red-question-mark"); } await w(300); return O; };
   const V = {
     async run() { fx("run"); let t = sc.set(S, { x: 88 }, 1); if (S.mv) S.mv.T = t = t * .62; await w(t * 1000 + 80); fx("run"); t = sc.set(S, { x: sx }, 1); if (S.mv) S.mv.T = t = t * .62; await w(t * 1000 + 100); },
     async walk() { const t = sc.set(S, { x: E2 ? E2.x - 22 : 72 }, 1); await w(t * 1000 + 150); an(S, "hop"); }, async jump() { an(S, "hop"); fx("boing"); await w(850); an(S, "hop"); fx("boing"); await w(900); },
@@ -73,7 +73,7 @@ async function sayIt(r, t, o = {}) {
         j = await r.w(VC.hear(t, paint)); o.stop && o.stop(); K.classList.remove("rec"); if (j.err) { K.innerHTML = `<p class="turn">${TX.off}</p>`; ST.set.micno = 1; Store.save(); await r.wait(1800); K.remove(); return sayIt(r, t, { ...o, quiet: 1 }); }
         if (j.v < 0) { K.innerHTML = `<p class="turn">Máy chưa nghe thấy gì. Nói to và gần máy hơn nhé.</p>`; await r.P("sayno"); if (tr > 1) return best; continue; }
       }
-      best = Math.max(best, j.sc); mark("say", t, !tr && j.sc >= .74); logSay(t, j); o.on && o.on(j); miss(j); K.className = "sayb res"; K.innerHTML = VC.html(t, j); VC.bind(K, sk(t, who)); down();
+      best = Math.max(best, j.sc); mark("say", t, !tr && j.sc >= .74); logSay(t, j); o.on && o.on(j); miss(j); K.className = "sayb res"; K.innerHTML = VC.html(t, j); VC.bind(K, sk(t, who)); VC.mouths(K, t, j); down();
       if (j.v === 2) { fx("good"); burst(K, 10); await r.P("sayok"); await r.wait(350); return 1; }
       fx(j.v ? "star" : "wrong"); await r.P(j.v ? "saymid" : "sayno"); await speak(r, t, null, who); const F = h(`<div class="vja"><button class="btn sm" data-g="0">Tiếp${ico("next")}</button><button class="btn sm go" data-g="1">${ico("mic")}Nói lại</button></div>`); K.append(F); down(); const e = await r.tap($$(".btn", F)); if (e.dataset.g === "0") return best; clean();
     } return best;
@@ -90,6 +90,8 @@ const RC = { who: "#2f7de1", do: "#e8492f", what: "#219653", where: "#8e4fd0", w
 const pcs = l => l.p.split(/(\{\d\})/).filter(x => x.trim() || /\{/.test(x)).map(x => /^\{/.test(x) ? +x[1] - 1 : x.trim());
 function trainHTML(l, q, o = {}) { let first = true; return `<div class="train"><span class="loco">${pic("locomotive")}</span>${pcs(l).map(x => { if (typeof x === "string") { const c = /^[.,?!]+$/.test(x); const z = c ? `<span class="pun">${x}</span>` : `<span class="lit">${words(first ? cap1(x) : x)}</span>`; first = false; return z; } const s = l.sl[x], j = q && q[x] != null ? q[x] : null, t = j == null ? "" : s.o[j][0]; const z = `<span class="cg ${j == null ? "empty" : ""}" data-s="${x}" style="--c:${RC[s.r]}"><small>${esc(s.n)}</small><b>${j == null ? "?" : words(first ? cap1(t) : t)}</b></span>`; first = false; return z; }).join("")}</div>`; }
 const cap1 = t => t[0].toUpperCase() + t.slice(1);
+/* short words get a picture of the mouth */
+const mouthWord = t => { if (typeof mouthOf === "undefined") return ""; const p = t.split(/\s+/).map(mouthOf); return p.every(Boolean) && p.join(" ").split(" ").length < 9 ? p.join(" ") : ""; };
 const stageBox = (c = "") => `<div class="scene mini ${c}"></div>`;
 const bankHTML = (l, B) => `<div class="bank">${l.sl.map((s, i) => `<div class="bk1" style="--c:${RC[s.r]}">${B[i].map(j => `<button class="tl1" data-s="${i}" data-j="${j}">${esc(s.o[j][0])}</button>`).join("")}</div>`).join("")}</div>`;
 const newScene = r => { r.sc?.destroy(); return r.sc = new Scene($(".scene", r.b)); };
@@ -110,7 +112,7 @@ const kbTG = () => `<button class="tg ${ST.set.kb ? "on" : ""}" data-s="kb" role
 Object.assign(ACT, {
   /** New words: hear, repeat, then find them by ear. */
   async words(r) {
-    const W0 = r.L.w; await r.P("words"); for (let i = 0; i < W0.length; i++) { const [t, v, p] = W0[i]; r.phase("demo"); r.set(`<div class="wcard"><button class="wpic">${pc(p)}</button><div class="en">${words(t)}</div><p class="vn">${esc(v)}</p></div><div class="dots">${W0.map((_, j) => `<i class="${j <= i ? "on" : ""}"></i>`).join("")}</div>`); fx("pop"); await r.wait(350); await hostSay(r, t, $(".en", r.b)); await r.wait(350); await hostSay(r, t, $(".en", r.b)); r.phase("tog"); $(".wpic", r.b).classList.add("bnc"); await sayIt(r, t, { short: 1, quiet: i > 0, nomic: 1, el: $(".en", r.b) }); fx("star"); }
+    const W0 = r.L.w; await r.P("words"); for (let i = 0; i < W0.length; i++) { const [t, v, p] = W0[i]; r.phase("demo"); r.set(`<div class="wcard"><button class="wpic">${pc(p)}</button><div class="en">${words(t)}</div><p class="vn">${esc(v)}</p></div><div class="dots">${W0.map((_, j) => `<i class="${j <= i ? "on" : ""}"></i>`).join("")}</div>`, "wide"); fx("pop"); await r.wait(350); await hostSay(r, t, $(".en", r.b)); await r.wait(350); await hostSay(r, t, $(".en", r.b)); const mp = mouthWord(t); if (mp) { const b = mouthBox(mp, sk(t), t); $(".wcard", r.b).append(b); $(".wcard", r.b).classList.add("mo"); if (!i) await r.P("mouth"); await b.say(r); await r.wait(300); $(".wcard", r.b).classList.add("go"); } r.phase("tog"); $(".wpic", r.b).classList.add("bnc"); await sayIt(r, t, { short: 1, quiet: i > 0, nomic: 1, el: $(".en", r.b) }); fx("star"); }
     r.phase("you"); await r.P("pick"); const pool = shuffle(W0.map((_, i) => i)).slice(0, 5); for (const i of pool) { const o = shuffle([i, ...shuffle(W0.map((_, j) => j).filter(j => W0[j][2] !== W0[i][2])).slice(0, 3)]); r.set(`<button class="spk">${ico("spk")}</button><div class="grid g2w">${o.map(j => `<button class="card" data-j="${j}">${pc(W0[j][2])}</button>`).join("")}</div>`); const say = () => hostSay(r, W0[i][0]); $(".spk", r.b).onclick = () => { if (!A.cur) say().catch(() => { }); }; await say(); const ok = await r.choose($$(".card", r.b), e => +e.dataset.j === i, { again: say }); mark("lis", W0[i][0], ok); r.set(`<div class="wcard"><span class="wpic">${pc(W0[i][2])}</span><div class="en">${words(W0[i][0])}</div></div>`); fx("good"); await hostSay(r, W0[i][0], $(".en", r.b)); await r.wait(250); }
     await r.yay(1);
   },
@@ -188,26 +190,8 @@ Object.assign(ACT, {
     r.set(`<div class="sumj"><div class="pct" style="--p:${m}"><b>${m}</b><small>${self ? "tự chấm" : "điểm"}</small></div><h2 class="sech">${m >= 90 ? "Rất rõ" : m >= 70 ? "Khá rõ, còn vài từ" : "Nên luyện thêm"}</h2><div class="jl">${J.map(([t, v, s], i) => `<button data-i="${i}" class="v${s === 1 ? 2 : s >= .7 ? 1 : 0}">${ico("spk")}<span><b>${esc(t)}</b><small>${esc(v)}</small></span><em>${Math.round(s * 100)}</em></button>`).join("")}</div>${self ? "" : `<p class="note">Điểm là phần trăm số từ máy nghe ra. Máy chưa chấm từng âm, trọng âm hay ngữ điệu.</p>`}</div>`); $$(".jl button", r.b).forEach(b => b.onclick = () => { const x = a.it[+b.dataset.i]; A.play(sk(x[0], x[2] || "")); });
     const lo = J.map((x, i) => [x[2], i]).filter(x => x[0] < 1).map(x => a.it[x[1]]); const F = h(`<div class="foot">${lo.length ? `<button class="btn" id="ja">${ico("redo")}Nói lại ${lo.length} câu</button>` : ""}<button class="btn go" id="jx">Xong</button></div>`); r.b.append(F); const e = await r.tap($$(".btn", F)); if (e.id === "ja") return ACT.judge(r, { it: lo });
   },
-  async kfilm(r, a) { if (!a.solo) await r.P(a.dub ? "dub" : "filmin"); await playFilm(r, r.L.film, a); },
+  async kfilm(r, a) { const F = r.L.film; if (!a.solo) await filmIntro(r, F, a.dub ? "dub" : "filmin"); await reel(r, F, { solo: a.solo, dub: a.dub ? F.by : "" }); },
 });
 /* spaced review of single sentences */
 const GAP = [1, 3, 7, 16, 35]; function sched(k, g) { const S = ST.sr ||= {}, o = S[k] ||= { b: -1 }; if (CUR?.quiet) return; o.b = g === 2 ? Math.min(4, o.b + 1) : g === 1 ? Math.max(0, o.b) : 0; o.d = addDays(today(), GAP[o.b]); Store.save(); }
 
-/* ---------- films, and dubbing them ---------- */
-async function playFilm(r, F, { dub, solo } = {}) {
-  r.phase(""); $("#model").hidden = true; const sd = seedOf(r.code || "K01");
-  for (; ;) {
-    r.set(`<div class="cine"><div class="scene"></div><div class="sub"></div><div class="dubb"></div><div class="ctl"><button id="pp" aria-label="Tạm dừng">${ico("pause")}</button><div class="tl"><i></i></div><button id="skip" aria-label="Bỏ qua">${ico("next")}</button></div></div>`, "wide"); document.body.classList.add("cinema"); const sc = r.sc = new Scene($(".scene", r.b), { cam: 1 }), sub = $(".sub", r.b), tl = $(".tl i", r.b), box = $(".dubb", r.b), pp = $("#pp", r.b); let paused = false, skip = false;
-    pp.onclick = () => { paused = !paused; pp.innerHTML = ico(paused ? "play" : "pause"); r.b.classList.toggle("still", paused); paused ? A.ctx.suspend() : A.ctx.resume(); }; $("#skip", r.b).onclick = () => { if (paused) pp.onclick(); skip = true; A.stop(); };
-    const G = Object.create(r); G.w = async p => { const v = await r.w(p); while (paused) await r.w(wait(120)); if (skip) throw "skip"; return v; }; G.wait = ms => G.w(wait(ms));
-    try {
-      MU.play("film", sd); sc.bg(F.b[0].bg || "garden"); const tt = h(`<div class="title">${pic("clapper-board")}<b>${esc(F.t)}</b></div>`); $(".scene", r.b).append(tt); try { if (!await G.w(A.play("v:" + F.t))) await G.wait(1200); await G.wait(400); } finally { tt.remove(); }
-      for (let i = 0; i < F.b.length; i++) {
-        const b = F.b[i]; tl.style.width = i / F.b.length * 100 + "%"; const mv = sc.beat(b, fx); await G.wait(b.t ? Math.min(mv, .7) * 1000 + 250 : Math.max(mv, 1.5) * 1000); if (!b.t) continue; const en = b.w !== "vi"; sub.innerHTML = en ? `<p class="big en">${words(b.t)}</p><p class="vn">${esc(b.v)}</p>` : `<p class="vi">${esc(b.t)}</p>`;
-        const mine = dub && b.w === F.by; if (en) sc.talk(b.w, true); try { if (!en) { if (!await G.w(A.play("v:" + b.t))) await G.wait(1200 + b.t.length * 60); } else await speak(G, b.t, sub, b.w); } finally { en && sc.talk(b.w, false); }
-        if (mine) { sub.classList.add("mine"); A.mute = 1; await sayIt(G, b.t, { box, el: sub, quiet: 1, short: 1, who: b.w, start: () => sc.talk(b.w, true), stop: () => sc.talk(b.w, false) }); A.mute = 0; sub.classList.remove("mine"); fx("star"); } await G.wait(430);
-      }
-    } catch (e) { if (e !== "skip") throw e; } finally { A.mute = 0; box.innerHTML = ""; }
-    try { tl.style.width = "100%"; for (const k in sc.a) sc.anim(sc.a[k], "dance"); sub.innerHTML = `<p class="big">The end</p>`; fx("cheer"); burst(r.b, 26); ST.films = [...new Set([...(ST.films || []), r.code])]; Store.save(); await r.wait(500); const ctl = $(".ctl", r.b); ctl.innerHTML = `<button class="btn ghost" id="ag">${ico("redo")}Xem lại</button><button class="btn go" id="dn">${solo ? "Đóng" : "Tiếp"}${ico("next")}</button>`; const e = await r.tap([$("#ag", ctl), $("#dn", ctl)]); if (e.id === "dn") return; } finally { MU.stop(); sc.destroy(); r.sc = null; document.body.classList.remove("cinema"); if (paused) A.ctx.resume(); }
-  }
-}

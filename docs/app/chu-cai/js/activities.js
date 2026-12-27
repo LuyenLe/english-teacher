@@ -1,7 +1,7 @@
 /* Every activity follows one order: the app shows how (Xem mẫu), the child does the same one with help (Làm cùng), then new ones alone (Con làm). */
 const STOP = { stop: 1 }, REDO = { redo: 1 };
 const h = s => { const t = document.createElement("template"); t.innerHTML = s.trim(); return t.content.firstElementChild; };
-const ICO = { eye: '<path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>', two: '<circle cx="8" cy="8" r="3.500"/><circle cx="17" cy="9" r="2.800"/><path d="M2 20c0-4 3-6 6-6s6 2 6 6M15 14c4-.500 7 2 7 5"/>', star: '<path d="m12 3 2.800 5.900 6.400.800-4.700 4.400 1.200 6.400L12 17.400 6.300 20.500l1.200-6.400L2.800 9.700l6.400-.800z"/>', spk: '<path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16.500 8.500a5 5 0 0 1 0 7M19 6a9 9 0 0 1 0 12"/>', next: '<path d="M5 12h13M13 6l6 6-6 6"/>', mic: '<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/>', play: '<path d="M7 4.500v15l12-7.500z" fill="currentColor"/>', pause: '<path d="M8 5v14M16 5v14"/>', redo: '<path d="M4 12a8 8 0 1 0 2.500-5.800M4 4v4.500h4.500"/>', x: '<path d="M6 6l12 12M18 6 6 18"/>', ok: '<path d="m5 13 4.500 4.500L19 7"/>', lock: '<rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>', pen: '<path d="m4 20 1-5L16 4l4 4L9 19z"/>', back: '<path d="M19 12H6M11 6l-6 6 6 6"/>', eq: '<path d="M6 9h12M6 15h12"/>', ne: '<path d="M6 9h12M6 15h12M15 5 9 19"/>' };
+const ICO = { eye: '<path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>', two: '<circle cx="8" cy="8" r="3.500"/><circle cx="17" cy="9" r="2.800"/><path d="M2 20c0-4 3-6 6-6s6 2 6 6M15 14c4-.500 7 2 7 5"/>', star: '<path d="m12 3 2.800 5.900 6.400.800-4.700 4.400 1.200 6.400L12 17.400 6.300 20.500l1.200-6.400L2.800 9.700l6.400-.800z"/>', spk: '<path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16.500 8.500a5 5 0 0 1 0 7M19 6a9 9 0 0 1 0 12"/>', next: '<path d="M5 12h13M13 6l6 6-6 6"/>', mic: '<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/>', play: '<path d="M7 4.500v15l12-7.500z" fill="currentColor"/>', pause: '<path d="M8 5v14M16 5v14"/>', redo: '<path d="M4 12a8 8 0 1 0 2.500-5.800M4 4v4.500h4.500"/>', x: '<path d="M6 6l12 12M18 6 6 18"/>', ok: '<path d="m5 13 4.500 4.500L19 7"/>', lock: '<rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>', pen: '<path d="m4 20 1-5L16 4l4 4L9 19z"/>', mouth: '<path d="M3 11q4-6 9-3 5-3 9 3-3 8-9 8t-9-8z"/><path d="M4 11.500q8 3 16 0"/>', back: '<path d="M19 12H6M11 6l-6 6 6 6"/>', eq: '<path d="M6 9h12M6 15h12"/>', ne: '<path d="M6 9h12M6 15h12M15 5 9 19"/>' };
 const ico = n => `<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICO[n]}</svg>`;
 const NAMESET = new Set(["pip", "tim", "sue", "joe", "pete", "eve", "meg", "rex"]);
 const show = w => NAMESET.has(w) ? w[0].toUpperCase() + w.slice(1) : w;
@@ -32,13 +32,13 @@ class Run {
   set(html, cls = "") { this.b.className = "board " + cls; this.b.innerHTML = html; this.b.scrollTop = 0; return this.b; }
   /* guide character: caption + voice */
   cap(t) { $("#cap").innerHTML = t ? esc(t).replace(/\{([^}]*)\}/g, "<b>$1</b>") : ""; $("#guide").classList.toggle("has", !!t); }
-  async vi(t) { if (!t) return; this.cap(t); this.host.classList.add("talk"); const ok = await this.w(A.play("v:" + t)).finally(() => this.host.classList.remove("talk")); if (!ok) await this.wait(Math.min(4500, 900 + t.length * 55)); }
+  async vi(t) { if (!t) return; const q = A.gap("vs"); if (q && self.APPMODE !== "adults") await this.wait(q); this.cap(t); this.host.classList.add("talk"); const ok = await this.w(A.play("v:" + t)).finally(() => this.host.classList.remove("talk")); if (!ok) await this.wait(Math.min(4500, 900 + t.length * 55)); }
   P(k) { if (k === "near" || k === "again") this.slip = 1; return this.vi(line(k) || DB.P[k]); }
   /* English: phoneme, word, sentence. A missing clip is never faked: the adult is asked to read it. */
   async ph(p) { if (!p) return; if (!await this.w(A.play("p:" + p))) await this.wait(250); }
   async word(w, o) { const k = ["w:" + w, "w:" + w.toLowerCase(), "s::" + w].find(k => A.has(k)); if (k) return this.w(A.play(k, o)); return this.adult(show(w)); }
   async sen(t, el, who = "", o = {}) {
-    const ws = el ? $$(".wd", el) : [], k = [`s:${who}:${t}`, `s::${t}`].find(k => A.has(k)); if (!k) return this.adult(t);
+    const ws = el ? $$(".wd", el) : [], k = [`s:${who}:${t}`, `s::${t}`].find(k => A.has(k)); if (!k) return this.adult(t); const q = A.gap("v"); if (q && self.APPMODE !== "adults") await this.wait(q);
     await this.w(A.play(k, { ...o, word: i => ws.forEach((x, j) => x.classList.toggle("on", i === j)) })); ws.forEach(x => x.classList.remove("on"));
   }
   async adult(t) { const e = h(`<div class="adult"><p>Từ này chưa có tiếng. Nhờ bố mẹ đọc cho con:</p><b>${esc(t)}</b><button class="btn">Đã đọc</button></div>`); this.b.append(e); await this.w(new Promise(r => $("button", e).onclick = r)); e.remove(); }
@@ -115,7 +115,7 @@ const ACT = {
       for (const x of a.it) { r.set(`<div class="show"><div class="ac kL dance big1">${buddy(x.l)}</div><div class="popin">${pic(x.i)}</div></div>`); fx("pop"); await r.wait(500); await r.w(A.play("n:" + x.l.toLowerCase())); await r.wait(350); await r.w(A.play("n:" + x.l.toLowerCase())); fx("ding"); await r.word(x.w); await r.wait(450); }
     }, async () => {
       r.set(`<div class="grid g3">${a.it.map((x, i) => `<button class="card lt" style="--i:${i}">${buddy(x.l)}${pic(x.i)}</button>`).join("")}</div>`); const c = $$(".card", r.b); await r.P("namey"); const left = new Set(c);
-      while (left.size) { const e = await r.tap(c), x = a.it[c.indexOf(e)]; e.classList.add("ac", "hop"); await r.w(A.play("n:" + x.l.toLowerCase())); await r.word(x.w); e.classList.remove("hop"); e.classList.add("yes"); left.delete(e); }
+      while (left.size) { const e = await r.tap(c), x = a.it[c.indexOf(e)]; e.classList.add("now"); await r.w(A.play("n:" + x.l.toLowerCase())); await r.wait(200); const t = h(`<span class="ct">${esc(show(x.w))}</span>`); e.append(t); await r.word(x.w); await r.wait(350); t.remove(); e.classList.remove("now"); e.classList.add("yes"); left.delete(e); }
       await r.yay(1);
     });
   },
@@ -124,12 +124,14 @@ const ACT = {
   async snd(r, a) {
     const T = a.g.replace("_e", "‑e"), wd = w => `<button class="wbtn" data-w="${esc(w)}">${parts(w).map(([t, p, g]) => `<span class="${g === a.g || (a.g === "nk" && "nk".includes(t)) ? "hl" : ""}">${esc(t)}</span>`).join("")}</button>`;
     const face = () => { r.set(`<div class="show"><button class="ac kL big1" id="bud">${buddy(a.g)}</button><div class="popin" id="pc">${pic(a.i)}</div></div><div class="exs">${a.ex.map(wd).join("")}</div>`); return $("#bud", r.b); };
+    const mo = canMouth(a.p) && A.has("p:" + a.p); let mb;
     await r.once("snd", async () => {
       let e = face(); fx("magic"); await r.wait(400); for (let i = 0; i < 2; i++) { e.classList.add("dance"); await r.ph(a.p); await r.wait(420); } e.classList.remove("dance"); if (A.has("w:" + a.w)) { $("#pc").classList.add("ac", "happy", "kE"); await r.word(a.w); await r.wait(250); }
-      if (a.tip) { await r.P("sndm"); await r.vi(a.tip); } r.host.classList.add("talk"); await r.ph(a.p); r.host.classList.remove("talk"); await r.wait(300);
+      if (a.tip) { await r.P("sndm"); if (mo) { mb = mouthBox(a.p, "p:" + a.p, a.g); r.set(`<div class="mrow"><button class="ac kL" id="bud">${buddy(a.g)}</button></div>`, "wide"); r.b.firstChild.append(mb); await mb.say(r); await r.vi(a.tip); await mb.say(r); } else await r.vi(a.tip); } if (!mb) { r.host.classList.add("talk"); await r.ph(a.p); r.host.classList.remove("talk"); } await r.wait(300);
     }, async () => {
-      const e = $("#bud", r.b) || face(); r.phase("tog"); await r.P("sndt"); for (let i = 0; i < 2; i++) { e.classList.add("pulse"); await r.ph(a.p); await r.wait(850); e.classList.remove("pulse"); await r.wait(120); }
-      r.phase("you"); await r.P("sndy"); const ex = $$(".wbtn", r.b); let t = await r.tap([e, ...ex]); const go = h(`<button class="btn go">Tiếp${ico("next")}</button>`); r.b.append(h(`<div class="foot"></div>`)); $(".foot", r.b).append(go);
+      let e = $("#bud", r.b) || face(); r.phase("tog"); await r.P("sndt"); for (let i = 0; i < 2; i++) { e.classList.add("pulse"); if (mb && mb.isConnected) await mb.say(r); else await r.ph(a.p); await r.wait(850); e.classList.remove("pulse"); await r.wait(120); }
+      if (mb) { e = face(); r.b.append(h(`<div class="foot">${mouthBtn()}</div>`)); $(".mobtn", r.b).onclick = () => { if (!A.cur) { fx("pick"); mouthSheet(a.p, "p:" + a.p, a.g.replace("_e", "‑e")); } }; }
+      r.phase("you"); await r.P("sndy"); const ex = $$(".wbtn", r.b); let t = await r.tap([e, ...ex]); const go = h(`<button class="btn go">Tiếp${ico("next")}</button>`); $(".foot", r.b) || r.b.append(h(`<div class="foot"></div>`)); $(".foot", r.b).append(go);
       while (t !== go) { if (t === e) { e.classList.add("hop"); await r.ph(a.p); e.classList.remove("hop"); } else await r.word(t.dataset.w); t = await r.tap([e, ...ex, go]); }
     });
   },
@@ -371,32 +373,12 @@ const Mic = {
 
 /* ---------- films ---------- */
 const seedOf = c => [...c].reduce((a, x) => a * 7 + x.charCodeAt(0), 5) % 997;
+/** One spoken line on the stage. A line with a translation is written in English and in Vietnamese. */
+async function sayBeat(r, sc, b, sub) {
+  const en = b.w !== "vi", pt = b.t.split(/(\{[^}]*\})/).filter(x => x.trim()), big = `<p class="big ${b.v ? "en" : ""}">${words(b.t.replace(/[{}]/g, ""))}</p>`; sub.innerHTML = en ? big + (b.v ? `<p class="vn">${esc(b.v)}</p>` : "") : `<p class="vi">${esc(b.t).replace(/\{([^}]*)\}/g, "<b>$1</b>")}</p>`; const ac = en && sc.talk(b.w, true);
+  try { if (!en) { if (!await r.w(A.play("v:" + b.t))) await r.wait(1200 + b.t.length * 60); } else if (/\{/.test(b.t)) for (const x of pt) { const k = x.replace(/[{}]/g, "").trim(), g = DB.gp[k.toLowerCase()]; if (g && k.length < 4) await r.ph(g); else if (A.has("w:" + k.toLowerCase())) await r.word(k.toLowerCase()); else await r.wait(300); await r.wait(180); } else { const k = [`s:${b.w || ""}:${b.t}`, `s::${b.t}`].find(k => A.has(k)); if (k) await r.sen(b.t, sub, b.w || ""); else await r.wait(1500 + b.t.length * 70); } } finally { ac && ac.el.classList.remove("talk"); }
+}
 /** Play stage beats with voices, sound effects and moving subtitles. */
-async function beats(r, sc, list, sub, ctl = {}) {
-  for (let i = ctl.at || 0; i < list.length; i++) {
-    const b = list[i]; ctl.at = i; ctl.onAt && ctl.onAt(i / list.length); const mv = sc.beat(b, fx); await r.wait(b.t ? Math.min(mv, .7) * 1000 + 250 : Math.max(mv, 1.5) * 1000);
-    if (b.t) {
-      const en = b.w !== "vi", pt = b.t.split(/(\{[^}]*\})/).filter(x => x.trim()); sub.innerHTML = b.v ? (b.r ? `<p class="big en">${words(b.t)}</p>` : "") + `<p class="vn ${b.r ? "" : "solo"}">${esc(b.v)}</p>` : en ? `<p class="big">${words(b.t.replace(/[{}]/g, ""))}</p>` : `<p class="vi">${esc(b.t).replace(/\{([^}]*)\}/g, "<b>$1</b>")}</p>`; const ac = en && sc.talk(b.w, true);
-      try { if (!en) { if (!await r.w(A.play("v:" + b.t))) await r.wait(1200 + b.t.length * 60); } else if (/\{/.test(b.t)) for (const x of pt) { const k = x.replace(/[{}]/g, "").trim(), g = DB.gp[k.toLowerCase()]; if (g && k.length < 4) await r.ph(g); else if (A.has("w:" + k.toLowerCase())) await r.word(k.toLowerCase()); else await r.wait(300); await r.wait(180); } else { const k = [`s:${b.w || ""}:${b.t}`, `s::${b.t}`].find(k => A.has(k)); if (k) await r.sen(b.t, sub, b.w || ""); else await r.wait(1500 + b.t.length * 70); } } finally { ac && ac.el.classList.remove("talk"); }
-      await r.wait(420);
-    }
-  }
-}
-async function film(r, a, solo) {
-  r.phase(""); $("#model").hidden = true; r.cap(""); if (!solo) { r.set(`<div class="show"><div class="ac kE happy">${pic("clapper-board")}</div></div>`); fx("drum"); await r.P("film"); }
-  for (; ;) {
-    r.set(`<div class="cine"><div class="scene"></div><div class="sub"></div><div class="ctl"><button id="pp" aria-label="Tạm dừng">${ico("pause")}</button><div class="tl"><i></i></div><button id="skip" aria-label="Tua tới">${ico("next")}</button></div></div>`, "wide"); document.body.classList.add("cinema"); const sc = new Scene($(".scene", r.b), { cam: 1 }), sub = $(".sub", r.b), tl = $(".tl i", r.b), sd = seedOf(r.code), pp = $("#pp", r.b); let paused = false, skip; const S = () => new Promise(q => skip = q); pp.onclick = () => { paused = !paused; pp.innerHTML = ico(paused ? "play" : "pause"); r.b.classList.toggle("still", paused); paused ? A.ctx.suspend() : A.ctx.resume(); }; const gate = Object.create(r); gate.w = async p => { const v = await r.w(p); while (paused) await r.w(wait(120)); return v; }; gate.wait = ms => gate.w(wait(ms)); let seg = 0; const segs = []; $("#skip", r.b).onclick = () => { if (paused) pp.onclick(); jump = true; A.stop(); }; let jump = false; gate.chk = () => { r.chk(); if (jump) throw "jump"; }; const g0 = gate.w; gate.w = async p => { const v = await g0(p); if (jump) throw "jump"; return v; };
-    try {
-      if (a.g.length || a.l.length || a.w.length) segs.push(async () => {
-        MU.play("dance", sd); sc.bg("stage"); sc.beat({ a: ["pip@14!dance", "pat@86!dance"] }); const row = [...a.l.map(([l, i, w]) => ({ t: l, i, w, k: "n:" + l.toLowerCase() })), ...a.g.map(([g, p, i, w]) => ({ t: g, i, w, k: "p:" + p }))]; let n = 0; const N = row.length + a.w.length;
-        for (const x of row) { sc.beat({ a: ["L:" + x.t + "@38^1.25!dance", ...(x.i ? [x.i + "@66,55^1.15!pop"] : [])] }); fx("pop"); sub.innerHTML = `<p class="big">${esc(x.t.replace("_e", "‑e"))}</p>`; await gate.wait(260); await gate.w(A.play(x.k)); await gate.wait(200); await gate.w(A.play(x.k)); if (x.w && A.has("w:" + x.w)) { sc.talk("pip", 1); sub.innerHTML = `<p class="big">${esc(x.w)}</p>`; await gate.w(A.play("w:" + x.w)); sc.talk("pip", 0); } await gate.wait(260); sc.rm("L:" + x.t); x.i && sc.rm(x.i); tl.style.width = ++n / N * 30 + "%"; }
-        for (const w of a.w) { const i = icn(w); sc.beat({ a: ["W:" + show(w) + "@50,34^1.3!pop", ...(i ? [i + "@50^1.2!dance"] : [])] }); fx("pop"); sub.innerHTML = `<p class="big">${esc(show(w))}</p>`; await gate.wait(200); await gate.w(A.play("w:" + w)); await gate.wait(330); await gate.w(A.play("w:" + w)); await gate.wait(230); sc.rm("W:" + show(w)); i && sc.rm(i); tl.style.width = ++n / N * 30 + "%"; }
-        if (row.length > 1) { sc.beat({ a: row.slice(0, 5).map((x, i, q) => `L:${x.t}@${(i + 1) * 100 / (q.length + 1)}!dance`).concat("-pip", "-pat") }); fx("cheer"); burst(r.b, 24); sub.innerHTML = ""; await gate.wait(1900); }
-      });
-      segs.push(async () => { MU.play("film", sd); const has = a.g.length || a.w.length || a.l.length; sc.bg(a.b[0].bg || "garden"); sub.innerHTML = ""; const tt = h(`<div class="title">${pic("clapper-board")}<b>${esc(a.t)}</b></div>`); $(".scene", r.b).append(tt); try { if (!await gate.w(A.play("v:" + a.t))) await gate.wait(1400); await gate.wait(500); } finally { tt.remove(); } const ctl = { onAt: v => tl.style.width = (has ? 30 : 0) + v * (has ? 70 : 100) + "%" }; await beats(gate, sc, a.b, sub, ctl); tl.style.width = "100%"; });
-      for (const s of segs) { jump = false; try { await s(); } catch (e) { if (e !== "jump") throw e; } } jump = false;
-      for (const k in sc.a) sc.anim(sc.a[k], "dance"); sub.innerHTML = `<p class="big">The end</p>`; fx("cheer"); burst(r.b, 30); await wait(500); r.chk(); ST.films = [...new Set([...(ST.films || []), r.code])]; Store.save();
-      const ctl = $(".ctl", r.b); ctl.innerHTML = `<button class="btn ghost" id="ag">${ico("redo")}Xem lại</button><button class="btn go" id="dn">${solo ? "Đóng" : "Xong"}${ico("next")}</button>`; const e = await r.tap([$("#ag", ctl), $("#dn", ctl)]); if (e.id === "dn") return;
-    } finally { MU.stop(); sc.destroy(); document.body.classList.remove("cinema"); if (paused) A.ctx.resume(); }
-  }
-}
+async function beats(r, sc, list, sub) { for (const b of list) { const mv = sc.beat(b, fx); await r.wait(b.t ? Math.min(mv, .7) * 1000 + 250 : Math.max(mv, 1.5) * 1000); if (b.t) { await sayBeat(r, sc, b, sub); await r.wait(420); } } }
+/** The closing film of a lesson: the sounds and words of the lesson, then the story (js/film.js). */
+async function film(r, a, solo) { if (!solo) await filmIntro(r, a, "film"); await reel(r, a, { solo, recap: a.g.length || a.l.length || a.w.length ? a : null }); }
