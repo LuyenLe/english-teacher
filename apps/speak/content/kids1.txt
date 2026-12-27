@@ -279,14 +279,14 @@ me: A frog is in the bag! = Có một con ếch ở trong cặp ạ!
 qa: Where is the egg? = Quả trứng ở đâu? [o:egg r:in p:top-hat] > It's in the hat. | It's on the hat. | It's an egg.
 qa: Where is the cat? = Con mèo ở đâu? [o:cat r:on p:package] > It's on the box. | It's under the box. | It's in the basket.
 film: Trốn tìm | pat
-room bed@74^2.6 street-lamp@50^2.4 pip@22 pip!back pip!wave :: pip: One, two, three! Here I come! = Một, hai, ba! Mình đi tìm đây!
+room bed@74^2.6 floor-lamp@50^2.4 pip@22 pip!back pip!wave :: pip: One, two, three! Here I come! = Một, hai, ba! Mình đi tìm đây!
 pip!stand pip>30 package@36!pop pip?package ~hmm :: pip: Is Pat in the box? = Pat có ở trong hộp không?
 package!shake frog@36,58!hop ~ribbit :: pip: No! A frog is in the box! = Không! Trong hộp là một con ếch!
 -frog -package pip>62 pip?bed :: pip: Is Pat under the bed? = Pat có ở dưới gầm giường không?
 mouse@86!hop pip?mouse ~pop :: pip: No! A mouse is under the bed! = Không! Dưới gầm giường là một con chuột!
 -mouse pip!sad :: pip: Where is Pat? = Pat đâu nhỉ?
-pat@50,36!sit pat!hop ~whoosh :: pat: I'm on the lamp! = Mình ở trên cái đèn!
-pat@50,36>42 pat!stand pat!dance pip!dance ~cheer :: pip: You can climb! Good job, Pat! = Bạn leo giỏi quá! Hay lắm, Pat!
+pat@50,24!sit pat!wave ~whoosh :: pat: I'm on the lamp! = Mình ở trên cái đèn!
+pat@50,24>40,70 pat!stand pat!dance pip!dance ~cheer :: pip: You can climb! Good job, Pat! = Bạn leo giỏi quá! Hay lắm, Pat!
 
 == 12 | zoo | elephant | To và nhỏ | Tả con vật rồi kể nó làm gì
 w: big = to #elephant ; little = nhỏ #mouse ; happy = vui vẻ #grinning-face ; monkey = con khỉ #monkey ; elephant = con voi #elephant ; lion = con sư tử #lion

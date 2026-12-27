@@ -207,7 +207,7 @@ kitchen pip@20 mouse@75 cookie@48 mouse!hop :: mice: Can I have a cookie? = Cho 
 cookie=mouse pip!happy :: pip: If I give you a cookie, will you be happy? = Nếu mình cho bạn bánh, bạn sẽ vui chứ?
 -cookie mouse!hop ~crunch :: mice: If I eat a cookie, I will want milk. = Nếu ăn bánh, tớ sẽ muốn uống sữa.
 glass-of-milk=mouse ~ding :: mice: If I drink milk, I will want a bed. = Nếu uống sữa, tớ sẽ muốn có giường.
-bed pip@20 mouse@78,72 mouse!lie mouse!sleep ~snore :: pip: If he sleeps in my bed, where will I sleep? = Nếu bạn ấy ngủ giường mình, mình ngủ ở đâu?
+bed pip@20 mouse@88,66 mouse!lie mouse!sleep ~snore :: pip: If he sleeps in my bed, where will I sleep? = Nếu bạn ấy ngủ giường mình, mình ngủ ở đâu?
 package@34^1.6!pop pip?package ~yawn :: pip: I will sleep in a mouse house! = Mình sẽ ngủ trong nhà của chuột!
 pip!lie pip!sleep mouse!stand mouse!shock ~snore :: mice: If you snore, I will want a cookie! = Nếu bạn ngáy, tớ sẽ đòi bánh nữa!
 pip!stand pip!happy mouse!dance ~cheer :: pip: Oh no! Not again! = Ôi không! Lại nữa rồi!
@@ -231,10 +231,10 @@ qa: Who has a big dog? = Ai có con chó to? [c:man v:cook e:dog] > The man who 
 film: Ai lấy bánh của vua? | king
 castle prince@75 fork-and-knife-with-plate@55 prince!mad :: king: Who took my cake? = Ai đã lấy bánh của ta?
 detective@20 detective!hop :: detective: I will find the one who took it! = Tôi sẽ tìm ra người đã lấy!
-cat@38 cat!hop ~meow :: detective: Is it the cat who is sleeping? = Có phải con mèo đang ngủ không?
--cat mouse@38 mouse!hop :: detective: Is it the mouse who is dancing? = Có phải con chuột đang nhảy không?
+cat@38 cat!sleep ~meow :: detective: Is it the cat who is sleeping? = Có phải con mèo đang ngủ không?
+-cat mouse@38 mouse!dance :: detective: Is it the mouse who is dancing? = Có phải con chuột đang nhảy không?
 -mouse detective>45 ~sniff :: detective: It is the one who has cake on his nose! = Là người có bánh dính trên mũi!
-prince!shock ~ding :: king: Me? I ate my cake? = Ta ư? Ta đã ăn bánh của ta à?
+shortcake=prince^.7 prince!shock ~ding :: king: Me? I ate my cake? = Ta ư? Ta đã ăn bánh của ta à?
 detective!happy :: detective: Yes! You ate it in your sleep! = Vâng! Ngài ăn trong lúc ngủ!
 prince!dance detective!dance ~cheer :: king: Then let's have a new cake! = Vậy mình ăn bánh mới nào!
 
@@ -262,6 +262,6 @@ dragon!sad ~cry :: gran: He was sad because he couldn't make fire. = Chú buồn
 dragon!hop bubbles@30,40!pop ~pop :: gran: When he tried, he made bubbles! = Mỗi lần thử, chú lại phun ra bong bóng!
 fire@86^1.3!pop dragon!shock ~horn :: gran: One day, there was a big fire in the village. = Một ngày nọ, trong làng có đám cháy lớn.
 dragon@60>66 bubbles@32,40>86,60 ~whoosh :: gran: The dragon was scared, but he flew to help. = Rồng rất sợ, nhưng chú vẫn bay tới giúp.
--fire bubbles!fly ~splash :: gran: His bubbles stopped the fire! = Bong bóng của chú đã dập tắt lửa!
-girl@70 boy@85 dragon!happy girl!happy boy!happy ~cheer :: gran: So everyone loved the bubble dragon. = Thế là ai cũng yêu quý chú rồng bong bóng.
+&wide -fire bubbles!fly ~splash :: gran: His bubbles stopped the fire! = Bong bóng của chú đã dập tắt lửa!
+girl@36 boy@86 dragon!happy girl!happy boy!happy ~cheer :: gran: So everyone loved the bubble dragon. = Thế là ai cũng yêu quý chú rồng bong bóng.
 dragon!dance girl!dance boy!dance rainbow@50,20!pop ~magic :: gran: The end. Now you tell me a story! = Hết chuyện. Giờ tới lượt con kể nhé!
