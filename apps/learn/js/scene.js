@@ -120,7 +120,7 @@ class Scene {
   /** o.cam: a gentle camera that moves toward whoever is speaking (films and stories). */
   constructor(el, o = {}) {
     this.el = el; el.classList.add("stage"); el.innerHTML = `<div class="bgs"></div><div class="acts"></div>`; this.B = el.firstChild; this.A = el.lastChild; this.a = {}; this.cur = ""; this.beats = 0; this.W = 300; this.H = 200; this.U = 3; this.hd = {};
-    this.fit = () => { const r = el.getBoundingClientRect(); if (r.width) { this.U = Math.min(r.width, r.height * 1.35) / 100; this.W = r.width; this.H = r.height; el.style.setProperty("--u", this.U + "px"); } };
+    this.fit = () => { const r = el.getBoundingClientRect(); if (r.width) { this.U = Math.min(r.width / (this.cam ? 1.07 : 1), r.height * 1.35) / 100; this.W = r.width; this.H = r.height; el.style.setProperty("--u", this.U + "px"); } };
     this.ro = new ResizeObserver(this.fit); this.ro.observe(el); this.fit(); this.cam = o.cam && !calm.matches ? { s: Sp(1, 7, 5.3), x: Sp(50, 7, 5.3), y: Sp(50, 7, 5.3), n: 0 } : null; Motion.scenes.add(this); Motion.go();
   }
   bg(n, keep) { if (n !== this.cur) { this.B.innerHTML = bgHTML(n); this.cur = n; this.newBg = 1; if (this.cam) this.shoot("wide", 1, 50, 50, 1); } if (!keep) { this.A.innerHTML = ""; this.a = {}; this.hd = {}; this.fore(); this.beats = 0; this.talker = null; } }
@@ -234,7 +234,13 @@ class Scene {
       else if (was && at) wait = Math.max(wait, 1);
       for (const n of an || []) this.anim(a, n.slice(1));
     }
-    this.beats++; this.starT = performance.now() + wait * 1000 + 1500; if (!this.quietCam) this.direct(b, fresh0); return wait;
+    this.spread(); this.beats++; this.starT = performance.now() + wait * 1000 + 1500; if (!this.quietCam) this.direct(b, fresh0); return wait;
+  }
+  /** On a small screen characters are wide: people who would stand in each other are moved a little apart. */
+  spread() {
+    if (!this.cam) return; const L = Object.values(this.a).filter(a => a.kind === "R" && a.y == null && a.x > 0 && a.x < 100 && !/x(lie|climb)/.test(a.el.className)).sort((a, b) => a.x - b.x), z = L.map(a => a.x), hw = a => this.U * 8.6 * (RIG[a.name]?.big ? 1.2 : RIG[a.name]?.z || 1) * a.s / this.W * 100;
+    for (let k = 0; k < 14; k++) { for (let i = 1; i < L.length; i++) { const d = hw(L[i - 1]) + hw(L[i]) - (z[i] - z[i - 1]); if (d > 0 && L[i].x - L[i - 1].x > 2) { z[i - 1] -= d / 2; z[i] += d / 2; } } L.forEach((a, i) => z[i] = clamp(z[i], Math.min(a.x, 9), Math.max(a.x, 91))); }
+    for (const a of Object.values(this.a)) a.gx = 0; L.forEach((a, i) => { a.gx = clamp(z[i] - a.x, -7, 7); if (Math.abs(a.gx) > .3) { a.ox ||= Sp(0, 40, 11); a.ox.t = a.gx; } });
   }
   /** Put the stage at once into the state after these beats (used when a film is wound back or forward). */
   skip(list) {
@@ -245,7 +251,7 @@ class Scene {
   /** t: what is said. A speaker takes a small step toward the listener, points when showing something, and shakes or nods the head with "No" and "Yes". */
   talk(who, on, t) {
     const a = this.who(who); if (!a) return a; a.el.classList.toggle("talk", !!on); if (!on) return a; this.talker = a; this.face(); if (a.kind !== "R") return a;
-    const f = this.focus(a, true); if (f != null && this.cam && a.y == null && !a.mv && Math.abs(f - a.px) > 22 && !a.el.classList.contains("xsit")) { a.ox ||= Sp(0, 40, 11); a.ox.t = Math.sign(f - a.px) * 2.2; }
+    const f = this.focus(a, true); if (f != null && this.cam && a.y == null && !a.mv && Math.abs(f - a.px) > 22 && !a.el.classList.contains("xsit")) { a.ox ||= Sp(0, 40, 11); a.ox.t = (a.gx || 0) + Math.sign(f - a.px) * Math.min(2.2, Math.abs(f - a.px) / 12); }
     if (t && !/(^| )(shock|dance|wave)( |$)/.test(a.el.className)) { const n = /^(no|not|stop)\b/i.test(t) ? "xno" : /^(yes|ok|okay|sure|right)\b/i.test(t) ? "xyes" : (this.star || a.look) && /\b(look|here is|here's|here are|there is|there's|see)\b/i.test(t) && !(this.hd[this.star]) ? "xpoint" : ""; if (n) { a.el.classList.add(n); if (a.pup) a.pup.st = "-"; } }
     return a;
   }

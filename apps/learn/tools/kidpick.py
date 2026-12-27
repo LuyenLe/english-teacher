@@ -32,12 +32,10 @@ for k in K[i::n]:
     for g in T:
         x = trim(rd(g)); x = x * (.09 / (np.sqrt((x[np.abs(x) > .02] ** 2).mean()) + 1e-6)); seg, _ = wm.transcribe(resample_poly(np.concatenate([pad, x, pad]), 2, 3).astype(np.float32), language="en", beam_size=3, word_timestamps=True, condition_on_previous_text=False, initial_prompt=NAMES)
         ws = [w for s in seg for w in s.words if A.norm(w.word)]; got = [A.NUM.get(q, q) for w in ws for q in A.norm(w.word)]; r = difflib.SequenceMatcher(None, "".join(ref), "".join(got)).ratio(); r -= .3 * max(0, len(x) / SR / (.9 + len(t) / 9) - 1)
-        if "".join(got) != "".join(ref) and "".join(got).startswith("".join(ref)):  # something after the last word: cut it off
-            u, w9 = "", None
-            for w in ws:
-                u += "".join(A.NUM.get(q, q) for q in A.norm(w.word)); w9 = w
-                if u == "".join(ref): break
-            if u == "".join(ref): ws = ws[:ws.index(w9) + 1]; got = ref; e = int((w9.end - .25 + .16) * SR); x = x[:e].copy(); n9 = min(len(x), 1600); x[-n9:] *= np.linspace(1, 0, n9); r = .98
+        # words after the last one of the line: cut them off
+        pre = [difflib.SequenceMatcher(None, "".join(ref), "".join(A.NUM.get(z, z) for w in ws[:q] for z in A.norm(w.word))).ratio() for q in range(1, len(ws) + 1)]
+        if pre and int(np.argmax(pre)) + 1 < len(ws) and max(pre) > .85 and max(pre) > pre[-1] + .015:
+            ws = ws[:int(np.argmax(pre)) + 1]; got = [A.NUM.get(q, q) for w in ws for q in A.norm(w.word)]; r = max(pre) - .01; e = int((ws[-1].end - .25 + .16) * SR); x = x[:e].copy(); n9 = min(len(x), 1600); x[-n9:] *= np.linspace(1, 0, n9)
         if best is None or r > best[0]: best = (r, x, ws, " ".join(got))
         if r > .97: break
     r, x, ws, got = best; tk = t.split(); dur = len(x) / SR; m = pitch(x); lo, hi = (235, 350) if Q.WHO[who.rstrip("~")][0] == "b" else (250, 370); c = np.clip(hi / m, .72, 1) if m > hi else min(lo / m, 1.25) if 0 < m < lo else 1
