@@ -35,6 +35,7 @@ recall = Con nhìn hình và tự nói cả câu nhé.
 check = Mình cùng nghe lại xem.
 dub = Bây giờ con lồng tiếng cho phim nhé!
 duby = Đến câu của con rồi!
+judge = Con nghe mẫu rồi nói theo. Mình sẽ chấm từng từ nhé!
 say = Con nói to lên nhé!
 sayok = Mình nghe rõ rồi. Con nói hay lắm!
 saymid = Gần đủ rồi! Con nghe lại rồi nói thêm lần nữa nhé.

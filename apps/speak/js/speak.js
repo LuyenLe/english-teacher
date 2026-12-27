@@ -54,31 +54,30 @@ const lev = (a, b) => { const d = [...Array(b.length + 1).keys()]; for (let i = 
 const near = (a, b) => a === b || (ALT[a] || "").split(" ").includes(b) || a.replace("'", "") === b.replace("'", "") || a.length > 3 && lev(a, b) <= (a.length > 6 ? 2 : 1);
 /** Which target words were heard, in order (longest common run). */
 function hits(T, g) { const n = T.length, m = g.length, D = Array.from({ length: n + 1 }, () => Array(m + 1).fill(0)); for (let i = n - 1; i >= 0; i--) for (let j = m - 1; j >= 0; j--) D[i][j] = near(T[i], g[j]) ? D[i + 1][j + 1] + 1 : Math.max(D[i + 1][j], D[i][j + 1]); const o = Array(n).fill(false); let i = 0, j = 0; while (i < n && j < m) if (near(T[i], g[j]) && D[i][j] === D[i + 1][j + 1] + 1) { o[i++] = true; j++; } else if (D[i + 1][j] >= D[i][j + 1]) i++; else j++; return o; }
-/** Listen once; on() gets the words heard so far. Resolves {hit, text} or {err}. */
-function hearIt(t, on) {
-  return new Promise(res => {
-    const T = toks(t), c = new Mic.C(); let best = T.map(() => false), txt = "", done = false; Mic.ses("play-and-record"); Mic.on = true; c.lang = "en-US"; c.interimResults = true; c.continuous = false; c.maxAlternatives = 4;
-    const end = o => { if (done) return; done = true; clearTimeout(tm); Mic.on = false; Mic.ses("playback"); try { c.abort(); } catch { } res(o); }, tm = setTimeout(() => end({ hit: best, text: txt }), 6000 + t.length * 160);
-    c.onresult = e => { const R = [...e.results], alt = i => R.map(x => (x[i] || x[0]).transcript).join(" "); for (let i = 0; i < 4; i++) { const g = alt(i), q = hits(T, toks(g)); if (q.filter(Boolean).length > best.filter(Boolean).length || !txt) { best = q.filter(Boolean).length >= best.filter(Boolean).length ? q : best; txt = g; } } on && on(best); if (best.every(Boolean)) setTimeout(() => end({ hit: best, text: txt }), 250); else if (R.at(-1).isFinal) setTimeout(() => end({ hit: best, text: txt }), 500); };
-    c.onerror = e => { if (["not-allowed", "service-not-allowed", "audio-capture"].includes(e.error)) { Mic.off = true; end({ err: 1 }); } else end({ hit: best, text: txt }); }; c.onend = () => setTimeout(() => end({ hit: best, text: txt }), 200); try { c.start(); } catch { Mic.off = true; end({ err: 1 }); }
-  });
-}
 const clipLen = (t, w) => { const k = sk(t, w), f = k && A.find(k); return f ? f[1][1] : .5 + t.length * .07; };
-/** The child's turn to speak. el: the sentence on screen; box: where the button goes. Returns share of words heard, or null when nobody measured. */
+/** Remember results: words that keep going wrong come back in practice. */
+function logSay(t, j) { const M = ST.mw ||= {}; j.words.forEach(w => { const k = w.want.join(" "); if (!k) return; if (!w.ok) M[k] = Math.min(9, (M[k] || 0) + 1); else if (M[k]) { M[k]--; if (!M[k]) delete M[k]; } }); const o = (ST.sy ||= {}); o[t] = Math.max(o[t] || 0, Math.round(j.sc * 100)); const K = Object.keys(o); if (K.length > 400) delete o[K[0]]; Store.save(); }
+/** The learner's turn to speak. el: the sentence on screen; box: where the button goes. With a microphone (the browser's or the keyboard's) the words are judged; returns the share of words heard, or null when nobody measured. */
 async function sayIt(r, t, o = {}) {
-  const box = o.box || r.b, H = r.host, who = o.who || "", w = o.el ? $$(".wd", o.el) : [], K = h(`<div class="sayb"></div>`); let foot = $(".foot", box); foot ? foot.before(K) : box.append(K); H.classList.add("hear"); const ch = $(".chat", box); if (ch) requestAnimationFrame(() => ch.scrollTop = 9e9);
+  const box = o.box || r.b, H = r.host, who = o.who || "", w = o.el ? $$(".wd", o.el) : [], K = h(`<div class="sayb"></div>`); let foot = $(".foot", box); foot ? foot.before(K) : box.append(K); H.classList.add("hear"); const ch = $(".chat", box), down = () => { if (ch) requestAnimationFrame(() => ch.scrollTop = 9e9); }; down();
+  const wm = w.length && VC.toks(w.map(x => x.textContent).join(" ")).at(-1)?.[1] === w.length - 1, paint = j => wm && j.words.forEach((x, i) => { w[i]?.classList.toggle("ok", x.ok); }), miss = j => wm && j.words.forEach((x, i) => w[i]?.classList.toggle("miss", !x.ok)), clean = () => w.forEach(x => x.classList.remove("ok", "miss"));
   try {
-    if (!Mic.ok()) {
+    if (o.nomic || !VC.can()) {
       const d = Math.max(2300, clipLen(t, who) * 1750 + 1100); K.innerHTML = `<button class="ring" style="--d:${d}ms"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="45"/><circle class="go" cx="50" cy="50" r="45" pathLength="100"/></svg>${ico("mic")}</button><p class="turn">${o.short ? TX.now : TX.loud}</p>`; if (!o.quiet) await r.P(o.p || "say"); K.classList.add("run"); o.start && o.start(); await r.w(Promise.race([wait(d), new Promise(q => $("button", K).onclick = q)])); o.stop && o.stop(); return null;
     }
-    let sc = 0, best = 0; for (let tr = 0; tr < 2; tr++) {
-      K.innerHTML = `<button class="ring mic" aria-label="Bấm rồi nói">${ico("mic")}</button><button class="lnk">Bỏ qua</button><p class="turn">${TX.tap}</p>`; if (!tr && !o.quiet) r.P(o.p || "say").catch(() => { }); const b = $(".ring", K), e = await r.tap([b, $(".lnk", K)]); if (e !== b) return null; A.stop(); await r.wait(120); K.classList.add("rec"); $(".turn", K).textContent = TX.hear; o.start && o.start(); const T = toks(t), wm = w.length && toks(w.map(x => x.textContent).join(" ")).length === w.length;
-      const g = await r.w(hearIt(t, q => wm && q.forEach((v, i) => w[i]?.classList.toggle("ok", v)))); o.stop && o.stop(); K.classList.remove("rec");
-      if (g.err) { K.innerHTML = `<p class="turn">${TX.off}</p>`; ST.set.micno = 1; Store.save(); await r.wait(1800); K.remove(); return sayIt(r, t, { ...o, quiet: 1 }); }
-      sc = g.hit.filter(Boolean).length / T.length; best = Math.max(best, sc); if (sc >= .74) { mark("say", t, !tr); if (wm) w.forEach(x => x.classList.add("ok")); K.innerHTML = `<p class="turn good">${ico("ok")}Máy nghe rõ ${Math.round(sc * T.length)} trên ${T.length} từ</p>`; await r.P("sayok"); return sc; }
-      if (g.text) { K.innerHTML = `<p class="turn">Máy nghe được ${Math.round(sc * T.length)} trên ${T.length} từ</p>`; } if (tr) { if (g.text) mark("say", t, false); break; } await r.P(sc > .3 ? "saymid" : "sayno"); await speak(r, t, o.el, who); w.forEach(x => x.classList.remove("ok"));
+    let best = 0; for (let tr = 0; tr < 4; tr++) {
+      const kb = !Mic.ok(); let j; K.className = "sayb";
+      if (kb) { K.innerHTML = `${VC.kbHTML()}<button class="lnk">Bỏ qua</button>`; down(); if (!tr && !o.quiet) r.P(o.p || "say").catch(() => { }); o.start && o.start(); j = await r.w(Promise.race([VC.kb(K, t), new Promise(q => $(".lnk", K).onclick = () => q(null))])); o.stop && o.stop(); if (!j) return best || null; paint(j); }
+      else {
+        K.innerHTML = `<button class="ring mic" aria-label="Bấm rồi nói">${ico("mic")}</button><button class="lnk">Bỏ qua</button><p class="turn">${TX.tap}</p>`; down(); if (!tr && !o.quiet) r.P(o.p || "say").catch(() => { }); const b = $(".ring", K), e = await r.tap([b, $(".lnk", K)]); if (e !== b) return best || null; A.stop(); await r.wait(120); K.classList.add("rec"); $(".turn", K).textContent = TX.hear; o.start && o.start(); b.onclick = () => { try { Mic.cur?.stop(); } catch { } };
+        j = await r.w(VC.hear(t, paint)); o.stop && o.stop(); K.classList.remove("rec"); if (j.err) { K.innerHTML = `<p class="turn">${TX.off}</p>`; ST.set.micno = 1; Store.save(); await r.wait(1800); K.remove(); return sayIt(r, t, { ...o, quiet: 1 }); }
+        if (j.v < 0) { K.innerHTML = `<p class="turn">Máy chưa nghe thấy gì. Nói to và gần máy hơn nhé.</p>`; await r.P("sayno"); if (tr > 1) return best; continue; }
+      }
+      best = Math.max(best, j.sc); mark("say", t, !tr && j.sc >= .74); logSay(t, j); o.on && o.on(j); miss(j); K.className = "sayb res"; K.innerHTML = VC.html(t, j); VC.bind(K, sk(t, who)); down();
+      if (j.v === 2) { fx("good"); burst(K, 10); await r.P("sayok"); await r.wait(350); return 1; }
+      fx(j.v ? "star" : "wrong"); await r.P(j.v ? "saymid" : "sayno"); await speak(r, t, null, who); const F = h(`<div class="vja"><button class="btn sm" data-g="0">Tiếp${ico("next")}</button><button class="btn sm go" data-g="1">${ico("mic")}Nói lại</button></div>`); K.append(F); down(); const e = await r.tap($$(".btn", F)); if (e.dataset.g === "0") return best; clean();
     } return best;
-  } finally { H.classList.remove("hear"); K.remove(); o.stop && o.stop(); }
+  } finally { H.classList.remove("hear"); K.remove(); w.forEach(x => x.classList.remove("miss")); o.stop && o.stop(); }
 }
 /** Say a sentence with moving word highlight. */
 async function speak(r, t, el, who = "", rate) { const ws = el ? $$(".wd", el) : [], k = sk(t, who); if (!k) { await r.wait(700 + t.length * 65); return; } await r.w(A.play(k, { rate, word: i => ws.forEach((x, j) => x.classList.toggle("on", i === j)) })); ws.forEach(x => x.classList.remove("on")); }
@@ -98,6 +97,14 @@ const choice = (l, q, n) => l.sl.map((s, i) => { const o = shuffle(s.o.map((_, j
 /** n different sentences. */
 const several = (l, n) => { const o = []; let g = 0; while (o.length < n && g++ < 200) { const q = rq(l); if (!o.some(x => sameq(x, q)) && (g > 60 || !o.length || q.every((v, i) => l.sl[i].o.length < 3 || v !== o.at(-1)[i]))) o.push(q); } return o; };
 const setCar = (r, l, i, j) => { const c = $(`.cg[data-s="${i}"]`, r.b), f = pcs(l)[0] === i, t = l.sl[i].o[j][0]; c.classList.remove("empty"); $("b", c).innerHTML = words(f ? cap1(t) : t); c.classList.remove("in"); void c.offsetWidth; c.classList.add("in"); };
+
+/* ---------- say and be judged: one row per lesson ---------- */
+function judgeItems(l) { const o = ADU ? [...l.w.map(x => [x[0], x[1], ""]), ...l.dlg.filter(x => x[0] === "me").map(x => [x[1], x[2], KID])] : [...l.rc.map(q => [enS(l, q), viS(l, q), ""]), [l.gr.at(-1), l.grv, ""]]; return o.filter((x, i) => o.findIndex(y => y[0] === x[0]) === i && A.has(sk(x[0], x[2]))); }
+function vJudge(v, ok) {
+  const M = Object.entries(ST.mw || {}).sort((a, b) => b[1] - a[1]).slice(0, 8), can = VC.can(); v.insertAdjacentHTML("beforeend", `<h2 class="sech">Nói và chấm điểm</h2><p class="note">Nghe mẫu, nói lại, máy báo đúng hay chưa và chỉ ra từ cần sửa.</p>${can ? "" : `<div class="pc mc"><p>${Mic.C && !Mic.off ? "Máy nghe đang tắt." : "Ở đây chưa dùng được micro. Muốn máy chấm, có hai cách: mở trang này bằng Chrome hoặc Safari, hoặc dùng micro của bàn phím."}</p>${Mic.C && !Mic.off ? `<button class="btn go sm" data-on="mic">${ico("mic")}Bật máy nghe</button>` : ""}<button class="btn sm" data-on="kb">Dùng micro bàn phím</button><p class="note">Micro bàn phím: đổi bàn phím điện thoại sang tiếng Anh, bấm vào ô chữ, bấm hình micro trên bàn phím rồi nói. Giọng nói do trình duyệt hoặc bàn phím xử lý, app không lưu.</p></div>`}${M.length ? `<div class="pc"><h3>Từ hay bị sót</h3><p class="mwd">${M.map(x => `<span>${esc(x[0])}</span>`).join("")}</p></div>` : ""}<div class="llist jrows">${DB.les.map(l => { const o = ST.set.open || ok(l), g = ST.jg?.[l.id]; return `<button class="lrow" data-c="${l.id}" ${o ? "" : "disabled"}>${pic(l.ic)}<span><b>${LI(l.id) + 1}. ${esc(l.t)}</b><small>${o ? g != null ? `Cao nhất ${g} điểm` : "Chưa chấm lần nào" : "Học bài này trước nhé"}</small></span><em>${ico(o ? "mic" : "lock")}</em></button>`; }).join("")}</div>`);
+  $$("[data-on]", v).forEach(b => b.onclick = () => { ST.set[b.dataset.on] = 1; ST.set.micask = 1; Store.save(); fx("pick"); home(TAB); }); $$(".jrows .lrow", v).forEach(b => b.onclick = async () => { fx("pick"); const c = b.dataset.c, tab = TAB; openPlay(1); loading(); const run = newRun(c); run.quiet = true; try { const [d] = await Promise.all([lesson(c), A.load("common"), A.load(c)]); run.chk(); run.L = d; $("#bar i").className = "now"; run.arm(); await ACT.judge(run, { it: judgeItems(d), id: c }); home(tab); } catch (e) { if (e !== STOP) fail(e); } });
+}
+const kbTG = () => `<button class="tg ${ST.set.kb ? "on" : ""}" data-s="kb" role="switch" aria-checked="${!!ST.set.kb}"><span>Chấm bằng micro bàn phím<small>Dùng khi trang không mở được micro. Đổi bàn phím sang tiếng Anh, bấm vào ô chữ, bấm hình micro trên bàn phím rồi nói.</small></span><i></i></button>`;
 
 /* ---------- activities ---------- */
 Object.assign(ACT, {
@@ -170,6 +177,16 @@ Object.assign(ACT, {
       const long = i >= l.rc.length, q = l.rc[i], t = long ? l.gr.at(-1) : enS(l, q), v = long ? l.grv : viS(l, q); r.phase("you"); r.set((long ? `<div class="big3">${rig(KID)}</div>` : stageBox()) + `<div class="cue"><p class="vn">${esc(v)}</p><div class="en hidw">${words(t)}</div></div>`); const E = $(".en", r.b); if (!long) await enact(r, newScene(r), dirS(l, q), l); const s = await sayIt(r, t, { quiet: n > 0 && !Mic.ok(), el: E }); E.classList.remove("hidw"); fx("pick"); if (!n) await r.P("check"); await hostSay(r, t, E); let g = s;
       if (s == null) { const F = h(`<div class="foot rate"><button class="btn" data-g="0">Chưa nhớ</button><button class="btn" data-g="1">Gần đúng</button><button class="btn go" data-g="2">${TX.good}</button></div>`); r.b.append(F); const e = await r.tap($$(".btn", F)); g = +e.dataset.g; } else g = s >= .74 ? 2 : s > .4 ? 1 : 0; sched(l.id + ":" + i, g); mark("rec", t, g === 2); if (g === 2) await r.yay(); else { await sayIt(r, t, { el: E, quiet: 1, short: 1 }); fx("star"); } n++;
     }
+  },
+  /** Say and be judged: hear the model, say it, see which words came through; at the end a list of what to say again. */
+  async judge(r, a) {
+    const J = []; await r.P("judge"); for (let i = 0; i < a.it.length; i++) {
+      const [t, v, who] = a.it[i]; r.phase("demo"); r.set(`<div class="dots">${a.it.map((_, j) => `<i class="${j <= i ? "on" : ""}"></i>`).join("")}</div><div class="cue"><div class="en">${words(t)}</div><p class="vn">${esc(v)}</p></div>`); const E = $(".en", r.b); fx("pop"); await r.wait(250); await hostSay(r, t, E, who); r.phase("you"); let s = await sayIt(r, t, { el: E, quiet: 1, who });
+      if (s == null) { await hostSay(r, t, E, who); const F = h(`<div class="foot rate"><button class="btn" data-g="0">Chưa giống</button><button class="btn" data-g=".7">Gần giống</button><button class="btn go" data-g="1">Giống mẫu</button></div>`); r.b.append(F); s = +(await r.tap($$(".btn", F))).dataset.g; J.push([t, v, s, 1]); } else J.push([t, v, s, 0]); fx("star");
+    }
+    const m = Math.round(J.reduce((x, y) => x + y[2], 0) / J.length * 100), self = J.every(x => x[3]); if (a.id && !self) { (ST.jg ||= {})[a.id] = Math.max(ST.jg?.[a.id] || 0, m); Store.save(); } r.phase(""); fx("cheer"); burst(r.b, 14);
+    r.set(`<div class="sumj"><div class="pct" style="--p:${m}"><b>${m}</b><small>${self ? "tự chấm" : "điểm"}</small></div><h2 class="sech">${m >= 90 ? "Rất rõ" : m >= 70 ? "Khá rõ, còn vài từ" : "Nên luyện thêm"}</h2><div class="jl">${J.map(([t, v, s], i) => `<button data-i="${i}" class="v${s === 1 ? 2 : s >= .7 ? 1 : 0}">${ico("spk")}<span><b>${esc(t)}</b><small>${esc(v)}</small></span><em>${Math.round(s * 100)}</em></button>`).join("")}</div>${self ? "" : `<p class="note">Điểm là phần trăm số từ máy nghe ra. Máy chưa chấm từng âm, trọng âm hay ngữ điệu.</p>`}</div>`); $$(".jl button", r.b).forEach(b => b.onclick = () => { const x = a.it[+b.dataset.i]; A.play(sk(x[0], x[2] || "")); });
+    const lo = J.map((x, i) => [x[2], i]).filter(x => x[0] < 1).map(x => a.it[x[1]]); const F = h(`<div class="foot">${lo.length ? `<button class="btn" id="ja">${ico("redo")}Nói lại ${lo.length} câu</button>` : ""}<button class="btn go" id="jx">Xong</button></div>`); r.b.append(F); const e = await r.tap($$(".btn", F)); if (e.id === "ja") return ACT.judge(r, { it: lo });
   },
   async kfilm(r, a) { if (!a.solo) await r.P(a.dub ? "dub" : "filmin"); await playFilm(r, r.L.film, a); },
 });

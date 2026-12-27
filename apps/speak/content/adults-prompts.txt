@@ -25,6 +25,7 @@ freey = Câu này bạn trả lời trước, rồi nghe mẫu sau.
 warm = Khởi động: nói lại vài câu cũ.
 recall = Nhìn nghĩa, nói lại câu tiếng Anh.
 check = Nghe lại câu mẫu.
+judge = Nghe mẫu rồi nói theo. Máy sẽ chấm từng từ.
 say = Bạn nói to lên nhé.
 sayok = Máy nghe rõ rồi.
 saymid = Gần đủ rồi. Nghe lại rồi nói thêm lần nữa.

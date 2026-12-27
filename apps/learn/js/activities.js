@@ -273,10 +273,16 @@ const ACT = {
   },
   async say(r, a) {
     const it = a.w ? a.w : a.s, sen = !a.w; await r.rounds("", it.slice(0, 4), async t => { r.set(`<div class="${sen ? "big" : "bigw"}" style="--n:${t.length}">${sen ? words(t) : esc(show(t))}</div>`); if (!sen) await sound(r, t); sen ? await r.sen(t, r.b) : await r.word(t); }, async (t, i, help) => {
-      r.set(`<div class="${sen ? "big" : "bigw"}" style="--n:${t.length}">${sen ? words(t) : esc(show(t))}</div><div class="mics"><button class="spk" aria-label="Nghe mẫu">${ico("spk")}</button>${Mic.ok() ? `<button class="micb" aria-label="Nói">${ico("mic")}</button>` : ""}</div><p class="mst"></p>${adultRow()}`); const model = () => sen ? r.sen(t, r.b) : r.word(t); $(".spk", r.b).onclick = () => { if (!A.cur && !Mic.on) model().catch(() => { }); }; adultHook(r, "read", t);
-      const m = $(".micb", r.b); if (m) { if (i < 2) await r.P("say"); let tries = 0, heard = false; const go = r.next("Bỏ qua", "ghost"); let left = false; go.then(() => left = true, () => { }); for (; ;) { await r.w(Promise.race([new Promise(q => m.onclick = q), go])); if (left) return; A.stop(); m.classList.add("rec"); $(".mst", r.b).textContent = "Đang nghe con đọc..."; const g = await r.w(Mic.listen(t)); m.classList.remove("rec"); heard ||= !!g.text; const stop = () => { m.remove(); const k = $(".foot .btn", r.b); if (k) k.textContent = "Tiếp"; }; if (g.err) { $(".mst", r.b).textContent = g.err; stop(); await r.w(go); return; } $(".mst", r.b).textContent = g.ok ? "" : g.text ? `Máy nghe thành: “${g.text}”` : ""; if (g.ok) { mark("mic", t, !tries); await r.P("sayok"); $(".foot .btn", r.b)?.click(); await r.yay(); return; } tries++; await r.P("sayno"); await model(); if (tries > 2) { if (heard) mark("mic", t, false); stop(); await r.P("sayp"); await r.w(go); return; } } }
-      else { if (i < 2) await r.P("sayp"); await r.next("Con đọc xong"); await model(); await r.yay(); }
+      r.set(`<div class="${sen ? "big" : "bigw"}" style="--n:${t.length}">${sen ? words(t) : esc(show(t))}</div>${VC.can() ? "" : adultRow()}`); const model = () => sen ? r.sen(t, r.b) : r.word(t);
+      if (VC.can()) { if (i < 2) await r.P("say"); await VC.turn(r, t, { key: wkey(t), model }); await r.yay(); }
+      else { adultHook(r, "read", t); if (i < 2) await r.P("sayp"); await r.next("Con đọc xong"); await model(); await r.yay(); }
     }, { tog: "sndt" });
+  },
+  /** Read aloud and be judged, then see the list. */
+  async judge(r, a) {
+    const J = []; for (let i = 0; i < a.it.length; i++) { const t = a.it[i], sen = / /.test(t), model = () => sen ? r.sen(t, r.b) : r.word(t); r.phase("demo"); r.set(`<div class="dots">${a.it.map((_, j) => `<i class="${j <= i ? "on" : ""}"></i>`).join("")}</div><div class="${sen ? "big" : "bigw"}" style="--n:${t.length}">${sen ? words(t) : esc(show(t))}</div>`); await r.wait(300); await model(); r.phase("you"); if (!i) await r.P("say"); const s = await VC.turn(r, t, { key: wkey(t), model }); if (s != null) J.push([t, s]); }
+    if (!J.length) return; const m = Math.round(J.reduce((x, y) => x + y[1], 0) / J.length * 100); (ST.jg ||= {})[a.id] = Math.max(ST.jg?.[a.id] || 0, m); Store.save(); r.phase(""); fx("cheer"); burst(r.b, 16);
+    r.set(`<div class="sumj"><div class="pct" style="--p:${m}"><b>${m}</b><small>điểm</small></div><div class="jl">${J.map(([t, s], i) => `<button data-i="${i}" class="v${s === 1 ? 2 : s >= .7 ? 1 : 0}">${ico("spk")}<span><b>${esc(t)}</b></span><em>${Math.round(s * 100)}</em></button>`).join("")}</div><p class="note">Điểm là phần trăm số từ máy nghe ra. Máy chưa chấm từng âm.</p></div>`); $$(".jl button", r.b).forEach(b => b.onclick = () => A.play(wkey(J[+b.dataset.i][0]))); await r.next("Xong");
   },
   async read(r, a) {
     const draw = () => { r.set(`<article class="pass">${a.i ? pic(a.i, "lead") : ""}<h2>${words(a.t)}</h2>${a.ps.map(p => `<${p.k === "h" ? "h3" : "p"} class="${p.k}">${p.s.map(s => `<span class="sn1">${words(s)}</span>`).join(" ")}</${p.k === "h" ? "h3" : "p"}>`).join("")}</article>`, "scroll"); return $$(".sn1", r.b); }, all = a.ps.flatMap(p => p.s);
@@ -308,6 +314,7 @@ async function odd(r, kind, items) {
 }
 /** Say each sound of a printed word while its letters light up. */
 async function sound(r, w, sg) { const box = $(".bigw", r.b); if (!box) return; box.innerHTML = parts(w, sg).map(([t, p]) => `<span class="${p ? "" : "sil"}" data-p="${p}">${esc(t)}</span>`).join(""); for (const s of $$("span", box)) if (s.dataset.p) { s.classList.add("on"); await r.ph(s.dataset.p); s.classList.remove("on"); await r.wait(110); } }
+const wkey = t => / /.test(t) ? "s::" + t : ["w:" + t, "w:" + t.toLowerCase(), "s::" + t].find(k => A.has(k));
 function tapWords(r) { $$(".wd", r.b).forEach(x => { x.classList.add("tapw"); x.onclick = () => { const w = x.textContent.replace(/[^A-Za-z']/g, ""), k = ["w:" + w, "w:" + w.toLowerCase()].find(k => A.has(k)); if (!k || Mic.on) return; x.classList.add("on"); A.play(k).then(() => x.classList.remove("on")); }; }); }
 async function blendW(r, items, kind) {
   const draw = x => { const sg = x.p ? null : W(x.w).s; r.set(`<div class="blend">${x.p ? `<div class="tiles" style="${fitv(x.p)}">${x.p.map((t, i) => `<button class="tile" data-p="" style="--c:${hue(t)};--i:${i}">${esc(t)}</button>`).join("")}</div>` : tileRow(x.w, sg)}</div>${meanBox(x.w).replace('class="mean"', 'class="mean hid"')}`); const ts = $$(".tile", r.b); let fin; const done = new Promise(q => fin = q), s = slider(r, fin, v => lit(ts, v)); $(".blend", r.b).append(s); return [ts, s, done]; };

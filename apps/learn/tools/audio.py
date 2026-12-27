@@ -206,9 +206,10 @@ def make(models, cache, part, kinds):
                             if u - v2 > 1.5: best = (0, x, f"{g}, so với {r}: {u:.1f} và {v2:.1f}", vo); break
                 if best[0] <= lim: np.save(f"{cache}/{h(k)}.npy", best[1].astype(np.float16)); json.dump({"k": k, "ok": True, "heard": f"{best[2]} ({best[3]})"}, open(f"{cache}/{h(k)}.json", "w"), ensure_ascii=False)
             elif kind == "s":
-                who, t = body.split(":", 1); ref = [NUM.get(q, q) for q in norm(t)]; calm = t.replace("!", ".").replace("...", "."); vo0, sp0, pi0 = V[who]; keep = V[who]
+                who, t = body.split(":", 1); ref = [NUM.get(q, q) for q in norm(full(t) if ROOT.endswith("adults") else t)]; calm = t.replace("!", ".").replace("...", "."); vo0, sp0, pi0 = V[who]; keep = V[who]
                 for txt, vo, f in ((t, vo0, 1), (calm, vo0, 1), (calm, vo0, .9), (calm, vo0, 1.1), (t, "af_heart", 1), (calm, "af_heart", .95), (calm, "am_michael", 1), (calm, "af_nova", 1), (calm, "am_puck", .95)):
                     V[who] = (vo, sp0, pi0); x = en_make(txt, who, lv.get(first[k], 0), f); seg, _ = wm.transcribe(f16(np.concatenate([pad, x, pad])), language="en", beam_size=3, word_timestamps=True, condition_on_previous_text=False, initial_prompt=names); ws = [w for q in seg for w in q.words]; got = [NUM.get(q, q) for w in ws for q in norm(w.word)]
+                    if ROOT.endswith("adults"): got = norm(full(" ".join(got)))
                     d = 0 if "".join(ref) == "".join(got) or got[:len(ref)] == ref and len(got) == len(ref) + 1 else distance(ref, got); ws = ws[:len(ref)] if d == 0 and len(got) == len(ref) + 1 else ws
                     if best is None or d < best[0]: best = (d, x, ws, V[who])
                     if d == 0: break

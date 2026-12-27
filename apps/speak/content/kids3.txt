@@ -27,7 +27,7 @@ rex!shock elephant!shock :: rex: I'm sorry! I like your house! = Xin lỗi bạn
 mouse!happy :: mice: It's small, but it's warm! = Nó nhỏ, nhưng mà ấm!
 rex!dance elephant!dance mouse!dance ~cheer :: vi: Thế là chiếc giày nhỏ có chủ rồi.
 
-== 32 | room | thinking-face | Vì sao thế? | Nói lý do với because
+== 32 | room | thinking-face | Vì sao thế? | Nói lý do vì sao
 w: because = bởi vì #thinking-face ; why = vì sao #red-question-mark ; hiding = đang trốn #face-with-peeking-eye ; laughing = đang cười #face-with-tears-of-joy ; ghost = con ma #ghost ; late = muộn #alarm-clock
 1 Ai: Pip is = Pip [c:pip] ; Gus is = Gus [c:gus]
 2 Đang làm gì: running = đang chạy [v:run] ; hiding = đang trốn [v:hide] ; laughing = đang cười [m:happy s:cheer]
