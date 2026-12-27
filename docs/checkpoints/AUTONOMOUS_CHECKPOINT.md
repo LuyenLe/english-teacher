@@ -2,6 +2,21 @@
 
 Hiệu lực: đến 07:00 ngày 25/12/2026 (giờ Việt Nam). Cập nhật mỗi giờ. Mục mới nhất nằm trên cùng.
 
+## Mốc 27 – 27/12/2026 (giờ Việt Nam)
+
+- **CEO góp ý lần hai, đã làm ở hai app trẻ em (Xưởng chữ cái và Đoàn Tàu Nói):**
+  - Đầu bài: màn chào có nhạc, nhân vật nhảy múa, mỗi lần một kiểu (`apps/learn/js/hello.js`).
+  - Giọng hướng dẫn tiếng Việt chậm hơn 15% và nghỉ 1 giây giữa hai câu.
+  - Giọng hướng dẫn luân phiên theo bài: bài lẻ dùng giọng cũ, bài chẵn dùng giọng Thái Sơn (`apps/learn/tools/voice2.py`, bộ VieNeu-TTS v3 Turbo, giấy phép Apache 2.0, chạy tại chỗ).
+  - Phim: nhân vật nhỏ tuổi có giọng trẻ em; phụ đề tiếng Anh và tiếng Việt; thanh tua, câu trước, nghe lại, dừng, câu sau; tên phim hai thứ tiếng và hình chủ đề của phim (`apps/learn/js/film.js`, `apps/learn/content/titles.txt`).
+  - Từ đang đọc sáng lên theo đồng hồ của chính âm thanh, không chạy trước.
+  - Khẩu hình: hình nhìn nghiêng và nhìn trước, có môi, răng, lưỡi, hơi và cổ họng, chuyển động theo âm (`apps/learn/js/mouth.js`). Có trong bước dạy âm, từ mới của Đoàn Tàu Nói, khi nói chưa đúng và ở Bảng khẩu hình trong mục Ôn.
+  - Nhân vật xoay người theo hướng đi và quay mặt vào nhau khi nói chuyện.
+- **Phương án:** hình khẩu hình vẽ theo mô tả phổ biến về cách tạo âm tiếng Anh Mỹ. Đây là NHÁP, cần chuyên gia phát âm xem trước khi dùng chính thức.
+- **Âm thanh:** cả hai giọng hướng dẫn và giọng nhân vật đều là giọng máy, bản nháp. Giọng trẻ em làm bằng cách nâng cao độ và thu nhỏ giọng người lớn, không lấy giọng của trẻ thật.
+- **Chưa kiểm tra:** giọng thật qua micro, điện thoại thật, giáo viên, người học thật.
+- **Trạng thái nội dung:** vẫn là NHÁP. Không merge, không phát hành production.
+
 ## Mốc 26 – 27/12/2026 (giờ Việt Nam)
 
 - **CEO góp ý sau khi dùng thử, đã làm:**
