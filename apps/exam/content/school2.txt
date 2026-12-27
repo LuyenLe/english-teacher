@@ -11,7 +11,7 @@ R: Nhờ người khác làm | have / get + vật + V3 |
 E: I had my hair cut yesterday. = Hôm qua mình đi cắt tóc.
 T: Ba bước đổi: lấy tân ngữ lên làm chủ ngữ, giữ nguyên thì ở be, đổi động từ chính sang V3.
 T: Các động từ happen, occur, appear, arrive không có dạng bị động.
-G: The new library ___ next month. | will be opened / will open by / is opened / will be opening | next month | "Library" không tự mở, nó được mở: bị động. ; "Next month" là tương lai. ; Bị động tương lai: will be + V3.
+G: The new library ___ next month. | will be opened / will open by / is opened / was opened | next month | "Library" không tự mở, nó được mở: bị động. ; "Next month" là tương lai. ; Bị động tương lai: will be + V3.
 Q: This cake ___ by my grandmother this morning. | was made / made / is made / has made | Bị động quá khứ đơn: was + V3.
 Q: A new hospital ___ in our town at the moment. | is being built / is building / is built / builds | Đang diễn ra và bị động: is being + V3.
 Q: The homework ___ before Friday. | must be finished / must finish / must finished / must be finishing | Modal + be + V3.
