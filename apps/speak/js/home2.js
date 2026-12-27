@@ -25,7 +25,7 @@ function openPlay(n) { MU.stop(); heroS?.destroy(); heroS = null; $("#home").hid
 const loading = () => { $("#board").className = "board"; $("#board").innerHTML = `<div class="show">${pic("headphone", "bob")}</div><p>Đang mở bài...</p>`; };
 async function runActs(run, acts, from = 0, onAt) {
   const bars = $$("#bar i"); bars.forEach((b, i) => b.className = i < from ? "dn" : "");
-  for (let i = from; i < acts.length; i++) { bars[i].className = "now"; onAt && onAt(i); run.arm(); const a = acts[i]; try { await ACT[a.k](run, a); } catch (e) { if (e === REDO && !run.dead) { i--; continue; } throw e; } finally { run.sc?.destroy(); run.sc = null; $("#hand").classList.remove("on"); } bars[i].className = "dn"; run.cap(""); $("#phase").innerHTML = ""; $("#model").hidden = true; }
+  for (let i = from; i < acts.length; i++) { bars[i].className = "now"; onAt && onAt(i); run.arm(); const a = acts[i]; try { run.act = a.k; await ACT[a.k](run, a); } catch (e) { if (e === REDO && !run.dead) { i--; continue; } throw e; } finally { run.sc?.destroy(); run.sc = null; $("#hand").classList.remove("on"); } bars[i].className = "dn"; run.cap(""); $("#phase").innerHTML = ""; $("#model").hidden = true; }
 }
 function newRun(code) { CUR?.kill(); setKid(); const l = DB.les[LI(code)]; $("#pbg").innerHTML = ""; $("#host").innerHTML = rig(COACH); return CUR = new Run($("#board"), $("#host"), code); }
 async function playS(code, k) {

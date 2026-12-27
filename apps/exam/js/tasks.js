@@ -58,5 +58,5 @@ async function askItem(r, it, o = {}) {
     I.blur(); I.disabled = true; $("button", F).remove(); if (okF(it, I.value)) fx("good"); else { I.classList.add("bad"); }
   } else { if (hear && !o.silent) LB.onclick(); good = await r.choose($$(".opt", r.b), e => e.dataset.i === "0"); fx("good"); }
   A.stop(); $$(".opt", r.b).forEach(e => { if (e.dataset.i !== "0" && !e.classList.contains("no")) e.classList.add("fade"); }); $(".qo", r.b)?.classList.remove("hid"); const e = $(".hq .en", r.b); if (e && it.k === "H") e.hidden = false; ls?.classList.add("op");
-  fb.innerHTML = whyH(it, good || it.k !== "F"); down(); mark(kind(it), it.q || it.o[0], good, r.code); if (good) burst(fb, 8); if (it.say) { r.cap(it.say); await hostSay(r, it.say); } return good;
+  fb.innerHTML = whyH(it, good || it.k !== "F"); down(); mark(kind(it), it.q || it.o[0], good, r.code); if (good) burst(fb, 8); if (it.k !== "F" || okF(it, $("input", r.b).value)) r.cap(line(good ? "any" : "try")); r.slip = 0; if (it.say) { r.cap(it.say); await hostSay(r, it.say); } return good;
 }

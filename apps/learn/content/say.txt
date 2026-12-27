@@ -12,7 +12,7 @@ Chữ s cuối từ nói s hay z? => Chữ {=s} cuối từ nói {s} hay {z}?
 Con hổ thừa chữ g => Con hổ thừa chữ {=g}
 Còn em g có cái móc cong sang trái. => Còn em {=g} có cái móc cong sang trái.
 Còn hai bạn u và e nữa. Bạn u có khi nói là you, có khi nói là oo. => Còn hai bạn {=u} và {=e} nữa. Bạn {=u} có khi nói là {you}, có khi nói là {oo}.
-Cô Quill viết nhầm: tiger mà có tận hai chữ g! => Cô Quill viết nhầm: {tiger} mà có tận hai chữ {=g}!
+Cô Kim viết nhầm: tiger mà có tận hai chữ g! => Cô Kim viết nhầm: {tiger} mà có tận hai chữ {=g}!
 Cầu của chữ n => Cầu của chữ {=n}
 Em q đây rồi! Đuôi em quay sang phải. => Em {=q} đây rồi! Đuôi em quay sang phải.
 Làm giống âm s, và cho cổ họng rung lên. => Làm giống âm {s}, và cho cổ họng rung lên.

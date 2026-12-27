@@ -1,6 +1,4 @@
 #S 3 | Ga Hỏi Đáp | Tự đặt câu hỏi và trả lời | zoo | gus
-#S 4 | Ga Mỗi Ngày | Kể thói quen và ước mơ | school | chip
-#S 5 | Ga Hôm Qua Ngày Mai | Kể việc đã làm và sắp làm | beach | pat
 
 == 16 | zoo | magnifying-glass-tilted-left | Đoán xem là gì? | Hỏi "có phải là" và trả lời
 w: a lion = một con sư tử #lion ; a snake = một con rắn #snake ; an elephant = một con voi #elephant ; a duck = một con vịt #duck ; a robot = một con rô bốt #robot ; a guess = một lần đoán #thinking-face
@@ -27,7 +25,7 @@ evergreen-tree!shake ~rattle :: rex: No, it isn't. It is too big! = Không phả
 pat!shock ~stomp :: pat: Is it a dinosaur? = Có phải khủng long không?
 evergreen-tree!shake rex!shock ~roar :: rex: Help! Yes, it is! = Cứu với! Đúng rồi!
 -evergreen-tree kite@68!pop ~pop :: pat: No, it isn't! It's a kite! = Không phải! Đó là con diều!
-kite@68>60,25!fly rex!dance pat!dance ~cheer :: vi: Cái đuôi dài là đuôi diều đấy.
+kite@68>60,25!fly rex!dance pat!dance ~cheer :: rex: Oh! It is a kite tail! = Ồ! Hóa ra là đuôi diều!
 
 == 17 | pond | person-swimming | Bạn biết bơi không? | Hỏi và trả lời với can
 w: swim = bơi #person-swimming ; fly = bay #bird ; climb = trèo #ladder ; a fish = con cá #fish ; a monkey = con khỉ #monkey ; a penguin = chim cánh cụt #penguin
@@ -72,7 +70,7 @@ dad: What do you want? = Thế con muốn gì?
 me: I want noodles and an egg, please. = Cho con mì với trứng ạ.
 qa: Do you like ice cream? = Bạn thích kem không? [c:me m:happy o:ice-cream] > Yes, I do. | Yes, I am. | Yes, I can.
 qa: Do you want carrots? = Bạn ăn cà rốt không? [c:me m:sad o:carrot] > No, I don't. | No, I'm not. | No, it isn't.
-film: Quán ăn của Gus | gus
+film: Quán ăn của Sam | gus
 shop gus@75 pip@20 :: gus: Hello! Do you like soup? = Xin chào! Bạn thích canh không?
 pip!happy :: pip: Yes, I do! = Có chứ!
 pot-of-food@48!pop ~ding :: gus: This is fly soup! = Đây là canh ruồi!
@@ -105,13 +103,13 @@ pip!shake :: pip: Are they under the books? = Có ở dưới chồng sách khô
 quill!shake ~hmm :: quill: No, they aren't. = Không có.
 meg@85 meg!hop :: meg: Are they in the box? = Có ở trong hộp không ạ?
 quill!sad ~cry :: quill: No! Where are they? = Không! Kính đâu rồi?
-pip!happy meg!happy :: pip: Miss Quill! They're on your face! = Cô Quill ơi! Kính ở trên mặt cô kìa!
+pip!happy meg!happy :: pip: Miss Kim! They're on your face! = Cô Kim ơi! Kính ở trên mặt cô kìa!
 quill!shock ~ding :: quill: Oh! Thank you! = Ôi! Cảm ơn các cháu!
-quill!dance pip!dance meg!dance ~cheer :: vi: Cô Cú cười nghiêng ngả.
+quill!dance pip!dance meg!dance ~cheer :: quill: Now I can see you! = Giờ cô nhìn thấy các cháu rồi!
 
 == 20 | garden | red-question-mark | Bạn đang làm gì? | Hỏi việc đang làm, trả lời cả câu
 w: cooking = đang nấu ăn #cooking ; reading = đang đọc #open-book ; washing = đang rửa #soap ; painting = đang vẽ #artist-palette ; kitchen = nhà bếp #cooking ; garden = khu vườn #house-with-garden
-1 Hỏi ai: What is Dad doing? = Bố đang làm gì? [c:dad] ; What is Gus doing? = Gus đang làm gì? [c:gus] ; What is Rex doing? = Rex đang làm gì? [c:rex]
+1 Hỏi ai: What is Dad doing? = Bố đang làm gì? [c:dad] ; What is Sam doing? = Sam đang làm gì? [c:gus] ; What is Ben doing? = Ben đang làm gì? [c:rex]
 2 Trả lời: He is cooking = Đang nấu ăn [v:cook] ; He is reading = Đang đọc sách [v:read] ; He is painting = Đang vẽ tranh [v:draw] ; He is singing = Đang hát [v:sing]
 3 Ở đâu: in the kitchen. = trong bếp. [b:kitchen] ; in the garden. = trong vườn. [b:garden] ; on the bus. = trên xe buýt. [b:street w:bus]
 p: {1} {2} {3} = {1} {2} {3}
@@ -125,16 +123,18 @@ me: She is reading a book. = Mẹ đang đọc sách ạ.
 dad: And what is the dog doing? = Còn con chó đang làm gì?
 me: Oh no! He is washing me! = Ôi không! Nó đang tắm cho con!
 qa: What is Dad doing? = Bố đang làm gì? [c:dad v:cook b:kitchen] > He is cooking in the kitchen. | He is reading in the kitchen. | She is cooking in the kitchen.
-qa: What is Rex doing? = Rex đang làm gì? [c:rex v:draw b:garden] > He is painting in the garden. | He is painting on the bus. | He painting in the garden.
+qa: What is Ben doing? = Ben đang làm gì? [c:rex v:draw b:garden] > He is painting in the garden. | He is painting on the bus. | He painting in the garden.
 film: Bí mật trong bếp | meg
 room meg@20 ~crash :: meg: Dad, what are you doing? = Bố ơi, bố đang làm gì đấy ạ?
 dad@85 dad!shake :: dad: Nothing! I'm reading! = Không có gì! Bố đang đọc sách!
-meg!hop ~crash :: meg: Pip, what are you doing? = Pip, bạn đang làm gì thế?
+meg!hop ~crash :: meg: Tim, what are you doing? = Tim, bạn đang làm gì thế?
 pip@60 pip!shake :: pip: Nothing! I'm sleeping! = Không có gì! Mình đang ngủ!
 meg!mad :: meg: You are not sleeping! = Bạn có ngủ đâu!
-kitchen birthday-cake@50^1.4 meg@15 pip@75 dad@90 ~ding :: dad: We are making a cake for you! = Bố và Pip đang làm bánh cho con!
-meg!shock ~music :: pip: Happy birthday, Meg! = Chúc mừng sinh nhật Meg!
+kitchen birthday-cake@50^1.4 meg@15 pip@75 dad@90 ~ding :: dad: We are making a cake for you! = Bố và Tim đang làm bánh cho con!
+meg!shock ~music :: pip: Happy birthday, Dot! = Chúc mừng sinh nhật Dot!
 meg!dance pip!dance dad!dance ~cheer :: meg: Thank you! I love you! = Con cảm ơn! Con yêu mọi người!
+
+#S 4 | Ga Mỗi Ngày | Kể thói quen và ước mơ | school | chip
 
 == 21 | bed | alarm-clock | Một ngày của mình | Nói giờ và thói quen
 w: get up = thức dậy #alarm-clock ; eat breakfast = ăn sáng #cooking ; go to school = đi học #backpack ; play ball = chơi bóng #soccer-ball ; go to bed = đi ngủ #bed ; seven o'clock = bảy giờ #mantelpiece-clock
@@ -153,7 +153,7 @@ me: I go to bed at nine. Good night! = Cháu đi ngủ lúc chín giờ. Chúc c
 qa: When do you get up? = Bạn dậy lúc mấy giờ? [c:me v:wake b:bed] > I get up at six o'clock. | I am six o'clock. | I get up in the box.
 qa: What do you do in the park? = Bạn làm gì ở công viên? [c:me v:play b:park] > I play ball. | I go to bed. | I am a ball.
 film: Đồng hồ ngủ quên | chip
-bed chip@50 chip!sleep alarm-clock@20!sleep ~snore :: vi: Hôm nay đồng hồ cũng ngủ quên.
+wake chip@50 chip!sleep alarm-clock@22!sleep ~snore :: clock: I'm sleeping, too! = Tớ cũng đang ngủ!
 mom@85 mom!hop :: mom: Chip! Get up! It's eight o'clock! = Chip! Dậy đi con! Tám giờ rồi!
 chip!shock ~boing :: chip: Oh no! I go to school at seven! = Ôi không! Con đi học lúc bảy giờ mà!
 chip>25 mom!happy ~run :: chip: Where is my bag? Where is my shoe? = Cặp con đâu? Giày con đâu?
@@ -163,11 +163,11 @@ chip!dance mom!dance alarm-clock!dance ~cheer :: chip: Good night! I go to bed! 
 
 == 22 | school | calendar | Ngày nào cũng vậy | Kể thói quen của người khác
 w: goes = đi #footprints ; plays = chơi #soccer-ball ; drinks = uống #cup-with-straw ; reads = đọc #open-book ; every day = mỗi ngày #calendar ; on Sunday = vào chủ nhật #sun-with-face
-1 Ai: Meg = Meg [c:meg] ; My dad = Bố mình [c:dad] ; Rex = Rex [c:rex]
+1 Ai: Dot = Dot [c:meg] ; My dad = Bố mình [c:dad] ; Ben = Ben [c:rex]
 2 Làm gì: plays ball = chơi bóng [v:play b:park] ; drinks milk = uống sữa [v:eat o:glass-of-milk b:kitchen] ; reads a book = đọc một quyển sách [v:read b:library] ; walks to school = đi bộ tới trường [v:walk b:street]
 3 Khi nào: every day = mỗi ngày [t:calendar] ; every morning = mỗi buổi sáng [t:sunrise] ; on Sunday = vào chủ nhật [t:sun-with-face]
 p: {1} {2} {3}. = {1} {2} {3}.
-grow: Meg reads. > Meg reads a book. > Meg reads a book every day. > Meg reads a funny book every day after school. = Meg đọc một quyển sách vui mỗi ngày sau giờ học.
+grow: Dot reads. > Dot reads a book. > Dot reads a book every day. > Dot reads a funny book every day after school. = Dot đọc một quyển sách vui mỗi ngày sau giờ học.
 ear: Dad drinks milk every day. ~ Dad drink milk every day. ~ Nói về một người khác thì thêm âm {s}: {drinks}.
 talk: school
 chip: What does your dad do every morning? = Buổi sáng bố bạn làm gì?
@@ -176,20 +176,20 @@ chip: Does he walk to work? = Bố bạn đi bộ đi làm à?
 me: No, he takes the bus. = Không, bố mình đi xe buýt.
 chip: My dad dances every morning! = Bố mình sáng nào cũng nhảy múa!
 me: That's so funny! = Vui thế!
-qa: What does Meg do every day? = Mỗi ngày Meg làm gì? [c:meg v:read b:library] > She reads a book. | She read a book. | She plays ball.
+qa: What does Dot do every day? = Mỗi ngày Dot làm gì? [c:meg v:read b:library] > She reads a book. | She read a book. | She plays ball.
 qa: What does Dad drink? = Bố uống gì? [c:dad v:eat o:glass-of-milk b:kitchen] > He drinks milk. | He drink milk. | He is milk.
-film: Rex đi học | rex
+film: Ben đi học | rex
 street meg@30 rex@12 :: meg: I walk to school every day. = Ngày nào mình cũng đi bộ tới trường.
-rex!hop ~bark :: meg: And Rex walks with me! = Và Rex đi cùng mình!
-school quill@85 meg@40 rex@20 :: quill: Rex! This is a school! = Rex! Đây là trường học!
+rex!hop ~bark :: meg: And Ben walks with me! = Và Ben đi cùng mình!
+school quill@85 meg@40 rex@20 :: quill: Ben! This is a school! = Ben! Đây là trường học!
 rex!sad :: rex: I want to go to school, too! = Cháu cũng muốn đi học!
 quill!happy ~ding :: quill: OK! Sit down, please! = Được! Mời cháu ngồi!
 rex!hop :: rex: A, B, C... Woof! = A, B, C... Gâu!
-quill!dance rex!dance meg!dance ~cheer :: vi: Giờ thì Rex đi học mỗi ngày.
+quill!dance rex!dance meg!dance ~cheer :: rex: I go to school every day! = Ngày nào mình cũng đi học!
 
-== 23 | street | cloud-with-rain | Gus không thích mưa | Nói ai đó không thích gì
+== 23 | street | cloud-with-rain | Sam không thích mưa | Nói ai đó không thích gì
 w: rain = mưa #cloud-with-rain ; snow = tuyết #snowflake ; spiders = nhện #spider ; cheese = phô mai #cheese-wedge ; baths = tắm #bathtub ; loud music = nhạc to #loudspeaker
-1 Ai: Gus = Gus [c:gus] ; My cat = Con mèo của mình [c:pat] ; My mom = Mẹ mình [c:mom]
+1 Ai: Sam = Sam [c:gus] ; My cat = Con mèo của mình [c:pat] ; My mom = Mẹ mình [c:mom]
 2 Có hay không: likes = thích [m:happy] ; doesn't like = không thích [m:sad x:1]
 3 Cái gì: rain = mưa [o:cloud-with-rain] ; snow = tuyết [b:snow] ; spiders = nhện [o:spider] ; cheese = phô mai [o:cheese-wedge] ; baths = tắm [o:bathtub] ; loud music = nhạc to [o:loudspeaker]
 p: {1} {2} {3}. = {1} {2} {3}.
@@ -201,11 +201,11 @@ me: Yes, she likes fish. = Có, nó thích cá.
 gus: Does she like dogs? = Nó có thích chó không?
 me: No, she doesn't like dogs. = Không, nó không thích chó.
 gus: Does she like frogs? = Nó có thích ếch không?
-me: Yes! She likes you, Gus! = Có! Nó thích bạn đấy, Gus!
-qa: Does Gus like cheese? = Gus có thích phô mai không? [c:gus m:sad x:1 o:cheese-wedge] > No, he doesn't like cheese. | Yes, he likes cheese. | No, he don't like cheese.
+me: Yes! She likes you, Sam! = Có! Nó thích bạn đấy, Sam!
+qa: Does Sam like cheese? = Sam có thích phô mai không? [c:gus m:sad x:1 o:cheese-wedge] > No, he doesn't like cheese. | Yes, he likes cheese. | No, he don't like cheese.
 qa: What does Mom like? = Mẹ thích gì? [c:mom m:happy b:snow] > She likes snow. | She like snow. | She doesn't like snow.
 film: Ngày mưa | pat
-street pat@20 gus@75 cloud-with-rain@50,18!pop ~rain :: gus: It's raining! I like rain! = Mưa rồi! Mình thích mưa!
+street pat@20 gus@75 cloud-with-rain@82,18^1.4!pop ~rain :: gus: It's raining! I like rain! = Mưa rồi! Mình thích mưa!
 pat!sad :: pat: I don't like rain! = Mình không thích mưa!
 gus!dance ~splash :: gus: Pat doesn't like rain? Why? = Pat không thích mưa à? Vì sao?
 pat!mad ~meow :: pat: I'm a cat! Cats don't like water! = Mình là mèo! Mèo không thích nước!
@@ -236,37 +236,39 @@ mom!shake :: mom: Never! You never clean your room! = Không bao giờ! Con ch�
 chip!sad :: chip: OK. Sometimes. = Dạ. Thỉnh thoảng ạ.
 broom@40!pop chip>55 -socks -banana ~whoosh :: chip: I'm cleaning now! = Con dọn ngay đây!
 mouse@25!pop mouse!hop ~pop :: chip: Oh! Hello, mouse! = Ôi! Chào chuột nhé!
-mom!happy chip!dance mouse!dance ~cheer :: vi: Phòng sạch rồi, bạn chuột cũng có chỗ nhảy.
+mom!happy chip!dance mouse!dance ~cheer :: mice: I love this clean room! = Tớ thích căn phòng sạch này!
 
 == 25 | school | man-superhero | Lớn lên mình muốn | Nói ước mơ của mình
 w: a doctor = bác sĩ #health-worker ; a teacher = giáo viên #teacher ; a cook = đầu bếp #cook ; a singer = ca sĩ #microphone ; a farmer = bác nông dân #farmer ; a police officer = cảnh sát #police-officer
-1 Ai muốn: I want = Mình muốn [c:me] ; Meg wants = Meg muốn [c:meg] ; Gus wants = Gus muốn [c:gus]
+1 Ai muốn: I want = Mình muốn [c:me] ; Dot wants = Dot muốn [c:meg] ; Sam wants = Sam muốn [c:gus]
 2 Làm nghề gì: to be a doctor = trở thành bác sĩ [t:health-worker] ; to be a teacher = trở thành giáo viên [t:teacher] ; to be a cook = trở thành đầu bếp [t:cook] ; to be a farmer = trở thành nông dân [t:farmer] ; to be a police officer = trở thành cảnh sát [t:police-officer]
 p: {1} {2}. = {1} {2}.
 grow: I want to be a doctor. > I want to be a good doctor. > I want to be a good doctor and help people. = Mình muốn làm bác sĩ giỏi và giúp mọi người.
-ear: Meg wants to be a cook. ~ Meg want be a cook. ~ Nói {wants to be}, đủ cả ba phần.
+ear: Dot wants to be a cook. ~ Dot want be a cook. ~ Nói {wants to be}, đủ cả ba phần.
 talk: school
 quill: What do you want to be? = Cháu muốn làm nghề gì?
 me: I want to be a teacher. = Cháu muốn làm giáo viên ạ.
 quill: Why? = Vì sao?
 me: I love books and I love children. = Cháu yêu sách và yêu trẻ con ạ.
-quill: And what does Gus want to be? = Còn Gus muốn làm gì?
+quill: And what does Sam want to be? = Còn Sam muốn làm gì?
 me: He wants to be a cook. = Bạn ấy muốn làm đầu bếp ạ.
-qa: What does Gus want to be? = Gus muốn làm nghề gì? [c:gus t:cook] > He wants to be a cook. | He want to be a cook. | He wants a cook.
+qa: What does Sam want to be? = Sam muốn làm nghề gì? [c:gus t:cook] > He wants to be a cook. | He want to be a cook. | He wants a cook.
 qa: What do you want to be? = Bạn muốn làm nghề gì? [c:me t:health-worker] > I want to be a doctor. | I am want to be a doctor. | I want a doctor.
-film: Ước mơ của Pip | pip
-stage meg@30 meg!happy health-worker@55,30!pop :: meg: I want to be a doctor. I can help! = Mình muốn làm bác sĩ. Mình giúp được mọi người!
--health-worker cook@55,30!pop gus@80 gus!hop :: gus: I want to be a cook. I can eat! = Mình muốn làm đầu bếp. Mình được ăn!
+film: Ước mơ của Tim | pip
+stage meg@30 meg!happy health-worker@58!pop :: meg: I want to be a doctor. I can help! = Mình muốn làm bác sĩ. Mình giúp được mọi người!
+-health-worker cook@56!pop gus@80 gus!hop :: gus: I want to be a cook. I can eat! = Mình muốn làm đầu bếp. Mình được ăn!
 -cook pip@15 pip!sad :: pip: I don't know. I like dancing. = Mình không biết. Mình thích nhảy múa.
 quill@55 quill!happy :: quill: Can you teach me? = Cháu dạy cô nhảy được không?
 pip!dance quill!dance ~music :: pip: One, two, turn! Good! = Một, hai, xoay! Giỏi lắm!
-quill!happy :: quill: Pip, you are a teacher! = Pip à, cháu là một giáo viên đấy!
+quill!happy :: quill: Tim, you are a teacher! = Tim à, cháu là một giáo viên đấy!
 pip!shock pip!happy :: pip: I want to be a dance teacher! = Cháu muốn làm giáo viên dạy nhảy!
-pip!dance quill!dance meg!dance gus!dance ~cheer :: vi: Cả lớp cùng học nhảy với thầy Pip.
+pip!dance quill!dance meg!dance gus!dance ~cheer :: quill: Let's dance with Teacher Tim! = Cùng nhảy với thầy Tim nào!
+
+#S 5 | Ga Hôm Qua Ngày Mai | Kể việc đã làm và sắp làm | beach | pat
 
 == 26 | room | wind-face | Hôm qua thế nào? | Nói hôm qua ra sao với was, were
 w: was = đã, lúc trước #hourglass-not-done ; tired = mệt #yawning-face ; cold = lạnh #cold-face ; yesterday = hôm qua #calendar ; last night = tối qua #crescent-moon ; today = hôm nay #sun
-1 Ai: I was = Mình đã [c:me] ; Dad was = Bố đã [c:dad] ; Meg was = Meg đã [c:meg]
+1 Ai: I was = Mình đã [c:me] ; Dad was = Bố đã [c:dad] ; Dot was = Dot đã [c:meg]
 2 Thế nào: happy = vui [m:happy] ; tired = mệt [m:sleep] ; hungry = đói [m:sad t:spaghetti] ; scared = sợ [m:shock]
 3 Khi nào: yesterday = hôm qua [t:calendar] ; last night = tối qua [b:night] ; this morning = sáng nay [t:sunrise]
 p: {1} {2} {3}. = {1} {2} {3}.
@@ -282,18 +284,18 @@ me: Aw, thank you, Pat! = Ôi, cảm ơn Pat!
 qa: How was Dad last night? = Tối qua bố thế nào? [c:dad m:sleep b:night] > He was tired. | He is tired tomorrow. | He were tired.
 qa: Were you scared? = Lúc đó bạn có sợ không? [c:me m:shock b:night] > Yes, I was. | Yes, I am. | Yes, I were.
 film: Tiếng động đêm qua | meg
-night meg@30 meg!shock ~boom :: vi: Đêm qua có tiếng động lạ.
+night meg@30 meg!shock ~boom :: meg: Oh! What was that? = Ôi! Tiếng gì thế?
 school meg@30 rex@72 :: meg: I was scared last night! = Tối qua mình sợ lắm!
 rex!hop :: rex: Why? What was it? = Vì sao? Cái gì thế?
 meg!shake ~stomp :: meg: It was big and loud! = Nó to và ồn lắm!
 rex!shock :: rex: Was it a ghost? = Có phải ma không?
 gus@50 gus!shake :: gus: No. It was me. I was hungry! = Không. Là mình đấy. Mình đói bụng!
 meg!happy rex!happy cooking@15 ~crash :: meg: You were in the kitchen! = Hóa ra bạn ở trong bếp!
-gus!dance meg!dance rex!dance ~cheer :: vi: Con ma đêm qua là chú ếch đói bụng.
+gus!dance meg!dance rex!dance ~cheer :: rex: You were a hungry ghost! = Bạn là con ma đói bụng!
 
 == 27 | park | artist-palette | Hôm qua mình đã chơi | Kể việc đã làm, thêm ed
 w: played = đã chơi #soccer-ball ; jumped = đã nhảy #kangaroo ; painted = đã vẽ #artist-palette ; cooked = đã nấu #cooking ; watched = đã xem #clapper-board ; yesterday = hôm qua #calendar
-1 Ai: I = Mình [c:me] ; Meg = Meg [c:meg] ; Dad = Bố [c:dad]
+1 Ai: I = Mình [c:me] ; Dot = Dot [c:meg] ; Dad = Bố [c:dad]
 2 Đã làm gì: played ball = đã chơi bóng [v:play] ; painted a picture = đã vẽ một bức tranh [v:draw o:framed-picture] ; cooked dinner = đã nấu bữa tối [v:cook b:kitchen] ; watched a movie = đã xem một bộ phim [v:watch] ; danced = đã nhảy múa [v:dance]
 3 Khi nào: yesterday = hôm qua [t:calendar] ; last night = tối qua [t:crescent-moon]
 p: {1} {2} {3}. = {1} {2} {3}.
@@ -303,20 +305,20 @@ talk: park
 rex: What did you do yesterday? = Hôm qua bạn làm gì?
 me: I played ball in the park. = Mình chơi bóng ở công viên.
 rex: Who played with you? = Ai chơi với bạn?
-me: Meg and Gus played with me. = Meg và Gus chơi với mình.
+me: Dot and Sam played with me. = Dot và Sam chơi với mình.
 rex: Did you watch a movie? = Bạn có xem phim không?
 me: Yes, we watched a funny movie. = Có, chúng mình xem một phim rất vui.
-qa: What did Meg do? = Meg đã làm gì? [c:meg v:draw o:framed-picture] > She painted a picture. | She paint a picture. | She cooked dinner.
+qa: What did Dot do? = Dot đã làm gì? [c:meg v:draw o:framed-picture] > She painted a picture. | She paint a picture. | She cooked dinner.
 qa: What did Dad do last night? = Tối qua bố làm gì? [c:dad v:cook b:kitchen] > He cooked dinner. | He is dinner. | He cook dinner last night.
 film: Bức tranh bí ẩn | gus
 room framed-picture@50,40^1.5 pip@15 pat@85 :: pip: Who painted this picture? = Ai đã vẽ bức tranh này?
 pat!shake :: pat: I didn't paint it. I cooked dinner. = Không phải mình. Mình đã nấu bữa tối.
 rex@32 rex!shake :: rex: I played ball all day. = Mình chơi bóng cả ngày.
 gus@66 gus!sad :: gus: I jumped on the paint. = Mình đã nhảy lên lọ sơn.
-pip!shock footprints@66,75!pop ~splash :: pip: Gus! You painted with your feet! = Gus! Bạn đã vẽ bằng chân!
+pip!shock footprints@66,75!pop ~splash :: pip: Sam! You painted with your feet! = Sam! Bạn đã vẽ bằng chân!
 pat!happy :: pat: It's beautiful! = Đẹp quá!
 gus!happy :: gus: Really? I can jump again! = Thật à? Mình nhảy lần nữa nhé!
-gus!hop pip!dance pat!dance rex!dance ~cheer :: vi: Và cả nhóm cùng vẽ tranh bằng chân.
+gus!hop pip!dance pat!dance rex!dance ~cheer :: rex: Let's all paint with our feet! = Mình cùng vẽ bằng chân nào!
 
 == 28 | zoo | ferris-wheel | Mình đã đi sở thú | Kể chuyện đã qua bằng từ đặc biệt
 w: went = đã đi #footprints ; saw = đã nhìn thấy #eyes ; ate = đã ăn #fork-and-knife ; had = đã có #wrapped-gift ; the zoo = sở thú #lion ; the beach = bãi biển #beach-with-umbrella
@@ -336,13 +338,13 @@ me: I ate ice cream. The monkey ate my hat! = Mình ăn kem. Con khỉ ăn mất
 qa: Where did they go? = Các bạn ấy đã đi đâu? [c:pip d:meg v:walk b:beach] > They went to the beach. | They goed to the beach. | They went to school.
 qa: What did Grandma eat? = Bà đã ăn gì? [c:gran v:eat o:ice-cream] > She ate ice cream. | She eated ice cream. | She saw ice cream.
 film: Con khỉ và cái mũ | chip
-zoo chip@20 dad@38 billed-cap@20,35 monkey@80 :: chip: Last Sunday, I went to the zoo. = Chủ nhật tuần trước, mình đi sở thú.
+zoo chip@20 dad@38 billed-cap+chip monkey@80 :: chip: Last Sunday, I went to the zoo. = Chủ nhật tuần trước, mình đi sở thú.
 monkey!hop :: chip: I saw a funny monkey. = Mình thấy một con khỉ rất buồn cười.
 monkey@80>36 ~run :: dad: Watch your hat, Chip! = Coi chừng cái mũ, Chip!
-billed-cap@20,35>80,35 monkey>82 chip!shock ~whoosh :: chip: It took my hat! = Nó lấy mũ của mình rồi!
+billed-cap+monkey monkey>82 chip!shock ~whoosh :: chip: It took my hat! = Nó lấy mũ của mình rồi!
 chip!sad banana@28!pop ~pop :: chip: I had a banana. I gave it to the monkey. = Mình có quả chuối. Mình cho khỉ.
 monkey@82>45 ~crunch :: chip: It ate the banana and gave my hat back! = Nó ăn chuối rồi trả mũ cho mình!
--banana billed-cap@80,35>20,35 chip!dance monkey!dance dad!dance ~cheer :: vi: Muốn lấy lại mũ thì nhớ mang theo chuối.
+-banana billed-cap+chip chip!dance monkey!dance dad!dance ~cheer :: dad: Next time, bring two bananas! = Lần sau nhớ mang hai quả chuối nhé!
 
 == 29 | bed | detective | Bạn có làm không? | Hỏi về việc đã qua
 w: did = đã, để hỏi #red-question-mark ; eat = ăn #fork-and-knife ; see = nhìn thấy #eyes ; sleep = ngủ #sleeping-face ; homework = bài tập về nhà #pencil ; ghost = con ma #ghost
@@ -361,13 +363,13 @@ quill: Did your dog eat your book? = Chó của cháu có ăn mất sách không
 me: No, he didn't. He ate my pencil! = Không ạ. Nó ăn bút chì của cháu!
 qa: Did you see a ghost? = Bạn có thấy ma không? [c:me v:look o:ghost] > Yes, I did. | Yes, I am. | Yes, I do.
 qa: Did you eat the cake? = Bạn có ăn bánh không? [c:me x:1 o:shortcake] > No, I didn't. | No, I don't. | No, I can't.
-film: Thám tử Pip | pip
+film: Thám tử Tim | pip
 kitchen pip@20 fork-and-knife-with-plate@50 pip!hop :: pip: Who ate the cake? I'm a detective! = Ai đã ăn bánh? Mình là thám tử!
-meg@80 :: pip: Meg, did you eat the cake? = Meg, bạn có ăn bánh không?
+meg@80 :: pip: Dot, did you eat the cake? = Dot, bạn có ăn bánh không?
 meg!shake :: meg: No, I didn't. I was at school. = Không. Mình ở trường mà.
--meg rex@80 :: pip: Rex, did you eat the cake? = Rex, bạn có ăn bánh không?
+-meg rex@80 :: pip: Ben, did you eat the cake? = Ben, bạn có ăn bánh không?
 rex!shake ~sniff :: rex: No, I didn't. But I can smell cake! = Không. Nhưng mình ngửi thấy mùi bánh!
-rex@80>32 :: rex: It's on your nose, Pip! = Nó ở trên mũi bạn đấy, Pip!
+rex@80>32 :: rex: It's on your nose, Tim! = Nó ở trên mũi bạn đấy, Tim!
 pip!shock ~ding :: pip: Oh! Did I eat the cake? = Ôi! Mình đã ăn bánh à?
 pip!happy rex!dance meg@80!dance ~cheer :: pip: Yes, I did! I'm sorry! = Đúng rồi! Mình xin lỗi!
 
@@ -391,8 +393,8 @@ qa: What are you going to do? = Bạn sẽ làm gì? [c:me d:gran v:walk] > I'm 
 film: Kế hoạch ngày mai | pat
 room pat@20 gus@80 pat!hop :: pat: Tomorrow I'm going to fly a kite! = Ngày mai mình sẽ thả diều!
 gus!hop :: gus: I'm going to help you! = Mình sẽ giúp bạn!
-hill kite@50 pat@20 gus@80 cloud-with-rain@50,15!pop ~rain :: pat: Oh no! It's going to rain! = Ôi không! Trời sắp mưa rồi!
+hill kite@50 pat@20 gus@80 cloud-with-rain@82,18^1.4!pop ~rain :: pat: Oh no! It's going to rain! = Ôi không! Trời sắp mưa rồi!
 pat!sad gus!happy :: gus: Don't be sad. Look at the wind! = Đừng buồn. Nhìn gió kìa!
-wind-face@12,30!pop cloud-with-rain@50,15>120,15 ~whoosh :: gus: Goodbye, rain! = Tạm biệt mưa nhé!
+wind-face@12,30!pop cloud-with-rain@82,18>125,18 ~whoosh :: gus: Goodbye, rain! = Tạm biệt mưa nhé!
 kite@50>50,25!fly pat!happy rainbow@72,22!pop ~magic :: pat: It's flying! = Diều bay rồi!
 pat!dance gus!dance ~cheer :: pat: Tomorrow we're going to do it again! = Ngày mai mình lại chơi nữa nhé!

@@ -24,7 +24,7 @@
 .spot{left:22%;top:-10%;width:34%;height:100%;background:linear-gradient(#fff7,#fff0);clip-path:polygon(44% 0,56% 0,100% 100%,0 100%);transform-origin:50% 0;animation:swp 4s ease-in-out infinite alternate}.spot.b{left:44%;animation-delay:-2s}@keyframes swp{from{rotate:-14deg}to{rotate:14deg}}
 /* actors */
 .ac{position:absolute;width:0;height:0}.sc{position:absolute;left:0;bottom:0;transform-origin:0 0;transition:transform .7s cubic-bezier(.3,1.4,.6,1)}.fl{transition:transform .25s}.flip .fl{transform:scaleX(-1)}.an{position:absolute;left:0;bottom:0;transform:translateX(-50%)}.mid .an{bottom:auto;top:0;transform:translate(-50%,-50%)}
-.an>*{display:block}.kR .an{width:calc(var(--u)*23)}.kR.big .an{width:calc(var(--u)*28)}.kE .an{width:calc(var(--u)*19)}.pic{width:100%;aspect-ratio:1;object-fit:contain;user-select:none;-webkit-user-drag:none}.kE .pic{filter:drop-shadow(0 calc(var(--u)*.9) calc(var(--u)*.5) #0003)}
+.an>*{display:block}.kR .an{width:calc(var(--u)*23*var(--z,1))}.kR.tall .an{width:calc(var(--u)*28)}.kE .an{width:calc(var(--u)*19)}.pic{width:100%;aspect-ratio:1;object-fit:contain;user-select:none;-webkit-user-drag:none}.kE .pic{filter:drop-shadow(0 calc(var(--u)*.9) calc(var(--u)*.5) #0003)}
 .kL .an{font-size:calc(var(--u)*25)}.kW .an{font-size:calc(var(--u)*8.500)}
 .ac.spring .sc>.fl{animation:sprg .55s cubic-bezier(.3,1.7,.5,1)}@keyframes sprg{from{scale:0}}.sc>.fl{transform-origin:0 0}
 .ac.out .an>*{scale:0;opacity:0;transition:.36s}
@@ -40,3 +40,5 @@
 .wsign{display:block;font:700 1em/1.15 Andika;color:#2a2140;background:#fffdf4;border-radius:.35em;padding:.18em .45em .24em;box-shadow:0 .09em 0 #d9c9a0,0 .16em .22em #0003;white-space:nowrap}
 .still *,.still *::before{animation-play-state:paused!important}
 @media(prefers-reduced-motion:reduce){.bg *,.rig *,.buddy *{animation:none!important}}
+
+.bare .crwn{display:none}

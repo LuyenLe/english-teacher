@@ -11,6 +11,17 @@ const parts = (w, sg) => { const t = show(w); let i = 0; const s = sg || W(w).s;
 const icn = w => W(w).i || "";
 const words = (t, c = "") => t.split(/\s+/).map(x => `<span class="wd ${c}">${esc(x)}</span>`).join(" ");
 
+/** Next line of a pool (praise, "try again", end of a part). Every line is used once before any comes back, also across visits. */
+function line(k) {
+  const L = DB.pr?.[k]; if (!L) return ""; const Z = ST.pz ||= {}; let z = Z[k]; if (!z?.length || z.some(i => i >= L.length)) { const last = Z["_" + k]; z = shuffle([...L.keys()]); if (z.at(-1) === last) z.unshift(z.pop()); }
+  const i = z.pop(); Z[k] = z; Z["_" + k] = i; return L[i];
+}
+/** Which praise fits which activity. "did": the app cannot hear whether it was read right, so it only thanks for the work. */
+const KIND = Object.fromEntries(Object.entries({
+  listen: "gpc find name snd clap same robot hear last beat rhyme first ear gap detail", read: "blend syl swap magic", trace: "trace", spell: "spell sylspell pick join dict", think: "mean quiz ask cloze order fixit seq track", new: "test",
+  did: "say sent phrase read story fam heart plan compose words qa chunks link shadow drill mix free lines", build: "frame grow theater", talk: "talk role", recall: "recall recall2",
+}).flatMap(([k, v]) => v.split(" ").map(a => [a, k])));
+
 class Run {
   constructor(board, host, code) { this.b = board; this.host = host; this.code = code; this.dead = false; this.sig = null; this.arm(); }
   arm() { this.redoP = new Promise((_, no) => this.redo = () => { A.stop(); no(REDO); }); this.redoP.catch(() => { }); }
@@ -22,7 +33,7 @@ class Run {
   /* guide character: caption + voice */
   cap(t) { $("#cap").innerHTML = t ? esc(t).replace(/\{([^}]*)\}/g, "<b>$1</b>") : ""; $("#guide").classList.toggle("has", !!t); }
   async vi(t) { if (!t) return; this.cap(t); this.host.classList.add("talk"); const ok = await this.w(A.play("v:" + t)).finally(() => this.host.classList.remove("talk")); if (!ok) await this.wait(Math.min(4500, 900 + t.length * 55)); }
-  P(k) { return this.vi(DB.P[k]); }
+  P(k) { if (k === "near" || k === "again") this.slip = 1; return this.vi(line(k) || DB.P[k]); }
   /* English: phoneme, word, sentence. A missing clip is never faked: the adult is asked to read it. */
   async ph(p) { if (!p) return; if (!await this.w(A.play("p:" + p))) await this.wait(250); }
   async word(w, o) { const k = ["w:" + w, "w:" + w.toLowerCase(), "s::" + w].find(k => A.has(k)); if (k) return this.w(A.play(k, o)); return this.adult(show(w)); }
@@ -39,7 +50,11 @@ class Run {
   /** Wait for a tap on one of the elements. */
   tap(els) { return this.w(new Promise(r => els.forEach(e => e.onclick = () => { fx("tap"); r(e); }))).finally(() => els.forEach(e => e.onclick = null)); }
   async next(label = "Tiếp", cls = "") { const e = h(`<button class="btn go ${cls}">${label}${ico("next")}</button>`); let f = $(".foot", this.b); if (!f) { f = h(`<div class="foot"></div>`); this.b.append(f); } f.append(e); try { await this.tap([e]); } finally { e.remove(); } }
-  async yay(big) { const n = ["y1", "y2", "y3", "y4", "y5", "y6"][Math.random() * 6 | 0]; fx(big ? "cheer" : "good"); this.mood("happy"); burst(this.b, big ? 26 : 12); this.cap(DB.P[n]); if (big || Math.random() < .4) { this.host.classList.add("talk"); await this.w(A.play("v:" + DB.P[n])).finally(() => this.host.classList.remove("talk")); } else await this.wait(520); }
+  /** Praise fits what just happened: a mistake put right, a finished part, or the kind of task. */
+  async yay(big) {
+    const k = big ? "big" : this.slip ? "try" : Math.random() < .55 && DB.pr?.[KIND[this.act]] ? KIND[this.act] : KIND[this.act] === "did" ? "did" : "any", t = line(k) || line("any") || DB.P.y1, say = big || this.slip || Math.random() < .45; this.slip = 0;
+    fx(big ? "cheer" : "good"); this.mood("happy"); burst(this.b, big ? 26 : 12); this.cap(t); if (say) { this.host.classList.add("talk"); await this.w(A.play("v:" + t)).finally(() => this.host.classList.remove("talk")); } else await this.wait(650);
+  }
   mood(m) { const c = this.host.classList; c.remove("happy", "sad", "shock"); void this.host.offsetWidth; c.add(m); clearTimeout(this.mt); this.mt = setTimeout(() => c.remove(m), 1800); }
   /** Tap the right option. Returns true when the first tap was right. */
   async choose(els, right, o = {}) {
@@ -54,6 +69,7 @@ class Run {
   async rounds(kind, items, demo, you, o = {}) {
     let need = !o.skip, i = 0;
     for (const it of items) {
+      this.slip = 0;
       for (let again = false; ; again = true) {
         try {
           if (need || again) { this.phase("demo"); if (!again && kind) await this.P(kind); else await this.P("look"); await demo(it, i); this.unhand(); await this.wait(350); }
@@ -360,7 +376,7 @@ async function beats(r, sc, list, sub, ctl = {}) {
   for (let i = ctl.at || 0; i < list.length; i++) {
     const b = list[i]; ctl.at = i; ctl.onAt && ctl.onAt(i / list.length); const mv = sc.beat(b, fx); await r.wait(b.t ? Math.min(mv, .7) * 1000 + 250 : Math.max(mv, 1.5) * 1000);
     if (b.t) {
-      const en = b.w !== "vi", pt = b.t.split(/(\{[^}]*\})/).filter(x => x.trim()); sub.innerHTML = en ? `<p class="big">${words(b.t.replace(/[{}]/g, ""))}</p>` : `<p class="vi">${esc(b.t).replace(/\{([^}]*)\}/g, "<b>$1</b>")}</p>`; const ac = en && sc.talk(b.w, true);
+      const en = b.w !== "vi", pt = b.t.split(/(\{[^}]*\})/).filter(x => x.trim()); sub.innerHTML = b.v ? (b.r ? `<p class="big en">${words(b.t)}</p>` : "") + `<p class="vn ${b.r ? "" : "solo"}">${esc(b.v)}</p>` : en ? `<p class="big">${words(b.t.replace(/[{}]/g, ""))}</p>` : `<p class="vi">${esc(b.t).replace(/\{([^}]*)\}/g, "<b>$1</b>")}</p>`; const ac = en && sc.talk(b.w, true);
       try { if (!en) { if (!await r.w(A.play("v:" + b.t))) await r.wait(1200 + b.t.length * 60); } else if (/\{/.test(b.t)) for (const x of pt) { const k = x.replace(/[{}]/g, "").trim(), g = DB.gp[k.toLowerCase()]; if (g && k.length < 4) await r.ph(g); else if (A.has("w:" + k.toLowerCase())) await r.word(k.toLowerCase()); else await r.wait(300); await r.wait(180); } else { const k = [`s:${b.w || ""}:${b.t}`, `s::${b.t}`].find(k => A.has(k)); if (k) await r.sen(b.t, sub, b.w || ""); else await r.wait(1500 + b.t.length * 70); } } finally { ac && ac.el.classList.remove("talk"); }
       await r.wait(420);
     }

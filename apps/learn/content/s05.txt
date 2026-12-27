@@ -16,26 +16,19 @@ open: Có những từ rất nhát. Muốn thêm đuôi, chúng phải rủ thê
 heart: thought gingerbread
 sents: The biggest frog was hopping and splashing. / I thought it was getting hotter.
 story: The running gingerbread man
-kitchen gran@25 cookie@60,70 :: Gran was baking. She made a gingerbread man with a big, sweet smile.
+kitchen gran@25 cookie@60,70 :: Nan was baking. She made a gingerbread man with a big, sweet smile.
 cookie!hop ~boing gran!shock :: man: I'm not for eating! I'm for running!
-street cookie@20>60 rex@5>40 ~run :: Off he went, skipping and hopping. Rex was running after him.
-pig@95>75 pig!hop :: Then a pig was running after Rex. The line got longer and longer.
+street cookie@20>60 rex@5>40 ~run :: Off he went, skipping and hopping. Ben was running after him.
+pig@95>75 pig!hop :: Then a pig was running after Ben. The line got longer and longer.
 river cookie@40 fox@70 fox!happy :: fox: Need a lift? Hop on my back. I'm swimming that way.
 cookie!shake :: man: No, thank you! You're planning to snack on me!
 sailboat@40,75^1.5!pop cookie@40,50 ~splash cookie!dance fox!shock ~cheer :: He jumped into a boat and went sailing off, clapping and singing.
 ask:
-en:Who was baking? | *Gran | the fox | Rex
+en:Who was baking? | *Nan | the fox | Ben
 en:What did the fox plan to do? | *eat the gingerbread man | go shopping | sing
 en:How did the gingerbread man get away? | *in a boat | on the fox | on a bus
 write: The dog was running and jumping. = Con chó đang chạy và nhảy.
 test: dripping trimmed shutting joking ; glimming ; drabbing
-film: Chữ n sinh đôi
-stage W:run@35,45 W:ing@75,45 :: girl: I'm Run. I want to hold hands with Ing.
-W:run!shake ~hmm :: girl: But I'm too shy to go alone.
-L:n@110>55 L:n!hop ~pop :: boy: I'm your twin! Let's go together.
--W:run -W:ing -L:n W:running@50,45^1.3!pop ~magic :: Running!
-W:running!shake pip@15 pip@15>85 ~run pip!happy :: pip: I'm running! I'm running!
-W:running!dance pip!dance ~cheer :: vi: Có bạn sinh đôi đi cùng, hết nhát ngay!
 
 == L05-05 | tch and dge | tch và dge
 open: Ngay sau nguyên âm ngắn, hai âm quen thuộc mặc áo mới dài hơn.
@@ -61,13 +54,6 @@ en:What did the witch make? | *fudge | lunch | a badge
 en:Why did the witch win? | *The judge loved the fudge. | She was the only cook. | She was a good runner.
 write: The witch lives by the bridge. = Bà phù thủy sống cạnh cây cầu.
 test: sketch crutch hedge smudge ; blutch pradge ; plodge
-film: Rex bắt bóng
-park pip@20 rex@70 :: pip: Fetch, Rex! Catch the ball!
-tennis@25,40>80,20 rex@70>85 ~whoosh :: rex: I'll catch it! I'll catch it!
-rex@85 ~crash tennis@80,20>95,80 rex!shock :: vi: Rầm! Rex đâm vào hàng rào.
-rex!happy tennis!shake :: rex: I can't budge. I'm stuck in the hedge!
-pip@20>75 pip!hop ~pop rex@85>50 :: pip: One, two, three, stretch!
-rex!dance pip!dance ~cheer :: rex: Again! Again! Let's have a rematch!
 
 == L05-06 | kn, wr, gn | Chữ im lặng: kn, wr, gn
 open: Trong lâu đài có những bạn chữ rất nhút nhát. Đứng đó mà không nói tiếng nào!
@@ -90,13 +76,6 @@ en:Who helped him? | *a gnome | a king | a gnat
 en:What was the password? | *friend | knife | knee
 write: I know how to write my name. = Mình biết viết tên mình.
 test: knob wreck gnaw kneel ; knarp wrisp ; knig
-film: Hội những chữ im lặng
-library L:k@30 L:n@42 quill@80 :: quill: Read this word for me, letters!
-L:n!hop :: girl: Nnn!
-quill :: quill: And you, K?
-L:k!shake ~hmm :: vi: K lắc đầu, đưa tay lên miệng: suỵt!
-L:w@55!pop L:g@68!pop L:w!shake L:g!shake :: vi: W và G cũng gật gù, im thin thít.
-quill!happy L:k!dance L:w!dance L:g!dance ~cheer :: quill: I know! You are the silent knights!
 
 == L05-07 | ph | ph
 open: Hai bạn p và h đứng cạnh nhau thì nói âm gì? Giống hệt chữ ph trong tiếng Việt!
@@ -107,7 +86,7 @@ open: Hai bạn p và h đứng cạnh nhau thì nói âm gì? Giống hệt ch�
 heart: laugh enough
 sents: The dolphin has a phone. / Take a photo of the elephant!
 story: The elephant's photo
-zoo elephant@50^1.8 camera@20,60 :: Ralph the elephant wanted a photo for his granny.
+zoo elephant@55^1.25 camera@20,60 :: Ralph the elephant wanted a photo for his granny.
 elephant!hop ~camera :: Click! girl: Oh no. That is just your foot.
 elephant!shake ~camera :: Click! girl: Now it's just an ear. You are too big for the phone!
 elephant!sad dolphin@85,70!pop dolphin!hop :: A dolphin in the pool had a plan. boy: Go up the hill, Ralph!
@@ -119,13 +98,6 @@ en:Why was it hard to take the photo? | *Ralph was too big. | It was dark. | The
 en:Why did he go up the hill? | *to look smaller | to get lunch | to call Granny
 write: The elephant took a photo. = Con voi chụp một bức ảnh.
 test: phase phantom trophy ; phlim ; phab
-film: Alo, ai đấy?
-sea dolphin@25 telephone-receiver@40,55 ~ring :: boy: Hello? This is Dolphin.
-elephant@80 elephant!hop :: man: Hello? This is Elephant. Can I speak to my granny?
-dolphin!shake :: boy: Wrong number!
-telephone-receiver!shake ~ring dolphin!shock :: man: Hello? This is Elephant again!
-dolphin!happy :: boy: Granny is not here, but do you want to hear a song?
-elephant!dance dolphin!dance ~music :: vi: Thế là hai bạn hát cho nhau nghe qua điện thoại cả buổi.
 
 == L05-08 | Homophones | Nghe giống, viết khác
 open: Có những từ sinh đôi: nghe y hệt nhau, nhưng viết khác và nghĩa cũng khác.
@@ -157,13 +129,6 @@ en:Who had the tail? | *an octopus | a crab | a bear
 en:Which word means a story? | *tale | tail
 write: I can see the sea too. = Mình cũng nhìn thấy biển.
 test: pail sale ; blait ; praim
-film: Cửa hàng sinh đôi
-shop gus@25 pat@75 :: gus: I want a pear, please.
-pat!hop pear@50,60!pop ~pop :: pat: One pear! Here you go.
-gus!shake -pear ~wrong :: gus: No, no. A pair. Two!
-bear@50!pop gus!shock ~stomp :: pat: Two? A bear?
-gus!hop -bear :: gus: Not a bear! A pair! A pair of socks!
-socks@50,60!pop gus!dance pat!dance ~cheer :: pat: Then write it down next time!
 
 == L05-10 | Prefixes: un-, re-, dis- | Tiền tố
 open: Gắn thêm một mảnh nhỏ ở đầu, từ đổi nghĩa ngay. Như ghép đồ chơi vậy!
@@ -185,7 +150,7 @@ castle prince@50 prince!sad :: The king was unhappy. He disliked his dinner. He 
 pip@20 pip!hop :: pip: I can redo your room! That will help.
 prince!shake ~wrong :: king: That is unwise. I dislike new things.
 pip :: pip: Then let us unlock the old red box.
-wrapped-gift@50,65!pop wrapped-gift!shake ~rattle :: They untied the string. Inside was a kite that the king made long ago.
+wrapped-gift@74!pop wrapped-gift!shake ~rattle :: They untied the string. Inside was a kite that the king made long ago.
 hill kite@50,20!fly prince@40 pip@60 prince!happy ~whoosh :: king: I can replay my best day!
 prince!dance pip!dance ~cheer :: From then on, he was never unkind, and he retold that story to every child in the land.
 ask:
@@ -194,13 +159,6 @@ en:What was in the box? | *a kite | a crown | dinner
 en:What does replay mean? | *play again | not play | play badly
 write: Please unlock the red box. = Làm ơn mở khóa cái hộp đỏ.
 test: unwrap refill dislodge unsafe ; relump ; unplib
-film: Phù thủy un
-castle mage@30 door@75^1.5 :: man: I am the wizard of Un! Lock!
-door!shake ~magic :: man: Un-lock! And it opens.
-pat@55 pat!happy mage!hop ~magic pat!sad :: man: Happy! Un-happy!
-pat!mad :: pat: Hey! That's unfair! Undo it!
-mage!shock ~magic pat!happy :: man: Oops. Undo! Sorry, Pat.
-mage!sad pat!hop mage!happy pat!dance mage!dance ~cheer :: pat: Let's be friends. Not un-friends!
 
 == L05-11 | Suffixes: -ful, -less, -ly | Hậu tố ful, less, ly
 open: Gắn mảnh nhỏ vào cuối từ cũng làm từ đổi nghĩa. Hôm nay có ba mảnh mới!
@@ -218,27 +176,19 @@ open: Gắn mảnh nhỏ vào cuối từ cũng làm từ đổi nghĩa. Hôm na
 heart: beautiful wall walk friendless
 sents: Be careful with that knife! / The playful puppy ran quickly. / She smiled kindly.
 story: The careless giant
-hill troll@50^2.2 house@20^0.7 house@85^0.7 :: Up on a hill lived a giant. He was not unkind, but he was careless.
+hill troll@55^1.4 house@20^0.7 house@85^0.7 :: Up on a hill lived a giant. He was not unkind, but he was careless.
 troll!hop ~stomp house!shake :: He jumped playfully, and all the houses shook. He sang loudly, and all the roofs fell off.
-meg@25 meg!hop :: The town was fearful, but Meg was fearless. She went slowly up the hill.
+meg@25 meg!hop :: The town was fearful, but Dot was fearless. She went slowly up the hill.
 meg :: meg: Excuse me! Your big feet are harmful. Please be careful!
 troll!sad ~hmm :: The giant looked down sadly. man: I'm so sorry. I am friendless, so I dance all day.
 troll!happy hammer@60,60!pop ~tap :: He quickly fixed every roof. Then he sat down gently, and the kids sat on his toes.
 troll!dance meg!dance ~cheer :: Now he is the most helpful giant in the land, and he is never friendless.
 ask:
 en:What was the giant like at first? | *careless | homeless | sleepy
-en:How did Meg go up the hill? | *slowly | sadly | loudly
+en:How did Dot go up the hill? | *slowly | sadly | loudly
 en:Why did the giant dance all day? | *He had no friends. | He was mad. | He was cold.
 write: The giant was kind and helpful. = Người khổng lồ tốt bụng và hay giúp đỡ.
 test: thankful spotless bravely useless ; plimful ; blotless
-film: Chú rùa cẩn thận quá
-street turtle@15 :: boy: I am careful. I look left. I look right.
-turtle@15>20 ~clock :: boy: I walk slowly. Very slowly.
-rabbit@110>60 rabbit!hop ~run :: girl: Quickly! Quickly! The light will turn red!
-turtle@20>25 ~hmm :: boy: Being careless is harmful.
-automobile@95>80 ~honk rabbit!shock :: vi: Kít! Thỏ suýt thì đâm vào xe. Thỏ run cầm cập.
-turtle!happy rabbit!sad :: girl: You were right. Let's go carefully, together.
-turtle!dance rabbit!dance ~cheer :: vi: Chậm mà chắc, cả hai sang đường an toàn.
 
 == L05-12 | Suffixes: -er, -est, -ment, -ness | Hậu tố er, est, ment, ness
 open: To, to hơn, to nhất! Hôm nay con học cách so sánh và cách tạo danh từ mới.
@@ -260,7 +210,7 @@ sents: The plane is faster than the bus. / Thank you for your kindness. / This i
 story: The kindest, not the fastest
 zoo rabbit@15 fox@25 turtle@35 :: Who is the fastest? Who is the strongest? The animals had a big contest.
 rabbit@15>80 rabbit!hop ~run :: Rabbit was faster than Fox. She was the fastest!
-elephant@55^1.5!pop ~stomp :: Elephant was stronger than Bear. He was the strongest!
+elephant@66^1.2!pop ~stomp :: Elephant was stronger than Bear. He was the strongest!
 turtle!sad :: Turtle was the slowest of them all. He felt a deep sadness.
 bird@60,82!pop bird!sad turtle@35>58 :: Then, in the middle of the race, a tiny bird fell. No one stopped. No one but Turtle.
 owl@80,30!pop trophy@58,50!pop :: owl: Fast is good. Strong is good. But kindness is the greatest thing of all!
@@ -271,14 +221,6 @@ en:Why did Turtle stop? | *to help a bird | to eat | to sleep
 en:What did the owl think was the greatest? | *kindness | fastness | darkness
 write: Kindness is the greatest thing of all. = Lòng tốt là điều tuyệt vời nhất.
 test: deepest illness smoother treatment ; frimmer ; blomper
-film: Cuộc thi bánh cao nhất
-kitchen pip@20 pat@80 :: pip: My cake is tall!
-birthday-cake@30,70 birthday-cake@70,60!pop pat!hop ~pop :: pat: My cake is taller!
-gus@50 gus!hop :: gus: Mine will be the tallest!
-birthday-cake@50,65!pop shortcake@50,45!pop cupcake@50,28!pop ~boing gus!happy :: gus: Taller, taller, taller!
-cupcake!shake shortcake!shake pip!shock pat!shock ~hmm :: vi: Chiếc bánh nghiêng... nghiêng...
--birthday-cake -shortcake -cupcake ~splash gus!shock :: Splat!
-pip!happy pat!happy gus!dance pip!dance pat!dance ~cheer :: pat: It is the messiest cake, but the sweetest too!
 
 == L05-14 | Stage 05 check | Cuộc thi của lâu đài
 open: Lâu đài từ ngữ mở cuộc thi lớn nhất năm. Con là hiệp sĩ chữ đấy!
@@ -295,10 +237,10 @@ heart: window key ready
 sents: The fearless knight quickly unlocked the biggest door.
 story: The castle of lost letters
 castle meg@20 door@75^1.6 :: In the oldest castle, all the silent letters were locked away.
-meg!hop ~knock :: Meg knocked. A voice whispered sadly. man: We are useless. No one hears us.
+meg!hop ~knock :: Dot knocked. A voice whispered sadly. man: We are useless. No one hears us.
 meg!shake :: meg: That is untrue! Without K, a knight is just a night. Without W, I can't write.
 door!shake ~hmm :: The lock would not budge. The key was in the kitchen, under the witch's biggest dish.
-meg@20>45 key@50,60!pop ~ding :: Meg crept past the sleeping witch, wrapped the key in her scarf, and ran quickly back.
+meg@20>45 key@50,60!pop ~ding :: Dot crept past the sleeping witch, wrapped the key in her scarf, and ran quickly back.
 -door L:k@60!pop L:w@70!pop L:g@80!pop ~magic meg!happy :: Click! Out came K, W and G, blinking in the brightness.
 L:k!dance L:w!dance L:g!dance meg!dance ~cheer :: They are still silent, but now they know how helpful they are. Look for them in every book you read!
 ask:
@@ -308,10 +250,3 @@ en:How did the letters feel at first? | *useless | fearless | playful
 en:Why does a knight need the letter K? | *to be spelled right | to ride a horse | to find a key
 write: The knight unlocked the biggest door. = Chàng hiệp sĩ mở khóa cánh cửa lớn nhất.
 test: rewrap thickest fridge knitting speechless ; blidge ; knape
-film: Hiệp sĩ chữ tốt nghiệp
-castle quill@50 pip@20 pat@35 gus@65 meg@80 :: quill: Today you become Word Knights!
-pip!hop graduation-cap@20,30!pop ~ding :: pip: I can read faster than ever!
-pat!hop graduation-cap@35,30!pop ~ding :: pat: I can write without fear!
-gus!hop graduation-cap@65,30!pop ~ding :: gus: I can spell knee, and I have two of them!
-meg!hop graduation-cap@80,30!pop ~ding :: meg: And I am ready for real books!
-fireworks@50,15!pop pip!dance pat!dance gus!dance meg!dance ~cheer :: quill: Then turn the page. The greatest stories are waiting for you.

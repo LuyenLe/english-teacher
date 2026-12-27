@@ -18,9 +18,12 @@ V = {"": ("af_heart", 1, 1), "pip": ("af_sky", 1.02, 1.16), "pat": ("af_bella", 
      "dragon": ("am_fenrir", .95, .9), "snake": ("am_eric", .92, 1.05), "sheep": ("af_river", .98, 1.08), "mice": ("af_sky", 1.05, 1.28), "bee": ("af_nova", 1.05, 1.24), "owl": ("af_kore", .95, .95), "fox": ("am_eric", 1, 1.06), "snail": ("am_puck", .9, 1.12),
      "bear": ("am_onyx", .95, .94), "duck": ("am_puck", 1.05, 1.25), "cow": ("af_alloy", .92, .92), "monkey": ("am_liam", 1.06, 1.18), "horse": ("am_adam", 1, .95),
      "penguin": ("am_puck", 1, 1.22), "snowman": ("am_onyx", .98, 1.04), "turtle": ("am_eric", .85, .94), "elephant": ("am_onyx", .95, .88), "detective": ("am_eric", 1, 1),
+     "pig": ("am_puck", .97, 1.12), "goat": ("am_eric", 1.02, 1.1), "tiger": ("am_fenrir", .97, .94), "lion": ("am_onyx", 1, .92), "panda": ("af_river", 1, 1.05), "crab": ("am_echo", 1.05, 1.14), "alien": ("am_echo", 1.03, 1.24), "hen": ("af_alloy", 1.04, 1.12), "rabbit": ("af_nova", 1.03, 1.18), "zebra": ("af_sarah", 1.02, 1.08),
+     "octopus": ("am_michael", .98, 1.06), "dolphin": ("af_river", 1.03, 1.16), "whale": ("am_onyx", .88, .88), "lobster": ("am_adam", 1, 1.06), "fish": ("af_sky", 1, 1.2), "bat": ("am_liam", 1, 1.1), "bird": ("af_bella", 1.03, 1.2), "troll": ("am_onyx", .92, .86), "ogre": ("am_fenrir", .92, .86), "wizard": ("am_onyx", .95, 1.02), "witch": ("af_kore", .97, .97),
+     "hero": ("am_michael", 1, .96), "hedgehog": ("am_puck", 1, 1.2), "squirrel": ("am_liam", 1.03, 1.24), "starfish": ("af_nova", .97, 1.2), "stone": ("am_onyx", .88, .84), "bug": ("af_bella", 1.02, 1.24), "chick": ("af_sky", 1.02, 1.3), "rooster": ("am_eric", 1, 1.02), "baby": ("af_sky", .95, 1.3), "dino": ("am_fenrir", .95, .88), "clock": ("am_echo", 1, 1.15),
      "lan": ("af_sky", 1, 1), "minh": ("am_puck", 1, 1), "emma": ("af_bella", 1, 1), "jack": ("am_fenrir", 1, 1.03), "sara": ("af_nova", 1, 1), "david": ("am_michael", 1, .97), "mia": ("af_jessica", 1, 1), "tom": ("am_echo", 1, .96), "grace": ("af_aoede", .96, .97), "ben": ("am_liam", 1, 1), "nora": ("af_kore", 1, 1), "coach": ("af_heart", 1, 1)}
 V.update({k + "~": (v, s * .74, p) for k, (v, s, p) in list(V.items()) if k})  # the same person, slowly
-NAMES = {"Pip": "pˈɪp", "Pat": "pˈæt", "Meg": "mˈɛɡ", "Gus": "ɡˈʌs", "Rex": "ɹˈɛks", "Quill": "kwˈɪl", "tiger": "tˈaɪɡɚ", "robot": "ɹˈoʊbɑːt"}
+NAMES = {"Tim": "tˈɪm", "Pat": "pˈæt", "Dot": "dˈɑt", "Sam": "sˈæm", "Ben": "bˈɛn", "Kim": "kˈɪm", "Nan": "nˈæn", "tiger": "tˈaɪɡɚ", "robot": "ɹˈoʊbɑːt"}
 FIX = {"ing": "ˈɪŋ", "the": "ðə", "a": "ə", "z": "zː", "un": "ˈʌn", "re": "ɹˈiː", "dis": "dˈɪs", "ful": "fəl", "less": "lˈɛs", "ly": "li", "ness": "nˈɛs", "ment": "mənt", "of": "ˈʌv", "to": "tˈuː", "read": "ɹˈiːd", "live": "lˈɪv", "wind": "wˈɪnd", "use": "jˈuːz", "tears": "tˈɪɹz", "I'm": "ˈaɪm"}
 # natural fast speech: how it is said, and which full words it stands for (used when the result is listened to)
 FAST = {"c'n": ("kən", "can"), "geta": ("ɡˈɛɾə", "get a"), "couldja": ("kˈʊdʒə", "could you"), "meetcha": ("mˈiːtʃə", "meet you"), "whaddaya": ("wˌʌɾəjə", "what do you"), "d'you": ("djə", "do you"), "ta": ("tə", "to"), "yer": ("jɚ", "your"), "ya": ("jə", "you"), "'em": ("əm", "them"), "useta": ("jˈuːstə", "used to"), "tryin'": ("tɹˈaɪɪn", "trying"), "goin'": ("ɡˈoʊɪn", "going"),
@@ -202,7 +205,7 @@ def make(models, cache, part, kinds):
         if p == "K W": x = shape(kok("kwə.", speed=.8, ph=True)); return x, True, "kwə"
         q = ipa([a + ("1" if a in ("EY", "AY", "OW", "UW", "UH", "IY", "AO", "AA", "ER", "EH", "IH", "OY", "AW") else "0" if a == "AH" else "") for a in p.split()]); d, x, g = say_ph(q); return x, d <= 1, g
     if FIXING:
-        names = "Pip, Pat, Meg, Gus, Rex, Chip, Quill, Gran."
+        names = "Tim, Pat, Dot, Sam, Ben, Chip, Miss Kim, Nan."
         more = [(v, sp, c) for sp in (.75, .85) for v, c in (("af_nova", "{}."), ("am_puck", "{}."), ("af_kore", "{}."), ("af_aoede", "{}."), ("am_adam", "{}."), ("af_sky", "{}."), ("af_nova", "lˈɪsən. {}."), ("am_fenrir", "{}."), ("af_heart", "{}!"), ("af_bella", "ðə wˈɜːd ɪz {}."))]
         for k in todo:
             kind, body, best = k[0], k[2:], None

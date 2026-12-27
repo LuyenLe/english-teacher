@@ -1,32 +1,30 @@
 #S 0 | Ga Chào Hỏi | Nói câu đầu tiên, 2 đến 4 từ | garden | pip
-#S 1 | Ga Bạn Bè | Nói về mình, gia đình và bạn | room | meg
-#S 2 | Ga Đồ Vật | Thêm "ở đâu" và "thế nào" vào câu | park | rex
 
 == 01 | garden | waving-hand | Xin chào! | Chào và nói tên mình
 w: hello = xin chào #waving-hand ; good morning = chào buổi sáng #sun-with-face ; my name = tên mình #name-badge ; friend = bạn #hugging-face
 1 Chào: Hello! = Xin chào! [m:wave] ; Hi! = Chào bạn! [m:hop] ; Good morning! = Chào buổi sáng! [m:wave b:garden]
-2 Tên: Pip = Pip [c:pip] ; Meg = Meg [c:meg] ; Gus = Gus [c:gus] ; Rex = Rex [c:rex]
+2 Tên: Tim = Tim [c:pip] ; Dot = Dot [c:meg] ; Sam = Sam [c:gus] ; Ben = Ben [c:rex]
 3 Lời vui: How are you? = Bạn khỏe không? [v:talk] ; Nice to meet you! = Rất vui được gặp bạn! [m:happy]
 p: {1} I'm {2}. {3} = {1} Mình là {2}. {3}
-grow: Hello! > Hello! I'm Pip. > Hello! I'm Pip. Nice to meet you! = Xin chào! Mình là Pip. Rất vui được gặp bạn!
-ear: I'm Pip. ~ I Pip. ~ Tiếng Anh cần chữ {am} giữa mình và tên: {I'm Pip}.
+grow: Hello! > Hello! I'm Tim. > Hello! I'm Tim. Nice to meet you! = Xin chào! Mình là Tim. Rất vui được gặp bạn!
+ear: I'm Tim. ~ I Tim. ~ Tiếng Anh cần chữ {am} giữa mình và tên: {I'm Tim}.
 talk: garden
-meg: Hello! I'm Meg. = Xin chào! Mình là Meg.
-me: Hi, Meg! I'm Pip. = Chào Meg! Mình là Pip.
+meg: Hello! I'm Dot. = Xin chào! Mình là Dot.
+me: Hi, Dot! I'm Tim. = Chào Dot! Mình là Tim.
 meg: How are you? = Bạn khỏe không?
 me: I'm good, thank you! = Mình khỏe, cảm ơn bạn!
 meg: Nice to meet you! = Rất vui được gặp bạn!
 me: Nice to meet you, too! = Mình cũng rất vui được gặp bạn!
-qa: What's your name? = Bạn tên là gì? [c:pip m:wave] > I'm Pip. | I'm good. | It's a cat.
-qa: How are you? = Bạn khỏe không? [c:gus m:happy] > I'm good, thank you! | I'm Gus. | Good morning!
+qa: What's your name? = Bạn tên là gì? [c:pip m:wave] > I'm Tim. | I'm good. | It's a cat.
+qa: How are you? = Bạn khỏe không? [c:gus m:happy] > I'm good, thank you! | I'm Sam. | Good morning!
 film: Hộp quà biết nói | pip
-garden wrapped-gift@50 pip@15 pip!hop :: vi: Sáng nay, trước cửa nhà Pip có một hộp quà lạ.
-pip!wave :: pip: Hello! I'm Pip! = Xin chào! Mình là Pip!
+garden wrapped-gift@50 pip@15 pip!hop :: pip: Look! A box at my door! = Nhìn kìa! Có hộp quà trước cửa nhà mình!
+pip!wave :: pip: Hello! I'm Tim! = Xin chào! Mình là Tim!
 wrapped-gift!shake ~knock :: gus: Hi! Hi! Hi! = Chào! Chào! Chào!
 pip!shock :: pip: Oh! The box says hi! = Ôi! Cái hộp biết chào!
--wrapped-gift gus@50!hop ~pop :: gus: Hello! I'm Gus! = Xin chào! Mình là Gus!
-pip!happy :: pip: Nice to meet you, Gus! = Rất vui được gặp bạn, Gus!
-gus!dance pip!dance ~cheer :: vi: Thế là Pip có thêm một người bạn mới.
+-wrapped-gift gus@50!hop ~pop :: gus: Hello! I'm Sam! = Xin chào! Mình là Sam!
+pip!happy :: pip: Nice to meet you, Sam! = Rất vui được gặp bạn, Sam!
+gus!dance pip!dance ~cheer :: gus: Nice to meet you, too! = Mình cũng rất vui được gặp bạn!
 
 == 02 | park | red-apple | Cái gì thế? | Gọi tên đồ vật bằng cả câu
 w: a cat = một con mèo #cat ; a dog = một con chó #dog ; an apple = một quả táo #red-apple ; an egg = một quả trứng #egg ; a bus = một chiếc xe buýt #bus ; a ball = một quả bóng #soccer-ball
@@ -51,7 +49,7 @@ rex@15>45 :: rex: No! It's an egg! = Không! Đó là quả trứng!
 egg@60>80 rex!shock ~whoosh :: rex: It's a bus! = Nó là xe buýt!
 pat!happy :: pat: It's not a bus! = Nó không phải xe buýt!
 -egg hatching-chick@80!pop ~pop :: rex: It's a chick! = Đó là một chú gà con!
-hatching-chick!dance rex!dance pat!dance ~cheer :: vi: Hóa ra bên trong có một chú gà con thích chạy.
+hatching-chick!dance rex!dance pat!dance ~cheer :: pat: It's a fast chick! = Một chú gà con chạy nhanh ghê!
 
 == 03 | room | balloon | Màu gì nhỉ? | Thêm màu sắc vào câu
 w: red = màu đỏ #red-circle ; blue = màu xanh dương #blue-circle ; green = màu xanh lá #green-circle ; yellow = màu vàng #yellow-circle ; a car = một chiếc ô tô #automobile ; a balloon = một quả bóng bay #balloon
@@ -74,10 +72,10 @@ film: Lọ sơn bị đổ | pat
 room pat@20 balloon@60,35 pat!hop :: pat: I see a red balloon! = Mình thấy quả bóng bay đỏ!
 gus@85 bucket@72 :: gus: I have blue paint! = Mình có sơn xanh!
 gus!shock bucket!spin ~splash :: gus: Oh no! = Ôi không!
--bucket %pat=185 pat!shock ~splash :: pat: Gus! It's a blue cat now! = Gus ơi! Giờ là mèo xanh rồi!
+-bucket %pat=185 pat!shock ~splash :: pat: Sam! It's a blue cat now! = Sam ơi! Giờ là mèo xanh rồi!
 gus!shake :: gus: I'm sorry, Pat! = Mình xin lỗi Pat!
 pat!happy :: pat: It's OK! I like blue! = Không sao! Mình thích màu xanh!
-pat!dance gus!dance rainbow@50,30!pop ~magic :: vi: Hai bạn cùng sơn một chiếc cầu vồng.
+pat!dance gus!dance rainbow@50,30!pop ~magic :: gus: Look! It's a rainbow! = Nhìn kìa! Cầu vồng đấy!
 
 == 04 | kitchen | cookie | Mình thích lắm! | Nói mình thích và không thích gì
 w: apples = những quả táo #red-apple ; bananas = những quả chuối #banana ; milk = sữa #glass-of-milk ; cake = bánh ngọt #shortcake ; fish = cá #fish ; carrots = cà rốt #carrot
@@ -96,14 +94,14 @@ me: Cake? I love cake! = Bánh ạ? Con rất thích bánh!
 qa: Do you like bananas? = Bạn có thích chuối không? [c:me m:happy o:banana] > Yes, I like bananas. | Yes, I am bananas. | No, it's a banana.
 qa: Do you like fish? = Bạn có thích cá không? [c:me m:sad o:fish] > No, I don't like fish. | Yes, I love fish. | No, it's red.
 film: Bánh cà rốt | gus
-kitchen mom@15 gus@75 :: mom: Gus, do you like carrots? = Gus, cháu có thích cà rốt không?
+kitchen mom@15 gus@75 :: mom: Sam, do you like carrots? = Sam, cháu có thích cà rốt không?
 gus!mad :: gus: No! I don't like carrots! = Không ạ! Cháu không thích cà rốt!
 shortcake@45!pop mom!happy ~ding :: mom: Do you like cake? = Thế cháu có thích bánh không?
 gus!happy :: gus: Yes! I love cake! = Có ạ! Cháu rất thích bánh!
 gus>55 shortcake!shake ~crunch :: gus: Yum, yum, yum! = Ngon, ngon, ngon quá!
 -shortcake carrot@45!pop mom!happy ~pop :: mom: It's carrot cake! = Đó là bánh cà rốt đấy!
 gus!shock :: gus: Oh! I like carrots! = Ôi! Cháu thích cà rốt!
-gus!dance mom!dance ~cheer :: vi: Từ hôm đó, Gus đổi ý về cà rốt.
+gus!dance mom!dance ~cheer :: mom: Do you want more, Sam? = Cháu ăn thêm không, Sam?
 
 == 05 | park | flexed-biceps | Mình làm được! | Khoe những việc mình biết làm
 w: run = chạy #running-shoe ; jump = nhảy #kangaroo ; swim = bơi #person-swimming ; fly = bay #bird ; sing = hát #microphone ; dance = nhảy múa #musical-notes
@@ -128,7 +126,9 @@ stage quill@50 quill!wave ~drum :: quill: Hello! What can you do? = Xin chào! C
 -meg chip@50!sad :: chip: I can't jump. I can't dance. = Mình không nhảy cao được. Mình không biết múa.
 quill@20 :: quill: What can you do, Chip? = Chip, cháu biết làm gì nào?
 chip!happy tooth@70,30!pop ~ding :: chip: I can smile! = Cháu biết cười!
-chip!dance quill!dance trophy@75!pop ~cheer :: vi: Nụ cười của Chip làm cả rạp vui. Chip được giải nhất.
+chip!dance quill!dance trophy@75!pop ~cheer :: quill: You are number one, Chip! = Chip được giải nhất!
+
+#S 1 | Ga Bạn Bè | Nói về mình, gia đình và bạn | room | meg
 
 == 06 | room | teddy-bear | Mình có này! | Nói mình có gì, mấy cái
 w: a kite = một con diều #kite ; a robot = một con rô bốt #robot ; two cars = hai chiếc ô tô #automobile ; three books = ba quyển sách #books ; a drum = một cái trống #drum ; a teddy bear = một chú gấu bông #teddy-bear
@@ -153,12 +153,12 @@ package!shake ~rattle :: pip: Do you have a robot? = Bạn có rô bốt à?
 meg!shake :: meg: No. I have three... = Không. Mình có ba...
 -package cat@38!pop cat!hop dog@50!pop rabbit@62!pop ~pop :: meg: Three friends! = Ba người bạn!
 pip!shock ~meow ~bark :: pip: Wow! You have a zoo! = Ồ! Bạn có cả một vườn thú!
-pip!dance meg!dance cat!dance dog!dance rabbit!dance ~cheer :: vi: Cả phòng rộn ràng tiếng kêu.
+pip!dance meg!dance cat!dance dog!dance rabbit!dance ~cheer :: meg: Yes! I love my zoo! = Đúng! Mình thích vườn thú của mình!
 
 == 07 | room | busts-in-silhouette | Đây là nhà mình | Giới thiệu người thân và bạn
 w: mom = mẹ #mom ; dad = bố #dad ; grandma = bà #gran ; brother = anh trai, em trai #chip ; friend = bạn #pat ; family = gia đình #house-with-garden
 1 Mở câu: This is = Đây là [] ; Look! This is = Nhìn này! Đây là [m:wave]
-2 Của ai: my = của mình [] ; your = của bạn [] ; Pip's = của Pip []
+2 Của ai: my = của mình [] ; your = của bạn [] ; Tim's = của Tim []
 3 Ai: mom = mẹ [c:mom] ; dad = bố [c:dad] ; grandma = bà [c:gran] ; brother = em trai [c:chip] ; friend = bạn [c:pat]
 p: {1} {2} {3}. = {1} {3} {2}.
 grow: This is my mom. > This is my mom and my dad. > This is my mom and my dad. I love them! = Đây là mẹ và bố mình. Mình yêu bố mẹ!
@@ -178,86 +178,88 @@ gran!happy :: pip: This is my grandma. = Đây là bà mình.
 dad!happy :: pip: This is my dad. He can cook! = Đây là bố mình. Bố biết nấu ăn!
 mom!wave :: pip: And this is my mom. = Và đây là mẹ mình.
 rex@50>50 rex!dance ~bark :: dad: Who is this? = Ai thế này?
-pip!happy :: pip: This is my friend, Rex! = Đây là Rex, bạn con!
-rex!happy pip!happy gran!happy dad!happy mom!happy ~camera :: vi: Tấm ảnh có thêm một người bạn thật vui.
+pip!happy :: pip: This is my friend, Ben! = Đây là Ben, bạn con!
+rex!happy pip!happy gran!happy dad!happy mom!happy ~camera :: rex: Cheese! I love this family! = Cười lên nào! Mình thích gia đình này!
 
 == 08 | school | grinning-face | Bạn thấy thế nào? | Nói về cảm xúc
 w: happy = vui #grinning-face ; sad = buồn #crying-face ; angry = tức giận #pouting-face ; sleepy = buồn ngủ #sleeping-face ; hungry = đói #fork-and-knife-with-plate ; scared = sợ #fearful-face
-1 Ai: Pip = Pip [c:pip] ; Meg = Meg [c:meg] ; My dad = Bố mình [c:dad] ; The cat = Con mèo [c:pat]
+1 Ai: Tim = Tim [c:pip] ; Dot = Dot [c:meg] ; My dad = Bố mình [c:dad] ; The cat = Con mèo [c:pat]
 2 Thế nào: is happy = đang vui [m:happy] ; is sad = đang buồn [m:sad] ; is angry = đang tức giận [m:mad] ; is sleepy = đang buồn ngủ [m:sleep] ; is hungry = đang đói [m:sad t:spaghetti] ; is scared = đang sợ [m:shock]
 p: {1} {2}. = {1} {2}.
-grow: Pip is sad. > Pip is very sad. > Pip is very sad and hungry. = Pip rất buồn và đói bụng.
-ear: Meg is happy. ~ Meg happy. ~ Câu này cần chữ {is}: {Meg is happy}.
+grow: Tim is sad. > Tim is very sad. > Tim is very sad and hungry. = Tim rất buồn và đói bụng.
+ear: Dot is happy. ~ Dot happy. ~ Câu này cần chữ {is}: {Dot is happy}.
 talk: school
 quill: How are you today? = Hôm nay cháu thế nào?
 me: I'm happy! = Cháu vui ạ!
 quill: Are you hungry? = Cháu có đói không?
 me: Yes, I'm very hungry. = Có ạ, cháu đói lắm.
-quill: Is Gus sleepy? = Gus buồn ngủ à?
+quill: Is Sam sleepy? = Sam buồn ngủ à?
 me: Yes! He is very sleepy. = Vâng! Bạn ấy buồn ngủ lắm.
 qa: Is he happy? = Bạn ấy có vui không? [c:rex m:mad] > No, he is angry. | Yes, he is happy. | No, he angry.
-qa: How is Meg? = Meg thế nào? [c:meg m:sleep] > She is sleepy. | She is hungry. | He is sleepy.
+qa: How is Dot? = Dot thế nào? [c:meg m:sleep] > She is sleepy. | She is hungry. | He is sleepy.
 film: Con khủng long đáng sợ | gus
-forest pip@20 meg@40 gus@80 :: gus: Pip is scared! Why? = Pip đang sợ! Sao thế?
+forest pip@20 meg@40 gus@80 :: gus: Tim is scared! Why? = Tim đang sợ! Sao thế?
 pip!shock meg!shock ~stomp :: pip: Look! It's a dinosaur! = Nhìn kìa! Một con khủng long!
-t-rex@110>62 gus!shock ~roar :: meg: It is angry! = Nó đang tức giận!
+t-rex@110>62 gus@80>90 gus!shock ~roar :: meg: It is angry! = Nó đang tức giận!
 t-rex!sad ~cry :: gus: No. It is sad! = Không. Nó đang buồn!
-gus>70 :: gus: Are you hungry? = Bạn đói à?
-shortcake@50!pop t-rex!hop ~crunch :: vi: Khủng long gật đầu. Bạn ấy chỉ đói thôi.
+gus>86 :: gus: Are you hungry? = Bạn đói à?
+shortcake@50!pop t-rex!hop ~crunch :: dino: Yes! I'm so hungry! = Đúng! Tớ đói quá!
 t-rex!dance gus!dance pip!dance meg!dance ~cheer :: gus: Now it is happy! = Giờ bạn ấy vui rồi!
 
 == 09 | park | running-shoe | Đang làm gì đấy? | Kể việc đang xảy ra
 w: running = đang chạy #person-running ; jumping = đang nhảy #kangaroo ; sleeping = đang ngủ #sleeping-face ; dancing = đang nhảy múa #musical-notes ; singing = đang hát #microphone ; swimming = đang bơi #person-swimming
-1 Ai: Pip = Pip [c:pip] ; Meg = Meg [c:meg] ; The frog = Chú ếch [c:gus] ; The robot = Rô bốt [c:robot]
+1 Ai: Tim = Tim [c:pip] ; Dot = Dot [c:meg] ; The frog = Chú ếch [c:gus] ; The robot = Rô bốt [c:robot]
 2 Đang làm gì: is running = đang chạy [v:run] ; is jumping = đang nhảy [v:jump] ; is sleeping = đang ngủ [m:sleep] ; is dancing = đang nhảy múa [v:dance] ; is singing = đang hát [v:sing] ; is swimming = đang bơi [v:swim]
 p: {1} {2}. = {1} {2}.
-grow: Pip is running. > Pip is running fast. > Pip is running fast in the park. = Pip đang chạy nhanh trong công viên.
-ear: Pip is running. ~ Pip is run. ~ Việc đang xảy ra thì thêm {ing}: {is running}.
+grow: Tim is running. > Tim is running fast. > Tim is running fast in the park. = Tim đang chạy nhanh trong công viên.
+ear: Tim is running. ~ Tim is run. ~ Việc đang xảy ra thì thêm {ing}: {is running}.
 talk: park
-meg: What is Rex doing? = Rex đang làm gì?
+meg: What is Ben doing? = Ben đang làm gì?
 me: He is running. = Bạn ấy đang chạy.
-meg: Is Gus running, too? = Gus cũng đang chạy à?
-me: No. Gus is sleeping. = Không. Gus đang ngủ.
+meg: Is Sam running, too? = Sam cũng đang chạy à?
+me: No. Sam is sleeping. = Không. Sam đang ngủ.
 meg: What are you doing? = Còn bạn đang làm gì?
 me: I'm talking to you! = Mình đang nói chuyện với bạn!
-qa: What is Meg doing? = Meg đang làm gì? [c:meg v:dance] > She is dancing. | She is sleeping. | She dancing.
+qa: What is Dot doing? = Dot đang làm gì? [c:meg v:dance] > She is dancing. | She is sleeping. | She dancing.
 qa: What is the robot doing? = Rô bốt đang làm gì? [c:robot v:jump] > It is jumping. | It is swimming. | It is jump.
 film: Ai đang ngủ? | meg
-park pip@20 meg@80 pip!hop :: pip: Let's play! Where is Gus? = Chơi đi! Gus đâu rồi?
-gus@50 gus!sleep ~snore :: meg: Shh! Gus is sleeping. = Suỵt! Gus đang ngủ.
+park pip@20 meg@80 pip!hop :: pip: Let's play! Where is Sam? = Chơi đi! Sam đâu rồi?
+gus@50 gus!sleep ~snore :: meg: Shh! Sam is sleeping. = Suỵt! Sam đang ngủ.
 pip!dance ~music :: pip: I'm dancing! = Mình đang nhảy!
 gus!sleep ~snore :: meg: He is still sleeping! = Bạn ấy vẫn đang ngủ!
 robot@88 robot!spin ~beep :: robot: I am singing! La la la! = Tôi đang hát! La la la!
 gus!sleep ~snore :: meg: He is still sleeping! = Bạn ấy vẫn đang ngủ!
 shortcake@36!pop gus!shock ~ding :: gus: Cake? I'm eating! = Bánh à? Mình ăn đây!
-gus!dance meg!happy pip!happy ~cheer :: vi: Chỉ có mùi bánh mới đánh thức được Gus.
+gus!dance meg!happy pip!happy ~cheer :: meg: Now he is eating! = Giờ bạn ấy đang ăn!
 
 == 10 | kitchen | sandwich | Đang ăn gì thế? | Ai đang làm gì với cái gì
 w: eating = đang ăn #fork-and-knife ; drawing = đang vẽ #crayon ; throwing = đang ném #baseball ; an apple = một quả táo #red-apple ; a sandwich = một cái bánh kẹp #sandwich ; a fish = một con cá #fish
-1 Ai: Pip = Pip [c:pip] ; Meg = Meg [c:meg] ; Grandma = Bà [c:gran]
+1 Ai: Tim = Tim [c:pip] ; Dot = Dot [c:meg] ; Grandma = Bà [c:gran]
 2 Đang làm gì: is eating = đang ăn [v:eat] ; is drawing = đang vẽ [v:draw] ; is throwing = đang ném [v:throw]
 3 Cái gì: an apple = một quả táo [o:red-apple] ; a sandwich = một cái bánh kẹp [o:sandwich] ; a banana = một quả chuối [o:banana] ; a fish = một con cá [o:fish]
 p: {1} {2} {3}. = {1} {2} {3}.
-grow: Pip is eating. > Pip is eating an apple. > Pip is eating a red apple. > Pip is eating a red apple in the kitchen. = Pip đang ăn một quả táo đỏ trong bếp.
-ear: Meg is eating an apple. ~ Meg an apple is eating. ~ Thứ tự là: ai, đang làm gì, rồi mới tới cái gì.
+grow: Tim is eating. > Tim is eating an apple. > Tim is eating a red apple. > Tim is eating a red apple in the kitchen. = Tim đang ăn một quả táo đỏ trong bếp.
+ear: Dot is eating an apple. ~ Dot an apple is eating. ~ Thứ tự là: ai, đang làm gì, rồi mới tới cái gì.
 talk: kitchen
 dad: What are you eating? = Con đang ăn gì thế?
 me: I'm eating a sandwich. = Con đang ăn bánh kẹp ạ.
 dad: Is it good? = Có ngon không?
 me: Yes! It's very good. = Có ạ! Ngon lắm.
-dad: What is Rex eating? = Rex đang ăn gì thế?
+dad: What is Ben eating? = Ben đang ăn gì thế?
 me: Oh no! He is eating my shoe! = Ôi không! Bạn ấy đang ăn giày của con!
-qa: What is Pip eating? = Pip đang ăn gì? [c:pip v:eat o:banana] > He is eating a banana. | He is a banana. | He is eating a fish.
+qa: What is Tim eating? = Tim đang ăn gì? [c:pip v:eat o:banana] > He is eating a banana. | He is a banana. | He is eating a fish.
 qa: What is Grandma doing? = Bà đang làm gì? [c:gran v:draw o:fish] > She is drawing a fish. | She is eating a fish. | She drawing a fish.
 film: Chiếc bánh kẹp biến mất | rex
 kitchen rex@75 sandwich@50 pip@20 :: pip: This is my sandwich. = Đây là bánh kẹp của mình.
 pip@20>-15 :: rex: Mmm! A big sandwich! = Ưm! Một cái bánh kẹp to!
 rex>60 sandwich!shake ~crunch :: rex: I'm eating a sandwich! = Mình đang ăn bánh kẹp!
--sandwich pip@15 pip!shock :: pip: Rex! What are you eating? = Rex! Bạn đang ăn gì thế?
+-sandwich pip@15 pip!shock :: pip: Ben! What are you eating? = Ben! Bạn đang ăn gì thế?
 rex!shock :: rex: I'm eating... a banana! = Mình đang ăn... một quả chuối!
-pip!mad :: pip: Rex! = Rex!
-rex!sad :: rex: I'm sorry, Pip. Let's make a new one! = Xin lỗi Pip nhé. Mình làm cái mới đi!
-sandwich@40!pop pip!dance rex!dance ~cheer :: vi: Hai bạn làm một chiếc bánh còn to hơn.
+pip!mad :: pip: Ben! = Ben!
+rex!sad :: rex: I'm sorry, Tim. Let's make a new one! = Xin lỗi Tim nhé. Mình làm cái mới đi!
+sandwich@40!pop pip!dance rex!dance ~cheer :: pip: Wow! It's a big one! = Ồ! Cái này to ghê!
+
+#S 2 | Ga Đồ Vật | Thêm "ở đâu" và "thế nào" vào câu | park | rex
 
 == 11 | bed | package | Ở đâu nhỉ? | Nói vật ở trong, trên hay dưới
 w: in = ở trong #package ; on = ở trên #up-arrow ; under = ở dưới #down-arrow ; box = cái hộp #package ; hat = cái mũ #top-hat ; basket = cái giỏ #basket
@@ -277,14 +279,14 @@ me: A frog is in the bag! = Có một con ếch ở trong cặp ạ!
 qa: Where is the egg? = Quả trứng ở đâu? [o:egg r:in p:top-hat] > It's in the hat. | It's on the hat. | It's an egg.
 qa: Where is the cat? = Con mèo ở đâu? [o:cat r:on p:package] > It's on the box. | It's under the box. | It's in the basket.
 film: Trốn tìm | pat
-bed pip@20 pip!wave :: pip: One, two, three! Here I come! = Một, hai, ba! Mình đi tìm đây!
+bed couch-and-lamp@14^1.5 pip@34 pip!wave :: pip: One, two, three! Here I come! = Một, hai, ba! Mình đi tìm đây!
 pip!shake package@50 ~hmm :: pip: Is Pat in the box? = Pat có ở trong hộp không?
 package!shake frog@50,60!hop ~ribbit :: pip: No! A frog is in the box! = Không! Trong hộp là một con ếch!
 -frog -package pip>75 :: pip: Is Pat under the bed? = Pat có ở dưới gầm giường không?
 mouse@60!hop ~pop :: pip: No! A mouse is under the bed! = Không! Dưới gầm giường là một con chuột!
 -mouse pip!sad :: pip: Where is Pat? = Pat đâu nhỉ?
-pat@30,25>30,88!fly ~whoosh :: pat: I'm on the lamp! = Mình ở trên cái đèn!
-pat!dance pip!dance ~cheer :: vi: Mèo thì leo giỏi lắm. Lần sau Pip nhớ nhìn lên trên.
+pat@16,70!hop ~whoosh :: pat: I'm on the lamp! = Mình ở trên cái đèn!
+pat!dance pip!dance ~cheer :: pip: You can climb! Good job, Pat! = Bạn leo giỏi quá! Hay lắm, Pat!
 
 == 12 | zoo | elephant | To và nhỏ | Tả con vật rồi kể nó làm gì
 w: big = to #elephant ; little = nhỏ #mouse ; happy = vui vẻ #grinning-face ; monkey = con khỉ #monkey ; elephant = con voi #elephant ; lion = con sư tử #lion
@@ -304,14 +306,14 @@ me: No, the lion is sleepy. = Không, con sư tử đang buồn ngủ.
 qa: What is the big lion doing? = Con sư tử to đang làm gì? [z:1.7 c:lion m:sleep] > The big lion is sleeping. | The lion big is sleeping. | The big lion is dancing.
 qa: Is the monkey big? = Con khỉ có to không? [z:.7 c:monkey m:happy] > No, it's a little monkey. | Yes, it's a big monkey. | No, it's an elephant.
 film: Con voi và con chuột | chip
-zoo elephant@70^1.7 chip@15 :: chip: Look! A big elephant! = Nhìn kìa! Một con voi to!
+zoo elephant@70^1.25 chip@15 :: chip: Look! A big elephant! = Nhìn kìa! Một con voi to!
 elephant!happy ~horn :: elephant: I'm big! I'm not scared! = Ta to lắm! Ta không sợ gì cả!
 mouse@42^.8 mouse!hop ~pop :: chip: And a little mouse! = Và một con chuột nhỏ!
 elephant!shock ~boing :: elephant: A mouse! Help! = Chuột! Cứu với!
-elephant@70>115 ~run :: vi: Voi chạy mất tiêu.
+elephant@70>115 ~run :: chip: Come back, Elephant! = Quay lại đi, Voi ơi!
 mouse!sad :: chip: The little mouse is sad. = Bạn chuột nhỏ buồn rồi.
-elephant@115>75^1.4 mouse!happy :: elephant: I'm sorry. Let's be friends! = Tôi xin lỗi. Mình làm bạn nhé!
-elephant!dance mouse!dance chip!dance ~cheer :: vi: Bạn to và bạn nhỏ cùng nhảy múa.
+elephant@115>75^1.2 mouse!happy :: elephant: I'm sorry. Let's be friends! = Tôi xin lỗi. Mình làm bạn nhé!
+elephant!dance mouse!dance chip!dance ~cheer :: mice: You are big, and I am small! = Cậu thì to, tớ thì nhỏ!
 
 == 13 | forest | bird | Có mấy con? | Đếm và nói có gì ở đâu
 w: one bird = một con chim #bird ; two birds = hai con chim #bird ; three ducks = ba con vịt #duck ; tree = cái cây #deciduous-tree ; water = nước #water-wave ; sky = bầu trời #cloud
@@ -331,30 +333,30 @@ qa: How many ducks are there? = Có mấy con vịt? [o:duck n:3] > There are th
 qa: What's in the bus? = Trong xe buýt có gì? [o:monkey n:5 r:in p:bus] > There are five monkeys in the bus. | There is one monkey in the bus. | It's a bus.
 film: Xe buýt khỉ | rex
 street bus@50^2.5 rex@12 :: rex: There is a bus. Let's go! = Có xe buýt kìa. Đi thôi!
-monkey@46,61^.55!hop ~pop :: rex: There is a monkey in the bus! = Có một con khỉ trong xe buýt!
+monkey@46,61^.6!hop ~pop :: rex: There is a monkey in the bus! = Có một con khỉ trong xe buýt!
 monkey!hop monkey~2@57,61^.55 girl@90 ~pop :: girl: There are two monkeys in the bus! = Có hai con khỉ trong xe buýt!
 bus!shake monkey!dance monkey~3@36,38^.6!dance monkey~4@50,38^.6!hop monkey~5@63,38^.6!dance ~music :: rex: There are five monkeys! = Có năm con khỉ!
 monkey!hop :: girl: Where is the driver? = Bác tài đâu?
 bus!shake ~honk :: monkey: I am the driver! = Tôi là tài xế đây!
 rex!shock girl!shock :: rex: Oh! I can walk! = Ôi! Mình đi bộ cũng được!
-bus!shake monkey!dance monkey~2!dance monkey~3!dance monkey~4!dance monkey~5!dance rex!dance ~honk :: vi: Chiếc xe buýt khỉ vừa đi vừa hát.
+bus!shake monkey!dance monkey~2!dance monkey~3!dance monkey~4!dance monkey~5!dance rex!dance ~honk :: monkey: Let's go! La la la! = Đi thôi! La la la!
 
 == 14 | park | national-park | Ở công viên | Nói ai đang làm gì ở đâu
 w: playing = đang chơi #soccer-ball ; reading = đang đọc sách #open-book ; at home = ở nhà #house ; at school = ở trường #graduation-cap ; in the park = ở công viên #fountain ; on the beach = ở bãi biển #beach-with-umbrella
-1 Ai: Meg = Meg [c:meg] ; The dog = Con chó [c:rex] ; My grandma = Bà mình [c:gran]
+1 Ai: Dot = Dot [c:meg] ; The dog = Con chó [c:rex] ; My grandma = Bà mình [c:gran]
 2 Đang làm gì: is playing = đang chơi [v:play] ; is reading = đang đọc sách [v:read] ; is dancing = đang nhảy múa [v:dance]
 3 Ở đâu: in the park = ở công viên [b:park] ; at school = ở trường [b:school] ; at home = ở nhà [b:room] ; on the beach = ở bãi biển [b:beach]
 p: {1} {2} {3}. = {1} {2} {3}.
-grow: Meg is playing. > Meg is playing ball. > Meg is playing ball in the park. > Meg is playing ball in the park with Rex. = Meg đang chơi bóng ở công viên với Rex.
-ear: Rex is playing in the park. ~ Rex in the park is playing. ~ Nơi chốn thường đứng cuối câu.
+grow: Dot is playing. > Dot is playing ball. > Dot is playing ball in the park. > Dot is playing ball in the park with Ben. = Dot đang chơi bóng ở công viên với Ben.
+ear: Ben is playing in the park. ~ Ben in the park is playing. ~ Nơi chốn thường đứng cuối câu.
 talk: beach
 mom: Where are you? = Con đang ở đâu?
 me: I'm on the beach. = Con ở bãi biển ạ.
 mom: What are you doing? = Con đang làm gì?
-me: I'm playing with Rex. = Con đang chơi với Rex ạ.
+me: I'm playing with Ben. = Con đang chơi với Ben ạ.
 mom: Is Grandma reading? = Bà đang đọc sách à?
 me: No! She is swimming! = Không ạ! Bà đang bơi!
-qa: Where is Meg reading? = Meg đang đọc sách ở đâu? [c:meg v:read b:school] > She is reading at school. | She is reading at home. | She is playing at school.
+qa: Where is Dot reading? = Dot đang đọc sách ở đâu? [c:meg v:read b:school] > She is reading at school. | She is reading at home. | She is playing at school.
 qa: What is Grandma doing? = Bà đang làm gì? [c:gran v:dance b:beach] > She is dancing on the beach. | She is reading in the park. | She on the beach is dancing.
 film: Bà ở đâu? | meg
 room pip@20 meg@75 :: pip: Where is Grandma? = Bà đâu rồi?
@@ -364,7 +366,7 @@ school pip@20 meg@75 :: meg: Is she at school? = Bà ở trường à?
 pip!sad :: pip: No, she is not at school. = Không, bà không ở trường.
 beach pip@15 meg@32 gran@75!dance ~music :: meg: Look! She is dancing on the beach! = Nhìn kìa! Bà đang nhảy ở bãi biển!
 gran!spin :: gran: Come and dance with me! = Lại đây nhảy với bà!
-gran!dance pip!dance meg!dance ~cheer :: vi: Hôm nay cả nhà cùng nhảy bên bờ biển.
+gran!dance pip!dance meg!dance ~cheer :: pip: Grandma, you are great! = Bà ơi, bà tuyệt quá!
 
 == 15 | street | racing-car | Chiếc xe to màu đỏ | Tả đồ vật bằng hai từ
 w: he has = anh ấy có #boy ; she has = cô ấy có #girl ; big = to #elephant ; small = nhỏ #ant ; car = ô tô #automobile ; balloon = bóng bay #balloon
@@ -391,4 +393,4 @@ rex!happy :: rex: My car is big! = Xe mình to hơn!
 stop-sign@92 gus!shock ~honk :: gus: Oh no! The road is small! = Ôi không! Đường nhỏ quá!
 automobile!shake rex!sad ~crash :: rex: My big car can't go! = Xe to của mình không đi được!
 racing-car@72>15 gus!happy ~whoosh :: gus: My small car can go! Hop in! = Xe nhỏ của mình đi được! Lên đi!
-rex!dance gus!dance ~cheer :: vi: To hay nhỏ, đi cùng bạn là vui nhất.
+rex!dance gus!dance ~cheer :: rex: I love your small car! = Mình thích xe nhỏ của bạn!

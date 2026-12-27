@@ -3,7 +3,7 @@ All content is a DRAFT written with AI. Nothing here is approved."""
 import sys, os, re, json, itertools, shutil, base64, random
 HERE = os.path.dirname(os.path.abspath(__file__)); APP = os.path.dirname(HERE); LEARN = os.path.join(APP, "../learn")
 MODE = sys.argv[1] if len(sys.argv) > 1 else "kids"; OUT = f"{APP}/{MODE}"; os.makedirs(OUT + "/data", exist_ok=True); os.makedirs(OUT + "/audio", exist_ok=True)
-SRC = open(LEARN + "/js/scene.js").read() + (open(APP + "/js/people.js").read() if MODE == "adults" else ""); RIGS = set(re.findall(r"^  (\w+): *\{ (?:fur|skin)", SRC, re.M)); BGS = set(re.findall(r"^  (\w+): \[", SRC, re.M)); PICS = {f[:-5] for f in os.listdir(LEARN + "/img")}
+SRC = open(LEARN + "/js/scene.js").read() + open(LEARN + "/js/cast.js").read() + (open(APP + "/js/people.js").read() if MODE == "adults" else ""); RIGS = set(re.findall(r"^  \"?([\w-]+)\"?: *\{ (?:fur|skin)", SRC, re.M)); BGS = set(re.findall(r"^  (\w+): \[", SRC, re.M)); PICS = {f[:-5] for f in os.listdir(LEARN + "/img")}
 ROLE = [("who", r"^(Ai|Tên|Con nào|Của ai|Hỏi ai|Người nào|Con gì$)"), ("do", r"(Làm gì|làm gì|Đang|Đã|Làm nghề)"), ("where", r"(Ở đâu|Chỗ nào)"), ("when", r"(Khi nào|Lúc nào|Khi$|Một ngày)"), ("how", r"(Thế nào|Màu|Cỡ|So sánh|Nối|Có hay|Trả lời|Vì sao|Nên|Thì)"), ("what", r"(Cái gì|Món gì|Có gì|Ý|Chuyện)")]
 err, use = [], set()
 def bad(*a): err.append(" ".join(map(str, a)))
@@ -90,7 +90,9 @@ for i, l in enumerate(L):
 P = {}
 for ln in open(f"{APP}/content/{MODE}-prompts.txt"):
     if ln.strip() and ln[0] != "#": k, _, v = ln.strip().partition(" = "); P[k] = v
-clips, wordsn = {"common": ["v:" + v for v in P.values()]}, set()
+sys.path.insert(0, LEARN + "/tools"); import praise
+PR, SPOKEN = praise.load(f"{APP}/content/{MODE}-praise.txt")
+clips, wordsn = {"common": ["v:" + v for v in dict.fromkeys([*P.values(), *SPOKEN])]}, set()
 def pick(l):
     """Four sentences to remember later: different choices in every slot, then the long one."""
     r = random.Random(l["n"]); S = l["sl"]; o = []
@@ -134,14 +136,15 @@ bgsrc = SRC; i = bgsrc.index("const BG = {"); use |= {x for x in re.findall(r'\[
 stick = "star rocket rainbow unicorn crown sauropod ice-cream rubber-duck balloon butterfly octopus trophy lollipop dolphin red-heart sunflower t-rex cookie racing-car teddy-bear whale gem-stone cherry-blossom turtle".split(); use |= {x for x in stick if x in PICS}
 if err: print("LỖI", len(err)); print("\n".join(err[:60]))
 J = lambda o, f: json.dump(o, open(f"{OUT}/data/{f}", "w"), ensure_ascii=False, separators=(",", ":"))
-J({"mode": MODE, "stages": stages, "les": [{k: l[k] for k in ("id", "n", "st", "bg", "ic", "t", "goal")} | {"film": l["film"] and l["film"]["t"], "nr": len(l["rc"]) + 1} for l in L], "P": P, "stick": [x for x in stick if x in PICS], "pics": sorted(use), "w": {}, "gp": {}, "names": []}, "course.json")
+for s in stages: any(l["st"] == s["id"] for l in L) or bad(s["id"], "chặng không có bài nào", s["t"])
+J({"mode": MODE, "stages": stages, "les": [{k: l[k] for k in ("id", "n", "st", "bg", "ic", "t", "goal")} | {"film": l["film"] and l["film"]["t"], "nr": len(l["rc"]) + 1} for l in L], "P": P, "pr": PR, "stick": [x for x in stick if x in PICS], "pics": sorted(use), "w": {}, "gp": {}, "names": []}, "course.json")
 J({l["id"]: l for l in L}, "lessons.json")
 for c in list(clips):  # English inside a Vietnamese line is spoken by the English voice
     extra = ["s::" + x for k in clips[c] if k[0] == "v" for x in re.findall(r"\{([^}]*)\}", k)]; have = set(clips[c]) | set(clips["common"]); clips[c] = list(clips[c]) + [x for x in dict.fromkeys(extra) if x not in have]
 J(clips, "clips.json"); J({}, "say.json"); J([[n, base64.b64encode(open(f"{LEARN}/img/{n}.webp", "rb").read()).decode()] for n in sorted(use)], "pics.json")
 n = sum(len(v) for v in clips.values()); print(MODE, len(L), "bài", len(stages), "chặng", tot, "câu ghép", n, "tiếng", len(use), "hình", os.path.getsize(OUT + "/data/pics.json") // 1024, "KB")
 D = OUT + "/dist"; shutil.rmtree(D, ignore_errors=True); os.makedirs(D + "/js"); os.makedirs(D + "/css"); os.makedirs(D + "/data"); os.makedirs(D + "/img")
-for f in ("core", "scene", "motion", "activities", "voice"): shutil.copy(f"{LEARN}/js/{f}.js", D + "/js/")
+for f in ("core", "scene", "cast", "motion", "activities", "voice"): shutil.copy(f"{LEARN}/js/{f}.js", D + "/js/")
 for f in os.listdir(APP + "/js"): (f in ("speak.js", {"kids": "home.js", "adults": "home2.js"}[MODE]) or MODE == "adults") and f != {"kids": "home2.js", "adults": "home.js"}[MODE] and shutil.copy(f"{APP}/js/{f}", D + "/js/")
 for f in ("fonts", "scene", "app", "voice"): shutil.copy(f"{LEARN}/css/{f}.css", D + "/css/")
 for f in os.listdir(APP + "/css"): shutil.copy(f"{APP}/css/{f}", D + "/css/")

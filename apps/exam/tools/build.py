@@ -102,7 +102,9 @@ for f, pre in FILES:
 P = {}
 for ln in open(f"{APP}/content/prompts.txt"):
     if " = " in ln: k, v = ln.strip().split(" = ", 1); P[k] = v
-clips = {"common": ["v:" + v for v in dict.fromkeys(P.values())]}
+sys.path.insert(0, LEARN + "/tools"); import praise
+PR, SPOKEN = praise.load(f"{APP}/content/praise.txt")
+clips = {"common": ["v:" + v for v in dict.fromkeys([*P.values(), *SPOKEN])]}
 for i, l in enumerate(L):
     d = parse(l.pop("ln"), l["id"], i); l.update(d); g = [j for j, o in enumerate(l["it"]) if o["k"] == "G" or o.get("g")]; ("s" in l and l["r"] and l["p"] and l["it"]) or bad(l["id"], "thiếu phần"); clips[l["id"]] = ["v:" + l["goal"]] + keys(d)
     if not g and l["it"][0]["k"] != "K": bad(l["id"], "thiếu câu làm mẫu")
@@ -117,11 +119,11 @@ for i, t in enumerate(T): d = parse(t.pop("ln"), t["id"], i + 2); t["it"] = d["i
 use |= {x for x in "world-map alarm-clock microphone bar-chart headphone trophy check-mark-button cloud-with-rain light-bulb memo speaking-head writing-hand graduation-cap star books backhand-index-pointing-up".split() if x in PICS}
 if err: print("LỖI", len(err)); print("\n".join(err[:60]))
 J = lambda o, f: json.dump(o, open(f"{OUT}/data/{f}", "w"), ensure_ascii=False, separators=(",", ":"))
-J({"mode": MODE, "stages": stages, "les": [{k: l[k] for k in ("id", "st", "tr", "ic", "t", "goal")} for l in L], "tests": [{k: t[k] for k in ("id", "tr", "t", "min", "d")} | {"n": len(t["it"])} for t in T], "P": P, "stick": [], "pics": sorted(use), "w": {}, "gp": {}, "names": []}, "course.json")
+J({"mode": MODE, "stages": stages, "les": [{k: l[k] for k in ("id", "st", "tr", "ic", "t", "goal")} for l in L], "tests": [{k: t[k] for k in ("id", "tr", "t", "min", "d")} | {"n": len(t["it"])} for t in T], "P": P, "pr": PR, "stick": [], "pics": sorted(use), "w": {}, "gp": {}, "names": []}, "course.json")
 J({l["id"]: l for l in L} | {t["id"]: t for t in T}, "lessons.json"); J(clips, "clips.json"); J({}, "say.json"); J([[n, base64.b64encode(open(f"{LEARN}/img/{n}.webp", "rb").read()).decode()] for n in sorted(use)], "pics.json")
 print(MODE, len(L), "bài", len(T), "đề", sum(len(l["it"]) for l in L), "câu luyện", sum(len(t["it"]) for t in T), "câu đề", sum(map(len, clips.values())), "tiếng", len(use), "hình")
 D = OUT + "/dist"; shutil.rmtree(D, ignore_errors=True); [os.makedirs(D + x) for x in ("/js", "/css", "/data", "/img")]
-for f in ("core", "scene", "motion", "activities", "voice"): shutil.copy(f"{LEARN}/js/{f}.js", D + "/js/")
+for f in ("core", "scene", "cast", "motion", "activities", "voice"): shutil.copy(f"{LEARN}/js/{f}.js", D + "/js/")
 for f in ("speak", "people"): shutil.copy(f"{SPEAK}/js/{f}.js", D + "/js/")
 for f in ("tasks", "exam", "home"): os.path.exists(f"{APP}/js/{f}.js") and shutil.copy(f"{APP}/js/{f}.js", D + "/js/")
 for f in ("fonts", "scene", "app", "voice"): shutil.copy(f"{LEARN}/css/{f}.css", D + "/css/")

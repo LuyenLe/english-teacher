@@ -1,0 +1,86 @@
+# Giọng người lớn: gọn, thật, không khen quá.
+[any]
+Đúng rồi.
+Tốt lắm.
+Chuẩn đấy.
+Rất ổn.
+Chính xác.
+Ổn rồi, đi tiếp nhé.
+Bạn nắm được rồi.
+Tiến bộ rồi đấy.
+Cứ đà này nhé.
+Chắc chắn đấy.
+Thêm một câu nằm lòng.
+Bạn làm gọn lắm.
+
+[listen]
+Bạn nghe ra rồi.
+Tai bắt đầu quen rồi đấy.
+Âm nối mà vẫn nghe ra, tốt lắm.
+Nghe kỹ lắm.
+Bắt đúng từ rồi.
+Bạn hiểu đúng ý họ rồi.
+
+[did]
+Xong thêm một câu.
+Mỗi lần nói là một lần quen miệng.
+Càng nói nhiều, câu càng dễ bật ra.
+Bạn chịu khó luyện lắm.
+Cứ nói thành tiếng như vậy nhé.
+Câu này mai gặp lại sẽ dễ hơn.
+Luyện đều thế này là tiến nhanh.
+
+[try]
+Thử lại và đúng rồi.
+Nhầm một lần, nhớ lâu hơn.
+Lần này chuẩn rồi.
+Nghe lại một lượt là ra ngay.
+Bạn tự sửa được rồi, hay lắm.
+
+[big]
+Xong trọn phần này rồi.
+Bạn đi hết phần khó rồi đấy.
+Làm tới cuối, tốt lắm.
+Phần này không dễ, bạn làm xong rồi.
+Hôm nay luyện chắc tay đấy.
+Bạn kiên trì lắm.
+
+[near]
+Chưa đúng. Nghe lại nhé.
+Chưa khớp. Nghe lại một lượt nhé.
+Gần rồi. Nghe kỹ lại nhé.
+Chưa phải. Thử lại nhé.
+
+[again]
+Chưa đúng. Nghe lại nhé.
+Chưa khớp. Nghe lại một lượt nhé.
+Chưa phải. Thử lại nhé.
+
+[done]
+Xong một phần. Nghỉ một chút rồi học tiếp cũng được.
+Xong phần này rồi. Uống ngụm nước rồi mình học tiếp.
+Bạn vừa luyện xong một phần. Tốt lắm.
+Phần này xong rồi. Phần sau chờ bạn lúc nào cũng được.
+
+[lesson]
+Bạn đã xong cả bài. Mai mình ôn lại các câu này.
+Xong trọn một bài. Hôm nay thử dùng một câu ngoài đời nhé.
+Hết bài rồi. Mai nghe lại một lượt là nhớ lâu.
+Cả bài đã xong. Bạn giữ nhịp đều lắm.
+
+[sayok]
+Máy nghe rõ rồi.
+Máy nghe ra từng từ.
+Rõ ràng lắm.
+Nghe được cả câu rồi.
+Bạn nói rõ, máy bắt được hết.
+
+[saymid]
+Gần đủ rồi. Nghe lại rồi nói thêm lần nữa.
+Thiếu một chút thôi. Nghe lại nhé.
+Được phần lớn rồi. Thử lại cả câu nhé.
+
+[sayno]
+Máy nghe chưa rõ. Nghe mẫu rồi nói lại nhé.
+Máy chưa bắt kịp. Nghe mẫu rồi thử lại nhé.
+Lần này chưa rõ. Nói chậm hơn một chút nhé.

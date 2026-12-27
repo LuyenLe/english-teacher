@@ -1,0 +1,63 @@
+# Nhóm có dấu * chỉ hiện chữ, không đọc thành tiếng.
+[any*]
+Đúng rồi. Đọc thêm lời giải để nhớ lâu.
+Chuẩn đấy.
+Chính xác.
+Bạn nắm được dạng này rồi.
+Tốt lắm, đi tiếp nhé.
+Không mắc bẫy, hay lắm.
+Bạn đọc kỹ đề đấy.
+Rất ổn.
+Thêm một câu chắc điểm.
+Bạn nhìn ra dấu hiệu rồi.
+Cứ đà này nhé.
+Loại trừ gọn lắm.
+Gặp dạng này trong đề là làm được.
+Quy tắc này bạn vững rồi.
+
+[try*]
+Thử lại và ra rồi. Xem vì sao lúc đầu nhầm nhé.
+Nhầm một lần, nhớ lâu hơn.
+Bạn tự sửa được rồi.
+Đúng rồi. Câu này sẽ quay lại để bạn ôn.
+Lần này chuẩn. Ghi nhớ chỗ vừa nhầm nhé.
+Sai lúc luyện thì đỡ sai lúc thi.
+
+[near]
+Chưa đúng. Đọc lại gợi ý rồi thử lại nhé.
+Chưa phải. Tìm lại dấu hiệu trong câu nhé.
+Chưa khớp. Đọc lại cả câu một lượt nhé.
+Gần rồi. Loại bớt đáp án sai trước nhé.
+
+[again]
+Chưa đúng. Thử lại lần nữa nhé.
+Chưa phải. Đọc kỹ lại nhé.
+Chưa khớp. Xem lại nhé.
+
+[done]
+Xong một phần. Nghỉ một chút rồi học tiếp cũng được.
+Xong phần này rồi. Xem lại câu sai một lượt nhé.
+Bạn vừa làm xong một phần. Tốt lắm.
+Phần này xong rồi. Nghỉ mắt vài phút nhé.
+
+[lesson]
+Bạn đã xong cả bài. Mai mình ôn lại những câu còn sai.
+Xong trọn một bài. Quy tắc hôm nay mai gặp lại nhé.
+Hết bài rồi. Bạn giữ nhịp học đều lắm.
+Cả bài đã xong. Ngày mai làm lại câu sai là chắc.
+
+[sayok]
+Máy nghe rõ rồi.
+Máy nghe ra từng từ.
+Rõ ràng lắm.
+Nghe được cả câu rồi.
+
+[saymid]
+Gần đủ rồi. Nghe lại rồi nói thêm lần nữa.
+Thiếu một chút thôi. Nghe lại nhé.
+Được phần lớn rồi. Thử lại cả câu nhé.
+
+[sayno]
+Máy nghe chưa rõ. Nghe mẫu rồi nói lại nhé.
+Máy chưa bắt kịp. Nghe mẫu rồi thử lại nhé.
+Lần này chưa rõ. Nói chậm hơn một chút nhé.

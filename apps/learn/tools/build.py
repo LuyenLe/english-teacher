@@ -4,7 +4,7 @@ data/course.json: stages, lesson list, word bank, sounds, prompts.   data/lesson
 """
 import json, os, re, sys, random
 sys.path.insert(0, os.path.dirname(__file__))
-import phon, course
+import phon, course, praise
 from phon import ORDER, ORD, parse, pseudo, ipa
 from words import words, ALIAS
 from course import ROOT, S, toks, CAST
@@ -73,14 +73,15 @@ def main():
         o = []
         for x in a[1:]:
             ok = x.startswith("*"); x = x.lstrip("*"); im = [icon(i) for i in re.findall(r"#([a-z0-9-]+)", x)]; t = re.sub(r"#[a-z0-9-]+", "", x).strip()
-            isvi = bool(re.search(r"[^\x00-\x7f]", t)) or t in ("Pip", "Rex", "Gus", "Chip") and not e or t in VIPLAIN
+            isvi = bool(re.search(r"[^\x00-\x7f]", t)) or t in ("Tim", "Ben", "Sam", "Chip") and not e or t in VIPLAIN
             if t: vi(t) if isvi else en(t)
             o.append({"t": t, "i": im, "ok": ok, "v": int(isvi)})
         return {"q": q, "e": int(e), "o": o}
-    VIPLAIN = {"Trong hang", "Hai", "Con chuột", "Rex", "Gus", "Pip"}
+    VIPLAIN = {"Trong hang", "Hai", "Con chuột", "Ben", "Sam", "Tim"}
     gp_seen, out = [], {}
     cur[0] = "common"
-    for v in P.values(): clip("v:" + v)
+    PR, SPOKEN = praise.load()
+    for v in [*P.values(), *SPOKEN]: clip("v:" + v)
     for c in "abcdefghijklmnopqrstuvwxyz": clip("n:" + c)
     for ci, code in enumerate(ORDER):
         l = L[code]; cur[0] = code; st = l["st"]
@@ -215,6 +216,8 @@ def main():
             sayw = [w for a in acts if a["k"] == "blend" for w in a["w"]][:4]
             if sayw and st != "S00": acts.append({"k": "say", "w": sayw})
             ses.append({"t": s["t"], "a": acts})
+        def readable(t, c):  # shown in English on screen only when the child can read every word by now
+            return all(w.lower() in heart or phon.parse(w.lower(), c)[0] is not None or w in ("I", "a", "A") for w in re.findall(r"[A-Za-z']+", t))
         def beats(b):
             o = []
             for x in b:
@@ -226,7 +229,7 @@ def main():
                     if m: 
                         for g in m: inline(g if len(g) < 3 else g, code)
                     else: en(t, x["w"])
-                o.append({**({"bg": x["bg"]} if x["bg"] else {}), "a": a2, **({"w": x["w"]} if x["w"] else {}), **({"t": t} if t else {})})
+                o.append({**({"bg": x["bg"]} if x["bg"] else {}), "a": a2, **({"w": x["w"]} if x["w"] else {}), **({"t": t} if t else {}), **({"v": x["v"], **({"r": 1} if t and st != "S00" and readable(t, code) else {})} if x.get("v") else {})})
             return o
         if l["story"]:
             acts = []
@@ -281,13 +284,13 @@ def main():
                 m = re.match(r"([a-z][a-z0-9-]+)", x)
                 if m and m[1] not in RIGS: return icon(m[1])
         return "star"
-    RIGS = {"pip", "dad", "mom", "gran", "pat", "meg", "gus", "rex", "quill", "chip"}
+    RIGS = set(re.findall(r"^  \"?([\w-]+)\"?: *\{ (?:fur|skin)", open(ROOT + "/js/scene.js").read() + open(ROOT + "/js/cast.js").read(), re.M))
     # A page may hold 512 files, so the smallest pictures (none that the page draws before loading) go into one file.
     import base64
-    code = "".join(open(f"{ROOT}/{f}").read() for f in ("js/scene.js", "js/app.js", "js/core.js", "js/activities.js", "css/app.css", "css/scene.css", "index.html"))
+    code = "".join(open(f"{ROOT}/{f}").read() for f in ("js/scene.js", "js/cast.js", "js/app.js", "js/core.js", "js/activities.js", "css/app.css", "css/scene.css", "index.html"))
     im = sorted((os.path.getsize(f"{ROOT}/img/{f}"), f[:-5]) for f in os.listdir(ROOT + "/img") if f.endswith(".webp") and not re.search(r"(?<![\w-])" + re.escape(f[:-5]) + r"(?![\w-])", code))[:150]
     open(ROOT + "/data/pics.json", "w").write("[\n" + ",\n".join(json.dumps([n, base64.b64encode(open(f"{ROOT}/img/{n}.webp", "rb").read()).decode()]) for _, n in im) + "\n]\n")
-    cl = {"stages": stages, "pics": sorted(f[:-5] for f in os.listdir(ROOT + "/img") if f.endswith(".webp")), "gp": {g: " ".join(q.rstrip("012") for q in v[0][0].split()) if isinstance(v[0][0], str) else " ".join(q.rstrip("012") for q in v[0][0]) for g, v in phon.G.items()}, "les": [{"id": c, "ic": lic(c), "vi": out[c]["vi"], "en": out[c]["en"], "st": out[c]["st"], "n": len(out[c]["ses"]), "ses": [s["t"] for s in out[c]["ses"]], "film": L[c]["film"]["t"], "story": L[c]["story"]["t"] if L[c]["story"] else "", "gp": out[c]["gp"], "h": L[c]["heart"]} for c in ORDER], "w": bank, "P": P, "names": NAMES}
+    cl = {"stages": stages, "pics": sorted(f[:-5] for f in os.listdir(ROOT + "/img") if f.endswith(".webp")), "gp": {g: " ".join(q.rstrip("012") for q in v[0][0].split()) if isinstance(v[0][0], str) else " ".join(q.rstrip("012") for q in v[0][0]) for g, v in phon.G.items()}, "les": [{"id": c, "ic": lic(c), "vi": out[c]["vi"], "en": out[c]["en"], "st": out[c]["st"], "n": len(out[c]["ses"]), "ses": [s["t"] for s in out[c]["ses"]], "film": L[c]["film"]["t"], "story": L[c]["story"]["t"] if L[c]["story"] else "", "gp": out[c]["gp"], "h": L[c]["heart"]} for c in ORDER], "w": bank, "P": P, "pr": PR, "names": NAMES}
     json.dump(ALL, open(ROOT + "/data/lessons.json", "w"), ensure_ascii=False, separators=(",", ":"))
     json.dump(cl, open(ROOT + "/data/course.json", "w"), ensure_ascii=False, separators=(",", ":"))
     json.dump(clips, open(ROOT + "/data/clips.json", "w"), ensure_ascii=False, indent=0)

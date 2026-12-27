@@ -1,5 +1,4 @@
 #S 6 | Ga Nối Câu | Nối hai ý thành một câu dài | hill | dad
-#S 7 | Ga Kể Chuyện | Nói ý kiến và kể cả câu chuyện | castle | quill
 
 == 31 | kitchen | balance-scale | Và, nhưng | Nối hai ý bằng and và but
 w: and = và #puzzle-piece ; but = nhưng #balance-scale ; soup = canh #pot-of-food ; eggs = trứng #egg ; hot = nóng #hot-beverage ; sweet = ngọt #candy
@@ -16,7 +15,7 @@ gran: Do you want bread and eggs? = Cháu có muốn ăn bánh mì và trứng k
 me: I want bread, but I don't want eggs. = Cháu muốn bánh mì, nhưng không ăn trứng ạ.
 gran: And do you want cake? = Thế cháu có muốn bánh ngọt không?
 me: Yes! Cake and more cake! = Có ạ! Bánh và thêm bánh nữa!
-qa: What can Gus do? = Gus làm được gì? [c:gus v:jump] > He can jump, but he can't fly. | He can jump, but he can jump. | He can't jump and swim.
+qa: What can Sam do? = Sam làm được gì? [c:gus v:jump] > He can jump, but he can't fly. | He can jump, but he can jump. | He can't jump and swim.
 qa: What do you like? = Bạn thích gì? [c:me m:happy o:shortcake x:2 e:fish] > I like cake, but I don't like fish. | I like fish, but I don't like cake. | I like cake and fish.
 film: Hai chiếc giày | rex
 street rex@25 running-shoe@50 :: rex: I have a shoe, but it's too small. = Mình có một chiếc giày, nhưng nó nhỏ quá.
@@ -25,11 +24,11 @@ rex!shake :: rex: This shoe is very small. = Chiếc này bé tí.
 mouse@60^.9 mouse!hop ~pop :: mice: It's not a shoe! It's my house! = Không phải giày! Đó là nhà của tôi!
 rex!shock elephant!shock :: rex: I'm sorry! I like your house! = Xin lỗi bạn! Mình thích nhà của bạn!
 mouse!happy :: mice: It's small, but it's warm! = Nó nhỏ, nhưng mà ấm!
-rex!dance elephant!dance mouse!dance ~cheer :: vi: Thế là chiếc giày nhỏ có chủ rồi.
+rex!dance elephant!dance mouse!dance ~cheer :: elephant: We can walk with no shoes! = Mình đi chân đất cũng được!
 
 == 32 | room | thinking-face | Vì sao thế? | Nói lý do vì sao
 w: because = bởi vì #thinking-face ; why = vì sao #red-question-mark ; hiding = đang trốn #face-with-peeking-eye ; laughing = đang cười #face-with-tears-of-joy ; ghost = con ma #ghost ; late = muộn #alarm-clock
-1 Ai: Pip is = Pip [c:pip] ; Gus is = Gus [c:gus]
+1 Ai: Tim is = Tim [c:pip] ; Sam is = Sam [c:gus]
 2 Đang làm gì: running = đang chạy [v:run] ; hiding = đang trốn [v:hide] ; laughing = đang cười [m:happy s:cheer]
 3 Vì sao: because he sees a ghost = vì bạn ấy thấy một con ma [e:ghost] ; because Dad is dancing = vì bố đang nhảy múa [d:dad f:dance] ; because it is raining = vì trời đang mưa [w:cloud-with-rain] ; because he is late = vì bạn ấy bị muộn [t:alarm-clock]
 p: {1} {2} {3}. = {1} {2} {3}.
@@ -39,20 +38,20 @@ talk: room
 dad: Why are you sad? = Sao con buồn?
 me: I'm sad because I can't find my cat. = Con buồn vì không tìm thấy mèo ạ.
 dad: Why is she hiding? = Sao nó lại trốn?
-me: Because Rex is here! = Vì Rex đang ở đây ạ!
+me: Because Ben is here! = Vì Ben đang ở đây ạ!
 dad: Look! She is on my head! = Nhìn này! Nó ở trên đầu bố!
 me: I'm laughing because you look funny! = Con cười vì trông bố buồn cười quá!
-qa: Why is Pip running? = Vì sao Pip chạy? [c:pip v:run t:alarm-clock] > Because he is late. | He is running. | Because he late.
-qa: Why is Gus hiding? = Vì sao Gus trốn? [c:gus v:hide e:ghost] > Because he sees a ghost. | Because he is a cake. | He sees because a ghost.
+qa: Why is Tim running? = Vì sao Tim chạy? [c:pip v:run t:alarm-clock] > Because he is late. | He is running. | Because he late.
+qa: Why is Sam hiding? = Vì sao Sam trốn? [c:gus v:hide e:ghost] > Because he sees a ghost. | Because he is a cake. | He sees because a ghost.
 film: Vì sao bố chạy? | meg
 garden dad@15>85 ~run :: meg: Dad is running! Why? = Bố đang chạy! Sao thế nhỉ?
 meg@30 pip@15 :: pip: Because he is late? = Vì bố muộn à?
 meg!shake :: meg: No. It's Sunday. = Không. Hôm nay chủ nhật mà.
-dad@85>20 honeybee@100,40>40,40 ~buzz :: dad: Help! I'm running because of the bee! = Cứu với! Bố chạy vì con ong!
+dad@85>62 honeybee@100,40>40,40 ~buzz :: dad: Help! I'm running because of the bee! = Cứu với! Bố chạy vì con ong!
 meg!hop :: meg: Dad! It's chasing you because you have a flower! = Bố ơi! Nó đuổi vì bố có bông hoa!
-hibiscus@30,45!pop dad!shock ~ding :: dad: Oh! The flower is for Mom! = À! Hoa này bố tặng mẹ!
-mom@80 mom!happy hibiscus@30,45>72,45 honeybee!fly :: mom: I'm happy because you are so sweet! = Em vui vì anh thật dễ thương!
-dad!dance mom!dance meg!dance pip!dance ~cheer :: vi: Chú ong cũng được mời ở lại.
+hibiscus@48,72!pop dad!shock ~ding :: dad: Oh! The flower is for Mom! = À! Hoa này bố tặng mẹ!
+mom@80 mom!happy hibiscus@48,72>71,72 honeybee!fly :: mom: I'm happy because you are so sweet! = Em vui vì anh thật dễ thương!
+dad!dance mom!dance meg!dance pip!dance ~cheer :: dad: The bee can stay, too! = Chú ong cũng ở lại nhé!
 
 == 33 | snow | gloves | Nên mình làm gì? | Nói kết quả với so
 w: so = nên #right-arrow ; cold = lạnh #cold-face ; dark = tối #night-with-stars ; coat = áo khoác #coat ; hot soup = canh nóng #pot-of-food ; stay at home = ở nhà #house
@@ -77,7 +76,7 @@ pip!hop :: pip: It's hot, so he needs an umbrella! = Trời nóng, nên bạn �
 umbrella@55,45!pop ~pop :: snowman: It's better, but I'm still hot. = Đỡ hơn rồi, nhưng tôi vẫn nóng.
 ice-cream@36!pop ~ding :: pip: I have ice cream, so let's eat! = Mình có kem, nên cùng ăn nào!
 snowman!happy ~yum :: snowman: Yum! I'm cold, so I'm happy! = Ngon! Tôi lạnh rồi, nên tôi vui!
-snowman!dance pip!dance ~cheer :: vi: Chỉ người tuyết mới vui vì bị lạnh.
+snowman!dance pip!dance ~cheer :: pip: You are cold, but I am happy, too! = Bạn lạnh, mà mình cũng vui!
 
 == 34 | farm | bar-chart | To hơn, nhanh hơn | So sánh hai con vật
 w: bigger = to hơn #elephant ; smaller = nhỏ hơn #mouse ; faster = nhanh hơn #racing-car ; than = hơn, so với #balance-scale ; a horse = con ngựa #horse ; a snail = con ốc sên #snail
@@ -104,7 +103,7 @@ meg!sleep ~snore :: meg: I'm tired. I can sleep a little. = Mệt quá. Mình ng
 turtle@30>90 ~stomp :: turtle: One step, two steps, three steps. = Một bước, hai bước, ba bước.
 turtle!happy ~cheer :: turtle: I'm here! = Tôi tới rồi!
 meg!shock meg>75 ~run :: meg: Oh! You are smarter than me! = Ôi! Bạn thông minh hơn mình!
-turtle!dance meg!dance ~cheer :: vi: Nhanh thì hay, nhưng không bỏ cuộc còn hay hơn.
+turtle!dance meg!dance ~cheer :: turtle: You are fast, but I never stop! = Cậu nhanh, nhưng tôi không bao giờ dừng!
 
 == 35 | stage | bell | Khi mà | Nối hai việc với when
 w: when = khi #alarm-clock ; rains = mưa #cloud-with-rain ; bell rings = chuông reo #bell ; sings = hát #microphone ; hide = trốn #face-with-peeking-eye ; laugh = cười #face-with-tears-of-joy
@@ -119,7 +118,7 @@ me: When I'm happy, I sing. = Khi vui, mình hát.
 gus: What do you do when you are scared? = Khi sợ bạn làm gì?
 me: When I'm scared, I call my mom. = Khi sợ, mình gọi mẹ.
 gus: When I'm scared, I jump! = Khi sợ, mình nhảy lên!
-me: You always jump, Gus! = Lúc nào bạn chẳng nhảy, Gus!
+me: You always jump, Sam! = Lúc nào bạn chẳng nhảy, Sam!
 qa: What do you do when it rains? = Khi trời mưa bạn làm gì? [w:cloud-with-rain c:me v:dance] > When it rains, I dance. | It is rain, I dance. | When I rain, it dances.
 qa: What does the cat do when the bell rings? = Khi chuông reo con mèo làm gì? [e:bell c:pat v:hide] > It hides. | It hide. | It is a bell.
 film: Chiếc chuông phép thuật | chip
@@ -129,7 +128,9 @@ quill@38 quill!hop :: quill: What is this noise? = Tiếng ồn gì thế này?
 bell!shake quill!dance ~bell :: quill: Oh no! I'm dancing, too! = Ôi không! Cô cũng đang nhảy!
 chip!shake :: chip: When the bell stops, we stop. = Khi chuông dừng, mình sẽ dừng.
 -bell gus!happy meg!happy quill!happy ~pop :: gus: I'm so tired! = Mệt quá đi!
-bell@50!pop bell!shake chip!dance gus!dance meg!dance quill!dance ~bell ~cheer :: vi: Keng! Và lại nhảy tiếp!
+bell@50!pop bell!shake chip!dance gus!dance meg!dance quill!dance ~bell ~cheer :: quill: Oh no! Not again! = Ôi không! Lại nữa rồi!
+
+#S 7 | Ga Kể Chuyện | Nói ý kiến và kể cả câu chuyện | castle | quill
 
 == 36 | kitchen | keycap-3 | Đầu tiên, sau đó, cuối cùng | Kể các bước theo thứ tự
 w: first = đầu tiên #1st-place-medal ; then = sau đó #right-arrow ; last = cuối cùng #chequered-flag ; wash my hands = rửa tay #soap ; mix = trộn #bowl-with-spoon ; bake = nướng #fire
@@ -156,7 +157,7 @@ glass-of-milk@50,20>50,85 robot!spin ~splash :: robot: The milk is on my head! =
 -glass-of-milk fire@50!pop ~horn :: robot: Last, I bake it! = Cuối cùng, tôi nướng!
 -fire black-circle@50!pop mom!shake ~hmm :: mom: Is it a cake or a rock? = Đây là bánh hay cục đá?
 robot!sad :: robot: Let's order pizza! = Mình gọi pizza đi!
-pie@60!pop mom!dance robot!dance ~cheer :: vi: Rô bốt nhảy giỏi hơn nấu ăn nhiều.
+pie@60!pop mom!dance robot!dance ~cheer :: mom: You dance better than you cook! = Cậu nhảy giỏi hơn nấu ăn đấy!
 
 == 37 | library | light-bulb | Mình nghĩ là | Nói ý kiến kèm lý do
 w: think = nghĩ #thinking-face ; funny = buồn cười #face-with-tears-of-joy ; great = tuyệt #thumbs-up ; scary = đáng sợ #fearful-face ; smart = thông minh #brain ; help = giúp #red-heart
@@ -183,7 +184,7 @@ rex!mad :: rex: Dogs help people! = Chó giúp mọi người!
 pat!mad :: pat: Cats are smart! = Mèo thông minh!
 mouse@60!pop mouse!hop ~pop :: mice: I think friends are the best! = Tớ nghĩ bạn bè là nhất!
 rex!happy pat!happy :: rex: You're right! = Bạn nói đúng!
-rex!dance pat!dance mouse!dance quill!dance ~cheer :: vi: Chó, mèo và chuột cùng nhảy múa.
+rex!dance pat!dance mouse!dance quill!dance ~cheer :: pat: Let's dance, friends! = Nhảy thôi các bạn!
 
 == 38 | hill | sun-behind-cloud | Nếu trời mưa | Nói nếu thế này thì sẽ thế kia
 w: if = nếu #thinking-face ; will = sẽ #right-arrow ; sunny = nắng #sun ; snows = tuyết rơi #snowflake ; stay home = ở nhà #house ; snowman = người tuyết #snowman
@@ -209,7 +210,7 @@ glass-of-milk@48!pop ~ding :: mice: If I drink milk, I will want a bed. = Nếu 
 bed pip@20 mouse@80,70 mouse!sleep ~snore :: pip: If he sleeps in my bed, where will I sleep? = Nếu bạn ấy ngủ giường mình, mình ngủ ở đâu?
 pip!yawn package@30!pop ~yawn :: pip: I will sleep in a mouse house! = Mình sẽ ngủ trong nhà của chuột!
 mouse!shock pip!sleep ~snore :: mice: If you snore, I will want a cookie! = Nếu bạn ngáy, tớ sẽ đòi bánh nữa!
-pip!happy mouse!dance ~cheer :: vi: Và câu chuyện lại bắt đầu từ đầu.
+pip!happy mouse!dance ~cheer :: pip: Oh no! Not again! = Ôi không! Lại nữa rồi!
 
 == 39 | garden | busts-in-silhouette | Bạn nào thế? | Tả một người bằng cả câu dài
 w: who = người mà #bust-in-silhouette ; girl = bạn gái #girl ; boy = bạn trai #boy ; man = người đàn ông #man ; next to me = cạnh mình #house ; funny = vui tính #face-with-tears-of-joy
@@ -222,7 +223,7 @@ talk: park
 pat: Who is that boy? = Bạn trai kia là ai thế?
 me: The boy who is eating a banana? = Bạn đang ăn chuối ấy à?
 pat: Yes, him. = Ừ, bạn ấy.
-me: He is Ben. He is my friend. = Bạn ấy là Ben. Bạn ấy là bạn mình.
+me: He is Jack. He is my friend. = Bạn ấy là Jack. Bạn ấy là bạn mình.
 pat: And who is the girl next to him? = Còn bạn gái ngồi cạnh?
 me: She is the girl who has ten cats! = Đó là bạn có mười con mèo đấy!
 qa: Who is your friend? = Ai là bạn của bạn? [c:girl v:sing e:red-heart] > The girl who is singing. | The girl is singing who. | The boy who is running.
@@ -235,7 +236,7 @@ cat@38 cat!hop ~meow :: detective: Is it the cat who is sleeping? = Có phải c
 -mouse detective>45 ~sniff :: detective: It is the one who has cake on his nose! = Là người có bánh dính trên mũi!
 prince!shock ~ding :: king: Me? I ate my cake? = Ta ư? Ta đã ăn bánh của ta à?
 detective!happy :: detective: Yes! You ate it in your sleep! = Vâng! Ngài ăn trong lúc ngủ!
-prince!dance detective!dance ~cheer :: vi: Nhà vua cười và mời mọi người ăn bánh mới.
+prince!dance detective!dance ~cheer :: king: Then let's have a new cake! = Vậy mình ăn bánh mới nào!
 
 == 40 | night | open-book | Ngày xửa ngày xưa | Kể một câu chuyện của riêng mình
 w: once upon a time = ngày xửa ngày xưa #open-book ; lived = đã sống #house ; one day = một ngày nọ #sunrise ; found = đã tìm thấy #magnifying-glass-tilted-left ; magic = phép thuật #magic-wand ; the end = hết chuyện #triangular-flag
@@ -256,11 +257,11 @@ gran: What a great story! = Chuyện hay quá!
 qa: Where did the dragon live? = Con rồng sống ở đâu? [c:dragon b:castle] > He lived in a castle. | He live in a castle. | He lived on the moon.
 qa: What did the robot find? = Rô bốt tìm thấy gì? [c:robot e:top-hat] > He found a magic hat. | He finded a magic hat. | He met a hat.
 film: Con rồng không biết phun lửa | gran
-castle dragon@55^1.5 :: gran: Once upon a time, a little dragon lived in a castle. = Ngày xửa ngày xưa, có một chú rồng nhỏ sống trong lâu đài.
+castle gran@14 dragon@60^1.1 :: gran: Once upon a time, a little dragon lived in a castle. = Ngày xửa ngày xưa, có một chú rồng nhỏ sống trong lâu đài.
 dragon!sad ~cry :: gran: He was sad because he couldn't make fire. = Chú buồn vì không phun được lửa.
 dragon!hop bubbles@30,40!pop ~pop :: gran: When he tried, he made bubbles! = Mỗi lần thử, chú lại phun ra bong bóng!
-fire@15^1.4!pop dragon!shock ~horn :: gran: One day, there was a big fire in the village. = Một ngày nọ, trong làng có đám cháy lớn.
-dragon@55>32 bubbles@32,40>18,60 ~whoosh :: gran: The dragon was scared, but he flew to help. = Rồng rất sợ, nhưng chú vẫn bay tới giúp.
+fire@86^1.3!pop dragon!shock ~horn :: gran: One day, there was a big fire in the village. = Một ngày nọ, trong làng có đám cháy lớn.
+dragon@60>66 bubbles@32,40>86,60 ~whoosh :: gran: The dragon was scared, but he flew to help. = Rồng rất sợ, nhưng chú vẫn bay tới giúp.
 -fire bubbles!fly ~splash :: gran: His bubbles stopped the fire! = Bong bóng của chú đã dập tắt lửa!
 girl@70 boy@85 dragon!happy girl!happy boy!happy ~cheer :: gran: So everyone loved the bubble dragon. = Thế là ai cũng yêu quý chú rồng bong bóng.
 dragon!dance girl!dance boy!dance rainbow@50,20!pop ~magic :: gran: The end. Now you tell me a story! = Hết chuyện. Giờ tới lượt con kể nhé!

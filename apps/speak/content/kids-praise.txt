@@ -1,0 +1,77 @@
+# Nhóm bắt đầu bằng @ lấy nguyên từ apps/learn/content/praise.txt
+@ any listen try big near
+
+[again]
+Chưa đúng rồi. Nghe lại nhé!
+Không sao đâu. Mình nghe lại nhé!
+Chưa phải rồi. Con thử lần nữa nhé!
+Nhầm một chút thôi. Làm lại nào!
+Ai cũng có lúc nhầm. Thử lại nhé!
+
+[build]
+Đoàn tàu nối khớp rồi!
+Câu này đủ toa rồi!
+Con tự ghép được cả câu!
+Toa nào cũng đúng chỗ!
+Câu của con hay quá!
+Con lắp câu khéo thật!
+Tàu chạy êm ru luôn!
+Thêm một câu cho đoàn tàu!
+
+[did]
+Con nói xong rồi! Hay lắm!
+Con chịu khó nói ghê!
+Xong thêm một câu nữa!
+Mỗi lần nói là một lần quen hơn!
+Con mạnh dạn lắm!
+Mình thích nói chuyện cùng con!
+Miệng con quen câu này rồi đấy!
+
+[recall]
+Con nhớ được cả câu!
+Câu này nằm trong đầu con rồi!
+Con nhớ lâu thật!
+Nhìn hình là con nhớ ra câu!
+Câu cũ mà con không quên!
+Con ôn bài đều nên nhớ được đấy!
+
+[talk]
+Cuộc trò chuyện vui quá!
+Con đóng vai hay lắm!
+Con nói hết phần của mình rồi!
+Các bạn thích nói chuyện với con lắm!
+Con nói chuyện như diễn viên luôn!
+
+[done]
+Tàu tới ga rồi! Con chọn hàng để chở nhé.
+Tới ga rồi! Con cố gắng lắm. Chọn hàng nào!
+Xong một chặng! Con muốn chở gì nào?
+Con lái tàu tới nơi rồi! Chọn hàng nhé.
+Tu tu! Tàu dừng rồi. Con nhận hàng nhé.
+
+[lesson]
+Con đã học xong cả bài! Đoàn tàu có thêm một toa mới!
+Xong trọn một bài! Tàu của con dài thêm rồi!
+Cả bài đã xong! Thêm một toa cho con đây!
+Con đi hết bài này rồi! Nối toa mới nào!
+Hoan hô con! Đoàn tàu có toa mới rồi!
+
+[sayok]
+Mình nghe rõ rồi. Con nói hay lắm!
+Mình nghe ra từng từ luôn!
+Con nói rõ quá!
+Đúng rồi, giọng con hay lắm!
+Con nói to và rõ, mình thích lắm!
+Mình nghe được hết rồi!
+
+[saymid]
+Gần đủ rồi! Con nghe lại rồi nói thêm lần nữa nhé.
+Con nói được nhiều từ rồi! Thêm một lần nữa nhé.
+Còn một chút thôi! Nghe lại rồi nói nào.
+Sắp được cả câu rồi! Mình nghe lại nhé.
+
+[sayno]
+Mình nghe chưa rõ. Con nghe mẫu rồi nói lại nhé.
+Mình chưa nghe kịp. Con nghe mẫu rồi thử lại nhé.
+Lần này chưa rõ lắm. Mình nghe mẫu cùng nhau nhé.
+Không sao. Con nghe lại rồi nói to hơn chút nhé.

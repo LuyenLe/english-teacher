@@ -5,7 +5,7 @@ import phon
 from phon import ORD, ORDER, parse, pseudo
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 CAST = "pip dad mom pat meg gus rex quill gran chip".split()
-WHO = CAST + "vi robot king girl boy man dragon snake sheep mice bee owl fox snail bear duck cow monkey horse".split()
+WHO = CAST + "vi robot king girl boy man dragon snake sheep mice bee owl fox snail bear duck cow monkey horse penguin snowman turtle elephant detective pig goat tiger lion panda crab alien hen rabbit zebra octopus dolphin whale lobster fish bat bird troll ogre wizard witch hero hedgehog squirrel starfish stone bug chick rooster baby".split()
 TOK = re.compile(r"[A-Za-z]+(?:['’][A-Za-z]+)?")
 S = lambda x, d="|": [y.strip() for y in x.split(d)]
 
@@ -18,8 +18,21 @@ def beat(line):
     for i, t in enumerate(left.split()):
         if i == 0 and re.fullmatch(r"[a-z]+", t) and t in BGS: bg = t; continue
         act.append(t)
-    return {"bg": bg, "a": act, "w": who, "t": right}
+    t, _, v = right.partition(" = ")  # films: English = Vietnamese subtitle
+    return {"bg": bg, "a": act, "w": who, "t": t.strip(), "v": v.strip()}
 BGS = "garden hill forest night park stage bed kitchen room farm sea beach pond city school snow space shop castle cave river street zoo market library".split()
+
+def films(out):
+    """content/films.txt: every film is a talk between the characters, in English with Vietnamese subtitles."""
+    cur = None
+    for n, l in enumerate(open(ROOT + "/content/films.txt", encoding="utf-8"), 1):
+        l = l.rstrip()
+        if not l or l[0] == "%": continue
+        if l.startswith("=="): c, t = S(l[2:]); cur = out[c]["film"] = dict(t=t, b=[]); continue
+        b = beat(l); cur["b"].append(b)
+        if b["t"] and (not b["w"] or not b["v"]): print("LỖI phim, dòng", n, "thiếu người nói hoặc phụ đề:", l)
+    for c, l in out.items():
+        if not l["film"]: print("LỖI", c, "chưa có phim")
 
 def load():
     out, stages, cur, mode = {}, [], None, None
@@ -62,6 +75,7 @@ def load():
             if mode == "ask":
                 cur["ask"].append(S(line)); continue
             raise SystemExit(f"{f}:{n}: không hiểu dòng: {line[:80]}")
+    films(out)
     return stages, out
 
 def toks(t): return TOK.findall(re.sub(r"\{[^}]*\}", lambda m: m[0].strip("{}").replace("/", " "), t))

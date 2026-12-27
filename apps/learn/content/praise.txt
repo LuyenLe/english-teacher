@@ -1,0 +1,154 @@
+# Lời khen và lời động viên, mỗi nhóm được xoay vòng: dùng hết một lượt mới lặp lại.
+# Chỉ khen điều app thấy được. App không nghe được trẻ đọc thì khen việc đã làm xong, không nói là đọc đúng.
+# Khen cách làm và sự cố gắng. Không so sánh với bạn khác, không khen "thông minh".
+
+[any]
+Đúng rồi!
+Giỏi lắm!
+Tuyệt vời!
+Chính xác!
+Hoan hô con!
+Con làm được rồi!
+Chuẩn luôn!
+Hay quá!
+Khớp rồi này!
+Đập tay nào!
+Mình vui quá!
+Đúng thật rồi!
+Cứ như thế nhé!
+Con nhớ bài rồi đấy!
+Con tập trung ghê!
+Con làm cẩn thận lắm!
+Con làm khéo thật!
+Mình thích cách con làm!
+Thêm một câu đúng nữa!
+Con vững bước này rồi!
+Ồ, con tìm ra rồi!
+Con đang tiến bộ đấy!
+
+[listen]
+Tai con thính thật!
+Con nghe kỹ lắm!
+Con nghe ra rồi!
+Đúng âm đó rồi!
+Con phân biệt được rồi!
+Đôi tai siêu nhạy đây!
+Con chịu khó lắng nghe lắm!
+Âm này không làm khó được con!
+
+[read]
+Con ghép âm khéo lắm!
+Các âm dính lại thành từ rồi!
+Thêm một từ con đã gặp!
+Con nhìn chữ rất kỹ!
+Chữ nào con cũng để ý!
+Từ này thành bạn của con rồi!
+Con sắp thành bạn mê sách rồi!
+
+[trace]
+Con đi đúng nét rồi!
+Con viết theo rất khéo!
+Tay con dẻo thật!
+Chữ của con ra đời rồi!
+Nét này ngay ngắn quá!
+Con cầm bút vững rồi đấy!
+
+[spell]
+Đúng chính tả rồi!
+Chữ nào cũng đúng chỗ!
+Đủ chữ, không thiếu chữ nào!
+Con nhớ mặt chữ rồi!
+Con xếp chữ gọn gàng quá!
+Viết như thế là chuẩn rồi!
+
+[think]
+Con hiểu bài rồi!
+Con hiểu đúng ý rồi!
+Con suy nghĩ kỹ lắm!
+Con tinh mắt thật!
+Đúng là thám tử chữ cái!
+Con để ý cả chi tiết nhỏ!
+Con đoán trúng phóc!
+
+[new]
+Từ mới mà con vẫn làm được!
+Từ chưa học cũng không làm khó con!
+Con tự giải được từ lạ rồi!
+Không cần ai mách luôn!
+Con biết dùng cách ghép âm rồi!
+
+[did]
+Con đọc xong rồi!
+Con chịu khó đọc ghê!
+Xong thêm một câu nữa!
+Mỗi lần đọc là một lần quen hơn!
+Con cố gắng lắm, mình thấy mà!
+Đọc xong thì vỗ tay nào!
+Mình thích giờ đọc cùng con!
+
+[try]
+Con thử lại và làm được rồi!
+Con không bỏ cuộc, hay lắm!
+Nhầm một chút, rồi con tìm ra!
+Lần này đúng rồi!
+Thử thêm lần nữa là ra ngay!
+Con biết tự sửa rồi đấy!
+Kiên trì là làm được!
+Câu khó mà con làm tới cùng!
+Nhờ con xem lại nên đúng rồi!
+Con học được từ chỗ nhầm rồi!
+
+[big]
+Con làm xong cả phần này rồi!
+Hoan hô! Xong trọn vẹn!
+Đủ hết rồi, không sót cái nào!
+Pháo giấy cho con đây!
+Con làm tới cuối luôn!
+Một tràng pháo tay nào!
+Con cố gắng từ đầu tới cuối!
+Con chăm quá, mình vui lắm!
+Thêm một việc khó con làm xong!
+Tự hào về con lắm!
+
+[near]
+Gần đúng rồi! Thử lại nào.
+Suýt nữa thôi! Con chọn lại nhé.
+Chưa phải rồi. Thử cái khác nhé.
+Không sao, mình thử lại nào.
+Con nhìn kỹ lại một chút nhé.
+Từ từ thôi, con thử lại nhé.
+
+[again]
+Chưa đúng rồi. Xem lại nhé!
+Không sao đâu. Mình làm lại nhé!
+Chưa phải rồi. Con thử lần nữa nhé!
+Nhầm một chút thôi. Làm lại nào!
+Ai cũng có lúc nhầm. Thử lại nhé!
+
+[done]
+Hết buổi rồi! Con học rất chăm. Nhận nhãn dán nào!
+Xong một phần rồi! Con chọn nhãn dán nhé.
+Con ngồi học tới cuối luôn! Có quà cho con đây.
+Hôm nay con cố gắng lắm! Nhận quà thôi nào.
+Hoan hô con! Nhãn dán đang chờ con đấy.
+
+[lesson]
+Con đã học xong cả bài! Giỏi quá!
+Cả bài đã xong! Con đi được một chặng dài rồi.
+Xong trọn một bài! Con tự hào nhé.
+Bài này con chinh phục rồi! Nhận quà nào.
+Con học hết bài rồi! Cả nhà vỗ tay nào.
+
+[sayok]
+Mình nghe rõ rồi. Con đọc đúng!
+Mình nghe ra từng từ luôn!
+Con đọc rõ quá!
+Đúng rồi, giọng con hay lắm!
+Con đọc to và rõ, mình thích lắm!
+Mình nghe được hết rồi!
+
+[sayno]
+Mình nghe chưa rõ. Con nghe mẫu rồi đọc lại nhé.
+Mình chưa nghe kịp. Con nghe mẫu rồi thử lại nhé.
+Lần này chưa rõ lắm. Mình nghe mẫu cùng nhau nhé.
+Không sao. Con nghe lại rồi đọc to hơn chút nhé.
