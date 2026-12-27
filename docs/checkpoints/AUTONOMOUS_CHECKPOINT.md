@@ -2,6 +2,19 @@
 
 Hiệu lực: đến 07:00 ngày 25/12/2026 (giờ Việt Nam). Cập nhật mỗi giờ. Mục mới nhất nằm trên cùng.
 
+## Mốc 28 – 27/12/2026 (giờ Việt Nam)
+
+- **CEO góp ý lần ba, đã làm ở hai app trẻ em:**
+  - **Nhạc chào đầu bài:** sáu bài nhạc thu bằng nhạc cụ mẫu, vang lên ngay khi bấm vào bài, có tiếng trẻ cùng hô "Hey!", "Hello!", "Yay! Let's go!" (`apps/learn/tools/music.py`, `apps/learn/audio/music`). Nhạc nền của trang chủ, phim và truyện cũng thu lại.
+  - **Giọng nhân vật trong phim:** 12 giọng trẻ em mới thay toàn bộ 1.292 câu của các con vật và trẻ em. Vai người lớn giữ giọng người lớn (`apps/learn/tools/kidvoice.py`, `kidpick.py`, `voices/`).
+  - **Phim:** nhân vật quay nghiêng, quay lưng, nhìn nhau và nhìn vật được nhắc tới, cầm đồ trên tay, leo trèo, nằm, ngồi. Máy quay có toàn cảnh, hai người, cận mặt, qua vai, cận đồ vật và đi theo nhân vật (`apps/learn/js/scene.js`, `motion.js`).
+  - **Hình khớp lời:** xem lại từng cảnh của 96 phim và 40 phim, sửa hơn 270 dòng dàn cảnh. Phim con diều viết lại theo ý CEO: diều mắc trên cây, khỉ trèo lên lấy xuống cho sư tử.
+  - **Điện thoại:** khung phim giữ đúng tỉ lệ nên vật ở trên cao không bị lơ lửng; nhân vật tự đứng giãn ra khi chật.
+- **Nguồn và giấy phép:** giọng trẻ em làm bằng Qwen3-TTS (Apache 2.0) từ giọng do máy tạo theo mô tả, không lấy từ trẻ thật nào. Tiếng nhạc cụ: FluidR3 GM (MIT) qua FluidSynth. Giai điệu viết riêng cho app. Tất cả là bản nháp, cần người nghe duyệt.
+- **Đã kiểm tra:** máy nghe lại từng câu, 1.291 câu khớp từ 0,85 trở lên; một câu ngắn ("A pot!") chưa rõ. Nhạc chào phát liên tục ở cỡ điện thoại và máy tính. Tua, lùi, nghe lại, dừng trong phim. Người học tự động đi hết bài của năm app: đang chạy lại.
+- **Chưa kiểm tra:** người bản ngữ và trẻ em nghe thử giọng mới, micro thật, điện thoại thật, Firefox.
+- **Trạng thái nội dung:** vẫn là NHÁP. Không merge, không phát hành production. Trang dùng thử chỉ cập nhật khi CEO cho phép.
+
 ## Mốc 27 – 27/12/2026 (giờ Việt Nam)
 
 - **CEO góp ý lần hai, đã làm ở hai app trẻ em (Xưởng chữ cái và Đoàn Tàu Nói):**
