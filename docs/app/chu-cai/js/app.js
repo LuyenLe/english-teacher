@@ -15,7 +15,7 @@ async function lesson(c) { return LS[c] ||= (await getJ("data/lessons.json"))[c]
 /* ---------- home ---------- */
 const TABS = [["learn", "world-map", "Học"], ["review", "alarm-clock", "Ôn"], ["books", "books", "Truyện"], ["films", "clapper-board", "Phim"], ["stick", "star", "Nhãn dán"]];
 let heroS;
-function home(tab = TAB) {
+function home(tab = TAB) { Hi.now?.stop();
   TAB = tab; $("#home").hidden = false; $("#play").hidden = true; const due = dueL().length; $("#tabs").innerHTML = TABS.map(([k, i, t]) => `<button data-k="${k}" class="${k === tab ? "on" : ""}">${pic(i)}${t}${k === "review" && due ? `<i>${due}</i>` : ""}</button>`).join(""); $$("#tabs button").forEach(b => b.onclick = () => { fx("card"); home(b.dataset.k); });
   $("#mbtn").innerHTML = ST.set.music ? ico("spk") : `<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9zM17 9.500l5 5M22 9.500l-5 5"/></svg>`; $("#mbtn").setAttribute("aria-pressed", !!ST.set.music);
   heroS?.destroy(); heroS = null; const v = $("#view"); v.innerHTML = `<div class="in"></div>`; ({ learn: vLearn, review: vReview, books: vBooks, films: vFilms, stick: vStick, parent: vParent })[tab](v.firstChild); if (tab !== "learn") v.scrollTop = 0; if (ST.set.music) MU.play("home", 1); else MU.stop();
@@ -46,10 +46,10 @@ async function runActs(run, acts, from = 0, onAt) {
 }
 function newRun(code) { CUR?.kill(); A.lesson(code, LI(code)); $("#pbg").innerHTML = bgHTML(bgw(stg(DB.les[LI(code)]))); $("#host").innerHTML = rig(WHOW[DB.les[LI(code)]?.st] || "pip"); return CUR = new Run($("#board"), $("#host"), code); }
 async function playS(code, k) {
-  const l = DB.les[LI(code)]; openPlay(1); loading(); const run = newRun(code); let t0 = Date.now();
+  const l = DB.les[LI(code)]; openPlay(1); loading(); Hi.start(); const run = newRun(code); let t0 = Date.now();
   try {
     const [d] = await Promise.all([lesson(code), A.load("common"), A.load(code)]); run.chk(); run.L = d; const s = d.ses[k], fromAct = ST.cur && ST.cur.c === code && ST.cur.k === k ? ST.cur.i : 0; openPlay(s.a.length);
-    const big = !fromAct && k === 0, n0 = LI(code) + 1; await hello(run, { host: WHOW[l.st] || "pip", bg: bgw(stg(l)), big, top: `L:${l.gp[k]?.[0] || l.gp[0]?.[0] || "A"}@50,27^0.8`, n: `Bài ${n0}, phần ${k + 1}`, t: big ? l.vi : s.t, say: big ? [/^(Chào|Xin chào)/.test(d.open) ? "" : line("welcome"), d.open].filter(Boolean) : [line("onward")] });
+    const big = !fromAct && k === 0, n0 = LI(code) + 1; await hello(run, { host: /(Mình là|Để) Tim/.test(d.open) ? "pip" : WHOW[l.st] || "pip", bg: bgw(stg(l)), big, top: `L:${l.gp[k]?.[0] || l.gp[0]?.[0] || "A"}@50,27^0.8`, n: `Bài ${n0}, phần ${k + 1}`, t: big ? l.vi : s.t, say: big ? [/^(Chào|Xin chào)/.test(d.open) ? "" : line("welcome"), d.open].filter(Boolean) : [line("onward")] });
     await runActs(run, s.a, fromAct, i => { ST.cur = { c: code, k, i }; Store.save(); });
     ST.cur = null; const o = ST.l[code] ||= { s: [] }, first = !o.s.includes(k); o.s = [...new Set([...o.s, k])]; const all = o.s.length >= l.n; if (all && !o.done) { o.done = today(); o.rv = 0; o.due = addDays(today(), 1); } ST.min[today()] = (ST.min[today()] || 0) + Math.round((Date.now() - t0) / 60000); Store.save(); await reward(run, all && first ? "lesson" : "done", l); if ((ST.min[today()] || 0) >= 25 && ST.rest !== today()) { ST.rest = today(); Store.save(); run.set(`<div class="show"><div class="ac kE">${pic("sleeping-face")}</div></div>`); await run.P("rest"); await run.next("Đồng ý"); } home("learn");
   } catch (e) { if (e !== STOP) fail(e); }
@@ -77,7 +77,7 @@ function vReview(v) {
   const d = dueL(), dn = DB.les.filter(l => isDone(l.id)); v.innerHTML = `<h2 class="sech">Ôn lại cho nhớ lâu</h2><p class="note">${d.length ? `Hôm nay có ${d.length} bài đến lúc ôn. Mỗi lần ôn khoảng 5 phút.` : dn.length ? "Hôm nay không có bài nào cần ôn. Con vẫn có thể ôn thêm nếu thích." : "Học xong một bài, hôm sau bài đó sẽ hiện ở đây để con ôn."}</p>${dn.length ? `<button class="btn go big" id="rv">Ôn ngay${ico("play")}</button>` : ""}<div class="hero" style="margin-top:22px"><div class="hs"></div></div>`; heroS = new Scene($(".hs", v)); heroS.bg("park"); heroS.beat({ a: ["quill@30!wave", "alarm-clock@70!dance"] }); vJudge(v); { const seen = new Set; mouthTable(v, DB.les.filter(l => ST.set.open || (ST.l[l.id]?.s || []).length).flatMap(l => l.gp).filter(([g, p]) => canMouth(p) && !seen.has(p) && seen.add(p))); } const b = $("#rv"); if (b) b.onclick = () => { fx("pick"); playReview(d.length ? d.slice(0, 2) : shuffle(dn).slice(0, 2)); };
 }
 async function playReview(ls) {
-  openPlay(1); loading(); const run = newRun(ls[0].id); run.review = true;
+  openPlay(1); loading(); Hi.start(); const run = newRun(ls[0].id); run.review = true;
   try {
     const D = await Promise.all(ls.map(l => lesson(l.id))); await A.load("common"); for (const l of ls) await A.load(l.id); run.chk(); run.L = { gp: D.flatMap(d => d.gp), w: D.flatMap(d => d.w) }; const acts = [], ok = w => !/[ ']/.test(w) && W(w).s && A.has("w:" + w), ws = shuffle(run.L.w.filter(ok)), g = shuffle(run.L.gp).slice(0, 4), miss = [...new Set(ls.flatMap(l => Object.values(ST.l[l.id]?.m || {}).flatMap(m => m[2] || [])))].filter(w => DB.w[w] && ok(w));
     if (g.length) acts.push({ k: "gpc", g, x: D[0].ses.flatMap(s => s.a).find(a => a.k === "gpc")?.x || [["m", "M"], ["s", "S"]] }); const bw = [...new Set([...miss, ...ws])]; if (bw.length > 2) { acts.push({ k: "blend", w: bw.slice(0, 4) }); const im = bw.filter(icn); if (new Set(im.map(icn)).size > 2) acts.push({ k: "mean", w: im.slice(0, 5) }); acts.push({ k: "hear", it: [0, 1, 2].map(i => [bw[i], ...decoyWords(run, bw[i], 2)]) }, { k: "spell", w: bw.slice(0, 3).filter(w => parts(w).every(p => p[0].length < 5)) }); }
@@ -125,5 +125,5 @@ async function cloud() {
 {
   $("#quit").innerHTML = ico("x"); $("#model").innerHTML = ico("eye") + "Xem mẫu"; Store.load(); const ss = new Scene($("#sscene")); ss.el.style.borderRadius = 0; ss.bg("garden"); ss.beat({ a: ["pip@20!wave", "pat@50!happy", "gus@80!wave", "L:a@35!dance", "L:b@65!dance"] });
   const boot = Promise.all([fetch("data/course.json").then(r => r.json()), fetch("data/strokes.json").then(r => r.json()), loadPics()]).then(([d, s]) => { DB = d; STROKE = s; PICS = new Set(d.pics); }); boot.catch(() => { $(".stt p").textContent = "Chưa tải được. Kiểm tra mạng rồi mở lại trang nhé."; });
-  $("#go").onclick = async () => { $("#go").disabled = true; A.init(); fx("cheer"); try { await boot; A.load("common").catch(() => { }); await wait(350); $("#start").remove(); ss.destroy(); home("learn"); setTimeout(() => $(".node.cu")?.scrollIntoView, 0); cloud(); } catch { $("#go").disabled = false; } };
+  $("#go").onclick = async () => { $("#go").disabled = true; A.init(); fx("cheer"); try { await boot; A.load("common").catch(() => { }); Hi.warm(); await wait(350); $("#start").remove(); ss.destroy(); home("learn"); setTimeout(() => $(".node.cu")?.scrollIntoView, 0); cloud(); } catch { $("#go").disabled = false; } };
 }

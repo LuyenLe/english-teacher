@@ -375,7 +375,7 @@ const Mic = {
 const seedOf = c => [...c].reduce((a, x) => a * 7 + x.charCodeAt(0), 5) % 997;
 /** One spoken line on the stage. A line with a translation is written in English and in Vietnamese. */
 async function sayBeat(r, sc, b, sub) {
-  const en = b.w !== "vi", pt = b.t.split(/(\{[^}]*\})/).filter(x => x.trim()), big = `<p class="big ${b.v ? "en" : ""}">${words(b.t.replace(/[{}]/g, ""))}</p>`; sub.innerHTML = en ? big + (b.v ? `<p class="vn">${esc(b.v)}</p>` : "") : `<p class="vi">${esc(b.t).replace(/\{([^}]*)\}/g, "<b>$1</b>")}</p>`; const ac = en && sc.talk(b.w, true);
+  const en = b.w !== "vi", pt = b.t.split(/(\{[^}]*\})/).filter(x => x.trim()), big = `<p class="big ${b.v ? "en" : ""}">${words(b.t.replace(/[{}]/g, ""))}</p>`; sub.innerHTML = en ? big + (b.v ? `<p class="vn">${esc(b.v)}</p>` : "") : `<p class="vi">${esc(b.t).replace(/\{([^}]*)\}/g, "<b>$1</b>")}</p>`; const ac = en && sc.talk(b.w, true, b.t);
   try { if (!en) { if (!await r.w(A.play("v:" + b.t))) await r.wait(1200 + b.t.length * 60); } else if (/\{/.test(b.t)) for (const x of pt) { const k = x.replace(/[{}]/g, "").trim(), g = DB.gp[k.toLowerCase()]; if (g && k.length < 4) await r.ph(g); else if (A.has("w:" + k.toLowerCase())) await r.word(k.toLowerCase()); else await r.wait(300); await r.wait(180); } else { const k = [`s:${b.w || ""}:${b.t}`, `s::${b.t}`].find(k => A.has(k)); if (k) await r.sen(b.t, sub, b.w || ""); else await r.wait(1500 + b.t.length * 70); } } finally { ac && ac.el.classList.remove("talk"); }
 }
 /** Play stage beats with voices, sound effects and moving subtitles. */
