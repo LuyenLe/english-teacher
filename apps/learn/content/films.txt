@@ -170,7 +170,7 @@ garden pip@20 rex@72 hole@56^1.2 rex?hole rex!hop ~dig :: pip: What did you dig 
 rex>68 rex?hole rex!happy hole!shake ~dig :: rex: I can dig! Dig, dig! = Tớ đào giỏi lắm! Đào, đào!
 socks=rex ~pop :: rex: A sock! = Một chiếc tất!
 pip!hop :: pip: Dad's sock! Dig again! = Tất của bố! Đào nữa đi!
-pot-of-food=rex ~pop :: rex: A pot! = Một cái nồi!
+pot-of-food=rex ~pop :: rex: A big pot! = Một cái nồi to!
 mom@112>90 pot-of-food=mom mom!shock :: mom: My pot! I need that pot! = Nồi của mẹ! Mẹ đang cần nó!
 cat@54,72!pop cat!hop ~meow :: rex: A cat! = Một con mèo!
 rex!shock pip!happy :: pip: The cat was napping there! = Mèo đang ngủ ở đó mà!
