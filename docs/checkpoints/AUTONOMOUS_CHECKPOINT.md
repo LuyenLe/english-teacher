@@ -14,6 +14,7 @@ Hiệu lực: đến 07:00 ngày 25/12/2026 (giờ Việt Nam). Cập nhật m�
 - **Lỗi tự tìm ra khi soát:** năm chặng đầu của Đoàn Tàu Nói không hiện bài nào vì tệp nội dung ghi tên chặng sai chỗ. Đã sửa; bản dựng giờ báo lỗi nếu có chặng trống. Bài 16 của app này bị dừng khi đoán bóng con vật; đã sửa.
 - **Kiểm tra:** xem hình từng cảnh của 96 phim, 40 phim và 69 truyện; người học tự động đi hết bài của cả năm app (96, 40, 30, 33, 28 bài và 4 đề); mở menu ở cả năm app trên bản trang chạy tại chỗ.
 - **Chưa kiểm tra:** như Mốc 24 (giọng thật qua micro, điện thoại thật, giáo viên, người học thật).
+- CEO đồng ý đẩy bản của mốc này lên nhánh nguồn của GitHub Pages. Lần cập nhật sau vẫn cần CEO cho phép.
 - **Trạng thái nội dung:** vẫn là NHÁP. Không merge, không phát hành production.
 
 ## Mốc 25 – 27/12/2026 (giờ Việt Nam)
