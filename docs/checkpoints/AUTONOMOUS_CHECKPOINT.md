@@ -2,6 +2,12 @@
 
 Hiệu lực: đến 07:00 ngày 25/12/2026 (giờ Việt Nam). Cập nhật mỗi giờ. Mục mới nhất nằm trên cùng.
 
+## Mốc 25 – 27/12/2026 (giờ Việt Nam)
+
+- CEO yêu cầu đưa lên trang để dùng thử. `docs/index.html` là trang chung, năm app nằm trong `docs/app/`, tạo bằng `python3 apps/site.py`. Trang xem xét cũ chuyển sang `docs/review/`.
+- Trang ghi rõ là bản học thử, nội dung vẫn là NHÁP, và không cho máy tìm kiếm ghi nhận.
+- GitHub Pages đang lấy nội dung từ nhánh `claude/nice-heisenberg-hdewu2`, thư mục `docs/`. Cần đổi sang nhánh làm việc, hoặc đưa nhánh đó lên bản mới, thì trang mới hiện.
+
 ## Mốc 24 – 27/12/2026, 08:30 (giờ Việt Nam)
 
 - **Đã xong, đều là bản riêng cho CEO:** chữ cái và đọc viết (96 bài, thêm chấm nói); Đoàn Tàu Nói cho tiểu học (40 bài); Nghe Nói Mỗi Ngày cho người lớn (30 bài); Ngữ Pháp và Luyện Đề cho trung học (33 bài, 2 đề); Luyện Thi TOEIC và IELTS (28 bài, 2 đề rút gọn).

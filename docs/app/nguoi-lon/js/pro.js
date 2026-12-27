@@ -1,0 +1,71 @@
+/* Listening and speaking for adults. Listening comes first without text; speaking goes from chunks to shadowing, drills, role play and free answers. */
+const otherOf = l => l.oth, setKid = () => { KID = ST.set.me || "lan"; };
+const slowK = (t, w) => sk(t, w + "~") && A.has(`s:${w}~:${t}`) ? w + "~" : w;
+/** Play the dialogue on stage. o.sub: show text; o.on(i): before each line. */
+async function dialog(r, sc, l, o = {}) {
+  for (let i = 0; i < l.dlg.length; i++) { const [w, t, v] = l.dlg[i], who = w === "me" ? KID : w; const el = o.on ? o.on(i, w, t, v) : null; sc.talk(who, true); try { await speak(r, t, el, who); } finally { sc.talk(who, false); } await r.wait(o.gap || 320); }
+}
+const duoScene = (r, l) => { const sc = newScene(r); sc.beat({ bg: l.bg, a: [KID + "@29", l.oth + "@71"] }); return sc; };
+async function askQ(r, [q, ...an], again) {
+  const O = shuffle(an), box = h(`<div class="ask"><h2>${esc(q)}</h2><div class="ans">${O.map(t => `<button class="opt vi" data-t="${esc(t)}">${esc(t)}</button>`).join("")}</div>${again ? `<button class="lnk" type="button">Nghe lại đoạn này</button>` : ""}</div>`); r.b.append(box); const L = $(".lnk", box); let busy = false; if (L) L.onclick = async () => { if (busy) return; busy = true; try { await again(); } catch { } busy = false; }; const ok = await r.choose($$(".opt", box), e => e.dataset.t === an[0]); A.stop(); fx("good"); mark("lis", q, ok); await r.wait(650); box.remove(); return ok;
+}
+Object.assign(ACT, {
+  /** Situation, then the whole dialogue with eyes on the scene and no text. */
+  async first(r) {
+    const l = r.L; r.phase("demo"); r.set(`<div class="ctx">${pic(l.ic)}<p>${esc(l.ctx)}</p></div>`); await r.vi(l.ctx); r.set(stageBox("lg")); const sc = duoScene(r, l); await r.P("first"); await dialog(r, sc, l); await r.wait(300); r.phase("you"); await r.P("gist"); await askQ(r, l.ask[0], () => dialog(r, sc, l)); await r.yay();
+  },
+  async chunks(r) {
+    const W0 = r.L.w; await r.P("words"); for (let i = 0; i < W0.length; i++) { const [t, v] = W0[i]; r.phase("demo"); r.set(`<div class="lvl">${W0.map((_, j) => `<i class="${j <= i ? "on" : ""}"></i>`).join("")}</div><div class="phr"><div class="en">${words(t)}</div><p>${esc(v)}</p></div>`); await r.wait(250); await hostSay(r, t, $(".en", r.b)); await r.wait(400); await hostSay(r, t, $(".en", r.b)); r.phase("tog"); await sayIt(r, t, { short: 1, quiet: 1, el: $(".en", r.b) }); await r.wait(150); }
+    r.phase("you"); const o = shuffle(W0.map((_, i) => i)).slice(0, 3); for (const i of o) { r.set(`<div class="phr"><p class="big1">${esc(W0[i][1])}</p><div class="en hidw">${words(W0[i][0])}</div></div>`); const E = $(".en", r.b); await sayIt(r, W0[i][0], { short: 1, quiet: 1, el: E }); E.classList.remove("hidw"); await hostSay(r, W0[i][0], E); await r.wait(400); } await r.yay();
+  },
+  /** Same dialogue, line by line with text and meaning; every line can be replayed, also slowly. */
+  async lines(r) {
+    const l = r.L; r.phase("demo"); r.set(`<div class="scene mini tk"></div><div class="chat"></div>`); const sc = duoScene(r, l), C = $(".chat", r.b); await r.P("lines"); const add = (i, w, t, v) => { const e = h(`<div class="msg ${w === "me" ? "me" : ""}" data-i="${i}"><div class="en">${words(t)}</div><p class="vn">${esc(v)}</p></div>`); C.append(e); C.scrollTop = 9e9; return e; }; await dialog(r, sc, l, { on: add, gap: 650 });
+    r.phase("tog"); await r.P("taps"); let slow = 0; const F = h(`<div class="foot"><button class="btn sm" id="slow" aria-pressed="false">Chậm lại</button><button class="btn go" id="nx">Tiếp${ico("next")}</button></div>`); r.b.append(F); C.scrollTop = 0; $("#slow", F).onclick = () => { slow = !slow; $("#slow", F).classList.toggle("on", slow); $("#slow", F).setAttribute("aria-pressed", slow); };
+    for (; ;) { const e = await r.tap([...$$(".msg", C), $("#nx", F)]); if (e.id === "nx") break; const [w, t] = l.dlg[+e.dataset.i], who = w === "me" ? KID : w; sc.talk(who, true); try { await speak(r, t, e, slow ? slowK(t, who) : who); } finally { sc.talk(who, false); } }
+  },
+  /** How natural speech joins words: careful, then fast, then the learner copies. */
+  async link(r) {
+    await r.P("link"); let n = 0; for (const [a, b, v] of r.L.link) { r.phase("demo"); const same = a === b; r.set(`<div class="lnkc"><small>Từng từ rõ ràng</small><div class="en l1">${words(a)}</div><small>Khi nói tự nhiên</small><div class="en l2">${words(b)}</div><p>${tipH(v)}</p></div>`); await r.wait(300); const L1 = $(".l1", r.b), L2 = $(".l2", r.b); if (same) { for (const x of $$(".wd", L1)) { x.classList.add("on"); await r.wait(260); x.classList.remove("on"); } } else await hostSay(r, a, L1); await r.wait(300); await hostSay(r, b, L2); await r.vi(tipS(v)); await hostSay(r, b, L2); r.phase("tog"); if (!n++) await r.P("linkt"); await sayIt(r, b, { short: 1, quiet: 1, el: L2 }); await hostSay(r, b, L2); await r.yay(); }
+  },
+  /** Hear a sentence, pick the word that was really said. */
+  async gap(r) {
+    const G = r.L.gap; await r.P("gap"); for (let n = 0; n < G.length; n++) { const [a, o, b] = G[n], t = a + o[0] + b; r.phase(n ? "you" : "demo"); r.set(`<button class="spk">${ico("spk")}</button><div class="gapl en">${esc(a)}<span class="hole">?</span>${esc(b)}</div><div class="opts3">${shuffle(o).map(x => `<button class="opt en" data-t="${esc(x)}">${esc(x)}</button>`).join("")}</div>`); const say = () => hostSay(r, t); $(".spk", r.b).onclick = () => { if (!A.cur) say().catch(() => { }); }; await say(); const O = $$(".opt", r.b), R = O.find(e => e.dataset.t === o[0]); if (!n) { await r.hand(R); R.classList.add("yes"); r.unhand(); } else { mark("gap", t, await r.choose(O, R, { again: say })); } $(".hole", r.b).textContent = o[0]; $(".hole", r.b).classList.add("in"); fx("good"); const E = $(".gapl", r.b); E.innerHTML = words(t); await hostSay(r, t, E); await sayIt(r, t, { el: E, short: 1, quiet: 1 }); }
+    await r.yay();
+  },
+  /** Once more without text; now for details. */
+  async detail(r) { const l = r.L; r.phase("you"); r.set(stageBox("lg")); const sc = duoScene(r, l); await r.P("again2"); await dialog(r, sc, l); for (const q of l.ask.slice(1)) await askQ(r, q, () => dialog(r, sc, l)); await r.yay(1); },
+  /** Shadowing: slow model, natural model, together, alone. */
+  async shadow(r) {
+    const l = r.L, M = l.dlg.filter(x => x[0] === "me"); await r.P("shadow"); for (let i = 0; i < M.length; i++) { const [, t, v] = M[i], step = k => $$(".stp3 i", r.b).forEach((e, j) => e.className = j < k ? "dn" : j === k ? "on" : ""); r.phase("demo"); r.set(`<div class="stp3"><i>Chậm</i><i>Thường</i><i>Cùng máy</i><i>Một mình</i></div><div class="phr"><div class="en">${words(t)}</div><p>${esc(v)}</p></div>`); const E = $(".en", r.b); step(0); await hostSay(r, t, E, slowK(t, KID)); await r.wait(300); step(1); await hostSay(r, t, E, KID); await r.wait(300); step(2); r.phase("tog"); if (!i) await r.P("with"); else await r.wait(300); for (const c of ["3", "2", "1"]) { r.cap(c); fx("tick"); await r.wait(420); } r.cap("Nói cùng nào"); r.host.classList.add("hear"); try { await speak(r, t, E, KID); } finally { r.host.classList.remove("hear"); } await r.wait(350); step(3); r.phase("you"); if (!i) await r.P("alone"); await sayIt(r, t, { el: E, quiet: 1, who: KID }); await r.wait(200); } await r.yay(1);
+  },
+  /** One frame, new words: meaning in Vietnamese, sentence out loud in English. */
+  async drill(r) {
+    const l = r.L, Q = several(l, 7); await r.P("drill"); for (let n = 0; n < Q.length; n++) { const q = Q[n], t = enS(l, q); r.phase(n < 2 ? "demo" : "you"); r.set(`<div class="lvl">${Q.map((_, j) => `<i class="${j <= n ? "on" : ""}"></i>`).join("")}</div><p class="big1">${esc(viS(l, q))}</p>${trainHTML(l, q)}`); const T = $(".train", r.b); if (n < 2) { await hostSay(r, t, T); await r.wait(200); r.phase("tog"); await sayIt(r, t, { el: T, quiet: 1, short: 1 }); continue; } T.classList.add("hidw"); if (n === 2) await r.P("drillt"); const s = await sayIt(r, t, { el: T, quiet: 1 }); T.classList.remove("hidw"); await hostSay(r, t, T); if (s != null) mark("bld", t, s >= .74); await r.wait(300); } await r.yay();
+  },
+  /** Build any sentence of the frame, hear it, say it. */
+  async mix(r, a) {
+    const l = r.L; let q = l.rc[1].slice(), n = 0; r.phase("you"); r.set(`${trainHTML(l, q)}<p class="vn"></p><div class="bank all">${l.sl.map((s, i) => `<div class="bk1" style="--c:${RC[s.r]}">${s.o.map((o, j) => `<button class="tl1 ${q[i] === j ? "sel" : ""}" data-s="${i}" data-j="${j}">${esc(o[0])}</button>`).join("")}</div>`).join("")}</div><div class="foot"><button class="btn" id="act">${ico("spk")}Nghe và nói</button><button class="btn go" id="ok" ${a.free ? "" : "hidden"}>Tiếp${ico("next")}</button></div>`, "mx"); const T = $(".train", r.b), vn = $(".vn", r.b); vn.textContent = viS(l, q); await r.P("mix");
+    for (; ;) { const e = await r.tap([...$$(".tl1", r.b), $("#act", r.b), $("#ok", r.b)]); if (e.id === "ok") return; if (e.id !== "act") { const i = +e.dataset.s, j = +e.dataset.j; q[i] = j; $$(`.tl1[data-s="${i}"]`, r.b).forEach(x => x.classList.toggle("sel", +x.dataset.j === j)); setCar(r, l, i, j); vn.textContent = viS(l, q); fx("snap"); continue; } const t = enS(l, q); await hostSay(r, t, T); await sayIt(r, t, { el: T, quiet: 1 }); T.querySelectorAll(".ok").forEach(x => x.classList.remove("ok")); if (++n > 1) $("#ok", r.b).hidden = false; }
+  },
+  async role(r) { const l = r.L; r.L = { ...l, talk: l.dlg, tbg: l.bg }; try { await ACT.talk(r); } finally { r.L = l; } },
+  /** Answer about your own life. First one: the model answer comes first. Second: you first. */
+  async free(r) {
+    const F = r.L.free; for (let n = 0; n < F.length; n++) { const [q, qv, id, a, av] = F[n]; r.phase(n ? "you" : "demo"); r.set(`<div class="qq"><div class="en">${words(q)}</div><p class="vn">${esc(qv)}</p></div><div class="phr mdl" ${n ? "hidden" : ""}><small>Một câu trả lời mẫu</small><div class="en">${words(a)}</div><p>${esc(av)}</p></div><div class="idea"><small>Gợi ý để bắt đầu</small>${id.map(x => `<span>${esc(x)}</span>`).join("")}</div>`); const M = $(".mdl", r.b); if (!n) await r.P("free"); await hostSay(r, q, $(".qq", r.b), "coach"); if (!n) { await hostSay(r, a, $(".en", M)); await r.wait(300); r.phase("you"); await r.P("freet"); M.hidden = true; await hostSay(r, q, $(".qq", r.b), "coach"); } else await r.P("freey"); const txt = await freeSay(r); M.hidden = false; if (txt) M.before(h(`<div class="heard"><small>Máy nghe được</small><p>${esc(txt)}</p></div>`)); if (n) await hostSay(r, a, $(".en", M)); ST.free = (ST.free || 0) + 1; Store.save(); await r.next("Tiếp"); } await r.yay(1);
+  },
+  async recall2(r, a) {
+    const it = a.it || Array.from({ length: r.L.rc.length + 2 }, (_, i) => [r.L, i]); await r.P(a.warm ? "warm" : "recall"); let n = 0; for (const [l, i] of it) { const [t, v] = item2(l, i); r.phase("you"); r.set(`<div class="lvl">${it.map((_, j) => `<i class="${j <= n ? "on" : ""}"></i>`).join("")}</div><div class="phr"><p class="big1">${esc(v)}</p><div class="en hidw">${words(t)}</div></div>`); const E = $(".en", r.b), s = await sayIt(r, t, { quiet: 1, el: E }); E.classList.remove("hidw"); await hostSay(r, t, E); let g; if (s == null) { const F = h(`<div class="foot rate"><button class="btn" data-g="0">Chưa nhớ</button><button class="btn" data-g="1">Gần đúng</button><button class="btn go" data-g="2">${TX.good}</button></div>`); r.b.append(F); g = +(await r.tap($$(".btn", F))).dataset.g; } else g = s >= .74 ? 2 : s > .4 ? 1 : 0; sched(l.id + ":" + i, g); mark("rec", t, g === 2); if (g < 2) await sayIt(r, t, { el: E, quiet: 1, short: 1 }); n++; } await r.yay();
+  },
+  async watch2(r) { const l = r.L; r.phase(""); r.set(`<div class="scene mini lg"></div><div class="sub2"></div><div class="foot" hidden><button class="btn" id="ag">${ico("redo")}Nghe lại</button><button class="btn go" id="dn">Đóng</button></div>`); const sc = duoScene(r, l), X = $(".sub2", r.b), F = $(".foot", r.b); for (; ;) { F.hidden = true; await r.wait(600); await dialog(r, sc, l, { on: (i, w, t, v) => { X.innerHTML = `<div class="en">${words(t)}</div><p class="vn">${esc(v)}</p>`; return X; } }); F.hidden = false; const e = await r.tap([$("#ag", F), $("#dn", F)]); if (e.id === "dn") return; } },
+});
+const item2 = (l, i) => i < l.rc.length ? [enS(l, l.rc[i]), viS(l, l.rc[i])] : [l.w[(i - l.rc.length) * 2][0], l.w[(i - l.rc.length) * 2][1]];
+/** Open answer: a timer, or live text when the microphone is on. Nothing is scored. */
+async function freeSay(r) {
+  const K = h(`<div class="sayb"></div>`), D = 25000; let txt = "", c, live = null; r.b.append(K); r.host.classList.add("hear");
+  try {
+    if (Mic.ok()) { K.innerHTML = `<button class="ring mic" aria-label="Bấm rồi nói">${ico("mic")}</button><button class="lnk">Bỏ qua</button><p class="turn">${TX.tap}</p>`; const b = $(".ring", K); if (await r.tap([b, $(".lnk", K)]) !== b) return ""; A.stop(); live = h(`<p class="live"></p>`); }
+    K.innerHTML = `<button class="ring" style="--d:${D}ms" aria-label="Xong"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="45"/><circle class="go" cx="50" cy="50" r="45" pathLength="100"/></svg>${ico("mic")}</button><p class="turn">Nói xong thì bấm vào đây</p>`; void K.offsetWidth; K.classList.add("run"); if (live) { K.append(live); c = new Mic.C(); c.lang = "en-US"; c.continuous = true; c.interimResults = true; Mic.on = true; Mic.ses("play-and-record"); c.onresult = e => { txt = [...e.results].map(x => x[0].transcript).join(" ").replace(/\s+/g, " ").trim(); live.textContent = txt; }; c.onerror = e => { if (["not-allowed", "service-not-allowed", "audio-capture"].includes(e.error)) { Mic.off = true; live.textContent = TX.off; } }; try { c.start(); } catch { Mic.off = true; } }
+    await r.w(Promise.race([wait(D), new Promise(q => $("button", K).onclick = q)])); if (c) await r.wait(600); return txt;
+  } finally { if (c) { try { c.stop(); } catch { } Mic.on = false; Mic.ses("playback"); } r.host.classList.remove("hear"); K.remove(); }
+}
+const tipH = v => esc(v).replace(/[{[]([^}\]]*)[}\]]/g, "<b>$1</b>"), tipS = v => v.replace(/,? (nghe như|thành|gần như|còn) \[[^\]]*\]/g, ""); // {} is spoken by the English voice, [] is only shown
