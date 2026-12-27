@@ -1,0 +1,137 @@
+% Tên phim: mã | tiếng Anh | tiếng Việt | hình chủ đề (hình thứ nhất là nhân vật chính)
+L00-01 | The upside-down book | Tim đọc sách ngược | pip open-book
+L00-02 | The missing spaces | Khoảng trống đi vắng | robot rex
+L00-03 | Big letter, little letter | Anh lớn tìm em nhỏ | quill pat
+L00-05 | The magic circle | Vòng tròn biến hình | pat cookie
+L00-06 | The letter bridge | Cầu của chữ n | elephant gus
+L00-07 | The shop sign | Tấm biển của cửa hàng | bear shortcake
+L00-08 | The cat and the hat | Mèo và chiếc mũ | pat top-hat
+L00-09 | The hungry robot | Người máy đói bụng | robot glass-of-milk
+L00-10 | The letter train | Đoàn tàu chữ cái | pip locomotive
+L00-11 | Who ate the apple? | Ai ăn quả táo? | bear red-apple
+L00-12 | Come back, kite! | Con diều bay mất | lion kite
+L00-13 | Room for one more | Chiếc ô đủ chỗ | pig umbrella
+L00-14 | The zebra's concert | Buổi hòa nhạc của ngựa vằn | zebra violin
+L01-01 | Pat and the tap | Pat và cái vòi nước | pat potable-water
+L01-02 | The treasure map | Tấm bản đồ kho báu | dad world-map
+L01-03 | What did Ben dig up? | Đào được gì thế? | rex socks
+L01-04 | The race to the nest | Cuộc đua ra tổ trứng | gus egg
+L01-05 | Bread and jam | Bánh mì và mứt | gus jar
+L01-06 | The fox in the box | Con cáo trong hộp | fox package
+L01-07 | One, two, three ducks | Đếm vịt | duck baby-chick
+L01-08 | Music night | Đêm nhạc nhà Tim | cow drum
+L02-01 | Shh! The baby is sleeping | Suỵt! Em bé ngủ | baby mom
+L02-02 | The missing sock | Chiếc tất biến mất | gus socks
+L02-03 | Thick or thin? | Dày hay mỏng? | bear wood
+L02-04 | The duck queen | Nữ hoàng vịt | duck crown
+L02-05 | Ben's breakfast | Bữa sáng của Ben | rex sandwich
+L02-06 | The broken clock | Đồng hồ hỏng | chicken mantelpiece-clock
+L02-07 | The frog in the truck | Ếch đi xe tải | gus pickup-truck
+L02-08 | The lost starfish | Sao biển đi lạc | star crab
+L02-09 | Splash Man | Siêu nhân sọc | man-superhero cat
+L02-10 | The bathtub ship | Bồn tắm bay | pip bathtub
+L02-11 | The harbor party | Lễ hội bến cảng | prince spiral-shell
+L03-01 | The magic wand | Cây đũa của chữ e | man-mage magic-wand
+L03-02 | The lost smile | Nụ cười bị giấu | gus rock
+L03-03 | The bear and the ice cube | Gấu con và cục đá | bear ice
+L03-04 | The rainy day picture | Bức tranh ngày mưa | snail framed-picture
+L03-05 | Who ate the cake? | Ai ăn hết trà bánh? | ewe shortcake
+L03-06 | The knight who was afraid of the dark | Hiệp sĩ sợ tối | prince flashlight
+L03-07 | The snowman at the beach | Người tuyết muốn tắm nắng | snowman beach-with-umbrella
+L03-08 | The owl and the broom | Con cú và cái chổi | owl broom
+L03-09 | Why does the baby cry? | Khóc nhè | baby dragon
+L03-10 | The missing letter | Vụ án chữ biến mất | snail quill
+L03-12 | Dancing in the moonlight | Vũ hội dưới trăng | dragon full-moon-face
+L04-01 | The cow who parks cars | Bãi đỗ xe của bò | cow automobile
+L04-02 | The shirt wash shop | Tiệm giặt áo | bird t-shirt
+L04-03 | Sam's hair shop | Tiệm cắt tóc của Sam | lion scissors
+L04-04 | The lucky coin | Đồng xu may mắn | crab coin
+L04-05 | The loud sound in the clouds | Tiếng la trong đám mây | owl cloud
+L04-06 | The yawning contest | Cuộc thi ngáp | cat owl
+L04-07 | The robot learns to laugh | Robot học cười | robot tiger
+L04-09 | The purple bubble | Bong bóng tím | turtle bubbles
+L04-10 | The monster market | Siêu thị quái vật | ogre cupcake
+L04-11 | The tiger with one more letter | Con hổ thừa chữ g | tiger quill
+L04-12 | The night bus | Chuyến xe đêm | alien bus
+L05-01 | The twin letters | Chữ n sinh đôi | meg gus
+L05-02 | The three wishes | Ba điều ước | pip fish
+L05-03 | Who licked the pie? | Bắt trộm bánh | gran pie
+L05-04 | The giant bowl of rice | Hạt gạo khổng lồ | mouse cooked-rice
+L05-05 | Catch the ball, Ben! | Ben bắt bóng | rex tennis
+L05-06 | The silent letter party | Hội những chữ im lặng | prince door
+L05-07 | Hello, who is there? | Alo, ai đấy? | elephant mobile-phone
+L05-08 | The twin shop | Cửa hàng sinh đôi | bear pear
+L05-09 | The long word contest | Cuộc thi nói dài | robot quill
+L05-10 | The undo witch | Phù thủy un | woman-mage magic-wand
+L05-11 | The very careful turtle | Chú rùa cẩn thận quá | turtle racing-car
+L05-12 | The tallest cake | Cuộc thi bánh cao nhất | gus birthday-cake
+L05-14 | The word knights | Hiệp sĩ chữ tốt nghiệp | prince trophy
+L06-01 | The robot storyteller | Robot tập kể chuyện | robot open-book
+L06-02 | The sad king show | Buổi thử vai | rex quill
+L06-03 | New word or old word? | Từ lạ hay chưa kìa | chipmunk chestnut
+L06-04 | The word machine | Cỗ máy ghép từ | robot pip
+L06-05 | The bat with a bat | Con dơi đi đánh bóng | bat baseball
+L06-06 | The empty story | Ai lấy mất nhân vật? | bear open-book
+L06-07 | The falling egg | Quả trứng rơi | chicken egg
+L06-08 | Bee News | Phóng viên ong | honeybee microphone
+L06-09 | The octopus detective | Bạch tuộc thám tử | octopus magnifying-glass-tilted-left
+L06-10 | The case of the footprints | Vụ án vết chân | penguin footprints
+L06-11 | A story in ten seconds | Kể chuyện trong mười giây | pat alarm-clock
+L06-12 | The flying library | Chuyến bay cuối của thư viện | quill books
+L07-01 | The sentence with no tail | Câu bị mất đuôi | duck quill
+L07-02 | The growing story | Câu chuyện lớn dần | dog castle
+L07-03 | The word bridge | Cây cầu chữ | troll meg
+L07-04 | The sandwich paragraph | Bánh mì kẹp và đoạn văn | pip bread
+L07-05 | The house with no plan | Ngôi nhà không bản vẽ | gus house
+L07-06 | The story with no trouble | Câu chuyện không có rắc rối | dragon open-book
+L07-07 | The penguin tells the truth | Chim cánh cụt nói thật | penguin memo
+L07-08 | Cat or dog? | Mèo hay chó | pat rex
+L07-09 | The word witch | Phù thủy đổi chữ | woman-mage snail
+L07-10 | The spelling hunt | Đi săn lỗi chính tả | meg magnifying-glass-tilted-left
+L07-12 | Graduation day | Lễ tốt nghiệp | quill graduation-cap
+M1 | The mixed-up shop | Cửa hàng nhầm lẫn | man top-hat
+M2 | The detective with good ears | Thám tử tai thính | pip pen
+M3 | The harbor band | Ban nhạc bến cảng | whale prince
+M4 | Tim the reporter | Phóng viên Tim | lady-beetle microphone
+M5 | The blue clue | Manh mối màu xanh | detective blue-circle
+M6 | The panda's balloon | Quả bóng bay của gấu trúc | panda balloon
+K01 | The talking box | Hộp quà biết nói | wrapped-gift gus
+K02 | The running egg | Quả trứng biết chạy | rex egg
+K03 | The spilled paint | Lọ sơn bị đổ | pat bucket
+K04 | The carrot cake | Bánh cà rốt | gus shortcake
+K05 | The talent show | Cuộc thi tài năng | chip trophy
+K06 | The toy box | Hộp đồ chơi | meg package
+K07 | The family photo | Tấm ảnh gia đình | gran pip
+K08 | The scary dinosaur | Con khủng long đáng sợ | t-rex gus
+K09 | Who is sleeping? | Ai đang ngủ? | robot meg
+K10 | The missing sandwich | Chiếc bánh kẹp biến mất | rex sandwich
+K11 | Hide and seek | Trốn tìm | mouse package
+K12 | The elephant and the mouse | Con voi và con chuột | elephant mouse
+K13 | The monkey bus | Xe buýt khỉ | monkey bus
+K14 | Where is Grandma? | Bà ở đâu? | gran meg
+K15 | Big car, small car | Xe to, xe nhỏ | gus racing-car
+K16 | The tail in the bush | Cái đuôi trong bụi | pat kite
+K17 | The penguin who wants to fly | Chim cánh cụt muốn bay | penguin dolphin
+K18 | Sam's restaurant | Quán ăn của Sam | gus pot-of-food
+K19 | The owl's glasses | Kính của cô Cú | quill meg
+K20 | The secret in the kitchen | Bí mật trong bếp | dad birthday-cake
+K21 | The sleepy clock | Đồng hồ ngủ quên | chip alarm-clock
+K22 | Ben goes to school | Ben đi học | rex quill
+K23 | A rainy day | Ngày mưa | pat umbrella
+K24 | The messy room | Phòng của Chip | chip broom
+K25 | Tim's dream | Ước mơ của Tim | pip health-worker
+K26 | The noise last night | Tiếng động đêm qua | meg cooking
+K27 | The mystery picture | Bức tranh bí ẩn | pat framed-picture
+K28 | The monkey and the hat | Con khỉ và cái mũ | monkey billed-cap
+K29 | Tim the detective | Thám tử Tim | pip fork-and-knife-with-plate
+K30 | The plan for tomorrow | Kế hoạch ngày mai | gus kite
+K31 | The two shoes | Hai chiếc giày | elephant running-shoe
+K32 | Why is Dad running? | Vì sao bố chạy? | dad honeybee
+K33 | The snowman in the sun | Người tuyết bị lạnh | snowman sun
+K34 | The turtle and the rabbit | Rùa và thỏ thi chạy | turtle meg
+K35 | The magic bell | Chiếc chuông phép thuật | chip bell
+K36 | The baking robot | Rô bốt làm bánh | robot pie
+K37 | The best animal | Con vật tuyệt nhất | rex mouse
+K38 | A cookie for the mouse | Nếu mình cho chuột một cái bánh | mouse cookie
+K39 | Who took the king's cake? | Ai lấy bánh của vua? | detective prince
+K40 | The dragon who can not breathe fire | Con rồng không biết phun lửa | dragon bubbles

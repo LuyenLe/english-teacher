@@ -152,3 +152,28 @@ Mình nghe chưa rõ. Con nghe mẫu rồi đọc lại nhé.
 Mình chưa nghe kịp. Con nghe mẫu rồi thử lại nhé.
 Lần này chưa rõ lắm. Mình nghe mẫu cùng nhau nhé.
 Không sao. Con nghe lại rồi đọc to hơn chút nhé.
+
+# Câu chào của nhân vật ở đầu bài. "welcome": phần đầu của một bài. "onward": các phần sau, bài đang học dở và bài ôn.
+[welcome]
+Chào con! Mình chờ con mãi đấy!
+A, con đến rồi! Vui quá!
+Chào con yêu! Mình cùng học nào!
+Con đến rồi! Các bạn mừng lắm!
+Xin chào! Hôm nay có trò mới đấy!
+Chào con! Sẵn sàng chưa nào?
+Mời con vào chơi! Bắt đầu nhé!
+Chào con! Cả nhóm đông đủ rồi!
+Gặp lại con vui quá!
+Chào con! Hôm nay mình khám phá tiếp nhé!
+Con ơi, vào đây với bọn mình!
+Chào bạn nhỏ! Mình bắt đầu thôi!
+
+[onward]
+Mình học tiếp nào!
+Con quay lại rồi! Tiếp tục nhé!
+Sang phần mới thôi!
+Nào, mình đi tiếp!
+Phần này vui lắm đấy!
+Con sẵn sàng chưa? Đi nào!
+Các bạn đang chờ con đấy!
+Mình cùng chơi tiếp nhé!

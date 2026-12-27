@@ -2,7 +2,7 @@
 
 == L01-01 | First sounds: s, a, t, p | Âm s, a, t, p
 open: Chào con! Hôm nay các bạn chữ sẽ nói âm của mình. Ghép âm lại là con đọc được từ đầu tiên!
-- s=snake:snake a=ant:ant :
+- s=snake:snake a=ant:ant
 - t=tiger:tiger p=pig:pig : at sat pat tap
 + fam | -at | s p
 sents: Pat sat. / Pat, tap!

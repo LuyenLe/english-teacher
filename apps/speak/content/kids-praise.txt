@@ -1,5 +1,5 @@
 # Nhóm bắt đầu bằng @ lấy nguyên từ apps/learn/content/praise.txt
-@ any listen try big near
+@ any listen try big near onward
 
 [again]
 Chưa đúng rồi. Nghe lại nhé!
@@ -75,3 +75,15 @@ Mình nghe chưa rõ. Con nghe mẫu rồi nói lại nhé.
 Mình chưa nghe kịp. Con nghe mẫu rồi thử lại nhé.
 Lần này chưa rõ lắm. Mình nghe mẫu cùng nhau nhé.
 Không sao. Con nghe lại rồi nói to hơn chút nhé.
+
+[welcome]
+Chào con! Mời con lên tàu!
+A, con đến rồi! Tàu sắp chạy đây!
+Tu tu! Chào con! Đi thôi nào!
+Con đến rồi! Các bạn mừng lắm!
+Chào con! Toa của con đây rồi!
+Xin chào! Hôm nay tàu chở câu mới đấy!
+Gặp lại con vui quá!
+Chào con! Cả đoàn tàu đông đủ rồi!
+Con ơi, lên tàu với bọn mình!
+Chào bạn nhỏ! Mình khởi hành thôi!

@@ -91,8 +91,10 @@ P = {}
 for ln in open(f"{APP}/content/{MODE}-prompts.txt"):
     if ln.strip() and ln[0] != "#": k, _, v = ln.strip().partition(" = "); P[k] = v
 sys.path.insert(0, LEARN + "/tools"); import praise
+TITLE = praise.titles(LEARN + "/content/titles.txt")
 PR, SPOKEN = praise.load(f"{APP}/content/{MODE}-praise.txt")
 clips, wordsn = {"common": ["v:" + v for v in dict.fromkeys([*P.values(), *SPOKEN])]}, set()
+if MODE == "kids": HI = praise.hello(LEARN + "/js/hello.js"); clips["common"] += HI[0]; use |= set(HI[1])
 def pick(l):
     """Four sentences to remember later: different choices in every slot, then the long one."""
     r = random.Random(l["n"]); S = l["sl"]; o = []
@@ -123,6 +125,9 @@ for l in L:
     for q in l["qa"]: c += [f"s:quill:{q[0]}"] + [f"s::{x}" for x in q[3:]]
     if l["film"]:
         c.append("v:" + l["film"]["t"])
+        if MODE == "kids":
+            nm = TITLE[l["id"]]; nm[1] == l["film"]["t"] or bad(w, "tên phim khác titles.txt", l["film"]["t"]); l["film"] |= {"en": nm[0], "ps": nm[2]}; c.append("s::" + nm[0])
+            for x in nm[2]: x in RIGS or use.add(x) or x in PICS or bad(w, "hình áp phích", x)
         for b in l["film"]["b"]:
             if "t" in b: c.append("v:" + b["t"] if b["w"] == "vi" else f"s:{b['w']}:{b['t']}")
         any(b.get("w") == l["film"]["by"] for b in l["film"]["b"]) or bad(w, "vai lồng tiếng không có lời", l["film"]["by"])
@@ -137,14 +142,20 @@ stick = "star rocket rainbow unicorn crown sauropod ice-cream rubber-duck balloo
 if err: print("LỖI", len(err)); print("\n".join(err[:60]))
 J = lambda o, f: json.dump(o, open(f"{OUT}/data/{f}", "w"), ensure_ascii=False, separators=(",", ":"))
 for s in stages: any(l["st"] == s["id"] for l in L) or bad(s["id"], "chặng không có bài nào", s["t"])
-J({"mode": MODE, "stages": stages, "les": [{k: l[k] for k in ("id", "n", "st", "bg", "ic", "t", "goal")} | {"film": l["film"] and l["film"]["t"], "nr": len(l["rc"]) + 1} for l in L], "P": P, "pr": PR, "stick": [x for x in stick if x in PICS], "pics": sorted(use), "w": {}, "gp": {}, "names": []}, "course.json")
+PW = {}
+if MODE == "kids":  # sounds of every English word, for the mouth pictures
+    import phon; phon.EXTRA.update({k: [v.split()] for k, v in json.load(open(LEARN + "/content/pron.json")).items()})
+    for x in sorted({x for v in clips.values() for k in v if k[:2] == "s:" for x in re.findall(r"[a-z']+", k.split(":", 2)[2].lower().replace("’", "'"))}):
+        q = phon.prons(x)
+        if q: PW[x] = " ".join(z.rstrip("012") for z in q[0])
+J({"mode": MODE, "stages": stages, **({"pw": PW} if PW else {}), "les": [{k: l[k] for k in ("id", "n", "st", "bg", "ic", "t", "goal")} | {"film": l["film"] and l["film"]["t"], **({"fm": {k: l["film"][k] for k in ("t", "en", "ps")} | {"bg": next((b["bg"] for b in l["film"]["b"] if b.get("bg")), "garden")}} if MODE == "kids" and l["film"] else {}), "nr": len(l["rc"]) + 1} for l in L], "P": P, "pr": PR, "stick": [x for x in stick if x in PICS], "pics": sorted(use), "w": {}, "gp": {}, "names": []}, "course.json")
 J({l["id"]: l for l in L}, "lessons.json")
 for c in list(clips):  # English inside a Vietnamese line is spoken by the English voice
     extra = ["s::" + x for k in clips[c] if k[0] == "v" for x in re.findall(r"\{([^}]*)\}", k)]; have = set(clips[c]) | set(clips["common"]); clips[c] = list(clips[c]) + [x for x in dict.fromkeys(extra) if x not in have]
 J(clips, "clips.json"); J({}, "say.json"); J([[n, base64.b64encode(open(f"{LEARN}/img/{n}.webp", "rb").read()).decode()] for n in sorted(use)], "pics.json")
 n = sum(len(v) for v in clips.values()); print(MODE, len(L), "bài", len(stages), "chặng", tot, "câu ghép", n, "tiếng", len(use), "hình", os.path.getsize(OUT + "/data/pics.json") // 1024, "KB")
 D = OUT + "/dist"; shutil.rmtree(D, ignore_errors=True); os.makedirs(D + "/js"); os.makedirs(D + "/css"); os.makedirs(D + "/data"); os.makedirs(D + "/img")
-for f in ("core", "scene", "cast", "motion", "activities", "voice"): shutil.copy(f"{LEARN}/js/{f}.js", D + "/js/")
+for f in ("core", "scene", "cast", "motion", "activities", "voice") + (("hello", "film", "mouth") if MODE == "kids" else ()): shutil.copy(f"{LEARN}/js/{f}.js", D + "/js/")
 for f in os.listdir(APP + "/js"): (f in ("speak.js", {"kids": "home.js", "adults": "home2.js"}[MODE]) or MODE == "adults") and f != {"kids": "home2.js", "adults": "home.js"}[MODE] and shutil.copy(f"{APP}/js/{f}", D + "/js/")
 for f in ("fonts", "scene", "app", "voice"): shutil.copy(f"{LEARN}/css/{f}.css", D + "/css/")
 for f in os.listdir(APP + "/css"): shutil.copy(f"{APP}/css/{f}", D + "/css/")

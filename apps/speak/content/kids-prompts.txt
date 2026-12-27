@@ -13,6 +13,7 @@ y5 = Hay quá!
 y6 = Hoan hô con!
 filmin = Xem phim trước nhé. Con nghe các bạn nói gì nào!
 words = Đây là các từ mới. Con nghe rồi nói theo mình nhé.
+mouth = Con nhìn môi, răng và lưỡi của mình nhé.
 pick = Con nghe rồi chạm vào đúng hình nhé.
 frame = Mỗi câu là một đoàn tàu. Mỗi toa là một phần của câu.
 framet = Con chạm từng toa để ghép câu nhé.

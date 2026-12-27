@@ -22,6 +22,18 @@ V = {"": ("af_heart", 1, 1), "pip": ("af_sky", 1.02, 1.16), "pat": ("af_bella", 
      "octopus": ("am_michael", .98, 1.06), "dolphin": ("af_river", 1.03, 1.16), "whale": ("am_onyx", .88, .88), "lobster": ("am_adam", 1, 1.06), "fish": ("af_sky", 1, 1.2), "bat": ("am_liam", 1, 1.1), "bird": ("af_bella", 1.03, 1.2), "troll": ("am_onyx", .92, .86), "ogre": ("am_fenrir", .92, .86), "wizard": ("am_onyx", .95, 1.02), "witch": ("af_kore", .97, .97),
      "hero": ("am_michael", 1, .96), "hedgehog": ("am_puck", 1, 1.2), "squirrel": ("am_liam", 1.03, 1.24), "starfish": ("af_nova", .97, 1.2), "stone": ("am_onyx", .88, .84), "bug": ("af_bella", 1.02, 1.24), "chick": ("af_sky", 1.02, 1.3), "rooster": ("am_eric", 1, 1.02), "baby": ("af_sky", .95, 1.3), "dino": ("am_fenrir", .95, .88), "clock": ("am_echo", 1, 1.15),
      "lan": ("af_sky", 1, 1), "minh": ("am_puck", 1, 1), "emma": ("af_bella", 1, 1), "jack": ("am_fenrir", 1, 1.03), "sara": ("af_nova", 1, 1), "david": ("am_michael", 1, .97), "mia": ("af_jessica", 1, 1), "tom": ("am_echo", 1, .96), "grace": ("af_aoede", .96, .97), "ben": ("am_liam", 1, 1), "nora": ("af_kore", 1, 1), "coach": ("af_heart", 1, 1)}
+# Children (6 to 8 years): a women's voice made smaller (third number: size of the throat and pitch together) and then raised to a child's pitch.
+YOUNG = {"pip": ("af_heart", 1.04, 1.2, 285, 207), "gus": ("af_sarah", 1.02, 1.17, 262, 195), "rex": ("af_river", 1.02, 1.15, 252, 189), "chip": ("af_heart", 1.06, 1.24, 308, 207), "pat": ("af_bella", 1, 1.2, 290, 203), "meg": ("af_jessica", 1.02, 1.22, 315, 218),
+         "boy": ("af_river", 1.04, 1.18, 268, 189), "girl": ("af_bella", 1.02, 1.22, 305, 203), "mice": ("af_jessica", 1.06, 1.27, 340, 218), "bee": ("af_heart", 1.06, 1.27, 335, 207), "chick": ("af_jessica", 1.02, 1.3, 350, 218), "baby": ("af_jessica", .95, 1.3, 350, 218), "bug": ("af_bella", 1.02, 1.26, 330, 203),
+         "squirrel": ("af_sarah", 1.05, 1.26, 320, 195), "starfish": ("af_bella", .97, 1.23, 310, 203), "snail": ("af_river", .9, 1.16, 265, 189), "duck": ("af_sarah", 1.04, 1.22, 300, 195), "monkey": ("af_heart", 1.06, 1.2, 292, 207), "penguin": ("af_river", 1.02, 1.22, 290, 189), "fox": ("af_river", 1.02, 1.15, 260, 189),
+         "pig": ("af_sarah", .98, 1.2, 278, 195), "goat": ("af_river", 1.02, 1.17, 262, 189), "bird": ("af_jessica", 1.03, 1.25, 325, 218), "crab": ("af_sarah", 1.04, 1.2, 285, 195), "alien": ("af_aoede", 1.03, 1.24, 300, 182), "fish": ("af_bella", 1, 1.24, 312, 203), "bat": ("af_river", 1.02, 1.2, 288, 189),
+         "hedgehog": ("af_heart", 1.02, 1.23, 300, 207), "rabbit": ("af_bella", 1.03, 1.23, 308, 203), "zebra": ("af_sarah", 1.02, 1.19, 282, 195), "panda": ("af_river", 1, 1.16, 262, 189), "dolphin": ("af_bella", 1.02, 1.21, 298, 203)}
+LIFT = {}
+if not ROOT.endswith(("adults", "school", "cert")):
+    for k, (v, sp, size, want, base) in YOUNG.items(): V[k] = (v, sp, size); LIFT[k] = LIFT[k + "~"] = round(want / base / size, 3)
+def lift(x, k):
+    r = subprocess.run(["ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", "-af", f"rubberband=pitch={k}:formant=preserved:pitchq=quality", "-f", "f32le", "-"], input=x.astype("<f4").tobytes(), capture_output=True, check=True)
+    return np.frombuffer(r.stdout, "<f4").copy()
 V.update({k + "~": (v, s * .74, p) for k, (v, s, p) in list(V.items()) if k})  # the same person, slowly
 NAMES = {"Tim": "tˈɪm", "Pat": "pˈæt", "Dot": "dˈɑt", "Sam": "sˈæm", "Ben": "bˈɛn", "Kim": "kˈɪm", "Nan": "nˈæn", "tiger": "tˈaɪɡɚ", "robot": "ɹˈoʊbɑːt"}
 FIX = {"ing": "ˈɪŋ", "the": "ðə", "a": "ə", "z": "zː", "un": "ˈʌn", "re": "ɹˈiː", "dis": "dˈɪs", "ful": "fəl", "less": "lˈɛs", "ly": "li", "ness": "nˈɛs", "ment": "mənt", "of": "ˈʌv", "to": "tˈuː", "read": "ɹˈiːd", "live": "lˈɪv", "wind": "wˈɪnd", "use": "jˈuːz", "tears": "tˈɪɹz", "I'm": "ˈaɪm"}
@@ -30,7 +42,13 @@ FAST = {"c'n": ("kən", "can"), "geta": ("ɡˈɛɾə", "get a"), "couldja": ("k�
         "'bout": ("bˈaʊt", "about"), "when'd": ("wˈɛnd", "when did"), "diff'rence": ("dˈɪfɹəns", "difference"), "gonna": ("ɡənə", "going to"), "wanna": ("wˈɑːnə", "want to"), "lemme": ("lˈɛmi", "let me"), "gimme": ("ɡˈɪmi", "give me"), "lotta": ("lˈɑːɾə", "lot of"), "c'mon": ("kəmˈɑːn", "come on"), "where're": ("wˈɛɹɚ", "where are")}
 FRE = re.compile(r"(?<![A-Za-z'])(" + "|".join(sorted(map(re.escape, FAST), key=len, reverse=True)) + r")(?![A-Za-z'])", re.I)
 full = lambda t: FRE.sub(lambda m: FAST[m[1].lower()][1], t)
-h = lambda k: hashlib.sha1(k.encode()).hexdigest()[:16]
+CHILD = not ROOT.endswith(("adults", "school", "cert"))
+def pieces(t):
+    """A guide line in recording pieces: English in {braces}, and in the children's apps every sentence on its own."""
+    o = []
+    for q in re.split(r"(\{[^}]*\})", t): o += re.split(r"(?<=[.!?])(?<!\.\.\.)\s+(?=\w)", q) if CHILD and q[:1] != "{" else [q]
+    return o
+h = lambda k: hashlib.sha1((("V" if CHILD and k[0] == "v" and len(pieces(k[2:])) > len(re.split(r"(\{[^}]*\})", k[2:])) else "Y" if k[:2] == "s:" and k.split(":")[1] in LIFT else "") + k).encode()).hexdigest()[:16]
 norm = lambda t: re.sub(r"[^a-z0-9' ]+", " ", t.lower().replace("’", "'")).split()
 NUM = dict(zip("0 1 2 3 4 5 6 7 8 9 10 12 15 20 24 90 100".split(), "zero one two three four five six seven eight nine ten twelve fifteen twenty twentyfour ninety hundred".split()))
 
@@ -118,6 +136,7 @@ def make(models, cache, part, kinds):
             le = [len(w) + 1.5 + 3 * (w[-1] in ".,!?") for w in tk]; c = np.concatenate([[0], np.cumsum(le)]) / sum(le) * dur; tm = [[float(a), float(b)] for a, b in zip(c, c[1:])]
         for q in range(1, len(tm)): tm[q][0] = max(tm[q][0], tm[q - 1][0] + .05)
         if pi != 1: x = resample_poly(x, 100, int(round(100 * pi))).astype(np.float32); tm = [[a / pi, b / pi] for a, b in tm]
+        if who in LIFT: x = lift(x, LIFT[who])
         if who == "robot": tt = np.arange(len(x)) / SR; x = x * (.55 + .45 * np.sin(2 * np.pi * 70 * tt)).astype(np.float32)
         x = x * (.09 / (np.sqrt((x[np.abs(x) > .02] ** 2).mean()) + 1e-6)); x = x * min(1, .89 / np.abs(x).max())
         return x, tm, d, max(1, len(ref) // 6), got
@@ -171,7 +190,7 @@ def make(models, cache, part, kinds):
                 grp, buf, pos = [], [np.zeros(int(.4 * SR), np.float32)], .4
             flush()
             for k in ks:
-                if k[0] != kind or kind == "v" and "{" in SAY.get(k[2:], k): continue
+                if k[0] != kind or kind == "v" and ("{" in SAY.get(k[2:], k) or len(pieces(k[2:])) > 1): continue
                 try: x, ref = (en_make(*k[2:].split(":", 1)[::-1], lv.get(first[k], 0), f), None) if kind == "s" else vn_make(k[2:], f)
                 except Exception as e: print("LỖI", k, repr(e)[:100]); continue
                 if pos + len(x) / SR + 1 > 28: flush()
@@ -230,6 +249,7 @@ def make(models, cache, part, kinds):
             elif kind == "s":
                 who, t = body.split(":", 1); ref = [NUM.get(q, q) for q in norm(full(t) if ROOT.endswith(("adults", "school", "cert")) else t)]; calm = t.replace("!", ".").replace("...", "."); vo0, sp0, pi0 = V[who]; keep = V[who]
                 for txt, vo, f in ((t, vo0, 1), (calm, vo0, 1), (calm, vo0, .9), (calm, vo0, 1.1), (t, "af_heart", 1), (calm, "af_heart", .95), (calm, "am_michael", 1), (calm, "af_nova", 1), (calm, "am_puck", .95)):
+                    if who in LIFT and vo[0] == "a" and vo[1] == "m": continue  # a man's voice cannot be raised to a child's
                     V[who] = (vo, sp0, pi0); x = en_make(txt, who, lv.get(first[k], 0), f); seg, _ = wm.transcribe(f16(np.concatenate([pad, x, pad])), language="en", beam_size=3, word_timestamps=True, condition_on_previous_text=False, initial_prompt=names); ws = [w for q in seg for w in q.words]; got = [NUM.get(q, q) for w in ws for q in norm(w.word)]
                     if ROOT.endswith(("adults", "school", "cert")): got = norm(full(" ".join(got)))
                     d = 0 if "".join(ref) == "".join(got) or got[:len(ref)] == ref and len(got) == len(ref) + 1 else distance(ref, got); ws = ws[:len(ref)] if d == 0 and len(got) == len(ref) + 1 else ws
@@ -240,7 +260,7 @@ def make(models, cache, part, kinds):
                 if best[0] <= (0 if len(ref) < 4 else max(1, len(ref) // 6)): np.save(f"{cache}/{h(k)}.npy", y.astype(np.float16)); json.dump({"k": k, "ok": True, "heard": got, "tm": tm}, open(f"{cache}/{h(k)}.json", "w"), ensure_ascii=False)
             elif kind == "v":
                 xs, ok, got = [], True, []
-                for q in re.split(r"(\{[^}]*\})", SAY.get(body, body)):
+                for q in pieces(SAY.get(body, body)):
                     if q.startswith("{"): xs.append(q[1:-1]); continue
                     if not re.search(r"\w", q): continue
                     q = q.strip(" ,:."); best = None
@@ -271,7 +291,7 @@ def make(models, cache, part, kinds):
             elif kind == "s": who, t = body.split(":", 1); x, tm, d, m, got = en(t, who, lv.get(first[k], 0)); ok = d <= m
             else:
                 xs, ok, got = [], True, []
-                for q in re.split(r"(\{[^}]*\})", SAY.get(body, body)):
+                for q in pieces(SAY.get(body, body)):
                     if q.startswith("{"): xs.append(q[1:-1])
                     elif re.search(r"\w", q): x, d, g = viet(q.strip(" ,:.") + ("." if len(q) > 3 else "")); xs.append(x); got.append(g); ok = ok and (d <= .67 or len(re.findall(r"\w+", q)) < 4)
                 x = xs; got = " / ".join(got)
@@ -281,16 +301,53 @@ def make(models, cache, part, kinds):
         json.dump({"k": k, "ok": bool(ok), "heard": got, **({"tm": tm} if tm else {})}, open(f"{cache}/{h(k)}.json", "w"), ensure_ascii=False)
     print(part, "xong", len(todo), round(time.time() - t0), flush=True)
 
-def pack(cache):
+GUIDE, GUIDE2, PAUSE = .85, .96, 1.0  # children's apps: the Vietnamese guide speaks 15% slower, with one second between two sentences
+def slower(x, tempo=GUIDE):
+    r = subprocess.run(["ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", "-af", f"rubberband=tempo={tempo}:formant=preserved:pitchq=quality", "-f", "f32le", "-"], input=x.astype("<f4").tobytes(), capture_output=True, check=True)
+    return np.frombuffer(r.stdout, "<f4")
+def settle(T, a):
+    """Word times that fall in a silence move to the end of it, where the word is heard."""
+    x = np.asarray(a, np.float32); q = np.sqrt(np.convolve(x ** 2, np.ones(240) / 240, "same"))[::120] < .012; st = 120 / SR; runs, i = [], 0
+    while i < len(q):
+        if not q[i]: i += 1; continue
+        k = i
+        while k < len(q) and q[k]: k += 1
+        if (k - i) * st >= .09 and k < len(q): runs.append((i * st, k * st))
+        i = k
+    o = []
+    for n, t in enumerate(T):
+        end = T[n + 1] if n + 1 < len(T) else len(x) / SR
+        for u, v in runs:
+            if u - .03 <= t < v and v < end - .04: t = v; break
+        o.append(round(max(t, o[-1] + .02 if o else 0), 2))
+    return o
+
+def pack(cache, cache2=None):
     """One mp3 per lesson; data/audio.json gives [start, length, word times] of every clip."""
     from phon import G
     clips = json.load(open(ROOT + "/data/clips.json")); common = set(clips["common"]); bad = {}; tot = 0; IX = {}
-    def load(k):
-        f = f"{cache}/{h(k)}"
+    two = set([x["id"] for x in json.load(open(ROOT + "/data/course.json"))["les"]][1::2]) if cache2 else set()  # every other lesson has the second guide voice (voice2.py)
+    if two: clips["common2"] = [k for k in clips["common"] if k[0] == "v"]
+    def load(k, alt=0):
+        f = f"{cache2 if alt else cache}/{h(k)}"
         if not os.path.exists(f + ".json"): return None, None
         m = json.load(open(f + ".json")); return np.load(f + ".npy", allow_pickle=k[0] == "v"), m
-    def flat(k):
-        a, m = load(k)
+    slow = CHILD; SAY = json.load(open(ROOT + "/data/say.json")); V = {}
+    def guide(k, alt=0):
+        """Pieces of a guide line: sound, "one-second pause" (None) or the name of an English clip."""
+        a, m = load(k, alt)
+        if a is None or not m["ok"]: return
+        T = [q for q in pieces(SAY.get(k[2:], k[2:])) if q.startswith("{") or re.search(r"\w", q)]; o = []; assert len(T) == len(a) - 1, k
+        for i, (q, t) in enumerate(zip(a[:-1], T)):
+            if i and (re.match(r"\s*[.!?]", t) or re.search(r"[.!?]\s*$", T[i - 1]) and not T[i - 1].rstrip().endswith("...")): o.append(None)
+            o.append(q if isinstance(q, str) else slower(q, GUIDE2 if alt else GUIDE))
+        V[k, alt] = o
+    if slow:
+        from concurrent.futures import ThreadPoolExecutor
+        with ThreadPoolExecutor(4) as E: list(E.map(guide, sorted({k for v in clips.values() for k in v if k[0] == "v"}))); list(E.map(lambda k: guide(k, 1), sorted({k for c, v in clips.items() if c in two or c == "common2" for k in v if k[0] == "v"})))
+        print("câu hướng dẫn", len(V), "giọng thứ hai", sum(a for _, a in V), "phải dùng giọng đầu:", [k for c, v in clips.items() if c in two or c == "common2" for k in v if k[0] == "v" and (k, 1) not in V][:20])
+    def flat(k, alt=0):
+        alt = alt if (k, 1) in V else 0; a, m = load(k, alt)
         if (a is None or not m["ok"]) and k[:2] == "s:":  # short lines the listener could not confirm: join words that passed on their own
             o, tm, t = [], [], 0.0
             for q in re.findall(r"[A-Za-z']+|[,.!?]", k.split(":", 2)[2].replace("’", "'").replace("-", " ").replace("Patsat", "Pat sat")):
@@ -304,7 +361,8 @@ def pack(cache):
         if a is None or not m["ok"]: return None, m
         if k[0] != "v": return a.astype(np.float32), m
         o = []
-        for q in a[:-1]:
+        for q in V.get((k, alt), a[:-1]):
+            if q is None: o.append(np.zeros(int(SR * PAUSE) - (3600 if o and len(o) > 1 and len(o[-1]) == 3600 else 0), np.float32)); continue
             if isinstance(q, str):
                 lo = q.lower(); c = [f"w:{q}", f"w:{lo}", f"s::{q}"]
                 if q[0] == "=": c = ["n:" + q[1]]
@@ -318,11 +376,11 @@ def pack(cache):
     for c, ks in clips.items():
         pos, idx, buf = 0, {}, [np.zeros(3600, np.float32)]; pos = 3600
         for k in ks:
-            if c != "common" and k in common: continue
-            a, m = flat(k)
+            if c[:6] != "common" and k in common: continue
+            a, m = flat(k, c in two or c == "common2")
             if a is None: bad[k] = (m or {}).get("heard", "chưa làm"); continue
             e = [round(pos / SR, 3), round(len(a) / SR + .05, 3)]
-            if m.get("tm"): e.append([round(t[0], 2) for t in m["tm"]])
+            if m.get("tm"): e.append(settle([t[0] for t in m["tm"]], a))
             idx[k] = e; g = np.zeros(4800, np.float32); buf += [a, g]; pos += len(a) + len(g)
         x = np.concatenate(buf); f = f"{ROOT}/audio/{c}.mp3"
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", "-b:a", "40k", "-map_metadata", "-1", f], input=x.astype("<f4").tobytes(), check=True)
@@ -332,4 +390,4 @@ def pack(cache):
     print("gói", len(clips), f"{tot / 1e6:.1f} MB", "không dùng được", len(bad))
 
 if __name__ == "__main__":
-    pack(sys.argv[2]) if sys.argv[1] == "pack" else make(sys.argv[2], sys.argv[3], sys.argv[4], sys.argv[5] if len(sys.argv) > 5 else "pnwxsv")
+    pack(*sys.argv[2:4]) if sys.argv[1] == "pack" else make(sys.argv[2], sys.argv[3], sys.argv[4], sys.argv[5] if len(sys.argv) > 5 else "pnwxsv")
