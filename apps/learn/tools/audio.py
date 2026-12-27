@@ -3,7 +3,7 @@
 English: Kokoro-82M (Apache-2.0). Vietnamese: Piper voice vais1000 (data CC BY 4.0). Listeners: faster-whisper (MIT), wav2vec2 phoneme model (Apache-2.0).
 audio.py make MODELS CACHE i/n [kinds]   then   audio.py pack CACHE
 """
-import sys, os, json, re, hashlib, wave, io, subprocess, glob, time
+import difflib, sys, os, json, re, hashlib, wave, io, subprocess, glob, time
 import numpy as np
 sys.path.insert(0, os.path.dirname(__file__))
 from phon import ipa, CMU, EXTRA, prons, ORDER
@@ -301,7 +301,7 @@ def make(models, cache, part, kinds):
         json.dump({"k": k, "ok": bool(ok), "heard": got, **({"tm": tm} if tm else {})}, open(f"{cache}/{h(k)}.json", "w"), ensure_ascii=False)
     print(part, "xong", len(todo), round(time.time() - t0), flush=True)
 
-GUIDE, GUIDE2, PAUSE = .85, .96, 1.0  # children's apps: the Vietnamese guide speaks 15% slower, with one second between two sentences
+GUIDE, GUIDE2, PAUSE = .85, .95, 1.0  # children's apps: the Vietnamese guide speaks 15% slower, with one second between two sentences
 def slower(x, tempo=GUIDE):
     r = subprocess.run(["ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", "-af", f"rubberband=tempo={tempo}:formant=preserved:pitchq=quality", "-f", "f32le", "-"], input=x.astype("<f4").tobytes(), capture_output=True, check=True)
     return np.frombuffer(r.stdout, "<f4")
@@ -348,6 +348,9 @@ def pack(cache, cache2=None):
         print("câu hướng dẫn", len(V), "giọng thứ hai", sum(a for _, a in V), "phải dùng giọng đầu:", [k for c, v in clips.items() if c in two or c == "common2" for k in v if k[0] == "v" and (k, 1) not in V][:20])
     def flat(k, alt=0):
         alt = alt if (k, 1) in V else 0; a, m = load(k, alt)
+        if a is not None and not m["ok"] and k[:2] == "s:" and k.split(":")[1] in LIFT and m.get("tm"):  # a child's line that was heard nearly right keeps the child's voice
+            u, v = ("".join(norm(q)) for q in (k.split(":", 2)[2], m["heard"]))
+            if difflib.SequenceMatcher(None, u, v).ratio() >= .5: m = {**m, "ok": True}
         if (a is None or not m["ok"]) and k[:2] == "s:":  # short lines the listener could not confirm: join words that passed on their own
             o, tm, t = [], [], 0.0
             for q in re.findall(r"[A-Za-z']+|[,.!?]", k.split(":", 2)[2].replace("’", "'").replace("-", " ").replace("Patsat", "Pat sat")):

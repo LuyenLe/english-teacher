@@ -13,7 +13,7 @@ def second(clips):
     c = json.load(open(ROOT + "/data/course.json")); L = [x["id"] for x in c["les"]][1::2]
     return L, list(dict.fromkeys(k for b in ["common"] + L for k in clips.get(b, []) if k[0] == "v"))
 
-def main(models, cache, part, limit=10 ** 9):
+def main(models, cache, part, old="", limit=10 ** 9):
     from vieneu import Vieneu
     from faster_whisper import WhisperModel
     i, n = map(int, part.split("/")); os.makedirs(cache, exist_ok=True); say = json.load(open(ROOT + "/data/say.json")); clips = json.load(open(ROOT + "/data/clips.json"))
@@ -22,8 +22,17 @@ def main(models, cache, part, limit=10 ** 9):
     tts = Vieneu(precision="int8"); wv = WhisperModel(f"{models}/whs", device="cpu", compute_type="int8", cpu_threads=1); pad = np.zeros(4000, np.float32); t0 = time.time(); bad = 0; sec = 0
     clean = lambda t: re.sub(r"[^\w ]", " ", t.lower()).split(); names = set(clean(" ".join(NAMES)))
     def take(t, T):
-        x = np.asarray(tts.infer(re.sub(r"\b(Dot|Pat|Sam|robot|tiger)\b", r"<en>\1</en>", t), voice="Thái Sơn", temperature=T), np.float32).reshape(-1); x = resample_poly(x, 1, 2).astype(np.float32); on = np.where(np.abs(x) > .005)[0]
-        return x[max(0, on[0] - 1000):on[-1] + 1200] if len(on) else x
+        """The model often swallows the first consonant, so it says a short word first and that word is cut off at the pause."""
+        x = np.asarray(tts.infer("Nào. " + re.sub(r"\b(Dot|Pat|Sam|robot|tiger)\b", r"<en>\1</en>", t), voice="Thái Sơn", temperature=T), np.float32).reshape(-1); x = resample_poly(x, 1, 2).astype(np.float32)
+        q = np.sqrt(np.convolve(x ** 2, np.ones(240) / 240, "same"))[::120] < .012 * np.abs(x).max(); i = 30; cut = None
+        while i < min(len(q), 200):
+            if not q[i]: i += 1; continue
+            k = i
+            while k < len(q) and q[k]: k += 1
+            if k - i >= 14 and k < len(q): cut = k * 120; break
+            i = k
+        if cut is None: return None
+        x = x[max(0, cut - 1000):]; on = np.where(np.abs(x) > .005)[0]; x = x[:on[-1] + 1200].copy(); f = min(200, len(x)); x[:f] *= np.linspace(0, 1, f); return x
     def listen(P):
         """P: pieces, each with its newest take. Several share one 28 second window of the listener."""
         W, t = [[]], .4
@@ -46,11 +55,17 @@ def main(models, cache, part, limit=10 ** 9):
                 elif re.search(r"\w", q): t = q.strip(" ,:").replace("...", ","); o.append({"t": t if t[-1] in ".!?" else t + ".", "ref": clean(t), "best": None})
             L.append((k, o))
         P = [q for _, o in L for q in o if isinstance(q, dict)]
+        for k, o in L:  # pieces of an earlier run that were heard word for word and start softly are kept
+            f = f"{old}/{h(k)}"
+            if not old or not os.path.exists(f + ".json"): continue
+            a = [q for q in np.load(f + ".npy", allow_pickle=True)[:-1] if not isinstance(q, str)]; g = json.load(open(f + ".json"))["heard"].split(" / ")
+            for q, x, w in zip([q for q in o if isinstance(q, dict)], a, g):
+                if w.endswith("(0.00)") and np.abs(x[:240]).max() < .02: q["best"] = (0., np.asarray(x, np.float32), w[:-7])
         for T in (.8, .6, .7, .9, .5):
             R = [p for p in P if p["best"] is None or p["best"][0] > (.15 if len(p["ref"]) > 3 else .01)]
             if not R: break
-            for p in R: p["x"] = take(p["t"], T)
-            listen(R)
+            for p in R: p["x"] = next((y for y in (take(p["t"], T + .02 * n) for n in range(4)) if y is not None), None)
+            listen([p for p in R if p["x"] is not None])
         for k, o in L:
             B = [q["best"] for q in o if isinstance(q, dict)]; ok = all(q["best"][0] <= (.5 if len(q["ref"]) > 3 else 1) for q in o if isinstance(q, dict)); bad += not ok; sec += sum(len(b[1]) for b in B) / SR
             lev = lambda x: (x * min(.085 / (np.sqrt((x[np.abs(x) > .02] ** 2).mean()) + 1e-6), .89 / np.abs(x).max())).astype(np.float32)
@@ -58,4 +73,4 @@ def main(models, cache, part, limit=10 ** 9):
             json.dump({"k": k, "ok": ok, "heard": " / ".join(f"{b[2]} ({b[0]:.2f})" for b in B)}, open(f"{cache}/{h(k)}.json", "w"), ensure_ascii=False)
         print(part, min(c + 24, len(todo)), len(todo), "hỏng", bad, "giây tiếng", round(sec), "giây chạy", round(time.time() - t0), flush=True)
     print(part, "xong", len(todo), "hỏng", bad, flush=True)
-if __name__ == "__main__": main(sys.argv[1], sys.argv[2], sys.argv[3], *(int(x) for x in sys.argv[4:5]))
+if __name__ == "__main__": main(sys.argv[1], sys.argv[2], sys.argv[3], *sys.argv[4:5])
