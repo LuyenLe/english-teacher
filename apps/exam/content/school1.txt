@@ -25,7 +25,7 @@ P: The baby is sleeping now. = Em bé đang ngủ.
 == G02 | clapper-board | Quá khứ đơn và quá khứ tiếp diễn | Kể chuyện đã xảy ra và việc đang dở lúc đó
 S: I was having dinner when the lights went out. = Mình đang ăn tối thì mất điện.
 R: Việc đã xong | S + V2/ed | Xảy ra và kết thúc trong quá khứ, có thời điểm rõ.
-E: We visited Da Lat last summer. = Hè năm ngoái nhà mình đi Đà Lạt.
+E: We visited Singapore last summer. = Hè năm ngoái nhà mình đi Singapore.
 R: Việc đang diễn ra trong quá khứ | S + was/were + V-ing | Việc đang dở tại một thời điểm, hoặc làm nền cho việc khác chen vào.
 E: At eight last night, I was doing my homework. = Tám giờ tối qua, mình đang làm bài tập.
 E: While she was cooking, the phone rang. = Khi cô ấy đang nấu ăn thì điện thoại reo.
@@ -41,7 +41,7 @@ Q: While my mother was cooking, my father ___ the table. | was setting / sets / 
 F: The sun (shine) ___ when I got up this morning. → was shining | Cảnh nền trong quá khứ dùng tiếp diễn.
 F: Where (you / buy) ___ this lovely bag last week? → did you buy | "Last week" nên hỏi bằng did.
 P: I was having dinner when the lights went out. = Mình đang ăn tối thì mất điện.
-P: We visited Da Lat last summer. = Hè năm ngoái nhà mình đi Đà Lạt.
+P: We visited Singapore last summer. = Hè năm ngoái nhà mình đi Singapore.
 
 == G03 | hourglass-not-done | Hiện tại hoàn thành | Nối quá khứ với hiện tại, không nhầm với quá khứ đơn
 S: I've lost my key. I can't open the door. = Mình làm mất chìa khóa rồi. Mình không mở cửa được.
@@ -65,7 +65,7 @@ F: She started learning English in 2018. → She (learn) ___ English since 2018.
 P: I have lived here for ten years. = Mình sống ở đây được mười năm.
 P: She has visited Japan twice. = Cô ấy đã tới Nhật hai lần.
 
-== G04 | crystal-ball | Nói về tương lai | Chọn will, be going to hay hiện tại tiếp diễn
+== G04 | crystal-ball | Nói về tương lai | Chọn đúng cách nói về việc sắp tới
 S: Look at those clouds! It's going to rain. = Nhìn mây kìa! Trời sắp mưa rồi.
 R: Quyết định ngay lúc nói, dự đoán, lời hứa | S + will + V | Vừa nghĩ ra, hoặc nghĩ rằng sẽ như vậy.
 E: The phone is ringing. I'll answer it. = Điện thoại reo kìa. Để mình nghe.
@@ -126,7 +126,7 @@ F: Ten dollars (be) ___ too much for this pen. → is | Một số tiền coi l�
 F: Bread and butter (be) ___ his usual breakfast. → is | Một món ăn, chia số ít.
 P: Everyone knows the answer. = Ai cũng biết câu trả lời.
 
-== G07 | label | Mạo từ và lượng từ | a, an, the, some, many, much, few, little
+== G07 | label | Mạo từ và lượng từ | Từ đứng trước danh từ: một, cái đó, vài, nhiều, ít
 S: I saw a dog in the park. The dog was wearing a hat! = Mình thấy một con chó trong công viên. Con chó đó đội mũ!
 R: Nhắc lần đầu, nhắc lại | a/an + N lần đầu, the + N đã biết | An đứng trước âm nguyên âm: an hour, an umbrella. Nhưng a university vì đọc bằng âm y.
 E: She is an honest girl. = Bạn ấy là người thật thà.
@@ -146,7 +146,7 @@ F: Only ___ (a few / a little) students passed the difficult test. → a few | "
 F: The news (be) ___ very surprising. → is / was | "News" là số ít.
 P: She is an honest girl. = Bạn ấy là người thật thà.
 
-== G08 | round-pushpin | Giới từ thời gian, nơi chốn và cụm cố định | in, on, at và các cụm hay gặp trong đề
+== G08 | round-pushpin | Giới từ thời gian, nơi chốn và cụm cố định | Từ chỉ thời gian, nơi chốn và các cụm hay gặp trong đề
 S: The party is on Saturday at seven in the evening. = Bữa tiệc vào thứ Bảy, lúc bảy giờ tối.
 R: Từ rộng tới hẹp | in + năm, tháng, mùa. on + ngày, thứ. at + giờ | In rộng nhất, on ở giữa, at chính xác nhất. Nơi chốn cũng vậy: in Hanoi, on the wall, at the bus stop.
 E: I was born in May, on a Monday, at noon. = Mình sinh vào tháng Năm, thứ Hai, lúc giữa trưa.
@@ -191,7 +191,7 @@ F: My house is bigger than hers. → Her house isn't as ___ mine. → big as | �
 P: The more you practice, the better you speak. = Càng luyện nhiều, bạn nói càng tốt.
 P: Today isn't as hot as yesterday. = Hôm nay không nóng bằng hôm qua.
 
-== G10 | vertical-traffic-light | Động từ khuyết thiếu | can, must, should, may và must have V3
+== G10 | vertical-traffic-light | Động từ khuyết thiếu | Nói có thể, phải, nên, chắc là
 S: You don't have to pay. It's free! But you mustn't touch the paintings. = Bạn không cần trả tiền, miễn phí mà! Nhưng không được chạm vào tranh.
 R: Dạng chung | modal + V nguyên mẫu | Không thêm s, không thêm to. Riêng have to và ought to có to.
 E: You should drink more water. = Bạn nên uống nhiều nước hơn.

@@ -31,6 +31,25 @@ h = lambda k: hashlib.sha1(k.encode()).hexdigest()[:16]
 norm = lambda t: re.sub(r"[^a-z0-9' ]+", " ", t.lower().replace("’", "'")).split()
 NUM = dict(zip("0 1 2 3 4 5 6 7 8 9 10 12 15 20 24 90 100".split(), "zero one two three four five six seven eight nine ten twelve fifteen twenty twentyfour ninety hundred".split()))
 
+def dig(t):
+    """Same text with every spoken number as digits: "three oh five" and "305", "nine hundred dollars" and "$900"."""
+    ONE = {w: i for i, w in enumerate("zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split())} | {"oh": 0}; TEN = {w: 20 + 10 * i for i, w in enumerate("twenty thirty forty fifty sixty seventy eighty ninety".split())}
+    t = re.sub(r"([$£])\s*([\d,.]*\d)", lambda m: m[2] + (" dollars" if m[1] == "$" else " pounds"), t.lower().replace("’", "'")); t = re.sub(r"(?<=\d)[ ]*[,.:-][ ]*(?=\d)", "", t); out, w, i = [], norm(t.replace("-", " ")), 0
+    while i < len(w):
+        q = w[i]
+        if q in TEN or q in ONE or q == "double" and i + 1 < len(w) and w[i + 1] in ONE:
+            if q == "double": out.append(str(ONE[w[i + 1]]) * 2); i += 2; continue
+            v = TEN.get(q, ONE.get(q)); i += 1
+            if q in TEN and i < len(w) and 0 < ONE.get(w[i], 0) < 10: v += ONE[w[i]]; i += 1
+            if i < len(w) and w[i] == "hundred":
+                v *= 100; i += 1
+                if i + 1 < len(w) and w[i] == "and" and (w[i + 1] in TEN or w[i + 1] in ONE):
+                    i += 1; v += TEN.get(w[i], ONE.get(w[i])); i += 1
+                    if v % 100 >= 20 and i < len(w) and 0 < ONE.get(w[i], 0) < 10: v += ONE[w[i]]; i += 1
+            out.append(str(v)); continue
+        out.append(q); i += 1
+    return re.sub(r"[^a-z0-9]", "", "".join(out))
+
 FIXING = len(sys.argv) > 1 and sys.argv[1] == "fix"
 
 def make(models, cache, part, kinds):
@@ -211,6 +230,7 @@ def make(models, cache, part, kinds):
                     V[who] = (vo, sp0, pi0); x = en_make(txt, who, lv.get(first[k], 0), f); seg, _ = wm.transcribe(f16(np.concatenate([pad, x, pad])), language="en", beam_size=3, word_timestamps=True, condition_on_previous_text=False, initial_prompt=names); ws = [w for q in seg for w in q.words]; got = [NUM.get(q, q) for w in ws for q in norm(w.word)]
                     if ROOT.endswith(("adults", "school", "cert")): got = norm(full(" ".join(got)))
                     d = 0 if "".join(ref) == "".join(got) or got[:len(ref)] == ref and len(got) == len(ref) + 1 else distance(ref, got); ws = ws[:len(ref)] if d == 0 and len(got) == len(ref) + 1 else ws
+                    if d and dig(t) == dig(" ".join(w.word for w in ws)): d = 0
                     if best is None or d < best[0]: best = (d, x, ws, V[who])
                     if d == 0: break
                 V[who] = best[3]; y, tm, _, m, got = en(t, who, lv.get(first[k], 0), best[1], best[2]); V[who] = keep

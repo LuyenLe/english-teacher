@@ -145,7 +145,7 @@ for f in ("core", "scene", "motion", "activities", "voice"): shutil.copy(f"{LEAR
 for f in os.listdir(APP + "/js"): (f in ("speak.js", {"kids": "home.js", "adults": "home2.js"}[MODE]) or MODE == "adults") and f != {"kids": "home2.js", "adults": "home.js"}[MODE] and shutil.copy(f"{APP}/js/{f}", D + "/js/")
 for f in ("fonts", "scene", "app", "voice"): shutil.copy(f"{LEARN}/css/{f}.css", D + "/css/")
 for f in os.listdir(APP + "/css"): shutil.copy(f"{APP}/css/{f}", D + "/css/")
-shutil.copytree(LEARN + "/fonts", D + "/fonts"); [shutil.copy(f"{LEARN}/img/{n}.webp", D + "/img/") for n in ("backhand-index-pointing-up", "blossom", "deciduous-tree", "evergreen-tree")]  # drawn before the picture pack arrives
+shutil.copytree(LEARN + "/fonts", D + "/fonts"); [shutil.copy(f"{LEARN}/img/{n}.webp", D + "/img/") for n in ("backhand-index-pointing-up", "blossom", "deciduous-tree", "evergreen-tree") + (("hot-beverage", "croissant", "potted-plant") if MODE == "adults" else ())]  # drawn before the picture pack arrives
 for f in ("course", "lessons", "pics", "audio", "clips"): os.path.exists(f"{OUT}/data/{f}.json") and shutil.copy(f"{OUT}/data/{f}.json", D + "/data/")
 os.symlink(OUT + "/audio", D + "/audio")
 if os.path.exists(f"{APP}/{MODE}.html"): shutil.copy(f"{APP}/{MODE}.html", D + "/index.html")

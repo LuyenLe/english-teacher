@@ -1,6 +1,6 @@
 #S 1 | IELTS Nghe | Bốn phần, 40 câu, khoảng 30 phút
 == I01 | telephone-receiver | Phần 1: Điền phiếu thông tin | Tên, số, địa chỉ và bẫy sửa lại
-S: My number is oh seven seven, no, sorry, oh seven eight. = Số của mình là không bảy bảy, à không, xin lỗi, không bảy tám.
+S: The course starts in May. No, sorry, in June. = Khóa học bắt đầu tháng Năm. À, xin lỗi, tháng Sáu.
 R: Phần này có gì | hội thoại đời thường giữa hai người, thường là điền phiếu | Nghe một lần duy nhất.
 R: Trước khi nghe | đoán loại từ cần điền: tên, số, ngày, giá, đồ vật | Ghi N cho danh từ, số cho con số ngay cạnh ô trống.
 R: Giới hạn số từ | ONE WORD AND/OR A NUMBER nghĩa là nhiều nhất một từ và một số | Viết quá số từ là mất điểm.

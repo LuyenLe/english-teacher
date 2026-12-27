@@ -83,7 +83,7 @@ ctx: Bạn gọi đăng ký một lớp học. Mia ghi thông tin của bạn.
 w: Can you spell that? = Bạn đánh vần giúp được không? ; One moment, please. = Chờ một chút ạ. ; Could you say that again? = Bạn nói lại được không? ; Let me read that back. = Để tôi đọc lại nhé. ; You're all set. = Xong xuôi cả rồi.
 dlg: mia
 mia: Can I have your name, please? = Cho tôi xin tên của bạn.
-me: It's An Tran. = Tên tôi là An Trần.
+me: My name is Linh Tran. = Tên tôi là Linh Trần.
 mia: Can you spell your last name? = Bạn đánh vần họ được không?
 me: Sure. It's T, R, A, N. = Được ạ. T, R, A, N.
 mia: Great. And your phone number? = Tốt rồi. Còn số điện thoại?

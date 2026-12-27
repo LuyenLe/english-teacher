@@ -91,7 +91,7 @@ F: "I have finished," she said. → She said she ___ finished. → had | "Have" 
 P: She asked me where I lived. = Cô ấy hỏi mình sống ở đâu.
 P: The teacher told us not to talk. = Cô giáo bảo bọn mình không nói chuyện.
 
-== G17 | link | Mệnh đề quan hệ | who, which, that, whose, where
+== G17 | link | Mệnh đề quan hệ | Gộp hai câu để tả người, vật, nơi chốn
 S: The girl who sits next to me is from Hue. = Bạn nữ ngồi cạnh mình quê ở Huế.
 R: Chọn đại từ | người: who, whom, that. vật: which, that. sở hữu: whose. nơi: where. lúc: when |
 E: This is the book that I told you about. = Đây là cuốn sách mình kể với bạn.
@@ -112,7 +112,7 @@ F: 2010 was the year ___ I was born. → when / in which / that | Chỉ thời g
 P: The girl who sits next to me is from Hue. = Bạn nữ ngồi cạnh mình quê ở Huế.
 P: I met a boy whose father is a pilot. = Mình gặp một bạn có bố là phi công.
 
-== G18 | scissors | Rút gọn mệnh đề quan hệ | V-ing, V3 và to V thay cho cả mệnh đề
+== G18 | scissors | Rút gọn mệnh đề quan hệ | Viết gọn mệnh đề quan hệ cho đúng
 S: The boy playing the guitar is my cousin. = Cậu bé đang chơi đàn ghi ta là em họ mình.
 R: Chủ động | N + V-ing | who plays, who is playing đều thành playing.
 E: The woman standing by the door is our new teacher. = Người phụ nữ đứng cạnh cửa là cô giáo mới.
@@ -133,7 +133,7 @@ F: The man who is talking to Lan is a doctor. → The man ___ to Lan is a doctor
 F: The car which was parked outside is mine. → The car ___ outside is mine. → parked | Rút gọn bị động.
 P: The boy playing the guitar is my cousin. = Cậu bé đang chơi đàn ghi ta là em họ mình.
 
-== G19 | bridge-at-night | Từ nối | because, although, despite, so that, however
+== G19 | bridge-at-night | Từ nối | Nêu lý do, đối lập và mục đích
 S: Although it was raining, we went out. Despite the rain, we had fun. = Dù trời mưa, bọn mình vẫn đi chơi. Bất chấp mưa, bọn mình vẫn vui.
 R: Đi với mệnh đề | because, although, while, so that + S + V |
 E: She stayed home because she was ill. = Cô ấy ở nhà vì bị ốm.
