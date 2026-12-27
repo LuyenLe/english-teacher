@@ -2,6 +2,15 @@
 
 Hiệu lực: đến 07:00 ngày 25/12/2026 (giờ Việt Nam). Cập nhật mỗi giờ. Mục mới nhất nằm trên cùng.
 
+## Mốc 24 – 27/12/2026, 08:30 (giờ Việt Nam)
+
+- **Đã xong, đều là bản riêng cho CEO:** chữ cái và đọc viết (96 bài, thêm chấm nói); Đoàn Tàu Nói cho tiểu học (40 bài); Nghe Nói Mỗi Ngày cho người lớn (30 bài); Ngữ Pháp và Luyện Đề cho trung học (33 bài, 2 đề); Luyện Thi TOEIC và IELTS (28 bài, 2 đề rút gọn).
+- **Chấm nói:** có ở cả năm app. Báo đúng hay chưa, chỉ ra từ bị sót, điểm theo phần trăm số từ nghe ra. Quyết định ở `docs/decisions/DR-007-JUDGED-SPEAKING-AND-EXAM-COURSES.md`.
+- **Âm thanh:** giọng máy, đã qua vòng máy nghe lại. Chưa có người nghe duyệt.
+- **Kiểm tra:** người học tự động đi hết 96 bài chữ cái, hết các bài và đề của ba app mới trên cỡ điện thoại; thử cố ý trả lời sai; thử chấm nói bằng bộ nghe giả lập; vài bài chạy ở tốc độ thật với tiếng thật.
+- **Chưa kiểm tra:** giọng người Việt thật với micro, Safari và điện thoại thật, giáo viên đọc lại nội dung, người học thật. 
+- **Trạng thái nội dung:** vẫn là NHÁP. Không merge, không phát hành production.
+
 ## Mốc 23 – 26/12/2026, 22:15 (giờ Việt Nam)
 
 - **Đã xong:** app học 96 bài có đủ hình, phim, truyện, tiếng nháp; bản riêng cho CEO đã tạo và mọi tệp khớp với repo.

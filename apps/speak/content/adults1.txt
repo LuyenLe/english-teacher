@@ -101,7 +101,7 @@ link: Could you say that again? ~ Couldja say that again? ~ Cụm {could you} d�
 1 Mở lời: Sorry. = Xin lỗi. [] ; Excuse me. = Xin lỗi bạn. []
 2 Nhờ gì: spell that = đánh vần từ đó [] ; say that again = nói lại câu đó [] ; speak more slowly = nói chậm hơn [] ; write that down = viết điều đó ra []
 p: {1} Could you {2}? = {1} Bạn có thể {2} không?
-free: Can I have your name and phone number? = Cho tôi xin tên và số điện thoại. | My name is... / spell / My number is... | My name is Linh Pham. That's P, H, A, M. My number is five five five, zero one nine nine. = Tên tôi là Linh Phạm. Là P, H, A, M. Số của tôi là năm năm năm, không một chín chín.
+free: Can I have your name and phone number? = Cho tôi xin tên và số điện thoại. | My name is... / spell / My number is... | My name is Anna Pham. That's P, H, A, M. My number is five five five, zero one nine nine. = Tên tôi là Anna Phạm. Là P, H, A, M. Số của tôi là năm năm năm, không một chín chín.
 free: What do you say when you don't understand? = Bạn nói gì khi chưa hiểu? | Sorry... / Could you... | Sorry, I didn't catch that. Could you speak more slowly, please? = Xin lỗi, tôi chưa nghe kịp. Bạn nói chậm hơn được không?
 
 == 05 | street | alarm-clock | Mấy giờ, ngày nào | Hỏi giờ mở cửa và hẹn giờ
@@ -193,7 +193,7 @@ me: Yes. Do you have this jacket in blue? = Có. Áo khoác này có màu xanh k
 mia: Let me check. What size are you? = Để tôi xem. Bạn mặc cỡ nào?
 me: I'm usually a medium. = Tôi thường mặc cỡ vừa.
 mia: Here's a medium in blue. The fitting room is over there. = Đây, cỡ vừa màu xanh. Phòng thử ở đằng kia.
-me: Hmm, it's a little tight. Do you have a large? = Hơi chật một chút. Có cỡ lớn không ạ?
+me: It's a little tight. Do you have a large? = Hơi chật một chút. Có cỡ lớn không ạ?
 mia: Of course. How is this one? = Có chứ. Cái này thế nào ạ?
 me: It fits really well. I'll take it. = Vừa lắm. Tôi lấy cái này.
 gist: Cuối cùng khách làm gì? | Mua áo cỡ lớn | Không mua gì | Đổi sang quần
@@ -229,7 +229,7 @@ gap: The [left|lift|last] side doesn't work.
 gap: I [bought|brought|borrowed] them last week.
 gap: Would you like a [refund|reason|return] or an exchange?
 link: What's wrong with them? ~ What's wrong with 'em? ~ Từ {them} đứng cuối thường mất âm đầu, nghe như ['em].
-link: I'd like to return this. ~ I'd like ta return this. ~ Từ {to} đọc rất nhẹ, gần như [ta].
+link: I'd like to return this. ~ I'd like ta return this. ~ Từ nhỏ trước {return} đọc rất nhẹ [ta].
 1 Làm gì: return = trả [] ; exchange = đổi []
 2 Món gì: this phone = chiếc điện thoại này [] ; this bag = chiếc túi này [] ; this lamp = cái đèn này []
 3 Vì sao: it's broken = nó bị hỏng [] ; it's too big = nó to quá []

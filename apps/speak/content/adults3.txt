@@ -70,7 +70,7 @@ gap: Can you send the file to the [client|climate|clinic] by noon?
 gap: The price [list|least|lift], not the contract.
 gap: And [copy|coffee|call] me on the email.
 link: I didn't catch that. ~ I didn't catch that. ~ Từ {didn't} bỏ âm t cuối, nghe như [di-dn].
-link: So you want me to send it? ~ So ya want me ta send it? ~ Hai từ {you} và {to} đều đọc rất nhẹ.
+link: So you want me to send it? ~ So ya want me ta send it? ~ Hai từ nhỏ trong câu này đọc rất nhẹ [ya, ta].
 1 Mở lời: Just to be clear, = Cho rõ nhé, [] ; Let me check, = Để tôi xác nhận, []
 2 Việc gì: call the client = gọi cho khách [] ; finish the report = làm xong báo cáo [] ; book the tickets = đặt vé []
 3 Khi nào: today = hôm nay [] ; by Friday = trước thứ sáu []
@@ -255,7 +255,7 @@ ask: Năm sau An làm gì? | Đi thăm bạn ở Canada | Học đại học | M
 gap: You sound so [confident|continent|competent] now.
 gap: I used to be [shy|sure|sheep] about speaking.
 gap: Even when I [made|met|mailed] mistakes.
-link: I used to be shy. ~ I useta be shy. ~ Cụm {used to} dính lại, nghe như [yoosta].
+link: I used to be shy. ~ I useta be shy. ~ Hai từ sau chữ I dính lại làm một [yoosta].
 link: I'm going to visit my friend. ~ I'm gonna visit my friend. ~ Cụm {going to} nói nhanh thành {gonna}.
 1 Trước đây: be shy = ngại ngùng [] ; work at night = làm ca đêm [] ; live alone = sống một mình []
 2 Bây giờ: I talk to everyone = tôi nói chuyện với mọi người [] ; I feel much better = tôi thấy khỏe hơn nhiều [] ; I have more free time = tôi có nhiều thời gian rảnh hơn []

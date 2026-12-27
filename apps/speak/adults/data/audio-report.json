@@ -1,30 +1,4 @@
 {
  "status": "machine voice, not approved",
- "failed": {
-  "s::It's five five five, zero one four two.": " It's  555 -0142.",
-  "s:lan~:It's Linh Tran.": " Oh,  it's  Lynn  Tran.",
-  "s:minh:It's Linh Tran.": " It's  Lindtran.",
-  "s:lan:It's five five five, zero one four two.": " It's  555 -0142.  to.  you  .",
-  "s:minh:It's five five five, zero one four two.": " It's  555 -0142.",
-  "s:mia:Let me read that back. Five five five, zero one four two?": " Let  me  read  that  back  555 -0142.",
-  "s:mia~:Let me read that back. Five five five, zero one four two?": " Let  me  read  that  back  555 -0142.",
-  "s::My name is Linh Pham. That's P, H, A, M. My number is five five five, zero one nine nine.": " My  name  is  Lynn  Pham.  That's  P -H -A -M.  My  number  is  555 -0199.",
-  "s:lan~:Hmm, it's a little tight. Do you have a large?": " And  hem,  it's  a  little  tight.  Do  you  have  a  large?",
-  "s:minh~:To Seattle. Here's my passport.": " To  see  Adel,  here's  my  passport.",
-  "v:Cụm {glass of} nối liền. Âm t trong {water} đọc nhẹ như d.": "quá ngắn, không nghe lại / nói liền tâm thê chào / đọc thè dư ti",
-  "s:lan:Hi, this is room three oh five. There's a problem with my room.": " Hi,  this  is  room  305.  There's  a  problem  with  my  room",
-  "s:lan~:Hi, this is room three oh five. There's a problem with my room.": " Hi,  this  is  room  305.  There's  a  problem  with  my  room",
-  "s:minh:Hi, this is room three oh five. There's a problem with my room.": " Hi,  this  is  room  305.  There's  a  problem  with  my  room.",
-  "s:minh~:Hi, this is room three oh five. There's a problem with my room.": " Hi,  this  is  room  305.  There's  a  problem  with  my  room",
-  "s::It's twelve hundred a month.": " It's  1 ,200  a  month.",
-  "s:tom:It's twelve hundred a month.": " It's  1 ,200  a  month.",
-  "s:tom~:It's twelve hundred a month.": " It's  1 ,200  a  month.",
-  "s:lan~:Hi. I'd like to make an appointment for a cleaning.": " As  high,  I'd  like  to  make  an  appointment  for  a  cleaning.",
-  "s:mia:Let me see. We have four thirty.": " Let  me  see,  we  have  430.",
-  "s:lan:Four thirty is perfect.": " 430  is  perfect.",
-  "s:lan~:Four thirty is perfect.": " I'm  4 .30  is  perfect.",
-  "s::Hanoi is older than Da Nang, but Da Nang is quieter and closer to the sea.": " Hanoi  is  older  than  Donang,  but  Donang  is  quieter  and  closer  to  the  sea.",
-  "v:Cụm {used to} dính lại.": "thiếu tiếng Anh used to",
-  "s::used to": " Use  two."
- }
+ "failed": {}
 }

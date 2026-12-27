@@ -58,13 +58,13 @@ dlg: emma
 me: Hi. I have a reservation for two nights. = Chào chị. Tôi có đặt phòng hai đêm.
 emma: Welcome! What name is it under? = Chào mừng bạn! Đặt tên gì ạ?
 me: It's under Tran. T, R, A, N. = Tên Trần ạ. T, R, A, N.
-emma: Yes, here you are. You're in room three oh five. = Vâng, có đây ạ. Phòng của bạn là ba không năm.
+emma: Yes, here you are. Your room is on the third floor. = Vâng, có đây ạ. Phòng của bạn ở tầng ba.
 me: Great. Is breakfast included? = Tốt quá. Có gồm bữa sáng không ạ?
 emma: It is. Breakfast is from seven to ten, on the first floor. = Có ạ. Bữa sáng từ bảy tới mười giờ, ở tầng một.
 me: And what's the Wi-Fi password? = Còn mật khẩu mạng là gì ạ?
 emma: It's on your key card. Enjoy your stay! = Có ghi trên thẻ phòng. Chúc bạn ở vui vẻ!
 gist: Khách đang làm gì? | Nhận phòng | Trả phòng | Đặt bàn ăn tối
-ask: Phòng số mấy? | 305 | 315 | 350
+ask: Phòng ở tầng mấy? | Tầng ba | Tầng một | Tầng mười
 ask: Mật khẩu mạng ở đâu? | Trên thẻ phòng | Trên tường | Hỏi ở phòng ăn
 gap: I have a reservation for two [nights|lights|knives].
 gap: Is breakfast [included|excluded|in clothes]?
@@ -96,7 +96,7 @@ gap: It comes with [rice|rise|ice].
 gap: I'll have the [salmon|salad|sandwich], and a glass of water.
 gap: Anything to [start|stop|store]?
 link: What do you recommend? ~ Whaddaya recommend? ~ Cụm {What do you} dính lại thành một cụm ngắn.
-link: a glass of water ~ a glass of water ~ Cụm {glass of} nối liền. Âm t trong {water} đọc nhẹ như d.
+link: a glass of water ~ a glass of water ~ Ba từ đầu nối liền nhau. Trong {water}, phụ âm ở giữa đọc rất nhẹ, gần giống chữ d.
 1 Món chính: the salmon = cá hồi [] ; the chicken soup = súp gà [] ; the beef noodles = mì bò []
 2 Thêm bớt: with no onions = không hành [] ; with extra vegetables = thêm rau [] ; and a glass of water = và một ly nước []
 p: I'll have {1} {2}, please. = Cho tôi {1} {2}.
@@ -217,7 +217,7 @@ me: Hi. I'd like to make an appointment for a cleaning. = Chào chị. Tôi mu�
 mia: Sure. Does Friday at two work for you? = Vâng. Thứ sáu lúc hai giờ được không ạ?
 me: I'm sorry, I have a meeting then. Do you have anything later? = Xin lỗi, lúc đó tôi có họp. Có giờ nào trễ hơn không?
 mia: Let me see. We have four thirty. = Để tôi xem. Còn bốn giờ rưỡi.
-me: Four thirty is perfect. = Bốn giờ rưỡi là hợp nhất.
+me: That time is perfect for me. = Giờ đó hợp với tôi lắm.
 mia: Great. Please come ten minutes early. = Tốt quá. Bạn tới sớm mười phút nhé.
 me: Will do. Thank you. = Vâng. Cảm ơn chị.
 gist: An gọi để làm gì? | Đặt lịch làm sạch răng | Hủy lịch hẹn | Hỏi giá
