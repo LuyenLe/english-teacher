@@ -312,14 +312,15 @@ def settle(T, a):
         o.append(round(max(t, o[-1] + .02 if o else 0), 2))
     return o
 
-def pack(cache, cache2=None):
-    """One mp3 per lesson; data/audio.json gives [start, length, word times] of every clip."""
+def pack(cache, cache2=None, own=None):
+    """One mp3 per lesson; data/audio.json gives [start, length, word times] of every clip. own: cache of guide.py, whose voice then reads every guide line, at its own pace and as loud as the English."""
+    from loud import lufs
     from phon import G
     clips = json.load(open(ROOT + "/data/clips.json")); common = set(clips["common"]); bad = {}; tot = 0; IX = {}
     two = set([x["id"] for x in json.load(open(ROOT + "/data/course.json"))["les"]][1::2]) if cache2 else set()  # every other lesson has the second guide voice (voice2.py)
     if two: clips["common2"] = [k for k in clips["common"] if k[0] == "v"]
     def load(k, alt=0):
-        f = f"{cache2 if alt else cache}/{h(k)}"
+        f = f"{own if own and k[0] == 'v' else cache2 if alt else cache}/{h(k)}"
         if not os.path.exists(f + ".json"): return None, None
         m = json.load(open(f + ".json")); return np.load(f + ".npy", allow_pickle=k[0] == "v"), m
     slow = CHILD; SAY = json.load(open(ROOT + "/data/say.json")); V = {}
@@ -329,10 +330,10 @@ def pack(cache, cache2=None):
         if a is None or not m["ok"]: return
         T = [q for q in pieces(SAY.get(k[2:], k[2:])) if q.startswith("{") or re.search(r"\w", q)]; o = []; assert len(T) == len(a) - 1, k
         for i, (q, t) in enumerate(zip(a[:-1], T)):
-            if i and (re.match(r"\s*[.!?]", t) or re.search(r"[.!?]\s*$", T[i - 1]) and not T[i - 1].rstrip().endswith("...")): o.append(None)
-            o.append(q if isinstance(q, str) else slower(q, GUIDE2 if alt else GUIDE))
+            if slow and i and (re.match(r"\s*[.!?]", t) or re.search(r"[.!?]\s*$", T[i - 1]) and not T[i - 1].rstrip().endswith("...")): o.append(None)
+            o.append(q if isinstance(q, str) else q if own else slower(q, GUIDE2 if alt else GUIDE))
         V[k, alt] = o
-    if slow:
+    if slow or own:
         from concurrent.futures import ThreadPoolExecutor
         with ThreadPoolExecutor(4) as E: list(E.map(guide, sorted({k for v in clips.values() for k in v if k[0] == "v"}))); list(E.map(lambda k: guide(k, 1), sorted({k for c, v in clips.items() if c in two or c == "common2" for k in v if k[0] == "v"})))
         print("câu hướng dẫn", len(V), "giọng thứ hai", sum(a for _, a in V), "phải dùng giọng đầu:", [k for c, v in clips.items() if c in two or c == "common2" for k in v if k[0] == "v" and (k, 1) not in V][:20])
@@ -353,7 +354,7 @@ def pack(cache, cache2=None):
             return (np.concatenate(o), {"ok": True, "tm": tm}) if tm else (None, m)
         if a is None or not m["ok"]: return None, m
         if k[0] != "v": return a.astype(np.float32), m
-        o = []
+        o, vi, en = [], [], []
         for q in V.get((k, alt), a[:-1]):
             if q is None: o.append(np.zeros(int(SR * PAUSE) - (3600 if o and len(o) > 1 and len(o[-1]) == 3600 else 0), np.float32)); continue
             if isinstance(q, str):
@@ -362,8 +363,11 @@ def pack(cache, cache2=None):
                 elif (len(q) <= 2 or q in ("oo", "ing")) and lo in G: c = ["p:" + " ".join(z.rstrip("012") for z in G[lo][0][0])] + c
                 y = next((flat(z)[0] for z in c if z[0] in "pn" and z in common or os.path.exists(f"{cache}/{h(z)}.json")), None)
                 if y is None: return None, {"k": k, "heard": "thiếu tiếng Anh " + q}
-                o += [np.zeros(2600, np.float32), y, np.zeros(3600, np.float32)]
-            else: o.append(q)
+                en.append(y); o += [np.zeros(2600, np.float32), y, np.zeros(3600, np.float32)]
+            else: vi.append(len(o)); o.append(q)
+        if own and vi:  # one gain for the whole line: no step from piece to piece, and level with the English in it (or with English in general)
+            u = 10 ** (((np.mean([lufs(y) for y in en]) if en else -22.1) - lufs(np.concatenate([o[i] for i in vi]))) / 20)
+            for i in vi: y = o[i] * u; o[i] = np.where(np.abs(y) > .8, np.sign(y) * (.8 + .15 * np.tanh((np.abs(y) - .8) / .15)), y).astype(np.float32)
         return np.concatenate(o), m
     os.makedirs(ROOT + "/audio", exist_ok=True)
     for c, ks in clips.items():
@@ -383,4 +387,4 @@ def pack(cache, cache2=None):
     print("gói", len(clips), f"{tot / 1e6:.1f} MB", "không dùng được", len(bad))
 
 if __name__ == "__main__":
-    pack(*sys.argv[2:4]) if sys.argv[1] == "pack" else make(sys.argv[2], sys.argv[3], sys.argv[4], sys.argv[5] if len(sys.argv) > 5 else "pnwxsv")
+    pack(sys.argv[2], *[a for a in sys.argv[3:] if a[:4] != "own="][:1], **{"own": a[4:] for a in sys.argv[3:] if a[:4] == "own="}) if sys.argv[1] == "pack" else make(sys.argv[2], sys.argv[3], sys.argv[4], sys.argv[5] if len(sys.argv) > 5 else "pnwxsv")
