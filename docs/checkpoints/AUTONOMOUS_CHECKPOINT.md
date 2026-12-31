@@ -13,7 +13,7 @@ Hiệu lực: đến 07:00 ngày 25/12/2026 (giờ Việt Nam). Cập nhật m�
 - **Nguồn và giấy phép:** giọng trẻ em làm bằng Qwen3-TTS (Apache 2.0) từ giọng do máy tạo theo mô tả, không lấy từ trẻ thật nào. Tiếng nhạc cụ: FluidR3 GM (MIT) qua FluidSynth. Giai điệu viết riêng cho app. Tất cả là bản nháp, cần người nghe duyệt.
 - **Đã kiểm tra:** máy nghe lại từng câu, mọi câu khớp từ 0,85 trở lên. Nhạc chào phát liên tục ở cỡ điện thoại và máy tính. Tua, lùi, nghe lại, dừng trong phim. Người học tự động đi hết bài của năm app (96, 40, 30, 33, 28 bài và 4 đề), không lỗi trang. Mở menu ở cả năm app trên bản trang chạy tại chỗ.
 - **Chưa kiểm tra:** người bản ngữ và trẻ em nghe thử giọng mới, micro thật, điện thoại thật, Firefox.
-- **Trạng thái nội dung:** vẫn là NHÁP. Không merge, không phát hành production. Trang dùng thử chỉ cập nhật khi CEO cho phép.
+- **Trạng thái nội dung:** vẫn là NHÁP. Không merge, không phát hành production. **Trang dùng thử:** CEO cho phép đẩy bản này lên ngày 31/12/2026. Lần sau vẫn cần CEO cho phép.
 
 ## Mốc 27 – 27/12/2026 (giờ Việt Nam)
 
