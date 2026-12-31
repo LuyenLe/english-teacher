@@ -3,7 +3,7 @@ import re, os
 import course
 R = course.ROOT; _, L = course.load(); pics = {f[:-5] for f in os.listdir(R + "/img")}; rd = lambda f: open(R + "/js/" + f, encoding="utf-8").read()
 rigs = set(re.findall(r'^  "?([\w-]+)"?: *\{ (?:fur|skin)', rd("scene.js") + rd("cast.js"), re.M)); W = dict(re.findall(r'(\w+): "([\w-]+)"', re.search(r"const WHO = \{(.*?)\};", rd("scene.js"))[1]))
-AN = "happy sad shock mad sleep hop pop shake spin dance fly wave bare sit stand lie back climb over point reach yes no".split(); FX = {a or b for a, b in re.findall(r"^  (\w+): \(\)|, (\w+): \(\) =>", rd("core.js"), re.M)}; bad = 0
+AN = "happy sad shock mad sleep hop pop shake spin dance fly wave bare sit stand lie back climb slide over point reach yes no".split(); FX = {a or b for a, b in re.findall(r"^  (\w+): \(\)|, (\w+): \(\) =>", rd("core.js"), re.M)}; bad = 0
 def say(*a):
     global bad
     bad += 1; print(*a)

@@ -25,7 +25,7 @@ evergreen-tree!shake ~rattle :: rex: No, it isn't. It is too big! = Không phả
 pat!shock ~stomp :: pat: Is it a dinosaur? = Có phải khủng long không?
 evergreen-tree!shake rex!shock ~roar :: rex: Help! Yes, it is! = Cứu với! Đúng rồi!
 -evergreen-tree kite@68!pop pat?kite ~pop :: pat: No, it isn't! It's a kite! = Không phải! Đó là con diều!
-kite@68>60,25!fly rex!dance pat!dance ~cheer :: rex: Oh! It is a kite tail! = Ồ! Hóa ra là đuôi diều!
+kite@68>60,20!fly kite/pat rex!dance pat!dance ~cheer :: rex: Oh! It is a kite tail! = Ồ! Hóa ra là đuôi diều!
 
 == 17 | pond | person-swimming | Bạn biết bơi không? | Hỏi và trả lời với can
 w: swim = bơi #person-swimming ; fly = bay #bird ; climb = trèo #ladder ; a fish = con cá #fish ; a monkey = con khỉ #monkey ; a penguin = chim cánh cụt #penguin
@@ -391,10 +391,10 @@ me: No, it's going to be sunny. = Không, trời sẽ nắng.
 qa: What is Dad going to do? = Bố sẽ làm gì? [c:dad v:cook o:birthday-cake b:kitchen] > He's going to make a cake. | He going make a cake. | He's going to swim.
 qa: What are you going to do? = Bạn sẽ làm gì? [c:me d:gran v:walk] > I'm going to visit Grandma. | I'm going to Grandma visit. | I visited a cake.
 film: Kế hoạch ngày mai | pat
-room pat@20 kite=pat^1.2 gus@80 pat!hop :: pat: Tomorrow I'm going to fly a kite! = Ngày mai mình sẽ thả diều!
+room pat@20 kite=pat^1.6 gus@80 pat!hop :: pat: Tomorrow I'm going to fly a kite! = Ngày mai mình sẽ thả diều!
 gus!hop :: gus: I'm going to help you! = Mình sẽ giúp bạn!
-hill pat@20 kite=pat^1.2 gus@80 cloud-with-rain@82,18^1.4!pop ~rain :: pat: Oh no! It's going to rain! = Ôi không! Trời sắp mưa rồi!
+hill pat@20 kite=pat^1.6 gus@80 cloud-with-rain@82,18^1.4!pop ~rain :: pat: Oh no! It's going to rain! = Ôi không! Trời sắp mưa rồi!
 pat!sad gus!happy :: gus: Don't be sad. Look at the wind! = Đừng buồn. Nhìn gió kìa!
 wind-face@12,30!pop cloud-with-rain@82,18>125,18 ~whoosh :: gus: Goodbye, rain! = Tạm biệt mưa nhé!
-kite@30,60>50,22!fly pat!happy rainbow@72,22!pop ~magic :: pat: It's flying! = Diều bay rồi!
+kite@30,60>50,17!fly kite/pat pat?kite rainbow@72,22!pop ~magic :: pat: It's flying! = Diều bay rồi!
 pat!dance gus!dance ~cheer :: pat: Tomorrow we're going to do it again! = Ngày mai mình lại chơi nữa nhé!

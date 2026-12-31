@@ -58,11 +58,11 @@ function rig(n) {
 <path class="aL" d="M37 105q-17 9-15 26" fill="none" stroke="${T}" stroke-width="13" stroke-linecap="round"/><circle class="hL" cx="22" cy="131" r="7.500" fill="${limb}"/></g><g class="arR">
 <path class="aR" d="M83 105q17 9 15 26" fill="none" stroke="${T}" stroke-width="13" stroke-linecap="round"/><circle class="hR" cx="98" cy="131" r="7.500" fill="${limb}"/></g></g>
 <g class="head"><g class="bakH">${D.back || ""}</g><g class="earB">${r.ear === "dog" ? "" : ear}</g><path d="M60 16c30 0 44 18 44 41 0 25-19 38-44 38S16 82 16 57c0-23 14-41 44-41z" fill="${F}"/>
-<g clip-path="url(#${k}c)"><g class="mzA">${r.stripe ? `<path d="M60 17v14M49 19l2 11M71 19l-2 11" stroke="${r.stripe}" stroke-width="5" stroke-linecap="round"/>` : ""}${r.patch ? `<ellipse cx="80" cy="51" rx="17" ry="19" fill="${r.patch}"/>` : ""}${D.mark || ""}${r.wide ? `<ellipse cx="60" cy="72" rx="34" ry="19" fill="${L}"/>` : r.snout || r.beak ? "" : `<path d="M60 60c17 0 27 7 27 17 0 11-13 17-27 17s-27-6-27-17c0-10 10-17 27-17z" fill="${L}"/>`}</g></g>
+<g clip-path="url(#${k}c)"><g class="mzA">${r.stripe ? `<path d="M60 17v14M49 19l2 11M71 19l-2 11" stroke="${r.stripe}" stroke-width="5" stroke-linecap="round"/>` : ""}${r.patch ? `<ellipse cx="80" cy="51" rx="17" ry="19" fill="${r.patch}"/>` : ""}${D.mark || ""}${r.wide ? `<ellipse cx="60" cy="72" rx="34" ry="19" fill="${L}"/>` : ""}</g></g>
+<g class="mzS">${r.wide || r.snout || r.beak ? "" : `<path d="M60 60c17 0 27 7 27 17 0 11-13 17-27 17s-27-6-27-17c0-10 10-17 27-17z" fill="${L}"/>`}</g>
 <g class="earF">${r.ear === "dog" ? `<g class="earL"><path d="M26 28C6 30 2 60 10 76q8 8 14-2 4-22 12-38z" fill="${dk}"/></g><g class="earR"><path d="M94 28c20 2 24 32 16 48q-8 8-14-2-4-22-12-38z" fill="${dk}"/></g>` : ""}</g>
-<g class="faceD">${D.face || ""}</g><g${r.ear === "frog" ? "" : ` clip-path="url(#${k}c)"`}><g class="face">${r.beak === 1 ? `<ellipse cx="41" cy="54" rx="20" ry="21" fill="${L}"/><ellipse cx="79" cy="54" rx="20" ry="21" fill="${L}"/>` : ""}<ellipse class="chk chL" cx="29" cy="70" rx="8" ry="5" fill="#ff8c8c" opacity=".45"/><ellipse class="chk chR" cx="91" cy="70" rx="8" ry="5" fill="#ff8c8c" opacity=".45"/>
-${eye(60 - ex, 1)}${eye(60 + ex, -1)}<g class="brow"><path d="M${60 - ex - 8} ${ey - 17}l15 5M${60 + ex + 8} ${ey - 17}l-15 5" stroke="#3a2a30" stroke-width="4" stroke-linecap="round"/></g>${r.specs ? `<g fill="none" stroke="#5b4a3a" stroke-width="3"><circle cx="${60 - ex}" cy="${ey}" r="${er + 4}"/><circle cx="${60 + ex}" cy="${ey}" r="${er + 4}"/><path d="M${60 - ex + er + 4} ${ey}h${2 * (ex - er - 4)}"/></g>` : ""}<g class="tear"><path d="M${60 - ex - 4} ${ey + 14}q-6 9 0 11 6-2 0-11z" fill="#5bc0ff"/></g></g></g>
-<g class="mzB">${r.beak || r.wide || r.snout ? "" : `<ellipse class="bump" cx="60" cy="76" rx="0" ry="12" fill="${L}"/>`}${nose}${r.whisk ? `<path d="M30 72 12 68M30 78l-18 3M90 72l18-4M90 78l18 3" stroke="#fff" stroke-width="2" stroke-linecap="round"/>` : ""}${r.mshift ? `<g transform="translate(${r.mshift})">${mouth}</g>` : mouth}${D.nose || ""}${r.mous ? `<path d="M60 74q-9-6-18 2 9 5 18 0 9 5 18 0-9-8-18-2z" fill="#4d5160"/>` : ""}</g>
+<g clip-path="url(#${k}c)"><g class="faceD">${D.face || ""}</g></g><g${r.ear === "frog" ? "" : ` clip-path="url(#${k}c)"`}><g class="face">${r.specs ? `<path class="brg" d="M${60 - ex + er + 4} ${ey}h${2 * (ex - er - 4)}" stroke="#5b4a3a" stroke-width="3"/>` : ""}${[-1, 1].map(q => { const x = 60 + q * ex, N = q < 0 ? "L" : "R"; return `<g class="sd${N}">${D["f" + N] || ""}${r.beak === 1 ? `<ellipse cx="${x}" cy="54" rx="20" ry="21" fill="${L}"/>` : ""}<ellipse class="chk ch${N}" cx="${60 + q * 31}" cy="70" rx="8" ry="5" fill="#ff8c8c" opacity=".45"/>${eye(x, -q)}<g class="brow"><path d="M${x + q * 8} ${ey - 17}l${-q * 15} 5" stroke="#3a2a30" stroke-width="4" stroke-linecap="round"/></g>${r.specs ? `<circle cx="${x}" cy="${ey}" r="${er + 4}" fill="none" stroke="#5b4a3a" stroke-width="3"/>` : ""}${q < 0 ? `<g class="tear"><path d="M${x - 4} ${ey + 14}q-6 9 0 11 6-2 0-11z" fill="#5bc0ff"/></g>` : ""}</g>`; }).join("")}</g></g>
+<g class="mzB">${r.beak || r.wide || r.snout ? "" : ``}${nose}${r.whisk ? `<path class="wkL" d="M30 72 12 68M30 78l-18 3" stroke="#fff" stroke-width="2" stroke-linecap="round"/><path class="wkR" d="M90 72l18-4M90 78l18 3" stroke="#fff" stroke-width="2" stroke-linecap="round"/>` : ""}${r.mshift ? `<g transform="translate(${r.mshift})">${mouth}</g>` : mouth}${D.nose || ""}${r.mous ? `<path d="M60 74q-9-6-18 2 9 5 18 0 9 5 18 0-9-8-18-2z" fill="#4d5160"/>` : ""}</g>
 ${r.bow ? `<g class="bow"><g transform="translate(88 20) rotate(18)"><path d="M0 0-15-9v18zM0 0l15-9v18z" fill="${r.bow}"/><circle r="4.500" fill="${mix(r.bow, -.2)}"/></g></g>` : ""}
 <g class="hatz">${D.hat || ""}</g><g class="zz" font-family="Baloo 2" font-weight="800" fill="#fff" stroke="#5c6bc0" stroke-width="1.500"><text x="98" y="18" font-size="18">z</text><text x="110" y="2" font-size="24">z</text></g></g></g></svg>`;
 }
@@ -112,10 +112,12 @@ const bgHTML = n => { const b = BG[n] || BG.garden; return `<div class="bg bg-${
 /* ---------- stage ---------- */
 const WHO = { king: "prince", sheep: "ewe", mice: "mouse", bee: "honeybee", hen: "chicken", dino: "t-rex", clock: "alarm-clock", starfish: "star", stone: "rock", bug: "lady-beetle", squirrel: "chipmunk", chick: "hatching-chick", wizard: "man-mage", witch: "woman-mage", hero: "man-superhero" };
 const SCENERY = /tree|house|houses|castle|tent|hut|building|store|school|hospital|slide|fountain|mountain|volcano|^bed$|couch|bridge|barn|cactus|door|window|statue/;
+/* what stands on the ground for good: it never hops, pops or dances (it may shake when something is in it) */
+const FIXED = /tree|mountain|volcano|house|castle|building|store|hospital|barn|^hut$|fountain/;
 const NOFLIP = /arrow|sign|map|button|clock|calendar|letter|name-badge|book|keycap|page|memo|scroll|input|person|man|woman|boy|girl|prince|princess|baby/;
 /** Smooth start and stop: a short ramp, steady pace, a short ramp. */
 const glide = (u, r = .2) => u < r ? u * u / (2 * r * (1 - r)) : u > 1 - r ? 1 - (1 - u) * (1 - u) / (2 * r * (1 - r)) : (u - r / 2) / (1 - r);
-const NEWA = new Set(["sit", "lie", "back", "climb", "over", "point", "reach", "no", "yes"]);
+const NEWA = new Set(["sit", "lie", "back", "climb", "slide", "over", "point", "reach", "no", "yes"]);
 class Scene {
   /** o.cam: a gentle camera that moves toward whoever is speaking (films and stories). */
   constructor(el, o = {}) {
@@ -123,7 +125,7 @@ class Scene {
     this.fit = () => { const r = el.getBoundingClientRect(); if (r.width) { this.U = Math.min(r.width / (this.cam ? 1.07 : 1), r.height * 1.35) / 100; this.W = r.width; this.H = r.height; el.style.setProperty("--u", this.U + "px"); } };
     this.ro = new ResizeObserver(this.fit); this.ro.observe(el); this.fit(); this.cam = o.cam && !calm.matches ? { s: Sp(1, 7, 5.3), x: Sp(50, 7, 5.3), y: Sp(50, 7, 5.3), n: 0 } : null; Motion.scenes.add(this); Motion.go();
   }
-  bg(n, keep) { if (n !== this.cur) { this.B.innerHTML = bgHTML(n); this.cur = n; this.newBg = 1; if (this.cam) this.shoot("wide", 1, 50, 50, 1); } if (!keep) { this.A.innerHTML = ""; this.a = {}; this.hd = {}; this.fore(); this.beats = 0; this.talker = null; } }
+  bg(n, keep) { if (n !== this.cur) { this.B.innerHTML = bgHTML(n); this.cur = n; this.newBg = 1; if (this.cam) this.shoot("wide", 1, 50, 50, 1); } if (!keep) { this.A.innerHTML = ""; this.a = {}; this.hd = {}; this.fore(); this.beats = 0; this.talker = null; this.str = null; } }
   has(id) { return this.a[id]; }
   put(id, o = {}, go) {
     let a = this.a[id];
@@ -131,7 +133,7 @@ class Scene {
       const nm = id.replace(/~\d+$/, ""), kind = id[1] === ":" ? id[0] : RIG[nm] ? "R" : "E", t = id.slice(2), el = document.createElement("div"); el.className = `ac k${kind}`;
       el.innerHTML = `<div class="sc"><div class="fl"><div class="an">${kind === "R" ? rig(nm) : kind === "L" ? buddy(t) : kind === "W" ? `<span class="wsign">${esc(t)}</span>` : /^(rock|star|ice)$/.test(nm) ? `<span class="eyed">${pic(nm)}<i class="peep"><b></b><b></b></i></span>` : pic(nm)}</div></div></div>`;
       a = this.a[id] = { el, kind, name: nm, id, scene: this, x: 50, y: null, s: 1, vx: 0, vy: 0, acc: 0, pxp: this.W / 100 }; el.actor = a; if (kind !== "R") a.prop = new Prop(a); if (RIG[nm]?.big) el.classList.add("tall"); if (RIG[nm]?.z) el.style.setProperty("--z", RIG[nm].z); this.A.append(el); this.set(a, o, 0); el.classList.add("in");
-      if (this.beats > 0 && !go && (kind === "R" || LIVE.test(nm)) && a.y == null) { if (a.x < 34 || a.x > 66) { const X = a.x; this.set(a, { x: X < 50 ? -16 : 116 }, 0); a.enter = this.set(a, { x: X }, 1); } else el.classList.add("spring"); } else if (this.beats > 0) el.classList.add("spring");
+      if (this.beats > 0 && !go && (kind === "R" || LIVE.test(nm)) && a.y == null) { if (a.x < 34 || a.x > 66) { const X = a.x; this.set(a, { x: X < 50 ? -16 : 116 }, 0); a.enter = this.set(a, { x: X }, 1); } else el.classList.add("spring"); } else if (this.beats > 0) el.classList.add(kind === "E" && FIXED.test(nm) ? "rise" : "spring");
       if (kind === "E" && !go && a.x < 46 && LIVE.test(nm) && !PEOPLE.test(nm) && !a.enter) el.classList.add("flip"); return a;
     }
     this.set(a, o, 1); return a;
@@ -140,14 +142,14 @@ class Scene {
   /** Height of a character in % of the stage. */
   tall(a) { const nm = a.name, w = a.kind === "R" ? this.U * (RIG[nm]?.big ? 28 : 23 * (RIG[nm]?.z || 1)) * 1.6 : this.U * 19; return w * a.s / this.H * 100; }
   set(a, o, mv) {
-    const g = a.kind === "R" ? 91 : a.kind === "E" ? 89 : 90; if (o.x != null) a.x = o.x; const oy = a.y; if (o.y !== undefined) a.y = o.y; if (o.s != null) a.s = o.s; if (mv && a.kind === "R" && (o.x != null && Math.abs(o.x - (a.px ?? o.x)) > 5 || o.y !== undefined && o.y !== oy)) a.el.classList.remove("xsit", "xlie", "xback"); if (a.mv?.land) { a.mv = null; a.el.classList.remove("mid", "xclimb"); this.place(a, a.px, 91); } const X = a.x, foot = a.kind === "R" && mv && a.px != null && (oy == null) !== (a.y == null), low = 91 - this.tall(a) / 2, Y = a.y ?? (foot ? low : g), c = a.el.classList;
+    const g = a.kind === "R" ? 91 : a.kind === "E" ? 89 : 90; if (o.x != null) a.x = o.x; const oy = a.y; if (o.y !== undefined) a.y = o.y; if (o.s != null) a.s = o.s; if (mv && a.kind === "R" && (o.x != null && Math.abs(o.x - (a.px ?? o.x)) > 5 || o.y !== undefined && o.y !== oy)) a.el.classList.remove("xsit", "xlie", "xback"); if (a.mv?.land) { a.mv = null; a.el.classList.remove("mid", "xclimb", "xslide"); this.place(a, a.px, 91); } const X = a.x, foot = a.kind === "R" && mv && a.px != null && (oy == null) !== (a.y == null), low = 91 - this.tall(a) / 2, Y = a.y ?? (foot ? low : g), c = a.el.classList;
     if (a.px == null) this.place(a, X, Y); if (foot && oy == null) this.place(a, a.px, low); const px = a.px, py = a.py, d = Math.hypot(X - px, Y - py), drop = mv && a.kind === "E" && !LIVE.test(a.name) && Y - py > 14 && Math.abs(X - px) < 14 && !/leaf|feather|snow|balloon|kite|bubbles|airplane|rocket/.test(a.name);
-    const t = mv && d ? drop ? .95 : clamp(d / (a.kind === "R" ? 23 : 27), .6, 2.8) * (c.contains("xclimb") ? 1.5 : 1) : 0; c.toggle("mid", a.y != null || foot && t > 0); if (oy !== a.y && a.prop) a.prop.roll *= 1; a.el.firstChild.style.transform = `scale(${a.s})`; a.el.style.zIndex = /footprints|blue-circle|hole/.test(a.name) ? 30 : a.y == null && SCENERY.test(a.name) ? 25 : Math.round(a.y == null ? 60 + (a.kind === "R" ? 2 : 0) : a.y < 60 ? 40 + a.y / 10 : a.y);
+    const t = mv && d ? drop ? .95 : clamp(d / (a.kind === "R" ? 23 : 27), .6, 2.8) * (c.contains("xclimb") ? 1.5 : c.contains("xslide") ? .72 : 1) : 0; c.toggle("mid", a.y != null || foot && t > 0); if (oy !== a.y && a.prop) a.prop.roll *= 1; a.el.firstChild.style.transform = `scale(${a.s})`; a.el.style.zIndex = /footprints|blue-circle|hole/.test(a.name) ? 30 : a.y == null && SCENERY.test(a.name) ? 25 : Math.round(a.y == null ? 60 + (a.kind === "R" ? 2 : 0) : a.y < 60 ? 40 + a.y / 10 : a.y);
     if (t) { a.mv = { land: foot && a.y == null, x0: foot ? a.px : px, y0: foot ? a.py : py, x1: X, y1: Y, T: t, t: 0, drop, r: a.kind === "R" ? .16 : .3 }; if (d > 6) c.add("mov"); if (a.kind === "E" && Math.abs(X - px) > 8 && !PEOPLE.test(a.name)) c.toggle("flip", X > px); } else { a.mv = null; a.vx = a.vy = 0; this.place(a, X, Y); }
     return t;
   }
   anim(a, n) {
-    if (!a) return; if (NEWA.has(n)) n = "x" + n; const c = a.el.classList, pose = ["xsit", "xlie", "xback", "xclimb"]; if (n === "stand" || pose.includes(n)) { c.remove(...pose); if (n !== "stand") { c.add(n); if (a.pup && this.beats < 2) a.pup.snap = 1; } return; } if (n === "xover") { c.toggle(n); return; } const face = ["happy", "sad", "shock", "mad", "sleep"], body = ["hop", "pop", "shake", "spin", "dance", "fly", "wave", "shrink", "walk", "xpoint", "xreach", "xno", "xyes"];
+    if (!a || a.kind === "E" && FIXED.test(a.name) && n !== "shake") return; if (NEWA.has(n)) n = "x" + n; const c = a.el.classList, pose = ["xsit", "xlie", "xback", "xclimb", "xslide"]; if (n === "stand" || pose.includes(n)) { c.remove(...pose); if (n !== "stand") { c.add(n); if (a.pup && this.beats < 2) a.pup.snap = 1; } return; } if (n === "xover") { c.toggle(n); return; } const face = ["happy", "sad", "shock", "mad", "sleep"], body = ["hop", "pop", "shake", "spin", "dance", "fly", "wave", "shrink", "walk", "xpoint", "xreach", "xno", "xyes"];
     if (face.includes(n) || n === "dance" || n === "wave") c.remove(...face, "dance", "wave");
     c.remove(...body.filter(x => x !== "fly" || n !== "hop")); if (a.pup) a.pup.st = "-"; if (a.prop) a.prop.st = "-"; if (n === "pop") { c.remove("spring"); void a.el.offsetWidth; c.add("spring"); } c.add(n); a.fresh = 2;
   }
@@ -164,10 +166,10 @@ class Scene {
   /** Put a thing into somebody's hand. A thing on the stage first travels to the hand. */
   hand(n, who, s = 1) {
     const w = this.a[who]; if (!w) return 0; const h = this.hd[n]; if (h) { this.take(n); } const o = this.a[n]; this.sz = this.sz || {}; this.sz[n] = s;
-    if (o && this.beats > 0) { o.to = who; const d = Math.sign((this.focus(w, false) ?? 50) - w.x) || 1, t = this.set(o, { x: w.x + d * 7, y: 91 - this.tall(w) * .42, s: Math.min(o.s, 1) }, 1); if (!t) { o.to = null; this.give(n, who); } return t; }
+    if (o && this.beats > 0) { o.to = who; o.from = o.px; const d = Math.abs(o.px - w.x) > 3 ? Math.sign(o.px - w.x) : Math.sign((this.focus(w, false) ?? 50) - w.x) || 1, up = w.y != null, t = this.set(o, up ? { x: w.x + d * 5, y: w.y - this.tall(w) * .12, s: o.s } : { x: w.x + d * 7, y: 91 - this.tall(w) * .42, s: Math.min(o.s, 1) }, 1); if (!t) { o.to = null; this.give(n, who); } return t; }
     this.give(n, who); return 0;
   }
-  give(n, who) { const w = this.a[who], o = this.a[n]; if (o) { delete this.a[n]; o.el.remove(); } if (!w) return; const go = () => w.pup ? w.pup.hold(n, isrc(n.replace(/~\d+$/, "")), 50 * ((this.sz || {})[n] || 1)) : 0; if (w.pup) go(); else setTimeout(go, 30); for (const k in this.hd) if (this.hd[k].who === who) delete this.hd[k]; this.hd[n] = { who }; }
+  give(n, who) { const w = this.a[who], o = this.a[n]; if (o) delete this.a[n]; const gone = () => o && o.el.remove(); if (!w) return gone(); const side = o ? (o.from ?? o.px) < w.px ? 0 : 1 : -1, go = () => w.pup ? w.pup.hold(n, isrc(n.replace(/~\d+$/, "")), 50 * ((this.sz || {})[n] || 1), side, gone) : gone(); if (w.pup) go(); else setTimeout(go, 30); for (const k in this.hd) if (this.hd[k].who === who) delete this.hd[k]; this.hd[n] = { who }; }
   /** Take a held thing out of the hand and put it on the stage at the same place. */
   take(n) { const h = this.hd[n]; if (!h) return null; delete this.hd[n]; const w = this.a[h.who]; w?.pup?.drop(); if (!w) return null; const d = w.pup && w.pup.turn.v < 0 ? -1 : 1, a = this.put(n, { x: w.px + d * 7, y: w.y != null ? w.py : 91 - this.tall(w) * .42 }, 1); a.el.classList.remove("in", "spring"); return a; }
   /** What everybody looks at: a new or moving thing at the start of a beat, or what the script names (who?what). */
@@ -182,15 +184,35 @@ class Scene {
     if (!this.el.isConnected) { this.destroy(); return; }
     for (const a of [...Object.values(this.a), ...(this.gone || [])]) {
       const m = a.mv, v0 = a.vx; a.pxp = this.W / 100; if (m) { m.t += dt; const u = Math.min(1, m.t / m.T); let k = glide(u, m.r), ky = k; if (m.drop) { const q = u / .55; ky = q < 1 ? q * q : 1 - .13 * Math.abs(SIN((u - .55) / .45 * Math.PI * 1.5)) * (1 - (u - .55) / .45); k = Math.min(1, u * 1.4); if (q >= 1 && !m.hit) { m.hit = 1; a.land = 1.6; } }
-        const x = m.x0 + (m.x1 - m.x0) * k; let y = m.y0 + (m.y1 - m.y0) * ky; a.vx = (x - a.px) / dt; a.vy = (y - a.py) / dt; a.vr = a.vx; if (a.el.classList.contains("xclimb")) y += .9 * SIN((a.pup?.cp || 0) * 2); this.place(a, x, y); if (u >= 1) { a.el.classList.remove("mov"); if (m.land) { a.el.classList.remove("mid", "xclimb"); this.place(a, x, 91); a.land = 1; if (a.pup) a.pup.sq.u -= 1.5; } a.mv = null; if (a.to) { const w = a.to; a.to = null; this.give(a.id, w); } } } else { a.vx = a.vy = 0; if (a.ox && (Math.abs(a.ox.t - a.ox.v) > .02 || Math.abs(a.ox.u) > .02)) { step(a.ox, dt); a.el.style.left = a.px + a.ox.v + "%"; } } a.acc = (a.acc || 0) * .8 + (a.vx - v0) / dt * .2; if (Math.abs(a.acc) < .5) a.acc = 0; if (a.prop) a.prop.tick(dt);
+        const x = m.x0 + (m.x1 - m.x0) * k; let y = m.y0 + (m.y1 - m.y0) * ky; a.cy = y; a.vx = (x - a.px) / dt; a.vy = (y - a.py) / dt; a.vr = a.vx; if (a.el.classList.contains("xclimb")) y += .9 * SIN((a.pup?.cp || 0) * 2); this.place(a, x, y); if (u >= 1) { a.el.classList.remove("mov"); if (m.land) { a.el.classList.remove("mid", "xclimb", "xslide"); this.place(a, x, 91); a.land = 1; if (a.pup) a.pup.sq.u -= 1.5; } a.mv = null; if (a.to) { const w = a.to; a.to = null; this.give(a.id, w); } } } else { a.vx = a.vy = 0; if (a.ox && (Math.abs(a.ox.t - a.ox.v) > .02 || Math.abs(a.ox.u) > .02)) { step(a.ox, dt); a.el.style.left = a.px + a.ox.v + "%"; } } a.acc = (a.acc || 0) * .8 + (a.vx - v0) / dt * .2; if (Math.abs(a.acc) < .5) a.acc = 0; if (a.prop) a.prop.tick(dt);
     }
-    this.film(dt);
+    this.strings(dt); this.film(dt);
+  }
+  /* ---------- a string on a kite or a balloon: "kite/lion" the lion holds the other end, "kite/-" the end is loose ---------- */
+  tie(n, who) { this.str = this.str || {}; const o = this.str[n] ||= { n, p: null }; if (o.who && this.a[o.who]?.pup) this.a[o.who].pup.line = null; o.who = this.a[who] ? who : null; }
+  /** Where the hand of a character is, in pixels of the stage. i: 0 left, 1 right. */
+  handAt(a, i) { const h = a.pup?.hp?.[i]; if (!h) return [a.px / 100 * this.W, a.py / 100 * this.H]; const R = RIG[a.name], k = this.U * (R.big ? 28 : 23 * (R.z || 1)) / 120 * a.s; return [(a.px + (a.ox?.v || 0)) / 100 * this.W + (h[0] - 60) * k, a.py / 100 * this.H + (h[1] - (a.el.classList.contains("mid") ? 66 : 162)) * k]; }
+  strings(dt) {
+    if (!this.str) return; if (!this.V?.isConnected) { this.V = document.createElementNS("http://www.w3.org/2000/svg", "svg"); this.V.setAttribute("class", "strs"); this.A.append(this.V); }
+    const U = this.U, N = 14, G = this.H * .93, t = (this.st = (this.st || 0) + dt); let out = "";
+    for (const k in this.str) {
+      const o = this.str[k], a = this.a[k], h = this.hd[k], w = o.who && this.a[o.who]; let K, E = null; if (a) { const sz = 19 * U * a.s, pr = a.prop, kt = /^kite/.test(k), fl = a.el.classList.contains("flip") ? -1 : 1; K = [(a.px / 100) * this.W + ((pr?.mx || 0) / 100 - (kt ? .19 * fl : 0)) * sz, (a.py / 100) * this.H + ((pr?.my || 0) / 100 - (kt ? .14 : 0)) * sz - (a.el.classList.contains("mid") ? 0 : sz / 2)]; } else if (h && this.a[h.who]?.pup?.hd) K = this.handAt(this.a[h.who], this.a[h.who].pup.hd.i); else if (h) continue; else { delete this.str[k]; continue; }
+      if (w && w.pup && a) { const i = K[0] > w.px / 100 * this.W ? 1 : 0; w.pup.line = { i, up: Math.atan2(Math.abs(K[0] - w.px / 100 * this.W), w.py / 100 * this.H - K[1]) }; E = this.handAt(w, i); } else if (w?.pup) w.pup.line = null;
+      const L = E ? Math.hypot(K[0] - E[0], K[1] - E[1]) * 1.035 : Math.max(9 * U, Math.min(o.L || 0, h ? 22 * U : 34 * U) || (h ? 22 : 34) * U); o.L = o.L ? o.L + (L - o.L) * Math.min(1, dt * (E ? 12 : 3)) : L; const sg = o.L / N; if (o.W !== this.W) { o.W = this.W; o.p = null; }
+      if (!o.p) o.p = Array.from({ length: N + 1 }, (_, i) => { const q = i / N, x = E ? K[0] + (E[0] - K[0]) * q : K[0], y = E ? K[1] + (E[1] - K[1]) * q : Math.min(G, K[1] + o.L * q); return [x, y, x, y]; });
+      const P = o.p, g = 60 * U * dt * dt, wind = 9 * U * dt * dt * SIN(t * 1.7);
+      for (const q of P) { const vx = clamp((q[0] - q[2]) * .965, -4 * U, 4 * U), vy = clamp((q[1] - q[3]) * .965, -4 * U, 4 * U); q[2] = q[0]; q[3] = q[1]; q[0] += vx + wind; q[1] += vy + g; }
+      for (let z = 0; z < 14; z++) { P[0][0] = K[0]; P[0][1] = K[1]; if (E) { P[N][0] = E[0]; P[N][1] = E[1]; } for (let i = 0; i < N; i++) { const A = P[i], B = P[i + 1], dx = B[0] - A[0], dy = B[1] - A[1], d = Math.hypot(dx, dy) || 1, f = (d - sg) / d / 2; A[0] += dx * f; A[1] += dy * f; B[0] -= dx * f; B[1] -= dy * f; } for (const q of P) if (q[1] > G) { q[1] = G; q[2] += (q[0] - q[2]) * .5; } }
+      P[0][0] = K[0]; P[0][1] = K[1]; if (E) { P[N][0] = E[0]; P[N][1] = E[1]; } const f1 = v => v.toFixed(1); let d = `M${f1(P[0][0])} ${f1(P[0][1])}`; for (let i = 1; i < N; i++) d += `Q${f1(P[i][0])} ${f1(P[i][1])} ${f1((P[i][0] + P[i + 1][0]) / 2)} ${f1((P[i][1] + P[i + 1][1]) / 2)}`; d += `L${f1(P[N][0])} ${f1(P[N][1])}`;
+      out += `<path d="${d}" stroke="#5b4a5a" stroke-opacity=".45" stroke-width="${f1(.85 * U)}"/><path d="${d}" stroke="#fffdf4" stroke-width="${f1(.42 * U)}"/>` + (E ? `<rect x="${f1(E[0] - 1.5 * U)}" y="${f1(E[1] - .75 * U)}" width="${f1(3 * U)}" height="${f1(1.5 * U)}" rx="${f1(.7 * U)}" fill="#c98a4d" stroke="none"/>` : "");
+    }
+    this.V.innerHTML = out;
   }
   /* ---------- the camera ---------- */
   /** Frame a shot: scale s, centre x,y (in % of the stage). cut: jump there, otherwise the camera travels. drift: it keeps closing in slowly. */
   shoot(kind, s, x, y, cut, drift = .012) { const C = this.cam; if (!C) return; C.kind = kind; C.s.t = s; C.x.t = x; C.y.t = y; C.dr = drift; C.fol = null; if (cut) { C.s.v = s; C.x.v = x; C.y.v = y; C.s.u = C.x.u = C.y.u = 0; } }
   film(dt) {
-    const C = this.cam; if (!C) return; if (C.fol && C.fol.el.isConnected) { C.x.t = clamp(C.fol.px + clamp(C.fol.vx * .25, -9, 9), 0, 100); if (C.fol.y != null || C.fol.mv?.land) C.y.t = C.fol.py; }
+    const C = this.cam; if (!C) return; if (C.fol && C.fol.el.isConnected) { C.x.t = clamp(C.fol.px + clamp(C.fol.vx * .25, -9, 9), 0, 100); if (C.fol.y != null || C.fol.mv?.land) C.y.t = C.fol.mv ? C.fol.cy ?? C.fol.py : C.fol.py; }
     if (C.s.t > 1 || C.kind === "wide") C.s.t = Math.min(C.s.t + C.dr * dt * C.s.t, 2.7); step(C.s, dt); step(C.x, dt); step(C.y, dt); const s = Math.max(1, C.s.v), lim = v => clamp(50 - v * s, 100 - 100 * s, 0), x = `translate(${lim(C.x.v).toFixed(3)}%,${lim(C.y.v).toFixed(3)}%) scale(${s.toFixed(4)})`;
     if (x !== C.l) { C.l = x; for (const e of [this.B, this.A]) { e.style.transformOrigin = "0 0"; e.style.transform = s > 1.0005 ? x : ""; } }
   }
@@ -202,7 +224,7 @@ class Scene {
   /** The director: chooses the shot for this beat from what happens in it. A script can ask for one: &wide &close:who &two:a,b &ots:who &item:thing &follow:who. */
   direct(b, fresh) {
     const C = this.cam; if (!C) return; const all = Object.values(this.a).filter(a => !(a.mv && (a.x < 2 || a.x > 98)) && !/^(sun|full-moon|crescent-moon|cloud|rainbow)/.test(a.name)), sp = this.who(b.w), R = all.filter(a => a.kind === "R" || LIVE.test(a.name)), mv = all.filter(a => a.mv && Math.hypot(a.mv.x1 - a.mv.x0, a.mv.y1 - a.mv.y0) > 14 && (a.kind === "R" || LIVE.test(a.name) || VEH.test(a.name) || SAIL.test(a.name))), st = this.star && this.a[this.star]; this.fore();
-    const last = C.kind, face = a => a.y != null ? a.y - this.tall(a) * .12 : 91 - this.tall(a) * .6; let q = (b.a || []).find(x => x[0] === "&"), arg; if (q) { [q, arg] = q.slice(1).split(":"); arg = (arg || "").split(",").map(n => this.a[n]).filter(Boolean); }
+    const last = C.kind, face = a => a.y != null ? a.y - this.tall(a) * .12 : 91 - this.tall(a) * .6; let q = (b.a || []).find(x => x[0] === "&"), arg; if (q && q.startsWith("&at:")) { const z = q.slice(4).split(","); return this.shoot("at", +z[2] || 1, +z[0], +z[1], C.kind !== "at", 0); } if (q) { [q, arg] = q.slice(1).split(":"); arg = (arg || "").split(",").map(n => this.a[n]).filter(Boolean); }
     const n = C.n++, go = (k, a, cut = k !== last || k === "close" || k === "ots", dr) => this.shoot(k, ...a, cut, dr), others = sp ? R.filter(a => a !== sp).sort((x, y) => Math.abs(x.x - sp.x) - Math.abs(y.x - sp.x)) : R;
     const close = (a, z) => { const h = this.tall(a), s = clamp((z || 66) / (h * .62), 1.25, 2.35), o = others.find(x => x !== a), side = o ? Math.sign(o.x - a.x) : 0; go("close", [s, clamp(a.x + side * 9 / s, 0, 100), face(a) + h * .06]); }, two = l => go("two", this.fit2(l, 1.22, 1.75)), wide = cut => go("wide", [1, sp ? sp.x : 50, 62], cut, .008);
     const ots = a => { const o = others.find(x => x !== a && x.kind === "R" && Math.abs(x.x - a.x) > 24 && x.y == null) , L = o && o.x < a.x, s = 1.75, half = 50 / s; if (!o || a.kind !== "R") return false; const cx = clamp(a.x + (L ? -13 : 13) / s, half, 100 - half); if (R.some(x => x !== a && x !== o && Math.abs(x.x - cx) < half + 3) || Math.abs(o.x - cx) < half - 4) return false; go("ots", [s, cx, face(a) + this.tall(a) * .1]); this.fore(o, L); return true; };
@@ -222,6 +244,7 @@ class Scene {
       if (x[0] === "%") { const [n, v] = x.slice(1).split("="), e = this.a[n]?.el.querySelector(this.a[n].kind === "R" ? ".rig" : ".pic"); if (e) e.style.filter = `hue-rotate(${v}deg)`; continue; }
       if (x[0] === "~") { const n = x.slice(1); sfx && sfx(n); continue; }
       if (x[0] === "&") continue; const lk = x.match(/^([a-z][a-z-]*)\?([a-z0-9~:-]+)$/i); if (lk) { if (this.a[lk[1]]) this.a[lk[1]].look = lk[2]; continue; }
+      const st = x.match(/^([a-z][a-z-]*)\/([a-z-]+)$/); if (st) { this.tie(st[1], st[2]); continue; }
       const hh = x.match(/^([a-z][a-z0-9-]*(?:~\d+)?)=([a-z-]+)(?:\^([\d.]+))?$/); if (hh) { wait = Math.max(wait, this.hand(hh[1], hh[2], +hh[3] || 1)); this.star = hh[1]; continue; }
       const h = x.match(/^([a-z][a-z-]*)\+([a-z-]+)$/); if (h) { this.wear(h[1], h[2]); continue; }
       const m = x.match(/^(-?)((?:[LW]:[^@!^]+)|[a-z0-9-]+(?:~\d+)?)(.*)$/); if (!m) continue; let [, neg, id, r] = m;
@@ -229,7 +252,7 @@ class Scene {
       const p = s => { const q = s.match(/(-?[\d.]+)(?:,(-?[\d.]+))?(?:\^([\d.]+))?/); return q ? { x: +q[1], ...(q[2] ? { y: +q[2] } : {}), ...(q[3] ? { s: +q[3] } : {}) } : {}; };
       const at = r.match(/@([^!>]*)/), to = r.match(/>([^!]*)/), an = r.match(/!([a-z]+)/g), sc = !at && r.match(/\^([\d.]+)/), was = this.a[id];
       const A0 = at ? p(at[1]) : sc ? { s: +sc[1] } : {}; const held = this.hd[id] ? this.take(id) : null; if (an) for (const n of ["!climb"]) if (an.includes(n) && was) was.el.classList.add("xclimb");
-      if (!(id in RIG) && !LIVE.test(id) && (!was || to || at) && id[1] !== ":") this.star = id; let a = held && (to || at) ? held : was && to && at ? was : this.put(id, at && was && A0.y === undefined && !to ? { ...A0, y: null } : A0, !!to); if (a.enter) { wait = Math.max(wait, a.enter); a.enter = 0; }
+      if (!(id in RIG) && !LIVE.test(id) && (!was || to || at) && id[1] !== ":") this.star = id; let a = held && (to || at) ? held : was && to && at ? was : this.put(id, at && was && A0.y === undefined && !to ? { ...A0, y: null } : A0, !!to); if (held && at && !to) wait = Math.max(wait, this.set(held, A0, 1)); if (a.enter) { wait = Math.max(wait, a.enter); a.enter = 0; }
       if (to) { void a.el.offsetWidth; const T = p(to[1]); wait = Math.max(wait, this.set(a, { ...T, ...(T.y === undefined && A0.y === undefined ? {} : {}) }, 1)); }
       else if (was && at) wait = Math.max(wait, 1);
       for (const n of an || []) this.anim(a, n.slice(1));
@@ -245,7 +268,7 @@ class Scene {
   /** Put the stage at once into the state after these beats (used when a film is wound back or forward). */
   skip(list) {
     this.quietCam = 1; for (const b of list) this.beat({ ...b, a: (b.a || []).filter(x => x[0] !== "~") }); this.gone = []; for (const a of Object.values(this.a)) if (a.to) { const w = a.to; a.to = null; this.give(a.id, w); } const live = new Set(Object.values(this.a).map(a => a.el));
-    for (const e of [...this.A.children]) if (!live.has(e)) e.remove(); for (const a of Object.values(this.a)) { this.set(a, {}, 0); a.el.classList.remove("mov", "spring", "in"); a.enter = 0; if (a.pup) a.pup.snap = 1; } this.quietCam = 0; this.star = null;
+    for (const e of [...this.A.children]) if (!live.has(e)) e.remove(); for (const a of Object.values(this.a)) { this.set(a, {}, 0); a.el.classList.remove("mov", "spring", "in"); a.enter = 0; if (a.pup) a.pup.snap = 1; } if (this.str) for (const k in this.str) { this.str[k].p = null; this.str[k].L = 0; } this.quietCam = 0; this.star = null;
   }
   who(w) { if (!w) return null; const id = WHO[w] || w; return this.a[id] || (["man", "boy", "girl"].includes(w) ? this.a[Object.keys(this.a).find(k => /man|boy|girl|person|cook|teacher|farmer|judge|detective|health|police|cowboy/.test(k))] : null) || null; }
   /** t: what is said. A speaker takes a small step toward the listener, points when showing something, and shakes or nods the head with "No" and "Yes". */
