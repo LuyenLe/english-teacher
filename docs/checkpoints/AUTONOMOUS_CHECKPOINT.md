@@ -2,6 +2,17 @@
 
 Hiệu lực: đến 07:00 ngày 25/12/2026 (giờ Việt Nam). Cập nhật mỗi giờ. Mục mới nhất nằm trên cùng.
 
+## Mốc 29. Phim: cây đứng yên, mặt đủ khi quay ngang, khỉ tuột cây với diều trên tay, diều có dây (31/12/2026)
+
+Theo góp ý của CEO sau khi xem trang. CEO cũng nhận xét giọng nhân vật đã tốt hơn, giữ nguyên bộ giọng.
+
+- **Cây:** máy quay đứng yên suốt cảnh trèo cây. Cây, nhà, núi, lâu đài không còn nảy khi xuất hiện, không nhún nhảy.
+- **Mặt khi quay ngang:** mắt nằm trên mặt cầu của đầu, mắt xa hẹp dần rồi khuất, không bị cắt; mõm nhô ra tròn. Đã xem cả 60 nhân vật ở 6 góc.
+- **Khỉ:** với lấy diều ngay trên cây, một tay ôm thân cây, một tay cầm diều, tuột thẳng xuống rồi mang lại cho sư tử.
+- **Dây diều:** dây dài, đung đưa, sư tử cầm một đầu; khi tuột tay thì dây bay theo diều. Hai phim có diều của app tiểu học cũng có dây.
+- **Sửa thêm:** đồ cầm trên tay không nhấp nháy khi đổi tay; tua thẳng tới một cảnh không còn hiện hai món đồ giống nhau.
+- **Kiểm tra:** xem lại hình mọi cảnh của 136 phim, không lỗi trang; tua thẳng tới từng cảnh có đồ cầm tay của mọi phim, không lỗi. Chưa thử trên điện thoại thật.
+
 ## Mốc 28 – 27/12/2026 (giờ Việt Nam)
 
 - **CEO góp ý lần ba, đã làm ở hai app trẻ em:**
