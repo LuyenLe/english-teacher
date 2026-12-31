@@ -32,7 +32,7 @@ def main(pack, cache, part, only=None):
     sys.path.insert(0, pack); cache = os.path.abspath(cache); os.makedirs(cache, exist_ok=True)
     say = json.load(open(ROOT + "/data/say.json")); clips = json.load(open(ROOT + "/data/clips.json")); i, n = map(int, part.split("/")); keys = json.load(open(only)) if only else list(dict.fromkeys(k for v in clips.values() for k in v if k[0] == "v"))
     os.chdir(pack); os.makedirs("ts", exist_ok=True); import types; T = types.ModuleType("giong_doc"); src = open("giong_doc.py").read(); a = "        if CHON: continue\n"; assert a in src
-    exec(compile(src.replace(a, "        if CHON and CHON(b, t) < .599: continue\n"), "giong_doc.py", "exec"), T.__dict__)  # reading goes on until every word is heard as written, nine times at most
+    exec(compile(src.replace(a, "        if CHON and CHON(b, t) < (%s): continue\n" % (.599 if os.environ.get("STRICT") else .555)), "giong_doc.py", "exec"), T.__dict__)  # reading goes on until every word is heard as written, nine times at most; STRICT=1 for lines somebody complained about
     todo = [k for j, k in enumerate(keys) if j % n == i - 1 and not os.path.exists(f"{cache}/{h(k)}.json")]; T.mo(); t0 = time.time(); bad = 0
     T.hoan = lambda t: None  # the finishing below is the package's own, without a second mp3 on the way
     real = T.subprocess
@@ -78,19 +78,32 @@ def main(pack, cache, part, only=None):
             for _, u, w, high, _ in bad:
                 if u - .015 <= a <= w + .015: v = mid * 2 ** (min(3.5, max(-1, high - .5)) / 12)
             call(P, "Add point", a, v)
-        call([M, P], "Replace pitch tier"); z = call(M, "Get resynthesis (overlap-add)").values[0].astype("f4"); z = np.r_[z, np.zeros(max(0, len(x) - len(z)), "f4")][:len(x)]; g = np.zeros(len(x), "f4")
-        for _, u, w, _, _ in bad: g[int((u + .005) * SR):int((w + .01) * SR)] = 1
-        g = np.convolve(g, np.ones(144, "f4") / 144, "same"); return x * (1 - g) + z * g  # only the voiced part changes; consonants and everything else stay as spoken
+        call([M, P], "Replace pitch tier"); return call(M, "Get resynthesis (overlap-add)").values[0].astype("f4")  # the whole sentence at once: a join inside a vowel is heard as noise
+    def breaks(x):
+        """Places inside a steady voice where one cycle does not follow from the one before: heard as a crackle in the syllable."""
+        import parselmouth
+        x = x.astype("f8"); P = parselmouth.Sound(x, SR).to_pitch_ac(time_step=.0025, pitch_floor=130, pitch_ceiling=600); tt = P.xs(); pk = np.abs(x).max(); C = np.full(len(tt), np.nan)
+        for k, (a, q) in enumerate(zip(tt, P.selected_array["frequency"])):
+            n = int(SR / q) if q > 0 else 0; i = int(a * SR)
+            if not n or i < n or i + 2 * n > len(x): continue
+            u = x[i - n:i]
+            if np.abs(u).max() < .2 * pk: continue
+            C[k] = max(np.dot(u, v) / np.sqrt((u ** 2).sum() * (v ** 2).sum() + 1e-9) for v in (x[i - n + d:i + d] for d in range(int(n * .85), int(n * 1.15) + 1)))
+        o = []
+        for k in range(6, len(C) - 6):
+            w = np.r_[C[k - 6:k - 3], C[k + 4:k + 7]]
+            if C[k] < .88 and not np.isnan(w).any() and w.min() > .95 and (not o or tt[k] - o[-1] > .03): o.append(float(tt[k]))
+        return o
     def clear(b, t):
-        """Share of the Vietnamese words heard exactly as written (the stand-ins do not count), less the level tones that climb."""
-        A, B = ([w for w in T.sach(x).split() if w != STAND] for x in (t, T.nghe(T.logp(np.r_[np.zeros(4800, "f4"), b]))[0])); return .6 * sum(m.size for m in SequenceMatcher(None, A, B, autojunk=False).get_matching_blocks()) / max(1, len(A)) - .15 * len(level(b, t, 48000))
+        """Share of the Vietnamese words heard exactly as written (the stand-ins do not count), less the level tones that climb and the breaks in the voice."""
+        A, B = ([w for w in T.sach(x).split() if w != STAND] for x in (t, T.nghe(T.logp(np.r_[np.zeros(4800, "f4"), b]))[0])); return .6 * sum(m.size for m in SequenceMatcher(None, A, B, autojunk=False).get_matching_blocks()) / max(1, len(A)) - .15 * len(level(b, t, 48000)) - .04 * len(level(b, t, 48000, .8, 4)) - .02 * len(breaks(soxr.resample(b, 48000, SR)))
     def sentence(t):
         """The best of at most nine readings, brought to the pace of the voice, with its faults."""
         p = T.tep(t)
         if not os.path.exists(p + ".npy"):
             T.CHON = clear
             if not os.path.exists(p + ".goc"): T.thu(t)
-            o = json.load(open(p + ".goc")); c = np.frombuffer(T.subprocess.run(["ffmpeg", "-loglevel", "error", "-i", p + ".flac", "-f", "f32le", "-"], capture_output=True, check=True).stdout, "<f4").copy(); pace = T.cham_lai(c, t); best = None; full = len(T.sach(t).split()) > 3
+            o = json.load(open(p + ".goc")); c = np.frombuffer(T.subprocess.run(["ffmpeg", "-loglevel", "error", "-i", p + ".flac", "-f", "f32le", "-"], capture_output=True, check=True).stdout, "<f4").copy(); pace = T.cham_lai(c, t); best = None; raw = len(breaks(c)); full = len(T.sach(t).split()) > 3
             def tries():
                 """Liveliest finish first, then calmer and slower ones; each one also with its level tones flattened."""
                 for luc, lan, wide, q in ((.6, 0, 1, pace), (.6, 1, 1, pace), (.4, 2, 1, pace), (.4, 2, 0, pace), (.4, 2, 1, pace ** .5), (.2, 3, 0, min(pace, 1))):
@@ -98,13 +111,14 @@ def main(pack, cache, part, only=None):
                     u = T.uon(c, t, o["nghe"], o["moc"], luc, lan, q); x = T.ke(T.rong(u) if wide else u, t); bad = level(x, t, climb=.7, top=4)
                     if bad: yield flatten(x, t, bad)
                     yield x
+                yield T.ke(c, t)  # as read
             for x in tries():
-                y = soxr.resample(x, SR, 48000); d = clear(y, t) / .6 + .3 * ratio(heard(x), t) - .1 * len(level(x, t, climb=.9, top=4.5)) - .15 * (len(T.lech_mieng(y, t)) + len(T.lech_nga(y, t)) + len(T.lech_nhe(y, t)))
+                y = soxr.resample(x, SR, 48000); n = len(breaks(x)); d = (clear(y, t) + .02 * n) / .6 - .01 * n - .04 * max(0, n - raw) + .3 * ratio(heard(x), t) - .1 * len(level(x, t, climb=.9, top=4.5)) - .15 * (len(T.lech_mieng(y, t)) + len(T.lech_nga(y, t)) + len(T.lech_nhe(y, t)))
                 if best is None or d > best[0] + .01: best = d, x
                 if d > 1.285: break
             c = best[1]
             np.save(p + ".npy", np.asarray(c, "f4"))
-        x = np.load(p + ".npy"); b = soxr.resample(x, SR, 48000); return x, {"mouth": T.lech_mieng(b, t), "nga": T.lech_nga(b, t), "nhe": T.lech_nhe(b, t), "level": [(T.sach(t).split()[q[0]], round(q[3], 1), round(q[4], 1)) for q in level(x, t)], "heard": heard(x)}
+        x = np.load(p + ".npy"); b = soxr.resample(x, SR, 48000); return x, {"mouth": T.lech_mieng(b, t), "nga": T.lech_nga(b, t), "nhe": T.lech_nhe(b, t), "level": [(T.sach(t).split()[q[0]], round(q[3], 1), round(q[4], 1)) for q in level(x, t)], "breaks": breaks(x), "heard": heard(x)}
     def trim(x, a, b):
         x = x[max(0, a):b]; on = np.where(np.abs(x) > .008)[0]
         if not len(on): return x[:0]
