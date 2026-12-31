@@ -112,16 +112,16 @@ def main(pack, cache, part, only=None):
             T.CHON = clear
             if not os.path.exists(p + ".goc"): T.thu(t)
             o = json.load(open(p + ".goc")); c = np.frombuffer(T.subprocess.run(["ffmpeg", "-loglevel", "error", "-i", p + ".flac", "-f", "f32le", "-"], capture_output=True, check=True).stdout, "<f4").copy(); pace = T.cham_lai(c, t); best = None; raw = len(breaks(c)); full = len(T.sach(t).split()) > 3
+            def pace_(x, q):
+                """Change of pace by joining pieces of the sound itself (WSOLA): no new sound is made, so nothing buzzes."""
+                return x if abs(q - 1) < .015 else np.frombuffer(real.run(["ffmpeg", "-loglevel", "error", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", "-af", f"atempo={q:.4f}", "-f", "f32le", "-"], input=np.asarray(x, "<f4").tobytes(), capture_output=True, check=True).stdout, "<f4").copy()
             def tries():
-                """Liveliest finish first, then calmer and slower ones; each one also with its level tones flattened."""
-                for luc, lan, wide, q in ((.6, 0, 1, pace), (.6, 1, 1, pace), (.4, 2, 1, pace), (.4, 2, 0, pace), (.4, 2, 1, pace ** .5), (.2, 3, 0, min(pace, 1))):
-                    if wide and not full: continue
-                    u = T.uon(c, t, o["nghe"], o["moc"], luc, lan, q); x = T.ke(T.rong(u) if wide else u, t); bad = level(x, t, climb=.7, top=4)
-                    if bad: yield flatten(x, t, bad)
-                    yield x
-                yield T.ke(c, t)  # as read
-            for x in tries():
-                y = soxr.resample(x, SR, 48000); n = len(breaks(x)); d = (clear(y, t) + .02 * n) / .6 - .01 * n - .04 * max(0, n - raw) + .3 * ratio(heard(x), t) - .1 * len(level(x, t, climb=.9, top=4.5)) - .15 * (len(T.lech_mieng(y, t)) + len(T.lech_nga(y, t)) + len(T.lech_nhe(y, t)))
+                """The reading as it is, only its pace brought to that of the voice. Its pitch is touched only when a level tone climbs: every resynthesis is heard as noise."""
+                for q in (pace, pace ** .5, 1): yield T.ke(pace_(c, q), t), 0
+                bad = level(c, t, climb=.9, top=4.5)
+                if bad: yield T.ke(pace_(flatten(c, t, bad), pace), t), .06
+            for x, cost in tries():
+                y = soxr.resample(x, SR, 48000); n = len(breaks(x)); d = (clear(y, t) + .02 * n) / .6 - cost - .01 * n - .04 * max(0, n - raw) + .3 * ratio(heard(x), t) - .1 * len(level(x, t, climb=.9, top=4.5)) - .15 * (len(T.lech_mieng(y, t)) + len(T.lech_nga(y, t)) + len(T.lech_nhe(y, t)))
                 if best is None or d > best[0] + .01: best = d, x
                 if d > 1.285: break
             c = best[1]
