@@ -3,7 +3,7 @@ APP_ROOT=... GIONG=x.npz NHE=x_nhe.npz python guide.py PACKAGE_DIR CACHE i/n [ke
 PACKAGE_DIR holds giong_doc.py, the two .npz files, ctc/ and ts/. Never copy any of it, or a recording, into the repository. At most four processes.
 
 Every sentence is read whole. Where English belongs, the voice reads a stand-in syllable set off by commas, which is then cut out, so the Vietnamese around it keeps the melody of the full sentence."""
-import json, os, re, sys, time
+import json, os, re, sys, time, unicodedata
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import numpy as np
 from audio import ROOT, SR, NAMES, CHILD, h, pieces
@@ -35,24 +35,76 @@ def main(pack, cache, part, only=None):
     exec(compile(src.replace(a, "        if CHON and CHON(b, t) < .599: continue\n"), "giong_doc.py", "exec"), T.__dict__)  # reading goes on until every word is heard as written, nine times at most
     todo = [k for j, k in enumerate(keys) if j % n == i - 1 and not os.path.exists(f"{cache}/{h(k)}.json")]; T.mo(); t0 = time.time(); bad = 0
     T.hoan = lambda t: None  # the finishing below is the package's own, without a second mp3 on the way
+    real = T.subprocess
+    class Stretch:
+        """Pace and pitch changes go through PSOLA: the package's phase vocoder blurs a first consonant (con is heard as không)."""
+        def __getattr__(self, n): return getattr(real, n)
+        def run(self, args, **k):
+            f = next((q for q in args if str(q).startswith("rubberband=")), None)
+            if not f: return real.run(args, **k)
+            import parselmouth
+            from parselmouth.praat import call
+            q = dict(z.split("=") for z in f[11:].split(":")); x = np.frombuffer(k["input"], "<f4").astype("f8"); up, fast = float(q["pitch"]), float(q["tempo"])
+            M = call(parselmouth.Sound(x, SR), "To Manipulation", .01, 120, 600); P = call(M, "Extract pitch tier"); call(P, "Multiply frequencies", 0, len(x) / SR, up); call([M, P], "Replace pitch tier")
+            D = call("Create DurationTier", "d", 0, len(x) / SR); call(D, "Add point", 0, 1 / fast); call([M, D], "Replace duration tier"); y = call(M, "Get resynthesis (overlap-add)").values[0].astype("<f4")
+            return types.SimpleNamespace(stdout=y.tobytes(), returncode=0)
+    T.subprocess = Stretch()
     ear = lambda x: soxr.resample(np.r_[np.zeros(2400, "f4"), x], SR, 48000); heard = lambda x: T.nghe(T.logp(ear(x)))[0]; ratio = lambda a, t: SequenceMatcher(None, T.sach(a), T.sach(t), autojunk=False).ratio()
+    def level(x, t, rate=SR, climb=1.6, top=5.5):
+        """Syllables without a tone mark that climb like a "sắc" or sit far too high (bây heard as bấy): [(word, from, to, height, climb)], in seconds and semitones."""
+        import parselmouth
+        W = T.sach(t).split(); I = [i for i, w in enumerate(W) if w != STAND and not any(c in "\u0300\u0301\u0303\u0309\u0323" for c in unicodedata.normalize("NFD", w))]
+        if not I: return []
+        x = x if rate == SR else soxr.resample(x, rate, SR); m = T.moc_tieng(x, t) + [len(x) / SR]; y = parselmouth.Sound(x.astype("f8"), SR).to_pitch_ac(time_step=.005, pitch_floor=130, pitch_ceiling=600); tt = y.xs(); F = y.selected_array["frequency"]; e = np.convolve(np.abs(x), np.ones(480) / 480, "same"); o = []
+        if not (F > 0).any(): return []
+        mid = np.median(F[F > 0])
+        for i in I:
+            a, b = m[i] - .02, min(m[i + 1] - .03, m[i] + .4); J = np.where((tt >= a) & (tt < b))[0]
+            if len(J) < 8: continue
+            E = e[np.minimum(len(e) - 1, (tt[J] * SR).astype(int))]; q = int(np.argmin(E[:max(1, len(J) * 2 // 5)]))
+            if E[q] < .6 * E.max(): J, E = J[q:], E[q:]  # the end of the word before does not count
+            J = J[(F[J] > 0) & (E > .3 * E.max())]
+            if len(J) < 8: continue
+            f = 12 * np.log2(F[J] / mid); n = len(f); u, v, w = np.median(f[int(n * .15):int(n * .4) + 1]), np.median(f[int(n * .4):int(n * .7) + 1]), np.median(f[int(n * .7):int(n * .95) + 1])
+            if w - u > climb and v - u > climb / 5 or v > top: o.append((i, float(tt[J[0]]), float(tt[J[-1]]), float(v), float(w - u)))
+        return o
+    def flatten(x, t, bad):
+        """Bring the pitch of those syllables to a level tone, at most 3.5 semitones above the middle of the sentence."""
+        import parselmouth
+        from parselmouth.praat import call
+        y = parselmouth.Sound(x.astype("f8"), SR); M = call(y, "To Manipulation", .01, 120, 600); P = call(M, "Extract pitch tier"); A = [(call(P, "Get time from index", i), call(P, "Get value at index", i)) for i in range(1, int(call(P, "Get number of points")) + 1)]; mid = np.median([v for _, v in A])
+        call(P, "Remove points between", 0, y.duration)
+        for a, v in A:
+            for _, u, w, high, _ in bad:
+                if u - .015 <= a <= w + .015: v = mid * 2 ** (min(3.5, max(-1, high - .5)) / 12)
+            call(P, "Add point", a, v)
+        call([M, P], "Replace pitch tier"); z = call(M, "Get resynthesis (overlap-add)").values[0].astype("f4"); z = np.r_[z, np.zeros(max(0, len(x) - len(z)), "f4")][:len(x)]; g = np.zeros(len(x), "f4")
+        for _, u, w, _, _ in bad: g[int((u + .005) * SR):int((w + .01) * SR)] = 1
+        g = np.convolve(g, np.ones(144, "f4") / 144, "same"); return x * (1 - g) + z * g  # only the voiced part changes; consonants and everything else stay as spoken
     def clear(b, t):
-        """Share of the Vietnamese words heard exactly as written; the stand-ins do not count."""
-        A, B = ([w for w in T.sach(x).split() if w != STAND] for x in (t, T.nghe(T.logp(np.r_[np.zeros(4800, "f4"), b]))[0])); return .6 * sum(m.size for m in SequenceMatcher(None, A, B, autojunk=False).get_matching_blocks()) / max(1, len(A))
+        """Share of the Vietnamese words heard exactly as written (the stand-ins do not count), less the level tones that climb."""
+        A, B = ([w for w in T.sach(x).split() if w != STAND] for x in (t, T.nghe(T.logp(np.r_[np.zeros(4800, "f4"), b]))[0])); return .6 * sum(m.size for m in SequenceMatcher(None, A, B, autojunk=False).get_matching_blocks()) / max(1, len(A)) - .15 * len(level(b, t, 48000))
     def sentence(t):
         """The best of at most nine readings, brought to the pace of the voice, with its faults."""
         p = T.tep(t)
         if not os.path.exists(p + ".npy"):
             T.CHON = clear
             if not os.path.exists(p + ".goc"): T.thu(t)
-            o = json.load(open(p + ".goc")); c = np.frombuffer(T.subprocess.run(["ffmpeg", "-loglevel", "error", "-i", p + ".flac", "-f", "f32le", "-"], capture_output=True, check=True).stdout, "<f4").copy(); g = ratio(heard(c), t); best = None; pace = T.cham_lai(c, t)
-            for luc, lan in ((.6, 0), (.6, 1), (.4, 2)):
-                u = T.uon(c, t, o["nghe"], o["moc"], luc, lan, pace); d = ratio(heard(u), t)
-                if best is None or d > best[0]: best = d, u
-                if d >= g - .02: break
-            c = best[1] if best[0] >= g - .05 else c; k = T.ke(T.rong(c) if len(T.sach(t).split()) > 3 else c.copy(), t); k = k if ratio(heard(k), t) >= best[0] - .06 else T.ke(c.copy(), t); c = k if ratio(heard(k), t) >= best[0] - .06 else c
+            o = json.load(open(p + ".goc")); c = np.frombuffer(T.subprocess.run(["ffmpeg", "-loglevel", "error", "-i", p + ".flac", "-f", "f32le", "-"], capture_output=True, check=True).stdout, "<f4").copy(); pace = T.cham_lai(c, t); best = None; full = len(T.sach(t).split()) > 3
+            def tries():
+                """Liveliest finish first, then calmer and slower ones; each one also with its level tones flattened."""
+                for luc, lan, wide, q in ((.6, 0, 1, pace), (.6, 1, 1, pace), (.4, 2, 1, pace), (.4, 2, 0, pace), (.4, 2, 1, pace ** .5), (.2, 3, 0, min(pace, 1))):
+                    if wide and not full: continue
+                    u = T.uon(c, t, o["nghe"], o["moc"], luc, lan, q); x = T.ke(T.rong(u) if wide else u, t); bad = level(x, t, climb=.7, top=4)
+                    if bad: yield flatten(x, t, bad)
+                    yield x
+            for x in tries():
+                y = soxr.resample(x, SR, 48000); d = clear(y, t) / .6 + .3 * ratio(heard(x), t) - .1 * len(level(x, t, climb=.9, top=4.5)) - .15 * (len(T.lech_mieng(y, t)) + len(T.lech_nga(y, t)) + len(T.lech_nhe(y, t)))
+                if best is None or d > best[0] + .01: best = d, x
+                if d > 1.285: break
+            c = best[1]
             np.save(p + ".npy", np.asarray(c, "f4"))
-        x = np.load(p + ".npy"); b = soxr.resample(x, SR, 48000); return x, {"mouth": T.lech_mieng(b, t), "nga": T.lech_nga(b, t), "nhe": T.lech_nhe(b, t), "heard": heard(x)}
+        x = np.load(p + ".npy"); b = soxr.resample(x, SR, 48000); return x, {"mouth": T.lech_mieng(b, t), "nga": T.lech_nga(b, t), "nhe": T.lech_nhe(b, t), "level": [(T.sach(t).split()[q[0]], round(q[3], 1), round(q[4], 1)) for q in level(x, t)], "heard": heard(x)}
     def trim(x, a, b):
         x = x[max(0, a):b]; on = np.where(np.abs(x) > .008)[0]
         if not len(on): return x[:0]
@@ -72,9 +124,9 @@ def main(pack, cache, part, only=None):
                 y = trim(x, edge(a), edge(b)); P[q].append(y)
                 if len(spans) > 1 or b < len(W) or a: r.setdefault("cut", []).append([" ".join(W[a:b]), heard(y) if len(y) > 2000 else ""])
             miss = 1 - ratio(r["heard"], t); r["miss"] = round(miss, 2); r["t"] = t; rep.append(r); ok = ok and miss < .35
-        a = [np.concatenate([z for j, y in enumerate(p) for z in ((np.zeros(int(.48 * SR), "f4"), y) if j else (y,))]) for p in P]; bad += not ok or any(r["mouth"] or r["nga"] or r["nhe"] for r in rep)
+        a = [np.concatenate([z for j, y in enumerate(p) for z in ((np.zeros(int(.48 * SR), "f4"), y) if j else (y,))]) for p in P]; bad += not ok or any(r["mouth"] or r["nga"] or r["nhe"] or r["level"] for r in rep)
         it = iter(a); a = [q[1:-1] if q.startswith("{") else next(it) for q in pieces(say.get(k[2:], k[2:])) if q.startswith("{") or re.search(r"\w", q)]
         np.save(f"{cache}/{h(k)}.npy", np.array(a + [None], dtype=object), allow_pickle=True); json.dump({"k": k, "ok": bool(ok), "heard": " / ".join(r["heard"] for r in rep), "check": rep}, open(f"{cache}/{h(k)}.json", "w"), ensure_ascii=False)
-        print(part, c + 1, len(todo), k, [(r["mouth"], r["nga"], r["nhe"], r["miss"], r.get("cut")) for r in rep], round(time.time() - t0), flush=True)
+        print(part, c + 1, len(todo), k, [(r["mouth"], r["nga"], r["nhe"], r["level"], r["miss"], r.get("cut")) for r in rep], round(time.time() - t0), flush=True)
     print(part, "xong", len(todo), "cần xem", bad, flush=True)
 if __name__ == "__main__": main(*sys.argv[1:])
