@@ -44,7 +44,6 @@ for k in K[i::n]:
     for q in range(1, len(tm)): tm[q][0] = max(tm[q][0], tm[q - 1][0] + .05)
     slow = .78 if who[-1] == "~" else 1
     if abs(c - 1) > .03 or slow != 1: x = rub(x, f"pitch={c:.3f}:tempo={slow}"); tm = [[a / slow, b / slow] for a, b in tm]
-    if who.rstrip("~") == "robot": x = x * (.62 + .38 * np.sin(2 * np.pi * 70 * np.arange(len(x)) / SR)).astype(np.float32)
     x = x * (.09 / (np.sqrt((x[np.abs(x) > .02] ** 2).mean()) + 1e-6)); x = x * min(1, .89 / np.abs(x).max()); ok = r >= .6
     np.save(f + ".npy", x.astype(np.float16)); json.dump({"k": k, "ok": bool(ok), "heard": got, "tm": [[float(a), float(b)] for a, b in tm], "r": round(r, 2), "n": len(T), "f0": round(m), "c": round(float(c), 2)}, open(f + ".json", "w"), ensure_ascii=False)
     if r < .85: miss += 1; print("THIẾU", round(r, 2), k, "|", got, flush=True)

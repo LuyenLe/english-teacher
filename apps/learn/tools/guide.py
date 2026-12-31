@@ -123,8 +123,8 @@ def main(pack, cache, part, only=None):
             for q, a, b in spans:
                 y = trim(x, edge(a), edge(b)); P[q].append(y)
                 if len(spans) > 1 or b < len(W) or a: r.setdefault("cut", []).append([" ".join(W[a:b]), heard(y) if len(y) > 2000 else ""])
-            miss = 1 - ratio(r["heard"], t); r["miss"] = round(miss, 2); r["t"] = t; rep.append(r); ok = ok and miss < .35
-        a = [np.concatenate([z for j, y in enumerate(p) for z in ((np.zeros(int(.48 * SR), "f4"), y) if j else (y,))]) for p in P]; bad += not ok or any(r["mouth"] or r["nga"] or r["nhe"] or r["level"] for r in rep)
+            miss = 1 - ratio(r["heard"], t); r["miss"] = round(miss, 2); r["t"] = t; rep.append(r); ok = ok and miss < (.25 if len(W) > 3 else .35)
+        a = [np.concatenate([z for j, y in enumerate(p) for z in ((np.zeros(int(.48 * SR), "f4"), y) if j else (y,))]) for p in P]; bad += not ok or any(r["mouth"] or r["nga"] or r["nhe"] or r["level"] or r["miss"] > .12 for r in rep)
         it = iter(a); a = [q[1:-1] if q.startswith("{") else next(it) for q in pieces(say.get(k[2:], k[2:])) if q.startswith("{") or re.search(r"\w", q)]
         np.save(f"{cache}/{h(k)}.npy", np.array(a + [None], dtype=object), allow_pickle=True); json.dump({"k": k, "ok": bool(ok), "heard": " / ".join(r["heard"] for r in rep), "check": rep}, open(f"{cache}/{h(k)}.json", "w"), ensure_ascii=False)
         print(part, c + 1, len(todo), k, [(r["mouth"], r["nga"], r["nhe"], r["level"], r["miss"], r.get("cut")) for r in rep], round(time.time() - t0), flush=True)

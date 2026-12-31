@@ -128,7 +128,6 @@ def make(models, cache, part, kinds):
             le = [len(w) + 1.5 + 3 * (w[-1] in ".,!?") for w in tk]; c = np.concatenate([[0], np.cumsum(le)]) / sum(le) * dur; tm = [[float(a), float(b)] for a, b in zip(c, c[1:])]
         for q in range(1, len(tm)): tm[q][0] = max(tm[q][0], tm[q - 1][0] + .05)
         if pi != 1: x = resample_poly(x, 100, int(round(100 * pi))).astype(np.float32); tm = [[a / pi, b / pi] for a, b in tm]
-        if who == "robot": tt = np.arange(len(x)) / SR; x = x * (.55 + .45 * np.sin(2 * np.pi * 70 * tt)).astype(np.float32)
         x = x * (.09 / (np.sqrt((x[np.abs(x) > .02] ** 2).mean()) + 1e-6)); x = x * min(1, .89 / np.abs(x).max())
         return x, tm, d, max(1, len(ref) // 6), got
     def word(w):
